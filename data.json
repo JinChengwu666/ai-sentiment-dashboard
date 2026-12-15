@@ -1,0 +1,730 @@
+{
+  "updated_at": "2026-12-15 22:59",
+  "range": {
+    "start": "2026/12/09",
+    "end": "2026/12/15"
+  },
+  "headline": "AI 需求基本面仍有台積電營收年增 63.5% 與博通上修展望支撐，但資料中心融資成本、雲端巨頭舉債與晶片出口管制不確定性主導市場，整體判讀中性偏空。",
+  "category_notes": {
+    "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
+    "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
+    "各國金融體系": "偏空。全球央行同步偏鷹、信用利差走闊，推高資料中心融資成本，債市對 AI 行情踩煞車。",
+    "重大政治人物與政策": "偏空。出口管制與國防授權法納入晶片管制使壓力升高，政治人物正面談話僅提供有限支撐。"
+  },
+  "events": [
+    {
+      "category": "重大政治人物與政策",
+      "companies": [
+        "台積電",
+        "蘋果"
+      ],
+      "date": "2026-12-15",
+      "id": "2026-12-15-trump-g20-tsmc",
+      "rationale": "白宮公開肯定台積電赴美投資，降低關稅政策針對台廠的疑慮，利多台積電。",
+      "score": 1.5,
+      "source": "中央社",
+      "summary": "美國總統川普12月14日在G20峰會開場演說捍衛關稅政策，特別點名台積電亞利桑那州投資為美國史上最大製造業投資，並盛讚董事長魏哲家；中國國家主席習近平隨後批評保護主義。",
+      "title": "川普G20演說盛讚台積電與魏哲家",
+      "url": "https://www.cna.com.tw/news/aopl/202612150009.aspx"
+    },
+    {
+      "category": "各國金融體系",
+      "companies": [],
+      "date": "2026-12-15",
+      "id": "2026-12-15-gold-rebound",
+      "rationale": "避險買盤與強勢美元並存，顯示市場風險偏好降溫，對AI股影響中性。",
+      "score": 0.0,
+      "source": "工商時報",
+      "summary": "現貨金價12月15日盤中上漲1.1%至每盎司3,704.69美元，2月期金漲0.9%至3,724.4美元；前一日金價跌約2%，因美元逼近21個月高點且聯準會態度偏鷹。",
+      "title": "金價反彈逾1%，美元逼近21個月高點",
+      "url": "https://www.ctee.com.tw/news/20261215701725-430701"
+    },
+    {
+      "category": "各國金融體系",
+      "companies": [
+        "輝達"
+      ],
+      "date": "2026-12-15",
+      "id": "2026-12-15-us-ppi",
+      "rationale": "整體通膨降溫與核心壓力並存，聯準會後續升息路徑未明，對AI股影響中性。",
+      "score": 0.0,
+      "source": "Barron's",
+      "summary": "美國11月生產者物價指數月減0.1%、年增5.7%，低於市場預期的5.9%，主因汽油價格大跌15.6%；但核心PPI月增0.4%，為預期0.2%的兩倍。",
+      "title": "美國11月PPI年增5.7%低於預期，核心月增0.4%超預期",
+      "url": "https://www.barrons.com/articles/ppi-report-wholesale-inflation-november-a465ef50"
+    },
+    {
+      "category": "各國金融體系",
+      "companies": [
+        "台積電",
+        "鴻海"
+      ],
+      "date": "2026-12-15",
+      "id": "2026-12-15-taiwan-cbc-outlook",
+      "rationale": "AI帶動成長上修屬利多，但央行可能升息墊高資金成本，淨效應小幅偏空。",
+      "score": -0.5,
+      "source": "中央社",
+      "summary": "國泰台大團隊將2026年台灣經濟成長率預測由11.6%上修至13.1%，主因雲端業者上修資本支出帶動出口與投資；同時研判央行12月17日可能升息半碼，因通膨連7個月逾2%且國際央行升息預期偏強。",
+      "title": "國泰金上修台灣GDP至13.1%，估央行17日升息半碼",
+      "url": "https://www.cna.com.tw/news/afe/202612150210.aspx"
+    },
+    {
+      "category": "AI 資料中心建設",
+      "companies": [
+        "LS Electric",
+        "HD Hyundai Electric",
+        "曉星重工"
+      ],
+      "date": "2026-12-15",
+      "id": "2026-12-15-morgan-stanley-datacenter-cut",
+      "rationale": "建設時程延後壓抑未來設備與電力訂單成長預期，利空資料中心供應鏈。",
+      "score": -2.0,
+      "source": "NRB",
+      "summary": "摩根士丹利將2028年美國資料中心新增容量預測下修5GW、即20%至19.9GW，主因州與地方許可趨嚴可能使容量延至2029年；法國巴黎銀行警告延宕幅度最高達30%。",
+      "title": "大摩下修2028年美國資料中心新增容量預測20%",
+      "url": "https://nrb.bg/en/morgan-stanley-cuts-us-data-center-forecast-by-20/"
+    },
+    {
+      "category": "財報與資金流",
+      "companies": [
+        "輝達",
+        "亞馬遜",
+        "Meta"
+      ],
+      "date": "2026-12-15",
+      "id": "2026-12-15-nvidia-payment-terms",
+      "rationale": "延長付款期引發營收品質與現金轉換疑慮，利空輝達估值與AI供應鏈信心。",
+      "score": -2.2,
+      "source": "Dealroom（引金融時報）",
+      "summary": "據金融時報引述未具名消息人士（未經公司證實），輝達給予亞馬遜最長364天、Meta 90天付款期購買GPU，應收帳款逾倍增、收款天數由51天拉長至64天，相關公司未評論。",
+      "title": "傳輝達延長亞馬遜、Meta付款期限至最長364天",
+      "url": "https://dealroom.co/news/other-tk6lo9-nvidia-gives-amazon-buy-now-pay-later-deal-on-chips/"
+    },
+    {
+      "category": "AI 資料中心建設",
+      "companies": [
+        "輝達",
+        "CoreWeave",
+        "Nebius",
+        "甲骨文"
+      ],
+      "date": "2026-12-15",
+      "id": "2026-12-15-evercore-neocloud-cut",
+      "rationale": "新雲端融資疑慮直接衝擊輝達未來營收想像與擔保風險，利空AI硬體股。",
+      "score": -2.5,
+      "source": "TradingView",
+      "summary": "Evercore因融資與執行風險，將輝達2028年新雲端業者營收預測由1,770億大砍至640億美元；輝達股價12月14日跌3.1%至123.62美元，創約18個月低點，市場關注其最高1,180億美元擔保曝險。",
+      "title": "Evercore大砍2028年新雲端營收預測，輝達創18個月低",
+      "url": "https://www.tradingview.com/news/tradingview:637a9c2fc094b:0-nvda-nvidia-stock-sinks-to-18-month-low-as-ai-financing-fears-deepen-2-8-trillion-selloff/"
+    },
+    {
+      "category": "財報與資金流",
+      "companies": [
+        "輝達",
+        "CoreWeave",
+        "Nebius"
+      ],
+      "date": "2026-12-15",
+      "id": "2026-12-15-nvidia-commitments",
+      "rationale": "營收成長強勁，但龐大表外承諾與擔保曝光放大AI融資風險，淨效應偏利空。",
+      "score": -2.8,
+      "source": "Bull Run Flash",
+      "summary": "輝達12月9日延遲申報的季報顯示承諾與擔保合計6,680億美元，其中供應與產能承諾3,900億、雲端照付不議320億、最高信用支持1,180億美元，並揭露內控重大缺失與調查；同期季營收1,158億美元、年增103%。",
+      "title": "輝達揭露承諾與擔保達6,680億美元",
+      "url": "https://bullrunflash.com/2026/12/15/nvidia-discloses-668-billion-in-commitments-and-guarantees-as-ai-financing-costs-rise/"
+    },
+    {
+      "category": "財報與資金流",
+      "companies": [
+        "台積電"
+      ],
+      "date": "2026-12-15",
+      "id": "2026-12-15-taiwan-stock-selloff",
+      "rationale": "法人大舉提款AI權值股，顯示資金面轉趨保守，短線利空台股與AI供應鏈。",
+      "score": -3.0,
+      "source": "經濟日報",
+      "summary": "台股12月15日下跌926.11點收36,102.06點，台積電盤中觸及1,995元、收2,000元跌2.44%，三大法人賣超298.43億元，其中投信賣超213.99億元。",
+      "title": "台股重挫926點，台積電收2,000元跌2.44%",
+      "url": "https://money.udn.com/money/story/5607/9941506"
+    },
+    {
+      "category": "重大政治人物與政策",
+      "companies": [
+        "輝達"
+      ],
+      "date": "2026-12-15",
+      "id": "2026-12-15-nvidia-china-halt",
+      "rationale": "連合規晶片都暫停出貨，中國市場收入與供應鏈訂單面臨進一步下修風險，利空輝達。",
+      "score": -3.0,
+      "source": "Reuters",
+      "summary": "據路透引述消息人士（未經公司證實），輝達通知中國客戶暫停L20、RTX Pro 5000與RTX Pro 6000D等多款符合美國出口規範的AI晶片出貨，並取消原訂12月小批量RTX Pro 5500出貨，原因與期間未明。",
+      "title": "傳輝達暫停多款合規AI晶片對中國出貨",
+      "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
+    },
+    {
+      "category": "AI 資料中心建設",
+      "companies": [
+        "甲骨文",
+        "輝達",
+        "OpenAI"
+      ],
+      "date": "2026-12-14",
+      "id": "2026-12-14-oracle-abilene-delivery",
+      "rationale": "大型園區提前完工且使用率近滿載，證明AI算力需求與建設執行力，利多輝達與供應鏈。",
+      "score": 2.0,
+      "source": "群益期貨",
+      "summary": "甲骨文表示多批GPU交付較原訂提前逾6週，Abilene園區已交付832MW負載與約45.5萬顆輝達GB200，GPU使用率達98%。",
+      "title": "甲骨文Abilene園區提前交付，GPU使用率98%",
+      "url": "https://www.capitalfutures.com.tw/zh-tw/research/reportsarticle?contentid=c26121500557"
+    },
+    {
+      "category": "重大政治人物與政策",
+      "companies": [
+        "輝達"
+      ],
+      "date": "2026-12-14",
+      "id": "2026-12-14-trump-china-chip-ban",
+      "rationale": "白宮態度緩和最嚴厲管制情境，短線緩解輝達政策風險，但政策不確定性仍在。",
+      "score": 1.0,
+      "source": "Chip Dispatch",
+      "summary": "美國總統川普對兩黨推動全面禁止對中AI晶片出口表達保留，警告全面禁令將加速北京建立自主晶片製造能力。",
+      "title": "川普反對全面禁止對中AI晶片出口",
+      "url": "https://chipdispatch.com/articles/trump-warns-a-total-china-chip-ban-would-hand-beijing-self-reliance"
+    },
+    {
+      "category": "財報與資金流",
+      "companies": [
+        "甲骨文"
+      ],
+      "date": "2026-12-14",
+      "id": "2026-12-14-oracle-earnings",
+      "rationale": "需求強勁但現金流惡化與訂單積壓下滑，市場更擔心AI擴張的融資負擔，整體偏利空。",
+      "score": -1.0,
+      "source": "群益期貨",
+      "summary": "甲骨文2027會計年度第二季營收220.89億美元、年增38%優於預期，OCI營收年增146%；但資本支出308億美元、自由現金流負244億美元，剩餘履約義務季減260億至6,380億美元。",
+      "title": "甲骨文營收超預期，但自由現金流大負、訂單積壓下滑",
+      "url": "https://www.capitalfutures.com.tw/zh-tw/research/reportsarticle?contentid=c26121500557"
+    },
+    {
+      "category": "重大政治人物與政策",
+      "companies": [
+        "OpenAI",
+        "Anthropic",
+        "Google"
+      ],
+      "date": "2026-12-14",
+      "id": "2026-12-14-state-ai-regulation",
+      "rationale": "州層級監管趨嚴提高AI模型業者合規成本與不確定性，偏利空大型AI平台。",
+      "score": -1.5,
+      "source": "朝鮮日報英文版",
+      "summary": "加州州長12月11日發布行政命令要求AI模型設置緊急停止機制，維吉尼亞州12月10日提出法案限制緊急情況下危險AI模型算力，違規罰款最高每日100萬美元。",
+      "title": "加州、維吉尼亞州推進AI安全監管",
+      "url": "https://www.chosun.com/english/industry-en/2026/12/14/6PS3PSKNGFEZ3CE5LMZF4GSTPM/"
+    },
+    {
+      "category": "各國金融體系",
+      "companies": [
+        "ASML",
+        "台積電"
+      ],
+      "date": "2026-12-14",
+      "id": "2026-12-14-ecb-boe-hike-expected",
+      "rationale": "全球主要央行同步緊縮，資金成本全面墊高，利空AI股估值與新興市場資金流。",
+      "score": -2.0,
+      "source": "Forex.com",
+      "summary": "市場預期歐洲央行12月17日將存款利率由2.50%升至2.75%（路透調查73位經濟學家全數預期），英國央行亦預期由4.00%升至4.25%，歐元區11月通膨達3.7%。",
+      "title": "歐洲央行與英國央行預期12月17日接力升息",
+      "url": "https://www.forex.com/ie/news-and-analysis/fx-outlook-what-boe-ecb-and-boj-hikes-mean-for-the-us-dollar-forecast/"
+    },
+    {
+      "category": "各國金融體系",
+      "companies": [
+        "台積電"
+      ],
+      "date": "2026-12-14",
+      "id": "2026-12-14-boj-hike-expected",
+      "rationale": "日銀緊縮延續恐引發套利交易回補與亞股資金外流，利空台股與AI類股。",
+      "score": -2.2,
+      "source": "中央社",
+      "summary": "日本銀行12月17至18日召開會議，滙豐與瑞銀預期12月升息，瑞銀並預估2027年4月升至1.75%、7月至2%，美元兌日圓可能逼近160、10年期日債殖利率約3%。",
+      "title": "市場預期日銀12月升息至1.5%",
+      "url": "https://www.cna.com.tw/news/afe/202612140182.aspx"
+    },
+    {
+      "category": "各國金融體系",
+      "companies": [
+        "CoreWeave",
+        "甲骨文",
+        "博通"
+      ],
+      "date": "2026-12-14",
+      "id": "2026-12-14-coreweave-cds",
+      "rationale": "新雲端業者信用風險定價急升，顯示AI債務市場分化加劇，利空高槓桿AI業者。",
+      "score": -2.5,
+      "source": "Moneycontrol（引彭博數據）",
+      "summary": "CoreWeave五年期CDS利差12月14日擴大34個基點至1,293個基點，甲骨文收窄18個基點至378個基點、博通167個基點；CoreWeave同日完成43億美元延遲提取定期貸款，隱含殖利率7.4%。",
+      "title": "CoreWeave信用違約交換跳升至1,293個基點",
+      "url": "https://www.moneycontrol.com/news/business/markets/coreweave-cds-spread-jumps-34-bps-to-1-293-as-ai-debt-concerns-persist-oracle-broadcom-spreads-narrow-14104164.html/amp"
+    },
+    {
+      "category": "重大政治人物與政策",
+      "companies": [
+        "輝達"
+      ],
+      "date": "2026-12-14",
+      "id": "2026-12-14-senators-nvidia-licenses",
+      "rationale": "國會施壓提高出口管制再升級機率，利空輝達中國業務與相關供應鏈。",
+      "score": -2.5,
+      "source": "Die Signal",
+      "summary": "美國參議院銀行委員會四名議員12月14日致函商務部，要求取消或暫停輝達對中國及東南亞中介商的AI晶片出口許可。",
+      "title": "美參議員要求取消輝達對中出口許可",
+      "url": "https://diesignal.com/articles/123-60-nvidia-hits-19-month-low-as-lawmakers-demand-china-export-freeze"
+    },
+    {
+      "category": "財報與資金流",
+      "companies": [
+        "美光",
+        "輝達"
+      ],
+      "date": "2026-12-13",
+      "id": "2026-12-13-micron-hbm-preview",
+      "rationale": "HBM供不應求與訂金入帳支撐記憶體漲價循環，利多美光與台系記憶體、封測供應鏈。",
+      "score": 1.5,
+      "source": "VLSI.kr",
+      "summary": "美光將於12月17日公布財報，市場檢視615億美元營收指引能否達成；公司稱HBM至2027年底已全數訂滿，客戶策略承諾220億美元中已收180億美元現金訂金。",
+      "title": "美光12月17日財報前瞻：HBM至2027年底全數訂滿",
+      "url": "https://www.vlsi.kr/zh-tw/micron-fq1-2027-earnings-test-zh-tw/"
+    },
+    {
+      "category": "AI 資料中心建設",
+      "companies": [
+        "微軟"
+      ],
+      "date": "2026-12-13",
+      "id": "2026-12-13-microsoft-busan-grid",
+      "rationale": "亞洲電網審查同樣趨嚴，跨國資料中心布局面臨延宕風險，偏利空。",
+      "score": -1.5,
+      "source": "Chip Dispatch（引韓國經濟日報）",
+      "summary": "據韓國經濟日報引述未具名消息（未經公司證實），微軟釜山第三座125MW AI資料中心未通過韓國新制電網影響評估，公司評估將投資轉往日本；微軟在釜山已有兩座合計約85MW設施。",
+      "title": "傳微軟釜山125MW資料中心未過電網評估",
+      "url": "https://chipdispatch.com/articles/microsoft-may-shelve-125-mw-busan-ai-site-as-grid-review-stalls"
+    },
+    {
+      "category": "AI 資料中心建設",
+      "companies": [
+        "TeraWulf",
+        "Anthropic",
+        "Google"
+      ],
+      "date": "2026-12-13",
+      "id": "2026-12-13-terawulf-bond",
+      "rationale": "高成本舉債與信用支持啟動時點落差，提高專案風險，利空新雲端與資料中心開發商。",
+      "score": -1.8,
+      "source": "AInvest",
+      "summary": "TeraWulf準備發行約52.5億美元高收益債，支應肯塔基州401MW Anthropic園區；該案20年租約約190億美元，Google信用支持須待最後一座機房交付後才啟動，發債後債務約翻倍。",
+      "title": "TeraWulf擬發52.5億美元高收益債建Anthropic園區",
+      "url": "https://www.ainvest.com/news/terawulfs-19-billion-lease-has-a-backstop-its-stock-does-not-2612/"
+    },
+    {
+      "category": "財報與資金流",
+      "companies": [
+        "亞馬遜",
+        "Alphabet",
+        "Meta",
+        "甲骨文"
+      ],
+      "date": "2026-12-13",
+      "id": "2026-12-13-hyperscaler-debt",
+      "rationale": "AI擴張由自有現金流轉向舉債融資，提高利率敏感度與信用風險，利空AI類股估值。",
+      "score": -2.5,
+      "source": "StockDecider",
+      "summary": "分析SEC申報指出，亞馬遜、Alphabet、Meta與甲骨文一年內債務增加3,137億至5,155億美元，近12個月資本支出5,551億美元已高於營運現金流5,279億美元。",
+      "title": "四大雲端巨頭一年新增債務3,137億美元",
+      "url": "https://stockdecider.com/research/big-tech-ai-debt-2026"
+    },
+    {
+      "category": "財報與資金流",
+      "companies": [
+        "台積電",
+        "鴻海",
+        "緯創"
+      ],
+      "date": "2026-12-11",
+      "id": "2026-12-11-taiwan-listed-revenue",
+      "rationale": "營收廣度顯示AI訂單由權值股擴散至供應鏈，對台股基本面為利多。",
+      "score": 2.0,
+      "source": "經濟日報",
+      "summary": "台灣上市櫃公司11月營收合計約6.77兆元創單月新高，179家公司營收改寫紀錄，AI供應鏈普遍強勁。",
+      "title": "上市櫃11月營收約6.77兆元創新高，179家寫紀錄",
+      "url": "https://money.udn.com/money/story/5607/9933246?from=edn_stock_index"
+    },
+    {
+      "category": "重大政治人物與政策",
+      "companies": [
+        "台積電",
+        "鴻海",
+        "廣達"
+      ],
+      "date": "2026-12-11",
+      "id": "2026-12-11-taiwan-sovereign-ai",
+      "rationale": "政策加碼主權AI有利本土供應鏈長期訂單與台股AI族群評價。",
+      "score": 2.0,
+      "source": "Taiwan News",
+      "summary": "總統宣布智慧國家行動計畫，目標10年公私部門投資1,000億美元、建置至少2GW先進算力基礎設施，並發展主權AI模型與平台，沙崙算力中心同步動土。",
+      "title": "台灣推主權AI：10年投資1,000億美元、2GW算力",
+      "url": "https://www.taiwannews.com.tw/zh/news/6487660"
+    },
+    {
+      "category": "AI 資料中心建設",
+      "companies": [
+        "台積電",
+        "鴻海"
+      ],
+      "date": "2026-12-11",
+      "id": "2026-12-11-shalun-groundbreaking",
+      "rationale": "台灣主權AI算力建設落地，長期利多本土伺服器、電力與散熱供應鏈。",
+      "score": 1.8,
+      "source": "國科會",
+      "summary": "台南沙崙智慧創新算力中心動土，預計2029年啟用，將與南科雲端算力中心形成雙核心；智慧國家行動計畫目標10年公私投資1,000億美元、至少2GW先進算力基礎設施。",
+      "title": "沙崙智慧創新算力中心動土，2029年啟用",
+      "url": "https://www.nstc.gov.tw/folksonomy/detail/a27a3d63-e4c9-4436-9d86-ac1756226cd2?l=ch"
+    },
+    {
+      "category": "財報與資金流",
+      "companies": [
+        "Anthropic",
+        "CoreWeave"
+      ],
+      "date": "2026-12-11",
+      "id": "2026-12-11-anthropic-nasdaq100",
+      "rationale": "被動資金流入利多Anthropic，但CoreWeave遭剔除凸顯新雲端業者壓力，淨效應小幅利多。",
+      "score": 0.5,
+      "source": "Barron's",
+      "summary": "那斯達克宣布Anthropic自12月21日開盤前納入那斯達克100指數，摩根大通估計被動買盤約127億至130億美元；CoreWeave則在納入約半年後遭剔除。",
+      "title": "Anthropic快速納入那斯達克100，CoreWeave遭剔除",
+      "url": "https://www.barrons.com/articles/anthropic-nasdaq-100-stock-additions-7a4e0f00"
+    },
+    {
+      "category": "重大政治人物與政策",
+      "companies": [
+        "輝達"
+      ],
+      "date": "2026-12-11",
+      "id": "2026-12-11-huang-ownership-proposal",
+      "rationale": "自律措施有助合規，但承認轉運問題並加重營運負擔，淨效應小幅偏空。",
+      "score": -0.5,
+      "source": "Fact-Checked News",
+      "summary": "輝達執行長黃仁勳在眾議院情報委員會閉門會議表示晶片曾被轉運至中國，提議輝達保留供應區域雲端業者的完整系統所有權、進行查核並要求揭露終端用戶，據報立即適用於Vera Rubin平台。",
+      "title": "黃仁勳提議輝達保留海外系統所有權防晶片轉運",
+      "url": "https://factcheckednews.com/articles/2026-12-11_13-00-01_Technology_(Nvidia_Pledges_Ownership_to_Curb_Chip_Diversion).html"
+    },
+    {
+      "category": "AI 資料中心建設",
+      "companies": [
+        "Rowan Digital Infrastructure"
+      ],
+      "date": "2026-12-11",
+      "id": "2026-12-11-rowan-pause",
+      "rationale": "供電時點不明導致第二起美國資料中心停工，凸顯電力瓶頸，偏利空。",
+      "score": -1.8,
+      "source": "Finwire",
+      "summary": "Rowan Digital Infrastructure暫停德州Temple市400MW的Project Stampede結構施工，因電網稽核後專案被重新分類、需更全面併網研究，無法確定全容量供電時點；該案為當地約42億美元投資的一部分。",
+      "title": "Rowan暫停德州400MW資料中心結構施工",
+      "url": "https://finwire.io/news/general/the-ai-boom-hits-another-wall-this-time-its-the-power-grid"
+    },
+    {
+      "category": "AI 資料中心建設",
+      "companies": [
+        "OpenAI",
+        "甲骨文",
+        "微軟",
+        "CoreWeave"
+      ],
+      "date": "2026-12-11",
+      "id": "2026-12-11-texas-ercot-delay",
+      "rationale": "電網併網審查趨嚴，資料中心時程不確定性上升，利空建設進度與設備訂單能見度。",
+      "score": -2.2,
+      "source": "Energy Connects（引彭博）",
+      "summary": "德州電網ERCOT在州長下令稽核後，延後18項AI相關開發案，涉及約11GW預估用電需求；逾90%受審專案（以需求計）仍可推進併網，德州公用事業委員會12月17日審查。",
+      "title": "德州電網延後18項AI專案，涉及約11GW需求",
+      "url": "https://www.energyconnects.com/news/gas-lng/2026/december/texas-grid-s-delay-of-18-projects-risks-adding-to-ai-fears/"
+    },
+    {
+      "category": "財報與資金流",
+      "companies": [
+        "OpenAI",
+        "輝達",
+        "微軟"
+      ],
+      "date": "2026-12-11",
+      "id": "2026-12-11-openai-revenue-miss",
+      "rationale": "收入增速跟不上巨額算力承諾，加深市場對AI投資回收期的疑慮，利空OpenAI供應鏈與輝達等夥伴。",
+      "score": -3.0,
+      "source": "AInvest（引華爾街日報）",
+      "summary": "據華爾街日報報導（未經公司證實），OpenAI 11月底年化營收約500億美元、與9月持平，較第四季內部目標低近20%，企業產品落後季度目標42%，而算力承諾至2030年約7,500億美元。",
+      "title": "傳OpenAI營收未達內部目標，企業產品落後42%",
+      "url": "https://www.ainvest.com/news/report-openai-falls-42-percent-short-of-product-revenue-target-2612/"
+    },
+    {
+      "category": "財報與資金流",
+      "companies": [
+        "博通"
+      ],
+      "date": "2026-12-10",
+      "id": "2026-12-10-broadcom-earnings",
+      "rationale": "客製化ASIC需求爆發並上修展望，驗證AI資本支出未熄火，利多博通及台系ASIC供應鏈。",
+      "score": 2.8,
+      "source": "三立iNEWS",
+      "summary": "博通會計年度第四季營收354.42億美元、年增97%，AI營收約223億美元、年增245%，並將2027會計年度AI半導體營收展望由1,150億上修至1,250億美元。",
+      "title": "博通財報超預期，上修AI半導體營收展望",
+      "url": "https://inews.setn.com/news/1954758"
+    },
+    {
+      "category": "財報與資金流",
+      "companies": [
+        "台積電"
+      ],
+      "date": "2026-12-10",
+      "id": "2026-12-10-tsmc-november-revenue",
+      "rationale": "AI晶片需求仍強勁支撐台積電營收動能，對台股權值與AI供應鏈為明確利多。",
+      "score": 2.5,
+      "source": "中央社",
+      "summary": "台積電11月營收新台幣5,619億元，年增63.5%、月減4.3%，創歷年同期新高；前11月累計5.05兆元、年增45.3%，第四季財測達成機率高。",
+      "title": "台積電11月營收創同期新高，年增63.5%",
+      "url": "https://www.cna.com.tw/news/afe/202612100136.aspx"
+    },
+    {
+      "category": "各國金融體系",
+      "companies": [
+        "台積電"
+      ],
+      "date": "2026-12-10",
+      "id": "2026-12-10-rbnz-boc-hikes",
+      "rationale": "全球緊縮潮擴大，流動性收縮不利高成長AI股與台股外資動向。",
+      "score": -1.5,
+      "source": "Note全球市場報告",
+      "summary": "紐西蘭央行將利率升至3.00%、加拿大央行升至2.75%，與聯準會升至4.00%至4.25%同步，各升息1碼。",
+      "title": "紐西蘭與加拿大央行同步升息1碼",
+      "url": "https://note.com/hirokimiyano/n/ne196e3a52279?hl=en"
+    },
+    {
+      "category": "重大政治人物與政策",
+      "companies": [
+        "台積電",
+        "ASML"
+      ],
+      "date": "2026-12-10",
+      "id": "2026-12-10-china-eu-objection",
+      "rationale": "中歐貿易摩擦升溫增添半導體供應鏈變數，偏利空出口導向的台股。",
+      "score": -1.5,
+      "source": "A The News",
+      "summary": "中國商務部12月10日表示將監測評估歐盟DiversifyEU措施並維護自身權益，警告相關措施可能干擾貿易與供應鏈。",
+      "title": "中國反對歐盟DiversifyEU，警告干擾供應鏈",
+      "url": "https://www.athenews.com/2026/12/eu-diversifyeu-plan-supply-dependence-china-objects.html"
+    },
+    {
+      "category": "AI 資料中心建設",
+      "companies": [
+        "Blue Owl",
+        "黑石"
+      ],
+      "date": "2026-12-10",
+      "id": "2026-12-10-blue-owl-stack-sale",
+      "rationale": "大型資料中心資產交易喊停，反映買賣雙方估值落差與融資環境轉緊，偏利空。",
+      "score": -2.0,
+      "source": "Channel News Asia（引路透／彭博）",
+      "summary": "據彭博報導，Blue Owl因與黑石、IFM財團估值分歧，擱置Stack亞太資料中心200億至250億美元（含債務）出售計畫，資產分布東京、大阪、墨爾本、雪梨與柔佛。",
+      "title": "Blue Owl擱置Stack亞太資料中心出售案",
+      "url": "https://www.channelnewsasia.com/business/blue-owl-drops-sale-stacks-asia-pacific-data-centers-bloomberg-news-reports-6696551"
+    },
+    {
+      "category": "各國金融體系",
+      "companies": [
+        "甲骨文",
+        "CoreWeave",
+        "Applied Digital"
+      ],
+      "date": "2026-12-10",
+      "id": "2026-12-10-ai-credit-spreads",
+      "rationale": "信用市場率先反映AI融資壓力，借貸成本上升將拖慢資料中心擴張，偏利空。",
+      "score": -2.0,
+      "source": "AInvest",
+      "summary": "分析指出甲骨文五年期CDS在12月10日前後突破400個基點，資料中心專案債利差三個月中位數擴大118個基點，CoreWeave無擔保債利差擴大557個基點。",
+      "title": "AI債券利差擴大，甲骨文CDS一度突破400基點",
+      "url": "https://www.ainvest.com/news/which-ai-companies-default-before-2028-the-spread-between-borrowers-tells-you-2612/"
+    },
+    {
+      "category": "AI 資料中心建設",
+      "companies": [
+        "Nscale",
+        "Anthropic"
+      ],
+      "date": "2026-12-10",
+      "id": "2026-12-10-nscale-pause",
+      "rationale": "大型AI園區因融資未到位停工，顯示資金而非需求成為擴張瓶頸，利空資料中心供應鏈。",
+      "score": -3.0,
+      "source": "AInvest",
+      "summary": "Nscale因專案融資尚未完成，暫停西維吉尼亞Monarch園區建設；該案Anthropic承諾約445億至450億美元、首期460MW，園區潛在規模8GW，融資完成後預計2027年第一季重啟。",
+      "title": "Nscale暫停Anthropic西維吉尼亞園區建設",
+      "url": "https://www.ainvest.com/news/nscale-paused-an-8gw-campus-with-a-45-billion-tenant-still-waiting-is-ais-binding-constraint-money-rather-than-demand-2612/"
+    },
+    {
+      "category": "各國金融體系",
+      "companies": [
+        "輝達",
+        "台積電"
+      ],
+      "date": "2026-12-10",
+      "id": "2026-12-10-fed-hike",
+      "rationale": "資金成本上升壓抑高估值AI股與資料中心融資，利空科技股與台股資金面。",
+      "score": -3.0,
+      "source": "GogoJungle",
+      "summary": "聯準會12月9日（台北時間10日）一致決議升息1碼，聯邦基金利率目標區間升至4.00%至4.25%，利率點陣圖暗示2027年再升2碼。",
+      "title": "聯準會升息1碼至4.00%–4.25%，點陣圖暗示明年再升",
+      "url": "https://www.gogojungle.co.jp/en/finance/navi/articles/135128"
+    },
+    {
+      "category": "財報與資金流",
+      "companies": [
+        "台積電",
+        "鴻海",
+        "廣達"
+      ],
+      "date": "2026-12-09",
+      "id": "2026-12-09-taiwan-exports-november",
+      "rationale": "AI伺服器與半導體出口動能強勁利多台股，但未達預期與出口管制陰影限制漲幅想像。",
+      "score": 1.8,
+      "source": "民視新聞網",
+      "summary": "財政部公布11月出口927.3億美元、年增44.8%，連37個月正成長；前11月伺服器出口首度超越半導體，但出口低於財政部與市場預估，官方提及美國先進運算晶片出口管制收緊為因素之一。",
+      "title": "台灣11月出口927.3億美元創次高，年增44.8%",
+      "url": "https://www.ftvnews.com.tw/news/detail/2026C09W0631"
+    },
+    {
+      "category": "重大政治人物與政策",
+      "companies": [
+        "ASML",
+        "台積電"
+      ],
+      "date": "2026-12-09",
+      "id": "2026-12-09-eu-diversifyeu",
+      "rationale": "歐盟供應鏈多元化增加貿易政策不確定性，但長期可能為台廠帶來轉單機會，短線小幅偏空。",
+      "score": -1.0,
+      "source": "Le Monde",
+      "summary": "歐盟執委會12月9日提出DiversifyEU與ReadyEU計畫，盤點941項高度集中供應產品，優先項目包括晶片設計軟體與主流半導體，意在降低對單一供應來源的依賴。",
+      "title": "歐盟提出DiversifyEU，劍指晶片與AI依賴",
+      "url": "https://www.lemonde.fr/en/economy/article/2026/12/09/stephane-sejourne-european-commission-vice-president-the-eu-wants-to-be-able-to-respond-to-commercial-threats-with-a-strong-message_6799696_19.html"
+    },
+    {
+      "category": "各國金融體系",
+      "companies": [
+        "台積電",
+        "輝達"
+      ],
+      "date": "2026-12-09",
+      "id": "2026-12-09-yen-161",
+      "rationale": "日圓套利交易平倉風險與全球債券殖利率上行，壓抑風險資產與AI股估值。",
+      "score": -2.0,
+      "source": "鉅亨網",
+      "summary": "美元兌日圓12月9日突破161，10年期日本公債殖利率升至2.685%，市場幾乎完全定價日本銀行升息至1.5%。",
+      "title": "日圓貶破161，10年期日債殖利率升至2.685%",
+      "url": "https://news.cnyes.com/news/id/6687563"
+    },
+    {
+      "category": "重大政治人物與政策",
+      "companies": [
+        "輝達",
+        "ASML",
+        "應用材料",
+        "中芯國際"
+      ],
+      "date": "2026-12-09",
+      "id": "2026-12-09-ndaa-chip-bills",
+      "rationale": "出口管制由行政措施上升為法律，政策調整空間收窄，利空輝達、設備商與中國供應鏈。",
+      "score": -2.8,
+      "source": "長橋證券",
+      "summary": "美國國會公布2027財年國防授權法案妥協文本，納入MATCH、AI OVERWATCH與Chip Security三項法案，管制範圍由高端晶片出口擴及半導體設備與第三國轉運，仍待兩院表決與總統簽署。",
+      "title": "美國國防授權法納入三項對中晶片管制法案",
+      "url": "https://longbridge.com/zh-HK/dolphin/post/45703623?channel=n293100682"
+    }
+  ],
+  "stance": {
+    "tw": {
+      "label": "偏空",
+      "text": "三大法人賣超與台積電一度跌破 2,000 元顯示內資撤出 AI 權值股；但台積電 11 月營收年增 63.5%、上市櫃營收創新高，基本面與資金面明顯分化，短線先看外資是否回補。"
+    },
+    "us": {
+      "label": "偏空",
+      "text": "費城半導體指數重挫、輝達融資與付款期限疑慮、CoreWeave CDS 衝高，Fed 與全球央行偏鷹推高資料中心融資成本；博通與甲骨文財報提供選擇性支撐，尚不足以扭轉整體偏空。"
+    }
+  },
+  "market": {
+    "gold": {
+      "value": 3672.1,
+      "unit": "美元／盎司",
+      "change7d": -2.81,
+      "series": [
+        3778.3,
+        3672.1
+      ],
+      "note": "金價近七日走弱，Fed 偏鷹與美元走強使反彈多半先遇到賣壓；關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫。",
+      "source_label": "2026-12-15 當日分析（Gold Legend）；盤中其他來源報價因時間點不同而有差異。"
+    },
+    "fx": {
+      "value": 33.155,
+      "unit": "新台幣／美元",
+      "change7d": null,
+      "series": [],
+      "note": "台幣偏弱格局還沒扭轉，美元兌新台幣在 33 元上方整理；外資若持續賣超台股，匯率仍有再往弱方測試的壓力。",
+      "source_label": "2026-12-15 美元兌台幣 33.155（Gold Legend 當日分析）。"
+    }
+  },
+  "sectors": [
+    {
+      "name": "輝達",
+      "stance": "偏空",
+      "text": "融資承諾、付款期限傳聞與暫停中國出貨傳聞夾擊，是本週壓力最大的權值股。"
+    },
+    {
+      "name": "台積電",
+      "stance": "分化",
+      "text": "11 月營收年增 63.5%、赴美投資獲政治背書，但法人大賣、股價一度跌破 2,000 元，資金面壓過基本面。"
+    },
+    {
+      "name": "聯發科／博通",
+      "stance": "偏多",
+      "text": "AI ASIC 放量與博通上修 AI 展望，是少數逆勢的明星題材。"
+    },
+    {
+      "name": "甲骨文／CoreWeave",
+      "stance": "分化",
+      "text": "財報與園區交付偏多，但 CDS 與融資成本顯示信用市場仍在踩煞車。"
+    },
+    {
+      "name": "AI／半導體、台灣科技基金",
+      "stance": "偏空",
+      "text": "利率與信用利差上升，法人賣超權值股，高估值成長股承壓。"
+    },
+    {
+      "name": "台灣中小型基金",
+      "stance": "偏空",
+      "text": "資金轉向防禦題材，中小型科技股賣壓較權值股更深。"
+    },
+    {
+      "name": "資安基金／ETF",
+      "stance": "相對偏多",
+      "text": "同受防禦資金青睞，波動相對小。"
+    },
+    {
+      "name": "高股息基金／ETF",
+      "stance": "中性",
+      "text": "防禦屬性撐盤，仍需外資連續回補確認。"
+    }
+  ],
+  "watchlist": [
+    "資料中心融資是否出現復工／完成融資的正式公告，或再有停工擴散到 CoreWeave、Nebius 等新興雲端業者。",
+    "Fed 後續談話與點陣圖、日本央行決議後日圓與套息交易變化，以及 AI 公司債利差／CDS 是否收斂。",
+    "下一檔 AI 財報（記憶體、雲端大廠）能否同時交出營收成長與自由現金流改善，驗證「需求強但缺錢」是否緩解。",
+    "出口管制許可審查時間、只租不賣新制對台廠伺服器交期的實際影響，以及國會／監管是否有新決議。",
+    "資金是否由資安等防禦題材回流 AI 權值股：看外資連續買超天數與上漲家數是否同步改善，而非只看指數。"
+  ]
+}
