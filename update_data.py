@@ -77,7 +77,8 @@ def main() -> int:
             if not title_raw or not link or not pub:
                 continue
             try:
-                day = parsedate_to_datetime(pub).astimezone(TAIPEI).date()
+                pub_dt = parsedate_to_datetime(pub).astimezone(TAIPEI)
+                day = pub_dt.date()
             except Exception:
                 continue
             if day < cutoff or day > today:
@@ -90,6 +91,8 @@ def main() -> int:
             data["events"].append({
                 "id": eid,
                 "date": day.isoformat(),
+                "time": pub_dt.strftime("%H:%M"),
+                "added_at": datetime.now(TAIPEI).strftime("%Y-%m-%d %H:%M"),
                 "title": title,
                 "summary": "自動抓取的新聞標題，待人工判讀補充。",
                 "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
