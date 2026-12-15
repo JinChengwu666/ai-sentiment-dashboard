@@ -24,6 +24,13 @@ QUERIES = [
     ("各國金融體系", "Fed 升息 OR 日本央行 OR 信用利差 AI 債券"),
     ("重大政治人物與政策", "AI 晶片 出口管制 OR 川普 AI 政策 OR 半導體 關稅"),
     ("統計數據", "美國 CPI OR PPI OR 失業率 OR 非農就業 OR PCE OR GDP 數據公布"),
+    # 指定追蹤來源
+    ("財報與資金流", "CNN Markets AI stocks Nvidia"),
+    ("財報與資金流", "Bloomberg Markets AI chips earnings"),
+    ("財報與資金流", "華爾街日報 AI 半導體 市場"),
+    ("重大政治人物與政策", "川普 Truth Social 社群 AI 晶片 關稅"),
+    ("重大政治人物與政策", "政府公告 AI 半導體 政策 經濟部 國發會 白宮"),
+    ("其他", "AI 人工智慧 科技 產業 新聞"),
 ]
 COMPANIES = ["輝達", "台積電", "Anthropic", "OpenAI", "甲骨文", "博通", "聯發科",
              "微軟", "Meta", "Google", "亞馬遜", "CoreWeave", "Nscale", "美光", "SK海力士", "三星電子"]
