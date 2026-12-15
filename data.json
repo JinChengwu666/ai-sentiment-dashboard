@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 02:29",
+  "updated_at": "2026-12-16 03:57",
   "range": {
     "start": "2026/12/12",
     "end": "2026/12/16"
@@ -14,6 +14,50 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-8ff03a367e0a",
+      "date": "2026-12-16",
+      "time": "03:33",
+      "added_at": "2026-12-16 03:57",
+      "title": "TWA00 加權指數- AI大廠財報亮麗，輝達出口生變牽動台廠- 股市爆料同學會",
+      "summary": "TWA00 加權指數- AI大廠財報亮麗，輝達出口生變牽動台廠- 股市爆料同學會&nbsp;&nbsp;CMoney",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "輝達"
+      ],
+      "source": "CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xZmUwemp0RWFuWG5LLXdaNlVJcUYyOFpYWWdlUWsydktGMFlxU0hUUEZueUJyVktpa3VOYUhwRmVra3RlRTJjOTNYRVBwV1U2enVzTTRSWXo?oc=5"
+    },
+    {
+      "id": "rss-c6940ff76780",
+      "date": "2026-12-16",
+      "time": "01:57",
+      "added_at": "2026-12-16 03:57",
+      "title": "美核心PPI攀高通膨壓力大| 全球財經| 全球",
+      "summary": "美核心PPI攀高通膨壓力大| 全球財經| 全球&nbsp;&nbsp;UDN",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KaXdpTUkxaVFSdVhkeWV3ZFRaRlphUEQ0cjNJZVVEZEFjcFp3LWNOQXpvVmxqanBicnpQVGs1cnhZaHd6OHZvV2hOcS1wNlBh?oc=5"
+    },
+    {
+      "id": "rss-05b5e74bf6f7",
+      "date": "2026-12-16",
+      "time": "03:17",
+      "added_at": "2026-12-16 03:57",
+      "title": "加拿大公債殖利率漲跌互見，市場消化美國PPI數據及股市疲軟影響 作者 Investing.com - Investing.com 香港",
+      "summary": "加拿大公債殖利率漲跌互見，市場消化美國PPI數據及股市疲軟影響 作者 Investing.com&nbsp;&nbsp;Investing.com 香港 - 股市報價& 財經新聞",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "股市報價& 財經新聞",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3NFVMamllQXI5WWhiMGpRUm5oa0NfRXplVjNyRm42TGtrSG91REdZM2FfMG5DUUhSaUJqcG5tay1Pcllrb2ZGSEZRc29LUnZWRE9mM291eC10emxleW15MXlHMUZlLUlOd19yZy0yLTI?oc=5"
+    },
     {
       "id": "rss-d94f529f6df5",
       "date": "2026-12-16",
@@ -117,6 +161,134 @@
       "companies": [],
       "source": "BigGo 財經",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Wd2M2ZHZBZnhVc3hEZmx2NnZlUGoxVUN5VmU5N0t4LVRzdkhOZUVUa3UwZGpjNVF5enZuNGtzRU8yOEhBRFZGZGFBa21qNEdlX0R3UFdPVmZTSlE1SS1qcmlXUQ?oc=5"
+    },
+    {
+      "id": "rss-64fe9d01b75b",
+      "date": "2026-12-15",
+      "time": "18:02",
+      "added_at": "2026-12-16 03:57",
+      "title": "甲骨文業績超預期提振股價漲超3%，技術面顯示本輪反彈最高上看120美元",
+      "summary": "甲骨文業績超預期提振股價漲超3%，技術面顯示本輪反彈最高上看120美元&nbsp;&nbsp;TradingKey",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.7,
+      "companies": [
+        "甲骨文"
+      ],
+      "source": "TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOFpOemcwRUR5ZkZLVFVKQmZqeGdFZ3hKZ1Z4MnFxeFA2SDFRRkpXdTFoakgtX1lQT0tmWTRyV3VUOWFDVlJkeFNYUkVCbWNSZ3c4TXZveVBRODFfb1NOWVZlQTk3azZCQ255eE93M2MzbXR5dm9sbUQ2UDVDNDVXbDZfbmpndE5RM2ctejRJR1FhVXhQZFZjSDBzdVNScy1hcTdmTDVqM3I2eDdUamRyNlN6aE5DdTBtTVE?oc=5"
+    },
+    {
+      "id": "rss-79c9a09b3f2e",
+      "date": "2026-12-15",
+      "time": "12:50",
+      "added_at": "2026-12-16 03:57",
+      "title": "經濟熱議》AI失業潮下，「高年級」意外成人力市場新熱門，資深專業職缺成長18%！",
+      "summary": "經濟熱議》AI失業潮下，「高年級」意外成人力市場新熱門，資深專業職缺成長18%！&nbsp;&nbsp;風傳媒",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.7,
+      "companies": [],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9tMU5iZE9jWHlNanZnYnlMS0hJUklCLWlZQ0xJcEdOWkY0QVo2NXVuUGhoTTlHRDBsSUc1bmZsTXh0ODhDR1FLNWQxOWRUdw?oc=5"
+    },
+    {
+      "id": "rss-28a7165c1ba1",
+      "date": "2026-12-15",
+      "time": "09:13",
+      "added_at": "2026-12-16 03:57",
+      "title": "反彈一日行情？川習仍有分歧 台股下跌400點失守3萬7",
+      "summary": "反彈一日行情？川習仍有分歧 台股下跌400點失守3萬7&nbsp;&nbsp;鏡報",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": -0.7,
+      "companies": [],
+      "source": "鏡報",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqb0YxMWdPM015Y3FxcThGbFdCM21PVFlub29HVm5LSmcydXJ3enE4QlpEaVczSWQ1OUU1QzJqM0duaUN5UzhvYXpoX2Y2TjE2UjVF?oc=5"
+    },
+    {
+      "id": "rss-51ecdd0efb9b",
+      "date": "2026-12-15",
+      "time": "17:00",
+      "added_at": "2026-12-16 03:57",
+      "title": "G20「川習四會」　可望維持關稅摩擦降溫",
+      "summary": "G20「川習四會」 可望維持關稅摩擦降溫&nbsp;&nbsp;ETtoday新聞雲",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "ETtoday新聞雲",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FSDhpWlhKWTlaVlQwWFp4UFNXZUZBSVJHOUJaWFYyejlPNGljeXBFT3R0Mnh0RUdqbXJ5Q2VsYXZwbGUyUno2WHNtNllJOHfSAU5BVV95cUxQSlVjY0N2dmVrN09OWlpwalB0aUctdS11Z2hyNlN4TndTNWNaUndMRGx0NDY0SGpJSFlGdW9mTURIM3hES0dOdVRuUFRjbWc?oc=5"
+    },
+    {
+      "id": "rss-7d95197b7ff1",
+      "date": "2026-12-15",
+      "time": "11:20",
+      "added_at": "2026-12-16 03:57",
+      "title": "印度商工部長稱手機輸美維持零關稅 | 優分析",
+      "summary": "印度商工部長稱手機輸美維持零關稅 | 優分析&nbsp;&nbsp;LINE TODAY",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaFlQYm13MEpxMnJSOEFfTXZvcDl2bGF5U1VsT0JyRUxRSDR6S21fMllBNzdiTWpBaGg3RFAycTVvcldaUE5tS2xtUnFNUXh2bEY3N0FPc0JHUWxkeWVtTGZDcXhzb0xmRmFhcXlHUWhrXzAzQUFwQXBPSEJMc19EOElHb1lwZ3c?oc=5"
+    },
+    {
+      "id": "rss-c6a6de95ec16",
+      "date": "2026-12-15",
+      "time": "21:44",
+      "added_at": "2026-12-16 03:57",
+      "title": "快訊！美國11月PPI數據公佈⸻ ① PPI年增率｜低於預期▪️ 前值：6.50% ▪️ 預期：5.9% ▪️...",
+      "summary": "快訊！美國11月PPI數據公佈⸻ ① PPI年增率｜低於預期▪️ 前值：6.50% ▪️ 預期：5.9% ▪️...&nbsp;&nbsp;Moomoo",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRFpfOHh0Uzl5YmRYNHFrdmR3UXBJUGRPdWZvdElKbnlnWkNpX0hRZmNHaUdVTXJYT252c3JwY19xLUs1MWhfOUt4dGszblk2RlM5WlNaYmhObDU5cnR6RTBiMUtGSDhoSENxVlVJN3k0NEpwbkNYSTNNYUJkY0JrMGtsUHZaWnVjV2ZTNzVfNUdUSU9HdDZEWnZRbC00akRtR1BJR3pZcF9IaWFFSnhUWUd3?oc=5"
+    },
+    {
+      "id": "rss-42acac165507",
+      "date": "2026-12-15",
+      "time": "18:02",
+      "added_at": "2026-12-16 03:57",
+      "title": "AI浪潮推升半導體成焦點產業領袖揭工程師文化本質- 科技新聞",
+      "summary": "AI浪潮推升半導體成焦點產業領袖揭工程師文化本質- 科技新聞&nbsp;&nbsp;PChome Online 新聞",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "其他",
+      "score": 0.0,
+      "companies": [],
+      "source": "PChome Online 新聞",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdzI0YUtRd1Awb2UydE9uZnhQdXhzX3VzbENGVHZON2tFaXFzRFBYTkxxMUNvSkhyelBYeHMyYlRHS1Z1dlhzVlMzNlZEVXRPT1pUakxmV1pzY3V0LVpkMW1qNjJ1bkxyTUVBaDZUOVpsN3doWTlBaHpDd1ljNmk3am14ZTlSeVFUbHJvNw?oc=5"
+    },
+    {
+      "id": "rss-a248a59c5c1a",
+      "date": "2026-12-15",
+      "time": "17:20",
+      "added_at": "2026-12-16 03:57",
+      "title": "奇安信人工智能科技（北京）有限公司榮獲“格隆匯金格獎·年度卓越AI商業化企業”",
+      "summary": "奇安信人工智能科技（北京）有限公司榮獲“格隆匯金格獎·年度卓越AI商業化企業”&nbsp;&nbsp;TradingView",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "其他",
+      "score": 0.0,
+      "companies": [],
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZV24xRUhFWWRHZkdUYTlOdkkxZ1JPbGcwbkdLQzBiUjVyOUhyMTZBZHg4OC1QOEthUUJRdEVoR3BFdVhXdjB0R1B2R2Myd25IM3A1Y3RLNlpOM1R1NmdsXzlxbGxJbUJXdkE?oc=5"
+    },
+    {
+      "id": "rss-86f9c6c9e6f9",
+      "date": "2026-12-15",
+      "time": "22:33",
+      "added_at": "2026-12-16 03:57",
+      "title": "百年窯火遇見人工智慧 鍾東錦率團走讀蘇州的傳承與創新",
+      "summary": "百年窯火遇見人工智慧 鍾東錦率團走讀蘇州的傳承與創新&nbsp;&nbsp;蕃新聞",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "其他",
+      "score": 0.0,
+      "companies": [],
+      "source": "蕃新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1lQWItMll1MTdaMUVSRkcwSDdpaXVHNzIwTkNvZkhzeHlhOFZzdFhFTVhfR1prZkFIN2VPNFM0aV9nNDg5el8wRmxpSEhxOVJnd3c?oc=5"
     },
     {
       "id": "rss-4a7c2eef765a",
