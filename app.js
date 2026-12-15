@@ -47,16 +47,16 @@ function renderGauge(events){
   const score = avg(events.map(e=>e.score));
   const pct = Math.max(0, Math.min(1, (score + 5) / 10));
   const angle = Math.PI * (1 - pct);
-  const cx=170, cy=150, r=128;
+  const cx=170, cy=170, r=128;
   const x = cx + r*Math.cos(angle), y = cy - r*Math.sin(angle);
   const large = pct > .5 ? 1 : 0;
   const color = COLORS[sentimentOf(score)];
   $("#gauge").innerHTML = `
-    <svg viewBox="0 0 340 175" width="340" aria-hidden="true">
+    <svg viewBox="0 0 340 198" width="340" aria-hidden="true">
       <path d="M ${cx-r} ${cy} A ${r} ${r} 0 0 1 ${cx+r} ${cy}" fill="none" stroke="#e9e0cd" stroke-width="26" stroke-linecap="round"/>
       <path d="M ${cx} ${cy-r} A ${r} ${r} 0 0 ${score<0?0:1} ${x.toFixed(1)} ${y.toFixed(1)}" fill="none" stroke="${color}" stroke-width="26" stroke-linecap="round"/>
       <circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="13" fill="#fffdf8" stroke="${color}" stroke-width="6"/>
-      <text x="${cx}" y="14" text-anchor="middle" fill="#7a7264" font-weight="700">0</text>
+      <text x="${cx}" y="20" text-anchor="middle" fill="#7a7264" font-weight="700">0</text>
     </svg>
     <div class="scale"><span>−5 利空</span><span>+5 利多</span></div>
     <div class="score" style="color:${color}">${fmt(score)}</div>
