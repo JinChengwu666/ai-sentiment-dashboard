@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 01:09",
+  "updated_at": "2026-12-16 02:29",
   "range": {
     "start": "2026/12/12",
     "end": "2026/12/16"
@@ -14,6 +14,50 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-d94f529f6df5",
+      "date": "2026-12-16",
+      "time": "01:31",
+      "added_at": "2026-12-16 02:29",
+      "title": "租資料中心還要幫房東付利息？Anthropic傳分攤52.5億美元發債成本",
+      "summary": "租資料中心還要幫房東付利息？Anthropic傳分攤52.5億美元發債成本&nbsp;&nbsp;鉅亨網",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "各國金融體系",
+      "score": 0.0,
+      "companies": [
+        "Anthropic"
+      ],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kal82dXJKRmp1WVg4ZWpOc1pnbUxWb1lhalFIbVVZYVVVOTNaUUFfTHJPR1kyQWhseTQwdHNVNWN5c19PRHZMZ3d6bV9JNDQ?oc=5"
+    },
+    {
+      "id": "rss-74c0be1f111a",
+      "date": "2026-12-16",
+      "time": "01:58",
+      "added_at": "2026-12-16 02:29",
+      "title": "中國數據疲弱、澳洲央行政策前景不明，澳幣徘徊於13個月低點附近",
+      "summary": "中國數據疲弱、澳洲央行政策前景不明，澳幣徘徊於13個月低點附近&nbsp;&nbsp;www.tmgm.com",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "www.tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcnlUMDhZVU5tQnZhcWNCMjZCNlJNRG90T2tvcUlnUC03X0h6S2tWYXFvWWFkWWdQelBrWXJNS3pMdDNINDZIYU9RRGVDQ3l3cEdfLXFtbTNzTXZ6LUxLemFvaGd5OHFWM21kSUI1UGFvLXdkdm45YzQwU0JVTDhwaTRzRDBORjB6dFczWDRiNG5ZeDJpM0NCU1RKcE94bWhvaXNOTC1zNDl2LTBVWTBaYXpjcVpaUnFwdkVsOTUyQVV3MFJTQ3VhampYcFlKWU5feGtyWGVSOXI1X0I2WDVvMXJFSQ?oc=5"
+    },
+    {
+      "id": "rss-c99c57903898",
+      "date": "2026-12-16",
+      "time": "01:09",
+      "added_at": "2026-12-16 02:29",
+      "title": "遊戲虛擬世界成新試煉場 科技巨頭訓練AI決策邏輯 - 商傳媒",
+      "summary": "遊戲虛擬世界成新試煉場 科技巨頭訓練AI決策邏輯&nbsp;&nbsp;商傳媒 - SUN MEDIA",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "其他",
+      "score": 0.0,
+      "companies": [],
+      "source": "SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOTHhSY1h4UktrRnpoX3JNUG01NXRFUjlOQnM2eV9KNUxXbEtvekJHcGs4TXFiRlJ1N2RheV9uX280Rm5EN050Z0w3WmZoWERFZnp1a1E2Nmk1ZHU2dlBMMjQwYzFtblppUVNFLTNFRm05aExUX1FOeENIQU1lQnltb3F6VkhVOFdZTHo4MWJHR0VZQTIyRjV3N2ZhNGo3TWVTdlVhQU9QRU9Uc2FHSjVkTzV6T25LYS1JOUVsbzNGaTM1dUVycXljbU1CU0hQVlZKN0dPbkdjY2o1ZU03WGNmUmZTT2JxRjhnZE5zaUwxQ2doZUJRWHdfUFBTMVRXUUN6a2I1R2FScWVWdUY0d0VjSnBiNThMUVFXNDBJWUswOThBbDRWeFlVNnRTRHZ3UUd4QlFrM3AxTWRUdHIyTHpaV0h5eVI0Q0pYanc2c3dhZkhhc2VoWFo0V0NZc1Fia25lMjdoeUFR?oc=5"
+    },
     {
       "id": "rss-cbdc82638c94",
       "date": "2026-12-16",
@@ -73,6 +117,142 @@
       "companies": [],
       "source": "BigGo 財經",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Wd2M2ZHZBZnhVc3hEZmx2NnZlUGoxVUN5VmU5N0t4LVRzdkhOZUVUa3UwZGpjNVF5enZuNGtzRU8yOEhBRFZGZGFBa21qNEdlX0R3UFdPVmZTSlE1SS1qcmlXUQ?oc=5"
+    },
+    {
+      "id": "rss-4a7c2eef765a",
+      "date": "2026-12-15",
+      "time": "19:00",
+      "added_at": "2026-12-16 02:29",
+      "title": "不是台積電、輝達！外媒喊若2027年股市崩盤「必買這2檔」：別現在出手 | 張庭維 | 新聞",
+      "summary": "不是台積電、輝達！外媒喊若2027年股市崩盤「必買這2檔」：別現在出手 | 張庭維 | 新聞&nbsp;&nbsp;風傳媒",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "輝達",
+        "台積電"
+      ],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1NQ2dvU2VTekFmRE1qZGZtY1o2WmE1dTlvT25jeDdlN21fd2piZk1ZTE94aG4wdHVVRDJHaFFmYjlvTk82Vjc2cEpPN25Gdw?oc=5"
+    },
+    {
+      "id": "rss-9383df0f30b3",
+      "date": "2026-12-15",
+      "time": "17:37",
+      "added_at": "2026-12-16 02:29",
+      "title": "輝達暫停向中國出貨對台積電與台股大跌的最新影響 台積電收2000元",
+      "summary": "輝達暫停向中國出貨對台積電與台股大跌的最新影響 台積電收2000元&nbsp;&nbsp;蕃新聞",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "輝達",
+        "台積電"
+      ],
+      "source": "蕃新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92UTdoRnFsY002bmgtdXA5eXpiS3VOZjdLeTFpWmNvWmlMNHFqREJPdzJoSXZHUWZQa0k0Nm9EbGJJWDBmWmp2ZEU4b3lSNDJwVWc?oc=5"
+    },
+    {
+      "id": "rss-80dc4b878df1",
+      "date": "2026-12-15",
+      "time": "06:32",
+      "added_at": "2026-12-16 02:29",
+      "title": "【12/14 美股盤後焦點】標普跌破 7,000 點，費半重挫、甲骨文盤後上漲",
+      "summary": "【12/14 美股盤後焦點】標普跌破 7,000 點，費半重挫、甲骨文盤後上漲&nbsp;&nbsp;口袋證券",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": -0.7,
+      "companies": [
+        "甲骨文"
+      ],
+      "source": "口袋證券",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fbGNvMEVaUGZpRDZMS2ZTVWpJa2ZISHg3WG94OEZhUTU3cnhrWmNTVUJZU2ZYTkhkRHViM1JVV0hyV2lyeVg5QktIT1dpbm52dVRoYmw4dDJyR1ZuRW1oSUx6NVdaUQ?oc=5"
+    },
+    {
+      "id": "rss-e514dfdcbfb3",
+      "date": "2026-12-15",
+      "time": "18:30",
+      "added_at": "2026-12-16 02:29",
+      "title": "川普G20晚宴開嗆！不尊重在場部份領袖｜英相柏南示警！數週內AI恐引發危險事故｜2026/12/15 中央社全球晚間新聞",
+      "summary": "川普G20晚宴開嗆！不尊重在場部份領袖｜英相柏南示警！數週內AI恐引發危險事故｜2026/12/15 中央社全球晚間新聞&nbsp;&nbsp;中央社 CNA",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "中央社 CNA",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12WDBreURyMkY5X0dtMFp4SkREaU9STUkxdWhGWGI5MkpuODF3dzlSeUNjU0ozcU1UQjg5Wkx6ZWdQVExrTUtjTFZ3TG5zQll4Sm9ocnFkRXgtTVE?oc=5"
+    },
+    {
+      "id": "rss-5840ad481405",
+      "date": "2026-12-15",
+      "time": "11:31",
+      "added_at": "2026-12-16 02:29",
+      "title": "台積電又被川普點名！專家：贏家是魏哲家和台灣供應鏈",
+      "summary": "台積電又被川普點名！專家：贏家是魏哲家和台灣供應鏈&nbsp;&nbsp;三立新聞",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [
+        "台積電"
+      ],
+      "source": "三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9zSUR0MVljOGtYcFVNX21BRDBGWUdNWFRuX2dJMWJsT2xTVjZPYXo2SGkxOF9Ra2trT3JodnNiRTlPSGRZOWxvd0pqWQ?oc=5"
+    },
+    {
+      "id": "rss-fb664cb19b7b",
+      "date": "2026-12-15",
+      "time": "10:47",
+      "added_at": "2026-12-16 02:29",
+      "title": "IDC警告：半導體產業可能於2028年迎來修正",
+      "summary": "IDC警告：半導體產業可能於2028年迎來修正&nbsp;&nbsp;自由財經",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": -0.7,
+      "companies": [],
+      "source": "自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4OTdOMWxUQ0xTSUtTVzU2LTNYNjA3SHlpeFN5aHB0c2EwNWI1dkJpellzcWxjN0s1V2FkSXpFUnh1QmgwU2hEVW5nN0R6R2dONmt4YVI4V2Vaam9jTFUw0gFkQVVfeXFMUHRmb0lYRUlIVHc2a1dlTEMxcVJGTG9BQnRZVGNyTEVaeFNMdkR2RFZlQnNLQ05BM2FyN1FrWm96Zk1WUl93VDBPWDlybjNIcEJudlJWOGFJcktWS1VlWm5iOU1xNw?oc=5"
+    },
+    {
+      "id": "rss-0caaf4305ca0",
+      "date": "2026-12-15",
+      "time": "17:00",
+      "added_at": "2026-12-16 02:29",
+      "title": "歐元兌加元在ZEW調查數據公布前走勢艱難",
+      "summary": "歐元兌加元在ZEW調查數據公布前走勢艱難&nbsp;&nbsp;FXStreet",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": -0.7,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORXYzQ0hJYTNCOEgyRGhLR1NkYTJ3V0JaM2R1YWRMRWxvV0c2eGc3S1NjRUJmeWtRakU2cGxvTzdjYUpGV21UVWNVcG1qYks4dVEyWG53NTBmTEdqdFVVVGNqYmtMa0VaMUhnUGd3UEUxbGxMVkFiWG4wc3VETFpWckRSazlTalpJRnc0Zmd6cnhub1lvb1paRzRiRm4tQlE3dlk1aHJPWUpTbkR0WXhaZjZ3WjZrUQ?oc=5"
+    },
+    {
+      "id": "rss-6ebcb92f7c9f",
+      "date": "2026-12-15",
+      "time": "22:55",
+      "added_at": "2026-12-16 02:29",
+      "title": "美國PPI數據好壞參半後，歐元小幅走高，歐洲央行決議即將公布",
+      "summary": "美國PPI數據好壞參半後，歐元小幅走高，歐洲央行決議即將公布&nbsp;&nbsp;FXStreet",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOUzBYbTU4N05RbnVscVpVb25pbWJaRDJsbTU1cjhSY05KcjdVQXFHRGRESmM2ZlNiNktsb2haOGJkYjhaNXZCUGhGcG5qdkxjSWFScURyN2ZCU09JcjQxQ19qSzJJakJTU0l3eTZESFF2czdNbXp3cEd3WThnMTRNZFU5QzFLTktVYno1clE0OXo2UDJWOUR6S2NNclU1VnRfakdqSEJFNnprQkpkcXBLZXlWZ2hfOWY5TUY4WU1uNFFULXlaMUN3QUF5SjJIOVgzV1J0eVd4WUxqZ3J0SzZsdm92d0toNzdHd1A4clNLNzJPQkNWSTJnYWFxZFNqaFVlUWJ5Um9B?oc=5"
+    },
+    {
+      "id": "rss-0a0e813d07ae",
+      "date": "2026-12-15",
+      "time": "16:20",
+      "added_at": "2026-12-16 02:29",
+      "title": "卓榮泰：AI發展機會與風險並存 政府強化數位韌性守護國安",
+      "summary": "卓榮泰：AI發展機會與風險並存 政府強化數位韌性守護國安&nbsp;&nbsp;Rti 中央廣播電臺",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "其他",
+      "score": 0.0,
+      "companies": [],
+      "source": "Rti 中央廣播電臺",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VX0NHcE5YYk5GTC1STHRvSjRUbFVzVzI0SEZhTmRJR19vNEd0bC11TkVCNXRpQ1c2NnotWl9GNlJ5UUFXS2R0QVM3RThOTHNxa0U5TUhkT1Y?oc=5"
     },
     {
       "id": "rss-5f1240842958",
