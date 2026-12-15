@@ -23,6 +23,7 @@ QUERIES = [
     ("AI 資料中心建設", "AI 資料中心 建設 融資 電力"),
     ("各國金融體系", "Fed 升息 OR 日本央行 OR 信用利差 AI 債券"),
     ("重大政治人物與政策", "AI 晶片 出口管制 OR 川普 AI 政策 OR 半導體 關稅"),
+    ("統計數據", "美國 CPI OR PPI OR 失業率 OR 非農就業 OR PCE OR GDP 數據公布"),
 ]
 COMPANIES = ["輝達", "台積電", "Anthropic", "OpenAI", "甲骨文", "博通", "聯發科",
              "微軟", "Meta", "Google", "亞馬遜", "CoreWeave", "Nscale", "美光", "SK海力士", "三星電子"]
