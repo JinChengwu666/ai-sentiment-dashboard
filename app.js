@@ -1,0 +1,279 @@
+"use strict";
+const $ = (s, el=document) => el.querySelector(s);
+const CATEGORIES = ["財報與資金流", "AI 資料中心建設", "各國金融體系", "重大政治人物與政策"];
+const COLORS = { bull:"#b4552d", bear:"#5f7a52", neutral:"#a98a4b" };
+const state = { data:null, sentiment:"all", category:"all", query:"", sort:"date-desc", shown:15, open:new Set() };
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt = (n, d=2) => (n>0?"+":"") + Number(n).toFixed(d);
+const sentimentOf = score => score > 0.3 ? "bull" : score < -0.3 ? "bear" : "neutral";
+const sentimentLabel = s => ({bull:"利多", bear:"利空", neutral:"中性"}[s]);
+const avg = arr => arr.length ? arr.reduce((a,b)=>a+b,0)/arr.length : 0;
+function verdict(score){
+  if (score <= -2.5) return "整體明顯偏空";
+  if (score <= -1) return "整體中性偏空";
+  if (score < -0.3) return "整體略偏空";
+  if (score <= 0.3) return "整體中性";
+  if (score < 1) return "整體略偏多";
+  if (score < 2.5) return "整體中性偏多";
+  return "整體明顯偏多";
+}
+
+async function load(){
+  try{
+    const res = await fetch("data.json", {cache:"no-store"});
+    if(!res.ok) throw new Error(res.status);
+    state.data = await res.json();
+    render();
+  }catch(e){
+    const a = $("#alert");
+    a.hidden = false;
+    a.textContent = "資料載入失敗，請重新整理頁面；若持續發生，代表 data.json 尚未更新完成。";
+    $("#updatedChip").textContent = "資料載入失敗";
+  }
+}
+
+function render(){
+  const d = state.data, events = d.events || [];
+  $("#updatedChip").textContent = "更新於 " + (d.updated_at || "—");
+  $("#rangeLine").textContent = `近 7 天 AI 消息分析・${d.range?.start || ""} 至 ${d.range?.end || ""}・更新於 ${d.updated_at || ""}（台北時間）`;
+  $("#headline").textContent = d.headline || "";
+  renderGauge(events); renderDonut(events); renderCategories(events);
+  renderTrend(events); renderCompanies(events); renderStance(d); renderMarkets(d);
+  renderCategoryFilters(); renderEvents(); renderSectors(d); renderWatch(d);
+}
+
+function renderGauge(events){
+  const score = avg(events.map(e=>e.score));
+  const pct = Math.max(0, Math.min(1, (score + 5) / 10));
+  const angle = Math.PI * (1 - pct);
+  const cx=170, cy=150, r=128;
+  const x = cx + r*Math.cos(angle), y = cy - r*Math.sin(angle);
+  const large = pct > .5 ? 1 : 0;
+  const color = COLORS[sentimentOf(score)];
+  $("#gauge").innerHTML = `
+    <svg viewBox="0 0 340 175" width="340" aria-hidden="true">
+      <path d="M ${cx-r} ${cy} A ${r} ${r} 0 0 1 ${cx+r} ${cy}" fill="none" stroke="#e9e0cd" stroke-width="26" stroke-linecap="round"/>
+      <path d="M ${cx-r} ${cy} A ${r} ${r} 0 ${large} 1 ${x.toFixed(1)} ${y.toFixed(1)}" fill="none" stroke="${color}" stroke-width="26" stroke-linecap="round"/>
+      <circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="13" fill="#fffdf8" stroke="${color}" stroke-width="6"/>
+      <text x="${cx}" y="34" text-anchor="middle" fill="#7a7264" font-weight="700">0</text>
+    </svg>
+    <div class="score" style="color:${color}">${fmt(score)}</div>
+    <div class="verdict">${verdict(score)}</div>
+    <div class="scale"><span>−5 利空</span><span>+5 利多</span></div>`;
+  const counts = countSentiments(events);
+  $("#countChips").innerHTML =
+    `<span class="all">共 ${events.length} 件事件</span><span class="bull">利多 ${counts.bull} 件</span>` +
+    `<span class="bear">利空 ${counts.bear} 件</span><span class="neutral">中性 ${counts.neutral} 件</span>`;
+}
+function countSentiments(events){
+  const c = {bull:0,bear:0,neutral:0};
+  events.forEach(e=>c[sentimentOf(e.score)]++);
+  return c;
+}
+function renderDonut(events){
+  const c = countSentiments(events), total = Math.max(1, events.length);
+  const parts = [["bear",c.bear],["bull",c.bull],["neutral",c.neutral]];
+  let acc = 0; const R=78, CIRC=2*Math.PI*R;
+  const segs = parts.map(([k,v])=>{
+    const frac=v/total, dash=frac*CIRC, off=-acc*CIRC; acc+=frac;
+    return `<circle cx="100" cy="100" r="${R}" fill="none" stroke="${COLORS[k]}" stroke-width="30"
+      stroke-dasharray="${dash.toFixed(1)} ${CIRC.toFixed(1)}" stroke-dashoffset="${off.toFixed(1)}" transform="rotate(-90 100 100)"/>`;
+  }).join("");
+  $("#donut").innerHTML = `<svg viewBox="0 0 200 200" width="210" aria-hidden="true">${segs}
+    <text x="100" y="100" text-anchor="middle" font-size="42" font-weight="900" fill="#2f2a24">${events.length}</text>
+    <text x="100" y="128" text-anchor="middle" font-size="15" fill="#7a7264">事件總數</text></svg>`;
+  $("#ratioRows").innerHTML = parts.map(([k,v]) =>
+    `<div><span class="sq" style="background:${COLORS[k]}"></span>${sentimentLabel(k)}<b>${v} 件・${(v/total*100).toFixed(1)}%</b></div>`).join("");
+}
+function renderCategories(events){
+  $("#categories").innerHTML = CATEGORIES.map(cat=>{
+    const list = events.filter(e=>e.category===cat);
+    const score = avg(list.map(e=>e.score));
+    const s = sentimentOf(score), pct = Math.abs(score)/5*50;
+    const left = score < 0 ? 50-pct : 50;
+    const note = state.data.category_notes?.[cat] || "";
+    return `<button type="button" class="cat ${state.category===cat?"active":""}" data-category="${esc(cat)}" aria-pressed="${state.category===cat}">
+      <span class="cat-top"><span class="sq" style="background:${COLORS[s]}"></span>
+      <span class="cat-name">${esc(cat)}</span><span class="cat-count">（${list.length} 件）</span>
+      <span class="cat-score" style="color:${COLORS[s]}">${fmt(score)}</span></span>
+      <span class="bar"><i style="left:${left}%;width:${pct}%;background:${COLORS[s]}"></i></span>
+      ${note?`<p>${esc(note)}</p>`:""}</button>`;
+  }).join("");
+  document.querySelectorAll(".cat").forEach(btn=>btn.addEventListener("click",()=>{
+    state.category = state.category===btn.dataset.category ? "all" : btn.dataset.category;
+    state.shown = 15; renderCategories(state.data.events); renderCategoryFilters(); renderEvents();
+    document.querySelector("#events").scrollIntoView({behavior:"smooth"});
+  }));
+}
+function renderTrend(events){
+  const byDay = {};
+  events.forEach(e=>{ (byDay[e.date] ||= []).push(e.score); });
+  const days = Object.keys(byDay).sort();
+  const pts = days.map(day=>({day, n:byDay[day].length, score:avg(byDay[day])}));
+  const worst = pts.reduce((a,b)=>b.score<a.score?b:a, pts[0]||{});
+  const best = pts.reduce((a,b)=>b.score>a.score?b:a, pts[0]||{});
+  $("#trendNote").textContent = pts.length
+    ? `每日事件的平均影響分。最弱在 ${worst.day.slice(5).replace("-","/")}（${fmt(worst.score)}），相對最強在 ${best.day.slice(5).replace("-","/")}（${fmt(best.score)}）。`
+    : "";
+  const W=620,H=300,P={l:44,r:20,t:34,b:52};
+  const min=-4.5,max=1.5;
+  const X=i=>P.l+(W-P.l-P.r)*(pts.length===1?.5:i/(pts.length-1));
+  const Y=v=>P.t+(H-P.t-P.b)*(max-v)/(max-min);
+  const grid=[0,-1,-2,-3,-4].map(v=>`<line x1="${P.l}" x2="${W-P.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="${v===0?"#b9ac8f":"#eee3cd"}"/>
+    <text x="${P.l-8}" y="${Y(v)+5}" text-anchor="end" fill="#7a7264" font-size="14">${v}</text>`).join("");
+  const line=pts.map((p,i)=>`${i?"L":"M"}${X(i).toFixed(1)},${Y(p.score).toFixed(1)}`).join(" ");
+  const area=`${line} L${X(pts.length-1).toFixed(1)},${Y(min)} L${X(0).toFixed(1)},${Y(min)} Z`;
+  const dots=pts.map((p,i)=>`<circle cx="${X(i)}" cy="${Y(p.score)}" r="6" fill="#a98a4b" stroke="#fffdf8" stroke-width="2"/>
+    <text x="${X(i)}" y="${Y(p.score)-14}" text-anchor="middle" font-weight="800" fill="#4c463c">${fmt(p.score)}</text>
+    <text x="${X(i)}" y="${H-24}" text-anchor="middle" fill="#5c5546" font-weight="700">${p.day.slice(5).replace("-","/")}</text>
+    <text x="${X(i)}" y="${H-5}" text-anchor="middle" fill="#7a7264" font-size="13">${p.n} 件</text>`).join("");
+  $("#trendChart").innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="每日平均影響分折線圖">${grid}
+    <path d="${area}" fill="#5f7a52" opacity=".12"/><path d="${line}" fill="none" stroke="#5f7a52" stroke-width="3.5" stroke-linejoin="round"/>${dots}</svg>`;
+}
+function renderCompanies(events){
+  const map=new Map();
+  events.forEach(e=>(e.companies||[]).forEach(c=>{
+    const cur=map.get(c)||{name:c,n:0,score:0}; cur.n++; cur.score+=e.score; map.set(c,cur);
+  }));
+  const list=[...map.values()].sort((a,b)=>b.n-a.n||a.score-b.score).slice(0,10);
+  const max=Math.max(1,...list.map(x=>x.n));
+  $("#companies").innerHTML=list.map((c,i)=>{
+    const s=sentimentOf(c.score/c.n);
+    return `<button type="button" class="company" data-company="${esc(c.name)}">
+      <span class="rank" style="background:${COLORS[s]}">${i+1}</span><strong>${esc(c.name)}</strong>
+      <span class="track"><i style="width:${c.n/max*100}%;background:${COLORS[s]};opacity:.75"></i></span>
+      <span class="n">${c.n} 件</span></button>`;
+  }).join("");
+  document.querySelectorAll(".company").forEach(b=>b.addEventListener("click",()=>{
+    state.query=b.dataset.company; $("#searchInput").value=state.query; state.shown=15; renderEvents();
+    document.querySelector("#events").scrollIntoView({behavior:"smooth"});
+  }));
+}
+function stanceClass(label){ return /偏多/.test(label)?"bull":/偏空/.test(label)?"bear":"neutral"; }
+function renderStance(d){
+  const tw=d.stance?.tw||{}, us=d.stance?.us||{};
+  $("#twStance").textContent=tw.label||""; $("#twStance").className="stance "+stanceClass(tw.label||"");
+  $("#usStance").textContent=us.label||""; $("#usStance").className="stance "+stanceClass(us.label||"");
+  $("#twText").textContent=tw.text||""; $("#usText").textContent=us.text||"";
+}
+function sparkline(series,color){
+  if(!series||series.length<2) return "";
+  const W=520,H=170,P=26, min=Math.min(...series), max=Math.max(...series), span=(max-min)||1;
+  const X=i=>P+(W-2*P)*i/(series.length-1), Y=v=>P+(H-2*P)*(max-v)/span;
+  const line=series.map((v,i)=>`${i?"L":"M"}${X(i).toFixed(1)},${Y(v).toFixed(1)}`).join(" ");
+  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="七日走勢圖">
+    <path d="${line}" fill="none" stroke="${color}" stroke-width="3.5" stroke-linejoin="round"/>
+    <circle cx="${X(0)}" cy="${Y(series[0])}" r="6" fill="${color}"/>
+    <circle cx="${X(series.length-1)}" cy="${Y(series.at(-1))}" r="6" fill="${color}"/>
+    <text x="${X(0)+4}" y="${Y(series[0])-12}" font-weight="800" fill="#4c463c">${series[0]}</text>
+    <text x="${X(series.length-1)-4}" y="${Y(series.at(-1))-12}" text-anchor="end" font-weight="800" fill="#4c463c">${series.at(-1)}</text></svg>`;
+}
+function marketBox(el,m){
+  if(!m||m.value==null){ el.innerHTML=`<p class="hint">資料更新中。</p>`; return; }
+  const ch=m.change7d;
+  el.innerHTML=`<div><span class="market-value">${esc(m.value)}</span>
+    ${ch==null?"":`<span class="market-change ${ch>=0?"up":"down"}">七日 ${ch>=0?"+":""}${ch}%</span>`}
+    <span class="muted">${esc(m.unit||"")}</span></div>
+    ${sparkline(m.series,"#a98a4b")}
+    <p>${esc(m.note||"")}</p><p class="hint">${esc(m.source_label||"")}</p>`;
+}
+function renderMarkets(d){
+  marketBox($("#goldBox"), d.market?.gold);
+  marketBox($("#fxBox"), d.market?.fx);
+}
+function renderCategoryFilters(){
+  const cats=["all",...CATEGORIES];
+  $("#categoryFilters").innerHTML=cats.map(c=>
+    `<button type="button" data-cat="${esc(c)}" class="${state.category===c?"active":""}">${c==="all"?"全部分類":esc(c)}</button>`).join("");
+  document.querySelectorAll("#categoryFilters button").forEach(b=>b.addEventListener("click",()=>{
+    state.category=b.dataset.cat; state.shown=15;
+    renderCategories(state.data.events); renderCategoryFilters(); renderEvents();
+  }));
+}
+function filteredEvents(){
+  let list=[...(state.data.events||[])];
+  if(state.sentiment!=="all") list=list.filter(e=>sentimentOf(e.score)===state.sentiment);
+  if(state.category!=="all") list=list.filter(e=>e.category===state.category);
+  if(state.query){
+    const q=state.query.toLowerCase();
+    list=list.filter(e=>[e.title,e.summary,e.category,e.source,...(e.companies||[])].join(" ").toLowerCase().includes(q));
+  }
+  const by={
+    "date-desc":(a,b)=>b.date.localeCompare(a.date)||a.score-b.score,
+    "score-asc":(a,b)=>a.score-b.score,
+    "score-desc":(a,b)=>b.score-a.score,
+    "abs-desc":(a,b)=>Math.abs(b.score)-Math.abs(a.score)
+  };
+  return list.sort(by[state.sort]);
+}
+function renderEvents(){
+  const list=filteredEvents();
+  $("#eventCount").textContent=`（顯示 ${Math.min(state.shown,list.length)} / ${list.length} 件）`;
+  $("#emptyState").hidden=list.length>0;
+  $("#moreBtn").hidden=state.shown>=list.length;
+  $("#eventList").innerHTML=list.slice(0,state.shown).map(e=>{
+    const s=sentimentOf(e.score), open=state.open.has(e.id);
+    const tags=(e.companies||[]).map(c=>`<button type="button" class="${s}" data-tag="${esc(c)}">${esc(c)}</button>`).join("");
+    return `<article class="event">
+      <div class="event-date">${esc(e.date.slice(5).replace("-","/"))}</div>
+      <div class="score-badge ${s}">${fmt(e.score,1)}</div>
+      <div>
+        <button type="button" class="event-title" data-open="${esc(e.id)}" aria-expanded="${open}">${esc(e.title)} ${open?"▴":"▾"}</button>
+        <p class="event-summary">${esc(e.summary)}</p>
+        ${open?`<div class="event-detail"><strong>判讀：</strong>${esc(e.rationale||"")}
+          <br><strong>傾向：</strong>${sentimentLabel(s)}（影響分 ${fmt(e.score,1)}）</div>`:""}
+        <div class="tags">${tags}</div>
+      </div>
+      <div class="event-cat" style="color:${COLORS[s]}">${esc(e.category)}</div>
+      <div class="event-src">${e.url?`<a href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">${esc(e.source)} ↗</a>`:esc(e.source)}</div>
+    </article>`;
+  }).join("");
+  document.querySelectorAll("[data-open]").forEach(b=>b.addEventListener("click",()=>{
+    const id=b.dataset.open; state.open.has(id)?state.open.delete(id):state.open.add(id); renderEvents();
+  }));
+  document.querySelectorAll("[data-tag]").forEach(b=>b.addEventListener("click",()=>{
+    state.query=b.dataset.tag; $("#searchInput").value=state.query; state.shown=15; renderEvents();
+  }));
+}
+function renderSectors(d){
+  $("#sectors").innerHTML=(d.sectors||[]).map(s=>
+    `<div class="sector"><span class="stance ${stanceClass(s.stance)}">${esc(s.stance)}</span>
+     <div><strong>${esc(s.name)}：</strong>${esc(s.text)}</div></div>`).join("");
+}
+function renderWatch(d){
+  $("#watchlist").innerHTML=(d.watchlist||[]).map(w=>`<li>${esc(w)}</li>`).join("");
+  const events=d.events||[];
+  const risks=CATEGORIES.map(cat=>{
+    const list=events.filter(e=>e.category===cat);
+    const pressure=Math.max(0,-avg(list.map(e=>e.score)))/5*100;
+    return {cat,pressure};
+  });
+  $("#riskMeter").innerHTML=risks.map(r=>
+    `<div class="risk-row"><span>${esc(r.cat.replace("重大政治人物與政策","政治與政策"))}</span>
+     <span class="track"><i style="width:${r.pressure.toFixed(0)}%"></i></span><span>${r.pressure.toFixed(0)}%</span></div>`).join("");
+}
+
+document.querySelectorAll("#sentimentFilters button").forEach(b=>b.addEventListener("click",()=>{
+  state.sentiment=b.dataset.sentiment; state.shown=15;
+  document.querySelectorAll("#sentimentFilters button").forEach(x=>x.classList.toggle("active",x===b));
+  renderEvents();
+}));
+$("#searchInput").addEventListener("input",e=>{state.query=e.target.value.trim();state.shown=15;renderEvents();});
+$("#sortSelect").addEventListener("change",e=>{state.sort=e.target.value;renderEvents();});
+$("#moreBtn").addEventListener("click",()=>{state.shown+=15;renderEvents();});
+$("#resetBtn").addEventListener("click",()=>{
+  Object.assign(state,{sentiment:"all",category:"all",query:"",sort:"date-desc",shown:15});
+  $("#searchInput").value=""; $("#sortSelect").value="date-desc";
+  document.querySelectorAll("#sentimentFilters button").forEach(x=>x.classList.toggle("active",x.dataset.sentiment==="all"));
+  renderCategories(state.data.events); renderCategoryFilters(); renderEvents();
+});
+$("#copyBtn").addEventListener("click",async()=>{
+  if(!state.data) return;
+  const events=state.data.events, score=avg(events.map(e=>e.score)), c=countSentiments(events);
+  const text=`AI 利多／利空看板（${state.data.updated_at}）\n整體 ${fmt(score)}，${verdict(score)}；共 ${events.length} 件，利多 ${c.bull}、利空 ${c.bear}、中性 ${c.neutral}。\n${state.data.headline||""}`;
+  try{ await navigator.clipboard.writeText(text); $("#copyBtn").textContent="已複製"; }
+  catch{ $("#copyBtn").textContent="複製失敗"; }
+  setTimeout(()=>$("#copyBtn").textContent="複製摘要",1800);
+});
+load();
