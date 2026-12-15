@@ -81,7 +81,7 @@ a{color:inherit}
 .events-head h2{flex:1}
 .filters{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:6px 0 12px}
 .segmented{display:flex;gap:8px;flex-wrap:wrap}
-.segmented button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 18px;font:inherit;font-weight:800;cursor:pointer;color:#5c5546}
+.segmented button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 18px;font:inherit;font-weight:800;cursor:pointer;color:#5c5546;white-space:nowrap}
 .segmented button.active{background:#4a3f31;color:#fff;border-color:#4a3f31}
 .segmented button[data-sentiment="bull"].active{background:#b5563c;border-color:#b5563c;color:#fff}
 .segmented button[data-sentiment="bear"].active{background:#5f7a52;border-color:#5f7a52;color:#fff}
@@ -150,6 +150,7 @@ body{overflow-x:hidden}
   .filters{gap:10px}
   .segmented{width:100%}
   .segmented button{flex:1;padding:8px 6px}
+  .wrap-seg button{flex:1 1 30%;padding:9px 4px;font-size:.92rem}
   .search{flex-basis:100%;min-width:0}
   .sort{flex:1;min-width:0}
   .event{grid-template-columns:50px 68px 1fr;gap:10px;padding:14px 4px}
