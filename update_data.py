@@ -65,15 +65,34 @@ def clean_title(title: str) -> tuple[str, str]:
     return title.strip(), "Google News"
 
 
+AUTHORITY = {"CNN": 3, "Bloomberg": 3, "彭博": 3, "華爾街日報": 3, "WSJ": 3,
+             "Reuters": 3, "路透": 3, "中央社": 2.5, "鉅亨": 2, "BBC": 2.5,
+             "CNBC": 2.5, "FT": 2.5, "Nikkei": 2, "日經": 2}
+KEY_EVENTS = ["財報", "營收", "管制", "禁令", "升息", "降息", "CPI", "PPI", "失業",
+              "關稅", "融資", "違約", "訂單", "擴產", "停工", "政策", "公告", "Fed"]
+
+
+def importance(e: dict, today) -> float:
+    """重要性：影響分強度 + 涉及公司數 + 來源權威 + 關鍵事件詞 + 新近程度。"""
+    v = abs(e.get("score", 0)) * 2 + len(e.get("companies", [])) * 1.5
+    v += max([w for k, w in AUTHORITY.items() if k in e.get("source", "")], default=0.5)
+    v += sum(1.2 for k in KEY_EVENTS if k in e.get("title", ""))
+    try:
+        age = (today - datetime.fromisoformat(e["date"]).date()).days
+    except Exception:
+        age = 7
+    return v + max(0, 3 - age)  # 越新越重要
+
+
 def main() -> int:
     data = json.loads(DATA.read_text(encoding="utf-8"))
     existing = {e["id"] for e in data.get("events", [])}
     today = datetime.now(TAIPEI).date()
     cutoff = today - timedelta(days=6)
     added = 0
+    candidates = []
     titles = {re.sub(r"\W+", "", e["title"])[:24] for e in data.get("events", [])}
     for category, query in QUERIES:
-        per_query = 0
         try:
             root = fetch_rss(query)
         except Exception as exc:  # 抓不到就保留舊資料，不覆蓋
@@ -92,14 +111,12 @@ def main() -> int:
                 continue
             if day < today - timedelta(days=1) or day > today:
                 continue  # 只收最近兩天的新聞，避免舊聞灌爆看板
-            if per_query >= 2 or added >= 12:
-                continue  # 每輪限量，人工判讀事件不被洗掉
             title, source = clean_title(title_raw)
             eid = "rss-" + hashlib.sha1(link.encode()).hexdigest()[:12]
             if eid in existing or re.sub(r"\W+", "", title)[:24] in titles:
                 continue
             text = title + " " + re.sub("<[^>]+>", "", item.findtext("description") or "")
-            data["events"].append({
+            candidates.append({
                 "id": eid,
                 "date": day.isoformat(),
                 "time": pub_dt.strftime("%H:%M"),
@@ -115,13 +132,20 @@ def main() -> int:
             })
             existing.add(eid)
             titles.add(re.sub(r"\W+", "", title)[:24])
-            added += 1
-            per_query += 1
-    # 只保留近 7 天；人工判讀事件全留，自動抓取最多 36 件
+    # 依重要性挑選：每輪最多 12 件、每分類最多 3 件，重要的先留
+    candidates.sort(key=lambda e: importance(e, today), reverse=True)
+    per_cat = {}
+    for e in candidates:
+        if added >= 12 or per_cat.get(e["category"], 0) >= 3:
+            continue
+        data["events"].append(e)
+        per_cat[e["category"]] = per_cat.get(e["category"], 0) + 1
+        added += 1
+    # 只保留近 7 天；人工判讀事件全留，自動抓取依重要性留最多 36 件
     evts = [e for e in data["events"] if e["date"] >= cutoff.isoformat()]
     curated = [e for e in evts if not e["id"].startswith("rss-")]
     auto = sorted((e for e in evts if e["id"].startswith("rss-")),
-                  key=lambda e: e.get("added_at", ""), reverse=True)[:36]
+                  key=lambda e: importance(e, today), reverse=True)[:36]
     data["events"] = sorted(curated + auto,
                             key=lambda e: (e["date"], e.get("added_at", "")), reverse=True)
     now = datetime.now(TAIPEI)
