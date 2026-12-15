@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 利多／利空分析看板</title>
+<meta name="description" content="近 7 天 AI 新聞逐件評分：財報與資金流、AI 資料中心建設、各國金融體系、重大政治人物與政策。">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#top" aria-label="回到頂部"><span class="brand-mark">AI</span><span>利多／利空看板</span></a>
+  <nav class="topnav" aria-label="頁面導覽">
+    <a href="#overview">總覽</a><a href="#trend">趨勢</a><a href="#markets">市場</a><a href="#events">事件</a><a href="#watch">觀察</a>
+  </nav>
+  <div class="top-actions">
+    <span id="updatedChip" class="chip">載入中…</span>
+    <button id="copyBtn" class="btn ghost" type="button">複製摘要</button>
+  </div>
+</header>
+
+<main id="top" class="wrap">
+  <section class="hero">
+    <p id="rangeLine" class="eyebrow">近 7 天 AI 消息分析</p>
+    <h1>AI 利多／利空分析看板</h1>
+    <p class="lede">彙整 AI 公司財報與資金流、資料中心建設、各國金融體系與重大政治決策，逐件評分（−5 最利空 ～ +5 最利多）。</p>
+    <p class="legend"><span class="dot bull"></span>陶土紅為利多　<span class="dot bear"></span>苔蘚綠為利空　<span class="dot neutral"></span>沙金色為中性</p>
+    <div id="alert" class="alert" hidden></div>
+  </section>
+
+  <section id="overview" class="grid overview" aria-label="總覽">
+    <article class="card gauge-card">
+      <h2><span class="sq bear-bg"></span>整體多空儀表</h2>
+      <div id="gauge" class="gauge" role="img" aria-label="整體多空分數儀表"></div>
+      <p id="headline" class="headline"></p>
+      <div id="countChips" class="chips"></div>
+    </article>
+
+    <article class="card">
+      <h2><span class="sq bull-bg"></span>利多／利空占比</h2>
+      <div id="donut" class="donut" role="img" aria-label="利多利空占比圓環圖"></div>
+      <div id="ratioRows" class="ratio-rows"></div>
+      <p class="hint">點下方分類卡或事件標籤，可直接篩選事件清單。</p>
+    </article>
+
+    <article class="card categories-card">
+      <h2><span class="sq neutral-bg"></span>分類評分</h2>
+      <p class="hint">分數越負，利空壓力越大。點分類只看該類事件，再點一次取消。</p>
+      <div id="categories"></div>
+    </article>
+  </section>
+
+  <section id="trend" class="grid two" aria-label="趨勢與熱度">
+    <article class="card">
+      <h2><span class="sq bear-bg"></span>每日趨勢</h2>
+      <p id="trendNote" class="hint"></p>
+      <div id="trendChart" class="chart"></div>
+    </article>
+    <article class="card">
+      <h2><span class="sq bull-bg"></span>公司熱度排行</h2>
+      <p class="hint">近 7 天事件提及次數。點公司可搜尋相關事件。</p>
+      <div id="companies"></div>
+    </article>
+  </section>
+
+  <section id="markets" class="card" aria-label="台股美股傾向">
+    <h2><span class="sq neutral-bg"></span>台股／美股多空傾向</h2>
+    <p class="hint">依近一週事件分別判讀，不是投資建議。</p>
+    <div class="stance-grid">
+      <div><h3>台股 <span id="twStance" class="stance"></span></h3><p id="twText"></p></div>
+      <div><h3>美股 <span id="usStance" class="stance"></span></h3><p id="usText"></p></div>
+    </div>
+  </section>
+
+  <section class="grid two" aria-label="金價與匯率">
+    <article class="card">
+      <h2><span class="sq neutral-bg"></span>金價趨勢</h2>
+      <div id="goldBox"></div>
+    </article>
+    <article class="card">
+      <h2><span class="sq neutral-bg"></span>美元兌新台幣</h2>
+      <div id="fxBox"></div>
+    </article>
+  </section>
+
+  <section id="events" class="card" aria-label="事件清單">
+    <div class="events-head">
+      <h2><span class="sq bear-bg"></span>事件清單 <span id="eventCount" class="muted"></span></h2>
+      <button id="resetBtn" class="btn ghost" type="button">清除篩選</button>
+    </div>
+    <div class="filters" role="group" aria-label="事件篩選">
+      <div class="segmented" id="sentimentFilters">
+        <button type="button" data-sentiment="all" class="active">全部</button>
+        <button type="button" data-sentiment="bull">利多</button>
+        <button type="button" data-sentiment="bear">利空</button>
+        <button type="button" data-sentiment="neutral">中性</button>
+      </div>
+      <label class="search"><span class="sr-only">搜尋公司或關鍵字</span>
+        <input id="searchInput" type="search" placeholder="搜尋公司或關鍵字，如：輝達、Fed、資料中心">
+      </label>
+      <label class="sort"><span class="sr-only">排序</span>
+        <select id="sortSelect">
+          <option value="date-desc">依日期（新到舊）</option>
+          <option value="score-asc">影響分（最利空優先）</option>
+          <option value="score-desc">影響分（最利多優先）</option>
+          <option value="abs-desc">影響強度（絕對值）</option>
+        </select>
+      </label>
+    </div>
+    <div class="segmented wrap-seg" id="categoryFilters" role="group" aria-label="分類篩選"></div>
+    <div class="table-head" aria-hidden="true"><span>日期</span><span>影響分</span><span>事件</span><span>分類</span><span>來源</span></div>
+    <div id="eventList"></div>
+    <p id="emptyState" class="empty" hidden>沒有符合條件的事件，換個關鍵字或清除篩選試試。</p>
+    <button id="moreBtn" class="btn" type="button" hidden>顯示更多事件</button>
+  </section>
+
+  <section id="watch" class="grid two" aria-label="題材與觀察">
+    <article class="card">
+      <h2><span class="sq bull-bg"></span>個股、基金與 ETF 傾向</h2>
+      <p class="hint">依近一週事件挑選的題材判讀，不是投資建議。</p>
+      <div id="sectors"></div>
+    </article>
+    <article class="card">
+      <h2><span class="sq bear-bg"></span>後續觀察重點</h2>
+      <ul id="watchlist" class="watchlist"></ul>
+      <h3 class="subhead">風險溫度計</h3>
+      <div id="riskMeter"></div>
+    </article>
+  </section>
+
+  <footer class="footer">
+    <p><strong>評分方式：</strong>每件事件依影響方向與強度給 −5 至 +5 分，整體與分類分數為事件平均。部分事件來源為媒體整理或尚未經官方證實，已在事件中標示；點「來源」可看原文，點事件可展開完整判讀。</p>
+    <p><strong>追蹤來源：</strong>台灣新聞、鉅亨網、PTT 股票板、BBC、CNN、Reuters、Bloomberg、WSJ、FT、CNBC、Nikkei 等國內外媒體（譯成繁體中文）、各國政府網站，以及政治人物社群官方帳號，查證後翻譯，分清個人意見與正式決策。</p>
+    <p>本頁為公開新聞整理與分析，僅供參考，不構成投資建議。投資前請自行評估風險。</p>
+  </footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
