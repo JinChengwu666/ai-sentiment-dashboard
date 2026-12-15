@@ -40,7 +40,7 @@ function render(){
     const slots = [3,13,23,33,43,53];
     let h = now.getHours(), m = slots.find(x => x > now.getMinutes());
     if (m === undefined) { m = 3; h = (h + 1) % 24; }
-    $("#updatedChip").textContent = `十分鐘更新一次・下次更新 ${String(h).padStart(2,"0")}:${String(m).padStart(2,"0")}`;
+    $("#updatedChip").textContent = `10分鐘更新一次・下次更新 ${String(h).padStart(2,"0")}:${String(m).padStart(2,"0")}`;
   };
   paintChip();
   setInterval(paintChip, 30000);
