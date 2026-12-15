@@ -15,7 +15,7 @@
 ## 架構（全免費）
 - `index.html` / `styles.css` / `app.js`：靜態網站，無外部 CDN、無追蹤。
 - `data.json`：全部新聞事件與判讀資料，畫面數字即時計算，不寫死。
-- `update_data.py` + `.github/workflows/update.yml`：GitHub Actions 每 30 分鐘
+- `update_data.py` + `.github/workflows/update.yml`：GitHub Actions 每 10 分鐘
   抓免費新聞 RSS、規則初評、寫回 `data.json`。不使用付費 API，
   不需要任何個人資訊或付款方式。
 - GitHub Pages 發布：Settings → Pages → Deploy from a branch → `main` / `(root)`。
