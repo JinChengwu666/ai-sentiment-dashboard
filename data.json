@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 00:10",
+  "updated_at": "2026-12-16 00:20",
   "range": {
     "start": "2026/12/10",
     "end": "2026/12/16"
@@ -14,6 +14,189 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-6b3931494bdf",
+      "date": "2026-12-15",
+      "time": "07:32",
+      "added_at": "2026-12-16 00:20",
+      "title": "【即時新聞】甲骨文(ORCL)第二季財報優於華爾街預期，營收突破220億美元！",
+      "summary": "甲骨文第二季財報優於華爾街預期，營收突破 220 億美元。",
+      "rationale": "AI 雲端需求有實際營收支撐，利多資料中心與供應鏈情緒。",
+      "category": "財報與資金流",
+      "score": 1.4,
+      "companies": [
+        "甲骨文"
+      ],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUGNiMXhLVVhUNXBCSDg0X2w1NkVjOTF0cmp5cTlsSVZtZ2tLOUVNRWx1VEd5UzA5OTB1RHExcy1qZkdESUhObVdlcTdMbjJxYmU3SzJsMDhEMEs4Vi1IVlB4RnNjb3pDZVdHWDBzZ1Zla1BCX1FnWTh4UUZvMU5fejhtQ08yWHhHTlhHQWFadHA?oc=5"
+    },
+    {
+      "id": "rss-5220a50eb095",
+      "date": "2026-12-15",
+      "time": "10:06",
+      "added_at": "2026-12-16 00:20",
+      "title": "半導體本益比為什麼變低？從甲骨文財報看台積電、輝達的基本面",
+      "summary": "分析半導體本益比走低的原因，從甲骨文財報檢視台積電、輝達基本面。",
+      "rationale": "估值修正與基本面成長並存，市場重新定價 AI 股，方向中性。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "輝達",
+        "台積電",
+        "甲骨文"
+      ],
+      "source": "口袋證券",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEV3Rxb1dXS0RsQ3o4Yl96eE5OOTNIaDUyT1NOOHdWR0hTa29TamxGdHdPeVM3eGYyX0NaMXp0aDJEY2piNG84VGxvQl85MjUzTU5leHpTREE0dktvaGNYRW1rUlhzUQ?oc=5"
+    },
+    {
+      "id": "rss-449bc8fdc5fa",
+      "date": "2026-12-15",
+      "time": "11:14",
+      "added_at": "2026-12-16 00:20",
+      "title": "輝達創今年新低 甲骨文證實AI高速成長 財報替AI打強心針",
+      "summary": "輝達股價創今年新低之際，甲骨文財報證實 AI 高速成長，為 AI 產業打強心針。",
+      "rationale": "財報證據緩解 AI 泡沫疑慮，利多 AI 類股信心。",
+      "category": "財報與資金流",
+      "score": 0.7,
+      "companies": [
+        "輝達",
+        "甲骨文"
+      ],
+      "source": "中時新聞網",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1RZlFsbTNkWnlUdE53bGtsYnNJZXpXMHoxUWhZUFEtd2Q3dXpjWXExcWllUkNCanNVQ3VVY19wbWlmZ1NiYjF6SUpaN2ROd0pvWUtOSC1oRG1DSDFiRVhhOW42dDhqX3ZJck80RGR3?oc=5"
+    },
+    {
+      "id": "rss-a44ea5817443",
+      "date": "2026-12-15",
+      "time": "08:31",
+      "added_at": "2026-12-16 00:20",
+      "title": "AI債務風險指標回落！甲骨文財報優於預期 5年期CDS利差創12月3日以來最低",
+      "summary": "甲骨文財報優於預期，AI 債務風險指標回落，5 年期 CDS 利差創 12 月 3 日以來最低。",
+      "rationale": "信用市場對 AI 融資的疑慮降溫，利多資金面。",
+      "category": "各國金融體系",
+      "score": 0.9,
+      "companies": [
+        "甲骨文"
+      ],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJMkI1SnU4QV9XUmtCSi1OV2xzMU5pdGxDWGdQblVVVEhYdmZwWTBGLWNkMzVDVXd4N0hlbkdBa2daNVEzRWxKdlZ5cVlOUUU?oc=5"
+    },
+    {
+      "id": "rss-a8dc54148e56",
+      "date": "2026-12-15",
+      "time": "07:47",
+      "added_at": "2026-12-16 00:20",
+      "title": "G20首日交鋒！川普點名魏哲家盛讚台積電 反遭習近平當面嗆關稅",
+      "summary": "G20 首日川普點名魏哲家盛讚台積電，習近平當面反嗆關稅政策。",
+      "rationale": "台積電獲美方背書利多，美中對立仍是供應鏈變數。",
+      "category": "重大政治人物與政策",
+      "score": 0.7,
+      "companies": [
+        "台積電"
+      ],
+      "source": "UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jSEs3OVdLeGxFelBqVkQxc3RSX1N3WEFjSEtQNThTSjROTDVuTXNlQlBKSGdrc0xrUnZ4bEgwM2lwSmFvY3h0TFlscHhWNk9s0gFWQVVfeXFMTi11SUFRMU9IRnEwXzFUN1ZTSURCS1NDUlR3NkViQkV6Zkk3MHVPRGV5ejZMbEdZYUpWcUM0U1VweHFRc2lSdG84QURBaENpeUw5c29aSWc?oc=5"
+    },
+    {
+      "id": "rss-346d236eeee7",
+      "date": "2026-12-15",
+      "time": "13:53",
+      "added_at": "2026-12-16 00:20",
+      "title": "川普 G20 拿台積電替關稅背書！習近平同台唱反調",
+      "summary": "川普在 G20 拿台積電替關稅背書，習近平同台唱反調。",
+      "rationale": "政治表態短線利多台積電，關稅不確定性未消。",
+      "category": "重大政治人物與政策",
+      "score": 0.6,
+      "companies": [
+        "台積電"
+      ],
+      "source": "鏈新聞 ABMedia",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vYmI2Y1NoeVRKa0JMYUVOVlNLQTdKQ3AzdzBlaUEySlBHVVBWWmNUMmRIeFBOWDR2ZThZX1ZNTDQwbnplODZyRnRJNEZxcFM4Unc?oc=5"
+    },
+    {
+      "id": "rss-1f06f03c90b9",
+      "date": "2026-12-15",
+      "time": "01:38",
+      "added_at": "2026-12-16 00:20",
+      "title": "川普才誇關稅有功 習近平G20接著反駁：保護主義養不出新產業！",
+      "summary": "川普才誇關稅有功，習近平在 G20 反駁保護主義養不出新產業。",
+      "rationale": "美中貿易立場對立，台廠供應鏈面臨政策不確定性，略偏空。",
+      "category": "重大政治人物與政策",
+      "score": -0.4,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5fOUtMbU15UDc5SjVPV21SdUxlZDI5NUF5d1BjYWVuUVBfaG1YYUFHYktHS2hmOGkzQjJXNUU3c2NLRzg4Yk5yTURlNDJLanc?oc=5"
+    },
+    {
+      "id": "rss-54b533cf982c",
+      "date": "2026-12-15",
+      "time": "07:30",
+      "added_at": "2026-12-16 00:20",
+      "title": "聯準會立場鷹派，金價重挫至3,650美元附近，美國PPI數據即將公布",
+      "summary": "聯準會立場鷹派，金價重挫至 3,650 美元附近，美國 PPI 數據即將公布。",
+      "rationale": "鷹派利率預期壓抑風險資產與貴金屬，略偏空。",
+      "category": "統計數據",
+      "score": -0.7,
+      "companies": [],
+      "source": "www.tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVC0zNngyUEhYcUZHLUJJOGFJSkc4U1ZrYVhoR3oxcG5uckxtOXJzTk53RUdRRXdYR2Q0RUJDTGUyQTRxRTc5NTFLT3ZIQUN4NDVDTy1KMVhYcHZJdGdaRFk5V0FoYjA0enRUUmpwTFBXdmFYNVFUZ2dUYTJlSWMtUDcxdTlfY19RTVFzalU4YlAtMDRWdGZkZzVBcGlGN2VtSU5TMGdlRFJ0cC1LSEFtUUNwN3N1Z0ExQ3R2OVZPX0J3ZUY5RS0ycDducEg?oc=5"
+    },
+    {
+      "id": "rss-d421d1bb515f",
+      "date": "2026-12-15",
+      "time": "07:15",
+      "added_at": "2026-12-16 00:20",
+      "title": "核心CPI超預期、聯儲局三年來首次加息「只差官宣」，美股爲何卻不跌反漲？",
+      "summary": "核心 CPI 超預期、市場預期聯準會三年來首次加息，美股卻不跌反漲。",
+      "rationale": "通膨與升息壓力升高，利空科技股估值；美股抗跌顯示資金仍在場內。",
+      "category": "統計數據",
+      "score": -1.4,
+      "companies": [],
+      "source": "富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQTRtaVJ6QWdKTzdiX0RzRHlaM3NGUnhtREtIWjVxZmJEN0ZBZkhFMFVIS01IeG9FTXJoSzB1Z2tIV3ktZGpndnlYeFNNNUtKaEI0TzNRcm5oZHlnQTRCbjgzMFBVZjE5ODlqLVpfZEpqOEplMU90clllTGs4M0pHUHIwdmVobTNZM0FUcVZCTmdpYWl3N2piRTJLenpsMmoxTUpDQzdKVnZ3N3hU?oc=5"
+    },
+    {
+      "id": "rss-b9d8ff988d94",
+      "date": "2026-12-15",
+      "time": "18:03",
+      "added_at": "2026-12-16 00:20",
+      "title": "德國ZEW調查——12月份經濟景氣指數惡化至24.0",
+      "summary": "德國 ZEW 12 月經濟景氣指數惡化至 24.0。",
+      "rationale": "歐洲景氣轉弱，利空全球需求與出口導向供應鏈。",
+      "category": "統計數據",
+      "score": -0.7,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS3NWTTlCY3hqQlFIS2ZmSFlMcVdRbURSNEFWdnhWTUI0N2cxM3RnRXdZM3NTTVkwS1JEZEM4U0x4MVd5YjJzbDdpQnZuWndXWWxGc1lBZnJ3Ymt3cUYwYjJtbG4wLWZWWll0N29zanI2LVZ0R1M3S0FQSndNYnpTRmp4OVFCLUhUUGhQWk54SzlQenZTbi1wZGEzeFJIdnd0TFpXcWdFb2hoOC1I?oc=5"
+    },
+    {
+      "id": "rss-04bf58bb8045",
+      "date": "2026-12-15",
+      "time": "01:54",
+      "added_at": "2026-12-16 00:20",
+      "title": "非洲哲學反思AI發展 學者籲以群體觀重塑科技倫理 - 商傳媒",
+      "summary": "學者從非洲哲學反思 AI 發展，呼籲以群體觀重塑科技倫理。",
+      "rationale": "倫理討論不直接影響市場，方向中性。",
+      "category": "其他",
+      "score": 0.0,
+      "companies": [],
+      "source": "SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQSUR1ZFBHaVFGMW1RZ0Rua1MtU01wV3N2WDdyVkdKOXJ5N0g5anpNR0J5dTYyMWZsTWFQYlBtdnBUT19zUW83ekx5V2JaemQwR1pMcmtTQkRfaHJZTTBBZGhoanhSNkt5N1NHMllKTlhaMHB1QXJIQWItaHNYcW1fY0UyQkQ5U1JRV01pczFmdFNuaUhsNUlNUHFSUkZDWFBxMV9CbGRSUVBwSExGdkhMSHZhUVh0RzR0SGNuVGR6Q3pKaHMyRXVTZnI2WDRraWlzdnc3b3Q1VWo1UmFjWDR3dWQyN2xSMFpFWkFIOThrNEtmWXd5SEQ2SGxSQ2lmX3FFY3hMZGxiRENWNzMzcndBbDVNMzh3cWNBOFVwYjlNQ19SY0JBbWxMcWYwdG53NGF2UVNHU3M0VGRLcUljZHdpTWlrREhqSFo3VWxjcWhjUGkxZERZUFlFRjBzX3NERkFJaksxT1pR?oc=5"
+    },
+    {
+      "id": "rss-3356f6934fce",
+      "date": "2026-12-15",
+      "time": "14:34",
+      "added_at": "2026-12-16 00:20",
+      "title": "AI重塑半導體材料產業！SEMI揭五大結構性轉變- 科技新聞",
+      "summary": "SEMI 指出 AI 正重塑半導體材料產業，揭露五大結構性轉變。",
+      "rationale": "材料供應鏈受惠 AI 需求結構升級，長線利多。",
+      "category": "其他",
+      "score": 0.7,
+      "companies": [],
+      "source": "PChome Online 新聞",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORXpXMFJNZk04VkNKR19ESHdCQ2JXWHBSdy0ySTB6NVdxSVVnRHFQUy1kc2dyblJxRFpiT1NBd2Z6UE5fNVFqSDBIZjV4SWVFSER5cUlKUW96ekxZUXVaM3U1NlM1RkhwWFhwSEUzYWhoRmxQdllDaXRRdGc0aEJDMHlNUXF1MUdKVTNrOA?oc=5"
+    },
     {
       "id": "rss-2a6217eeb5bc",
       "date": "2026-12-15",
@@ -78,6 +261,22 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2NW9Uc3hJb0s1NVZGUGtnNHJGQnptNWRzOVRVblN3OFZoaDV3d3ZVWlFLZ25hZGVxSk1wemV4YUFaVU1QUUxqTk9FMFV6NW8?oc=5"
     },
     {
+      "id": "rss-95a680defede",
+      "date": "2026-12-15",
+      "time": "06:45",
+      "added_at": "2026-12-16 00:10",
+      "title": "川普G20當習近平面盛讚魏哲家！搬出台積電秀關稅政績",
+      "summary": "川普在 G20 當習近平面盛讚台積電董事長魏哲家，並以台積電為關稅政績背書。",
+      "rationale": "美國政治高層肯定台積電在美投資，利多台積電與台廠供應鏈形象。",
+      "category": "重大政治人物與政策",
+      "score": 0.8,
+      "companies": [
+        "台積電"
+      ],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ZaTFXSVBMTms0SmlVTHZxTUFZNTVSYnZIeW0yZXZXd0ROOHFIRmc0aU1uQ2tlck82UlZNbHo0dWRTN0J3NHBHY2FQQVBXMW8?oc=5"
+    },
+    {
       "id": "rss-b4d55584f52f",
       "date": "2026-12-15",
       "time": "13:16",
@@ -94,20 +293,20 @@
       "url": "https://news.google.com/rss/articles/CBMirARBVV95cUxPaUFFMW41elNiUHBGRVlWWkExOFpKbnRheXM0RXFyblNQY0xOSDRmSGlJMDk1dm5ZVTRkNmdCMDBwRVFSR2lHc0dhOG5vWm5DWkp1bWlhMzY3dU5TTWd4UTNfR1lIWjcxUlBQN0ZjU2pVX3dIWFhkX0dwbThTRDN5S25FSjFPVGVyRzJ5QXZZSkM1Q3dVaXBsRnRld1RqSkRqbXE3cUVrRDR5OExodTkxYlBlWmxKM01Dd3BlbEVIZ29TdnEzRWZMZnlTWllZWlNmbkJ4M2ZCY29DYVVUSFlyTkxwWU90dHRibktPUTY5b0d2WVYtdU8xZFFKTUQwVldkcHByT25sTWV0aWwwQU9UVjUwSFZJVHhObXhRN21rdDNTMEU2U2tJWjZjYUZBaU5HVjZ6WGJjc0RhdkhqekZ1NXFiZVItbWQ4YlNMNnBrWDF0Z2wtMEJwRlBKMXptYmJSWTRmQkd0LVdXYXJOR2UtNXNiMXgtM0ZRcm1yTzRwZU9IRURrdjMwVVV1bk12VkRweWFfQ0VDdTBiNVd0U0FDRUlGdkxRcUd1eGtHUlo2V0xoajhqb2lXUnRuaWRJUERKaXpZRXdmNktLWHYwUnRXU19FdGNHSjdZYnFKWkZyVWVnSFNIZkgxS1FJbmV3TEFKRmY2d2hvSG9tV3Vzal9EZGsyN0JpOGh4WUhVVk1IWjdiVTlsbDdIWW9Yb0VBcUZDZW5pTERrSjRVbW1p?oc=5"
     },
     {
-      "id": "rss-95a680defede",
+      "id": "rss-ef66c5396459",
       "date": "2026-12-15",
-      "time": "06:45",
+      "time": "16:34",
       "added_at": "2026-12-16 00:10",
-      "title": "川普G20當習近平面盛讚魏哲家！搬出台積電秀關稅政績",
-      "summary": "川普在 G20 當習近平面盛讚台積電董事長魏哲家，並以台積電為關稅政績背書。",
-      "rationale": "美國政治高層肯定台積電在美投資，利多台積電與台廠供應鏈形象。",
-      "category": "重大政治人物與政策",
+      "title": "道瓊斯期貨上漲，強勁的甲骨文財報緩解了對人工智能的擔憂",
+      "summary": "道瓊期貨上漲，強勁的甲骨文財報緩解市場對 AI 泡沫的擔憂。",
+      "rationale": "財報證據支撐 AI 需求，短線利多美股情緒。",
+      "category": "統計數據",
       "score": 0.8,
       "companies": [
-        "台積電"
+        "甲骨文"
       ],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ZaTFXSVBMTms0SmlVTHZxTUFZNTVSYnZIeW0yZXZXd0ROOHFIRmc0aU1uQ2tlck82UlZNbHo0dWRTN0J3NHBHY2FQQVBXMW8?oc=5"
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNOUxwMkR3bU9WN0xEWjdfOW8zZjdJclZyaXRZSW9hNlhGZWgxT3J5VFQ0djBqTHdjamdabGtGc2xVSmY3V0t0amdUVHFob0FTY0xRSE1Qd203MGd6M004RGxDV1I1aFVDd3hldHFLdF93Unp6TmluanVSV0IyZjdqTllJYzl4Y3VOM2dfN3o1a3ZwQS1KSkREcjNXVElPOHVqSUZySnZ4NWxxRmhhWFRtOW42bDdzQW5UTW1oSWV6TUpBMDhuT1h1ODhTYTVHVEptWmtrSkZuNDNkZnBfekRjbkdZMVc3dDNS?oc=5"
     },
     {
       "id": "rss-bb04eeee16cb",
@@ -126,20 +325,6 @@
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1WQXpxeS0tWEtqQXNOOHVMOHBVbEZMV3A1TGNZeWs5eWtSV2RGdmR0S0Vlb3J1UWxtVFc2Y2Ruck10ajQ1a25id3RXdXp2Zw?oc=5"
     },
     {
-      "id": "rss-b5786728f5b9",
-      "date": "2026-12-15",
-      "time": "22:21",
-      "added_at": "2026-12-16 00:10",
-      "title": "美國CPI、PPI環比雙雙轉負！PPI五個月來首度下跌，大摩“逢低買入”呼聲漸起 作者 智通財經 - Investing.com 香港",
-      "summary": "美國 CPI、PPI 環比雙雙轉負，PPI 五個月來首度下跌，摩根士丹利喊出逢低買入。",
-      "rationale": "通膨降溫訊號出現，但核心數據仍高，市場看法分歧。",
-      "category": "統計數據",
-      "score": -0.7,
-      "companies": [],
-      "source": "股市報價& 財經新聞",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zTUd2R01fNGhHbnktSHJsYzVpb2VIX3FlNUMtanBXVUM0UG5DdUI5dU1TajZNWWwtaVFXU2lUeXBUdkl6MHAxWEpOZEl6MWpmT01KN2M5d2dYcXhid2RqLU9RZHE3N3pKbE9IUVVoVno?oc=5"
-    },
-    {
       "id": "rss-a4ee54c6508f",
       "date": "2026-12-15",
       "time": "07:40",
@@ -154,20 +339,18 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mRWVIcWlucU16RFRzTnB5bi1uVDJLZ1ZtTm4xaG1nVnZhdnVwY2lQcEw5YWl3MjZfTVJOZFdteGptdWNPeS10X2pCNzdSc0U?oc=5"
     },
     {
-      "id": "rss-ef66c5396459",
+      "id": "rss-b5786728f5b9",
       "date": "2026-12-15",
-      "time": "16:34",
+      "time": "22:21",
       "added_at": "2026-12-16 00:10",
-      "title": "道瓊斯期貨上漲，強勁的甲骨文財報緩解了對人工智能的擔憂",
-      "summary": "道瓊期貨上漲，強勁的甲骨文財報緩解市場對 AI 泡沫的擔憂。",
-      "rationale": "財報證據支撐 AI 需求，短線利多美股情緒。",
+      "title": "美國CPI、PPI環比雙雙轉負！PPI五個月來首度下跌，大摩“逢低買入”呼聲漸起 作者 智通財經 - Investing.com 香港",
+      "summary": "美國 CPI、PPI 環比雙雙轉負，PPI 五個月來首度下跌，摩根士丹利喊出逢低買入。",
+      "rationale": "通膨降溫訊號出現，但核心數據仍高，市場看法分歧。",
       "category": "統計數據",
-      "score": 0.8,
-      "companies": [
-        "甲骨文"
-      ],
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNOUxwMkR3bU9WN0xEWjdfOW8zZjdJclZyaXRZSW9hNlhGZWgxT3J5VFQ0djBqTHdjamdabGtGc2xVSmY3V0t0amdUVHFob0FTY0xRSE1Qd203MGd6M004RGxDV1I1aFVDd3hldHFLdF93Unp6TmluanVSV0IyZjdqTllJYzl4Y3VOM2dfN3o1a3ZwQS1KSkREcjNXVElPOHVqSUZySnZ4NWxxRmhhWFRtOW42bDdzQW5UTW1oSWV6TUpBMDhuT1h1ODhTYTVHVEptWmtrSkZuNDNkZnBfekRjbkdZMVc3dDNS?oc=5"
+      "score": -0.7,
+      "companies": [],
+      "source": "股市報價& 財經新聞",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zTUd2R01fNGhHbnktSHJsYzVpb2VIX3FlNUMtanBXVUM0UG5DdUI5dU1TajZNWWwtaVFXU2lUeXBUdkl6MHAxWEpOZEl6MWpmT01KN2M5d2dYcXhid2RqLU9RZHE3N3pKbE9IUVVoVno?oc=5"
     },
     {
       "id": "rss-651186704139",
