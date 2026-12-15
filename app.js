@@ -211,7 +211,7 @@ function renderEvents(){
   const list=filteredEvents();
   $("#eventCount").textContent=`（顯示 ${Math.min(state.shown,list.length)} / ${list.length} 件）`;
   const within3h = e => {
-    const t = e.time ? new Date(`${e.date}T${e.time}:00+08:00`) : (e.added_at ? new Date(e.added_at.replace(" ","T")+":00+08:00") : null);
+    const t = e.time ? new Date(`${e.date}T${e.time}:00+08:00`) : null;  // 只看新聞稿發布時間，不看收錄時間
     return t && (Date.now()-t.getTime()) <= 3*3600*1000 && (Date.now()-t.getTime()) >= -3600*1000;
   };
   const recentCount = (state.data.events||[]).filter(within3h).length;
