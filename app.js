@@ -44,7 +44,7 @@ function render(){
   };
   paintChip();
   setInterval(paintChip, 30000);
-  $("#rangeLine").textContent = `近 7 天 AI 消息分析・${d.range?.start || ""} 至 ${d.range?.end || ""}・更新於 ${d.updated_at || ""}（台北時間）`;
+  $("#rangeLine").textContent = `近 5 天 AI 消息分析・${d.range?.start || ""} 至 ${d.range?.end || ""}・更新於 ${d.updated_at || ""}（台北時間）`;
   $("#headline").textContent = d.headline || "";
   renderGauge(events); renderDonut(events); renderCategories(events);
   renderTrend(events); renderCompanies(events); renderStance(d); renderMarkets(d);
@@ -171,7 +171,7 @@ function sparkline(series,color){
   const W=560,H=230,P=88, min=Math.min(...series), max=Math.max(...series), span=(max-min)||1;
   const X=i=>P+(W-2*P)*i/(series.length-1), Y=v=>P+(H-2*P)*(max-v)/span;
   const line=series.map((v,i)=>`${i?"L":"M"}${X(i).toFixed(1)},${Y(v).toFixed(1)}`).join(" ");
-  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="七日走勢圖">
+  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="五日走勢圖">
     <path d="${line}" fill="none" stroke="${color}" stroke-width="3.5" stroke-linejoin="round"/>
     ${series.map((v,i)=>`<circle cx="${X(i)}" cy="${Y(v)}" r="${i===series.length-1?8:6}" fill="${color}"/>`).join("")}
     <text x="${X(0)-12}" y="${Y(series[0])+6}" text-anchor="end" font-size="20" font-weight="800" fill="#4c463c">${Number(series[0]).toLocaleString()}</text>
@@ -181,7 +181,7 @@ function marketBox(el,m){
   if(!m||m.value==null){ el.innerHTML=`<p class="hint">資料更新中。</p>`; return; }
   const ch=m.change7d;
   el.innerHTML=`<div><span class="market-value">${esc(m.value)}</span>
-    ${ch==null?"":`<span class="market-change ${ch>=0?"up":"down"}">七日 ${ch>=0?"+":""}${ch}%</span>`}
+    ${ch==null?"":`<span class="market-change ${ch>=0?"up":"down"}">五日 ${ch>=0?"+":""}${ch}%</span>`}
     <span class="muted">${esc(m.unit||"")}</span></div>
     ${sparkline(m.series,"#a98a4b")}
     <p>${esc(m.note||"")}</p><p class="hint">${esc(m.source_label||"")}</p>`;
