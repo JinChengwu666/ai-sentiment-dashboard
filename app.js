@@ -56,7 +56,7 @@ function renderGauge(events){
       <path d="M ${cx-r} ${cy} A ${r} ${r} 0 0 1 ${cx+r} ${cy}" fill="none" stroke="#e9e0cd" stroke-width="26" stroke-linecap="round"/>
       <path d="M ${cx} ${cy-r} A ${r} ${r} 0 0 ${score<0?0:1} ${x.toFixed(1)} ${y.toFixed(1)}" fill="none" stroke="${color}" stroke-width="26" stroke-linecap="round"/>
       <circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="13" fill="#fffdf8" stroke="${color}" stroke-width="6"/>
-      <text x="${cx}" y="34" text-anchor="middle" fill="#7a7264" font-weight="700">0</text>
+      <text x="${cx}" y="14" text-anchor="middle" fill="#7a7264" font-weight="700">0</text>
     </svg>
     <div class="scale"><span>−5 利空</span><span>+5 利多</span></div>
     <div class="score" style="color:${color}">${fmt(score)}</div>
@@ -116,7 +116,7 @@ function renderTrend(events){
   $("#trendNote").textContent = pts.length
     ? `每日事件的平均影響分。最弱在 ${worst.day.slice(5).replace("-","/")}（${fmt(worst.score)}），相對最強在 ${best.day.slice(5).replace("-","/")}（${fmt(best.score)}）。`
     : "";
-  const W=620,H=300,P={l:44,r:20,t:34,b:52};
+  const W=620,H=300,P={l:44,r:42,t:34,b:52};
   const min=-4.5,max=1.5;
   const X=i=>P.l+(W-P.l-P.r)*(pts.length===1?.5:i/(pts.length-1));
   const Y=v=>P.t+(H-P.t-P.b)*(max-v)/(max-min);
@@ -160,14 +160,14 @@ function renderStance(d){
 }
 function sparkline(series,color){
   if(!series||series.length<2) return "";
-  const W=560,H=230,P=64, min=Math.min(...series), max=Math.max(...series), span=(max-min)||1;
+  const W=560,H=230,P=88, min=Math.min(...series), max=Math.max(...series), span=(max-min)||1;
   const X=i=>P+(W-2*P)*i/(series.length-1), Y=v=>P+(H-2*P)*(max-v)/span;
   const line=series.map((v,i)=>`${i?"L":"M"}${X(i).toFixed(1)},${Y(v).toFixed(1)}`).join(" ");
   return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="七日走勢圖">
     <path d="${line}" fill="none" stroke="${color}" stroke-width="3.5" stroke-linejoin="round"/>
     ${series.map((v,i)=>`<circle cx="${X(i)}" cy="${Y(v)}" r="${i===series.length-1?8:6}" fill="${color}"/>`).join("")}
-    <text x="${X(0)-12}" y="${Y(series[0])+6}" text-anchor="end" font-size="21" font-weight="800" fill="#4c463c">${Number(series[0]).toLocaleString()}</text>
-    <text x="${X(series.length-1)+14}" y="${Y(series.at(-1))+6}" font-size="21" font-weight="800" fill="#4c463c">${Number(series.at(-1)).toLocaleString()}</text></svg>`;
+    <text x="${X(0)-12}" y="${Y(series[0])+6}" text-anchor="end" font-size="20" font-weight="800" fill="#4c463c">${Number(series[0]).toLocaleString()}</text>
+    <text x="${X(series.length-1)+14}" y="${Y(series.at(-1))+6}" font-size="20" font-weight="800" fill="#4c463c">${Number(series.at(-1)).toLocaleString()}</text></svg>`;
 }
 function marketBox(el,m){
   if(!m||m.value==null){ el.innerHTML=`<p class="hint">資料更新中。</p>`; return; }
