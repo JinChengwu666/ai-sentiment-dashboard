@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-16 00:05",
+  "updated_at": "2026-12-16 00:06",
   "range": {
     "start": "2026/12/09",
-    "end": "2026/12/16"
+    "end": "2026/12/15"
   },
   "headline": "AI 需求基本面仍有台積電營收年增 63.5% 與博通上修展望支撐，但資料中心融資成本、雲端巨頭舉債與晶片出口管制不確定性主導市場，整體判讀中性偏空。",
   "category_notes": {
@@ -31,272 +31,6 @@
       "added_at": "2026-12-15 22:59"
     },
     {
-      "id": "rss-d6838fc0ba7a",
-      "date": "2026-12-15",
-      "time": "22:56",
-      "added_at": "2026-12-16 00:05",
-      "title": "【即時新聞】甲骨文(ORCL)營收220億美元超預期！帶動AI晶片股強勁反彈",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "財報與資金流",
-      "score": 1.4,
-      "companies": [
-        "甲骨文"
-      ],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMHFUc2o1Q2hFTVJTZ25GU3JEbGd0VnBzUGtocGhJMVEwa3pPUEt0NW8xOFhJYmFfMmFjR0ZWcDRLWkx5SjFsZzI2MElLcXVXOGItVGJ6TlU2TllHSlFOS2cyVko4alF0NjZkUjFtUjNsU1VuemI4eExjdHlLZk01WXo4QmhhZEh1WUcxOElZUUQ?oc=5"
-    },
-    {
-      "id": "rss-7e8c1bab47ec",
-      "date": "2026-12-15",
-      "time": "18:02",
-      "added_at": "2026-12-16 00:05",
-      "title": "【美股盤前】甲骨文財報出爐，AI合作能撐住跌勢嗎？（2026.12.15）",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "財報與資金流",
-      "score": 1.4,
-      "companies": [
-        "甲骨文"
-      ],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZHo1bE85ZEI3aXdjbWNlbml2UkNVMjhPa3BPSldyb3RoZUQ5cGgwVXR2QlJ4MFd4bDJaYTlaT05JUjhBSWNZWm5yTDlIbzloaEVLTUhxQWdtMTBQTVdaXzc5b0RIVGVKbVV0U3hwRzg1VkVkenZSRG9PM0toX1dKQXM0bVFqTnpzZFVrcUdn?oc=5"
-    },
-    {
-      "id": "rss-6b3931494bdf",
-      "date": "2026-12-15",
-      "time": "07:32",
-      "added_at": "2026-12-16 00:05",
-      "title": "【即時新聞】甲骨文(ORCL)第二季財報優於華爾街預期，營收突破220億美元！",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "財報與資金流",
-      "score": 1.4,
-      "companies": [
-        "甲骨文"
-      ],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUGNiMXhLVVhUNXBCSDg0X2w1NkVjOTF0cmp5cTlsSVZtZ2tLOUVNRWx1VEd5UzA5OTB1RHExcy1qZkdESUhObVdlcTdMbjJxYmU3SzJsMDhEMEs4Vi1IVlB4RnNjb3pDZVdHWDBzZ1Zla1BCX1FnWTh4UUZvMU5fejhtQ08yWHhHTlhHQWFadHA?oc=5"
-    },
-    {
-      "id": "rss-b09ab535051f",
-      "date": "2026-12-15",
-      "time": "08:19",
-      "added_at": "2026-12-16 00:05",
-      "title": "甲骨文財報超預期！雲端基建營收翻倍、OpenAI 機房提前完工",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "財報與資金流",
-      "score": 0.7,
-      "companies": [
-        "OpenAI",
-        "甲骨文"
-      ],
-      "source": "經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CbDRjelpCWlhtODc0TXk5bUFoN2lFa29US0pvQ0tlZk9IMHc5aUpFbjJ2d2FKakJQUHFBZWh4S0tBNEpRRC1ldm9hWXM4bzJzWDhpZ0JwMWdkVm4z0gFiQVVfeXFMTUY5WDJLSHFmQm5yY2tPSm1KelYwYUJjT2hiYVlZRXZqM1Z4VkYweEdNeVNRQWVEUkZwejlXeHNrWURJa0JfRnRua2RmWUpwemZ4cUw5dnZQSXdBdEVXb3otbXc?oc=5"
-    },
-    {
-      "id": "rss-5566fef01939",
-      "date": "2026-12-15",
-      "time": "07:30",
-      "added_at": "2026-12-16 00:05",
-      "title": "甲骨文雲端營收翻倍助攻 最新財報獲利擊敗華爾街預期",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "財報與資金流",
-      "score": 0.7,
-      "companies": [
-        "甲骨文"
-      ],
-      "source": "Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxNbkl0OU9fOVlZbzVRYW1MVDZtTmpIMTVKUEo1anQzdUUxNVlENXg1TENXU1B3RHpXZjRxbnpoN0p3OHBIbzBBZExNNkJTczlrZGQ2Z09mY2NVZHltUjJlMkFMcXdVTzY1YWlzWUkydjl1MVZQOHRKRXNzVHRQY3lOTXN6VkNhUDk3dnA4ZFlVMHpabGJrTDFtNUdIcnpZczYtdUNCUkI0d05NREYzSVdrYUZ2bGlfblpTQnFkSjZLRzJzSUpjRWViYmxueDZYQVZqYTVjWUM5TkY3dWFub0tNSFplOU5jOW5ySXRBTkZkbEZxQ1RhRnhfYURVNmdkSnJmcGNfSjJGdjBTQjJOV1R6Sl95aFI1LTd4NVFNNzhnT2d3S2FkM3FPNHdVSG9ZcmVSMlBVMXhSZ0tldXk5V2pIQ1RjRE5Pem4yejE4Qjg0bDRVNXJ6N1J6dURtbUZEdk1pTXlreVhTWW9zUEl4N2NPSHJiQy1SYnlmbk5OXw?oc=5"
-    },
-    {
-      "id": "rss-d05731942209",
-      "date": "2026-12-15",
-      "time": "10:31",
-      "added_at": "2026-12-16 00:05",
-      "title": "甲骨文財報出爐：營收年增 38% 至 221 億美元，AI 投資使自由現金流轉為負 244 億美元",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "財報與資金流",
-      "score": 0.7,
-      "companies": [
-        "甲骨文"
-      ],
-      "source": "果仁家",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1odmNfeVRadEdTQTdua202S1hWQjlPUkhLNVI1QkVMaUlTeC15cGVpODBHaW9qejFxZW5EM0RPdFotckVueWtiUXI4d0dMMjIyRV9F?oc=5"
-    },
-    {
-      "id": "rss-3a15b2ac72a3",
-      "date": "2026-12-15",
-      "time": "07:14",
-      "added_at": "2026-12-16 00:05",
-      "title": "甲骨文財報超預期，德州 AI 資料中心提前完工但自由現金流轉負",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "財報與資金流",
-      "score": 0.7,
-      "companies": [
-        "甲骨文"
-      ],
-      "source": "鏈新聞 ABMedia",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMSU1nNE9ZZDZJSFRxR3NObUlPSkthdFQ1bEhWZlBnbFNpRVU5WlZkUHZNTTl0dm92eVcyemtXSVVTZHIwaVF2c2RzUDJrck9PS2VQQ1ktQlVEa0gzc05F?oc=5"
-    },
-    {
-      "id": "rss-009de484b6be",
-      "date": "2026-12-15",
-      "time": "09:34",
-      "added_at": "2026-12-16 00:05",
-      "title": "甲骨文（ORCL）財報超預期！雲端營收暴增146%，股價能反彈嗎？",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "財報與資金流",
-      "score": 0.7,
-      "companies": [
-        "甲骨文"
-      ],
-      "source": "TOP1markets",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeUJzaEV6Sjg4empZUWhnbHI0Wm44a1B6TDhMeVhPOEZhTEQzRmdFRVdOaDFZMkc1c2tGcS1Ra2xJYlRXV1NPRXlVcUtaMGE0dTlKZHFQeDVSQ2czY0w3UmFrRUJtWkJ2VDNkWEVCSzZ6dzl5a19FM2YxUWNPSk9TVkN2Nkw1cXJ2LThRamh1SDdXcjlQ?oc=5"
-    },
-    {
-      "id": "rss-449bc8fdc5fa",
-      "date": "2026-12-15",
-      "time": "11:14",
-      "added_at": "2026-12-16 00:05",
-      "title": "輝達創今年新低 甲骨文證實AI高速成長 財報替AI打強心針",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "財報與資金流",
-      "score": 0.7,
-      "companies": [
-        "輝達",
-        "甲骨文"
-      ],
-      "source": "中時新聞網",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1RZlFsbTNkWnlUdE53bGtsYnNJZXpXMHoxUWhZUFEtd2Q3dXpjWXExcWllUkNCanNVQ3VVY19wbWlmZ1NiYjF6SUpaN2ROd0pvWUtOSC1oRG1DSDFiRVhhOW42dDhqX3ZJck80RGR3?oc=5"
-    },
-    {
-      "id": "rss-a694f56a0860",
-      "date": "2026-12-15",
-      "time": "09:47",
-      "added_at": "2026-12-16 00:05",
-      "title": "甲骨文財報報喜、未履約訂單卻減 美新規成變數",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "財報與資金流",
-      "score": 0.7,
-      "companies": [
-        "甲骨文"
-      ],
-      "source": "台視全球資訊網",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ1BBX1ZWNkZnWUZvdmlidkxLMk9udHZyTXVBZzBCcDdyWmlKRFBoS2h5UUMxXzVtUGVKS1U1VWdXcEhSd1gtdkZ6YnJzU0loNVc3MGhYckVwc0dXT0cwV3N6S0lleXA4NFlxVDFzTVpYMC1oQzE4WGd3alJNNXkxVWI4bE9yeUVTU094a3JqU0R2endERWt0aGdaaFU?oc=5"
-    },
-    {
-      "id": "rss-d329e1df1242",
-      "date": "2026-12-15",
-      "time": "08:50",
-      "added_at": "2026-12-16 00:05",
-      "title": "甲骨文財報報喜、未履約訂單卻減 美新規成變數",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "財報與資金流",
-      "score": 0.7,
-      "companies": [
-        "甲骨文"
-      ],
-      "source": "TechNews 科技新報",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10YWVhYVJJQl9wS3pocmFvSFlBQjNkS2tPNTExRU9yR01RY2hrbXl1dHYtbGRzazhhakY5Zm1mbHJITF9fX1JaMzhtV3N4ZExWWGZ5T2VCZzJZV3FCTjZIOWxRMjI?oc=5"
-    },
-    {
-      "id": "rss-29965eb2d0bc",
-      "date": "2026-12-15",
-      "time": "06:27",
-      "added_at": "2026-12-16 00:05",
-      "title": "甲骨文財報揭端倪：美國管算力，少了多少訂單？",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "財報與資金流",
-      "score": 0.7,
-      "companies": [
-        "甲骨文"
-      ],
-      "source": "天下雜誌",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9kdEI2VGV6VFRRLTFPMFNHUHRNY084WDNFa3NrLTI1RmJOV2dhVW5xbkZMNUlVQlZ3d0hyTmNMQ3FRdHFmU01hVDQ0dlk0UQ?oc=5"
-    },
-    {
-      "id": "rss-a4ee54c6508f",
-      "date": "2026-12-15",
-      "time": "07:40",
-      "added_at": "2026-12-16 00:05",
-      "title": "美國經濟衰退警訊升溫！美債殖利率曲線趨平、銀行股連跌、AI投資也亮紅燈",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "各國金融體系",
-      "score": 0.7,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mRWVIcWlucU16RFRzTnB5bi1uVDJLZ1ZtTm4xaG1nVnZhdnVwY2lQcEw5YWl3MjZfTVJOZFdteGptdWNPeS10X2pCNzdSc0U?oc=5"
-    },
-    {
-      "id": "rss-bb04eeee16cb",
-      "date": "2026-12-15",
-      "time": "06:06",
-      "added_at": "2026-12-16 00:05",
-      "title": "川普G20力挺關稅點名台積電！大讚亞利桑那擴廠是美國史上最大製造業投資，坐身旁的習近平卻強調保護主義保護不出競爭力| 中央社 | 財經",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "重大政治人物與政策",
-      "score": 0.7,
-      "companies": [
-        "台積電"
-      ],
-      "source": "風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1WQXpxeS0tWEtqQXNOOHVMOHBVbEZMV3A1TGNZeWs5eWtSV2RGdmR0S0Vlb3J1UWxtVFc2Y2Ruck10ajQ1a25id3RXdXp2Zw?oc=5"
-    },
-    {
-      "id": "rss-c88c72b027a1",
-      "date": "2026-12-15",
-      "time": "12:31",
-      "added_at": "2026-12-16 00:05",
-      "title": "晶片大廠AI訂單能見度直達2028 今年股價翻倍飆漲99%",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "重大政治人物與政策",
-      "score": 0.7,
-      "companies": [],
-      "source": "蕃新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81bm9GbkdGYThtbmpTWDN4bl90bTg0Q2hsTnRWY09CZEhRYjRFNnpXUlk4REFwM2lSWksycmdWSGE4RjNqZGdrSUZYeW5Jd21HNFE?oc=5"
-    },
-    {
-      "id": "rss-79c9a09b3f2e",
-      "date": "2026-12-15",
-      "time": "12:50",
-      "added_at": "2026-12-16 00:05",
-      "title": "經濟熱議》AI失業潮下，「高年級」意外成人力市場新熱門，資深專業職缺成長18%！",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "財報與資金流",
-      "score": 0.7,
-      "companies": [],
-      "source": "風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9tMU5iZE9jWHlNanZnYnlMS0hJUklCLWlZQ0xJcEdOWkY0QVo2NXVuUGhoTTlHRDBsSUc1bmZsTXh0ODhDR1FLNWQxOWRUdw?oc=5"
-    },
-    {
-      "id": "rss-9c04eb0631d7",
-      "date": "2026-12-15",
-      "time": "21:09",
-      "added_at": "2026-12-16 00:05",
-      "title": "富邦金11月調整後獲利僅29億 市場期待明年股利8元恐落空 | 陳怡慈 | 新聞",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "財報與資金流",
-      "score": 0.7,
-      "companies": [],
-      "source": "風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBPUkRFcmxwQlNVcmtzckU3S3hOUmNCMTJNYmJGaUFuWEpuWG96d2tWMTdqZHV4UkhDOXc5SGI4RjBTaWNjWGI1cDlGdEZKdw?oc=5"
-    },
-    {
       "category": "各國金融體系",
       "companies": [],
       "date": "2026-12-15",
@@ -310,914 +44,684 @@
       "added_at": "2026-12-15 22:59"
     },
     {
-      "id": "rss-5220a50eb095",
+      "category": "統計數據",
+      "companies": [
+        "聯準會"
+      ],
       "date": "2026-12-15",
-      "time": "10:06",
-      "added_at": "2026-12-16 00:05",
-      "title": "半導體本益比為什麼變低？從甲骨文財報看台積電、輝達的基本面",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
+      "id": "2026-12-15-us-ppi",
+      "rationale": "整體降溫有助降低Fed升息壓力，但核心與電子零組件漲勢顯示通膨與AI建置成本未退，市場升溫明年再升息預期，判讀偏空。",
+      "score": -0.7,
+      "source": "中央社",
+      "summary": "今晚（12/15）公布：11月PPI月減0.1%符合預期、年增5.7%低於預估6%，主因汽油大跌15.6%；但核心PPI月增0.4%為預期兩倍、年增4.9%，電子零組件價格月漲12.3%、電腦設備漲6.3%，AI硬體成本壓力突出。",
+      "title": "美國11月PPI月減0.1%、年增5.7%，核心月增0.4%超預期",
+      "url": "https://www.cna.com.tw/news/aopl/202612150330.aspx",
+      "added_at": "2026-12-15 23:34",
+      "time": "21:30"
+    },
+    {
+      "category": "各國金融體系",
+      "companies": [
+        "台積電",
+        "鴻海"
+      ],
+      "date": "2026-12-15",
+      "id": "2026-12-15-taiwan-cbc-outlook",
+      "rationale": "AI帶動成長上修屬利多，但央行可能升息墊高資金成本，淨效應小幅偏空。",
+      "score": -0.5,
+      "source": "中央社",
+      "summary": "國泰台大團隊將2026年台灣經濟成長率預測由11.6%上修至13.1%，主因雲端業者上修資本支出帶動出口與投資；同時研判央行12月17日可能升息半碼，因通膨連7個月逾2%且國際央行升息預期偏強。",
+      "title": "國泰金上修台灣GDP至13.1%，估央行17日升息半碼",
+      "url": "https://www.cna.com.tw/news/afe/202612150210.aspx",
+      "added_at": "2026-12-15 22:59"
+    },
+    {
+      "category": "AI 資料中心建設",
+      "companies": [
+        "LS Electric",
+        "HD Hyundai Electric",
+        "曉星重工"
+      ],
+      "date": "2026-12-15",
+      "id": "2026-12-15-morgan-stanley-datacenter-cut",
+      "rationale": "建設時程延後壓抑未來設備與電力訂單成長預期，利空資料中心供應鏈。",
+      "score": -2.0,
+      "source": "NRB",
+      "summary": "摩根士丹利將2028年美國資料中心新增容量預測下修5GW、即20%至19.9GW，主因州與地方許可趨嚴可能使容量延至2029年；法國巴黎銀行警告延宕幅度最高達30%。",
+      "title": "大摩下修2028年美國資料中心新增容量預測20%",
+      "url": "https://nrb.bg/en/morgan-stanley-cuts-us-data-center-forecast-by-20/",
+      "added_at": "2026-12-15 22:59"
+    },
+    {
       "category": "財報與資金流",
-      "score": 0.0,
       "companies": [
         "輝達",
-        "台積電",
-        "甲骨文"
+        "亞馬遜",
+        "Meta"
       ],
-      "source": "口袋證券",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEV3Rxb1dXS0RsQ3o4Yl96eE5OOTNIaDUyT1NOOHdWR0hTa29TamxGdHdPeVM3eGYyX0NaMXp0aDJEY2piNG84VGxvQl85MjUzTU5leHpTREE0dktvaGNYRW1rUlhzUQ?oc=5"
+      "date": "2026-12-15",
+      "id": "2026-12-15-nvidia-payment-terms",
+      "rationale": "延長付款期引發營收品質與現金轉換疑慮，利空輝達估值與AI供應鏈信心。",
+      "score": -2.2,
+      "source": "Dealroom（引金融時報）",
+      "summary": "據金融時報引述未具名消息人士（未經公司證實），輝達給予亞馬遜最長364天、Meta 90天付款期購買GPU，應收帳款逾倍增、收款天數由51天拉長至64天，相關公司未評論。",
+      "title": "傳輝達延長亞馬遜、Meta付款期限至最長364天",
+      "url": "https://dealroom.co/news/other-tk6lo9-nvidia-gives-amazon-buy-now-pay-later-deal-on-chips/",
+      "added_at": "2026-12-15 22:59"
     },
     {
-      "id": "rss-b1aee73d3dd6",
-      "date": "2026-12-15",
-      "time": "16:45",
-      "added_at": "2026-12-16 00:05",
-      "title": "〈財報〉甲骨文雲端基建營收暴增146%！德州AI資料中心提前完工 盤後應聲漲",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "財報與資金流",
-      "score": 0.0,
+      "category": "AI 資料中心建設",
       "companies": [
+        "輝達",
+        "CoreWeave",
+        "Nebius",
         "甲骨文"
       ],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EUk5JNlB6ZXFjUmh5QnU4cDJUWXFsYTVTeFFWbURNNnI0bTdzc0I0ZHUyZFdLcmFjVFFXSUVIUC0zMHF5bWZoeVJRN2xzNXc?oc=5"
+      "date": "2026-12-15",
+      "id": "2026-12-15-evercore-neocloud-cut",
+      "rationale": "新雲端融資疑慮直接衝擊輝達未來營收想像與擔保風險，利空AI硬體股。",
+      "score": -2.5,
+      "source": "TradingView",
+      "summary": "Evercore因融資與執行風險，將輝達2028年新雲端業者營收預測由1,770億大砍至640億美元；輝達股價12月14日跌3.1%至123.62美元，創約18個月低點，市場關注其最高1,180億美元擔保曝險。",
+      "title": "Evercore大砍2028年新雲端營收預測，輝達創18個月低",
+      "url": "https://www.tradingview.com/news/tradingview:637a9c2fc094b:0-nvda-nvidia-stock-sinks-to-18-month-low-as-ai-financing-fears-deepen-2-8-trillion-selloff/",
+      "added_at": "2026-12-15 22:59"
     },
     {
-      "id": "rss-fb2ad56867cf",
-      "date": "2026-12-15",
-      "time": "17:01",
-      "added_at": "2026-12-16 00:05",
-      "title": "【美股盤前1215】甲骨文財報樂觀？接下來看美光成績單｜豐雲學堂 2026 年 12 月",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
       "category": "財報與資金流",
-      "score": 0.0,
+      "companies": [
+        "輝達",
+        "CoreWeave",
+        "Nebius"
+      ],
+      "date": "2026-12-15",
+      "id": "2026-12-15-nvidia-commitments",
+      "rationale": "營收成長強勁，但龐大表外承諾與擔保曝光放大AI融資風險，淨效應偏利空。",
+      "score": -2.8,
+      "source": "Bull Run Flash",
+      "summary": "輝達12月9日延遲申報的季報顯示承諾與擔保合計6,680億美元，其中供應與產能承諾3,900億、雲端照付不議320億、最高信用支持1,180億美元，並揭露內控重大缺失與調查；同期季營收1,158億美元、年增103%。",
+      "title": "輝達揭露承諾與擔保達6,680億美元",
+      "url": "https://bullrunflash.com/2026/12/15/nvidia-discloses-668-billion-in-commitments-and-guarantees-as-ai-financing-costs-rise/",
+      "added_at": "2026-12-15 22:59"
+    },
+    {
+      "category": "財報與資金流",
+      "companies": [
+        "台積電"
+      ],
+      "date": "2026-12-15",
+      "id": "2026-12-15-taiwan-stock-selloff",
+      "rationale": "法人大舉提款AI權值股，顯示資金面轉趨保守，短線利空台股與AI供應鏈。",
+      "score": -3.0,
+      "source": "經濟日報",
+      "summary": "台股12月15日下跌926.11點收36,102.06點，台積電盤中觸及1,995元、收2,000元跌2.44%，三大法人賣超298.43億元，其中投信賣超213.99億元。",
+      "title": "台股重挫926點，台積電收2,000元跌2.44%",
+      "url": "https://money.udn.com/money/story/5607/9941506",
+      "added_at": "2026-12-15 22:59"
+    },
+    {
+      "category": "重大政治人物與政策",
+      "companies": [
+        "輝達"
+      ],
+      "date": "2026-12-15",
+      "id": "2026-12-15-nvidia-china-halt",
+      "rationale": "連合規晶片都暫停出貨，中國市場收入與供應鏈訂單面臨進一步下修風險，利空輝達。",
+      "score": -3.0,
+      "source": "Reuters",
+      "summary": "據路透引述消息人士（未經公司證實），輝達通知中國客戶暫停L20、RTX Pro 5000與RTX Pro 6000D等多款符合美國出口規範的AI晶片出貨，並取消原訂12月小批量RTX Pro 5500出貨，原因與期間未明。",
+      "title": "傳輝達暫停多款合規AI晶片對中國出貨",
+      "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+      "added_at": "2026-12-15 22:59"
+    },
+    {
+      "category": "AI 資料中心建設",
       "companies": [
         "甲骨文",
-        "美光"
+        "輝達",
+        "OpenAI"
       ],
-      "source": "永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQMEx0aE5aaVhvUWJNeDhtOVBSOWFWcVFrLUoxSVNyTVhwQm80NzZuNm1ma01DX3VTUHNPWHUzRHN3VlpqcVRvc05aeTNJWVRBcmx2NVd2cE9GTkxQQ1NzckdkT3FJUHJfVGZTM19ES205ZlBHMi1mM2tsT0NlZGUwLTZPYkQyeHh5WExtTWNWOWxaYy1aOUdVdURsQkV5Ri1EXzRvZFpHRlpSLU5xdXctcHFoV2dtNXZxc1NLZ1BmLTFJRlB6UmpFWi1aX3dsY3VycEgta1FDT1ZTWU0tOUdIbFNCaEp5NFFLSXZER2VWbHp2OUdPdlRxREJWTGpIbVFhd3FiTG5xRjN5c3p0Tlc2WDZEMTlNNzdWUmlMYzdvSTRKNXZkWlU5aTBIc0txNmhhcUd2dGlkVF8tdkY5aTRieXRNQnJ2ZG5OeHR3dGhqMnhOcnAtX1Zkdmh2NXEwenBSenh1dDJ1VV9KTG1FUzBEdWZzYzNsRFhvVnczRDZn?oc=5"
+      "date": "2026-12-14",
+      "id": "2026-12-14-oracle-abilene-delivery",
+      "rationale": "大型園區提前完工且使用率近滿載，證明AI算力需求與建設執行力，利多輝達與供應鏈。",
+      "score": 2.0,
+      "source": "群益期貨",
+      "summary": "甲骨文表示多批GPU交付較原訂提前逾6週，Abilene園區已交付832MW負載與約45.5萬顆輝達GB200，GPU使用率達98%。",
+      "title": "甲骨文Abilene園區提前交付，GPU使用率98%",
+      "url": "https://www.capitalfutures.com.tw/zh-tw/research/reportsarticle?contentid=c26121500557",
+      "added_at": "2026-12-15 22:59"
     },
     {
-      "id": "rss-eb435866c522",
-      "date": "2026-12-15",
-      "time": "07:53",
-      "added_at": "2026-12-16 00:05",
-      "title": "雲收入暴升、現金大失血，甲骨文這份財報撕裂了！",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "companies": [
+        "輝達"
+      ],
+      "date": "2026-12-14",
+      "id": "2026-12-14-trump-china-chip-ban",
+      "rationale": "白宮態度緩和最嚴厲管制情境，短線緩解輝達政策風險，但政策不確定性仍在。",
+      "score": 1.0,
+      "source": "Chip Dispatch",
+      "summary": "美國總統川普對兩黨推動全面禁止對中AI晶片出口表達保留，警告全面禁令將加速北京建立自主晶片製造能力。",
+      "title": "川普反對全面禁止對中AI晶片出口",
+      "url": "https://chipdispatch.com/articles/trump-warns-a-total-china-chip-ban-would-hand-beijing-self-reliance",
+      "added_at": "2026-12-15 22:59"
+    },
+    {
       "category": "財報與資金流",
-      "score": 0.0,
       "companies": [
         "甲骨文"
       ],
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5peXlVOE1DTFVBOGV4Um4xTzlKbVRpTW9MM2lFQXhuNWhuMnpGMm1qb1ZLZGE1c2xmM1ZnNGxFa0V1cnV3aUJpcTJlQzNVMmlJZUhURWtwdkg3Q3k4MFFveFdkSW5zZHBCTFE?oc=5"
+      "date": "2026-12-14",
+      "id": "2026-12-14-oracle-earnings",
+      "rationale": "需求強勁但現金流惡化與訂單積壓下滑，市場更擔心AI擴張的融資負擔，整體偏利空。",
+      "score": -1.0,
+      "source": "群益期貨",
+      "summary": "甲骨文2027會計年度第二季營收220.89億美元、年增38%優於預期，OCI營收年增146%；但資本支出308億美元、自由現金流負244億美元，剩餘履約義務季減260億至6,380億美元。",
+      "title": "甲骨文營收超預期，但自由現金流大負、訂單積壓下滑",
+      "url": "https://www.capitalfutures.com.tw/zh-tw/research/reportsarticle?contentid=c26121500557",
+      "added_at": "2026-12-15 22:59"
     },
     {
-      "id": "rss-3637648b4236",
-      "date": "2026-12-15",
-      "time": "09:55",
-      "added_at": "2026-12-16 00:05",
-      "title": "甲骨文（ORCL）財報優於預期，雲端基建年增 146%、盤後一度漲約 4%",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "財報與資金流",
-      "score": 0.0,
-      "companies": [
-        "甲骨文"
-      ],
-      "source": "口袋證券",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLY0tWRkMtMFBmam1NRGVET0F4cU12Q0lzVmlCQ0ZEU0dtZ2FqQVZSc0tJTnFoejFaZExONjBRb3ZaLTdVTmJpYkNOeHEyUHdWcTkzRW5GVlVzaVpzeUtkNE83NjMtUQ?oc=5"
-    },
-    {
-      "id": "rss-5d9eb4a9c47f",
-      "date": "2026-12-15",
-      "time": "15:24",
-      "added_at": "2026-12-16 00:05",
-      "title": "甲骨文營收大增、淨利卻衰退！財經專家一句話揭AI燒錢隱憂| 財經焦點",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "財報與資金流",
-      "score": 0.0,
-      "companies": [
-        "甲骨文"
-      ],
-      "source": "太報 TaiSounds",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMUlRQQ2k1Snh0eUtaQkdzNF9ra2JxR0NqRVhsVWRMUmJoclFRSFM3V1BINk5vYUFQZ3VjTERiY3FGaEdXb3RxMF9PN2QwTFRiMXplSkZGaFJVUTVj?oc=5"
-    },
-    {
-      "id": "rss-325867bc14df",
-      "date": "2026-12-15",
-      "time": "04:30",
-      "added_at": "2026-12-16 00:05",
-      "title": "【即時新聞】甲骨文(ORCL)財報前夕！AI算力成本飆升拖累股價重挫50%，這檔還能追嗎？",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "財報與資金流",
-      "score": 0.0,
-      "companies": [
-        "甲骨文"
-      ],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeGVLM1JHSi16WXNwbEFwd182QmNUa0VzWlhVdW82M1RrNTNFUFo1V2FKV2hMejVFRHp4czZQcDB6eU9oT0kzQ2d5Vl9LYTBjY2p3NEdKRU5aTGs0Wm1CT1pRc1FGQW0tY29GNndUQmRoNkxkTVJNekg3eXl6M0xNbUZqUjJnMXRkM0R6bHd4a3E?oc=5"
-    },
-    {
-      "id": "rss-ed4b72a04903",
-      "date": "2026-12-15",
-      "time": "08:03",
-      "added_at": "2026-12-16 00:05",
-      "title": "〈財報〉甲骨文雲端基建營收暴增146%！德州AI資料中心提前完工盤後應聲漲- 股市爆料同學會",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "財報與資金流",
-      "score": 0.0,
-      "companies": [
-        "甲骨文"
-      ],
-      "source": "CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBV2lpQWJMaE1mUFRNU1hsY2ZSNGROdVpicVpEdnlYQW5wZ2RyUzg1UXpsaW1ESks5QlRvYXI1ZTZkYUlzSi1LVmxmWDM3R2JCaFhFbjFLVWw?oc=5"
-    },
-    {
-      "id": "rss-998049a20b23",
-      "date": "2026-12-15",
-      "time": "14:58",
-      "added_at": "2026-12-16 00:05",
-      "title": "營收大增38%，股價卻漲不動…甲骨文變「AI大房東」為何甩不掉OpenAI焦慮",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "財報與資金流",
-      "score": 0.0,
+      "category": "重大政治人物與政策",
       "companies": [
         "OpenAI",
-        "甲骨文"
+        "Anthropic",
+        "Google"
       ],
-      "source": "商業周刊",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xU19KMTI2TXd5dGZCby0tTVZDaVBvQlIxUkFQa1NFeHRHbzhJRVZPeHQtcll0c3pPSEhoRXRLbldDbXFvTm93UHVvcmpOZVY2QXl2S1B3cVZyRnUxbE9oR1VYY0kwZw?oc=5"
+      "date": "2026-12-14",
+      "id": "2026-12-14-state-ai-regulation",
+      "rationale": "州層級監管趨嚴提高AI模型業者合規成本與不確定性，偏利空大型AI平台。",
+      "score": -1.5,
+      "source": "朝鮮日報英文版",
+      "summary": "加州州長12月11日發布行政命令要求AI模型設置緊急停止機制，維吉尼亞州12月10日提出法案限制緊急情況下危險AI模型算力，違規罰款最高每日100萬美元。",
+      "title": "加州、維吉尼亞州推進AI安全監管",
+      "url": "https://www.chosun.com/english/industry-en/2026/12/14/6PS3PSKNGFEZ3CE5LMZF4GSTPM/",
+      "added_at": "2026-12-15 22:59"
     },
     {
-      "id": "rss-2ae6b31663d6",
-      "date": "2026-12-15",
-      "time": "13:30",
-      "added_at": "2026-12-16 00:05",
-      "title": "【即時新聞】甲骨文(ORCL)營收達標仍引發AI隱憂，輝達(NVDA)受晶片禁令衝擊下挫逾3%",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "財報與資金流",
-      "score": 0.0,
+      "category": "各國金融體系",
       "companies": [
+        "ASML",
+        "台積電"
+      ],
+      "date": "2026-12-14",
+      "id": "2026-12-14-ecb-boe-hike-expected",
+      "rationale": "全球主要央行同步緊縮，資金成本全面墊高，利空AI股估值與新興市場資金流。",
+      "score": -2.0,
+      "source": "Forex.com",
+      "summary": "市場預期歐洲央行12月17日將存款利率由2.50%升至2.75%（路透調查73位經濟學家全數預期），英國央行亦預期由4.00%升至4.25%，歐元區11月通膨達3.7%。",
+      "title": "歐洲央行與英國央行預期12月17日接力升息",
+      "url": "https://www.forex.com/ie/news-and-analysis/fx-outlook-what-boe-ecb-and-boj-hikes-mean-for-the-us-dollar-forecast/",
+      "added_at": "2026-12-15 22:59"
+    },
+    {
+      "category": "各國金融體系",
+      "companies": [
+        "台積電"
+      ],
+      "date": "2026-12-14",
+      "id": "2026-12-14-boj-hike-expected",
+      "rationale": "日銀緊縮延續恐引發套利交易回補與亞股資金外流，利空台股與AI類股。",
+      "score": -2.2,
+      "source": "中央社",
+      "summary": "日本銀行12月17至18日召開會議，滙豐與瑞銀預期12月升息，瑞銀並預估2027年4月升至1.75%、7月至2%，美元兌日圓可能逼近160、10年期日債殖利率約3%。",
+      "title": "市場預期日銀12月升息至1.5%",
+      "url": "https://www.cna.com.tw/news/afe/202612140182.aspx",
+      "added_at": "2026-12-15 22:59"
+    },
+    {
+      "category": "各國金融體系",
+      "companies": [
+        "CoreWeave",
+        "甲骨文",
+        "博通"
+      ],
+      "date": "2026-12-14",
+      "id": "2026-12-14-coreweave-cds",
+      "rationale": "新雲端業者信用風險定價急升，顯示AI債務市場分化加劇，利空高槓桿AI業者。",
+      "score": -2.5,
+      "source": "Moneycontrol（引彭博數據）",
+      "summary": "CoreWeave五年期CDS利差12月14日擴大34個基點至1,293個基點，甲骨文收窄18個基點至378個基點、博通167個基點；CoreWeave同日完成43億美元延遲提取定期貸款，隱含殖利率7.4%。",
+      "title": "CoreWeave信用違約交換跳升至1,293個基點",
+      "url": "https://www.moneycontrol.com/news/business/markets/coreweave-cds-spread-jumps-34-bps-to-1-293-as-ai-debt-concerns-persist-oracle-broadcom-spreads-narrow-14104164.html/amp",
+      "added_at": "2026-12-15 22:59"
+    },
+    {
+      "category": "重大政治人物與政策",
+      "companies": [
+        "輝達"
+      ],
+      "date": "2026-12-14",
+      "id": "2026-12-14-senators-nvidia-licenses",
+      "rationale": "國會施壓提高出口管制再升級機率，利空輝達中國業務與相關供應鏈。",
+      "score": -2.5,
+      "source": "Die Signal",
+      "summary": "美國參議院銀行委員會四名議員12月14日致函商務部，要求取消或暫停輝達對中國及東南亞中介商的AI晶片出口許可。",
+      "title": "美參議員要求取消輝達對中出口許可",
+      "url": "https://diesignal.com/articles/123-60-nvidia-hits-19-month-low-as-lawmakers-demand-china-export-freeze",
+      "added_at": "2026-12-15 22:59"
+    },
+    {
+      "category": "財報與資金流",
+      "companies": [
+        "美光",
+        "輝達"
+      ],
+      "date": "2026-12-13",
+      "id": "2026-12-13-micron-hbm-preview",
+      "rationale": "HBM供不應求與訂金入帳支撐記憶體漲價循環，利多美光與台系記憶體、封測供應鏈。",
+      "score": 1.5,
+      "source": "VLSI.kr",
+      "summary": "美光將於12月17日公布財報，市場檢視615億美元營收指引能否達成；公司稱HBM至2027年底已全數訂滿，客戶策略承諾220億美元中已收180億美元現金訂金。",
+      "title": "美光12月17日財報前瞻：HBM至2027年底全數訂滿",
+      "url": "https://www.vlsi.kr/zh-tw/micron-fq1-2027-earnings-test-zh-tw/",
+      "added_at": "2026-12-15 22:59"
+    },
+    {
+      "category": "AI 資料中心建設",
+      "companies": [
+        "微軟"
+      ],
+      "date": "2026-12-13",
+      "id": "2026-12-13-microsoft-busan-grid",
+      "rationale": "亞洲電網審查同樣趨嚴，跨國資料中心布局面臨延宕風險，偏利空。",
+      "score": -1.5,
+      "source": "Chip Dispatch（引韓國經濟日報）",
+      "summary": "據韓國經濟日報引述未具名消息（未經公司證實），微軟釜山第三座125MW AI資料中心未通過韓國新制電網影響評估，公司評估將投資轉往日本；微軟在釜山已有兩座合計約85MW設施。",
+      "title": "傳微軟釜山125MW資料中心未過電網評估",
+      "url": "https://chipdispatch.com/articles/microsoft-may-shelve-125-mw-busan-ai-site-as-grid-review-stalls",
+      "added_at": "2026-12-15 22:59"
+    },
+    {
+      "category": "AI 資料中心建設",
+      "companies": [
+        "TeraWulf",
+        "Anthropic",
+        "Google"
+      ],
+      "date": "2026-12-13",
+      "id": "2026-12-13-terawulf-bond",
+      "rationale": "高成本舉債與信用支持啟動時點落差，提高專案風險，利空新雲端與資料中心開發商。",
+      "score": -1.8,
+      "source": "AInvest",
+      "summary": "TeraWulf準備發行約52.5億美元高收益債，支應肯塔基州401MW Anthropic園區；該案20年租約約190億美元，Google信用支持須待最後一座機房交付後才啟動，發債後債務約翻倍。",
+      "title": "TeraWulf擬發52.5億美元高收益債建Anthropic園區",
+      "url": "https://www.ainvest.com/news/terawulfs-19-billion-lease-has-a-backstop-its-stock-does-not-2612/",
+      "added_at": "2026-12-15 22:59"
+    },
+    {
+      "category": "財報與資金流",
+      "companies": [
+        "亞馬遜",
+        "Alphabet",
+        "Meta",
+        "甲骨文"
+      ],
+      "date": "2026-12-13",
+      "id": "2026-12-13-hyperscaler-debt",
+      "rationale": "AI擴張由自有現金流轉向舉債融資，提高利率敏感度與信用風險，利空AI類股估值。",
+      "score": -2.5,
+      "source": "StockDecider",
+      "summary": "分析SEC申報指出，亞馬遜、Alphabet、Meta與甲骨文一年內債務增加3,137億至5,155億美元，近12個月資本支出5,551億美元已高於營運現金流5,279億美元。",
+      "title": "四大雲端巨頭一年新增債務3,137億美元",
+      "url": "https://stockdecider.com/research/big-tech-ai-debt-2026",
+      "added_at": "2026-12-15 22:59"
+    },
+    {
+      "category": "財報與資金流",
+      "companies": [
+        "台積電",
+        "鴻海",
+        "緯創"
+      ],
+      "date": "2026-12-11",
+      "id": "2026-12-11-taiwan-listed-revenue",
+      "rationale": "營收廣度顯示AI訂單由權值股擴散至供應鏈，對台股基本面為利多。",
+      "score": 2.0,
+      "source": "經濟日報",
+      "summary": "台灣上市櫃公司11月營收合計約6.77兆元創單月新高，179家公司營收改寫紀錄，AI供應鏈普遍強勁。",
+      "title": "上市櫃11月營收約6.77兆元創新高，179家寫紀錄",
+      "url": "https://money.udn.com/money/story/5607/9933246?from=edn_stock_index",
+      "added_at": "2026-12-15 22:59"
+    },
+    {
+      "category": "重大政治人物與政策",
+      "companies": [
+        "台積電",
+        "鴻海",
+        "廣達"
+      ],
+      "date": "2026-12-11",
+      "id": "2026-12-11-taiwan-sovereign-ai",
+      "rationale": "政策加碼主權AI有利本土供應鏈長期訂單與台股AI族群評價。",
+      "score": 2.0,
+      "source": "Taiwan News",
+      "summary": "總統宣布智慧國家行動計畫，目標10年公私部門投資1,000億美元、建置至少2GW先進算力基礎設施，並發展主權AI模型與平台，沙崙算力中心同步動土。",
+      "title": "台灣推主權AI：10年投資1,000億美元、2GW算力",
+      "url": "https://www.taiwannews.com.tw/zh/news/6487660",
+      "added_at": "2026-12-15 22:59"
+    },
+    {
+      "category": "AI 資料中心建設",
+      "companies": [
+        "台積電",
+        "鴻海"
+      ],
+      "date": "2026-12-11",
+      "id": "2026-12-11-shalun-groundbreaking",
+      "rationale": "台灣主權AI算力建設落地，長期利多本土伺服器、電力與散熱供應鏈。",
+      "score": 1.8,
+      "source": "國科會",
+      "summary": "台南沙崙智慧創新算力中心動土，預計2029年啟用，將與南科雲端算力中心形成雙核心；智慧國家行動計畫目標10年公私投資1,000億美元、至少2GW先進算力基礎設施。",
+      "title": "沙崙智慧創新算力中心動土，2029年啟用",
+      "url": "https://www.nstc.gov.tw/folksonomy/detail/a27a3d63-e4c9-4436-9d86-ac1756226cd2?l=ch",
+      "added_at": "2026-12-15 22:59"
+    },
+    {
+      "category": "財報與資金流",
+      "companies": [
+        "Anthropic",
+        "CoreWeave"
+      ],
+      "date": "2026-12-11",
+      "id": "2026-12-11-anthropic-nasdaq100",
+      "rationale": "被動資金流入利多Anthropic，但CoreWeave遭剔除凸顯新雲端業者壓力，淨效應小幅利多。",
+      "score": 0.5,
+      "source": "Barron's",
+      "summary": "那斯達克宣布Anthropic自12月21日開盤前納入那斯達克100指數，摩根大通估計被動買盤約127億至130億美元；CoreWeave則在納入約半年後遭剔除。",
+      "title": "Anthropic快速納入那斯達克100，CoreWeave遭剔除",
+      "url": "https://www.barrons.com/articles/anthropic-nasdaq-100-stock-additions-7a4e0f00",
+      "added_at": "2026-12-15 22:59"
+    },
+    {
+      "category": "重大政治人物與政策",
+      "companies": [
+        "輝達"
+      ],
+      "date": "2026-12-11",
+      "id": "2026-12-11-huang-ownership-proposal",
+      "rationale": "自律措施有助合規，但承認轉運問題並加重營運負擔，淨效應小幅偏空。",
+      "score": -0.5,
+      "source": "Fact-Checked News",
+      "summary": "輝達執行長黃仁勳在眾議院情報委員會閉門會議表示晶片曾被轉運至中國，提議輝達保留供應區域雲端業者的完整系統所有權、進行查核並要求揭露終端用戶，據報立即適用於Vera Rubin平台。",
+      "title": "黃仁勳提議輝達保留海外系統所有權防晶片轉運",
+      "url": "https://factcheckednews.com/articles/2026-12-11_13-00-01_Technology_(Nvidia_Pledges_Ownership_to_Curb_Chip_Diversion).html",
+      "added_at": "2026-12-15 22:59"
+    },
+    {
+      "category": "AI 資料中心建設",
+      "companies": [
+        "Rowan Digital Infrastructure"
+      ],
+      "date": "2026-12-11",
+      "id": "2026-12-11-rowan-pause",
+      "rationale": "供電時點不明導致第二起美國資料中心停工，凸顯電力瓶頸，偏利空。",
+      "score": -1.8,
+      "source": "Finwire",
+      "summary": "Rowan Digital Infrastructure暫停德州Temple市400MW的Project Stampede結構施工，因電網稽核後專案被重新分類、需更全面併網研究，無法確定全容量供電時點；該案為當地約42億美元投資的一部分。",
+      "title": "Rowan暫停德州400MW資料中心結構施工",
+      "url": "https://finwire.io/news/general/the-ai-boom-hits-another-wall-this-time-its-the-power-grid",
+      "added_at": "2026-12-15 22:59"
+    },
+    {
+      "category": "AI 資料中心建設",
+      "companies": [
+        "OpenAI",
+        "甲骨文",
+        "微軟",
+        "CoreWeave"
+      ],
+      "date": "2026-12-11",
+      "id": "2026-12-11-texas-ercot-delay",
+      "rationale": "電網併網審查趨嚴，資料中心時程不確定性上升，利空建設進度與設備訂單能見度。",
+      "score": -2.2,
+      "source": "Energy Connects（引彭博）",
+      "summary": "德州電網ERCOT在州長下令稽核後，延後18項AI相關開發案，涉及約11GW預估用電需求；逾90%受審專案（以需求計）仍可推進併網，德州公用事業委員會12月17日審查。",
+      "title": "德州電網延後18項AI專案，涉及約11GW需求",
+      "url": "https://www.energyconnects.com/news/gas-lng/2026/december/texas-grid-s-delay-of-18-projects-risks-adding-to-ai-fears/",
+      "added_at": "2026-12-15 22:59"
+    },
+    {
+      "category": "財報與資金流",
+      "companies": [
+        "OpenAI",
         "輝達",
-        "甲骨文"
+        "微軟"
       ],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdGFQejd1YUlLMFpVanVQcXlNM0Z3UEs5OW9BeEVHMkllbWxMOUxObHBlb2c3aTh2Q2JOM0x3RmlGMXdPbFB1UUxxeFBKUGc0QVdGYTkxRVRzWm9mRWhmZWtuWVV1MjBTa00yX2s2RHVKdkJBcUZEVy1pVE9yN1lJQnNqVmVzdGxlRm5hb2FNZ1g?oc=5"
+      "date": "2026-12-11",
+      "id": "2026-12-11-openai-revenue-miss",
+      "rationale": "收入增速跟不上巨額算力承諾，加深市場對AI投資回收期的疑慮，利空OpenAI供應鏈與輝達等夥伴。",
+      "score": -3.0,
+      "source": "AInvest（引華爾街日報）",
+      "summary": "據華爾街日報報導（未經公司證實），OpenAI 11月底年化營收約500億美元、與9月持平，較第四季內部目標低近20%，企業產品落後季度目標42%，而算力承諾至2030年約7,500億美元。",
+      "title": "傳OpenAI營收未達內部目標，企業產品落後42%",
+      "url": "https://www.ainvest.com/news/report-openai-falls-42-percent-short-of-product-revenue-target-2612/",
+      "added_at": "2026-12-15 22:59"
     },
     {
-      "id": "rss-076cdbe2d621",
-      "date": "2026-12-15",
-      "time": "12:10",
-      "added_at": "2026-12-16 00:05",
-      "title": "甲骨文財報難消AI疑慮！亞股挫跌至近三周新低 避險資金湧入美元、美債",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
       "category": "財報與資金流",
-      "score": 0.0,
       "companies": [
-        "甲骨文"
+        "博通"
       ],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB1ZUY5b1o2SDBxdEh0em5XbjlrZUE1UjJnR3FmbVQybWhyYkVvTUx0aEFvSm9wTTYzQkRNN0c5ZTFUYnZ6c3BKWmxubmZQTjA?oc=5"
+      "date": "2026-12-10",
+      "id": "2026-12-10-broadcom-earnings",
+      "rationale": "客製化ASIC需求爆發並上修展望，驗證AI資本支出未熄火，利多博通及台系ASIC供應鏈。",
+      "score": 2.8,
+      "source": "三立iNEWS",
+      "summary": "博通會計年度第四季營收354.42億美元、年增97%，AI營收約223億美元、年增245%，並將2027會計年度AI半導體營收展望由1,150億上修至1,250億美元。",
+      "title": "博通財報超預期，上修AI半導體營收展望",
+      "url": "https://inews.setn.com/news/1954758",
+      "added_at": "2026-12-15 22:59"
     },
     {
-      "id": "rss-babdc22d668c",
-      "date": "2026-12-15",
-      "time": "21:14",
-      "added_at": "2026-12-16 00:05",
-      "title": "【美股盤前】甲骨文業績報喜！股價卻漲不動 原因揭密",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
       "category": "財報與資金流",
-      "score": 0.0,
       "companies": [
-        "甲骨文"
+        "台積電"
       ],
-      "source": "三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fWVhrSWh6TDBZZDd6aEZqcVZPWjctbkF6WE5Oc1J1Z3REWk1uWmNqVE04VEVOdTZvTWJhcWtmelNsM0p6LVNGWmpfbw?oc=5"
+      "date": "2026-12-10",
+      "id": "2026-12-10-tsmc-november-revenue",
+      "rationale": "AI晶片需求仍強勁支撐台積電營收動能，對台股權值與AI供應鏈為明確利多。",
+      "score": 2.5,
+      "source": "中央社",
+      "summary": "台積電11月營收新台幣5,619億元，年增63.5%、月減4.3%，創歷年同期新高；前11月累計5.05兆元、年增45.3%，第四季財測達成機率高。",
+      "title": "台積電11月營收創同期新高，年增63.5%",
+      "url": "https://www.cna.com.tw/news/afe/202612100136.aspx",
+      "added_at": "2026-12-15 22:59"
     },
     {
-      "id": "rss-921998a873eb",
-      "date": "2026-12-15",
-      "time": "14:21",
-      "added_at": "2026-12-16 00:05",
-      "title": "AI賺不到錢？甲骨文爆現金流危機，台股還有救嗎？",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "財報與資金流",
-      "score": 0.0,
+      "category": "各國金融體系",
       "companies": [
-        "甲骨文"
+        "台積電"
       ],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5welM2SUFLaHE1R09OZVdYU2FzcmhkQXI3dFpERkFXdWJJcUs2bXNQb2hpT2hFamtCV3NKWjV0Nm5vWW00UUdYMlhSZWZwQnc?oc=5"
+      "date": "2026-12-10",
+      "id": "2026-12-10-rbnz-boc-hikes",
+      "rationale": "全球緊縮潮擴大，流動性收縮不利高成長AI股與台股外資動向。",
+      "score": -1.5,
+      "source": "Note全球市場報告",
+      "summary": "紐西蘭央行將利率升至3.00%、加拿大央行升至2.75%，與聯準會升至4.00%至4.25%同步，各升息1碼。",
+      "title": "紐西蘭與加拿大央行同步升息1碼",
+      "url": "https://note.com/hirokimiyano/n/ne196e3a52279?hl=en",
+      "added_at": "2026-12-15 22:59"
     },
     {
-      "id": "rss-7ee42a7846de",
-      "date": "2026-12-15",
-      "time": "22:47",
-      "added_at": "2026-12-16 00:05",
-      "title": "甲骨文財報激勵AI交易美國股市週二開高| 國際焦點",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "財報與資金流",
-      "score": 0.0,
+      "category": "重大政治人物與政策",
       "companies": [
-        "甲骨文"
+        "台積電",
+        "ASML"
       ],
-      "source": "太報 TaiSounds",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIZDlXSkJjc3ZUY3ByQm1DYmhYLURVNWtOQlAyTk9zb0YyTTl1N0JGbHpLZXpFSDRXcTJSWkMxc0NDbmpYVXp5QjJvOG1VSEJhVnByWlg3TUxUd2Vv?oc=5"
+      "date": "2026-12-10",
+      "id": "2026-12-10-china-eu-objection",
+      "rationale": "中歐貿易摩擦升溫增添半導體供應鏈變數，偏利空出口導向的台股。",
+      "score": -1.5,
+      "source": "A The News",
+      "summary": "中國商務部12月10日表示將監測評估歐盟DiversifyEU措施並維護自身權益，警告相關措施可能干擾貿易與供應鏈。",
+      "title": "中國反對歐盟DiversifyEU，警告干擾供應鏈",
+      "url": "https://www.athenews.com/2026/12/eu-diversifyeu-plan-supply-dependence-china-objects.html",
+      "added_at": "2026-12-15 22:59"
     },
     {
-      "id": "rss-18bb404c0c5c",
-      "date": "2026-12-15",
-      "time": "12:38",
-      "added_at": "2026-12-16 00:05",
-      "title": "甲骨文營收破220億美元，淨利卻衰退？阮慕驊點出燒錢真相：公司債一直在擴大 | 張庭維 | 新聞",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "財報與資金流",
-      "score": 0.0,
+      "category": "AI 資料中心建設",
       "companies": [
-        "甲骨文"
+        "Blue Owl",
+        "黑石"
       ],
-      "source": "風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE55OWliNUNpVW84bkNJTDIyTTJOQUV4dVBPb1VCdXUyLU5ReWo0aFFWdnU0NGpOREU3NE9ROGc0N1Z4NTNmWUJsVkZLdW9xZw?oc=5"
+      "date": "2026-12-10",
+      "id": "2026-12-10-blue-owl-stack-sale",
+      "rationale": "大型資料中心資產交易喊停，反映買賣雙方估值落差與融資環境轉緊，偏利空。",
+      "score": -2.0,
+      "source": "Channel News Asia（引路透／彭博）",
+      "summary": "據彭博報導，Blue Owl因與黑石、IFM財團估值分歧，擱置Stack亞太資料中心200億至250億美元（含債務）出售計畫，資產分布東京、大阪、墨爾本、雪梨與柔佛。",
+      "title": "Blue Owl擱置Stack亞太資料中心出售案",
+      "url": "https://www.channelnewsasia.com/business/blue-owl-drops-sale-stacks-asia-pacific-data-centers-bloomberg-news-reports-6696551",
+      "added_at": "2026-12-15 22:59"
     },
     {
-      "id": "rss-28436e0c340e",
-      "date": "2026-12-15",
-      "time": "20:30",
-      "added_at": "2026-12-16 00:05",
-      "title": "AI算力多久能變成營收？甲骨文揭資料中心供電後平均不到35天",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "財報與資金流",
-      "score": 0.0,
-      "companies": [
-        "甲骨文"
-      ],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5PdFBTVDBmODZNREZOSWM0UkpaeWxBUjIwUjVmbjk0WVF6Nzh1MDJDTkNiSFNQM3dnVml3S3RIOVZjcjRvVk5ydzdwM09RVkE?oc=5"
-    },
-    {
-      "id": "rss-223275b84b61",
-      "date": "2026-12-15",
-      "time": "02:50",
-      "added_at": "2026-12-16 00:05",
-      "title": "熱門股》業績大補 聯發科挑戰反壓",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "財報與資金流",
-      "score": 0.0,
-      "companies": [
-        "聯發科"
-      ],
-      "source": "自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mOVlCYmFOMjNRS3VDeUVmSlhqQ0FjTW1JY0tnUGQtRFZKZmJvS003N0xJcHl1MGNBb1FNdl90OVZUYVp2VUpvTWRSUl9GLUV6NkNBaDVzamc?oc=5"
-    },
-    {
-      "id": "rss-2f6327c03b46",
-      "date": "2026-12-15",
-      "time": "03:00",
-      "added_at": "2026-12-16 00:05",
-      "title": "甲骨文、美光本周亮財報4.8兆資本支出牽動一票台系供應鏈鴻海、廣達都上榜- 日報",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "財報與資金流",
-      "score": 0.0,
+      "category": "各國金融體系",
       "companies": [
         "甲骨文",
-        "美光"
+        "CoreWeave",
+        "Applied Digital"
       ],
-      "source": "工商時報",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42TV9TY0hoR3o5RXhmR3JBQkxNVUp5dDBWNDVSRUJnTjRHaFVPRXF5Y2NFSDQzcVk1ZFB3SHhROGo3UTk2RUFWN0xhcmpabi1RSVNDRHo1TkRFbEdtcEVZ?oc=5"
+      "date": "2026-12-10",
+      "id": "2026-12-10-ai-credit-spreads",
+      "rationale": "信用市場率先反映AI融資壓力，借貸成本上升將拖慢資料中心擴張，偏利空。",
+      "score": -2.0,
+      "source": "AInvest",
+      "summary": "分析指出甲骨文五年期CDS在12月10日前後突破400個基點，資料中心專案債利差三個月中位數擴大118個基點，CoreWeave無擔保債利差擴大557個基點。",
+      "title": "AI債券利差擴大，甲骨文CDS一度突破400基點",
+      "url": "https://www.ainvest.com/news/which-ai-companies-default-before-2028-the-spread-between-borrowers-tells-you-2612/",
+      "added_at": "2026-12-15 22:59"
     },
     {
-      "id": "rss-e553ef2d30a5",
-      "date": "2026-12-15",
-      "time": "08:03",
-      "added_at": "2026-12-16 00:05",
-      "title": "美股三溫暖！費半「震盪500點」失守9K 甲骨文財報報喜盤後彈4%",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
+      "category": "AI 資料中心建設",
+      "companies": [
+        "Nscale",
+        "Anthropic"
+      ],
+      "date": "2026-12-10",
+      "id": "2026-12-10-nscale-pause",
+      "rationale": "大型AI園區因融資未到位停工，顯示資金而非需求成為擴張瓶頸，利空資料中心供應鏈。",
+      "score": -3.0,
+      "source": "AInvest",
+      "summary": "Nscale因專案融資尚未完成，暫停西維吉尼亞Monarch園區建設；該案Anthropic承諾約445億至450億美元、首期460MW，園區潛在規模8GW，融資完成後預計2027年第一季重啟。",
+      "title": "Nscale暫停Anthropic西維吉尼亞園區建設",
+      "url": "https://www.ainvest.com/news/nscale-paused-an-8gw-campus-with-a-45-billion-tenant-still-waiting-is-ais-binding-constraint-money-rather-than-demand-2612/",
+      "added_at": "2026-12-15 22:59"
+    },
+    {
+      "category": "各國金融體系",
+      "companies": [
+        "輝達",
+        "台積電"
+      ],
+      "date": "2026-12-10",
+      "id": "2026-12-10-fed-hike",
+      "rationale": "資金成本上升壓抑高估值AI股與資料中心融資，利空科技股與台股資金面。",
+      "score": -3.0,
+      "source": "GogoJungle",
+      "summary": "聯準會12月9日（台北時間10日）一致決議升息1碼，聯邦基金利率目標區間升至4.00%至4.25%，利率點陣圖暗示2027年再升2碼。",
+      "title": "聯準會升息1碼至4.00%–4.25%，點陣圖暗示明年再升",
+      "url": "https://www.gogojungle.co.jp/en/finance/navi/articles/135128",
+      "added_at": "2026-12-15 22:59"
+    },
+    {
       "category": "財報與資金流",
-      "score": 0.0,
       "companies": [
-        "甲骨文"
+        "台積電",
+        "鴻海",
+        "廣達"
       ],
-      "source": "TVBS新聞",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1RHFnTS1PLWRGb1JBVmp0b3hNdjlvdExxYTZBWUJhbkMzd2RDbldNa2UyOGZNRFY3VklZU2VSSTVPeXFNZE92WXFfWTQ5Tlk?oc=5"
+      "date": "2026-12-09",
+      "id": "2026-12-09-taiwan-exports-november",
+      "rationale": "AI伺服器與半導體出口動能強勁利多台股，但未達預期與出口管制陰影限制漲幅想像。",
+      "score": 1.8,
+      "source": "民視新聞網",
+      "summary": "財政部公布11月出口927.3億美元、年增44.8%，連37個月正成長；前11月伺服器出口首度超越半導體，但出口低於財政部與市場預估，官方提及美國先進運算晶片出口管制收緊為因素之一。",
+      "title": "台灣11月出口927.3億美元創次高，年增44.8%",
+      "url": "https://www.ftvnews.com.tw/news/detail/2026C09W0631",
+      "added_at": "2026-12-15 22:59"
     },
     {
-      "id": "rss-1ec25fcc7581",
-      "date": "2026-12-15",
-      "time": "21:10",
-      "added_at": "2026-12-16 00:05",
-      "title": "甲骨文業績報喜！股價卻漲不動 原因揭密",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "財報與資金流",
-      "score": 0.0,
-      "companies": [
-        "甲骨文"
-      ],
-      "source": "鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94NXlzQ0VPZnZkT0VDUnEwdWZOeHJobFZtVk02XzNrMHVvZ1lWUmNLYW83bzlPS0dYQm12WTFPSGRxRUZjaDRGU3ZFTFZ2Xy1VQlpGczFLZXNRSkpv?oc=5"
-    },
-    {
-      "id": "rss-51ecdd0efb9b",
-      "date": "2026-12-15",
-      "time": "17:00",
-      "added_at": "2026-12-16 00:05",
-      "title": "G20「川習四會」　可望維持關稅摩擦降溫",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
       "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "ETtoday新聞雲",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FSDhpWlhKWTlaVlQwWFp4UFNXZUZBSVJHOUJaWFYyejlPNGljeXBFT3R0Mnh0RUdqbXJ5Q2VsYXZwbGUyUno2WHNtNllJOHfSAU5BVV95cUxQSlVjY0N2dmVrN09OWlpwalB0aUctdS11Z2hyNlN4TndTNWNaUndMRGx0NDY0SGpJSFlGdW9mTURIM3hES0dOdVRuUFRjbWc?oc=5"
-    },
-    {
-      "id": "rss-5840ad481405",
-      "date": "2026-12-15",
-      "time": "11:31",
-      "added_at": "2026-12-16 00:05",
-      "title": "台積電又被川普點名！專家：贏家是魏哲家和台灣供應鏈",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
       "companies": [
+        "ASML",
         "台積電"
       ],
-      "source": "三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9zSUR0MVljOGtYcFVNX21BRDBGWUdNWFRuX2dJMWJsT2xTVjZPYXo2SGkxOF9Ra2trT3JodnNiRTlPSGRZOWxvd0pqWQ?oc=5"
+      "date": "2026-12-09",
+      "id": "2026-12-09-eu-diversifyeu",
+      "rationale": "歐盟供應鏈多元化增加貿易政策不確定性，但長期可能為台廠帶來轉單機會，短線小幅偏空。",
+      "score": -1.0,
+      "source": "Le Monde",
+      "summary": "歐盟執委會12月9日提出DiversifyEU與ReadyEU計畫，盤點941項高度集中供應產品，優先項目包括晶片設計軟體與主流半導體，意在降低對單一供應來源的依賴。",
+      "title": "歐盟提出DiversifyEU，劍指晶片與AI依賴",
+      "url": "https://www.lemonde.fr/en/economy/article/2026/12/09/stephane-sejourne-european-commission-vice-president-the-eu-wants-to-be-able-to-respond-to-commercial-threats-with-a-strong-message_6799696_19.html",
+      "added_at": "2026-12-15 22:59"
     },
     {
-      "id": "rss-8c31262fea8a",
-      "date": "2026-12-15",
-      "time": "09:31",
-      "added_at": "2026-12-16 00:05",
-      "title": "這次不喊偷晶片！川普G20點名台積電、讚魏哲家「了不起的人物」",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
+      "category": "各國金融體系",
       "companies": [
-        "台積電"
+        "台積電",
+        "輝達"
       ],
-      "source": "Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxQa3Zpdy1sSmtzU1B2SHZxQlUwRGFEaVZsUURSYk02YVhEN1VxXzB2bzVyVzdSRUY3dm1KRjAxU1hYZnptSmlPM09Ba1RUb3JGYjRVVFQ1cmZ4YzFpdWdqaFdCM3FBMkZCR0hZaU83UXNfdk9lZzlmVkRsdTBVNDFZbHZwS2xibVgzU1B0anFTN0Y2QUowWEV5WUZ0UWQ3NmdDQWtwR2xyOU5QQWpYZHd2SjdqbGEzdnB6aVF3ajdSNUxvMkFxd3BxWkEwS2xicGtNU0tWcGdCYTJncm9qZ2t0ekJEYllENjVOZ0oxS1pLSUVPc0VZNEVqczJrck0wel9QbTJudDN1b1NuZHQ1bDg2UWZBRHNuaEUxR3BpaGdPQlk0VXBCeVp6WUVQVWhnSDR5M3hyUTN1WlRIV2dpSEF1TklwLXE2VzFGZURJNzBGalVHX05pdHRPQXR5Y1BLUHpMSmVrRHo4bDJVMl9ud09BMnFMSV9YRzZpSDdV?oc=5"
+      "date": "2026-12-09",
+      "id": "2026-12-09-yen-161",
+      "rationale": "日圓套利交易平倉風險與全球債券殖利率上行，壓抑風險資產與AI股估值。",
+      "score": -2.0,
+      "source": "鉅亨網",
+      "summary": "美元兌日圓12月9日突破161，10年期日本公債殖利率升至2.685%，市場幾乎完全定價日本銀行升息至1.5%。",
+      "title": "日圓貶破161，10年期日債殖利率升至2.685%",
+      "url": "https://news.cnyes.com/news/id/6687563",
+      "added_at": "2026-12-15 22:59"
     },
     {
-      "id": "rss-e514dfdcbfb3",
-      "date": "2026-12-15",
-      "time": "18:30",
-      "added_at": "2026-12-16 00:05",
-      "title": "川普G20晚宴開嗆！不尊重在場部份領袖｜英相柏南示警！數週內AI恐引發危險事故｜2026/12/15 中央社全球晚間新聞",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
       "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "中央社 CNA",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12WDBreURyMkY5X0dtMFp4SkREaU9STUkxdWhGWGI5MkpuODF3dzlSeUNjU0ozcU1UQjg5Wkx6ZWdQVExrTUtjTFZ3TG5zQll4Sm9ocnFkRXgtTVE?oc=5"
-    },
-    {
-      "id": "rss-a8dc54148e56",
-      "date": "2026-12-15",
-      "time": "07:47",
-      "added_at": "2026-12-16 00:05",
-      "title": "G20首日交鋒！川普點名魏哲家盛讚台積電 反遭習近平當面嗆關稅",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
       "companies": [
-        "台積電"
+        "輝達",
+        "ASML",
+        "應用材料",
+        "中芯國際"
       ],
-      "source": "UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jSEs3OVdLeGxFelBqVkQxc3RSX1N3WEFjSEtQNThTSjROTDVuTXNlQlBKSGdrc0xrUnZ4bEgwM2lwSmFvY3h0TFlscHhWNk9s0gFWQVVfeXFMTi11SUFRMU9IRnEwXzFUN1ZTSURCS1NDUlR3NkViQkV6Zkk3MHVPRGV5ejZMbEdZYUpWcUM0U1VweHFRc2lSdG84QURBaENpeUw5c29aSWc?oc=5"
+      "date": "2026-12-09",
+      "id": "2026-12-09-ndaa-chip-bills",
+      "rationale": "出口管制由行政措施上升為法律，政策調整空間收窄，利空輝達、設備商與中國供應鏈。",
+      "score": -2.8,
+      "source": "長橋證券",
+      "summary": "美國國會公布2027財年國防授權法案妥協文本，納入MATCH、AI OVERWATCH與Chip Security三項法案，管制範圍由高端晶片出口擴及半導體設備與第三國轉運，仍待兩院表決與總統簽署。",
+      "title": "美國國防授權法納入三項對中晶片管制法案",
+      "url": "https://longbridge.com/zh-HK/dolphin/post/45703623?channel=n293100682",
+      "added_at": "2026-12-15 22:59"
     },
     {
-      "id": "rss-210fe1a7326c",
-      "date": "2026-12-15",
-      "time": "19:50",
-      "added_at": "2026-12-16 00:05",
-      "title": "川普G20拒邀IMF單挑北京！美中貿易休兵期有望再延長？專家剖析美三大要求：中共產能過剩死結短期仍無解！｜#財經新聞｜20261215(二)",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "新唐人亞太電視台",
-      "url": "https://news.google.com/rss/articles/CBMigAZBVV95cUxOM21ON3EwcHNocm9WVEgzdzhJUDk2YVRhQVJvSUhWajgyMVJfNXJmRDN4b002cG9sbjVrRl9lM0dIbE1zTEJRcmxWQXlNYVdldUZxX1FEa2d3a1Fta0J6VkFKMmxnYVpiYVV4MmZUN0ZpVkZSOW5vd3doNUgybE1Sd09QZXFmQjFta2FyY0tnNUg2bC1lc2NTVDN6TjdhY3AtSUhMcE1JOXNPYU9WS0N0RDZFbEpIeXc0OWZlWG5Wc2NTY2xqLXQyaHdBSXFLU0g0Tk5HNU5TRU83Q3lrZEhyVDFiNnRCTEYwMFFpWElpb3FhY1BfTTR5ZGk5VWV4WkktYWZZT25XdmN6dEtoT1ZkRUtvNVBiNDJIRXBXZVBoMUlFOTZyRXk0Q2ZkajlMR0syaW9URW1IaDVsNWo0dFB6M1IxbzJFRzZwLVpuak80WjNzMFpOQXpKdzNiOGd5em80VEZTUjVsdVp4VGoyRXBMekFiMjRyMVpMVG9hVjNmcjdGZnd6cnJJeEEydVotWU9wSjNFRmpKbEhackxUVlJkVnV6YU5YNGxsSV9CbjhqdlVRR1R6akEweUV3NG1URmpaMWxlaW5oYUJkVDRYZkZMb2UtN1pRNlpTd051RmM2YnlpenB1eC1JdzVMMlVpWkRMdVlGUlY3Y1R1VWdRRURmU1NxNE1IR2ItaWtuc1IzR3dieEhReEswaFY2MWh4T0lLMTR0bHdpN3FMZUxxeWxVdWVrdWlMaDR2S1lOeGhMMEZpdU9lbERVSXRocjM3aXktVEExdjFtNzM3eDJ0ZVlPcHU4LXBLbW9BSkdNcXFGd0N3SVl1WEdGbmRJSlVRYnVNc2RTZ2hHZ1VGMjF5NzhHSG1JSTNfd1pZRnVfVVQ5UzZRSGJKRFFFeG1ZemhMOHRwaTF5OFp4NXpLbXNXTjBNS3NvWVdOd2VkcnlVeC1fc0NlQnpiUnRXdWkxaHBYN2l4dkxWNnZwc1hpclNZdngwMmE1aUZxOXNOODRnUFprd0g?oc=5"
-    },
-    {
-      "id": "rss-5f7a81d585ff",
-      "date": "2026-12-15",
-      "time": "06:53",
-      "added_at": "2026-12-16 00:05",
-      "title": "G20邁阿密峰會開幕 川普力讚關稅帶來繁榮、習近平批保護主義",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "品傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MUUJ6S2Zvc1d2TXdHaDQxRWVoU3BLM3VJbk9UM2FNMG1QMTcxV3JnM051TWNEemJSZFFiMzA0REZiSVdXUTlrTEVCbFFKVjA?oc=5"
-    },
-    {
-      "id": "rss-95a680defede",
-      "date": "2026-12-15",
-      "time": "06:45",
-      "added_at": "2026-12-16 00:05",
-      "title": "川普G20當習近平面盛讚魏哲家！搬出台積電秀關稅政績",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
+      "id": "2026-12-10-us-cpi",
+      "date": "2026-12-10",
+      "category": "統計數據",
+      "score": -0.6,
+      "title": "美國11月CPI月減0.1%、年增3.7%，核心年增2.9%",
+      "summary": "11月CPI月減0.1%、年增3.7%，核心CPI月增0.2%、年增2.9%，全數符合市場預期；整體降溫主要靠汽油大跌，核心年增仍高於9月的2.6%，離Fed 2%目標仍遠。",
+      "rationale": "數據符合預期未帶來驚喜，但核心通膨未退，支撐Fed延續升息路徑，對高估值AI股評價偏空。",
       "companies": [
-        "台積電"
+        "聯準會"
+      ],
+      "source": "中央社",
+      "url": "https://www.cna.com.tw/news/aopl/202612100353.aspx",
+      "added_at": "2026-12-15 23:34",
+      "time": "21:30"
+    },
+    {
+      "id": "2026-12-10-us-jobless-claims",
+      "date": "2026-12-10",
+      "category": "統計數據",
+      "score": -0.2,
+      "title": "美國初領失業金19.3萬人，續領降至逾3年半新低",
+      "summary": "截至12月5日當周初領失業金19.3萬人，略高於預期19.1萬人，仍處1969年以來低檔；續領失業金166.1萬人，創2023年3月以來最低。11月非農就業減少6,000人、失業率4.0%，呈現低裁員、慢招聘。",
+      "rationale": "勞動市場接近充分就業，Fed無急於轉鴿的理由；就業未崩也支撐經濟韌性，多空大致抵銷、略偏空。",
+      "companies": [
+        "聯準會"
       ],
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ZaTFXSVBMTms0SmlVTHZxTUFZNTVSYnZIeW0yZXZXd0ROOHFIRmc0aU1uQ2tlck82UlZNbHo0dWRTN0J3NHBHY2FQQVBXMW8?oc=5"
-    },
-    {
-      "id": "rss-346d236eeee7",
-      "date": "2026-12-15",
-      "time": "13:53",
-      "added_at": "2026-12-16 00:05",
-      "title": "川普 G20 拿台積電替關稅背書！習近平同台唱反調",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [
-        "台積電"
-      ],
-      "source": "鏈新聞 ABMedia",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vYmI2Y1NoeVRKa0JMYUVOVlNLQTdKQ3AzdzBlaUEySlBHVVBWWmNUMmRIeFBOWDR2ZThZX1ZNTDQwbnplODZyRnRJNEZxcFM4Unc?oc=5"
-    },
-    {
-      "id": "rss-1f06f03c90b9",
-      "date": "2026-12-15",
-      "time": "01:38",
-      "added_at": "2026-12-16 00:05",
-      "title": "川普才誇關稅有功 習近平G20接著反駁：保護主義養不出新產業！",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5fOUtMbU15UDc5SjVPV21SdUxlZDI5NUF5d1BjYWVuUVBfaG1YYUFHYktHS2hmOGkzQjJXNUU3c2NLRzg4Yk5yTURlNDJLanc?oc=5"
-    },
-    {
-      "id": "rss-9f30a64559dd",
-      "date": "2026-12-15",
-      "time": "16:16",
-      "added_at": "2026-12-16 00:05",
-      "title": "美國與印度、越南達成貿易共識 關稅仍存變數",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "Taiwan News",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kOEdDZlBXU1c2M3RJaS1MdEMtUTlSMmFSekUxaWwtdnVrelJORzlmRHFuS2pyWHFmTTRvdDJpWFNaNEdxSGZJSTkwZ0s3T0NBSUlyVkNBd1k?oc=5"
-    },
-    {
-      "id": "rss-ee7ac7ecfde9",
-      "date": "2026-12-15",
-      "time": "09:28",
-      "added_at": "2026-12-16 00:05",
-      "title": "1151215《今日國際重點新聞》",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "台灣華報",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5HUnc1RUNyQU9ocjZDNkQ2RFJrdV95cGJ2THVIaEl6YTl2Z1ltUEFpeXBLMXNHcUZyLWVyX2tkWHpNb0ZsbkJVM1NnU20ydHBvZ3RQTE1renNVeThWY19qR0o0Q3ItN2VCVHp0SkdGaXIxN3F5NFdzZWRSRXI?oc=5"
-    },
-    {
-      "id": "rss-87e193cdb344",
-      "date": "2026-12-15",
-      "time": "23:07",
-      "added_at": "2026-12-16 00:05",
-      "title": "〈專文〉G20峰會習近平高喊反保護主義、川普簽印度5000億與越南192億大單",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "蕃新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXT0hmeHdmdk05RThndE1jeEhBNzN3Y0ZUS3BiTUNzbExNTGtYMGUxVXlDeDJpVmpTSjNlU04zNFpWYkVzYk05OWxBSF82VV9JQmc?oc=5"
-    },
-    {
-      "id": "rss-ee07f14288b6",
-      "date": "2026-12-15",
-      "time": "10:45",
-      "added_at": "2026-12-16 00:05",
-      "title": "印度商工部長稱手機輸美維持零關稅",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "優分析 UAnalyze",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZdmlLZ3BtQmhQLVFGZE4tcE5pSFVHX2tONXl5TVQxaGZuWldHWWh3MTY0a29yeXFCT19POGpncm5HdWp4enZlcHN0dU1SMTVNTTJld21B?oc=5"
-    },
-    {
-      "id": "rss-c16a62a38d86",
-      "date": "2026-12-15",
-      "time": "06:53",
-      "added_at": "2026-12-16 00:05",
-      "title": "G20邁阿密峰會開幕 川普力讚關稅帶來繁榮、習近平批保護主義",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "蕃新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1sZ0hGYlpJaHBJU0Voc1I2U2ZieEdkbldFNFVDUXliVHBJZ2tJRWdMNHVsZGNWME1KNXBGTVZLUC02NzRpODVqbDZ2WWZtemdUMnc?oc=5"
-    },
-    {
-      "id": "rss-cc2e7c6b5e6e",
-      "date": "2026-12-15",
-      "time": "18:20",
-      "added_at": "2026-12-16 00:05",
-      "title": "AI市場疑慮再起與美元走強 拖累亞洲股市全面下挫",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oLTFRMjRzZjlOQ3J2eFRGOVk5ZkI1dEhtMDU2UGZ4V3BGUW52a09MSVRQTnV4eS12TXpCLTJ1N054cGE0MElBVnU4dzJxLVdnaFhBLXhlMV9lT1RFWnJaMFllbXNOZw?oc=5"
-    },
-    {
-      "id": "rss-83bd5043b6be",
-      "date": "2026-12-15",
-      "time": "07:56",
-      "added_at": "2026-12-16 00:05",
-      "title": "黃仁勳獲邀但不出席G20晚宴！ 彭博：低調留在「這裡」辦公",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "TVBS新聞",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwOWhFVHRLdFV1RGNpXzJoTnlBSlU5cks0VDZ6bGVHZHNMNXFSTjN4Y21sekNzRElHYmZGSVNLemxHT01MM2dFMG5udjhIMGM?oc=5"
-    },
-    {
-      "id": "rss-a33094d0d042",
-      "date": "2026-12-15",
-      "time": "18:56",
-      "added_at": "2026-12-16 00:05",
-      "title": "美國PPI數據公布前，金價反彈向3700美元靠攏",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "統計數據",
-      "score": 0.0,
-      "companies": [],
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV0lER3JVMExYTGFmTkRGdmxPM1hMa0V1QUk5dU0zLTRzUENEWmhheGNUM0Y2NHgwdlBFdVZod1c2RzYtVlM3N0xWMk1Kb3RxTVh6b1BFUklkMWEyT2dGeXBMUllTWkJjTlU2d1JadnFhRXVwMzZLeDJKTXhSYmNRMXllUURXREdDbDItUndwYWI5ZUd0WU9BSXBKb0FFNGZQbU1ObVU1aDhqWmN5ZzhCSjFZWTQ1Sm5tOGc?oc=5"
-    },
-    {
-      "id": "rss-cb477ab126fd",
-      "date": "2026-12-15",
-      "time": "10:51",
-      "added_at": "2026-12-16 00:05",
-      "title": "美國PPI數據公布前，日圓走軟，干預風險升高",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "統計數據",
-      "score": 0.0,
-      "companies": [],
-      "source": "www.tmgm.com",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOWRlYXNoMU1NeFpNaE9odWNCb2RxLWR5elBFUHdISTZMMkNhMVlZbnlaZE85Vkw3empCSUp6dllYWnZDQWlJbU5McTliakJCSVVNSmhWS1JEWmxCMWd5MGMteHBRRC1LWjg4Nnh6RU1RdmFVQXozdnpuTFFVV0Vkckh6b2hIRlhTWmJyaHdSc0pmNWl4ZnVTWGhVdjJBejkwRU9SX2wzaGxwX2F6N0hMY0lOV0hSNVU4WFdKNnlkVXVIVC1uWTQ2Vmw2MHE?oc=5"
-    },
-    {
-      "id": "rss-b692c3c8fd55",
-      "date": "2026-12-15",
-      "time": "10:34",
-      "added_at": "2026-12-16 00:05",
-      "title": "日圓在美國PPI數據公布前走軟，干預風險上升",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "統計數據",
-      "score": 0.0,
-      "companies": [],
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQkJQV2NJT29TM3pBQWY4ZUZHN1J4VmJGVFk5ZGg1Mkp6VHEtQmlxNXlPMmV3azhMVFZtWV9BbDVwMVNrMERPT1p4YWtjWHpiZU5TVnFyOGpYLXJwVDBzaGVVX1Y2YWdNNDZuMGwzRzhPREJRMmUxNlowYmVRN0JUMWM2UE5Eby1UQjkwQkVqT2Y1bUZZWHlPR1hTcTdSSmpHUHV5Ui16SkRTcWJfQWxyQW01eVdISkpDOHhaSkZBOA?oc=5"
-    },
-    {
-      "id": "rss-0496348820b3",
-      "date": "2026-12-15",
-      "time": "22:16",
-      "added_at": "2026-12-16 00:05",
-      "title": "消費者鬆一口氣！美國11月PPI月減0.1% 核心PPI月增0.4%",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "統計數據",
-      "score": 0.0,
-      "companies": [],
-      "source": "UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBoWWRIX3h5bzFEMmdkekdNN1FuNm1JbS01MGlNbGVYS3diTVVOX29VQ3dfdllEUFY2ZHhmalJIS056QldZYU9aeVRndmlSdVVx?oc=5"
-    },
-    {
-      "id": "rss-6ebcb92f7c9f",
-      "date": "2026-12-15",
-      "time": "22:55",
-      "added_at": "2026-12-16 00:05",
-      "title": "美國PPI數據好壞參半後，歐元小幅走高，歐洲央行決議即將公布",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "統計數據",
-      "score": 0.0,
-      "companies": [],
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOUzBYbTU4N05RbnVscVpVb25pbWJaRDJsbTU1cjhSY05KcjdVQXFHRGRESmM2ZlNiNktsb2haOGJkYjhaNXZCUGhGcG5qdkxjSWFScURyN2ZCU09JcjQxQ19qSzJJakJTU0l3eTZESFF2czdNbXp3cEd3WThnMTRNZFU5QzFLTktVYno1clE0OXo2UDJWOUR6S2NNclU1VnRfakdqSEJFNnprQkpkcXBLZXlWZ2hfOWY5TUY4WU1uNFFULXlaMUN3QUF5SjJIOVgzV1J0eVd4WUxqZ3J0SzZsdm92d0toNzdHd1A4clNLNzJPQkNWSTJnYWFxZFNqaFVlUWJ5Um9B?oc=5"
-    },
-    {
-      "id": "rss-80b28397b96e",
-      "date": "2026-12-15",
-      "time": "06:25",
-      "added_at": "2026-12-16 00:05",
-      "title": "中國11月零售銷售料放緩，美國PPI等海外數據密集登場",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "統計數據",
-      "score": 0.0,
-      "companies": [],
-      "source": "BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56RW5aY3ZhdEkyYTlMVHNYc1FaMmlJR09YdzVJOG5tZkNRWkdWcmplQlFkeVk1MlhVRnZZWnVlSXVFVE9QMFJpajBDbWpCVjlFb2RnbUxJLWNiN2VBZVowbWdXeVBPZmJyM1ZxMEc1X0szb2ZfYThBRTJn?oc=5"
-    },
-    {
-      "id": "rss-07196ff7f830",
-      "date": "2026-12-15",
-      "time": "22:41",
-      "added_at": "2026-12-16 00:05",
-      "title": "美國 11 月 PPI 月減 0.1%，核心月增 0.4% 高於預期",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "統計數據",
-      "score": 0.0,
-      "companies": [],
-      "source": "鏈新聞 ABMedia",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uZDE3cGlaLW1XUWdXWXo2OGNFajhMX3VQUld6d2R0MHMySVl2WHRUSVgwX2sxaHBWcFU3U3VpUGNwY3l5cERidFNnVEZWYzF4SFdaZ05Tb1NGUQ?oc=5"
-    },
-    {
-      "id": "rss-9d40c2c197c0",
-      "date": "2026-12-15",
-      "time": "19:40",
-      "added_at": "2026-12-16 00:05",
-      "title": "關鍵英國數據公布前，英鎊兌美元走勢脆弱",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "統計數據",
-      "score": 0.0,
-      "companies": [],
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVC1aOEhaR3kxVVBkUkVkbjczTkpMQVlwZVFxdVhNMFozNUZjMVpHemZsYjM1dkRub2l4MEFNMlNRLVlRWFZIVVl5NE5YZTl0ZzdSM0VOZ1FEMkJ0RWYtbEREQ29ncnRTNjlkREZsdkZpcGpsZGlkdXdabEVwZ1RxcGVmaWEtLW9zUnc3ZG9SX3Q3ZmFsdDRwWTR5bmJvZGk0OG1Qa25LSFhKR0RHdlJEOWxOSEZfaGZOYmVac3luNFpXcXlyYVYxWVRB?oc=5"
-    },
-    {
-      "id": "rss-b9571ac34f50",
-      "date": "2026-12-15",
-      "time": "07:28",
-      "added_at": "2026-12-16 00:05",
-      "title": "金價因美聯儲鷹派立場大跌至3,650美元附近，美國PPI數據即將公布",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "統計數據",
-      "score": 0.0,
-      "companies": [],
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQcnhIU0wzNnp0Z1dPTDRWS1MwMUhGOWVDeGNZWUFtUVBEZnFLbmVVZlpGd3pTVFFrdVVBUWhuM1BFTUxCbVo5bmVJa29jUjhwbVBNT2FNR0I3NjdpLXBlSGlFOENFbTlHNWFCOVpWMFlYeUJnNjBLMGplVWxEdVlyUmUyV2dlSVlOY1JjaFZXazRYdG02czByUFpOOU4yUjdTbW1hbUk1eHBKNER3QUNhY1pHQXdtMlhyRzUtVERiNjUzUXBwWkI4ZFJ2UU92YVI3Y3N1NmJFUUVaN1JjdllZV0ZEN3BzcExvdms4MW9n?oc=5"
-    },
-    {
-      "id": "rss-23b44fcbd38f",
-      "date": "2026-12-15",
-      "time": "21:03",
-      "added_at": "2026-12-16 00:05",
-      "title": "加元測試21個月低點，美國PPI和加拿大央行麥克勒姆講話即將登場",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "統計數據",
-      "score": 0.0,
-      "companies": [],
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNT1dxMW82ZzkxMUNVMk1mVGxYU1UxVk9pT3pBUUJLdkNpRzVlM0Y3SVhqN3FzRmdtdUxCMFRMbHVWV1dkb0lwMnkzVS1YYWoxTU5OR3hrUHFfNzRRa2dsVTgxWlg2X0hGb2R4dktzZDM3aGZONGNxVUFERVZzaDUwWi1YT09ROWF3WjV4MU90TnhJVkw1RmV6RlBUTlVJQzJiNTdISExfSlJVbU5wdkZ5MjlWX0drVF9lZjN1SHY3STNMREw0TzBPSHhSYnUzc1dYaU5QNzhGQUhqUUJrU3dBcGV4UnItdw?oc=5"
-    },
-    {
-      "id": "rss-d66fc44bac29",
-      "date": "2026-12-15",
-      "time": "15:32",
-      "added_at": "2026-12-16 00:05",
-      "title": "英國勞動力數據疲弱後，英鎊觸及1.2820附近的20個月新低",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "統計數據",
-      "score": 0.0,
-      "companies": [],
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZHRsb1dJZHhVa1JFc29BZEsyWlB5NmlibXZ6ZGI3R1kzLXBWSHJEczRGR0pDd2pNM1ZBWk5tTlZzSFZUZGdTUzdvdjZtLWdzb09SZ3hhaTY0VzlDNjhGeVV4VXpBUnhhc3BuLXE5a2lkSTVkWmlGdXc0bmU5aERKV3cza25pVjVvb19IN09FcjRoSnF5ZEZHcEJ6QWVuUGFIZ09VLTZyWlVwNTFrY0xLcGVwMzlPY3ViN2k1MEFqYm5MMjNxNklv?oc=5"
-    },
-    {
-      "id": "rss-6d7d1820f8ee",
-      "date": "2026-12-15",
-      "time": "15:20",
-      "added_at": "2026-12-16 00:05",
-      "title": "英國失業率上升，英鎊兌日圓走弱",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "統計數據",
-      "score": 0.0,
-      "companies": [],
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkZLeEd6U3UyQ2Y3UThrTFFvaVp6XzVVLXk4SmlUbk55WU94S1ZOLWphT2pvdnRHWU01X0xQc0xtREJNYUR6V05qc0FEWmJEcEtBallpSVlNZ2pIMl83RTJBRlNjZE5HZVI1TVpaVG9vNmFQMnNhYi00TGtUOXRXQkZrNUZyckMzVzBsZzU2akFNV1RBaTFES3BfSEVXT0F6OWs1cw?oc=5"
-    },
-    {
-      "id": "rss-de7036189680",
-      "date": "2026-12-15",
-      "time": "22:26",
-      "added_at": "2026-12-16 00:05",
-      "title": "美國11月PPI月減0.1% 核心物價卻升0.4%",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "統計數據",
-      "score": 0.0,
-      "companies": [],
-      "source": "享新聞",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTNFRFRk1JOG5UQkowMGhPMm9sNGZxbWl3ZmUzc0E1X0VXcThRWDVvSXNweUxUcG95dS1oeVlPc2NOcnRDeTdCdExKcEtEQQ?oc=5"
-    },
-    {
-      "id": "rss-1b0daa02474c",
-      "date": "2026-12-15",
-      "time": "16:00",
-      "added_at": "2026-12-16 00:05",
-      "title": "今日外匯：生產者通脹數據公布前，美元延續上揚至21個月高點",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "統計數據",
-      "score": 0.0,
-      "companies": [],
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOclM2ajl1MWxydzFsVUJGeF9La2hXMWtCTTJlTFNwMHpKc09qVDV1eGVvWFlfUEFKV2lPd0J5SWxsUktXazBOVDdCXzd5b1RjMkIwZHQyUWJUcmxKTXQ4bzJERGd0M3pzX1lmdVJOTVdpUUtYYkR4TEZfblBsOFpDWWZxWHNKd0Q2d2kzR3B1Qk5HcWpkdnh4ZkJpdEU0QS1TZDJ5UGJDbFNzWGtvUms0X0hfVmVkY1cwQU1wT3MtRUFCQXpTSl80d2pGSnhBeFRwUnAtX2Y3QlpRR1prWTVzNGh0ZVlKUQ?oc=5"
-    },
-    {
-      "id": "rss-3e52b88be486",
-      "date": "2026-12-15",
-      "time": "21:36",
-      "added_at": "2026-12-16 00:05",
-      "title": "美國11月生產者價格指數同比上升5.7%，預期為5.9%",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "統計數據",
-      "score": 0.0,
-      "companies": [],
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbzV0UGRwZkp6d0xMUHpSQ19Cblk5TFllb19aLUZ5dGRVS0VjMVF0M1BmeHJVWlpuRE5KSU4xOHQzbGFma05fR2hBczI4eVZxSlhhZk1YeFd1LWVGQXprcHViTjBCN0xvc1VpSFRzMkFyeWFjNDVGbXhpRWRnUjNDVTBNenI0cU9Odk9WRWxoa3FQMmVRSjNoZGxSbGwwbVVYZE1aekZjaWF6MFNUTDRkRFVfazNWOG9fNUJxclp3?oc=5"
-    },
-    {
-      "id": "rss-e7afa942f802",
-      "date": "2026-12-15",
-      "time": "19:38",
-      "added_at": "2026-12-16 00:05",
-      "title": "美元：漲勢看起來過度延伸，但回調可能幅度有限- BBH",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "統計數據",
-      "score": 0.0,
-      "companies": [],
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPd1A5bDBxS0pvbEJGTDB0QUotUkZDTHdGek42OW0tX0FuZlhDWldKbUtZdUlnWE95dVJZalUxNUtQMUowTWd3c1ZaNDV6TEEyb0RfcGs5NS1PSklxZzUxakV3RnA0YmpsY0MtTUl1RktheUxjVzhnbnBPSDZKWXlfUkM3UzgydC1tczJycmVBLTFJTUxQOXRtOGFVSDRFblNmQmlhdG1fM0xLbFpNczg0bEVrRzR2Zmc?oc=5"
-    },
-    {
-      "id": "rss-f8931e3ed3c8",
-      "date": "2026-12-15",
-      "time": "15:03",
-      "added_at": "2026-12-16 00:05",
-      "title": "4.7%: 英國失業率在截至10月的三個月內意外上升",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "統計數據",
-      "score": 0.0,
-      "companies": [],
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaWVKZzF3bWVfR1ZhTWVndGxIVXV0US1tRGFNZ3ctY0NLaTlwOUhGdHkwWTFkRHZYT1FFcV9INm9EcVZGQ3JBNUFRZXUwWWtnTVRTMzE1XzQyZEQyVDZVVGpKQkpNVEpORUpYNEdGbmdMaEdBc1JLRjQtM3NVeUlqZFlrYVV5WnNhMVBxbWpXcWJ1cnJNUDFfQUhRa3ZnQ2VZU1VPbVBXNjlfMXFDTnVNVlc0M2stUGpnN1E?oc=5"
-    },
-    {
-      "id": "rss-644214020905",
-      "date": "2026-12-15",
-      "time": "21:22",
-      "added_at": "2026-12-16 00:05",
-      "title": "美元：年底前或將進一步上漲- 荷蘭國際集團",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "統計數據",
-      "score": 0.0,
-      "companies": [],
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWEt5dGJZVnVLclR6LWtoaEU3WGRULTdSSURGbW5kZjJ2ZWJCdGpPV252SldKM2pNcDBNM1JJdEctZWNZTmRuRUV4YVh3ZnV4cjNiSzE0Q291SjAyeUpXRXpmblNCRTZ3ZWlBS1JxZGNsVjRNdDVhdGg3SzFVNnVLRklEUWpRcUtrcHUwT0p5bnV3MTRzSWYtZll6OEQxQ0oyNi1BdlpZeWxRMlZHOHY5VzZ3?oc=5"
-    },
-    {
-      "id": "rss-d037e73c7b95",
-      "date": "2026-12-15",
-      "time": "23:23",
-      "added_at": "2026-12-16 00:05",
-      "title": "英鎊在英國通脹數據和英國央行決議公佈前難獲動能",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "統計數據",
-      "score": 0.0,
-      "companies": [],
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQkhvR0Uwb3Jqb1I3MG11V3ZndHk0c19vMGE4T2NwNEwzYWZvVDY0ZVk5bURDRFdmOFgwVjdWY2VpT0IzUEp2NlBxMWhvYVJuQlEzVVhTQmFSVzhJem9rQmpzVlNkS25zTnVYTXBPMnEyNU5uQnVqSV95cS1JZE9LS2VxSTNVYklmYThXWHJRNkYyUjZ3YmlxZ2RwZmQ1U1ZNak92WGRKZmhmRUtlUDlpcUtjR2V6WW53UU84NUJYQnJDUDdwT01YdVFtRGZRMEt2bkVWZFJDQS1hdw?oc=5"
-    },
-    {
-      "id": "rss-b8c62fa94b3c",
-      "date": "2026-12-15",
-      "time": "15:22",
-      "added_at": "2026-12-16 00:05",
-      "title": "歐元兌英鎊走強，英國失業率意外升至4.7%",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "統計數據",
-      "score": 0.0,
-      "companies": [],
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVFhLcVpJV2ZKcjlQOFduUzlEVE1HaVVQbC1EUUZmeGJlS0dtMjlUM1NPRlNIZUluazlETXItOUd1WDVaYklUNDIyZlRUODZ6U2lnbkoydjdoemlCbkkzdkpBdnhvTy1HOElQT2xNSXd4YUk5N0Rid0VSS2x3MGJ5aUFJM0VTT1BVVklyTFlZMHNMY3RiZmtHMkZvTUZmMk4yRURTZmtWc2xKbnEza3o0TWl3?oc=5"
-    },
-    {
-      "id": "rss-706ab1a15d9f",
-      "date": "2026-12-15",
-      "time": "13:14",
-      "added_at": "2026-12-16 00:05",
-      "title": "儘管油價上漲，加元兌美元仍徘徊在21個月低點附近",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "統計數據",
-      "score": 0.0,
-      "companies": [],
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQ01UVGJrOTlzNG1Ra210VzdjNERzVzZJMXR3VWd5cWtucmZMY01qNlB4UGxPUi1zUTdYQnp1S2JJY1hkU1JvWjFvX1hOQVJVaEhzYWsySllVZVFQZTVGUl9pNWVmVzVNdGVISGIxRGRlNUpsRVRDNVluOGxlMFo1NUJfNnhfQlprTzQ4RTJIRHVJajRqMm93RnZybnlIZU5sSzJtY0FDbW5KM1NPQ3JwcS1kUWJLUTM1ZHJ2Zlg3a21FWVNzSEJRNjRDZnZXcjQ?oc=5"
-    },
-    {
-      "id": "rss-68924643bb97",
-      "date": "2026-12-15",
-      "time": "18:59",
-      "added_at": "2026-12-16 00:05",
-      "title": "美國PPI數據公布前，金價反彈逼近3,700美元",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "統計數據",
-      "score": 0.0,
-      "companies": [],
-      "source": "www.tmgm.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSXk1RHExR0R6M0FmX0QyYklyeXZMYXJNQmY0bzhqRXZKSmdYLTI4MUlXUnpBUlMyWGc1SzdUUHFTYWpvSDE1dUZYWVg1c1RrcWRYeVdZM1JSVFNoWXhoNEoxc1hTZ3gtS1JydldqcnhwY3NEV0JqWG9HVnJlNG82NmEzOEt5Mk1RSHV4aWlVNWVpT0N5alVCMFA3cW1WSndYMnBsUE1NeTNZcDZCT3J6Y1o3NGc?oc=5"
-    },
-    {
-      "id": "rss-31fc8f1d6217",
-      "date": "2026-12-15",
-      "time": "20:43",
-      "added_at": "2026-12-16 00:05",
-      "title": "英鎊價格新聞與預測：關鍵英國數據公布前，英鎊兌美元承壓交投",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "統計數據",
-      "score": 0.0,
-      "companies": [],
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdTdnckJDU0QtUGxPSEdJdGd0ajhlYW5RSzNmdkRxdjVSdy1nVnE0RTFlVnVxbUtwdTVMcnhrcm1KdDZjaVRxclRtdFphdVZlNFJiQmkxemZWQkNuUTZUNWNuaFA0aDcyalVYYlduMnhTMHFSUlFoS1VvZWUzcy1hR0FtTldSSHplVGp6MkZmdV9OcFVjS0hMZHFxZEFSWnZzWW1sTi1MV3NQdExOdFNYX1pkMUttQ3loZUthUG1QMEZzRTlmS2RSY1pmNGFJMGoxVGNxQ1l3LUs4ZFVxOVdaVGJidmJwZ2dxaXhj?oc=5"
-    },
-    {
-      "id": "rss-6c053880bd5c",
-      "date": "2026-12-15",
-      "time": "00:01",
-      "added_at": "2026-12-16 00:05",
-      "title": "美元創21個月新高，金價仍承壓",
-      "summary": "自動抓取的新聞標題，待人工判讀補充。",
-      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
-      "category": "統計數據",
-      "score": 0.0,
-      "companies": [],
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOW9WVjZqNmxIRzlLRkJ1U3I5VUJ3RDUzWkM2M1lUUER4U0sxWUpjY0UydzlqYUxubk10eDZkY0xEaWg1a3AyWXJrWEZwODczOVhNdDVIVDBqRU5kNzBhYklEcmM3bzBrWUhCSnlRdlZfSGNIaGY4NVViUVFoYlZUbU11c1lZcDQxY08yVk9sUXhtOXVKUEZQVUltRkpSakg2bnR0VjhJM3VMM2Vnbk1BUWNaN2Z2X2YxVmdXZTZqaVQtZEphOU01cmt1V1pqOEdXYmF4UE96b1pBWmkzdzZCYmJ3?oc=5"
+      "url": "https://news.cnyes.com/news/id/6689326?utm_source=pnn&utm_medium=referral",
+      "added_at": "2026-12-15 23:34",
+      "time": "21:30"
     }
   ],
   "stance": {
