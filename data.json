@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 06:25",
+  "updated_at": "2026-12-16 07:49",
   "range": {
     "start": "2026/12/12",
     "end": "2026/12/16"
@@ -14,6 +14,34 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-e06961e0d159",
+      "date": "2026-12-16",
+      "time": "04:10",
+      "added_at": "2026-12-16 07:49",
+      "title": "美擴大出口管制中揚言反制- 財經要聞- 工商時報",
+      "summary": "美擴大出口管制中揚言反制- 財經要聞- 工商時報&nbsp;&nbsp;中時新聞網",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": -0.7,
+      "companies": [],
+      "source": "中時新聞網",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsX0d1VUY4MUJqZTdUbVdxd01VaEF0OHRwVDdQM09zeTVKa3BuOTE4Yk5oNS1DT3JYM0tneWdKWDViSnRUbEhGRTVBeXo0bFhucmdLbzdNbjMtOVA2Q3BIZ05JU1BTcDM4d2tr?oc=5"
+    },
+    {
+      "id": "rss-520cf3d0104c",
+      "date": "2026-12-16",
+      "time": "07:13",
+      "added_at": "2026-12-16 07:49",
+      "title": "美國11月核心PPI升0.4%高於預期 期銅摔至一年新低",
+      "summary": "美國11月核心PPI升0.4%高於預期 期銅摔至一年新低&nbsp;&nbsp;Yahoo股市",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNOVRlR19NNGVlOE1rY3luaFVkSl9vUHJkLVYyc3Q5ajJNOXp5NjZHZzJfSGtRU0Z6eXJBX053Um9XdmhsZFdDUHo5STRXQjlWbmlRQkFUNm1SSDN3dFBZOWJ2aXhVSk1Uc0U2cGFVem8yUUVTdlhkUElmZjdibUpUZHZOMExPT1NFODl3d0w4OHc3M2E4cGF5VW1fZjNNY3RKZFd4Smd5d200VExQRlNRM1pPR1VfLVJpUDlCelBZd0ZXUTZXSDdIRWxOYWZzMVB3M1ZqM3BzMGo0aldpVTdab0NXRDFWakJVTnI0Vm1xR1FLVmFLZ3Q3NGlGQzFDYWF0QzBvWml4ZXRwZ2RBUDdTcVBkZnFyeEFQQm5tUVVIQXg5dnd1TWNmZEJqX3pYVEs4NXAwei1R?oc=5"
+    },
     {
       "id": "rss-4909e332f5d1",
       "date": "2026-12-16",
@@ -267,6 +295,110 @@
       "companies": [],
       "source": "BigGo 財經",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Wd2M2ZHZBZnhVc3hEZmx2NnZlUGoxVUN5VmU5N0t4LVRzdkhOZUVUa3UwZGpjNVF5enZuNGtzRU8yOEhBRFZGZGFBa21qNEdlX0R3UFdPVmZTSlE1SS1qcmlXUQ?oc=5"
+    },
+    {
+      "id": "rss-5dbc9df354dc",
+      "date": "2026-12-15",
+      "time": "05:14",
+      "added_at": "2026-12-16 07:49",
+      "title": "甲骨文財測優於預期 200億美元募資到位",
+      "summary": "甲骨文財測優於預期 200億美元募資到位&nbsp;&nbsp;優分析 UAnalyze",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "甲骨文"
+      ],
+      "source": "優分析 UAnalyze",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aNU0xZlpBSWZqeHVVcUFVR2ZSYVgxZ1I0YXZWU3ZyNHVxWDZMNWFKSzF6MVRTTTFqd2hLZmtMUDF6Nl9HODQySDY2cERwQm8tQ3dDbFZB?oc=5"
+    },
+    {
+      "id": "rss-025bff9b5944",
+      "date": "2026-12-15",
+      "time": "11:47",
+      "added_at": "2026-12-16 07:49",
+      "title": "台積電為何難以複製？CNN實地揭密台灣半導體5大優勢：1關鍵數據差10倍，美官員坦言追不上| 下班經濟學| 財經",
+      "summary": "台積電為何難以複製？CNN實地揭密台灣半導體5大優勢：1關鍵數據差10倍，美官員坦言追不上| 下班經濟學| 財經&nbsp;&nbsp;風傳媒",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "台積電"
+      ],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE94VDlCUVJxX0VGQ1F6a3Jfa2FVdzZ4R3NVQXJvb1VjVWJjZFgydlNPSjR6X29ZT3JpTE4tT3h0VkVvcV92SVc3UllvX2UzZw?oc=5"
+    },
+    {
+      "id": "rss-d21c95cd4412",
+      "date": "2026-12-15",
+      "time": "06:03",
+      "added_at": "2026-12-16 07:49",
+      "title": "成交額TOP20｜Anthropic盤中再創新高，華爾街投行集體唱好；特斯拉逆勢漲近4%；英偉達跌超3%，完全回吐黃仁勳復出以來的的全部漲幅",
+      "summary": "成交額TOP20｜Anthropic盤中再創新高，華爾街投行集體唱好；特斯拉逆勢漲近4%；英偉達跌超3%，完全回吐黃仁勳復出以來的的全部漲幅&nbsp;&nbsp;富途牛牛",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "Anthropic"
+      ],
+      "source": "富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMWNvYjJMc1FUQ3RpYlRRZGxfejNtVDQtd3RMMERYR2g5dERjU2VVb2wySzZLaUliRU9ONzBodU1KcnlfUnFsWnh5V1lDbjloRnA1c2JQNnhULWt4X2s1UGhTdHNPa0VhYUR0WHN4Vk5rTmFieGs2S21ySUt2NmRWTDlaMFZISlg5Q2ppcXJ5VnZsWjBaOUd2Q0ZndzJXQQ?oc=5"
+    },
+    {
+      "id": "rss-f69ce99ff2e2",
+      "date": "2026-12-15",
+      "time": "09:45",
+      "added_at": "2026-12-16 07:49",
+      "title": "英鎊下跌，因美聯儲偏鷹派前景推動美元上漲",
+      "summary": "英鎊下跌，因美聯儲偏鷹派前景推動美元上漲&nbsp;&nbsp;FXStreet",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": -0.7,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdzFkR1k3OUh0aWFiM1plOHlvaUczd3Jrai1nRTgzUkRpM2tPTlc4MHktcEpFaHFQY3YtWDJJV0xqUHF6QVo2aFZUWjdDbEZuUTRxTFdDaGI5T05Xc2R4bkhKZWYyV0J0THA5QXYxWlYyajQ2akszOW5LUnluMTRCNEJqeGZDd3dkUkJ2dEZBbURBRDBPOTNTUWw3d3RSbXNRcXhhS2xBZVdNNk02Uzc5ak1KZGtEQmI4VERIS3N3WnZGbVZyVnY2UE9R?oc=5"
+    },
+    {
+      "id": "rss-64044f00fa50",
+      "date": "2026-12-15",
+      "time": "06:44",
+      "added_at": "2026-12-16 07:49",
+      "title": "日內聚焦中國11月70城房價與美國11月PPI數據",
+      "summary": "日內聚焦中國11月70城房價與美國11月PPI數據&nbsp;&nbsp;觀點網",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "觀點網",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBVd1lTVVc3dGxsNi05dHpyWkJqeVpLcWQzamZWX2Jvbk95TEhLbE9yeGpKR1E3M3BBYXJIdTJ4STA4V1V6dmk4eXBQQTVRSURiWmF0QldMVDlMVUxHbGpnamNFLTE?oc=5"
+    },
+    {
+      "id": "rss-210fe1a7326c",
+      "date": "2026-12-15",
+      "time": "19:50",
+      "added_at": "2026-12-16 07:49",
+      "title": "川普G20拒邀IMF單挑北京！美中貿易休兵期有望再延長？專家剖析美三大要求：中共產能過剩死結短期仍無解！｜#財經新聞｜20261215(二)",
+      "summary": "川普G20拒邀IMF單挑北京！美中貿易休兵期有望再延長？專家剖析美三大要求：中共產能過剩死結短期仍無解！｜#財經新聞｜20261215(二)&nbsp;&nbsp;新唐人亞太電視台",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "新唐人亞太電視台",
+      "url": "https://news.google.com/rss/articles/CBMigAZBVV95cUxOM21ON3EwcHNocm9WVEgzdzhJUDk2YVRhQVJvSUhWajgyMVJfNXJmRDN4b002cG9sbjVrRl9lM0dIbE1zTEJRcmxWQXlNYVdldUZxX1FEa2d3a1Fta0J6VkFKMmxnYVpiYVV4MmZUN0ZpVkZSOW5vd3doNUgybE1Sd09QZXFmQjFta2FyY0tnNUg2bC1lc2NTVDN6TjdhY3AtSUhMcE1JOXNPYU9WS0N0RDZFbEpIeXc0OWZlWG5Wc2NTY2xqLXQyaHdBSXFLU0g0Tk5HNU5TRU83Q3lrZEhyVDFiNnRCTEYwMFFpWElpb3FhY1BfTTR5ZGk5VWV4WkktYWZZT25XdmN6dEtoT1ZkRUtvNVBiNDJIRXBXZVBoMUlFOTZyRXk0Q2ZkajlMR0syaW9URW1IaDVsNWo0dFB6M1IxbzJFRzZwLVpuak80WjNzMFpOQXpKdzNiOGd5em80VEZTUjVsdVp4VGoyRXBMekFiMjRyMVpMVG9hVjNmcjdGZnd6cnJJeEEydVotWU9wSjNFRmpKbEhackxUVlJkVnV6YU5YNGxsSV9CbjhqdlVRR1R6akEweUV3NG1URmpaMWxlaW5oYUJkVDRYZkZMb2UtN1pRNlpTd051RmM2YnlpenB1eC1JdzVMMlVpWkRMdVlGUlY3Y1R1VWdRRURmU1NxNE1IR2ItaWtuc1IzR3dieEhReEswaFY2MWh4T0lLMTR0bHdpN3FMZUxxeWxVdWVrdWlMaDR2S1lOeGhMMEZpdU9lbERVSXRocjM3aXktVEExdjFtNzM3eDJ0ZVlPcHU4LXBLbW9BSkdNcXFGd0N3SVl1WEdGbmRJSlVRYnVNc2RTZ2hHZ1VGMjF5NzhHSG1JSTNfd1pZRnVfVVQ5UzZRSGJKRFFFeG1ZemhMOHRwaTF5OFp4NXpLbXNXTjBNS3NvWVdOd2VkcnlVeC1fc0NlQnpiUnRXdWkxaHBYN2l4dkxWNnZwc1hpclNZdngwMmE1aUZxOXNOODRnUFprd0g?oc=5"
+    },
+    {
+      "id": "rss-87e193cdb344",
+      "date": "2026-12-15",
+      "time": "23:07",
+      "added_at": "2026-12-16 07:49",
+      "title": "〈專文〉G20峰會習近平高喊反保護主義、川普簽印度5000億與越南192億大單",
+      "summary": "〈專文〉G20峰會習近平高喊反保護主義、川普簽印度5000億與越南192億大單&nbsp;&nbsp;蕃新聞",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "蕃新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXT0hmeHdmdk05RThndE1jeEhBNzN3Y0ZUS3BiTUNzbExNTGtYMGUxVXlDeDJpVmpTSjNlU04zNFpWYkVzYk05OWxBSF82VV9JQmc?oc=5"
     },
     {
       "id": "rss-50e7432cea0e",
