@@ -8,6 +8,7 @@
 2. AI 資料中心建設：建廠、電力、融資、雲端業者資本支出與延遲。
 3. 各國金融體系：央行政策、利率、匯率、信用利差、債券與 CDS。
 4. 重大政治人物與政策：出口管制、關稅、聽證、政府投資與政治人物言論（分清個人意見與正式決策）。
+5. 統計數據：CPI、PPI、PCE、失業率、非農就業、GDP、零售銷售等官方數據公布，依與預期的差距與對利率路徑的影響評分。
 
 ## 評分（-5 ～ +5）
 - ±3.5～5：足以改變產業或大盤方向的重大事件。
@@ -30,7 +31,7 @@
 
 ## 資料格式（data.json）
 - `updated_at`：台北時間字串；`range`：涵蓋日期。
-- `headline`：本週一句話判讀；`category_notes`：四分類各一句。
+- `headline`：本週一句話判讀；`category_notes`：五分類各一句。
 - `events[]`：id、date、title、summary、rationale、category、score、companies[]、source、url。
 - `stance`：台股／美股 label 與 text；`market`：金價與 USD/TWD（value、change7d、series、note）。
 - `sectors[]`：個股／基金／ETF 傾向；`watchlist[]`：後續觀察重點。
