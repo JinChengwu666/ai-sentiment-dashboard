@@ -40,7 +40,7 @@ BEAR = ["下跌", "重挫", "賣超", "虧損", "延遲", "管制", "禁令", "�
 
 def fetch_rss(query: str):
     url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
-        {"q": query + " when:7d", "hl": "zh-TW", "gl": "TW", "ceid": "TW:zh-Hant"})
+        {"q": query + " when:5d", "hl": "zh-TW", "gl": "TW", "ceid": "TW:zh-Hant"})
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     with urllib.request.urlopen(req, timeout=30) as resp:
         return ET.fromstring(resp.read())
@@ -88,7 +88,7 @@ def main() -> int:
     data = json.loads(DATA.read_text(encoding="utf-8"))
     existing = {e["id"] for e in data.get("events", [])}
     today = datetime.now(TAIPEI).date()
-    cutoff = today - timedelta(days=6)
+    cutoff = today - timedelta(days=4)
     added = 0
     candidates = []
     titles = {re.sub(r"\W+", "", e["title"])[:24] for e in data.get("events", [])}
@@ -141,11 +141,11 @@ def main() -> int:
         data["events"].append(e)
         per_cat[e["category"]] = per_cat.get(e["category"], 0) + 1
         added += 1
-    # 只保留近 7 天；人工判讀事件全留，自動抓取依重要性留最多 36 件
+    # 只保留近 5 天；總數上限 200 件，人工判讀全留，自動抓取依重要性補滿額度
     evts = [e for e in data["events"] if e["date"] >= cutoff.isoformat()]
     curated = [e for e in evts if not e["id"].startswith("rss-")]
     auto = sorted((e for e in evts if e["id"].startswith("rss-")),
-                  key=lambda e: importance(e, today), reverse=True)[:36]
+                  key=lambda e: importance(e, today), reverse=True)[:max(0, 200 - len(curated))]
     data["events"] = sorted(curated + auto,
                             key=lambda e: (e["date"], e.get("added_at", "")), reverse=True)
     now = datetime.now(TAIPEI)
