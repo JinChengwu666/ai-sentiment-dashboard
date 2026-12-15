@@ -2,6 +2,9 @@
 const $ = (s, el=document) => el.querySelector(s);
 const CATEGORIES = ["財報與資金流", "AI 資料中心建設", "各國金融體系", "重大政治人物與政策", "統計數據", "其他"];
 const COLORS = { bull:"#b4552d", bear:"#5f7a52", neutral:"#a98a4b" };
+const SHORT_CAT = {"財報與資金流":"財報資金","AI 資料中心建設":"資料中心","各國金融體系":"金融體系",
+  "重大政治人物與政策":"政治政策","統計數據":"統計數據","其他":"其他"};
+const shortCat = c => SHORT_CAT[c] || c;
 const state = { data:null, sentiment:"all", category:"all", query:"", sort:"date-desc", shown:15, open:new Set() };
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -103,7 +106,7 @@ function renderCategories(events){
     const note = state.data.category_notes?.[cat] || "";
     return `<button type="button" class="cat ${state.category===cat?"active":""}" data-category="${esc(cat)}" aria-pressed="${state.category===cat}">
       <span class="cat-top"><span class="sq" style="background:${COLORS[s]}"></span>
-      <span class="cat-name">${esc(cat)}</span><span class="cat-count">（${list.length} 件）</span>
+      <span class="cat-name">${esc(shortCat(cat))}</span><span class="cat-count">（${list.length} 件）</span>
       <span class="cat-score" style="color:${COLORS[s]}">${fmt(score)}</span></span>
       <span class="bar"><i style="left:${left}%;width:${pct}%;background:${COLORS[s]}"></i></span>
       ${note?`<p>${esc(note)}</p>`:""}</button>`;
@@ -199,7 +202,7 @@ function renderMarkets(d){
 function renderCategoryFilters(){
   const cats=["all",...CATEGORIES];
   $("#categoryFilters").innerHTML=cats.map(c=>
-    `<button type="button" data-cat="${esc(c)}" class="${state.category===c?"active":""}">${c==="all"?"全部分類":esc(c)}</button>`).join("");
+    `<button type="button" data-cat="${esc(c)}" class="${state.category===c?"active":""}">${c==="all"?"全部":esc(shortCat(c))}</button>`).join("");
   document.querySelectorAll("#categoryFilters button").forEach(b=>b.addEventListener("click",()=>{
     state.category=b.dataset.cat; state.shown=15;
     renderCategories(state.data.events); renderCategoryFilters(); renderEvents();
@@ -246,7 +249,7 @@ function renderEvents(){
           <br><strong>傾向：</strong>${sentimentLabel(s)}（影響分 ${fmt(e.score,1)}）</div>`:""}
         <div class="tags">${tags}</div>
       </div>
-      <div class="event-cat" style="color:${COLORS[s]}">${esc(e.category)}</div>
+      <div class="event-cat" style="color:${COLORS[s]}">${esc(shortCat(e.category))}</div>
       <div class="event-src">${e.url?`<a href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">${esc(e.source)} ↗</a>`:esc(e.source)}</div>
     </article>`;
   }).join("");
@@ -271,7 +274,7 @@ function renderWatch(d){
     return {cat,pressure};
   });
   $("#riskMeter").innerHTML=risks.map(r=>
-    `<div class="risk-row"><span>${esc(r.cat.replace("重大政治人物與政策","政治與政策"))}</span>
+    `<div class="risk-row"><span>${esc(shortCat(r.cat))}</span>
      <span class="track"><i style="width:${r.pressure.toFixed(0)}%"></i></span><span>${r.pressure.toFixed(0)}%</span></div>`).join("");
 }
 
