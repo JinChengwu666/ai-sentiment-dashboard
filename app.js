@@ -212,6 +212,7 @@ function renderEvents(){
   $("#eventCount").textContent=`（顯示 ${Math.min(state.shown,list.length)} / ${list.length} 件）`;
   $("#emptyState").hidden=list.length>0;
   $("#moreBtn").hidden=state.shown>=list.length;
+  $("#moreBtn").textContent=`顯示更多事件（還有 ${list.length-state.shown} 件）`;
   $("#eventList").innerHTML=list.slice(0,state.shown).map(e=>{
     const s=sentimentOf(e.score), open=state.open.has(e.id);
     const tags=(e.companies||[]).map(c=>`<button type="button" class="${s}" data-tag="${esc(c)}">${esc(c)}</button>`).join("");
