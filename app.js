@@ -210,9 +210,12 @@ function filteredEvents(){
 function renderEvents(){
   const list=filteredEvents();
   $("#eventCount").textContent=`（顯示 ${Math.min(state.shown,list.length)} / ${list.length} 件）`;
-  const latestAdded = (state.data.events||[]).reduce((m,e)=>e.added_at&&e.added_at>m?e.added_at:m,"");
-  const latestCount = (state.data.events||[]).filter(e=>e.added_at&&e.added_at===latestAdded).length;
-  $("#eventsUpdated").textContent = `資料更新 ${state.data.updated_at||"—"}（台北）${latestAdded?`・最新一輪 ${latestAdded.slice(5)} 新增 ${latestCount} 件`:""}`;
+  const within3h = e => {
+    const t = e.time ? new Date(`${e.date}T${e.time}:00+08:00`) : (e.added_at ? new Date(e.added_at.replace(" ","T")+":00+08:00") : null);
+    return t && (Date.now()-t.getTime()) <= 3*3600*1000 && (Date.now()-t.getTime()) >= -3600*1000;
+  };
+  const recentCount = (state.data.events||[]).filter(within3h).length;
+  $("#eventsUpdated").textContent = `資料更新 ${state.data.updated_at||"—"}（台北）・3 小時內新聞 ${recentCount} 件`;
   $("#emptyState").hidden=list.length>0;
   $("#moreBtn").hidden=state.shown>=list.length;
   $("#moreBtn").textContent=`顯示更多事件（還有 ${list.length-state.shown} 件）`;
@@ -220,7 +223,7 @@ function renderEvents(){
     const s=sentimentOf(e.score), open=state.open.has(e.id);
     const tags=(e.companies||[]).map(c=>`<button type="button" class="${s}" data-tag="${esc(c)}">${esc(c)}</button>`).join("");
     return `<article class="event">
-      <div class="event-date">${esc(e.date.slice(5).replace("-","/"))}${e.time?`<span class="event-time">${esc(e.time)}</span>`:""}${e.added_at&&e.added_at===latestAdded?`<span class="new-badge">最新更新</span>`:""}</div>
+      <div class="event-date">${esc(e.date.slice(5).replace("-","/"))}${e.time?`<span class="event-time">${esc(e.time)}</span>`:""}${within3h(e)?`<span class="new-badge">3小時內</span>`:""}</div>
       <div class="score-badge ${s}">${fmt(e.score,1)}</div>
       <div>
         <button type="button" class="event-title" data-open="${esc(e.id)}" aria-expanded="${open}">${esc(e.title)} ${open?"▴":"▾"}</button>
