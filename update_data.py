@@ -1,0 +1,116 @@
+#!/usr/bin/env python3
+"""免費自動更新：抓 Google News RSS（免金鑰），以關鍵字規則評分，寫回 data.json。
+不使用任何付費 API，不需要任何帳號或個人資訊。
+規則評分品質低於人工/AI 判讀，定位是「有新消息先上看板」，深度判讀再人工修訂。
+"""
+import hashlib
+import json
+import re
+import sys
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+
+ROOT = Path(__file__).parent
+DATA = ROOT / "data.json"
+TAIPEI = timezone(timedelta(hours=8))
+
+QUERIES = [
+    ("財報與資金流", "輝達 OR 台積電 OR 博通 OR 甲骨文 AI 財報 營收"),
+    ("AI 資料中心建設", "AI 資料中心 建設 融資 電力"),
+    ("各國金融體系", "Fed 升息 OR 日本央行 OR 信用利差 AI 債券"),
+    ("重大政治人物與政策", "AI 晶片 出口管制 OR 川普 AI 政策 OR 半導體 關稅"),
+]
+COMPANIES = ["輝達", "台積電", "Anthropic", "OpenAI", "甲骨文", "博通", "聯發科",
+             "微軟", "Meta", "Google", "亞馬遜", "CoreWeave", "Nscale", "美光", "SK海力士", "三星電子"]
+BULL = ["成長", "創高", "超預期", "放量", "擴產", "訂單", "獲利", "上調", "突破", "投資", "合作", "核准", "放寬"]
+BEAR = ["下跌", "重挫", "賣超", "虧損", "延遲", "管制", "禁令", "升息", "利差", "違約", "下調", "缺貨", "調查", "警告", "泡沫"]
+
+
+def fetch_rss(query: str):
+    url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
+        {"q": query + " when:7d", "hl": "zh-TW", "gl": "TW", "ceid": "TW:zh-Hant"})
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        return ET.fromstring(resp.read())
+
+
+def score_text(text: str) -> float:
+    score = 0.0
+    for word in BULL:
+        if word in text:
+            score += 0.7
+    for word in BEAR:
+        if word in text:
+            score -= 0.7
+    return max(-4.0, min(4.0, round(score, 1)))
+
+
+def clean_title(title: str) -> tuple[str, str]:
+    # Google News 標題格式通常是「標題 - 媒體名」
+    if " - " in title:
+        head, _, source = title.rpartition(" - ")
+        return head.strip(), source.strip()
+    return title.strip(), "Google News"
+
+
+def main() -> int:
+    data = json.loads(DATA.read_text(encoding="utf-8"))
+    existing = {e["id"] for e in data.get("events", [])}
+    today = datetime.now(TAIPEI).date()
+    cutoff = today - timedelta(days=7)
+    added = 0
+    for category, query in QUERIES:
+        try:
+            root = fetch_rss(query)
+        except Exception as exc:  # 抓不到就保留舊資料，不覆蓋
+            print(f"skip {category}: {exc}", file=sys.stderr)
+            continue
+        for item in root.iter("item"):
+            title_raw = (item.findtext("title") or "").strip()
+            link = (item.findtext("link") or "").strip()
+            pub = item.findtext("pubDate")
+            if not title_raw or not link or not pub:
+                continue
+            try:
+                day = parsedate_to_datetime(pub).astimezone(TAIPEI).date()
+            except Exception:
+                continue
+            if day < cutoff or day > today:
+                continue
+            title, source = clean_title(title_raw)
+            eid = "rss-" + hashlib.sha1(link.encode()).hexdigest()[:12]
+            if eid in existing:
+                continue
+            text = title + " " + re.sub("<[^>]+>", "", item.findtext("description") or "")
+            data["events"].append({
+                "id": eid,
+                "date": day.isoformat(),
+                "title": title,
+                "summary": "自動抓取的新聞標題，待人工判讀補充。",
+                "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
+                "category": category,
+                "score": score_text(text),
+                "companies": [c for c in COMPANIES if c in text],
+                "source": source,
+                "url": link,
+            })
+            existing.add(eid)
+            added += 1
+    # 只保留近 7 天，上限 80 件（新到舊）
+    data["events"] = [e for e in data["events"] if e["date"] >= cutoff.isoformat()]
+    data["events"].sort(key=lambda e: (e["date"], e["score"]), reverse=True)
+    data["events"] = data["events"][:80]
+    now = datetime.now(TAIPEI)
+    data["updated_at"] = now.strftime("%Y-%m-%d %H:%M")
+    data["range"] = {"start": cutoff.strftime("%Y/%m/%d"), "end": today.strftime("%Y/%m/%d")}
+    DATA.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"added {added}, total {len(data['events'])}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
