@@ -24,7 +24,7 @@
 各國政府網站、政治人物社群官方帳號。外電譯成繁體中文，保留原文連結。
 
 ## 免費自動更新
-`update_data.py` 每 30 分鐘由 GitHub Actions 執行：抓 Google News RSS（免金鑰）、
+`update_data.py` 每 10 分鐘由 GitHub Actions 執行：抓 Google News RSS（免金鑰）、
 關鍵字規則初評、去重、只留近 7 天，寫回 `data.json`。
 全程免費，不使用付費 API，不需要任何個人資訊。
 規則初評只是「先上看板」，深度判讀（摘要與 rationale）再人工或由 AI 修訂。
