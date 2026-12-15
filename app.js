@@ -237,7 +237,7 @@ function renderEvents(){
     const s=sentimentOf(e.score), open=state.open.has(e.id);
     const tags=(e.companies||[]).map(c=>`<button type="button" class="${s}" data-tag="${esc(c)}">${esc(c)}</button>`).join("");
     return `<article class="event">
-      <div class="event-date">${esc(e.date.slice(5).replace("-","/"))}${e.time?`<span class="event-time">${esc(e.time)}</span>`:""}${within3h(e)?`<span class="new-badge">3小時內</span>`:""}</div>
+      <div class="event-date">${esc(e.date.slice(5).replace("-","/"))}${within3h(e)?`<span class="new-badge">3小時內</span>`:""}</div>
       <div class="score-badge ${s}">${fmt(e.score,1)}</div>
       <div>
         <button type="button" class="event-title" data-open="${esc(e.id)}" aria-expanded="${open}">${esc(e.title)} ${open?"▴":"▾"}</button>
