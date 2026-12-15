@@ -226,10 +226,10 @@ function renderEvents(){
   $("#eventCount").textContent=`（顯示 ${Math.min(state.shown,list.length)} / ${list.length} 件）`;
   const within3h = e => {
     const t = e.time ? new Date(`${e.date}T${e.time}:00+08:00`) : null;  // 只看新聞稿發布時間，不看收錄時間
-    return t && (Date.now()-t.getTime()) <= 3*3600*1000 && (Date.now()-t.getTime()) >= -3600*1000;
+    return t && (Date.now()-t.getTime()) <= 8*3600*1000 && (Date.now()-t.getTime()) >= -3600*1000;
   };
   const recentCount = (state.data.events||[]).filter(within3h).length;
-  $("#eventsUpdated").textContent = `資料更新 ${state.data.updated_at||"—"}（台北）・3 小時內新聞 ${recentCount} 件`;
+  $("#eventsUpdated").textContent = `資料更新 ${state.data.updated_at||"—"}（台北）・8 小時內新聞 ${recentCount} 件`;
   $("#emptyState").hidden=list.length>0;
   $("#moreBtn").hidden=state.shown>=list.length;
   $("#moreBtn").textContent=`顯示更多事件（還有 ${list.length-state.shown} 件）`;
@@ -237,7 +237,7 @@ function renderEvents(){
     const s=sentimentOf(e.score), open=state.open.has(e.id);
     const tags=(e.companies||[]).map(c=>`<button type="button" class="${s}" data-tag="${esc(c)}">${esc(c)}</button>`).join("");
     return `<article class="event">
-      <div class="event-date">${esc(e.date.slice(5).replace("-","/"))}${within3h(e)?`<span class="new-badge">3小時內</span>`:""}</div>
+      <div class="event-date">${esc(e.date.slice(5).replace("-","/"))}${within3h(e)?`<span class="new-badge">8小時內</span>`:""}</div>
       <div class="score-badge ${s}">${fmt(e.score,1)}</div>
       <div>
         <button type="button" class="event-title" data-open="${esc(e.id)}" aria-expanded="${open}">${esc(e.title)} ${open?"▴":"▾"}</button>
