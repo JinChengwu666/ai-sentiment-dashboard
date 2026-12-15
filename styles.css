@@ -167,3 +167,6 @@ body{overflow-x:hidden}
   .cat-score{font-size:1.4rem}
   .market-change{margin-left:4px;font-size:.82rem}
 }
+
+.event-time{display:block;color:var(--muted);font-size:.82rem;font-weight:700}
+.new-badge{display:inline-block;background:var(--bull);color:#fff;border-radius:999px;padding:1px 8px;font-size:.72rem;font-weight:900;margin-top:4px;white-space:nowrap}
