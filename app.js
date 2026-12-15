@@ -54,13 +54,13 @@ function renderGauge(events){
   $("#gauge").innerHTML = `
     <svg viewBox="0 0 340 175" width="340" aria-hidden="true">
       <path d="M ${cx-r} ${cy} A ${r} ${r} 0 0 1 ${cx+r} ${cy}" fill="none" stroke="#e9e0cd" stroke-width="26" stroke-linecap="round"/>
-      <path d="M ${cx-r} ${cy} A ${r} ${r} 0 ${large} 1 ${x.toFixed(1)} ${y.toFixed(1)}" fill="none" stroke="${color}" stroke-width="26" stroke-linecap="round"/>
+      <path d="M ${cx} ${cy-r} A ${r} ${r} 0 0 ${score<0?0:1} ${x.toFixed(1)} ${y.toFixed(1)}" fill="none" stroke="${color}" stroke-width="26" stroke-linecap="round"/>
       <circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="13" fill="#fffdf8" stroke="${color}" stroke-width="6"/>
       <text x="${cx}" y="34" text-anchor="middle" fill="#7a7264" font-weight="700">0</text>
     </svg>
+    <div class="scale"><span>−5 利空</span><span>+5 利多</span></div>
     <div class="score" style="color:${color}">${fmt(score)}</div>
-    <div class="verdict">${verdict(score)}</div>
-    <div class="scale"><span>−5 利空</span><span>+5 利多</span></div>`;
+    <div class="verdict">${verdict(score)}</div>`;
   const counts = countSentiments(events);
   $("#countChips").innerHTML =
     `<span class="all">共 ${events.length} 件事件</span><span class="bull">利多 ${counts.bull} 件</span>` +
@@ -123,7 +123,7 @@ function renderTrend(events){
   const grid=[0,-1,-2,-3,-4].map(v=>`<line x1="${P.l}" x2="${W-P.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="${v===0?"#b9ac8f":"#eee3cd"}"/>
     <text x="${P.l-8}" y="${Y(v)+5}" text-anchor="end" fill="#7a7264" font-size="14">${v}</text>`).join("");
   const line=pts.map((p,i)=>`${i?"L":"M"}${X(i).toFixed(1)},${Y(p.score).toFixed(1)}`).join(" ");
-  const area=`${line} L${X(pts.length-1).toFixed(1)},${Y(min)} L${X(0).toFixed(1)},${Y(min)} Z`;
+  const area=`${line} L${X(pts.length-1).toFixed(1)},${Y(0)} L${X(0).toFixed(1)},${Y(0)} Z`;
   const dots=pts.map((p,i)=>`<circle cx="${X(i)}" cy="${Y(p.score)}" r="6" fill="#a98a4b" stroke="#fffdf8" stroke-width="2"/>
     <text x="${X(i)}" y="${Y(p.score)-14}" text-anchor="middle" font-weight="800" fill="#4c463c">${fmt(p.score)}</text>
     <text x="${X(i)}" y="${H-24}" text-anchor="middle" fill="#5c5546" font-weight="700">${p.day.slice(5).replace("-","/")}</text>
@@ -138,11 +138,12 @@ function renderCompanies(events){
   }));
   const list=[...map.values()].sort((a,b)=>b.n-a.n||a.score-b.score).slice(0,10);
   const max=Math.max(1,...list.map(x=>x.n));
+  const palette=["#5f7a52","#b5563c","#a98a4b","#7d6a4f","#8a9a5b","#4f766e","#c07a4a","#6b7f59","#96613f","#7a5c58"];
   $("#companies").innerHTML=list.map((c,i)=>{
-    const s=sentimentOf(c.score/c.n);
+    const col=palette[i%palette.length];
     return `<button type="button" class="company" data-company="${esc(c.name)}">
-      <span class="rank" style="background:${COLORS[s]}">${i+1}</span><strong>${esc(c.name)}</strong>
-      <span class="track"><i style="width:${c.n/max*100}%;background:${COLORS[s]};opacity:.75"></i></span>
+      <span class="rank" style="background:${col}">${i+1}</span><strong>${esc(c.name)}</strong>
+      <span class="track"><i style="width:${c.n/max*100}%;background:${col};opacity:.8"></i></span>
       <span class="n">${c.n} 件</span></button>`;
   }).join("");
   document.querySelectorAll(".company").forEach(b=>b.addEventListener("click",()=>{
@@ -159,15 +160,14 @@ function renderStance(d){
 }
 function sparkline(series,color){
   if(!series||series.length<2) return "";
-  const W=520,H=170,P=26, min=Math.min(...series), max=Math.max(...series), span=(max-min)||1;
+  const W=560,H=230,P=64, min=Math.min(...series), max=Math.max(...series), span=(max-min)||1;
   const X=i=>P+(W-2*P)*i/(series.length-1), Y=v=>P+(H-2*P)*(max-v)/span;
   const line=series.map((v,i)=>`${i?"L":"M"}${X(i).toFixed(1)},${Y(v).toFixed(1)}`).join(" ");
   return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="七日走勢圖">
     <path d="${line}" fill="none" stroke="${color}" stroke-width="3.5" stroke-linejoin="round"/>
-    <circle cx="${X(0)}" cy="${Y(series[0])}" r="6" fill="${color}"/>
-    <circle cx="${X(series.length-1)}" cy="${Y(series.at(-1))}" r="6" fill="${color}"/>
-    <text x="${X(0)+4}" y="${Y(series[0])-12}" font-weight="800" fill="#4c463c">${series[0]}</text>
-    <text x="${X(series.length-1)-4}" y="${Y(series.at(-1))-12}" text-anchor="end" font-weight="800" fill="#4c463c">${series.at(-1)}</text></svg>`;
+    ${series.map((v,i)=>`<circle cx="${X(i)}" cy="${Y(v)}" r="${i===series.length-1?8:6}" fill="${color}"/>`).join("")}
+    <text x="${X(0)-12}" y="${Y(series[0])+6}" text-anchor="end" font-size="21" font-weight="800" fill="#4c463c">${Number(series[0]).toLocaleString()}</text>
+    <text x="${X(series.length-1)+14}" y="${Y(series.at(-1))+6}" font-size="21" font-weight="800" fill="#4c463c">${Number(series.at(-1)).toLocaleString()}</text></svg>`;
 }
 function marketBox(el,m){
   if(!m||m.value==null){ el.innerHTML=`<p class="hint">資料更新中。</p>`; return; }
