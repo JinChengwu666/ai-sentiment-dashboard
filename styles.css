@@ -108,6 +108,7 @@ a{color:inherit}
 .event-src a:hover{text-decoration:underline}
 .empty{text-align:center;color:var(--muted);padding:28px 0}
 #moreBtn{display:block;margin:18px auto 4px}
+#moreBtn[hidden]{display:none}
 .sector{display:grid;grid-template-columns:76px 1fr;gap:12px;padding:11px 0;border-bottom:1px solid #f0e8d8}
 .sector:last-child{border-bottom:0}
 .sector .stance{text-align:center;height:fit-content}
