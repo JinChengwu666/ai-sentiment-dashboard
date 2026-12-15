@@ -35,7 +35,15 @@ async function load(){
 
 function render(){
   const d = state.data, events = d.events || [];
-  $("#updatedChip").textContent = "更新於 " + (d.updated_at || "—");
+  const paintChip = () => {
+    const now = new Date(new Date().toLocaleString("en-US", {timeZone:"Asia/Taipei"}));
+    const slots = [3,13,23,33,43,53];
+    let h = now.getHours(), m = slots.find(x => x > now.getMinutes());
+    if (m === undefined) { m = 3; h = (h + 1) % 24; }
+    $("#updatedChip").textContent = `十分鐘更新一次・下次更新 ${String(h).padStart(2,"0")}:${String(m).padStart(2,"0")}`;
+  };
+  paintChip();
+  setInterval(paintChip, 30000);
   $("#rangeLine").textContent = `近 7 天 AI 消息分析・${d.range?.start || ""} 至 ${d.range?.end || ""}・更新於 ${d.updated_at || ""}（台北時間）`;
   $("#headline").textContent = d.headline || "";
   renderGauge(events); renderDonut(events); renderCategories(events);
