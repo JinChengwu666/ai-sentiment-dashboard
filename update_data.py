@@ -69,9 +69,11 @@ def main() -> int:
     data = json.loads(DATA.read_text(encoding="utf-8"))
     existing = {e["id"] for e in data.get("events", [])}
     today = datetime.now(TAIPEI).date()
-    cutoff = today - timedelta(days=7)
+    cutoff = today - timedelta(days=6)
     added = 0
+    titles = {re.sub(r"\W+", "", e["title"])[:24] for e in data.get("events", [])}
     for category, query in QUERIES:
+        per_query = 0
         try:
             root = fetch_rss(query)
         except Exception as exc:  # 抓不到就保留舊資料，不覆蓋
@@ -88,11 +90,13 @@ def main() -> int:
                 day = pub_dt.date()
             except Exception:
                 continue
-            if day < cutoff or day > today:
-                continue
+            if day < today - timedelta(days=1) or day > today:
+                continue  # 只收最近兩天的新聞，避免舊聞灌爆看板
+            if per_query >= 2 or added >= 12:
+                continue  # 每輪限量，人工判讀事件不被洗掉
             title, source = clean_title(title_raw)
             eid = "rss-" + hashlib.sha1(link.encode()).hexdigest()[:12]
-            if eid in existing:
+            if eid in existing or re.sub(r"\W+", "", title)[:24] in titles:
                 continue
             text = title + " " + re.sub("<[^>]+>", "", item.findtext("description") or "")
             data["events"].append({
@@ -110,11 +114,16 @@ def main() -> int:
                 "url": link,
             })
             existing.add(eid)
+            titles.add(re.sub(r"\W+", "", title)[:24])
             added += 1
-    # 只保留近 7 天，上限 80 件（新到舊）
-    data["events"] = [e for e in data["events"] if e["date"] >= cutoff.isoformat()]
-    data["events"].sort(key=lambda e: (e["date"], e["score"]), reverse=True)
-    data["events"] = data["events"][:80]
+            per_query += 1
+    # 只保留近 7 天；人工判讀事件全留，自動抓取最多 36 件
+    evts = [e for e in data["events"] if e["date"] >= cutoff.isoformat()]
+    curated = [e for e in evts if not e["id"].startswith("rss-")]
+    auto = sorted((e for e in evts if e["id"].startswith("rss-")),
+                  key=lambda e: e.get("added_at", ""), reverse=True)[:36]
+    data["events"] = sorted(curated + auto,
+                            key=lambda e: (e["date"], e.get("added_at", "")), reverse=True)
     now = datetime.now(TAIPEI)
     data["updated_at"] = now.strftime("%Y-%m-%d %H:%M")
     data["range"] = {"start": cutoff.strftime("%Y/%m/%d"), "end": today.strftime("%Y/%m/%d")}
