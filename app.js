@@ -286,7 +286,7 @@ $("#resetBtn").addEventListener("click",()=>{
 $("#copyBtn").addEventListener("click",async()=>{
   if(!state.data) return;
   const events=state.data.events, score=avg(events.map(e=>e.score)), c=countSentiments(events);
-  const text=`AI 利多／利空看板（${state.data.updated_at}）\n整體 ${fmt(score)}，${verdict(score)}；共 ${events.length} 件，利多 ${c.bull}、利空 ${c.bear}、中性 ${c.neutral}。\n${state.data.headline||""}`;
+  const text=`五日行情分析（${state.data.updated_at}）\n整體 ${fmt(score)}，${verdict(score)}；共 ${events.length} 件，利多 ${c.bull}、利空 ${c.bear}、中性 ${c.neutral}。\n${state.data.headline||""}`;
   try{ await navigator.clipboard.writeText(text); $("#copyBtn").textContent="已複製"; }
   catch{ $("#copyBtn").textContent="複製失敗"; }
   setTimeout(()=>$("#copyBtn").textContent="複製摘要",1800);
