@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 03:57",
+  "updated_at": "2026-12-16 05:07",
   "range": {
     "start": "2026/12/12",
     "end": "2026/12/16"
@@ -14,6 +14,38 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-06f16ed12a8b",
+      "date": "2026-12-16",
+      "time": "03:57",
+      "added_at": "2026-12-16 05:07",
+      "title": "【即時新聞】輝達(NVDA)捲入AI晶片管制風暴，G20峰會美中面臨1月10日貿易大限",
+      "summary": "【即時新聞】輝達(NVDA)捲入AI晶片管制風暴，G20峰會美中面臨1月10日貿易大限&nbsp;&nbsp;CMoney投資網誌",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [
+        "輝達"
+      ],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPN1BWRy1DSkJmajd1d280eVVHRUNrTjZuMVRqNF9xcFV5SmVLY1pqTTZXVGFNa2xQLWhERU5DSS1sdW1FYzNRN085WDBWUzhUNjBhX0FMN1paVDQ3ZHhHcHpNMEFPcnNSdmtPeHV1OV9kQ1JHVDhKMzNfQ0k0MFZEM2h1LW4yOVF2RDlmUWVmSno?oc=5"
+    },
+    {
+      "id": "rss-55c32828ed86",
+      "date": "2026-12-16",
+      "time": "03:00",
+      "added_at": "2026-12-16 05:07",
+      "title": "博通上修財測 進補台廠27強",
+      "summary": "博通上修財測 進補台廠27強&nbsp;&nbsp;鏡週刊Mirror Media",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "博通"
+      ],
+      "source": "鏡週刊Mirror Media",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiM3hadHk1SUdDNFZad052YVdBZ2t3d3lLdGZFVEVLMjdhLWpfNXYxaWF5b1FkYTRGeHoyVm5ONDFaSW5sUGtlR1otN0trMEZPbDRVNUZwVEx0YTJk?oc=5"
+    },
     {
       "id": "rss-8ff03a367e0a",
       "date": "2026-12-16",
@@ -161,6 +193,134 @@
       "companies": [],
       "source": "BigGo 財經",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Wd2M2ZHZBZnhVc3hEZmx2NnZlUGoxVUN5VmU5N0t4LVRzdkhOZUVUa3UwZGpjNVF5enZuNGtzRU8yOEhBRFZGZGFBa21qNEdlX0R3UFdPVmZTSlE1SS1qcmlXUQ?oc=5"
+    },
+    {
+      "id": "rss-ed0136fb0977",
+      "date": "2026-12-15",
+      "time": "09:00",
+      "added_at": "2026-12-16 05:07",
+      "title": "【路博邁投信】投資長觀點－核心債券在2027能否發揮分散投資組合的作用？",
+      "summary": "【路博邁投信】投資長觀點－核心債券在2027能否發揮分散投資組合的作用？&nbsp;&nbsp;鉅亨網",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "各國金融體系",
+      "score": 0.7,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE01REtZOWk3cUo2bWxnTVNNdU1neUtTdVYtMnlKdjNUZU5KNERlZ3FIUzVLVFFBcWJ0UUl0SVBYS0RQUHUzUGJienl2dUkwTDQ?oc=5"
+    },
+    {
+      "id": "rss-f3292cba7e3b",
+      "date": "2026-12-15",
+      "time": "09:05",
+      "added_at": "2026-12-16 05:07",
+      "title": "台股開盤承壓跌逾467點！失守3萬6千點　台積電跌50元",
+      "summary": "台股開盤承壓跌逾467點！失守3萬6千點 台積電跌50元&nbsp;&nbsp;NOWnews今日新聞",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "台積電"
+      ],
+      "source": "NOWnews今日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1yUTVSZFAxX0lmMTBDSVBTTVVqYVRPcHplbXpabVFySWVYdFlnUzFRc2ZtSHpuREhwX1MxTm1sc3NBR3hfM3JoaXlSZkrSAVJBVV95cUxNX2pzXzRnNWtxZ09zS3ZGdDd5UnNaVGdBX1ZCM2RDdktwYms0Y3JQcFZHSV84X2pzMFI4eWhwWE5vc1NFS1RjT200cmcxUVlqM1Fn?oc=5"
+    },
+    {
+      "id": "rss-5e38c5cd366d",
+      "date": "2026-12-15",
+      "time": "07:27",
+      "added_at": "2026-12-16 05:07",
+      "title": "【即時新聞】Ark Restaurants(ARKR)公布第四季財報單季虧損350萬美元，全年營收達1.565億美元",
+      "summary": "【即時新聞】Ark Restaurants(ARKR)公布第四季財報單季虧損350萬美元，全年營收達1.565億美元&nbsp;&nbsp;CMoney投資網誌",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObDYxMVh5SzhiUUpKelNDSzV5OU1xZlpMUlAwSGoycXQ1bjc4a3Vndnc3amdVbERzYWNtUERPSnBXMUd6enhqTFhra0hUcEJhOUNEWHh6RDJkQVdDLTN3Y05NenhyVjBqZy1LMkw2V1lLV0pDeGdJd1J2cEduM056clB1VUVzaGZuVlhSemR4bHk?oc=5"
+    },
+    {
+      "id": "rss-9f30a64559dd",
+      "date": "2026-12-15",
+      "time": "16:16",
+      "added_at": "2026-12-16 05:07",
+      "title": "美國與印度、越南達成貿易共識 關稅仍存變數",
+      "summary": "美國與印度、越南達成貿易共識 關稅仍存變數&nbsp;&nbsp;Taiwan News",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "Taiwan News",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kOEdDZlBXU1c2M3RJaS1MdEMtUTlSMmFSekUxaWwtdnVrelJORzlmRHFuS2pyWHFmTTRvdDJpWFNaNEdxSGZJSTkwZ0s3T0NBSUlyVkNBd1k?oc=5"
+    },
+    {
+      "id": "rss-5f7a81d585ff",
+      "date": "2026-12-15",
+      "time": "06:53",
+      "added_at": "2026-12-16 05:07",
+      "title": "G20邁阿密峰會開幕 川普力讚關稅帶來繁榮、習近平批保護主義",
+      "summary": "G20邁阿密峰會開幕 川普力讚關稅帶來繁榮、習近平批保護主義&nbsp;&nbsp;品傳媒",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "品傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MUUJ6S2Zvc1d2TXdHaDQxRWVoU3BLM3VJbk9UM2FNMG1QMTcxV3JnM051TWNEemJSZFFiMzA0REZiSVdXUTlrTEVCbFFKVjA?oc=5"
+    },
+    {
+      "id": "rss-b692c3c8fd55",
+      "date": "2026-12-15",
+      "time": "10:34",
+      "added_at": "2026-12-16 05:07",
+      "title": "日圓在美國PPI數據公布前走軟，干預風險上升",
+      "summary": "日圓在美國PPI數據公布前走軟，干預風險上升&nbsp;&nbsp;FXStreet",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQkJQV2NJT29TM3pBQWY4ZUZHN1J4VmJGVFk5ZGg1Mkp6VHEtQmlxNXlPMmV3azhMVFZtWV9BbDVwMVNrMERPT1p4YWtjWHpiZU5TVnFyOGpYLXJwVDBzaGVVX1Y2YWdNNDZuMGwzRzhPREJRMmUxNlowYmVRN0JUMWM2UE5Eby1UQjkwQkVqT2Y1bUZZWHlPR1hTcTdSSmpHUHV5Ui16SkRTcWJfQWxyQW01eVdISkpDOHhaSkZBOA?oc=5"
+    },
+    {
+      "id": "rss-80b28397b96e",
+      "date": "2026-12-15",
+      "time": "06:25",
+      "added_at": "2026-12-16 05:07",
+      "title": "中國11月零售銷售料放緩，美國PPI等海外數據密集登場",
+      "summary": "中國11月零售銷售料放緩，美國PPI等海外數據密集登場&nbsp;&nbsp;BigGo 財經",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56RW5aY3ZhdEkyYTlMVHNYc1FaMmlJR09YdzVJOG5tZkNRWkdWcmplQlFkeVk1MlhVRnZZWnVlSXVFVE9QMFJpajBDbWpCVjlFb2RnbUxJLWNiN2VBZVowbWdXeVBPZmJyM1ZxMEc1X0szb2ZfYThBRTJn?oc=5"
+    },
+    {
+      "id": "rss-23b44fcbd38f",
+      "date": "2026-12-15",
+      "time": "21:03",
+      "added_at": "2026-12-16 05:07",
+      "title": "加元測試21個月低點，美國PPI和加拿大央行麥克勒姆講話即將登場",
+      "summary": "加元測試21個月低點，美國PPI和加拿大央行麥克勒姆講話即將登場&nbsp;&nbsp;FXStreet",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNT1dxMW82ZzkxMUNVMk1mVGxYU1UxVk9pT3pBUUJLdkNpRzVlM0Y3SVhqN3FzRmdtdUxCMFRMbHVWV1dkb0lwMnkzVS1YYWoxTU5OR3hrUHFfNzRRa2dsVTgxWlg2X0hGb2R4dktzZDM3aGZONGNxVUFERVZzaDUwWi1YT09ROWF3WjV4MU90TnhJVkw1RmV6RlBUTlVJQzJiNTdISExfSlJVbU5wdkZ5MjlWX0drVF9lZjN1SHY3STNMREw0TzBPSHhSYnUzc1dYaU5QNzhGQUhqUUJrU3dBcGV4UnItdw?oc=5"
+    },
+    {
+      "id": "rss-447c46e3fe06",
+      "date": "2026-12-15",
+      "time": "17:50",
+      "added_at": "2026-12-16 05:07",
+      "title": "南韓「全民AI」正式上線！政府砸60億讓國民免費使用，接入電話、電視長輩也能上手| 李靖棠| 新聞",
+      "summary": "南韓「全民AI」正式上線！政府砸60億讓國民免費使用，接入電話、電視長輩也能上手| 李靖棠| 新聞&nbsp;&nbsp;風傳媒",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "其他",
+      "score": 0.0,
+      "companies": [],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1sOFRmRDB5Qm9FS2FEeU43OTdJeXFlNl94TzROR1RYOXNQc08zdUV3bk9FSEp0Q3V1MGJtYlZZQVQ5eTlkbUtuYjRZbWJuQQ?oc=5"
     },
     {
       "id": "rss-64fe9d01b75b",
