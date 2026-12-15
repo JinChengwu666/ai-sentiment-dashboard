@@ -200,7 +200,7 @@ function filteredEvents(){
     list=list.filter(e=>[e.title,e.summary,e.category,e.source,...(e.companies||[])].join(" ").toLowerCase().includes(q));
   }
   const by={
-    "date-desc":(a,b)=>b.date.localeCompare(a.date)||(b.added_at||"").localeCompare(a.added_at||"")||a.score-b.score,
+    "date-desc":(a,b)=>`${b.date}T${b.time||"00:00"}`.localeCompare(`${a.date}T${a.time||"00:00"}`)||(b.added_at||"").localeCompare(a.added_at||""),
     "score-asc":(a,b)=>a.score-b.score,
     "score-desc":(a,b)=>b.score-a.score,
     "abs-desc":(a,b)=>Math.abs(b.score)-Math.abs(a.score)
