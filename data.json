@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 00:37",
+  "updated_at": "2026-12-16 01:09",
   "range": {
     "start": "2026/12/12",
     "end": "2026/12/16"
@@ -15,36 +15,183 @@
   },
   "events": [
     {
-      "id": "rss-6ae811420f0f",
-      "date": "2026-12-15",
-      "time": "18:27",
-      "added_at": "2026-12-16 00:37",
-      "title": "甲骨文財報亮眼，大摩估美股獲利成長 14%",
-      "summary": "甲骨文財報亮眼帶動期貨走高，摩根士丹利看好 AI 需求，估美股獲利成長 14%。",
-      "rationale": "財報與大摩展望雙利多，提振 AI 與美股情緒。",
-      "category": "財報與資金流",
-      "score": 1.4,
+      "id": "rss-cbdc82638c94",
+      "date": "2026-12-16",
+      "time": "01:02",
+      "added_at": "2026-12-16 01:09",
+      "title": "【即時新聞】輝達(NVDA)暫停中國AI晶片出貨！美關稅恐調升20%，中美科技戰再掀波瀾",
+      "summary": "【即時新聞】輝達(NVDA)暫停中國AI晶片出貨！美關稅恐調升20%，中美科技戰再掀波瀾&nbsp;&nbsp;CMoney投資網誌",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": 0.7,
       "companies": [
-        "甲骨文"
+        "輝達"
       ],
       "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRFA5c2VyOXQxTlMzbVJ3cVVfU1ZsR1FMbWZhZ0dYejQ0YUdoSFRPVElRdU9RTDJHSlZtUzRabi1aeHl2bFVnZlpOMThha0ZxdTBRUm1ISDNoMHpkYlVEcXl1NlpFbUxTUTE2OHFnSE1feS1fTlZ6aU1FOS10ZWtMS2hhRnNQRTRfUEh5dktidXA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQWdma2lEVW9RSy1JczNac2hEN3hOZEhLcjJ4UXRWWlY4UGhZV2d2QzdEcWd1SDg3dnFKLUF4RURmYnlLZjRiZk9yTnZuRC1oVEZqYmhaM1pFSUZZOUktNlNuZDJDSTVsMmtRZXQwanlKU0lLRUIxdF9jVnVQR2dFQmtScHQyLUdPdWM5V2tHQVk?oc=5"
     },
     {
-      "id": "rss-d6838fc0ba7a",
-      "date": "2026-12-15",
-      "time": "22:56",
-      "added_at": "2026-12-16 00:37",
-      "title": "甲骨文營收 220 億美元超預期，AI 晶片股反彈",
-      "summary": "甲骨文營收 220 億美元超預期，帶動 AI 晶片股強勁反彈。",
-      "rationale": "營收超預期帶動晶片股反彈，利多 AI 供應鏈。",
+      "id": "rss-9a501e37a6bf",
+      "date": "2026-12-16",
+      "time": "00:58",
+      "added_at": "2026-12-16 01:09",
+      "title": "甲骨文財報緩解華爾街對AI債務的擔憂",
+      "summary": "甲骨文財報緩解華爾街對AI債務的擔憂&nbsp;&nbsp;TradingKey",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
       "category": "財報與資金流",
-      "score": 1.4,
+      "score": 0.0,
       "companies": [
         "甲骨文"
       ],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMHFUc2o1Q2hFTVJTZ25GU3JEbGd0VnBzUGtocGhJMVEwa3pPUEt0NW8xOFhJYmFfMmFjR0ZWcDRLWkx5SjFsZzI2MElLcXVXOGItVGJ6TlU2TllHSlFOS2cyVko4alF0NjZkUjFtUjNsU1VuemI4eExjdHlLZk01WXo4QmhhZEh1WUcxOElZUUQ?oc=5"
+      "source": "TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaGYzX1lfcmRWaTZTZThGVWxvUDdteGhTMmJCV0psOXdiQXdwd2dtQkFuVk1zTWdJZVp2bnBWbVBTMWw5SjZmTzl4VWV0LWxtRTBVN2NlWHdfbXhOSFppTkV4TVU5eEZUQUFSWUlveVdxWks5TEg4OS1tajRBYnp0a1JQandreEstM2NUTXlRbXc1eHdheE5OTGZvTTlzWGkzNzdRenhiQmJYMWlnUzU2SzRBOE9sS0VFSE1odlpR?oc=5"
+    },
+    {
+      "id": "rss-611de398588e",
+      "date": "2026-12-16",
+      "time": "00:00",
+      "added_at": "2026-12-16 01:09",
+      "title": "11月生產者價格錄5個月來首次下跌因汽油價格下滑財經新聞Financial News",
+      "summary": "11月生產者價格錄5個月來首次下跌因汽油價格下滑財經新聞Financial News&nbsp;&nbsp;AAstocks",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": -0.7,
+      "companies": [],
+      "source": "AAstocks",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNX2lqYllnTGRKd2tra0QyTFV3Z21RTk11QnNCVmtzU25NWWM4d0dhblp4eUFzRE9aUERBdGFLakQyb1VVeE9jd1pJSEFwZ2NoZHdoQkRRemw0QW9BSmpYUUhDeVNiMHJyMUVZeDRVeW42R3ZaMFRfM1lnQWhiSWJVM1R0cjFMUQ?oc=5"
+    },
+    {
+      "id": "rss-4561344a97c0",
+      "date": "2026-12-16",
+      "time": "00:14",
+      "added_at": "2026-12-16 01:09",
+      "title": "Alan Waxman 談權力、晶片與 AI 熱潮背後的資本｜a16z",
+      "summary": "Alan Waxman 談權力、晶片與 AI 熱潮背後的資本｜a16z&nbsp;&nbsp;BigGo 財經",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "AI 資料中心建設",
+      "score": 0.0,
+      "companies": [],
+      "source": "BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Wd2M2ZHZBZnhVc3hEZmx2NnZlUGoxVUN5VmU5N0t4LVRzdkhOZUVUa3UwZGpjNVF5enZuNGtzRU8yOEhBRFZGZGFBa21qNEdlX0R3UFdPVmZTSlE1SS1qcmlXUQ?oc=5"
+    },
+    {
+      "id": "rss-5f1240842958",
+      "date": "2026-12-15",
+      "time": "21:36",
+      "added_at": "2026-12-16 01:09",
+      "title": "Fed升息壓力難消！美國11月核心PPI月增幅達預期兩倍",
+      "summary": "Fed升息壓力難消！美國11月核心PPI月增幅達預期兩倍&nbsp;&nbsp;鉅亨網",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": -0.7,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5YZlNLRlREenJuZ3I1ckdTWmZBaHpHcmJKeVhJaTNSZThOaHVhRmlpdGxiMklOeTVGUG4tWWJtOUVUX29RRW9fRktRQy14YXc?oc=5"
+    },
+    {
+      "id": "rss-f9d72b621b55",
+      "date": "2026-12-15",
+      "time": "00:11",
+      "added_at": "2026-12-16 01:09",
+      "title": "2027年AI首選股名單出爐！美光與特斯拉遭降評、華爾街看好博通與雲端巨頭",
+      "summary": "2027年AI首選股名單出爐！美光與特斯拉遭降評、華爾街看好博通與雲端巨頭&nbsp;&nbsp;鉅亨網",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "其他",
+      "score": 0.0,
+      "companies": [
+        "博通",
+        "美光"
+      ],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IU3p0Mk1FdGhWY2NyN1hQWktQNXFDV3ZWMy0yX09IUEhiaGdlUjVBVDJPSWpRZ05mMTU0eUNENFI0LUFmRWk1ZU5vRmFjMW8?oc=5"
+    },
+    {
+      "id": "rss-03b4d9d12957",
+      "date": "2026-12-15",
+      "time": "05:36",
+      "added_at": "2026-12-16 01:09",
+      "title": "川普G20演說力讚關稅政策　習近平稱處理貿易失衡應擴大合作",
+      "summary": "川普G20演說力讚關稅政策 習近平稱處理貿易失衡應擴大合作&nbsp;&nbsp;經濟日報",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": 0.7,
+      "companies": [],
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xdDJZeThOQXdDZFdERWZTZERzV0dNcVdOaC1faHVWR1VYOVdFRHZ1VEtpT3AxUnFHRU1jcTZTMHFXcFBJR3dYRkJBbk9Qa0JGT01WVDZMbERWUdIBX0FVX3lxTFAtSTBEbjctQzlHdnB5cHExYm40NkJjMW14ei1mSDhpRWhPUEZHMmZrOTUtMURobmNXV21oUGJoWl9PckxjbV9lWnluQm8zbzB6NlFmQ3FjZGZTWUtPS2dN?oc=5"
+    },
+    {
+      "id": "rss-b5786728f5b9",
+      "date": "2026-12-15",
+      "time": "22:21",
+      "added_at": "2026-12-16 01:09",
+      "title": "美國CPI、PPI環比雙雙轉負！PPI五個月來首度下跌，大摩“逢低買入”呼聲漸起 作者 智通財經 - Investing.com 香港",
+      "summary": "美國CPI、PPI環比雙雙轉負！PPI五個月來首度下跌，大摩“逢低買入”呼聲漸起 作者 智通財經&nbsp;&nbsp;Investing.com 香港 - 股市報價& 財經新聞",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": -0.7,
+      "companies": [],
+      "source": "股市報價& 財經新聞",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zTUd2R01fNGhHbnktSHJsYzVpb2VIX3FlNUMtanBXVUM0UG5DdUI5dU1TajZNWWwtaVFXU2lUeXBUdkl6MHAxWEpOZEl6MWpmT01KN2M5d2dYcXhid2RqLU9RZHE3N3pKbE9IUVVoVno?oc=5"
+    },
+    {
+      "id": "rss-921998a873eb",
+      "date": "2026-12-15",
+      "time": "14:21",
+      "added_at": "2026-12-16 01:09",
+      "title": "AI賺不到錢？甲骨文爆現金流危機，台股還有救嗎？",
+      "summary": "AI賺不到錢？甲骨文爆現金流危機，台股還有救嗎？&nbsp;&nbsp;鉅亨網",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "甲骨文"
+      ],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5welM2SUFLaHE1R09OZVdYU2FzcmhkQXI3dFpERkFXdWJJcUs2bXNQb2hpT2hFamtCV3NKWjV0Nm5vWW00UUdYMlhSZWZwQnc?oc=5"
+    },
+    {
+      "id": "rss-982de39c412a",
+      "date": "2026-12-15",
+      "time": "08:30",
+      "added_at": "2026-12-16 01:09",
+      "title": "單季度燒掉244億美元，甲骨文又不缺錢了？",
+      "summary": "單季度燒掉244億美元，甲骨文又不缺錢了？&nbsp;&nbsp;鉅亨網",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "甲骨文"
+      ],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WZ2hoY0hycVZYSDd5UlltYzlENWVqRDZ6anJDRV9rSFpDMHJsT1NLV040WERNQ01RdHgtVmlDSWVPazBiT09lT2s4b2VFNmc?oc=5"
+    },
+    {
+      "id": "rss-1f06f03c90b9",
+      "date": "2026-12-15",
+      "time": "01:38",
+      "added_at": "2026-12-16 01:09",
+      "title": "川普才誇關稅有功 習近平G20接著反駁：保護主義養不出新產業！",
+      "summary": "川普才誇關稅有功 習近平G20接著反駁：保護主義養不出新產業！&nbsp;&nbsp;鉅亨網",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5fOUtMbU15UDc5SjVPV21SdUxlZDI5NUF5d1BjYWVuUVBfaG1YYUFHYktHS2hmOGkzQjJXNUU3c2NLRzg4Yk5yTURlNDJLanc?oc=5"
+    },
+    {
+      "id": "rss-799fa3b9b1b9",
+      "date": "2026-12-15",
+      "time": "00:20",
+      "added_at": "2026-12-16 01:09",
+      "title": "中葡人工智能科技研修班結業",
+      "summary": "中葡人工智能科技研修班結業&nbsp;&nbsp;TDM",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "其他",
+      "score": 0.0,
+      "companies": [],
+      "source": "TDM",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE12ZHktd3hWbVpHNjZwdUM0U1p0UmZXSVVKYVlWdUpjaDNCLS16OVFfbW53c045MG9HT3F6aS1JZnBub0lqZXNJeDRsZDFtUzZQR2l4ODlOcXo?oc=5"
     },
     {
       "id": "rss-c88c72b027a1",
@@ -61,20 +208,6 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81bm9GbkdGYThtbmpTWDN4bl90bTg0Q2hsTnRWY09CZEhRYjRFNnpXUlk4REFwM2lSWksycmdWSGE4RjNqZGdrSUZYeW5Jd21HNFE?oc=5"
     },
     {
-      "id": "rss-481ed3325e3a",
-      "date": "2026-12-15",
-      "time": "10:50",
-      "added_at": "2026-12-16 00:37",
-      "title": "川習會登場，貿易休戰與 AI 晶片管制受矚目",
-      "summary": "G20 川習會登場，貿易休戰、AI 晶片管制與對台軍售成焦點。",
-      "rationale": "會談結果未明，晶片管制與軍售議題帶來不確定性，偏空。",
-      "category": "重大政治人物與政策",
-      "score": -0.6,
-      "companies": [],
-      "source": "TVBS新聞",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE94RVN0Q3EtN1pUeHNBTjJTYi1BUngwc3o2aUpIZ1lUUTd5aTIycTlDWi1yYjNGLUt5ZzJvSDFiU2xpaklZejQxVnkzVWVzVlU?oc=5"
-    },
-    {
       "id": "rss-a3ebbfd9f724",
       "date": "2026-12-15",
       "time": "21:38",
@@ -89,18 +222,18 @@
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KdlhvVnI1eDZFU001S1lINk9fTS13ZTJRaUxOWnBxV2pJamZ0Y3ZBdmZzbGNOWmtJSHl2c3dwMUlZcEttb1ZaYjZid2VjQklzU296dTlxZmJsMWhFSXdBeV9ncDc?oc=5"
     },
     {
-      "id": "rss-ef3b7a3ab167",
+      "id": "rss-481ed3325e3a",
       "date": "2026-12-15",
-      "time": "08:00",
+      "time": "10:50",
       "added_at": "2026-12-16 00:37",
-      "title": "日本半導體成 AI 時代投資核心",
-      "summary": "專訪經產省官員，日本半導體產業迎接 AI 時代成為重點投資核心。",
-      "rationale": "日本政府加碼半導體投資，利多供應鏈。",
-      "category": "其他",
-      "score": 0.5,
+      "title": "川習會登場，貿易休戰與 AI 晶片管制受矚目",
+      "summary": "G20 川習會登場，貿易休戰、AI 晶片管制與對台軍售成焦點。",
+      "rationale": "會談結果未明，晶片管制與軍售議題帶來不確定性，偏空。",
+      "category": "重大政治人物與政策",
+      "score": -0.6,
       "companies": [],
-      "source": "Nippon.com",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGZHlfMWpCYWx5NVhXMnhZYXZfVlpHZnozUEFIaTBITnV5cnhyS2RoRko1akgwVkV1V1dzaUt4clp3OHVQQVV4SnF1WjVsTjJGVHFEdQ?oc=5"
+      "source": "TVBS新聞",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE94RVN0Q3EtN1pUeHNBTjJTYi1BUngwc3o2aUpIZ1lUUTd5aTIycTlDWi1yYjNGLUt5ZzJvSDFiU2xpaklZejQxVnkzVWVzVlU?oc=5"
     },
     {
       "id": "rss-62249b82bf75",
@@ -117,20 +250,18 @@
       "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxNTTZWVGEwMHFOTHJTOW5mYk5lZlVlN1VfMUtpWEsyZTdmUllkVlA1bGJfM2htU1NqYkpqNzA0Rk1nOHZpTE52TVZ0d2hFUXFWbEtEUlk5Wm9GQTdVQkxLaHZxeXprdktkSGFWQzg4ZXJFZ1gtWTdWaXh3ODB4MW5sZnd2YnlsVldvZGN6emZENXFOT0JYTGZ6Qkd4cmN1SWZuOGtDOWNHd2M0RDdSUGR3YmZKZEs2c0o2RDhXWVkwRmVzajlSbkxpOU5HcHhNQ0E5UzJ4LVpuOWEzQnl1YnljMHBPaVF3eGQ0Z21JalJrTVF4NW1VeVZ5WF9oRS1ZTk00RnNFVXlKNzNRREhNR1o3S3JyWmdMbV85VFdhVnpiSEdWcHIxVC1CNFlsVHpXQzJDSXdDcHBrcW45NllTS0tsWmpuWm9vclo0VnVXNUFFNmh0ejd0ZXJlSzhRNHZXazA0S3BKSTlkREdQcUtES0I1dzljQ3hJeGU2TXY5SUJhR0k0c2MzejVPZXo5WldOYXU0aXo1VHhKbXQtUGtOYXgyajBrU0VIakJYcEtyYXVhVlFWWTJhM1NydVJka1dKMUJjc2pweGhpWGdhQ0hyTjFDN2ZCQk1NUzROY1dCQXFnY1ZGX0xMWmY4QTRFOWV3Ry1zTW4xS0pPalIyMGc?oc=5"
     },
     {
-      "id": "rss-6b3931494bdf",
+      "id": "rss-ef3b7a3ab167",
       "date": "2026-12-15",
-      "time": "07:32",
-      "added_at": "2026-12-16 00:20",
-      "title": "甲骨文財報優於預期，營收突破 220 億美元",
-      "summary": "甲骨文第二季財報優於華爾街預期，營收突破 220 億美元。",
-      "rationale": "AI 雲端需求有實際營收支撐，利多資料中心與供應鏈情緒。",
-      "category": "財報與資金流",
-      "score": 1.4,
-      "companies": [
-        "甲骨文"
-      ],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUGNiMXhLVVhUNXBCSDg0X2w1NkVjOTF0cmp5cTlsSVZtZ2tLOUVNRWx1VEd5UzA5OTB1RHExcy1qZkdESUhObVdlcTdMbjJxYmU3SzJsMDhEMEs4Vi1IVlB4RnNjb3pDZVdHWDBzZ1Zla1BCX1FnWTh4UUZvMU5fejhtQ08yWHhHTlhHQWFadHA?oc=5"
+      "time": "08:00",
+      "added_at": "2026-12-16 00:37",
+      "title": "日本半導體成 AI 時代投資核心",
+      "summary": "專訪經產省官員，日本半導體產業迎接 AI 時代成為重點投資核心。",
+      "rationale": "日本政府加碼半導體投資，利多供應鏈。",
+      "category": "其他",
+      "score": 0.5,
+      "companies": [],
+      "source": "Nippon.com",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGZHlfMWpCYWx5NVhXMnhZYXZfVlpHZnozUEFIaTBITnV5cnhyS2RoRko1akgwVkV1V1dzaUt4clp3OHVQQVV4SnF1WjVsTjJGVHFEdQ?oc=5"
     },
     {
       "id": "rss-a44ea5817443",
