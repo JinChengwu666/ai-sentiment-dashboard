@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-16 00:06",
+  "updated_at": "2026-12-16 00:10",
   "range": {
-    "start": "2026/12/09",
-    "end": "2026/12/15"
+    "start": "2026/12/10",
+    "end": "2026/12/16"
   },
   "headline": "AI 需求基本面仍有台積電營收年增 63.5% 與博通上修展望支撐，但資料中心融資成本、雲端巨頭舉債與晶片出口管制不確定性主導市場，整體判讀中性偏空。",
   "category_notes": {
@@ -14,6 +14,205 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-2a6217eeb5bc",
+      "date": "2026-12-15",
+      "time": "22:38",
+      "added_at": "2026-12-16 00:10",
+      "title": "〈美股早盤〉甲骨文財報點火！科技股領軍主要指數開高 Fed升息壓力仍在",
+      "summary": "自動抓取的新聞標題，待人工判讀補充。",
+      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": -0.7,
+      "companies": [
+        "甲骨文"
+      ],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaMU1HdldHc3NFUXkwcWpHdkYySjllOGM5ZUFKOUFNdnR0bHVzd2NvMC1NWkZjMGhzOWxfRnRvUkh2SFN0cWw0NTBjUGltb0E?oc=5"
+    },
+    {
+      "id": "rss-b09ab535051f",
+      "date": "2026-12-15",
+      "time": "08:19",
+      "added_at": "2026-12-16 00:10",
+      "title": "甲骨文財報超預期！雲端基建營收翻倍、OpenAI 機房提前完工",
+      "summary": "自動抓取的新聞標題，待人工判讀補充。",
+      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.7,
+      "companies": [
+        "OpenAI",
+        "甲骨文"
+      ],
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CbDRjelpCWlhtODc0TXk5bUFoN2lFa29US0pvQ0tlZk9IMHc5aUpFbjJ2d2FKakJQUHFBZWh4S0tBNEpRRC1ldm9hWXM4bzJzWDhpZ0JwMWdkVm4z0gFiQVVfeXFMTUY5WDJLSHFmQm5yY2tPSm1KelYwYUJjT2hiYVlZRXZqM1Z4VkYweEdNeVNRQWVEUkZwejlXeHNrWURJa0JfRnRua2RmWUpwemZ4cUw5dnZQSXdBdEVXb3otbXc?oc=5"
+    },
+    {
+      "id": "rss-5f1240842958",
+      "date": "2026-12-15",
+      "time": "21:36",
+      "added_at": "2026-12-16 00:10",
+      "title": "Fed升息壓力難消！美國11月核心PPI月增幅達預期兩倍",
+      "summary": "自動抓取的新聞標題，待人工判讀補充。",
+      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": -0.7,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5YZlNLRlREenJuZ3I1ckdTWmZBaHpHcmJKeVhJaTNSZThOaHVhRmlpdGxiMklOeTVGUG4tWWJtOUVUX29RRW9fRktRQy14YXc?oc=5"
+    },
+    {
+      "id": "rss-6ab6fb48bc78",
+      "date": "2026-12-15",
+      "time": "14:00",
+      "added_at": "2026-12-16 00:10",
+      "title": "AI 泡沫警報再響！甲骨文單季現金流赤字 244 億美元，台韓股市、比特幣重挫",
+      "summary": "自動抓取的新聞標題，待人工判讀補充。",
+      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": -1.4,
+      "companies": [
+        "甲骨文"
+      ],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2NW9Uc3hJb0s1NVZGUGtnNHJGQnptNWRzOVRVblN3OFZoaDV3d3ZVWlFLZ25hZGVxSk1wemV4YUFaVU1QUUxqTk9FMFV6NW8?oc=5"
+    },
+    {
+      "id": "rss-b4d55584f52f",
+      "date": "2026-12-15",
+      "time": "13:16",
+      "added_at": "2026-12-16 00:10",
+      "title": "川習會登場！川普 G20 盛讚台積電，2027 美中關稅與 AI 晶片管制如何牽動台灣供應鏈？｜股市話題",
+      "summary": "自動抓取的新聞標題，待人工判讀補充。",
+      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": -0.7,
+      "companies": [
+        "台積電"
+      ],
+      "source": "永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMirARBVV95cUxPaUFFMW41elNiUHBGRVlWWkExOFpKbnRheXM0RXFyblNQY0xOSDRmSGlJMDk1dm5ZVTRkNmdCMDBwRVFSR2lHc0dhOG5vWm5DWkp1bWlhMzY3dU5TTWd4UTNfR1lIWjcxUlBQN0ZjU2pVX3dIWFhkX0dwbThTRDN5S25FSjFPVGVyRzJ5QXZZSkM1Q3dVaXBsRnRld1RqSkRqbXE3cUVrRDR5OExodTkxYlBlWmxKM01Dd3BlbEVIZ29TdnEzRWZMZnlTWllZWlNmbkJ4M2ZCY29DYVVUSFlyTkxwWU90dHRibktPUTY5b0d2WVYtdU8xZFFKTUQwVldkcHByT25sTWV0aWwwQU9UVjUwSFZJVHhObXhRN21rdDNTMEU2U2tJWjZjYUZBaU5HVjZ6WGJjc0RhdkhqekZ1NXFiZVItbWQ4YlNMNnBrWDF0Z2wtMEJwRlBKMXptYmJSWTRmQkd0LVdXYXJOR2UtNXNiMXgtM0ZRcm1yTzRwZU9IRURrdjMwVVV1bk12VkRweWFfQ0VDdTBiNVd0U0FDRUlGdkxRcUd1eGtHUlo2V0xoajhqb2lXUnRuaWRJUERKaXpZRXdmNktLWHYwUnRXU19FdGNHSjdZYnFKWkZyVWVnSFNIZkgxS1FJbmV3TEFKRmY2d2hvSG9tV3Vzal9EZGsyN0JpOGh4WUhVVk1IWjdiVTlsbDdIWW9Yb0VBcUZDZW5pTERrSjRVbW1p?oc=5"
+    },
+    {
+      "id": "rss-95a680defede",
+      "date": "2026-12-15",
+      "time": "06:45",
+      "added_at": "2026-12-16 00:10",
+      "title": "川普G20當習近平面盛讚魏哲家！搬出台積電秀關稅政績",
+      "summary": "自動抓取的新聞標題，待人工判讀補充。",
+      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [
+        "台積電"
+      ],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ZaTFXSVBMTms0SmlVTHZxTUFZNTVSYnZIeW0yZXZXd0ROOHFIRmc0aU1uQ2tlck82UlZNbHo0dWRTN0J3NHBHY2FQQVBXMW8?oc=5"
+    },
+    {
+      "id": "rss-bb04eeee16cb",
+      "date": "2026-12-15",
+      "time": "06:06",
+      "added_at": "2026-12-16 00:10",
+      "title": "川普G20力挺關稅點名台積電！大讚亞利桑那擴廠是美國史上最大製造業投資，坐身旁的習近平卻強調保護主義保護不出競爭力| 中央社 | 財經",
+      "summary": "自動抓取的新聞標題，待人工判讀補充。",
+      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": 0.7,
+      "companies": [
+        "台積電"
+      ],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1WQXpxeS0tWEtqQXNOOHVMOHBVbEZMV3A1TGNZeWs5eWtSV2RGdmR0S0Vlb3J1UWxtVFc2Y2Ruck10ajQ1a25id3RXdXp2Zw?oc=5"
+    },
+    {
+      "id": "rss-b5786728f5b9",
+      "date": "2026-12-15",
+      "time": "22:21",
+      "added_at": "2026-12-16 00:10",
+      "title": "美國CPI、PPI環比雙雙轉負！PPI五個月來首度下跌，大摩“逢低買入”呼聲漸起 作者 智通財經 - Investing.com 香港",
+      "summary": "自動抓取的新聞標題，待人工判讀補充。",
+      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": -0.7,
+      "companies": [],
+      "source": "股市報價& 財經新聞",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zTUd2R01fNGhHbnktSHJsYzVpb2VIX3FlNUMtanBXVUM0UG5DdUI5dU1TajZNWWwtaVFXU2lUeXBUdkl6MHAxWEpOZEl6MWpmT01KN2M5d2dYcXhid2RqLU9RZHE3N3pKbE9IUVVoVno?oc=5"
+    },
+    {
+      "id": "rss-a4ee54c6508f",
+      "date": "2026-12-15",
+      "time": "07:40",
+      "added_at": "2026-12-16 00:10",
+      "title": "美國經濟衰退警訊升溫！美債殖利率曲線趨平、銀行股連跌、AI投資也亮紅燈",
+      "summary": "自動抓取的新聞標題，待人工判讀補充。",
+      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
+      "category": "各國金融體系",
+      "score": 0.7,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mRWVIcWlucU16RFRzTnB5bi1uVDJLZ1ZtTm4xaG1nVnZhdnVwY2lQcEw5YWl3MjZfTVJOZFdteGptdWNPeS10X2pCNzdSc0U?oc=5"
+    },
+    {
+      "id": "rss-ef66c5396459",
+      "date": "2026-12-15",
+      "time": "16:34",
+      "added_at": "2026-12-16 00:10",
+      "title": "道瓊斯期貨上漲，強勁的甲骨文財報緩解了對人工智能的擔憂",
+      "summary": "自動抓取的新聞標題，待人工判讀補充。",
+      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [
+        "甲骨文"
+      ],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNOUxwMkR3bU9WN0xEWjdfOW8zZjdJclZyaXRZSW9hNlhGZWgxT3J5VFQ0djBqTHdjamdabGtGc2xVSmY3V0t0amdUVHFob0FTY0xRSE1Qd203MGd6M004RGxDV1I1aFVDd3hldHFLdF93Unp6TmluanVSV0IyZjdqTllJYzl4Y3VOM2dfN3o1a3ZwQS1KSkREcjNXVElPOHVqSUZySnZ4NWxxRmhhWFRtOW42bDdzQW5UTW1oSWV6TUpBMDhuT1h1ODhTYTVHVEptWmtrSkZuNDNkZnBfekRjbkdZMVc3dDNS?oc=5"
+    },
+    {
+      "id": "rss-651186704139",
+      "date": "2026-12-15",
+      "time": "17:28",
+      "added_at": "2026-12-16 00:10",
+      "title": "出席數位韌性論壇 卓揆：三大面向推動AI發展 實現全民智慧生活圈 打造臺灣成為智慧科技島",
+      "summary": "自動抓取的新聞標題，待人工判讀補充。",
+      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
+      "category": "其他",
+      "score": 0.0,
+      "companies": [],
+      "source": "行政院",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVzhXcFVaOXBEX1UycGpEOVBTb2dITlRwQ0hxVFBINEM0MVh0TVU0cW1ZQ2dDOE5vckJtdjZYaFJlUVdud0FYMHI1MTUzM0k0WktsdExXaGhCaEdHSTdXRk1rVldISUNRclNmTXVQS3FpZFlrTU9BNGRGOEtvejZ2VGR0cklfLXc?oc=5"
+    },
+    {
+      "id": "rss-aaca5b867466",
+      "date": "2026-12-15",
+      "time": "17:29",
+      "added_at": "2026-12-16 00:10",
+      "title": "亞洲AI榮景催生「科技美元」 分析師：產業反轉恐成美元隱憂",
+      "summary": "自動抓取的新聞標題，待人工判讀補充。",
+      "rationale": "依標題關鍵字規則初評，深度判讀請看來源原文。",
+      "category": "其他",
+      "score": 0.0,
+      "companies": [],
+      "source": "自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Wa3FycUE2RlRrS2pjR20xTXBwNWpHSzdVQlBuTmZlSWdUSERYNk82Ni1tVEtTTWczbFgzV2JVV25TSHdlZjV2ZjRHT0pEank4UjkxOFRLTlFuZmc4anpr0gFkQVVfeXFMTXlPMnI4Qk96Sk53czhMbFFzTTdlUWN6VW1wZzNaRXRrNzdUX0RlVFNNeC1mc2lldmVMcHdXdE1kdHYyXzNTbi0tenBxQ2pwOVczaFdoLXpnWURkU0hOT1cxS0oyVQ?oc=5"
+    },
+    {
+      "category": "統計數據",
+      "companies": [
+        "聯準會"
+      ],
+      "date": "2026-12-15",
+      "id": "2026-12-15-us-ppi",
+      "rationale": "整體降溫有助降低Fed升息壓力，但核心與電子零組件漲勢顯示通膨與AI建置成本未退，市場升溫明年再升息預期，判讀偏空。",
+      "score": -0.7,
+      "source": "中央社",
+      "summary": "今晚（12/15）公布：11月PPI月減0.1%符合預期、年增5.7%低於預估6%，主因汽油大跌15.6%；但核心PPI月增0.4%為預期兩倍、年增4.9%，電子零組件價格月漲12.3%、電腦設備漲6.3%，AI硬體成本壓力突出。",
+      "title": "美國11月PPI月減0.1%、年增5.7%，核心月增0.4%超預期",
+      "url": "https://www.cna.com.tw/news/aopl/202612150330.aspx",
+      "added_at": "2026-12-15 23:34",
+      "time": "21:30"
+    },
     {
       "category": "重大政治人物與政策",
       "companies": [
@@ -42,22 +241,6 @@
       "title": "金價反彈逾1%，美元逼近21個月高點",
       "url": "https://www.ctee.com.tw/news/20261215701725-430701",
       "added_at": "2026-12-15 22:59"
-    },
-    {
-      "category": "統計數據",
-      "companies": [
-        "聯準會"
-      ],
-      "date": "2026-12-15",
-      "id": "2026-12-15-us-ppi",
-      "rationale": "整體降溫有助降低Fed升息壓力，但核心與電子零組件漲勢顯示通膨與AI建置成本未退，市場升溫明年再升息預期，判讀偏空。",
-      "score": -0.7,
-      "source": "中央社",
-      "summary": "今晚（12/15）公布：11月PPI月減0.1%符合預期、年增5.7%低於預估6%，主因汽油大跌15.6%；但核心PPI月增0.4%為預期兩倍、年增4.9%，電子零組件價格月漲12.3%、電腦設備漲6.3%，AI硬體成本壓力突出。",
-      "title": "美國11月PPI月減0.1%、年增5.7%，核心月增0.4%超預期",
-      "url": "https://www.cna.com.tw/news/aopl/202612150330.aspx",
-      "added_at": "2026-12-15 23:34",
-      "time": "21:30"
     },
     {
       "category": "各國金融體系",
@@ -499,6 +682,38 @@
       "added_at": "2026-12-15 22:59"
     },
     {
+      "id": "2026-12-10-us-cpi",
+      "date": "2026-12-10",
+      "category": "統計數據",
+      "score": -0.6,
+      "title": "美國11月CPI月減0.1%、年增3.7%，核心年增2.9%",
+      "summary": "11月CPI月減0.1%、年增3.7%，核心CPI月增0.2%、年增2.9%，全數符合市場預期；整體降溫主要靠汽油大跌，核心年增仍高於9月的2.6%，離Fed 2%目標仍遠。",
+      "rationale": "數據符合預期未帶來驚喜，但核心通膨未退，支撐Fed延續升息路徑，對高估值AI股評價偏空。",
+      "companies": [
+        "聯準會"
+      ],
+      "source": "中央社",
+      "url": "https://www.cna.com.tw/news/aopl/202612100353.aspx",
+      "added_at": "2026-12-15 23:34",
+      "time": "21:30"
+    },
+    {
+      "id": "2026-12-10-us-jobless-claims",
+      "date": "2026-12-10",
+      "category": "統計數據",
+      "score": -0.2,
+      "title": "美國初領失業金19.3萬人，續領降至逾3年半新低",
+      "summary": "截至12月5日當周初領失業金19.3萬人，略高於預期19.1萬人，仍處1969年以來低檔；續領失業金166.1萬人，創2023年3月以來最低。11月非農就業減少6,000人、失業率4.0%，呈現低裁員、慢招聘。",
+      "rationale": "勞動市場接近充分就業，Fed無急於轉鴿的理由；就業未崩也支撐經濟韌性，多空大致抵銷、略偏空。",
+      "companies": [
+        "聯準會"
+      ],
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6689326?utm_source=pnn&utm_medium=referral",
+      "added_at": "2026-12-15 23:34",
+      "time": "21:30"
+    },
+    {
       "category": "財報與資金流",
       "companies": [
         "博通"
@@ -623,105 +838,6 @@
       "title": "聯準會升息1碼至4.00%–4.25%，點陣圖暗示明年再升",
       "url": "https://www.gogojungle.co.jp/en/finance/navi/articles/135128",
       "added_at": "2026-12-15 22:59"
-    },
-    {
-      "category": "財報與資金流",
-      "companies": [
-        "台積電",
-        "鴻海",
-        "廣達"
-      ],
-      "date": "2026-12-09",
-      "id": "2026-12-09-taiwan-exports-november",
-      "rationale": "AI伺服器與半導體出口動能強勁利多台股，但未達預期與出口管制陰影限制漲幅想像。",
-      "score": 1.8,
-      "source": "民視新聞網",
-      "summary": "財政部公布11月出口927.3億美元、年增44.8%，連37個月正成長；前11月伺服器出口首度超越半導體，但出口低於財政部與市場預估，官方提及美國先進運算晶片出口管制收緊為因素之一。",
-      "title": "台灣11月出口927.3億美元創次高，年增44.8%",
-      "url": "https://www.ftvnews.com.tw/news/detail/2026C09W0631",
-      "added_at": "2026-12-15 22:59"
-    },
-    {
-      "category": "重大政治人物與政策",
-      "companies": [
-        "ASML",
-        "台積電"
-      ],
-      "date": "2026-12-09",
-      "id": "2026-12-09-eu-diversifyeu",
-      "rationale": "歐盟供應鏈多元化增加貿易政策不確定性，但長期可能為台廠帶來轉單機會，短線小幅偏空。",
-      "score": -1.0,
-      "source": "Le Monde",
-      "summary": "歐盟執委會12月9日提出DiversifyEU與ReadyEU計畫，盤點941項高度集中供應產品，優先項目包括晶片設計軟體與主流半導體，意在降低對單一供應來源的依賴。",
-      "title": "歐盟提出DiversifyEU，劍指晶片與AI依賴",
-      "url": "https://www.lemonde.fr/en/economy/article/2026/12/09/stephane-sejourne-european-commission-vice-president-the-eu-wants-to-be-able-to-respond-to-commercial-threats-with-a-strong-message_6799696_19.html",
-      "added_at": "2026-12-15 22:59"
-    },
-    {
-      "category": "各國金融體系",
-      "companies": [
-        "台積電",
-        "輝達"
-      ],
-      "date": "2026-12-09",
-      "id": "2026-12-09-yen-161",
-      "rationale": "日圓套利交易平倉風險與全球債券殖利率上行，壓抑風險資產與AI股估值。",
-      "score": -2.0,
-      "source": "鉅亨網",
-      "summary": "美元兌日圓12月9日突破161，10年期日本公債殖利率升至2.685%，市場幾乎完全定價日本銀行升息至1.5%。",
-      "title": "日圓貶破161，10年期日債殖利率升至2.685%",
-      "url": "https://news.cnyes.com/news/id/6687563",
-      "added_at": "2026-12-15 22:59"
-    },
-    {
-      "category": "重大政治人物與政策",
-      "companies": [
-        "輝達",
-        "ASML",
-        "應用材料",
-        "中芯國際"
-      ],
-      "date": "2026-12-09",
-      "id": "2026-12-09-ndaa-chip-bills",
-      "rationale": "出口管制由行政措施上升為法律，政策調整空間收窄，利空輝達、設備商與中國供應鏈。",
-      "score": -2.8,
-      "source": "長橋證券",
-      "summary": "美國國會公布2027財年國防授權法案妥協文本，納入MATCH、AI OVERWATCH與Chip Security三項法案，管制範圍由高端晶片出口擴及半導體設備與第三國轉運，仍待兩院表決與總統簽署。",
-      "title": "美國國防授權法納入三項對中晶片管制法案",
-      "url": "https://longbridge.com/zh-HK/dolphin/post/45703623?channel=n293100682",
-      "added_at": "2026-12-15 22:59"
-    },
-    {
-      "id": "2026-12-10-us-cpi",
-      "date": "2026-12-10",
-      "category": "統計數據",
-      "score": -0.6,
-      "title": "美國11月CPI月減0.1%、年增3.7%，核心年增2.9%",
-      "summary": "11月CPI月減0.1%、年增3.7%，核心CPI月增0.2%、年增2.9%，全數符合市場預期；整體降溫主要靠汽油大跌，核心年增仍高於9月的2.6%，離Fed 2%目標仍遠。",
-      "rationale": "數據符合預期未帶來驚喜，但核心通膨未退，支撐Fed延續升息路徑，對高估值AI股評價偏空。",
-      "companies": [
-        "聯準會"
-      ],
-      "source": "中央社",
-      "url": "https://www.cna.com.tw/news/aopl/202612100353.aspx",
-      "added_at": "2026-12-15 23:34",
-      "time": "21:30"
-    },
-    {
-      "id": "2026-12-10-us-jobless-claims",
-      "date": "2026-12-10",
-      "category": "統計數據",
-      "score": -0.2,
-      "title": "美國初領失業金19.3萬人，續領降至逾3年半新低",
-      "summary": "截至12月5日當周初領失業金19.3萬人，略高於預期19.1萬人，仍處1969年以來低檔；續領失業金166.1萬人，創2023年3月以來最低。11月非農就業減少6,000人、失業率4.0%，呈現低裁員、慢招聘。",
-      "rationale": "勞動市場接近充分就業，Fed無急於轉鴿的理由；就業未崩也支撐經濟韌性，多空大致抵銷、略偏空。",
-      "companies": [
-        "聯準會"
-      ],
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6689326?utm_source=pnn&utm_medium=referral",
-      "added_at": "2026-12-15 23:34",
-      "time": "21:30"
     }
   ],
   "stance": {
