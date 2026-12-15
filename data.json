@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 05:07",
+  "updated_at": "2026-12-16 06:25",
   "range": {
     "start": "2026/12/12",
     "end": "2026/12/16"
@@ -14,6 +14,80 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-4909e332f5d1",
+      "date": "2026-12-16",
+      "time": "05:30",
+      "added_at": "2026-12-16 06:25",
+      "title": "G20》關稅政策與習交鋒 川普大讚台積電投資美國",
+      "summary": "G20》關稅政策與習交鋒 川普大讚台積電投資美國&nbsp;&nbsp;自由時報",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": 0.7,
+      "companies": [
+        "台積電"
+      ],
+      "source": "自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Zc0dzUGw2X2ZGUTZRQlhSY0hGNkRCcWt4Rm1ud2RGajQ1ZUhlV254c0FORnN0cnp0MmNpYVNkaXRqN0VaRk1NVVRzZFNDY2U3elBZNl9fN1FoWUdj0gFiQVVfeXFMTkZwVU1EOWtPRVI0Tm1taHhoMkZPNkdmZjVSTDd4NjdKUWg5VnB6Q2wybFBfRFNLcXBmQXR5NUJNT25INjlIM3pzTDkxODFUXy05dDVGWXFFS3hNVERicndXNWc?oc=5"
+    },
+    {
+      "id": "rss-85696cc5faf3",
+      "date": "2026-12-16",
+      "time": "05:30",
+      "added_at": "2026-12-16 06:25",
+      "title": "甲骨文營收飆38% 難救亞股",
+      "summary": "甲骨文營收飆38% 難救亞股&nbsp;&nbsp;自由時報",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "甲骨文"
+      ],
+      "source": "自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxODFiaEQ4T2Y2Wlg0Y2xILWc3b3lzQzVuZ09aTHJuWE1VMG1kZ1RaYlJ4U1B1RHJHMG0taGU4NjJhNGRsdnNQbk0wMG54akUzdnBYLWt5N24?oc=5"
+    },
+    {
+      "id": "rss-caeb04af228f",
+      "date": "2026-12-16",
+      "time": "04:10",
+      "added_at": "2026-12-16 06:25",
+      "title": "12月16日 五件財經大事搶先看",
+      "summary": "12月16日 五件財經大事搶先看&nbsp;&nbsp;經濟日報",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nZzJVcFpVQ2ZiaTNpb00xZzZmUTVuZUNPVm80V3RqeUd6YXMwQXNBenBDU2otNzRtTmwyUnN0VEpVQzhiMlY3MzNtMkttYlZqbEMwS1B5eTJYUdIBX0FVX3lxTE53Q2pFeXBMa19ocDFKTmQxalAxYmlEbWkwc09rbHd2dzJYblg4eE5OdW42YkhlcHBwaG5aUGdkVGZ1ZlJEdmlVY3NkaWFfZXVrbXdiZE5MMkczQ21UeGRj?oc=5"
+    },
+    {
+      "id": "rss-d8b8bb3cb1bd",
+      "date": "2026-12-16",
+      "time": "02:31",
+      "added_at": "2026-12-16 06:25",
+      "title": "1151215《今日國際重點新聞》",
+      "summary": "1151215《今日國際重點新聞》&nbsp;&nbsp;台灣華報",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "台灣華報",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aZUhlXzFkNnlUQVZGamdnWmpzQzhFU0xVQS1sdTJnU0Q4b0V2djU3a0ZFcUJpTWx3aUtDMFp4ZWN1dlMxZ3ltcDlzcVh4ZzFvb3YzMWM0QXNYbldpTkJoX1pRREhhMmxDR00w?oc=5"
+    },
+    {
+      "id": "rss-e1df2deaf4bd",
+      "date": "2026-12-16",
+      "time": "05:30",
+      "added_at": "2026-12-16 06:25",
+      "title": "AI催升「科技美元」 產業若退燒恐反噬",
+      "summary": "AI催升「科技美元」 產業若退燒恐反噬&nbsp;&nbsp;自由財經",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "其他",
+      "score": 0.0,
+      "companies": [],
+      "source": "自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TM3NudnJ1MU8xaktlbHpVakkzVnNNLTV3c2tIaHJyVk8wemNPTmRLWjNuTTItSS1YeG42cVF2TzRBTVE4b2ppQVBXLV9TRFdpMlhtb2d30gFbQVVfeXFMT2lVYmZoMHBsZjhoUWRQUmtGWHdwOFNlS3JjemtHYnRBMFI1enZXNmd0SF9yazZ3dkdsS0ZyTzhjXzZKNlhoUUt1QjdQTy1YRU9BZjlyM3pjTGRDWQ?oc=5"
+    },
     {
       "id": "rss-06f16ed12a8b",
       "date": "2026-12-16",
@@ -193,6 +267,106 @@
       "companies": [],
       "source": "BigGo 財經",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Wd2M2ZHZBZnhVc3hEZmx2NnZlUGoxVUN5VmU5N0t4LVRzdkhOZUVUa3UwZGpjNVF5enZuNGtzRU8yOEhBRFZGZGFBa21qNEdlX0R3UFdPVmZTSlE1SS1qcmlXUQ?oc=5"
+    },
+    {
+      "id": "rss-50e7432cea0e",
+      "date": "2026-12-15",
+      "time": "01:01",
+      "added_at": "2026-12-16 06:25",
+      "title": "華爾街早報：油價崩跌換來科技喘息，美股風險尚未充分出清，本週聚焦貨幣政策與AI財報",
+      "summary": "華爾街早報：油價崩跌換來科技喘息，美股風險尚未充分出清，本週聚焦貨幣政策與AI財報&nbsp;&nbsp;PANews",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [],
+      "source": "PANews",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNR1lpa2ZmUFpBNHdwSmhTUUFRMHlWQ1BGUG9QUVd3TGJ1cFNHWVZYTzRvMW1sTk5lSWk3VmpFSXQ2OEtiNXFPeUNnQVZHcWN4UDZKYm9lcXRybWlXdUNCU1ZXTnJadld2UXVPTkdTR0pBc0hwZHBVRzU3clVVejBWejN6cW5HUQ?oc=5"
+    },
+    {
+      "id": "rss-babdc22d668c",
+      "date": "2026-12-15",
+      "time": "21:14",
+      "added_at": "2026-12-16 06:25",
+      "title": "【美股盤前】甲骨文業績報喜！股價卻漲不動 原因揭密",
+      "summary": "【美股盤前】甲骨文業績報喜！股價卻漲不動 原因揭密&nbsp;&nbsp;三立新聞",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "甲骨文"
+      ],
+      "source": "三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fWVhrSWh6TDBZZDd6aEZqcVZPWjctbkF6WE5Oc1J1Z3REWk1uWmNqVE04VEVOdTZvTWJhcWtmelNsM0p6LVNGWmpfbw?oc=5"
+    },
+    {
+      "id": "rss-6d7d1820f8ee",
+      "date": "2026-12-15",
+      "time": "15:20",
+      "added_at": "2026-12-16 06:25",
+      "title": "英國失業率上升，英鎊兌日圓走弱",
+      "summary": "英國失業率上升，英鎊兌日圓走弱&nbsp;&nbsp;FXStreet",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkZLeEd6U3UyQ2Y3UThrTFFvaVp6XzVVLXk4SmlUbk55WU94S1ZOLWphT2pvdnRHWU01X0xQc0xtREJNYUR6V05qc0FEWmJEcEtBallpSVlNZ2pIMl83RTJBRlNjZE5HZVI1TVpaVG9vNmFQMnNhYi00TGtUOXRXQkZrNUZyckMzVzBsZzU2akFNV1RBaTFES3BfSEVXT0F6OWs1cw?oc=5"
+    },
+    {
+      "id": "rss-3676163da785",
+      "date": "2026-12-15",
+      "time": "21:44",
+      "added_at": "2026-12-16 06:25",
+      "title": "表面降溫、內裏發燒！美國11月PPI暗藏「緊縮殺機」，2027年加息三次跑不掉了？",
+      "summary": "表面降溫、內裏發燒！美國11月PPI暗藏「緊縮殺機」，2027年加息三次跑不掉了？&nbsp;&nbsp;富途牛牛",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVDE4bFVuRjJlSlZHYlpiUzVjUl96WjVxRlNDUDdDcXJyMkM2RnVFaGhlQ2pUQ003NjRmaWVVQ0h6emVTRklmMGRtdFVtSnFDSXhwVGhDeUJFcHg2cTJVYXRIcnlvOU9fMk41cFN3ZFE5MlhBV1lRelM2YVlobHN5QmlCaUJibWtzNXgxWEZMRTZpSU5fVm8xQzI0QjJFd3ZS?oc=5"
+    },
+    {
+      "id": "rss-a62c27bbcef9",
+      "date": "2026-12-15",
+      "time": "11:36",
+      "added_at": "2026-12-16 06:25",
+      "title": "美元指數在美聯儲偏鷹派政策下觸及21個月高點",
+      "summary": "美元指數在美聯儲偏鷹派政策下觸及21個月高點&nbsp;&nbsp;FXStreet",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZUl1UGRJTXBaZDZXdTNRSUh2ZG5JWUxLQ1c3M2R2SjhCQUV2bVFLZFdVZXduTlVHbVFtTHQ3WXdLakIyaERreW9wYk1zRW9HZlg1SVFSOEJnOTY2MDFSNHZvVHFUNUE5QkF1N3VBd3FLMF9hcGNrM3pYTVdiV216dHB5OE9QZ21IemxSTkpuTG16Y2IwblBudUduUW1IWW05QXVncWlldG8tcGZpOURQWGVUZ1F0X2NaeWlXTnBSdGljeUNnQXc?oc=5"
+    },
+    {
+      "id": "rss-747ddd085fa0",
+      "date": "2026-12-15",
+      "time": "11:20",
+      "added_at": "2026-12-16 06:25",
+      "title": "小摩大砍記憶體三巨頭目標價 估NAND明年見頂、HBM再旺2年",
+      "summary": "小摩大砍記憶體三巨頭目標價 估NAND明年見頂、HBM再旺2年&nbsp;&nbsp;AAstocks",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "AI 資料中心建設",
+      "score": 0.0,
+      "companies": [],
+      "source": "AAstocks",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CRXVmd3ZLQ3BNY1hXWVc4dzNFblVoUkU5a3V2RGdiemdyZFhTS3lseEI2U2ZSamJTbENvN0NMbi01UFB1azd1ODkzSTdqWkFsb3NicWRfX280eVpBWTJDNHM3bzFIQ3NKcWpSZnVR?oc=5"
+    },
+    {
+      "id": "rss-d073d5fc7e31",
+      "date": "2026-12-15",
+      "time": "22:41",
+      "added_at": "2026-12-16 06:25",
+      "title": "全球旅客瘋AI規劃行程 旅遊業者準備度卻跌破一成 - 商傳媒",
+      "summary": "全球旅客瘋AI規劃行程 旅遊業者準備度卻跌破一成&nbsp;&nbsp;商傳媒 - SUN MEDIA",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "其他",
+      "score": 0.0,
+      "companies": [],
+      "source": "SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOUG9SWlJpZ3Q2QW9fX2dZbEVNRGtjdW1Ed21QTXJXRDBzTzB2QkNUaUZtY3czZlVNa2xzNTZOM0Iwb1Zwd0ZxUUg1SUtFTnNhN1MtTFJBdWpWOVBWU1hIZm5tYURxbzlsWXQxRk4wajl4R1dSUUV4SGZFcVREODFwTnVyVlZrdFVhUDZVeXItZVpMaHJvVUt1Y3lRU2ItMnlvWHlDZDB5TVFuaWpyTGpEWXdVR29fazEyWnd0OEZLa1dSZVRhcDNzVE1nZGFUcW9faFl0OWo4T2JfTHA2NG9oaWZmdm9ESUZIUEZ2LWpiMldlNDE5ZVFSdTdocXFyTTJRbmhJYjRrdGtEUGxkcEFiWDNNWWp6LWNuU3BSOXBSNW1NQ0NfNFJCLVoyZXNBYzlxRHF6WjZiVGxXVzctMWowVXprbmE2clFNX1o2eEVaZlFqMDJnbjNyQ3JEZVlYNWdLTGNJMTZn?oc=5"
     },
     {
       "id": "rss-ed0136fb0977",
