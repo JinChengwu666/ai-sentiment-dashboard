@@ -84,6 +84,19 @@ def importance(e: dict, today) -> float:
     return v + max(0, 3 - age)  # 越新越重要
 
 
+def similar(a: dict, b: dict) -> bool:
+    """相似性高視為同一則新聞：標題字元 bigram 重疊高，或同公司+同關鍵事件詞。"""
+    def grams(t):
+        t = re.sub(r"\W+", "", t or "")
+        return {t[i:i+2] for i in range(len(t) - 1)}
+    ga, gb = grams(a.get("title")), grams(b.get("title"))
+    if ga and gb and len(ga & gb) / min(len(ga), len(gb)) >= 0.45:
+        return True
+    shared_co = set(a.get("companies", [])) & set(b.get("companies", []))
+    shared_kw = [k for k in KEY_EVENTS if k in a.get("title", "") and k in b.get("title", "")]
+    return bool(shared_co and shared_kw and a.get("date") == b.get("date"))
+
+
 def main() -> int:
     data = json.loads(DATA.read_text(encoding="utf-8"))
     existing = {e["id"] for e in data.get("events", [])}
@@ -138,14 +151,21 @@ def main() -> int:
     for e in candidates:
         if added >= 12 or per_cat.get(e["category"], 0) >= 3:
             continue
+        if any(similar(e, x) for x in data["events"]):
+            continue  # 與既有新聞相似性高，剔除，留重要性高者
         data["events"].append(e)
         per_cat[e["category"]] = per_cat.get(e["category"], 0) + 1
         added += 1
     # 只保留近 5 天；總數上限 200 件，人工判讀全留，自動抓取依重要性補滿額度
     evts = [e for e in data["events"] if e["date"] >= cutoff.isoformat()]
     curated = [e for e in evts if not e["id"].startswith("rss-")]
-    auto = sorted((e for e in evts if e["id"].startswith("rss-")),
-                  key=lambda e: importance(e, today), reverse=True)[:max(0, 200 - len(curated))]
+    auto = []
+    for e in sorted((e for e in evts if e["id"].startswith("rss-")),
+                    key=lambda e: importance(e, today), reverse=True):
+        if any(similar(e, x) for x in curated + auto):
+            continue  # 相似性高只留重要性最高的一則
+        auto.append(e)
+    auto = auto[:max(0, 200 - len(curated))]
     data["events"] = sorted(curated + auto,
                             key=lambda e: (e["date"], e.get("added_at", "")), reverse=True)
     now = datetime.now(TAIPEI)
