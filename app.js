@@ -117,8 +117,13 @@ function renderCategories(events){
 function renderTrend(events){
   const byDay = {};
   events.forEach(e=>{ (byDay[e.date] ||= []).push(e.score); });
-  const days = Object.keys(byDay).sort();
-  const pts = days.map(day=>({day, n:byDay[day].length, score:avg(byDay[day])}));
+  const [ey,em,ed] = (state.data.range?.end||"").split("/").map(Number);
+  const days = [...Array(5)].map((_,i)=>{
+    const d = new Date(Date.UTC(ey, em-1, ed-(4-i)));
+    return d.toISOString().slice(0,10);
+  });
+  const all = days.map(day=>({day, n:(byDay[day]||[]).length, score:byDay[day]?avg(byDay[day]):null}));
+  const pts = all.filter(p=>p.score!==null);
   const worst = pts.reduce((a,b)=>b.score<a.score?b:a, pts[0]||{});
   const best = pts.reduce((a,b)=>b.score>a.score?b:a, pts[0]||{});
   $("#trendNote").textContent = pts.length
@@ -126,14 +131,15 @@ function renderTrend(events){
     : "";
   const W=620,H=300,P={l:44,r:42,t:34,b:52};
   const min=-4.5,max=1.5;
-  const X=i=>P.l+(W-P.l-P.r)*(pts.length===1?.5:i/(pts.length-1));
+  const X=i=>P.l+(W-P.l-P.r)*(i/(all.length-1));
+  const xi = p=>all.indexOf(p);
   const Y=v=>P.t+(H-P.t-P.b)*(max-v)/(max-min);
   const grid=[0,-1,-2,-3,-4].map(v=>`<line x1="${P.l}" x2="${W-P.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="${v===0?"#b9ac8f":"#eee3cd"}"/>
     <text x="${P.l-8}" y="${Y(v)+5}" text-anchor="end" fill="#7a7264" font-size="14">${v}</text>`).join("");
-  const line=pts.map((p,i)=>`${i?"L":"M"}${X(i).toFixed(1)},${Y(p.score).toFixed(1)}`).join(" ");
-  const area=`${line} L${X(pts.length-1).toFixed(1)},${Y(0)} L${X(0).toFixed(1)},${Y(0)} Z`;
-  const dots=pts.map((p,i)=>`<circle cx="${X(i)}" cy="${Y(p.score)}" r="6" fill="#a98a4b" stroke="#fffdf8" stroke-width="2"/>
-    <text x="${X(i)}" y="${Y(p.score)-14}" text-anchor="middle" font-weight="800" fill="#4c463c">${fmt(p.score)}</text>
+  const line=pts.map((p,i)=>`${i?"L":"M"}${X(xi(p)).toFixed(1)},${Y(p.score).toFixed(1)}`).join(" ");
+  const area=pts.length?`${line} L${X(xi(pts[pts.length-1])).toFixed(1)},${Y(0)} L${X(xi(pts[0])).toFixed(1)},${Y(0)} Z`:"";
+  const dots=all.map((p,i)=>`${p.score===null?"":`<circle cx="${X(i)}" cy="${Y(p.score)}" r="6" fill="#a98a4b" stroke="#fffdf8" stroke-width="2"/>
+    <text x="${X(i)}" y="${Y(p.score)-14}" text-anchor="middle" font-weight="800" fill="#4c463c">${fmt(p.score)}</text>`}
     <text x="${X(i)}" y="${H-24}" text-anchor="middle" fill="#5c5546" font-weight="700">${p.day.slice(5).replace("-","/")}</text>
     <text x="${X(i)}" y="${H-5}" text-anchor="middle" fill="#7a7264" font-size="13">${p.n} 件</text>`).join("");
   $("#trendChart").innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="每日平均影響分折線圖">${grid}
