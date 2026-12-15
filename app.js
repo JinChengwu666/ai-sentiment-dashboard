@@ -1,6 +1,6 @@
 "use strict";
 const $ = (s, el=document) => el.querySelector(s);
-const CATEGORIES = ["財報與資金流", "AI 資料中心建設", "各國金融體系", "重大政治人物與政策"];
+const CATEGORIES = ["財報與資金流", "AI 資料中心建設", "各國金融體系", "重大政治人物與政策", "統計數據"];
 const COLORS = { bull:"#b4552d", bear:"#5f7a52", neutral:"#a98a4b" };
 const state = { data:null, sentiment:"all", category:"all", query:"", sort:"date-desc", shown:15, open:new Set() };
 
