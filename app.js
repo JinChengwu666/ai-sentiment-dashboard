@@ -138,7 +138,10 @@ function renderTrend(events){
     <text x="${P.l-8}" y="${Y(v)+5}" text-anchor="end" fill="#7a7264" font-size="14">${v}</text>`).join("");
   const line=pts.map((p,i)=>`${i?"L":"M"}${X(xi(p)).toFixed(1)},${Y(p.score).toFixed(1)}`).join(" ");
   const area=pts.length?`${line} L${X(xi(pts[pts.length-1])).toFixed(1)},${Y(0)} L${X(xi(pts[0])).toFixed(1)},${Y(0)} Z`:"";
-  const dots=all.map((p,i)=>`${p.score===null?"":`<circle cx="${X(i)}" cy="${Y(p.score)}" r="6" fill="#a98a4b" stroke="#fffdf8" stroke-width="2"/>
+  const dots=all.map((p,i)=>`${p.score===null
+    ? `<circle cx="${X(i)}" cy="${Y(0)}" r="6" fill="#fffdf8" stroke="#a98a4b" stroke-width="2"/>
+    <text x="${X(i)}" y="${Y(0)-14}" text-anchor="middle" font-weight="800" fill="#7a7264">無事件</text>`
+    : `<circle cx="${X(i)}" cy="${Y(p.score)}" r="6" fill="#a98a4b" stroke="#fffdf8" stroke-width="2"/>
     <text x="${X(i)}" y="${Y(p.score)-14}" text-anchor="middle" font-weight="800" fill="#4c463c">${fmt(p.score)}</text>`}
     <text x="${X(i)}" y="${H-24}" text-anchor="middle" fill="#5c5546" font-weight="700">${p.day.slice(5).replace("-","/")}</text>
     <text x="${X(i)}" y="${H-5}" text-anchor="middle" fill="#7a7264" font-size="13">${p.n} 件</text>`).join("");
