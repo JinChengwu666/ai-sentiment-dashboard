@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 12:03",
+  "updated_at": "2026-12-16 12:52",
   "range": {
     "start": "2026/12/12",
     "end": "2026/12/16"
@@ -14,6 +14,78 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-9869df70865e",
+      "date": "2026-12-16",
+      "time": "12:20",
+      "added_at": "2026-12-16 12:52",
+      "title": "輝達設備「只租不賣」台廠豁免？經濟部爭取 | NOWNEWS今日新聞",
+      "summary": "輝達設備「只租不賣」台廠豁免？經濟部爭取 | NOWNEWS今日新聞&nbsp;&nbsp;LINE TODAY",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "輝達"
+      ],
+      "source": "LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41SFFkZGZFRDVFQ1p5cmpyUF9ZR2RLZHl0RDBlaG1sUU91b1ZrOG5WVFlNaU4xOFUtU0I4X1EtY1B4T1FLVlZ3cDEtc0dPeFRjWl9uclpB?oc=5"
+    },
+    {
+      "id": "rss-55307eed350d",
+      "date": "2026-12-16",
+      "time": "11:16",
+      "added_at": "2026-12-16 12:52",
+      "title": "《金融時報》引爆AI融資警訊、聯準會放鷹！台股月內急跌逾1,600點 揭密全球經濟與地緣政治「三大連環風暴」",
+      "summary": "《金融時報》引爆AI融資警訊、聯準會放鷹！台股月內急跌逾1,600點 揭密全球經濟與地緣政治「三大連環風暴」&nbsp;&nbsp;台灣新聞雲",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [],
+      "source": "台灣新聞雲",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBMcVN4T21idVJrVVYtVUo3aHBWdUZtZVgwcjJ1SlRiZWM0T2VEdFJYaVdoUGhwejQ3a0tPSG1hZXZKSDVQRUNN?oc=5"
+    },
+    {
+      "id": "rss-20f42c575e1f",
+      "date": "2026-12-16",
+      "time": "12:43",
+      "added_at": "2026-12-16 12:52",
+      "title": "美議員致信川普政府 籲擴大防堵中國取得AI晶片 - 商傳媒",
+      "summary": "美議員致信川普政府 籲擴大防堵中國取得AI晶片&nbsp;&nbsp;商傳媒 - SUN MEDIA",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNMXRsS1MyLUN5dTQzdzFORjlYME5FaE83b2ZkSk5SQ2toT2J1TGVjLTlBT29kcHBUM2FwUnFaS1lkV0sxaFVjeUtIam1OeHlZQ2VfaUdDdDNWaHZKWEJOTUhqcVpBem5Vcm1MSmZOOWFaSjJ4SVRDWTZpZVpDRVBRUXJDX2x2QXRJWktteGNiejRhbDVad0o2ZWM0U09EVFZvUHdTNzV6RTFodVN5enZaQU1PLV91TDRqZXgxN3ZmWHhBZlZWb3V3bzJILUJBdTJQSG1FTjZHbWV2aTJoRDJYMHR2M1JMaUZNd3BydkxpenNpTzVsaUxoMkVlUHAwak81anFTS1FjckhsWF9UVnRXWFk0M3BwczE5UlZHWmdERHVwb3hKTFNJZUwzMHU2aGJjVHpsZVE2THRvTGw2TW5OQ1Nkdmh1YV9MUFFMNnRwdXVzZkhfRnM1bG53?oc=5"
+    },
+    {
+      "id": "rss-fff47898edff",
+      "date": "2026-12-16",
+      "time": "10:57",
+      "added_at": "2026-12-16 12:52",
+      "title": "野村料聯儲局官員將持續對通脹風險保持高度警覺",
+      "summary": "野村料聯儲局官員將持續對通脹風險保持高度警覺&nbsp;&nbsp;AAstocks",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "AAstocks",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hUEdJZ2ZMdFZqWG4wQjV5c093QWV3c2xPbFlDYlQxdkNRZUZBZTRnZElocUlvbVlZN3NHUVpZX2xnaXdWYTBJVkplRTNfR2lYUTV5SVlFOW1qM0FuLXNSb0FFc1Nqb3dzRzdPczN1RVpVbGs?oc=5"
+    },
+    {
+      "id": "rss-bcce263c4cd6",
+      "date": "2026-12-16",
+      "time": "03:57",
+      "added_at": "2026-12-16 12:52",
+      "title": "全球掀科技主權爭奪戰 多國競逐AI掌控權恐重塑供應鏈 - 商傳媒",
+      "summary": "全球掀科技主權爭奪戰 多國競逐AI掌控權恐重塑供應鏈&nbsp;&nbsp;商傳媒 - SUN MEDIA",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "其他",
+      "score": 0.0,
+      "companies": [],
+      "source": "SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPdjlONWZmTFUyNWdxLW1zVmZPalQ1dUE1MzgweU1zNVd4dEw5engzc0FqZklaaDVJSzFIWTFSV1ExaGE0dHRzbzVhSS1Bcmtpay1jNU11VEk5d0lfY3B2T3lHQnVoZHJ4TnhrUlBKeVpWRnBMQUdIT3oyazdnWjl1cXRIdE50VVotbUJJU1Y2SjItVkpSbV85TzRxcWdTMFRib0l1NTJyYVZYRjNmZmNWeV9IOTVQS2lhSFo4dHhoQUwtNFhDUGZyMjN1Q2duQV92QlJ6aVVuSVZyeWo2LS1qNEhpdTZQOWYzaWF3U2IzWktCYUdET0E2YnBmNkVaYUdDeWpVYmtoR0VGZy1wWXIyTUExSVN0bGdhdHkwZ3FvWnZySmtUeVNfeXk2NTB3MTJmbmdHRGpxQkJSMW82VW5Lb0ptTmRiYmJvc0VaVWZlVFI4VkhObGE3dlZQSjQzckU1bmpjOXR3enl4bDQwRzdqakZMWHJvbC11VUk0WlJB?oc=5"
+    },
     {
       "id": "rss-de6395a881d4",
       "date": "2026-12-16",
@@ -571,6 +643,108 @@
       "companies": [],
       "source": "BigGo 財經",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Wd2M2ZHZBZnhVc3hEZmx2NnZlUGoxVUN5VmU5N0t4LVRzdkhOZUVUa3UwZGpjNVF5enZuNGtzRU8yOEhBRFZGZGFBa21qNEdlX0R3UFdPVmZTSlE1SS1qcmlXUQ?oc=5"
+    },
+    {
+      "id": "rss-a2146642a34a",
+      "date": "2026-12-15",
+      "time": "04:48",
+      "added_at": "2026-12-16 12:52",
+      "title": "大摩再喊買美股！債市鷹派預期見頂 標普獲利明年估增14%",
+      "summary": "大摩再喊買美股！債市鷹派預期見頂 標普獲利明年估增14%&nbsp;&nbsp;鉅亨網",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "各國金融體系",
+      "score": 0.7,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ERUlTTHlnNWo1NzdyM3k0blFZb2pubFVQd0Y3ZGZaNUZqdVp1S1B0WXlBUDE3eWJVSzhPdTZldmhFSDBocXV0U1NWbDhWa2c?oc=5"
+    },
+    {
+      "id": "rss-54cc04b0bb14",
+      "date": "2026-12-15",
+      "time": "00:29",
+      "added_at": "2026-12-16 12:52",
+      "title": "輝達擬推行GPU只租不賣模式，有望緩解Neoclouds融資困境",
+      "summary": "輝達擬推行GPU只租不賣模式，有望緩解Neoclouds融資困境&nbsp;&nbsp;TradingKey",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "AI 資料中心建設",
+      "score": 0.0,
+      "companies": [
+        "輝達"
+      ],
+      "source": "TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWEJOMGdrLWRoRkdDc1VjdF9tLTB5QURVLUZFN2ozeWstX3dtTnRSTktJdXJTQUJ3N3o0eVEyVFJBc0owdmdqa3hTbmVtbFJ5VUxHOEZJRXFRbldYUEo2OHMzcE1wSkRldXdDYUJoWTJvVm95dUNfRVlSMHZMTm85eUpnNlBDNTFPMjRobVFoVmhwOWEzWUVQMWcwSmp0aWlCNVFEUTF0ODV2dTZxa0lydmd2aXF1S2p4d2J6cXVCUlFqNHp5clE?oc=5"
+    },
+    {
+      "id": "rss-f3292cba7e3b",
+      "date": "2026-12-15",
+      "time": "09:05",
+      "added_at": "2026-12-16 12:52",
+      "title": "台股開盤承壓跌逾467點！失守3萬6千點　台積電跌50元",
+      "summary": "台股開盤承壓跌逾467點！失守3萬6千點 台積電跌50元&nbsp;&nbsp;NOWnews今日新聞",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "台積電"
+      ],
+      "source": "NOWnews今日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1yUTVSZFAxX0lmMTBDSVBTTVVqYVRPcHplbXpabVFySWVYdFlnUzFRc2ZtSHpuREhwX1MxTm1sc3NBR3hfM3JoaXlSZkrSAVJBVV95cUxNX2pzXzRnNWtxZ09zS3ZGdDd5UnNaVGdBX1ZCM2RDdktwYms0Y3JQcFZHSV84X2pzMFI4eWhwWE5vc1NFS1RjT200cmcxUVlqM1Fn?oc=5"
+    },
+    {
+      "id": "rss-64044f00fa50",
+      "date": "2026-12-15",
+      "time": "06:44",
+      "added_at": "2026-12-16 12:52",
+      "title": "日內聚焦中國11月70城房價與美國11月PPI數據",
+      "summary": "日內聚焦中國11月70城房價與美國11月PPI數據&nbsp;&nbsp;觀點網",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "觀點網",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBVd1lTVVc3dGxsNi05dHpyWkJqeVpLcWQzamZWX2Jvbk95TEhLbE9yeGpKR1E3M3BBYXJIdTJ4STA4V1V6dmk4eXBQQTVRSURiWmF0QldMVDlMVUxHbGpnamNFLTE?oc=5"
+    },
+    {
+      "id": "rss-fcbdabd497da",
+      "date": "2026-12-15",
+      "time": "23:57",
+      "added_at": "2026-12-16 12:52",
+      "title": "美國11月生產物價指數PPI升幅低於預期，按年增長5.7%",
+      "summary": "美國11月生產物價指數PPI升幅低於預期，按年增長5.7%&nbsp;&nbsp;www.5news.com.hk",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "www.5news.com.hk",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ma0lNalVFUlE3eS1iXy01bzlIMEdlbXEwdGhzQ2ZMeGt3UGR2TkFXXzdHTmxhQ1BzS3ZvdUx6aldULV9aak1EQmxJSk5FMDFIZW5Hd1NTOFo0cUM3ZWNJUw?oc=5"
+    },
+    {
+      "id": "rss-43f7ac342d8d",
+      "date": "2026-12-15",
+      "time": "18:20",
+      "added_at": "2026-12-16 12:52",
+      "title": "AI市場疑慮再起與美元走強 拖累亞洲股市全面下挫",
+      "summary": "AI市場疑慮再起與美元走強 拖累亞洲股市全面下挫&nbsp;&nbsp;TradingView",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qaDlqUzZGUVczVFM0bVpTT3FJYWZrczlHZzl4QTRkTFBiRkx1Njh6a2ZIcG5VS1Q5RDRpa05yaEo3UHBDeUhfbGJBUl8wMXVnUm5Eck9Td25objBzTGZscGh2bUM?oc=5"
+    },
+    {
+      "id": "rss-87e193cdb344",
+      "date": "2026-12-15",
+      "time": "23:07",
+      "added_at": "2026-12-16 12:52",
+      "title": "〈專文〉G20峰會習近平高喊反保護主義、川普簽印度5000億與越南192億大單",
+      "summary": "〈專文〉G20峰會習近平高喊反保護主義、川普簽印度5000億與越南192億大單&nbsp;&nbsp;蕃新聞",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "蕃新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXT0hmeHdmdk05RThndE1jeEhBNzN3Y0ZUS3BiTUNzbExNTGtYMGUxVXlDeDJpVmpTSjNlU04zNFpWYkVzYk05OWxBSF82VV9JQmc?oc=5"
     },
     {
       "id": "rss-98f6edd8e0e1",
