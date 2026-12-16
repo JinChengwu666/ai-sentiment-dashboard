@@ -184,6 +184,6 @@ body{overflow-x:hidden}
 .morning-side{display:flex;flex-direction:column;gap:16px}
 .morning-chart-box{background:#f8f3e8;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
 .morning-chart-box h3{margin:0 0 8px;font-size:.98rem}
-.morning-chart-box svg{width:100%;height:auto}
+.morning-chart-box svg{display:block;width:100%;height:auto;max-width:100%}
 .morning-chart-box .hint{margin:6px 0 0}
 @media (max-width:980px){.morning-layout{grid-template-columns:1fr}}
