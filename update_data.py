@@ -4,6 +4,7 @@
 規則評分品質低於人工/AI 判讀，定位是「有新消息先上看板」，深度判讀再人工修訂。
 """
 import hashlib
+import html
 import json
 import re
 import sys
@@ -194,7 +195,7 @@ def main() -> int:
                 "time": pub_dt.strftime("%H:%M"),
                 "added_at": datetime.now(TAIPEI).strftime("%Y-%m-%d %H:%M"),
                 "title": title,
-                "summary": (re.sub(r"\s+", " ", re.sub("<[^>]+>", "", item.findtext("description") or "")).strip()[:140] or title),
+                "summary": (re.sub(r"\s+", " ", html.unescape(re.sub("<[^>]+>", " ", item.findtext("description") or ""))).strip()[:140] or title),
                 "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
                 "category": classify(text, category),
                 "score": score_text(text),
@@ -234,6 +235,9 @@ def main() -> int:
     update_market(data, now)
     data["updated_at"] = now.strftime("%Y-%m-%d %H:%M")
     data["range"] = {"start": cutoff.strftime("%Y/%m/%d"), "end": today.strftime("%Y/%m/%d")}
+    for e in data["events"]:
+        if e.get("summary"):
+            e["summary"] = re.sub(r"\s+", " ", html.unescape(e["summary"])).strip()
     DATA.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"added {added}, total {len(data['events'])}")
     return 0
