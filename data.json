@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 13:30",
+  "updated_at": "2026-12-16 14:14",
   "range": {
     "start": "2026/12/12",
     "end": "2026/12/16"
@@ -14,6 +14,134 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-c97ffca9b999",
+      "date": "2026-12-16",
+      "time": "13:30",
+      "added_at": "2026-12-16 14:14",
+      "title": "富達國際：歐日英央行預期都將升息 維持風險偏好 適度增加優質債券",
+      "summary": "富達國際：歐日英央行預期都將升息 維持風險偏好 適度增加優質債券&nbsp;&nbsp;udn",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "各國金融體系",
+      "score": -0.7,
+      "companies": [],
+      "source": "udn",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SOWZEcElESlF0bWdReG1QdzVwZHljbEd0NUQxTWJGSDdaV1hrcldfVUZKYXN4YzVoaW1mbWkwYmpUa19tSVRMLWNubUJ0QnY4aGfSAVdBVV95cUxOc0NTNWZNYVBUQnh2MTduNW9MS2IzSDFTaWRpWUM5ajZidjNCakFVM2JKeEQ2aWFMNllkdDF4SzhBY0J5UFBvSlp6VVNrZ3JGNnk5VEVGak0?oc=5"
+    },
+    {
+      "id": "rss-fa50489498e4",
+      "date": "2026-12-16",
+      "time": "14:01",
+      "added_at": "2026-12-16 14:14",
+      "title": "展新投顧：Fed 明年下半年重啟降息 帶動股債雙漲 股市報酬可望勝今年",
+      "summary": "展新投顧：Fed 明年下半年重啟降息 帶動股債雙漲 股市報酬可望勝今年&nbsp;&nbsp;udn",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "各國金融體系",
+      "score": 0.0,
+      "companies": [],
+      "source": "udn",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA0QU04bkx4MGlhSkhJUWRnMXlWTkwzTkFNZFkyOUJaSjNGeXRZaWkzbE1MSzE1RXljTmRaTWg0S0pTYXF1TEZRQzB3RU1Pc1BD0gFWQVVfeXFMT295d3p0dEVubEVzcHU5M19SNzNTTUUzNndjX2NtX0xFdjhielNJSjBFOHNkMVlENnRZd2FWWFVxQURYSDBWZ3ZYWUU4aFVFeVM3dVFJalE?oc=5"
+    },
+    {
+      "id": "rss-22539f4158ba",
+      "date": "2026-12-16",
+      "time": "13:40",
+      "added_at": "2026-12-16 14:14",
+      "title": "交易員看好12月美債行情 巨額資金押注10年期殖利率將大幅回落",
+      "summary": "交易員看好12月美債行情 巨額資金押注10年期殖利率將大幅回落&nbsp;&nbsp;鉅亨網",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "各國金融體系",
+      "score": 0.0,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DNDR0b0E2d0FmdU5qeVJWazVjYnFtZGhyWGtrQ0RzMTJaQ2JFX3ozajhyaU5XZWQ1NnZWREpMYXhqT1Bhbm9ZS3pHd09tUnM?oc=5"
+    },
+    {
+      "id": "rss-2eae5f75a9f6",
+      "date": "2026-12-16",
+      "time": "14:04",
+      "added_at": "2026-12-16 14:14",
+      "title": "台股市值前10大洗牌！台積電暴增30倍 4家新崛起 4家消失",
+      "summary": "台股市值前10大洗牌！台積電暴增30倍 4家新崛起 4家消失&nbsp;&nbsp;Yahoo股市",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "台積電"
+      ],
+      "source": "Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPX1FCVUxzNjVzdEM4VEI2bUtTeUpPN2RqelRyUzdFdzlCbXc2VU1yT01kLUc5NTk1STU4d0NNODFvYUJTN1dQOFQxaHBfeDZtTFV1cUxfQm4xSVBLa1RYZU5hU1BXYlV2eE93UjdXVTJwZTdOX2FRZFdac0hHcDQ3Snd1LUVDTjVpNmZUTVVrOUpGLTlYOXg5czMtTktrXzNXNlF4NXFTZVphMUo5UGNaTlVmaHBXR3d4S2RURzhmczczMzhVLW9Ca05rYzhETEtHaGFfWmFxc0dSWGROOW5RSWFtbW9fdkVSMjJTVzc5VEtzdkpJZXptUlNMYjNtZWs1MkZRNndWUDJyQklwekFDNWhyYks0amlRZnpWMklidkVLYjJoMzU4bldDUzJHU1R6cjhId00wRDN4RWxpeE1ENkprR1ZZei1Yc0JuMkFndTlzdWtNcXpvb1BSSzM?oc=5"
+    },
+    {
+      "id": "rss-ee65e9d8cb0b",
+      "date": "2026-12-16",
+      "time": "13:22",
+      "added_at": "2026-12-16 14:14",
+      "title": "G20峰會盟友分歧 川普會晤習近平共商晶片與AI合作 | 民視新聞網",
+      "summary": "G20峰會盟友分歧 川普會晤習近平共商晶片與AI合作 | 民視新聞網&nbsp;&nbsp;LINE TODAY",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": 0.7,
+      "companies": [],
+      "source": "LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaZnpEcHpDNUdYRmxqbHRzT0hkQTJvSXB6QWJ5UzUxNE5pZ3NraDdRUnhkWFJzRE5iNkozRjhabm9fWVRaMk55cE1NdDNmSlB2bGxYdmNB?oc=5"
+    },
+    {
+      "id": "rss-4c13e769e123",
+      "date": "2026-12-16",
+      "time": "13:33",
+      "added_at": "2026-12-16 14:14",
+      "title": "美元/日圓價格預測：果斷突破162.14後，上揚可能延續",
+      "summary": "美元/日圓價格預測：果斷突破162.14後，上揚可能延續&nbsp;&nbsp;FXStreet",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.7,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLUdmV0FIYVEzVm5kUEtad0JHX3NDWTZLWi10d3VFTXF1X0duWGhndlFqeTl6NVI3bGtZbGtoN3lVUDJFQjRIM0tpdTZSaTZEYU94eTE1akpZQXF6UXNuaWVOMGxvMDNHNTdmem1QSEVDdlA3Um1pLTJVellRa3hxemJYRGJ4VlhUNzcyUHBORFVKaVd5MkpUTUlDSDd3N0QzSUJXWEpVTUF5SWRadzNOemttS3hrcDkzREVZejBB?oc=5"
+    },
+    {
+      "id": "rss-88c5a3fc6a12",
+      "date": "2026-12-16",
+      "time": "13:43",
+      "added_at": "2026-12-16 14:14",
+      "title": "中國官媒：中美同意在半導體領域開展合作",
+      "summary": "中國官媒：中美同意在半導體領域開展合作&nbsp;&nbsp;华尔街日报中文网",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.7,
+      "companies": [],
+      "source": "华尔街日报中文网",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPbUtSeWxtdjhfR0RLaDlVVDBCRjdqbE42QnIwRVJHUjQwZnhqOElMMExQbXRIZ1JjRTR6WkZwV3hzblBhY2VQQUR1Mk9yQkR3aEJPdjFEZEtrNnljTFd1MVUta0VfUGFBUUdjR3JISGVib1lXZUhyMDRxb2xjZ0M3RFhsVFc2Z2NYSXA5bUwyaXVBS1VwLW5mb1JEaXNwQWRfcTl0OWRVZEowOVJDRnhtVmR0VWg4YnlSSVE1djJadGs3aVFDQzNTWXc5M2lsRW5jTVM5bWlzTjlCOW44aXR4Y1kxcEY2TkdHOWFNVHdwWWZlWUhpX25GMHNjbkFwS0xtejFrM1RWRmh3ZVM3NjQzaDVETUQ1Z0dHN1Y5Q3A5QmtEYXFXdWJJ?oc=5"
+    },
+    {
+      "id": "rss-24a8f2a65c5d",
+      "date": "2026-12-16",
+      "time": "13:36",
+      "added_at": "2026-12-16 14:14",
+      "title": "吳政忠續任台灣雲協理事長推動安全韌性智慧島從AI智慧城市到無人機防救災串聯ICT產業打造Physical AI新生態",
+      "summary": "吳政忠續任台灣雲協理事長推動安全韌性智慧島從AI智慧城市到無人機防救災串聯ICT產業打造Physical AI新生態&nbsp;&nbsp;蕃新聞",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "其他",
+      "score": 0.0,
+      "companies": [],
+      "source": "蕃新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GZEFXMHJ1c1hnWHFBS2x4dFR5Zk9GU3hkb01wcTZuZ1JBYWgzczNMLXVIQ19xYWhIWUxVU2N5b2F6MVFBSllKS0lwWUk4SVRYQkE?oc=5"
+    },
+    {
+      "id": "rss-b027799d4dbf",
+      "date": "2026-12-16",
+      "time": "13:29",
+      "added_at": "2026-12-16 14:14",
+      "title": "AI 浪潮重塑智財管理 德勤商務法律提醒企業兼顧應用與風險",
+      "summary": "AI 浪潮重塑智財管理 德勤商務法律提醒企業兼顧應用與風險&nbsp;&nbsp;udn",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "其他",
+      "score": 0.0,
+      "companies": [],
+      "source": "udn",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MRHFWQjdvRmJkVlRreDFhTW5QQUtua0VmWDBaRWRZajk2WTRZaEZ6U2JlNmFlTy1wVWtSNGR1dk42dV9mSHBIV19GRUk2VUFw0gFWQVVfeXFMT1hYcldER0FoNTVRZmZ5THRVMmxoN0I0aUlsN0FBNHhtVlFHVzhZZ2RORUo1QkhhbW9vRnJQTkxVaFA4Z1FwZTZjT3VJUUhjQWVxN2J4ZGc?oc=5"
+    },
     {
       "id": "rss-a3cf894a7641",
       "date": "2026-12-16",
@@ -699,6 +827,50 @@
       "companies": [],
       "source": "BigGo 財經",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Wd2M2ZHZBZnhVc3hEZmx2NnZlUGoxVUN5VmU5N0t4LVRzdkhOZUVUa3UwZGpjNVF5enZuNGtzRU8yOEhBRFZGZGFBa21qNEdlX0R3UFdPVmZTSlE1SS1qcmlXUQ?oc=5"
+    },
+    {
+      "id": "rss-d21c95cd4412",
+      "date": "2026-12-15",
+      "time": "06:03",
+      "added_at": "2026-12-16 14:14",
+      "title": "成交額TOP20｜Anthropic盤中再創新高，華爾街投行集體唱好；特斯拉逆勢漲近4%；英偉達跌超3%，完全回吐黃仁勳復出以來的的全部漲幅",
+      "summary": "成交額TOP20｜Anthropic盤中再創新高，華爾街投行集體唱好；特斯拉逆勢漲近4%；英偉達跌超3%，完全回吐黃仁勳復出以來的的全部漲幅&nbsp;&nbsp;富途牛牛",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "Anthropic"
+      ],
+      "source": "富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMWNvYjJMc1FUQ3RpYlRRZGxfejNtVDQtd3RMMERYR2g5dERjU2VVb2wySzZLaUliRU9ONzBodU1KcnlfUnFsWnh5V1lDbjloRnA1c2JQNnhULWt4X2s1UGhTdHNPa0VhYUR0WHN4Vk5rTmFieGs2S21ySUt2NmRWTDlaMFZISlg5Q2ppcXJ5VnZsWjBaOUd2Q0ZndzJXQQ?oc=5"
+    },
+    {
+      "id": "rss-3e52b88be486",
+      "date": "2026-12-15",
+      "time": "21:36",
+      "added_at": "2026-12-16 14:14",
+      "title": "美國11月生產者價格指數同比上升5.7%，預期為5.9%",
+      "summary": "美國11月生產者價格指數同比上升5.7%，預期為5.9%&nbsp;&nbsp;FXStreet",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbzV0UGRwZkp6d0xMUHpSQ19Cblk5TFllb19aLUZ5dGRVS0VjMVF0M1BmeHJVWlpuRE5KSU4xOHQzbGFma05fR2hBczI4eVZxSlhhZk1YeFd1LWVGQXprcHViTjBCN0xvc1VpSFRzMkFyeWFjNDVGbXhpRWRnUjNDVTBNenI0cU9Odk9WRWxoa3FQMmVRSjNoZGxSbGwwbVVYZE1aekZjaWF6MFNUTDRkRFVfazNWOG9fNUJxclp3?oc=5"
+    },
+    {
+      "id": "rss-a33094d0d042",
+      "date": "2026-12-15",
+      "time": "23:38",
+      "added_at": "2026-12-16 14:14",
+      "title": "金價守住漲幅，但美聯儲鷹派前景仍構成阻力",
+      "summary": "金價守住漲幅，但美聯儲鷹派前景仍構成阻力&nbsp;&nbsp;FXStreet",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV0lER3JVMExYTGFmTkRGdmxPM1hMa0V1QUk5dU0zLTRzUENEWmhheGNUM0Y2NHgwdlBFdVZod1c2RzYtVlM3N0xWMk1Kb3RxTVh6b1BFUklkMWEyT2dGeXBMUllTWkJjTlU2d1JadnFhRXVwMzZLeDJKTXhSYmNRMXllUURXREdDbDItUndwYWI5ZUd0WU9BSXBKb0FFNGZQbU1ObVU1aDhqWmN5ZzhCSjFZWTQ1Sm5tOGc?oc=5"
     },
     {
       "id": "rss-babdc22d668c",
