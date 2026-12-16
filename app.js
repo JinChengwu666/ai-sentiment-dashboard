@@ -258,9 +258,16 @@ function renderMorning(d){
                  ["韓國KOSPI",idx.kr],["台灣加權",idx.tw]]
     .filter(([,v])=>v && v.chg1!=null)
     .map(([label,v])=>({label, value:v.chg1, text:`${v.chg1>=0?"+":""}${v.chg1}%`}));
-  const idxDate = r.date ? r.date.replace(/^(\d{4})-(\d{2})-(\d{2})$/, "$2/$3") : "";
+  const fmtIdxDate = v => {
+    const m = /^\d{4}-(\d{2})-(\d{2})$/.exec(v?.date || "");
+    return m ? `${+m[1]}/${+m[2]}` : "";
+  };
+  const idxDates = [["美", idx.us_spx || idx.us_ixic], ["日", idx.jp],
+                    ["韓", idx.kr], ["台", idx.tw]]
+    .map(([name, v]) => { const d = fmtIdxDate(v); return d ? `${name}${d}` : ""; })
+    .filter(Boolean).join("・");
   $("#morningIndices").innerHTML = morningBars(idxRows)
-    + `<p class="hint">單日漲跌（%）${idxDate ? `・截至 ${idxDate} 08:59` : ""}</p>`;
+    + `<p class="hint">前一交易日收盤漲跌（%）${idxDates ? `・${idxDates}` : ""}</p>`;
 }
 function renderStance(d){
   const tw=d.stance?.tw||{}, us=d.stance?.us||{};
