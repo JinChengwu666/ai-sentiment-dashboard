@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 15:27",
+  "updated_at": "2026-12-16 16:27",
   "range": {
     "start": "2026/12/12",
     "end": "2026/12/16"
@@ -14,6 +14,64 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-bd27f0d83903",
+      "date": "2026-12-16",
+      "time": "15:15",
+      "added_at": "2026-12-16 16:27",
+      "title": "英國CPI增幅低於預期，英鎊兌日圓大幅下跌",
+      "summary": "英國CPI增幅低於預期，英鎊兌日圓大幅下跌&nbsp;&nbsp;FXStreet",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": -0.7,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbGw3eTVUclNFX1JyeTBKNkd3eHdGN01GYmlsN0JQdy1lMmZkZ21nRDZ1bzlQeHFlX29PdzVnWGZGbWJMU1lhZFhNRzJQMUdEY1hlNkhBUVR0dm1rR09GWTdFZy03QWI2Zk9mcnpVRkhFRHZ6LVNMaVRVSzZQM2o4cTRYSUdpb20wQmp2M0F3RmZGNFkzT2xnMHR3TmJqYXlKM3hTbnBxZXZCS2pLZ1E?oc=5"
+    },
+    {
+      "id": "rss-8a98f655fecd",
+      "date": "2026-12-16",
+      "time": "12:42",
+      "added_at": "2026-12-16 16:27",
+      "title": "美國核心PPI超預期，11月通膨升溫，美聯儲利率路徑面臨什麼變化?",
+      "summary": "美國核心PPI超預期，11月通膨升溫，美聯儲利率路徑面臨什麼變化?&nbsp;&nbsp;EBC Financial Group",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.7,
+      "companies": [],
+      "source": "EBC Financial Group",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SdFd0aXdyQkZ3TVJyZ2xnU2FSRjlKbU9lci0xR2NqTGZVdUJOWC1acEVicTV2ZzJ1YmlmQzdlV01leGxwMVB3WGdBUTlYMFl5RGZRVQ?oc=5"
+    },
+    {
+      "id": "rss-49157791bc85",
+      "date": "2026-12-16",
+      "time": "15:32",
+      "added_at": "2026-12-16 16:27",
+      "title": "中國軍方對輝達晶片渴求不止",
+      "summary": "中國軍方對輝達晶片渴求不止&nbsp;&nbsp;华尔街日报中文网",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "輝達"
+      ],
+      "source": "华尔街日报中文网",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbDdTLTJjdXBVR0lkWWNMNmlXSHRmQUxMak8yQ3dXRmN0T0JJbTl4UFVPOVY1c3ltei1CdEZJcGlRYl9qV2J0bTNkM1VUSDV4aFlfQ3U2X0p3WDZpZEZJRm4zbHZGdHlIanR6QngxdzVJYXVHVVdMeTVqellkam9vdWNIWEFGOFhpN1dodTcyNzZTM1pvWUVpeFJlV04yMnpicDIxYW1zVzRSMDRjaW9lR0NjUXNfLXhJNUkxazFnSkU3OXVmX3FWVm8tdllOVXZkODRKNHpnMXhPMEpPNXRwRXlJZjNuTkowZ1E?oc=5"
+    },
+    {
+      "id": "rss-2aed0c7a1cce",
+      "date": "2026-12-16",
+      "time": "12:45",
+      "added_at": "2026-12-16 16:27",
+      "title": "英鎊/美元價格預測：英國CPI公布前，空頭等待跌破1.2800",
+      "summary": "英鎊/美元價格預測：英國CPI公布前，空頭等待跌破1.2800&nbsp;&nbsp;FXStreet",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORGQ0NTg4VmxOd0FCTUt0NlJlNUluaExrSmlBeUlLZXNWNTNtYzc1aWtrMGhtTlU2RC12cUNjc255V1pSTzhLMzVrQXA3RFEtWVE3Q09wS1NtN0RQSGZvd2NOTGVtVmR0aDlJejlta2VSWWtjYmZORnNtU2hlVl94bVhMeFV4TXYxYkh3bWtvQkFSalhOTDE5dGhTa0F4R1ZWcm5TX3c5T0JOa0NldzdnZ01NRTNEMFlOcjkwbGdDZ3gzTnZmRWMxcA?oc=5"
+    },
     {
       "id": "rss-558a369a1c50",
       "date": "2026-12-16",
@@ -957,6 +1015,48 @@
       "companies": [],
       "source": "BigGo 財經",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Wd2M2ZHZBZnhVc3hEZmx2NnZlUGoxVUN5VmU5N0t4LVRzdkhOZUVUa3UwZGpjNVF5enZuNGtzRU8yOEhBRFZGZGFBa21qNEdlX0R3UFdPVmZTSlE1SS1qcmlXUQ?oc=5"
+    },
+    {
+      "id": "rss-399cd06be97a",
+      "date": "2026-12-15",
+      "time": "12:08",
+      "added_at": "2026-12-16 16:27",
+      "title": "台股重挫別慌 2027年獲利成長股在哪？法人評等一次看 | Newtalk",
+      "summary": "台股重挫別慌 2027年獲利成長股在哪？法人評等一次看 | Newtalk&nbsp;&nbsp;LINE TODAY",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.7,
+      "companies": [],
+      "source": "LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ySHBBNXFSeEIwcXpidVdOTWJET1YxNWZ2c0xyRHRFTXZyc2RtMnhwLXQtMjhVUjJlS3gtb0RyR3ZsQkZOdjdIa28tSG05QU9lY3NqNVpwZEl2WE5kZHQ4VndMWWg1Y3M2TEFRajNGanlxZw?oc=5"
+    },
+    {
+      "id": "rss-b35a6db99898",
+      "date": "2026-12-15",
+      "time": "17:55",
+      "added_at": "2026-12-16 16:27",
+      "title": "富邦金11月僅賺2.2億累計獲利、EPS仍居冠- 生活新聞",
+      "summary": "富邦金11月僅賺2.2億累計獲利、EPS仍居冠- 生活新聞&nbsp;&nbsp;PChome Online 新聞",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.7,
+      "companies": [],
+      "source": "PChome Online 新聞",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZS1PQlk2RHlUakU5aW9QT1RpbDlITkZSWXE5S0Jtbk5WQ3BDbW40c3FyNUFSYkZGcXJ6SkxFcTRuYThWRTJwbXFBcUlGWDZvaHhpUDZnWXBGeGpYc25tRFhGRnFNTHpxcFNPT3FCVTNBMENnQ3BIRFU4RGhOemNnUmRxSlZNT1BxMVE?oc=5"
+    },
+    {
+      "id": "rss-e95174a1420f",
+      "date": "2026-12-15",
+      "time": "15:54",
+      "added_at": "2026-12-16 16:27",
+      "title": "傳川普旗下社群媒體公司股東批准核融合能源合併案",
+      "summary": "傳川普旗下社群媒體公司股東批准核融合能源合併案&nbsp;&nbsp;經濟日報",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02REI5MHl3SS0tQ21WVkxGNE1pVjZaUWUyb2hVbE93NU8zWkF5SFVsMUFBR2NwdFlFcnY2OU5MbXpiMF9uRlM0RXJwSm50dlc5b1daYmxTRkF0bzhuY3Jz0gFfQVVfeXFMTTZEQjkweXdJLS1DbVZWTEY0TWlWNlpRZTJvaFVsT3c1TzNaQXlIVWwxQUFHY3B0WUVydjY5TkxtemIwX25GUzRFcnBKbnR2VzlvV1pibFNGQXRvOG5jcnM?oc=5"
     },
     {
       "id": "rss-9107ccceb734",
