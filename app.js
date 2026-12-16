@@ -213,7 +213,7 @@ function splitMorningMarkets(body){
   return {intro, parts};
 }
 function renderMorningArticle(article, markets){
-  // 依【節標題】切段（不依賴換行）；【四大市場】再拆成四個市場小卡快速掃描
+  // 依【節標題】切段（不依賴換行）；【四大市場】再拆成條列清單快速掃描
   const sections=[]; const re=/【(.+?)】/g; let m, last=0, title=null;
   while((m=re.exec(article))!==null){
     if(title!==null || m.index>0) sections.push({title, body:article.slice(last,m.index).trim()});
@@ -225,14 +225,13 @@ function renderMorningArticle(article, markets){
     if(s.title && /四大市場/.test(s.title)){
       const split=splitMorningMarkets(s.body);
       if(split){
-        const cards=split.parts.map(p=>{
+        const items=split.parts.map(p=>{
           const label=markets?.[p.key]?.label||"中性";
-          return `<div class="morning-mkt-card ${stanceClass(label)}">
-            <div class="morning-mkt-head"><strong>${esc(p.name)}</strong><span class="morning-mkt-badge">${esc(label)}</span></div>
-            <p>${esc(p.text)}</p></div>`;
+          const text=p.text.startsWith(p.name)?p.text.slice(p.name.length).replace(/^[，、：:]\s*/,""):p.text;
+          return `<li class="${stanceClass(label)}"><strong>${esc(p.name)}</strong><span class="morning-mkt-label">（${esc(label)}）</span>：${esc(text)}</li>`;
         }).join("");
         return head+(split.intro?`<p>${esc(split.intro)}</p>`:"")
-          +`<div class="morning-mkt-grid">${cards}</div>`;
+          +`<ul class="morning-mkt-list">${items}</ul>`;
       }
     }
     return head+s.body.split(/\n+/).filter(t=>t.trim()).map(t=>`<p>${esc(t.trim())}</p>`).join("");
