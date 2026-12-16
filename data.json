@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 16:27",
+  "updated_at": "2026-12-16 17:26",
   "range": {
     "start": "2026/12/12",
     "end": "2026/12/16"
@@ -14,6 +14,62 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-634997004f39",
+      "date": "2026-12-16",
+      "time": "08:40",
+      "added_at": "2026-12-16 17:26",
+      "title": "G20 川習會談了什麼？2027 美中關稅、晶片管制與台灣供應鏈全解析｜股市話題｜豐雲學堂2026 年 12 月",
+      "summary": "G20 川習會談了什麼？2027 美中關稅、晶片管制與台灣供應鏈全解析｜股市話題｜豐雲學堂2026 年 12 月&nbsp;&nbsp;永豐金證券",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": -0.7,
+      "companies": [],
+      "source": "永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxPVVljemt2Y3NBdFN6SnhTb1kxZG04UHo2Y1FWZ2JsNGtJcXBpWVNDQlVUY1piNXk0YUkyNF81MDdudzRQZm9nVmtnV21aQTgwS1dFVi1QNDdZTXVrX2NUQW9zel9GR1FYdExGdmUxdXFlUTZnX2plNXpGdm5LbVRDd21EZ3d6YnJlY01Sc2I0LUpzNHFrbmVGNVFlY3k1Vzlfb2N5aVh4N3NMVHNwUU5zY1BoM2dzczZZcURJUm1XenR4TjBROXNFd0NxZmdSRWVJNGNOY0tBc1Q3dkJ6d2RuYWRBSFJsM1U1YlppQjluejhjYUxfTHp1eGY2XzJjMVg3aHZmcXhObTZXSGR1bXF0Z1Q0S3l3N05MX19BbVRfT2lRVGI4RDVCYUZsUHlOYUw1d0szZi1JQjVpclpZcXppb2dQN0VBV09HUjhXMGNaa0VpTVJ6bE5xU2xKQ1lDRUVrQkNibG8tUHJfQkwyeDBTc2l1WUtOcmFET1pDc1pudUZ3WkRfejRlcVNsRkRud0FxcE1jYzJPRmd5WHVtQ3plQk5BTE1yQnNmUWdSVDZwY1RFYTFleVpWUUg3ZENUSWJoTldoZEREdmtiaVJDbjZCMUNFNUxGc3hhOUhhUw?oc=5"
+    },
+    {
+      "id": "rss-d4df650fc8f9",
+      "date": "2026-12-16",
+      "time": "10:55",
+      "added_at": "2026-12-16 17:26",
+      "title": "紐約匯市：美國PPI數據公布後美元持穩 日元徘徊於162附近",
+      "summary": "紐約匯市：美國PPI數據公布後美元持穩 日元徘徊於162附近&nbsp;&nbsp;風火輪傳媒有限公司",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "風火輪傳媒有限公司",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BRWxYRzRpeXJLQzIyQThTYk5HOEt1Z2lHd0d4TURpb21sdUM3aXhhandxM3p6ZE1WM2RNZ0ZLeXFXRUpIZDBzNnlMVGxHLWZwZmxNOUl3Z1BoaFZlbTZSYXhISXZGSG9FTW9FSWhZV1M0M2tX?oc=5"
+    },
+    {
+      "id": "rss-f6fb7f8d3763",
+      "date": "2026-12-16",
+      "time": "08:30",
+      "added_at": "2026-12-16 17:26",
+      "title": "AI股震盪資金轉向！ 法人點名「3大避風港」 受惠股曝光",
+      "summary": "AI股震盪資金轉向！ 法人點名「3大避風港」 受惠股曝光&nbsp;&nbsp;東森電視",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [],
+      "source": "東森電視",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KdGZKbWV5YjRTaE5kVE0xOF9fbEIwTnBrUjVoNGwyaDIyNnpKLXBkZ05haEpOZzU1aHFGcXVtdnRwZ3VFVHRabjJpWjRRUzBsYUlNOEln?oc=5"
+    },
+    {
+      "id": "rss-cb5bb6b7dbde",
+      "date": "2026-12-16",
+      "time": "15:44",
+      "added_at": "2026-12-16 17:26",
+      "title": "歐元在PMI數據公布前獲得暫時支撐，前景仍看跌",
+      "summary": "歐元在PMI數據公布前獲得暫時支撐，前景仍看跌&nbsp;&nbsp;FXStreet",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT0p5R2pkaE9ldlgzd2Juc3Z3MmFMVEZuSkJ4TWZUb1FTUlRJZkdRRmZPOFRpbzNZSkJYY2ZhendUWWV2N3U0aFBzNy1DYUJrakFXV1VBMGxMcF9lU09xUF9LR1p5cnk2RzIxempJOGF2QzhhaEhTeUhVVS1obUZCUDhlbHg0akVPQWdMMENXYUo2WTFqNFZ2S2twc0JFaWJPNG9zN01Tb25adlpuNFRMbFVPZjRudmkybEVrVkpQbDMydw?oc=5"
+    },
     {
       "id": "rss-bd27f0d83903",
       "date": "2026-12-16",
@@ -1015,6 +1071,48 @@
       "companies": [],
       "source": "BigGo 財經",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Wd2M2ZHZBZnhVc3hEZmx2NnZlUGoxVUN5VmU5N0t4LVRzdkhOZUVUa3UwZGpjNVF5enZuNGtzRU8yOEhBRFZGZGFBa21qNEdlX0R3UFdPVmZTSlE1SS1qcmlXUQ?oc=5"
+    },
+    {
+      "id": "rss-11ca74051eef",
+      "date": "2026-12-15",
+      "time": "21:51",
+      "added_at": "2026-12-16 17:26",
+      "title": "美國剛剛公佈了他們 11 月的 PPI 數據，其中整體年率和核心年率都是低於預期，但是月率不管整體還是核心都是比預期高，也就是説雖然過去一年整體通脹有所降温， 但是最近一個月，剔除了食品和能源等因素之後，生產端的價格壓力反而有所抬頭。總體來…",
+      "summary": "美國剛剛公佈了他們 11 月的 PPI 數據，其中整體年率和核心年率都是低於預期，但是月率不管整體還是核心都是比預期高，也就是説雖然過去一年整體通脹有所降温， 但是最近一個月，剔除了食品和能源等因素之後，生產端的價格壓力反而有所抬頭。總體來…&nbsp;&nbsp;Longbri",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "Longbridge",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE12YzlONlZRd21FNVZkeWg0ajdITHBwX0pPVDZyN25jWThUaEpMdVRsUG5KMXJRWW9aQkxQQ3FHNXlQaTVxTm9DTVBhMlpESlJnSkUydm5fbw?oc=5"
+    },
+    {
+      "id": "rss-7a0ea45c1db9",
+      "date": "2026-12-15",
+      "time": "20:15",
+      "added_at": "2026-12-16 17:26",
+      "title": "ChatGPT問世4年未引爆失業潮！美國職場不一樣了，大學或藍領技術讓年輕學子好焦慮| 李靖棠| 新聞",
+      "summary": "ChatGPT問世4年未引爆失業潮！美國職場不一樣了，大學或藍領技術讓年輕學子好焦慮| 李靖棠| 新聞&nbsp;&nbsp;風傳媒",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9lNFE1ajBpeUhPendrUjRTRWRVb1BJMlM2RkZWcmtQTXBYd2h0WVNGNS1kQmYwSmZxTFpRUG01R0dIdERkVnl1dl82Z082Zw?oc=5"
+    },
+    {
+      "id": "rss-9e95fbdb14cf",
+      "date": "2026-12-15",
+      "time": "11:16",
+      "added_at": "2026-12-16 17:26",
+      "title": "華爾街日報》習近平清洗上海市委書記陳吉寧的背後：AI政策分歧 | 華爾街日報 | 新聞",
+      "summary": "華爾街日報》習近平清洗上海市委書記陳吉寧的背後：AI政策分歧 | 華爾街日報 | 新聞&nbsp;&nbsp;風傳媒",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB0cFVfV2tmSXZnS3dUaFYyNVVKenRicWlHXzhVa2xDTFotMUZPN0gxSVJMcXd2NnVRcFA5WF9SUjlCeE0zNTB3ZnNVR05OQQ?oc=5"
     },
     {
       "id": "rss-399cd06be97a",
