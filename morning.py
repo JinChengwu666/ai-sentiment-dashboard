@@ -39,6 +39,7 @@ except Exception:  # judge.py 不在旁邊時退回最小檢查
 # (key, 顯示名, Yahoo 代號, 市場時區, 收盤時間)；指數統一用前一交易日收盤，
 # 避免 09:00 早報把日韓盤中價與台美收盤價混在一起比較。
 INDICES = [
+    ("us_sox", "費半", "^SOX", "America/New_York", (16, 0)),
     ("us_spx", "標普500", "^GSPC", "America/New_York", (16, 0)),
     ("us_ixic", "那斯達克", "^IXIC", "America/New_York", (16, 0)),
     ("jp", "日經225", "^N225", "Asia/Tokyo", (15, 30)),
