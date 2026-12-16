@@ -51,6 +51,7 @@ function render(){
   setInterval(paintChip, 30000);
   $("#rangeLine").textContent = `近 5 天 AI 消息分析・${d.range?.start || ""} 至 ${d.range?.end || ""}・更新於 ${d.updated_at || ""}（台北時間）`;
   $("#headline").textContent = d.headline || "";
+  renderMorning(d);
   renderGauge(events); renderDonut(events); renderCategories(events);
   renderTrend(events); renderCompanies(events); renderStance(d); renderMarkets(d);
   renderCategoryFilters(); renderEvents(); renderSectors(d); renderWatch(d);
@@ -171,6 +172,64 @@ function renderCompanies(events){
   }));
 }
 function stanceClass(label){ return /偏多/.test(label)?"bull":/偏空/.test(label)?"bear":"neutral"; }
+function morningBars(rows, unit){
+  // rows: [{label, value, text}]，以 0 為中心畫水平長條（陶土紅正、苔蘚綠負）
+  if(!rows.length) return `<p class="hint">資料暫缺。</p>`;
+  const max=Math.max(0.5,...rows.map(r=>Math.abs(r.value)));
+  const W=320,H=rows.length*34+8,cx=150,half=86;
+  const bars=rows.map((r,i)=>{
+    const y=8+i*34, w=Math.max(2,Math.abs(r.value)/max*half);
+    const x=r.value>=0?cx:cx-w, color=r.value>0.05?COLORS.bull:r.value<-0.05?COLORS.bear:COLORS.neutral;
+    const tx=r.value>=0?cx+w+5:cx-w-5, anchor=r.value>=0?"start":"end";
+    return `<text x="${cx-half-8}" y="${y+16}" text-anchor="end" font-size="13" font-weight="800" fill="#4c463c">${esc(r.label)}</text>
+      <rect x="${x}" y="${y+3}" width="${w}" height="15" rx="4" fill="${color}"/>
+      <text x="${tx}" y="${y+16}" text-anchor="${anchor}" font-size="13" font-weight="800" fill="${color}">${esc(r.text)}</text>`;
+  }).join("");
+  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="早報圖表">
+    <line x1="${cx}" y1="2" x2="${cx}" y2="${H-2}" stroke="#d8cbb2" stroke-width="1.5"/>${bars}</svg>`;
+}
+function renderMorning(d){
+  const sec=$("#morning"), r=d.morning_report;
+  if(!r || !(r.article||r.events_text)){ sec.hidden=true; return; }
+  sec.hidden=false;
+  $("#morningDate").textContent = r.date ? `・${r.date}` : "";
+  $("#morningWindow").textContent = r.window ? `涵蓋 ${r.window}` : "每日 09:00 更新";
+  $("#morningHeadline").textContent = r.headline || "";
+  const article = r.article || [r.events_text,
+    ...["us","jp","kr","tw"].map(k=>r.markets?.[k]?.text).filter(Boolean),
+    r.outlook].filter(Boolean).join("\n\n");
+  $("#morningArticle").innerHTML = article.split(/\n{2,}/).map(p=>{
+    const t=p.trim(); if(!t) return "";
+    const m=t.match(/^【(.+?)】\s*([\s\S]*)$/);
+    return m ? `<h3>${esc(m[1])}</h3><p>${esc(m[2])}</p>` : `<p>${esc(t)}</p>`;
+  }).join("");
+  const idx=r.indices||{};
+  const idxRows=[["標普500",idx.us_spx],["那斯達克",idx.us_ixic],["日經225",idx.jp],
+                 ["韓國KOSPI",idx.kr],["台灣加權",idx.tw]]
+    .filter(([,v])=>v && v.chg1!=null)
+    .map(([label,v])=>({label, value:v.chg1, text:`${v.chg1>=0?"+":""}${v.chg1}%`}));
+  $("#morningIndices").innerHTML = morningBars(idxRows)
+    + `<p class="hint">單日漲跌；點位與近5日漲跌見文章。</p>`;
+  // 過去24小時多空與分類分數：依早報日期 09:00 往前 24 小時即時計算
+  const anchor=new Date(`${r.date}T09:00:00+08:00`), start=new Date(anchor-864e5);
+  const inWin=judged(d.events||[]).filter(e=>{
+    const t=new Date(`${e.date}T${e.time||"12:00"}:00+08:00`);
+    return t>=start && t<anchor;
+  });
+  const bull=inWin.filter(e=>e.score>0.3).length, bear=inWin.filter(e=>e.score<-0.3).length;
+  const neu=inWin.length-bull-bear;
+  $("#morningSentiment").innerHTML = morningBars([
+    {label:"利多",value:bull,text:`${bull}件`},
+    {label:"利空",value:-bear,text:`${bear}件`},
+    {label:"中性",value:neu,text:`${neu}件`}].filter(x=>x.value!==0))
+    + `<p class="hint">共 ${inWin.length} 件，平均分 ${fmt(avg(inWin.map(e=>e.score)))}。</p>`;
+  const catRows=CATEGORIES.map(c=>{
+    const arr=inWin.filter(e=>e.category===c);
+    return arr.length?{label:shortCat(c),value:avg(arr.map(e=>e.score)),
+      text:fmt(avg(arr.map(e=>e.score)),1)}:null;
+  }).filter(Boolean);
+  $("#morningCats").innerHTML = morningBars(catRows);
+}
 function renderStance(d){
   const tw=d.stance?.tw||{}, us=d.stance?.us||{};
   $("#twStance").textContent=tw.label||""; $("#twStance").className="stance "+stanceClass(tw.label||"");
