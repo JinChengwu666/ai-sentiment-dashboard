@@ -219,3 +219,11 @@ body{overflow-x:hidden}
   .morning-headline{padding-left:11px}
   .morning-article p{text-align:left}
 }
+
+.chips-sub{margin:2px 0 4px;font-size:.85rem;font-weight:800;letter-spacing:.06em;color:var(--muted)}
+.chips-total{margin:2px 0 0;font-size:.95rem;color:#3d372e}
+.chips-total strong{margin-left:6px}
+.chips-margin{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line)}
+.chips-balance{margin:0 0 2px;font-size:1.55rem;font-weight:900;line-height:1.25;color:var(--dark)}
+.chips-balance small{font-size:.9rem;font-weight:800;margin:0 8px 0 2px;color:var(--muted)}
+.chips-chg{font-size:.95rem;font-weight:900;white-space:nowrap}
