@@ -189,6 +189,55 @@ function morningBars(rows, unit){
   return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="早報圖表">
     <line x1="${cx}" y1="2" x2="${cx}" y2="${H-2}" stroke="#d8cbb2" stroke-width="1.5"/>${bars}</svg>`;
 }
+const MKT_KEYS={美股:"us",日股:"jp",韓股:"kr",台股:"tw"};
+function splitMorningMarkets(body){
+  // 把【四大市場】整串文字依市場拆開：市場名須出現在句首或 ；。換行 之後，
+  // 避免句中提及他國市場（如「台股受美股拖累」）被誤拆。拆不出 3 個以上就回 null 退回原段落。
+  const re=/(^|[；;。\n])\s*(美股|日股|韓股|台股)/g;
+  const hits=[]; let m;
+  while((m=re.exec(body))!==null){
+    hits.push({name:m[2], start:m.index+m[1].length, nameEnd:m.index+m[0].length});
+  }
+  const names=hits.map(h=>h.name);
+  if(hits.length<3 || new Set(names).size!==names.length) return null;
+  const intro=body.slice(0,hits[0].start).replace(/[；;。\s]+$/,"").trim();
+  if(intro.length>60) return null; // 開頭不是市場敘述，寫法異常，退回原段落
+  const parts=hits.map((h,i)=>{
+    let text=body.slice(h.nameEnd, i+1<hits.length?hits[i+1].start:body.length).trim();
+    text=text.replace(/^[，、：:]\s*/,"").replace(/[；;]\s*$/,"").trim();
+    if(!text) text=body.slice(h.start, i+1<hits.length?hits[i+1].start:body.length).trim();
+    else if(!/^[，、：:]/.test(body.slice(h.nameEnd,h.nameEnd+1))) text=h.name+text;
+    return {name:h.name, key:MKT_KEYS[h.name], text};
+  });
+  if(parts.some(p=>!p.text)) return null;
+  return {intro, parts};
+}
+function renderMorningArticle(article, markets){
+  // 依【節標題】切段（不依賴換行）；【四大市場】再拆成四個市場小卡快速掃描
+  const sections=[]; const re=/【(.+?)】/g; let m, last=0, title=null;
+  while((m=re.exec(article))!==null){
+    if(title!==null || m.index>0) sections.push({title, body:article.slice(last,m.index).trim()});
+    title=m[1].trim(); last=m.index+m[0].length;
+  }
+  sections.push({title, body:article.slice(last).trim()});
+  return sections.filter(s=>s.body||s.title).map(s=>{
+    const head=s.title?`<h3>${esc(s.title)}</h3>`:"";
+    if(s.title && /四大市場/.test(s.title)){
+      const split=splitMorningMarkets(s.body);
+      if(split){
+        const cards=split.parts.map(p=>{
+          const label=markets?.[p.key]?.label||"中性";
+          return `<div class="morning-mkt-card ${stanceClass(label)}">
+            <div class="morning-mkt-head"><strong>${esc(p.name)}</strong><span class="morning-mkt-badge">${esc(label)}</span></div>
+            <p>${esc(p.text)}</p></div>`;
+        }).join("");
+        return head+(split.intro?`<p>${esc(split.intro)}</p>`:"")
+          +`<div class="morning-mkt-grid">${cards}</div>`;
+      }
+    }
+    return head+s.body.split(/\n+/).filter(t=>t.trim()).map(t=>`<p>${esc(t.trim())}</p>`).join("");
+  }).join("");
+}
 function renderMorning(d){
   const sec=$("#morning"), r=d.morning_report;
   if(!r || !(r.article||r.events_text)){ sec.hidden=true; return; }
@@ -199,11 +248,7 @@ function renderMorning(d){
   const article = r.article || [r.events_text,
     ...["us","jp","kr","tw"].map(k=>r.markets?.[k]?.text).filter(Boolean),
     r.outlook].filter(Boolean).join("\n\n");
-  $("#morningArticle").innerHTML = article.split(/\n{2,}/).map(p=>{
-    const t=p.trim(); if(!t) return "";
-    const m=t.match(/^【(.+?)】\s*([\s\S]*)$/);
-    return m ? `<h3>${esc(m[1])}</h3><p>${esc(m[2])}</p>` : `<p>${esc(t)}</p>`;
-  }).join("");
+  $("#morningArticle").innerHTML = renderMorningArticle(article, r.markets);
   const mktNames={us:"美股",jp:"日股",kr:"韓股",tw:"台股"};
   $("#morningMarkets").innerHTML=["us","jp","kr","tw"].map(k=>{
     const label=r.markets?.[k]?.label||"中性";
