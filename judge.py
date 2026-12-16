@@ -19,7 +19,8 @@ ROOT = Path(__file__).parent
 DATA = ROOT / "data.json"
 LLAMA_CLI = os.environ.get("LLAMA_CLI", "./llama/llama-cli")
 MODEL_PATH = os.environ.get("MODEL_PATH", "./model.gguf")
-MAX_PER_RUN = 24
+MAX_PER_RUN = 36          # 每輪最多判讀件數（批次判讀後提高）
+BATCH_SIZE = 6            # 一次 prompt 判讀幾則（省重複載入模型與 prompt 處理）
 OVERVIEW_INTERVAL_MIN = 55  # 總覽（headline/stance/sectors/watchlist）重寫節流
 TAIPEI = timezone(timedelta(hours=8))          # 每輪最多判讀件數，避免 Actions 跑太久
 SCORE_SCALE = 0.5         # 4B 模型分數幅度系統性膨脹約 2 倍，程式端縮放校準
@@ -74,6 +75,56 @@ def parse_model_json(text):
     except (TypeError, ValueError):
         return None
     return obj
+
+
+SYS_BATCH = SYS.replace(
+    "只輸出一個 JSON 物件，不要任何其他文字，不要 markdown 圍欄。\n"
+    "欄位：title",
+    "使用者會給多則編號新聞，逐則判讀。只輸出一個 JSON 陣列，不要任何其他文字，不要 markdown 圍欄。\n"
+    "陣列每項欄位：n（新聞編號，整數，照抄）、title")
+
+
+def parse_model_array(text):
+    """容錯解析 JSON 陣列：stdout 含 prompt 回顯，逐個 '[' 位置嘗試 raw_decode，
+    取第一個成功且為 dict 陣列者。失敗回 None。"""
+    dec = json.JSONDecoder()
+    for m in re.finditer(r"\[", text):
+        try:
+            obj, _ = dec.raw_decode(text[m.start():])
+        except json.JSONDecodeError:
+            continue
+        if isinstance(obj, list) and obj and all(isinstance(x, dict) for x in obj):
+            return obj
+    return None
+
+
+def judge_batch(events):
+    """一次判讀一批（<=BATCH_SIZE 則），回 {index: obj}；解析不到的 index 不在 dict 內，
+    由呼叫端退回逐則判讀補判。"""
+    parts = []
+    for i, e in enumerate(events, 1):
+        parts.append(f"[{i}] 標題：{e.get('title', '')}\n    摘要：{e.get('summary', '')}")
+    prompt = ("以下 " + str(len(events)) + " 則新聞，逐則判讀對 AI 產業與相關股票的影響，"
+              "輸出 JSON 陣列，每項含 n（編號）、title、score、rationale，"
+              "編號不可缺漏或重複：\n\n" + "\n\n".join(parts))
+    r = subprocess.run(
+        [LLAMA_CLI, "-m", MODEL_PATH, "-t", "4", "-c", "6144",
+         "--temp", "0.2", "-n", "1500", "--no-display-prompt", "--single-turn",
+         "-sys", SYS_BATCH, "-p", prompt],
+        capture_output=True, text=True, errors="replace", timeout=900,
+        stdin=subprocess.DEVNULL)
+    arr = parse_model_array(r.stdout)
+    out = {}
+    if arr:
+        for item in arr:
+            try:
+                n = int(item.get("n"))
+                item["score"] = float(item.get("score"))
+            except (TypeError, ValueError):
+                continue
+            if 1 <= n <= len(events) and (n - 1) not in out:
+                out[n - 1] = item
+    return out
 
 
 def judge_one(event):
@@ -227,21 +278,32 @@ def main():
         # workflow 以非 0 決定是否還原模型：未判讀件數 + 總覽到期(1)
         print(len(pending) + (1 if due else 0))
         return 0
+    # 新聞時間新到舊優先判讀（最新新聞對看板最重要；舊的下一輪補）
+    pending.sort(key=lambda e: (e.get("date", ""), e.get("time", "")), reverse=True)
     todo = pending[:MAX_PER_RUN]
     judged = kept = 0
-    for e in todo:
+    for start in range(0, len(todo), BATCH_SIZE):
+        batch = todo[start:start + BATCH_SIZE]
         try:
-            obj = judge_one(e)
-        except Exception as exc:  # 模型缺失/逾時等：保留未判讀，不讓整輪失敗
-            print(f"judge: 判讀失敗保留未判讀《{e.get('title', '')[:30]}》{exc}")
-            kept += 1
-            continue
-        if obj and apply_judgement(e, obj):
-            judged += 1
-            print(f"judge: 已判讀《{e['title']}》score={e['score']}")
-        else:
-            kept += 1
-            print(f"judge: 把關未過保留未判讀《{e.get('title', '')[:30]}》")
+            results = judge_batch(batch)
+        except Exception as exc:  # 整批失敗：退回逐則判讀
+            print(f"judge: 批次判讀失敗，退回逐則 {exc}")
+            results = {}
+        for i, e in enumerate(batch):
+            obj = results.get(i)
+            if obj is None:  # 批次缺項/解析失敗 → 逐則補判，確保不漏
+                try:
+                    obj = judge_one(e)
+                except Exception as exc:  # 模型缺失/逾時等：保留未判讀，不讓整輪失敗
+                    print(f"judge: 判讀失敗保留未判讀《{e.get('title', '')[:30]}》{exc}")
+                    kept += 1
+                    continue
+            if obj and apply_judgement(e, obj):
+                judged += 1
+                print(f"judge: 已判讀《{e['title']}》score={e['score']}")
+            else:
+                kept += 1
+                print(f"judge: 把關未過保留未判讀《{e.get('title', '')[:30]}》")
     overview_done = False
     if due:
         try:
