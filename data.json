@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 12:52",
+  "updated_at": "2026-12-16 13:30",
   "range": {
     "start": "2026/12/12",
     "end": "2026/12/16"
@@ -14,6 +14,62 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-a3cf894a7641",
+      "date": "2026-12-16",
+      "time": "13:25",
+      "added_at": "2026-12-16 13:29",
+      "title": "川習四會難有突破 台國安局析關稅科技未解",
+      "summary": "川習四會難有突破 台國安局析關稅科技未解&nbsp;&nbsp;新唐人亞太電視台",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": 0.7,
+      "companies": [],
+      "source": "新唐人亞太電視台",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LUk5GbTgzVnZuZFo2alJUZ2U2b0stRzEzMzVEam9GeGwzWFNnQVRtd2x2ZjZUOEZWMnlWMXR1RUJwZ3FKNVFYV2k3RFFsOC1yamhUWDQzc0pkTnVkNWJ4QlhvODE?oc=5"
+    },
+    {
+      "id": "rss-858097cd2cb2",
+      "date": "2026-12-16",
+      "time": "13:08",
+      "added_at": "2026-12-16 13:29",
+      "title": "瑞郎在美國零售銷售數據公佈前下跌",
+      "summary": "瑞郎在美國零售銷售數據公佈前下跌&nbsp;&nbsp;FXStreet",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": -0.7,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZGFnbkRZLXc5dmVvb0RUeDdvQVhFWXMzRURPYWZZUFE5UHBhQmhTRXRnNGNOd3h6TTVTVmZtcVF4UndaRE9IdXhyVFExNFhEWENuRlBOb2FFT0JSSXhqLWlMS3pvQmZGbWxBMkRJZ0Fxb0RCQ1RxY29rWFVuR3VjTnVEWDRsTXYwWVZBMjBDbEVMbDFyemI5YkQxUUNPM3ZHekdQRlBGNWsyWDZsbmc?oc=5"
+    },
+    {
+      "id": "rss-bc3af78ffb26",
+      "date": "2026-12-16",
+      "time": "12:57",
+      "added_at": "2026-12-16 13:29",
+      "title": "台塑布局AI、新能源！董事會通過百億發債　四寶額度合計達400億",
+      "summary": "台塑布局AI、新能源！董事會通過百億發債 四寶額度合計達400億&nbsp;&nbsp;NOWnews今日新聞",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [],
+      "source": "NOWnews今日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Qak1TQzFaZ1pSN1FoTk9HNDAtWUNQUVdMZ2FLakJhSTJfcjBQZkkzb184UU1vX1lCN2FCUWd5MVFyRGJNVEpBcDBjdnTSAVJBVV95cUxOdFdmWTVOaUZfa19JZUtFMFROMk14T3hHX3BrdXNVTVFrMmxNZFItaXFWRDJpRmE5TnN2VFVuVDhTOGpnUEljQkdKTVBEM2VPWVh3?oc=5"
+    },
+    {
+      "id": "rss-06e78d249dce",
+      "date": "2026-12-16",
+      "time": "11:14",
+      "added_at": "2026-12-16 13:29",
+      "title": "歐元/美元價格預測：下行可能延伸至1.0700下方",
+      "summary": "歐元/美元價格預測：下行可能延伸至1.0700下方&nbsp;&nbsp;FXStreet",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSlBVZEpoQTVwSVdrUEtsSVR2a3VNWUhkOVd6VzFQWVpwSkVKVllraGJMVDNSRkF0Slhsa1hfVUJZOGZ1dEV0aWtPTDlwSUdycW9jQmd3dnRDQVFsaFpsenJleFk2V2R3S1hfSnZIN2xhQWNjMFpEd3Mza04wT05UUGFyd0tNaHpIdkdCM0ZtR21sck5wYnBHYy1RWFIwclpt?oc=5"
+    },
     {
       "id": "rss-9869df70865e",
       "date": "2026-12-16",
@@ -643,6 +699,108 @@
       "companies": [],
       "source": "BigGo 財經",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Wd2M2ZHZBZnhVc3hEZmx2NnZlUGoxVUN5VmU5N0t4LVRzdkhOZUVUa3UwZGpjNVF5enZuNGtzRU8yOEhBRFZGZGFBa21qNEdlX0R3UFdPVmZTSlE1SS1qcmlXUQ?oc=5"
+    },
+    {
+      "id": "rss-babdc22d668c",
+      "date": "2026-12-15",
+      "time": "21:14",
+      "added_at": "2026-12-16 13:29",
+      "title": "【美股盤前】甲骨文業績報喜！股價卻漲不動 原因揭密",
+      "summary": "【美股盤前】甲骨文業績報喜！股價卻漲不動 原因揭密&nbsp;&nbsp;三立新聞",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "甲骨文"
+      ],
+      "source": "三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fWVhrSWh6TDBZZDd6aEZqcVZPWjctbkF6WE5Oc1J1Z3REWk1uWmNqVE04VEVOdTZvTWJhcWtmelNsM0p6LVNGWmpfbw?oc=5"
+    },
+    {
+      "id": "rss-cac1389f45c3",
+      "date": "2026-12-15",
+      "time": "16:52",
+      "added_at": "2026-12-16 13:29",
+      "title": "DeepSeek升級AI模型，同時採用輝達與華為晶片訓練",
+      "summary": "DeepSeek升級AI模型，同時採用輝達與華為晶片訓練&nbsp;&nbsp;华尔街日报中文网",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "輝達"
+      ],
+      "source": "华尔街日报中文网",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNSTFqcWJaazdHV21vSFlIZkJyT0hOSGc4X3BVM2M2akRiUW82MWFnLXhXazNueXdTMFBpYUlOQ1NVV1FkS0NySWQ2X054ZnYyNU5XRHhzbERJQzVTamRXdlVHZERXb1VCMy1NY1NGNjBrZzV3TGZ5cW5iX1Y4STkzVHZSRnNLcWZrRWY5MG1Edmt5eHNWWHlrUExyMHZ5Zi1mUDJyd0xIX2NFU1RDWHI2bjBpV3ZtT0Nwd1RDNWhBM1RMRmxrUkdYUF9naTByRk1Qakh3aWFyUjBmNjJzSElsU0EwcHlFbW1EeGlBT0gwLWJ0bUtWWVFYT1lSUXFua0J3dVY0WDNBemJHNk9DX2ZlU1NwT0s1aUFEUmJhTkhmYnFHUDVpeF9UWA?oc=5"
+    },
+    {
+      "id": "rss-22779079bb79",
+      "date": "2026-12-15",
+      "time": "06:36",
+      "added_at": "2026-12-16 13:29",
+      "title": "G20場邊川普與越南簽貿易協議　美國印度也簽署",
+      "summary": "G20場邊川普與越南簽貿易協議 美國印度也簽署&nbsp;&nbsp;經濟日報",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Gd05peUN3cGNKS19BVjFLSFhMazJtbnhIaE01VU1Pc3BHWG1GWnNoUXZaT3VCTC1xYUlUSzJtb0pTNGF2SjR2dm8wM0gwN2txdDdyS3VyZmFMUdIBX0FVX3lxTE5QSVRtclBLdzlZTkY2UWhNUjJzUXN3OG5CVjBMQWhHc0V3czdFUTRueHdFcTlHZl9ENFhNbXVmdFRDdlZmakZTZ2ZKNTlTeEx4MDN1TXJVMEVmRFFUWVNN?oc=5"
+    },
+    {
+      "id": "rss-83bd5043b6be",
+      "date": "2026-12-15",
+      "time": "07:56",
+      "added_at": "2026-12-16 13:29",
+      "title": "黃仁勳獲邀但不出席G20晚宴！ 彭博：低調留在「這裡」辦公",
+      "summary": "黃仁勳獲邀但不出席G20晚宴！ 彭博：低調留在「這裡」辦公&nbsp;&nbsp;TVBS新聞",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "TVBS新聞",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwOWhFVHRLdFV1RGNpXzJoTnlBSlU5cks0VDZ6bGVHZHNMNXFSTjN4Y21sekNzRElHYmZGSVNLemxHT01MM2dFMG5udjhIMGM?oc=5"
+    },
+    {
+      "id": "rss-9d40c2c197c0",
+      "date": "2026-12-15",
+      "time": "19:40",
+      "added_at": "2026-12-16 13:29",
+      "title": "關鍵英國數據公布前，英鎊兌美元走勢脆弱",
+      "summary": "關鍵英國數據公布前，英鎊兌美元走勢脆弱&nbsp;&nbsp;FXStreet",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVC1aOEhaR3kxVVBkUkVkbjczTkpMQVlwZVFxdVhNMFozNUZjMVpHemZsYjM1dkRub2l4MEFNMlNRLVlRWFZIVVl5NE5YZTl0ZzdSM0VOZ1FEMkJ0RWYtbEREQ29ncnRTNjlkREZsdkZpcGpsZGlkdXdabEVwZ1RxcGVmaWEtLW9zUnc3ZG9SX3Q3ZmFsdDRwWTR5bmJvZGk0OG1Qa25LSFhKR0RHdlJEOWxOSEZfaGZOYmVac3luNFpXcXlyYVYxWVRB?oc=5"
+    },
+    {
+      "id": "rss-1ba08e36082d",
+      "date": "2026-12-15",
+      "time": "15:06",
+      "added_at": "2026-12-16 13:29",
+      "title": "總統宣布推出「臺灣智慧國家行動方案」 厚植算力與研發基礎 讓臺灣成為全球創新應用的重要樞紐",
+      "summary": "總統宣布推出「臺灣智慧國家行動方案」 厚植算力與研發基礎 讓臺灣成為全球創新應用的重要樞紐&nbsp;&nbsp;中華民國總統府",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "其他",
+      "score": 0.0,
+      "companies": [],
+      "source": "中華民國總統府",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMM19PcXVsbTIzMmpUMUFhblFXUDNHRXA4akhNRXJJRUtrMF8tNzFCNTRpeVVXeG41NkZfWVN4YTR3OWhmaFBNaEVZWTNjWElY?oc=5"
+    },
+    {
+      "id": "rss-dd9a4766c630",
+      "date": "2026-12-15",
+      "time": "22:46",
+      "added_at": "2026-12-16 13:29",
+      "title": "美參議員提草案嚴管AI 釀嚴重危害高層恐面臨刑責坐牢- 科技新聞",
+      "summary": "美參議員提草案嚴管AI 釀嚴重危害高層恐面臨刑責坐牢- 科技新聞&nbsp;&nbsp;PChome Online 新聞",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "其他",
+      "score": 0.0,
+      "companies": [],
+      "source": "PChome Online 新聞",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR09sV1F0eUZ3c09zb0thaHhkRDNlMW0wZ21pR0RNNFFmM2UySE93MG9oaVhXaHI4YlYyaVRXV3lBNEtnVk9UMmxoZ1RobnppRXdDQ1VsNENHQkp3dW4tYWZHRXJrR0FOZXJzOE1NM1RKQXlMdTN6Z25lN29qQm5TWmYtd2NNUm9PV2VnWg?oc=5"
     },
     {
       "id": "rss-a2146642a34a",
