@@ -51,7 +51,7 @@ SYS = (
     "不要任何其他文字，不要 markdown 圍欄。全部使用繁體中文，禁止簡體字。"
     "只能依據使用者提供的事件與指數數字寫作，嚴禁編造未提供的數字、公司、消息或日期；"
     "數字要照抄提供的值。傳聞性事件要標明未經證實。"
-    "指數行情段是各市場前一交易日收盤，不要寫成盤中走勢；只有另行標示的「日韓盤中快照」才是今日盤中資訊，日股、韓股敘述可且應先提盤中走勢，美股、台股維持前一交易日收盤敘述。"
+    "指數行情段是各市場前一交易日收盤，不要寫成盤中走勢；台股籌碼段是證交所盤後數據（外資買賣超與融資餘額），台股敘述可帶一句籌碼判斷；只有另行標示的「日韓盤中快照」才是今日盤中資訊，日股、韓股敘述可且應先提盤中走勢，美股、台股維持前一交易日收盤敘述。"
     "口吻如專業經理人晨報：簡潔有力、有觀點、有取捨，每節只寫2到3句短句，先結論後理由，不要條列、不要逐則流水帳、不要把所有事件都寫進去；預測用「傾向」「留意」等保留語氣，"
     "不得保證漲跌，不得給買賣建議。"
 )
@@ -194,6 +194,141 @@ def intraday_lines(intraday):
     return lines
 
 
+
+# 台股籌碼：證交所公開盤後資料（免費免金鑰）。外資買賣超 BFI82U 三大法人
+# 買賣金額統計表；融資餘額 MI_MARGN 信用交易統計（融資金額，仟元）。
+# 早報 09:00 生成時取前一交易日盤後，口徑與指數圖一致；晚間手動觸發
+# （21:00 後融資已公布）則含當日。抓不到回 None，顯示資料暫缺不編造。
+def _twse_json(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0",
+                                               "Accept": "application/json"})
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        return json.load(resp)
+
+
+def _num(text):
+    try:
+        return float(str(text).replace(",", "").strip())
+    except (ValueError, AttributeError):
+        return None
+
+
+def fetch_foreign_day(day):
+    """單日外資買賣超（億元）：外資及陸資＋外資自營商的買賣差額。非交易日回 None。"""
+    url = ("https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate="
+           + day.strftime("%Y%m%d") + "&type=day&response=json")
+    d = _twse_json(url)
+    if d.get("stat") != "OK" or not d.get("data"):
+        return None
+    total = 0.0
+    found = False
+    for row in d["data"]:
+        if row and row[0].startswith("外資"):
+            v = _num(row[3]) if len(row) > 3 else None
+            if v is not None:
+                total += v
+                found = True
+    return round(total / 1e8, 1) if found else None
+
+
+def fetch_margin_day(day):
+    """單日融資餘額（億元）：融資金額今日餘額（仟元換算）。非交易日回 None。"""
+    url = ("https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?date="
+           + day.strftime("%Y%m%d") + "&selectType=MS&response=json")
+    d = _twse_json(url)
+    if d.get("stat") != "OK":
+        return None
+    for table in d.get("tables") or []:
+        for row in table.get("data") or []:
+            if row and row[0].startswith("融資金額"):
+                v = _num(row[5]) if len(row) > 5 else None
+                return round(v / 1e5, 1) if v is not None else None
+    return None
+
+
+def fetch_chips(now=None):
+    """最近 5 個交易日外資買賣超＋融資餘額。任一項抓不到該項為空，不編造。"""
+    now = now or datetime.now(TAIPEI)
+    end = now.date() if now.hour >= 21 else now.date() - timedelta(days=1)
+    days = [end - timedelta(days=i) for i in range(14)]
+    foreign = {}
+    with ThreadPoolExecutor(max_workers=5) as ex:
+        futs = {ex.submit(fetch_foreign_day, d): d for d in days}
+        for fut, d in futs.items():
+            try:
+                v = fut.result(timeout=30)
+            except Exception as exc:
+                print(f"morning: 外資買賣超 {d} 抓取失敗略過 {exc}")
+                v = None
+            if v is not None:
+                foreign[d] = v
+    trading = sorted(foreign)[-5:]
+    if not trading:
+        return None
+    margin = {}
+    with ThreadPoolExecutor(max_workers=5) as ex:
+        futs = {ex.submit(fetch_margin_day, d): d for d in trading}
+        for fut, d in futs.items():
+            try:
+                v = fut.result(timeout=30)
+            except Exception as exc:
+                print(f"morning: 融資餘額 {d} 抓取失敗略過 {exc}")
+                v = None
+            if v is not None:
+                margin[d] = v
+    chips = {
+        "foreign_5d": [{"date": d.isoformat(), "net_yi": foreign[d]} for d in trading],
+        "foreign_total_yi": round(sum(foreign[d] for d in trading), 1),
+    }
+    if margin:
+        m_days = sorted(margin)
+        latest = m_days[-1]
+        change = (round(margin[latest] - margin[m_days[-2]], 1)
+                  if len(m_days) >= 2 else None)
+        chips["margin"] = {
+            "date": latest.isoformat(),
+            "balance_yi": margin[latest],
+            "change_yi": change,
+            "series": [{"date": d.isoformat(), "balance_yi": margin[d]} for d in m_days],
+        }
+    return chips
+
+
+def chips_lines(chips):
+    """籌碼段 prompt 文字；無資料明示暫缺、不要寫籌碼數字。"""
+    if not chips or not chips.get("foreign_5d"):
+        return ["台股籌碼：資料暫缺（不要寫外資買賣超或融資數字）"]
+    f5 = chips["foreign_5d"]
+    total = chips.get("foreign_total_yi") or 0
+    # 連買/連賣天數（由最近一日往回同號計數）
+    streak, sign = 0, 0
+    for item in reversed(f5):
+        v = item["net_yi"]
+        if v == 0:
+            break
+        if sign == 0:
+            sign = 1 if v > 0 else -1
+        if (v > 0) == (sign > 0):
+            streak += 1
+        else:
+            break
+    streak_text = (f"，外資連續{'買超' if sign > 0 else '賣超'}{streak}日"
+                   if streak >= 2 else "")
+    daily = "、".join(f"{i['date'][5:].replace('-', '/')} {i['net_yi']:+.1f}億" for i in f5)
+    lines = [f"外資買賣超（證交所盤後）：近5日依序 {daily}；"
+             f"5日合計{'買超' if total >= 0 else '賣超'}{abs(total):.1f}億{streak_text}。"]
+    m = chips.get("margin")
+    if m:
+        chg = m.get("change_yi")
+        chg_text = (f"，單日{'增加' if chg >= 0 else '減少'}{abs(chg):.1f}億"
+                    if chg is not None else "")
+        lines.append(f"融資餘額（{m['date'][5:].replace('-', '/')}盤後）："
+                     f"{m['balance_yi']:.1f}億{chg_text}。")
+    else:
+        lines.append("融資餘額：資料暫缺（不要寫融資數字）")
+    return lines
+
+
 def index_lines(indices):
     lines = []
     for key, label, *_ in INDICES:
@@ -314,6 +449,14 @@ def build_report(data, now=None):
         return None
     indices = fetch_indices()
     idx_lines = index_lines(indices)
+    intraday = fetch_intraday()
+    intra_lines = intraday_lines(intraday)
+    try:
+        chips = fetch_chips(now)
+    except Exception as exc:
+        print(f"morning: 台股籌碼抓取失敗略過 {exc}")
+        chips = None
+    chip_lines = chips_lines(chips)
     ev_lines = event_lines(picked)
     scores = [e.get("score") or 0 for e in pool]
     avg = sum(scores) / len(scores) if scores else 0
@@ -321,12 +464,13 @@ def build_report(data, now=None):
     bear = sum(1 for s in scores if s < -0.3)
     stats = (f"前24小時共{len(pool)}件已判讀事件，利多{bull}件、利空{bear}件、"
              f"平均影響分{avg:+.2f}（正數利多、負數利空）。")
-    allowed = allowed_numbers(ev_lines + idx_lines + intra_lines + [stats])
+    allowed = allowed_numbers(ev_lines + idx_lines + intra_lines + chip_lines + [stats])
     window = (f"{(anchor - timedelta(hours=24)).strftime('%m/%d %H:%M')} 至 "
               f"{anchor.strftime('%m/%d %H:%M')}（台北時間）")
     base = (f"早報日期 {anchor.strftime('%Y-%m-%d')}，涵蓋 {window}。\n{stats}\n"
             "指數行情（統一為各市場前一交易日收盤，非盤中價）：\n" + "\n".join(idx_lines) +
  "\n日韓盤中快照（今日開盤後資訊，僅供日股/韓股內文使用）：\n" + "\n".join(intra_lines) +
+            "\n台股籌碼（證交所盤後，僅供台股內文使用）：\n" + "\n".join(chip_lines) +
             "\n\n重要事件（影響分正數利多、負數利空）：\n" + "\n".join(ev_lines))
 
     # 單次生成整篇晨報（避免 3 次呼叫重複處理長 prompt，Actions 10 分鐘內完成）
@@ -357,7 +501,7 @@ def build_report(data, now=None):
               "article（全篇300到450字，短句、不要條列，分三節，節標題照抄，每節2到3句："
               "【昨日主軸】只挑最關鍵的一兩條主軸，串連因果與資金流向，給明確判斷；"
               "【四大市場】美股、日股、韓股、台股各一句（句首寫市場名），"
-              "日股、韓股先提盤中快照走勢，寫法須帶今天日期讓讀者知道是今日晨報盤中而非昨日，例如「今日12/17盤中漲0.6%，扭轉昨日跌勢」（日期用快照的今日日期），再給判斷，盤中資料暫缺時只寫前收；美股、台股結合前一交易日收盤與事件判斷，不要寫成盤中；證據不足就明說；"
+              "日股、韓股先提盤中快照走勢，寫法須帶今天日期讓讀者知道是今日晨報盤中而非昨日，例如「今日12/17盤中漲0.6%，扭轉昨日跌勢」（日期用快照的今日日期），再給判斷，盤中資料暫缺時只寫前收；美股結合前一交易日收盤與事件判斷，不要寫成盤中；台股結合前一交易日收盤、事件與台股籌碼判斷，帶一句籌碼方向（如外資連買或連賣、5日合計買超或賣超、融資增減），籌碼資料暫缺時不寫籌碼數字；證據不足就明說；"
               "【今日展望】未來一天傾向、催化劑與主要風險各一句，語氣保留，"
               "結尾提醒僅供參考、非投資建議）、"
               "us_label、jp_label、kr_label、tw_label（各市場短線判斷，"
@@ -386,6 +530,7 @@ def build_report(data, now=None):
         "outlook": section("【今日展望】"),
         "indices": {k: v for k, v in indices.items() if v},
  "intraday": {k: v for k, v in intraday.items() if v},
+        "chips": chips,
     }
 
 
