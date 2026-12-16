@@ -50,6 +50,19 @@ CAT_RULES = [
 ]
 
 
+
+MEDIA_SUFFIXES = ["CMoney投資網誌", "鉅亨網", "民視財經網", "中央社", "經濟日報", "工商時報",
+                  "自由財經", "聯合新聞網", "中時新聞網", "ETtoday財經雲", "三立新聞網",
+                  "TVBS新聞網", "東森財經新聞", "非凡新聞", "財訊", "今周刊", "商業周刊",
+                  "天下雜誌", "數位時代", "科技新報", "INSIDE", "鉅亨", "Anue鉅亨"]
+
+def clean_summary(text, source=""):
+    text = re.sub(r"\s+", " ", html.unescape(text or "")).strip()
+    for name in MEDIA_SUFFIXES + ([source] if source else []):
+        if name and text.endswith(name):
+            text = text[: -len(name)].rstrip(" -|｜·")
+    return text
+
 def classify(text: str, fallback: str) -> str:
     """依關鍵字歸類；「其他」只留真正不屬於前五類者。"""
     for cat, words in CAT_RULES:
@@ -237,7 +250,7 @@ def main() -> int:
     data["range"] = {"start": cutoff.strftime("%Y/%m/%d"), "end": today.strftime("%Y/%m/%d")}
     for e in data["events"]:
         if e.get("summary"):
-            e["summary"] = re.sub(r"\s+", " ", html.unescape(e["summary"])).strip()
+            e["summary"] = clean_summary(e["summary"], e.get("source", ""))
     DATA.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"added {added}, total {len(data['events'])}")
     return 0
