@@ -187,3 +187,19 @@ body{overflow-x:hidden}
 .morning-chart-box svg{display:block;width:100%;height:auto;max-width:100%}
 .morning-chart-box .hint{margin:6px 0 0}
 @media (max-width:980px){.morning-layout{grid-template-columns:1fr}}
+
+.morning-markets{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0 4px}
+.morning-market{border-radius:14px;padding:12px 8px;text-align:center;border:1px solid var(--line)}
+.morning-market span{display:block;font-size:.85rem;font-weight:700;color:var(--muted)}
+.morning-market strong{display:block;font-size:1.15rem;margin-top:2px}
+.morning-market.bull{background:var(--bull-soft);color:var(--bull)}
+.morning-market.bear{background:var(--bear-soft);color:var(--bear)}
+.morning-market.neutral{background:var(--neutral-soft);color:#7d6527}
+.morning-gauge-track{position:relative;height:14px;border-radius:999px;background:linear-gradient(90deg,var(--bear) 0%,var(--neutral-soft) 50%,var(--bull) 100%)}
+.morning-gauge-track i{position:absolute;top:50%;width:20px;height:20px;border-radius:50%;background:#fffdf8;border:3px solid var(--dark);transform:translate(-50%,-50%)}
+.morning-gauge-scale{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--muted);margin-top:6px}
+.morning-gauge-scale strong{color:var(--dark);font-size:.95rem}
+.morning-prop{display:flex;height:16px;border-radius:999px;overflow:hidden;margin-top:14px;background:var(--neutral-soft)}
+.morning-prop i{display:block;height:100%}
+.morning-prop i.bull{background:var(--bull)} .morning-prop i.bear{background:var(--bear)} .morning-prop i.neutral{background:var(--neutral)}
+@media (max-width:560px){.morning-markets{grid-template-columns:repeat(2,1fr)}}
