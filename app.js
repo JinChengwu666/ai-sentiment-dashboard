@@ -329,7 +329,7 @@ function renderMorning(d){
     .filter(Boolean).join("・");
   renderMorningChips(r.chips);
   $("#morningIndices").innerHTML = morningBars(idxRows)
-    + `<p class="hint">前一交易日收盤漲跌（%）</p>`;
+    + `<p class="hint">最新交易日收盤漲跌（%）</p>`;
 }
 function renderStance(d){
   const tw=d.stance?.tw||{}, us=d.stance?.us||{};
