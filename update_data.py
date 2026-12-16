@@ -98,6 +98,46 @@ def similar(a: dict, b: dict) -> bool:
     return bool(shared_co and shared_kw and a.get("date") == b.get("date"))
 
 
+
+def fetch_market(symbol: str):
+    """Yahoo Finance 公開圖表資料（免金鑰）：近 5 日收盤序列 + 最新價。"""
+    url = ("https://query1.finance.yahoo.com/v8/finance/chart/"
+           + urllib.parse.quote(symbol) + "?range=7d&interval=1d")
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        result = json.load(resp)["chart"]["result"][0]
+    closes = [c for c in result["indicators"]["quote"][0]["close"] if c]
+    price = result["meta"]["regularMarketPrice"]
+    series = closes[-5:]
+    series[-1] = price
+    return price, series
+
+
+def update_market(data: dict, now) -> None:
+    """金價與 USD/TWD 每小時更新一次（免費來源，失敗保留舊值）。"""
+    last = data.get("market_updated_at", "")
+    try:
+        if (now - datetime.strptime(last, "%Y-%m-%d %H:%M").replace(tzinfo=TAIPEI)
+                < timedelta(minutes=55)):
+            return
+    except ValueError:
+        pass
+    stamp = now.strftime("%Y-%m-%d %H:%M")
+    for key, symbol, label, digits in (
+            ("gold", "GC=F", "COMEX 黃金期貨", 1),
+            ("fx", "TWD=X", "USD/TWD", 3)):
+        try:
+            price, series = fetch_market(symbol)
+        except Exception:
+            continue
+        m = data["market"][key]
+        m["value"] = round(price, digits)
+        m["series"] = [round(v, digits) for v in series]
+        m["change7d"] = round((series[-1] / series[0] - 1) * 100, 2)
+        m["source_label"] = f"{label}；近五日走勢，每小時更新，資料截至 {stamp}（台北時間）。"
+    data["market_updated_at"] = stamp
+
+
 def main() -> int:
     data = json.loads(DATA.read_text(encoding="utf-8"))
     existing = {e["id"] for e in data.get("events", [])}
@@ -170,6 +210,7 @@ def main() -> int:
     data["events"] = sorted(curated + auto,
                             key=lambda e: (e["date"], e.get("added_at", "")), reverse=True)
     now = datetime.now(TAIPEI)
+    update_market(data, now)
     data["updated_at"] = now.strftime("%Y-%m-%d %H:%M")
     data["range"] = {"start": cutoff.strftime("%Y/%m/%d"), "end": today.strftime("%Y/%m/%d")}
     DATA.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
