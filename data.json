@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 10:31",
+  "updated_at": "2026-12-16 11:17",
   "range": {
     "start": "2026/12/12",
     "end": "2026/12/16"
@@ -14,6 +14,80 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-d4ec6ed757f1",
+      "date": "2026-12-16",
+      "time": "10:49",
+      "added_at": "2026-12-16 11:17",
+      "title": "美國 PPI 降溫仍救不了美股！道瓊重挫 786 點，Fed 明年 1 月升息預期居高不下",
+      "summary": "美國 PPI 降溫仍救不了美股！道瓊重挫 786 點，Fed 明年 1 月升息預期居高不下&nbsp;&nbsp;區塊客",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": -1.4,
+      "companies": [],
+      "source": "區塊客",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZnVxNVd1NjNyd2V5WEk1Y3RWY0VSeUNOTDVNNUZEWDRELWR4Ym9XNV9iSF82M2ljdnFaSmd2OWRHQmk1a2FidXJ0RHY0WjhSMDMycWxuZ0NrRU9GV1pWMXFHMW84aVZ1UGthWnM5QkYydXlPejl0NFpYUEJFMEQ3R3Ntc3kyWnIxU1RYMWJSdFVHSExqZE9fRUdnR3Yxdw?oc=5"
+    },
+    {
+      "id": "rss-34f0af567adb",
+      "date": "2026-12-16",
+      "time": "08:27",
+      "added_at": "2026-12-16 11:17",
+      "title": "台灣央行12/17會升息嗎？升息半碼對房貸、台股、房市影響一次看",
+      "summary": "台灣央行12/17會升息嗎？升息半碼對房貸、台股、房市影響一次看&nbsp;&nbsp;商業周刊",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "各國金融體系",
+      "score": -0.7,
+      "companies": [],
+      "source": "商業周刊",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mNjl0N2Vwb2RUWE95aHI4WWtOcGhXNTVJNkxsSFVUOTNRVmQ3UjAzYmV6V0syZm5ueENGZ0hHc0JqTDhhd2FDbFc5MTdKVWZxVkt4ZUFXdFRpbm5jckR2d0M4RkJIdw?oc=5"
+    },
+    {
+      "id": "rss-a168ccf935ec",
+      "date": "2026-12-16",
+      "time": "10:02",
+      "added_at": "2026-12-16 11:17",
+      "title": "賣鏟之王竟幫巨頭墊錢買鏟？輝達祭「先買後付」364天帳期，揭開AI信用擴張大考",
+      "summary": "賣鏟之王竟幫巨頭墊錢買鏟？輝達祭「先買後付」364天帳期，揭開AI信用擴張大考&nbsp;&nbsp;台灣好新聞",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "輝達"
+      ],
+      "source": "台灣好新聞",
+      "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxNRmxBZ2cxV3lTRVhZc29uMlU4dHZPeVhDTXQyUy1xLVhTbmxIZGVsaHIxeEhvVkgwanc0b2NIRVlBekJwX0dzU09uYzZrNG8zMTM5Q2xtUnZ0ZDdRMkJxMUFVaWJ3SXhUVVhBZUVfVHpwbDJVQUl0RjhoSHRvOXEzV2Q5YmFNcXM1eEN0ZUxzWFFTYlRxVFpHeHVwY1p3Tm9ZUGtMRFRsZFo4M3dfNm9yVjYxaEQwdjdOUkoxWXJMcUVkRk5hSVlLQnVZYnRoRHhEcmxKVUR2MWhEZzV5WXFWNllITC1YYlJoNjExVjliVE14dF80dWVBeDgyU1ROMHg5LXhvNzlLQmZENW1WUURHUkNOZms1amZMX2hiV1AtSmh1cTV0TjlTNmE0S2RYcGdXOW9NcE5hWTk2QmcxXzVad2l2eUE3S3FITkV3djRLbVhvbGxieWFfRDN6eWVyU1BXbC15VlE2M1JtUUhPN0tWVllhZFFZYkNqbDJFYURoSWZNZEdCUjZYa2ljN2VuWHNEVmlDVG14dTRLUWllUElyTFJfeHdlblEycmNBY05VT3N6anFCeHlVZVNHQkt0blhpZHdWTThfRnlXdkxwQTZ2eWFFb3A1WXFIQWtFZlBjckNkeGdUVENFQkllNXRVWEk?oc=5"
+    },
+    {
+      "id": "rss-e0555b556fcb",
+      "date": "2026-12-16",
+      "time": "09:27",
+      "added_at": "2026-12-16 11:17",
+      "title": "德州證實台積電落腳經長：還在做最後審查- 財經新聞",
+      "summary": "德州證實台積電落腳經長：還在做最後審查- 財經新聞&nbsp;&nbsp;PChome Online 新聞",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "台積電"
+      ],
+      "source": "PChome Online 新聞",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRWtIOFhjOTNBMFRyMHhQVUNXUFV2ZzU1d29fYnYyX1VYSEI4aWVZR1hyQVVTVF9JdmJtbmdxTlUwc0FIcS04bFZJc2l0TmxaNUVFLUxWdjRRQ1locWRoUjM4amZ1MjdhRVU5RUhqUXByYnlKcHB2VTQ1bGlBdEJWSEgySGZ4RDA1cDlv?oc=5"
+    },
+    {
+      "id": "rss-cc06aaffd144",
+      "date": "2026-12-16",
+      "time": "10:43",
+      "added_at": "2026-12-16 11:17",
+      "title": "美國拚AI霸權離不開亞洲！美前官員坦言現實 : 仍得靠台韓晶片撐腰",
+      "summary": "美國拚AI霸權離不開亞洲！美前官員坦言現實 : 仍得靠台韓晶片撐腰&nbsp;&nbsp;自由財經",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4TWxFM2EyWXQ1ZUNTR2ZwUVI4SUsxblRGTVNZRFhRb1dSdXlLN1JWWjVnU0oyUkYyU3ZET3BKbDNDaC1IcUFiWU1lTUhuWWZBaktSNGhlTF84X0pWaVRR0gFkQVVfeXFMTWJ2OFVZbjVXbUJnYVJnMzdPUllDZ0kzVGxiMHBKbENmdVRDdGQ5QW9ROE53THAtNlJFeW9yY05QeldQTldfWkRNeE9YZ1piNVhaVGtGYXJwNTdhUVBXX0pGX1B2Ug?oc=5"
+    },
     {
       "id": "rss-034b892363cc",
       "date": "2026-12-16",
@@ -407,6 +481,106 @@
       "companies": [],
       "source": "BigGo 財經",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Wd2M2ZHZBZnhVc3hEZmx2NnZlUGoxVUN5VmU5N0t4LVRzdkhOZUVUa3UwZGpjNVF5enZuNGtzRU8yOEhBRFZGZGFBa21qNEdlX0R3UFdPVmZTSlE1SS1qcmlXUQ?oc=5"
+    },
+    {
+      "id": "rss-982de39c412a",
+      "date": "2026-12-15",
+      "time": "08:30",
+      "added_at": "2026-12-16 11:17",
+      "title": "單季度燒掉244億美元，甲骨文又不缺錢了？",
+      "summary": "單季度燒掉244億美元，甲骨文又不缺錢了？&nbsp;&nbsp;鉅亨網",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "甲骨文"
+      ],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WZ2hoY0hycVZYSDd5UlltYzlENWVqRDZ6anJDRV9rSFpDMHJsT1NLV040WERNQ01RdHgtVmlDSWVPazBiT09lT2s4b2VFNmc?oc=5"
+    },
+    {
+      "id": "rss-d6225a63179d",
+      "date": "2026-12-15",
+      "time": "12:30",
+      "added_at": "2026-12-16 11:17",
+      "title": "AI 泡沫恐重演次貸危機？前貝萊德經理警告「AI 泡沫已破裂」，美銀：人工智慧財富效應或將逆轉",
+      "summary": "AI 泡沫恐重演次貸危機？前貝萊德經理警告「AI 泡沫已破裂」，美銀：人工智慧財富效應或將逆轉&nbsp;&nbsp;桑幣區識 Zombit",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "AI 資料中心建設",
+      "score": -1.4,
+      "companies": [],
+      "source": "桑幣區識 Zombit",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Rc25xT25wZE5PNTYxeW44UTZBZWpfNzVOTG1GcVBYZGtCaFJhU3ZDa0NORjBLN08tMWFVNWdmZ1FfQUczZmZIbUVxNkpTdkNTZ2VIUHpnNldjQXBuNy00eVY4UDR6NlA1Uy1PTlM4WUpHSC0zWnh6c0Ytcw?oc=5"
+    },
+    {
+      "id": "rss-1a99698cee59",
+      "date": "2026-12-15",
+      "time": "22:14",
+      "added_at": "2026-12-16 11:17",
+      "title": "2027 投資機會在哪？外資點名8 大崛起商機：電力、國防、黃金領軍【2027投資趨勢】｜豐雲學堂2026 年 12 月",
+      "summary": "2027 投資機會在哪？外資點名8 大崛起商機：電力、國防、黃金領軍【2027投資趨勢】｜豐雲學堂2026 年 12 月&nbsp;&nbsp;永豐金證券",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "AI 資料中心建設",
+      "score": 0.7,
+      "companies": [],
+      "source": "永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxPSXZDNjBtcHd6TENEMjVLanVaMnNnZmdDZVNsWVNJcE1lV2ViSEo3aElNaW43OGVDcjltQm5NNkVoYkk3R1pfUmx2Wk51T1M5U1VwTEZxZ2stczI5bk1VeFJmNzByQVdOT0d1dWNpYVlST19GTF85aGxac2swelBkdUFvdDZrQmNwNDlZT3ctNHdYckJUbmlybUpPbXlrSVhNeE9rUGUwYzNOak15cXQwZE43blJzTS1lNk9NaFFHSUZQRVNLelY4U3BSTzVKcHdzRS11NHg3cVVIOGN4eS00RHlQYXJjXy1hR081cEd2MGVKcG9GdmxnTmhRbjRNdTh2aV9Ta2gyeGpDMkFZenJSZTRUVElPNzJJTW5BQ1hLLWhnXzh0OW9Mc3VXX2hySjNfamtQYW44SFR3SGtmZHRmbzA4VkxBcmp2MlhPZnJDZVVOc3BpMkVpTi1zejl6SXZuQ3o1NmNweUtvQWZBSDF0XzFicWdtZlZOU2d6M1FibXlJOG4yeVcwbmp4MlpUNzNkMDhWU1hrcGNMTVlRVGFIWmM5WGktV1dmR2J5RGwzUVdGS0pjOHpza3VqaXcwOTMzQlhUSE5uMmhwR0lLeFZObDF4NVU5elVw?oc=5"
+    },
+    {
+      "id": "rss-0caaf4305ca0",
+      "date": "2026-12-15",
+      "time": "17:00",
+      "added_at": "2026-12-16 11:17",
+      "title": "歐元兌加元在ZEW調查數據公布前走勢艱難",
+      "summary": "歐元兌加元在ZEW調查數據公布前走勢艱難&nbsp;&nbsp;FXStreet",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": -0.7,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORXYzQ0hJYTNCOEgyRGhLR1NkYTJ3V0JaM2R1YWRMRWxvV0c2eGc3S1NjRUJmeWtRakU2cGxvTzdjYUpGV21UVWNVcG1qYks4dVEyWG53NTBmTEdqdFVVVGNqYmtMa0VaMUhnUGd3UEUxbGxMVkFiWG4wc3VETFpWckRSazlTalpJRnc0Zmd6cnhub1lvb1paRzRiRm4tQlE3dlk1aHJPWUpTbkR0WXhaZjZ3WjZrUQ?oc=5"
+    },
+    {
+      "id": "rss-6eec5084bc29",
+      "date": "2026-12-15",
+      "time": "12:05",
+      "added_at": "2026-12-16 11:17",
+      "title": "從能源安全到金融資安？ 台灣關鍵基建韌性考驗？",
+      "summary": "從能源安全到金融資安？ 台灣關鍵基建韌性考驗？&nbsp;&nbsp;報新聞 Mega News",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "AI 資料中心建設",
+      "score": 0.0,
+      "companies": [],
+      "source": "報新聞 Mega News",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WVU5kYkktRHIwNmtYV0pGZVdXRzViNTNUeGFCbHhUZ09IaGdFd0xzNWxsWm5tZlNnOXhXNGcxMmJSdGtkVFFaajhxVS1qUjd3RHdkemFINFI1WGpMWW9lWW9JOUtKUjNtQnc?oc=5"
+    },
+    {
+      "id": "rss-6ebcb92f7c9f",
+      "date": "2026-12-15",
+      "time": "22:55",
+      "added_at": "2026-12-16 11:17",
+      "title": "美國PPI數據好壞參半後，歐元小幅走高，歐洲央行決議即將公布",
+      "summary": "美國PPI數據好壞參半後，歐元小幅走高，歐洲央行決議即將公布&nbsp;&nbsp;FXStreet",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOUzBYbTU4N05RbnVscVpVb25pbWJaRDJsbTU1cjhSY05KcjdVQXFHRGRESmM2ZlNiNktsb2haOGJkYjhaNXZCUGhGcG5qdkxjSWFScURyN2ZCU09JcjQxQ19qSzJJakJTU0l3eTZESFF2czdNbXp3cEd3WThnMTRNZFU5QzFLTktVYno1clE0OXo2UDJWOUR6S2NNclU1VnRfakdqSEJFNnprQkpkcXBLZXlWZ2hfOWY5TUY4WU1uNFFULXlaMUN3QUF5SjJIOVgzV1J0eVd4WUxqZ3J0SzZsdm92d0toNzdHd1A4clNLNzJPQkNWSTJnYWFxZFNqaFVlUWJ5Um9B?oc=5"
+    },
+    {
+      "id": "rss-4e1344fe2c2d",
+      "date": "2026-12-15",
+      "time": "20:37",
+      "added_at": "2026-12-16 11:17",
+      "title": "美前商務部長成立組織募資5億美元推AI轉職培訓 挨批難解失業潮 - 商傳媒",
+      "summary": "美前商務部長成立組織募資5億美元推AI轉職培訓 挨批難解失業潮&nbsp;&nbsp;商傳媒 - SUN MEDIA",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "其他",
+      "score": 0.0,
+      "companies": [],
+      "source": "SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxQSE9waWpPVVlHSkZ0ZE5NZXZUblYzaFhzQWNyb19Gb2dkbHEyVkx1bDRqZS1ZX1BPRzhFWHNKQllGbjRfQVBTbjRqTERZVmQ5YmRFcTdwQ21lNXU1QkItaWUteWVDQzJ3NnpWcW9SazJLZDdBSDhNaDlYSERLMU9lMEVLTXJkREh1aHZ3VWE5ejRLM1VjSEtueGhkYXlOaml0bFNYVmFGaFBUcXV1M1F5bUZMX2dXRjN1d1ZoYXFISDY3UXYyU3NwQ2pzRk9ULVpFYWZqZHZBdDR5S3hJU3JYanQ4X2ZVS2ZoUVpFS1k4NkZVWmw5bGRxX0lKRFdSS3dXZ1YyRXB2X2FJN0pCNEY4R0pzcktjZkd5M1ZPd1ltWWc0TUtJb1dOU2REX2taSnRQTGc0U09YZnd6ZkFVdktGeDZnUS12MFdsdjRNSzZCNlVHTEZDd3FKM0VyTldrRV8xOTYxWkg0SEJWUWk5Y3pDSFRuYlJMbWQ2NExFbnRMNXI5dzZJb2lUT2s0NkVYczlBVU5nSDg0eWxueXp1V3BMbXJWSGpPcjdrbjhrSWVQRQ?oc=5"
     },
     {
       "id": "rss-921998a873eb",
