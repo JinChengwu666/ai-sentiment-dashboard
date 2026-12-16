@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 09:51",
+  "updated_at": "2026-12-16 10:31",
   "range": {
     "start": "2026/12/12",
     "end": "2026/12/16"
@@ -14,6 +14,84 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-034b892363cc",
+      "date": "2026-12-16",
+      "time": "07:52",
+      "added_at": "2026-12-16 10:31",
+      "title": "12／16盤前｜輝達落難免驚！甲骨文、博通前景光明AI台鏈大盤點- 證券",
+      "summary": "12／16盤前｜輝達落難免驚！甲骨文、博通前景光明AI台鏈大盤點- 證券&nbsp;&nbsp;工商時報",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "輝達",
+        "甲骨文",
+        "博通"
+      ],
+      "source": "工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhSFI0TjFLem0xQlVaQXZ2akx6N0hZa0x4S0tfajY4OUVkRlh5WndVbGlkbmhITmFNMVo1bTVTU3lITG12UlUzNVBvRzhTWll4YXU5NnI1aUh2M28yLWlz?oc=5"
+    },
+    {
+      "id": "rss-b05318d088cf",
+      "date": "2026-12-16",
+      "time": "09:17",
+      "added_at": "2026-12-16 10:31",
+      "title": "輝達(NVDA)跌破120美元腰斬，同業卻逆勢漲！AI股該擔心到什麼程度？-下午先生",
+      "summary": "輝達(NVDA)跌破120美元腰斬，同業卻逆勢漲！AI股該擔心到什麼程度？-下午先生&nbsp;&nbsp;CMoney投資網誌",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.7,
+      "companies": [
+        "輝達"
+      ],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5rV0llTmpuQ2w2MjdBZW10WGJBcmZ1bFMtVDlPWnl5bk8wdzNQWHBIdEwzNmRSYmd1NnBYUFhobVZ3YU03bnhTTXRFRU5NLVBtUmV0Vkk5WGtsTjFJUDNWRkNiLWJpT09jTzRCbVBpVkNDa2JyOEVCeFVuOA?oc=5"
+    },
+    {
+      "id": "rss-0eab6ce604b5",
+      "date": "2026-12-16",
+      "time": "10:03",
+      "added_at": "2026-12-16 10:31",
+      "title": "甲骨文AI基建資金已排至2030年，惟延付安排仍待現金流驗證",
+      "summary": "甲骨文AI基建資金已排至2030年，惟延付安排仍待現金流驗證&nbsp;&nbsp;台視全球資訊網",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "AI 資料中心建設",
+      "score": 0.0,
+      "companies": [
+        "甲骨文"
+      ],
+      "source": "台視全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY2hpT0tBX3k0UHZKcjNMOVFMVnRSbDVXZXVQQm14WnlPeV9vZktYZFZyOUhzbEJjYXpTSVZiQnFtbzVHZGF2LXZkQzFCcWFVX2s0Z2k3c3FOMWNzSWV5YkFmRGNBREdNSWxLRU5MS1hjNjhIcjF5d3c4aHFSZ1UydHZVSXYzYlBwbXZHMGhRdkhpZw?oc=5"
+    },
+    {
+      "id": "rss-574868117661",
+      "date": "2026-12-16",
+      "time": "08:59",
+      "added_at": "2026-12-16 10:31",
+      "title": "1151216《今日國際重點新聞》",
+      "summary": "1151216《今日國際重點新聞》&nbsp;&nbsp;台灣華報",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "台灣華報",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBDZ3ZrQ3N4VlA5WXdPZFRwYXdaTzNqSFFPekplSEtzeVRQcGI1bEk1MHhoN2EwbWU2R1dHR0FlbGFfeTh0UHBXeEVSZThBMVBuRDdoVDZKdjFPWmlTU0hsTnFsQW9KLU13SzRwNHdNT2pCUlpQTW9xR1N2UWg?oc=5"
+    },
+    {
+      "id": "rss-0e159d984f36",
+      "date": "2026-12-16",
+      "time": "05:50",
+      "added_at": "2026-12-16 10:31",
+      "title": "川習四會即將登場！140億美元對台軍售懸而未決 3大焦點一次看",
+      "summary": "川習四會即將登場！140億美元對台軍售懸而未決 3大焦點一次看&nbsp;&nbsp;經濟日報",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5adm10SW4zNk52R1ZmYndUSGZXbDJMOW0zRXV6YUxKNWRNRjE3OUk2RUlVb2kyRTdSRi1Xemd4azBEZk1XNEZBZDYwcElsVTVLMVMtTV83SDF2UdIBX0FVX3lxTFBMenhSUWQ5UTNoREswcnRwTENZYm9naDd5NjdpQS1FRmlsTS01ZkdheFM4NGtWWF9Da1FCb0JrcVZnMzAyckgtWTlVeFNYUUVzSWpiVVlZSkdfYW9oTk1R?oc=5"
+    },
     {
       "id": "rss-d94f529f6df5",
       "date": "2026-12-16",
@@ -329,6 +407,92 @@
       "companies": [],
       "source": "BigGo 財經",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Wd2M2ZHZBZnhVc3hEZmx2NnZlUGoxVUN5VmU5N0t4LVRzdkhOZUVUa3UwZGpjNVF5enZuNGtzRU8yOEhBRFZGZGFBa21qNEdlX0R3UFdPVmZTSlE1SS1qcmlXUQ?oc=5"
+    },
+    {
+      "id": "rss-921998a873eb",
+      "date": "2026-12-15",
+      "time": "14:21",
+      "added_at": "2026-12-16 10:31",
+      "title": "AI賺不到錢？甲骨文爆現金流危機，台股還有救嗎？",
+      "summary": "AI賺不到錢？甲骨文爆現金流危機，台股還有救嗎？&nbsp;&nbsp;鉅亨網",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "甲骨文"
+      ],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5welM2SUFLaHE1R09OZVdYU2FzcmhkQXI3dFpERkFXdWJJcUs2bXNQb2hpT2hFamtCV3NKWjV0Nm5vWW00UUdYMlhSZWZwQnc?oc=5"
+    },
+    {
+      "id": "rss-a409b729dbbd",
+      "date": "2026-12-15",
+      "time": "13:22",
+      "added_at": "2026-12-16 10:31",
+      "title": "9.2億美元「川普大樓」1週火速過關！越南取消幾乎所有對美關稅，卻沒換到川普降稅承諾",
+      "summary": "9.2億美元「川普大樓」1週火速過關！越南取消幾乎所有對美關稅，卻沒換到川普降稅承諾&nbsp;&nbsp;Yahoo新聞",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxOSTJNSHFWRjVaNlpramNSMWxDck54T3IyUDV3ZVNZNGRWTVpXeno5THlCSHNibXlhRnlHYllybTF0MlZGT2gyR3VLbDZVZ21KZ2daTWc3WkF0aDVxZFV1TzhCNktPaEhxcVlaQ3dWQmdPb3B1MFk1YXVhOEVodG5sSEJMSVdGeFpKNXZtZ0NUQ1R2U3gyOGY1V1UzXzRFMEtaVlczcWtKbEgyRzZUMFgwa0pCbmx4R2dOUk5vLVV1X0I0SElnVXZyN1AwZ2kyZ0pwSUNJQ1hDMjFyLW5ZUUZWMWlGNDZtM1AxbVdzU2ZhTHNBMzRkc2I1Q1RSdmhTSzJqd0pJR3d1MU1naURFcmRqRXcxOHM5MFJtSXdIQkpoRm9rU2JXY0F4a2pIX3lyb2hMR0c3aHp4ZEw3MTFDOXRBeTYzcENuVjNVWHZiRTRmbl9fVlZyWGJERDRtM2FGQ085SEZFNTRzS05yb2ozUFJxVXFvS2F6NEFScHJqMA?oc=5"
+    },
+    {
+      "id": "rss-c6a6de95ec16",
+      "date": "2026-12-15",
+      "time": "21:44",
+      "added_at": "2026-12-16 10:31",
+      "title": "快訊！美國11月PPI數據公佈⸻ ① PPI年增率｜低於預期▪️ 前值：6.50% ▪️ 預期：5.9% ▪️...",
+      "summary": "快訊！美國11月PPI數據公佈⸻ ① PPI年增率｜低於預期▪️ 前值：6.50% ▪️ 預期：5.9% ▪️...&nbsp;&nbsp;Moomoo",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRFpfOHh0Uzl5YmRYNHFrdmR3UXBJUGRPdWZvdElKbnlnWkNpX0hRZmNHaUdVTXJYT252c3JwY19xLUs1MWhfOUt4dGszblk2RlM5WlNaYmhObDU5cnR6RTBiMUtGSDhoSENxVlVJN3k0NEpwbkNYSTNNYUJkY0JrMGtsUHZaWnVjV2ZTNzVfNUdUSU9HdDZEWnZRbC00akRtR1BJR3pZcF9IaWFFSnhUWUd3?oc=5"
+    },
+    {
+      "id": "rss-b692c3c8fd55",
+      "date": "2026-12-15",
+      "time": "10:34",
+      "added_at": "2026-12-16 10:31",
+      "title": "日圓在美國PPI數據公布前走軟，干預風險上升",
+      "summary": "日圓在美國PPI數據公布前走軟，干預風險上升&nbsp;&nbsp;FXStreet",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQkJQV2NJT29TM3pBQWY4ZUZHN1J4VmJGVFk5ZGg1Mkp6VHEtQmlxNXlPMmV3azhMVFZtWV9BbDVwMVNrMERPT1p4YWtjWHpiZU5TVnFyOGpYLXJwVDBzaGVVX1Y2YWdNNDZuMGwzRzhPREJRMmUxNlowYmVRN0JUMWM2UE5Eby1UQjkwQkVqT2Y1bUZZWHlPR1hTcTdSSmpHUHV5Ui16SkRTcWJfQWxyQW01eVdISkpDOHhaSkZBOA?oc=5"
+    },
+    {
+      "id": "rss-23b44fcbd38f",
+      "date": "2026-12-15",
+      "time": "21:03",
+      "added_at": "2026-12-16 10:31",
+      "title": "加元測試21個月低點，美國PPI和加拿大央行麥克勒姆講話即將登場",
+      "summary": "加元測試21個月低點，美國PPI和加拿大央行麥克勒姆講話即將登場&nbsp;&nbsp;FXStreet",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNT1dxMW82ZzkxMUNVMk1mVGxYU1UxVk9pT3pBUUJLdkNpRzVlM0Y3SVhqN3FzRmdtdUxCMFRMbHVWV1dkb0lwMnkzVS1YYWoxTU5OR3hrUHFfNzRRa2dsVTgxWlg2X0hGb2R4dktzZDM3aGZONGNxVUFERVZzaDUwWi1YT09ROWF3WjV4MU90TnhJVkw1RmV6RlBUTlVJQzJiNTdISExfSlJVbU5wdkZ5MjlWX0drVF9lZjN1SHY3STNMREw0TzBPSHhSYnUzc1dYaU5QNzhGQUhqUUJrU3dBcGV4UnItdw?oc=5"
+    },
+    {
+      "id": "rss-7f10060c3d3d",
+      "date": "2026-12-15",
+      "time": "18:40",
+      "added_at": "2026-12-16 10:31",
+      "title": "帶動百工百業升級",
+      "summary": "帶動百工百業升級&nbsp;&nbsp;經濟部",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "其他",
+      "score": 0.0,
+      "companies": [],
+      "source": "經濟部",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYjZfVFcwN1BTM3JqWXpFYndFTWVvSW1RVkV4OVI4MmJnNGYwSnZRV0tqdHUxREU1SDhoZU5Jb2lZeVJObXMxWDQ1b3ZlcnBqbjhEd1VGZ1pka2RnekZEU3NnTnlST0ZNQ1haSHBib29qVGtjUDZfVWhYSkxLNmh5WUNJNzB4LVBkTVBadQ?oc=5"
     },
     {
       "id": "rss-fdd3cf74a476",
