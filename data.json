@@ -15,31 +15,15 @@
   },
   "events": [
     {
-      "id": "rss-4909e332f5d1",
-      "date": "2026-12-16",
-      "time": "05:30",
-      "added_at": "2026-12-16 19:21",
-      "title": "G20》關稅政策與習交鋒 川普大讚台積電投資美國",
-      "summary": "G20》關稅政策與習交鋒 川普大讚台積電投資美國&nbsp;&nbsp;自由時報",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
-      "category": "重大政治人物與政策",
-      "score": 0.7,
-      "companies": [
-        "台積電"
-      ],
-      "source": "自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Zc0dzUGw2X2ZGUTZRQlhSY0hGNkRCcWt4Rm1ud2RGajQ1ZUhlV254c0FORnN0cnp0MmNpYVNkaXRqN0VaRk1NVVRzZFNDY2U3elBZNl9fN1FoWUdj0gFiQVVfeXFMTkZwVU1EOWtPRVI0Tm1taHhoMkZPNkdmZjVSTDd4NjdKUWg5VnB6Q2wybFBfRFNLcXBmQXR5NUJNT25INjlIM3pzTDkxODFUXy05dDVGWXFFS3hNVERicndXNWc?oc=5"
-    },
-    {
       "id": "rss-cbdc82638c94",
       "date": "2026-12-16",
       "time": "01:02",
       "added_at": "2026-12-16 19:21",
-      "title": "【即時新聞】輝達(NVDA)暫停中國AI晶片出貨！美關稅恐調升20%，中美科技戰再掀波瀾",
-      "summary": "【即時新聞】輝達(NVDA)暫停中國AI晶片出貨！美關稅恐調升20%，中美科技戰再掀波瀾&nbsp;&nbsp;CMoney投資網誌",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "title": "輝達暫停中國AI晶片出貨，美關稅恐升20%",
+      "summary": "輝達暫停中國 AI 晶片出貨，美國關稅恐調升 20%，中美科技戰再升溫。",
+      "rationale": "利空。出貨暫停直接衝擊輝達中國營收，關稅若調升將進一步推高成本與供應鏈不確定性；關稅幅度未經公司證實。",
       "category": "重大政治人物與政策",
-      "score": 0.7,
+      "score": -1.5,
       "companies": [
         "輝達"
       ],
@@ -51,9 +35,9 @@
       "date": "2026-12-16",
       "time": "17:59",
       "added_at": "2026-12-16 19:21",
-      "title": "G20.川習會.Fed升息牽動全球！ 富蘭克林：「新平衡」概念",
-      "summary": "G20.川習會.Fed升息牽動全球！ 富蘭克林：「新平衡」概念&nbsp;&nbsp;民視財經網",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "title": "G20、川習會與Fed升息牽動全球市場",
+      "summary": "富蘭克林指出，G20、川習會與 Fed 升息動向牽動全球市場，投資進入「新平衡」。",
+      "rationale": "偏空。Fed 升息壓力與川習會不確定性同時存在，壓抑風險資產評價，AI 股對利率尤其敏感。",
       "category": "各國金融體系",
       "score": -0.7,
       "companies": [],
@@ -65,9 +49,9 @@
       "date": "2026-12-16",
       "time": "08:30",
       "added_at": "2026-12-16 19:21",
-      "title": "想管黃仁勳？晶片業老將投書：華倫先花380億美元買1%輝達股票吧！",
-      "summary": "想管黃仁勳？晶片業老將投書：華倫先花380億美元買1%輝達股票吧！&nbsp;&nbsp;鉅亨網",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "title": "晶片業老將投書華倫：先買1%輝達股票",
+      "summary": "晶片業老將投書建議參議員華倫先花 380 億美元買入 1% 輝達股票，再談監管黃仁勳。",
+      "rationale": "中性。屬意見投書而非政策或公司消息，對輝達基本面無直接影響，僅反映監管辯論持續。",
       "category": "財報與資金流",
       "score": 0.0,
       "companies": [
@@ -77,46 +61,18 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE42MDY3N1ozRjdTY2FLaW1YMlo5aVJ4bEJYYVQxTlpMd2hqRDVmLWhzcjRkcy1jWVpvSW5CU0NlQjluM2RLMGpZUVlHcVBRUkE?oc=5"
     },
     {
-      "id": "rss-558a369a1c50",
-      "date": "2026-12-16",
-      "time": "08:31",
-      "added_at": "2026-12-16 19:21",
-      "title": "游庭皓的財經皓角. . 2026/12/16(三)輝達破底危機!緩跌要人命?外資大撤退 內資沒信心 央行如何接招?【早晨財經速解讀】\n\n開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。\n參加財經皓角總經訂閱：\n財經皓角會員 https://yutinghao.finance \n\n我的粉絲專頁 https://reurl.cc/n563rd\n網站參加會員手冊 https://reurl.cc/rvvqAr\n如有疑問，歡迎來信 jackieyutw@gmail.com\n\"\"\"\"\" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D \"\"\"\"\" (不提供退款服務)\n\n《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。\n\n免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。",
-      "summary": "游庭皓的財經皓角. . 2026/12/16(三)輝達破底危機!緩跌要人命?外資大撤退 內資沒信心 央行如何接招?【早晨財經速解讀】 開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事 。 參加財經皓角總經訂閱： 財經皓角會員 https://yutinghao.",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
-      "category": "各國金融體系",
-      "score": 0.7,
-      "companies": [
-        "輝達"
-      ],
-      "source": "Facebook",
-      "url": "https://news.google.com/rss/articles/CBMiqARBVV95cUxOQkRVUFY1eTlzMVUzbGtJNFFsdzFCTmxLakIxSVJEYW1icndEcEJMQWp4Z0JxWktESWNmeXE4QXd4YnR6R1NlaGVqU0F3azByb2cxTWVsTkVHNmN5c0gwSkdYWC1TeVRaMS13dXZfUl9pTFloWVVpYktCMGJjVUp0X2R1cmExTHc3WFA5b2FaTnAxd0pHUzRuZjB1X2NEdHJBbERJNTdGc3JlLURFYTIweVJOTnZYaVFvQkpFM0YxV3R1bEdlWkxCTTRsOUtZczAwUkFkRG52V3l1SlVrZDBJOUo5NEVLODRXQlJwNXFCVHBiTHhGTUwwRWVOLU5XYU51R05QOHoxNFJPWGFBeDMwQW9LM0dCeG43TzhYTW5pNjRaLUp5eUJDTDRDY2EyWGRKYWZqazE5THBlZnVUUTRiTDhxcHRIWENqYU5KajFodTNPdTdxLVBZMmc4T1M0NEpTYXdNSjMtVjJuNFVFUkc3VFJoa01nOGZ5VnQzSzdXWVJkWnNDdnZ2cnViVjJIUWhSbHVFS2FFMXg3dnBvazFGNXRSUTR5RXdVdC1ab1Npcm1xb0l1bFlBb002RUZYLXBGWDVWa2RrbzN0cnczNnpBdnlFUkhYenAzbFZhdzMzeHJhaXFSZHVsX3VmbmJBMG54ZFE4RjdkSExPWUptQVhDNWZkMFZuWXBrWF8zZldPUXRfeExrX3NmT1U5MEk3WllnRk1GM1BCOFI?oc=5"
-    },
-    {
-      "id": "rss-8a98f655fecd",
-      "date": "2026-12-16",
-      "time": "12:42",
-      "added_at": "2026-12-16 19:21",
-      "title": "美國核心PPI超預期，11月通膨升溫，美聯儲利率路徑面臨什麼變化?",
-      "summary": "美國核心PPI超預期，11月通膨升溫，美聯儲利率路徑面臨什麼變化?&nbsp;&nbsp;EBC Financial Group",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
-      "category": "統計數據",
-      "score": 0.7,
-      "companies": [],
-      "source": "EBC Financial Group",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SdFd0aXdyQkZ3TVJyZ2xnU2FSRjlKbU9lci0xR2NqTGZVdUJOWC1acEVicTV2ZzJ1YmlmQzdlV01leGxwMVB3WGdBUTlYMFl5RGZRVQ?oc=5"
-    },
-    {
       "id": "rss-c32addc0ba31",
       "date": "2026-12-16",
       "time": "18:50",
       "added_at": "2026-12-16 19:21",
-      "title": "你賺訂單我扛成本？半導體大賺、手機家電卻慘虧，三星下令凍結DX高階主管明年薪資| 李靖棠| 新聞",
-      "summary": "你賺訂單我扛成本？半導體大賺、手機家電卻慘虧，三星下令凍結DX高階主管明年薪資| 李靖棠| 新聞&nbsp;&nbsp;風傳媒",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "title": "三星凍結DX高階主管明年薪資",
+      "summary": "三星半導體大賺但手機家電虧損，下令凍結 DX 部門高階主管明年薪資。",
+      "rationale": "偏空。消費電子業務虧損拖累集團，凍薪顯示成本壓力，惟半導體獲利提供部分支撐。",
       "category": "財報與資金流",
-      "score": 0.7,
-      "companies": [],
+      "score": -0.6,
+      "companies": [
+        "三星"
+      ],
       "source": "風傳媒",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1heEpIbUpxTmtMbHU4OUUzNzZGT3dmT1IyRHdSWXNHU0FTbXpkT2poZjVEaEhJTzA2eUJFSGtHMlpmSk9jSVJocnlhQTExUQ?oc=5"
     },
@@ -125,11 +81,11 @@
       "date": "2026-12-16",
       "time": "13:08",
       "added_at": "2026-12-16 19:21",
-      "title": "瑞郎在美國零售銷售數據公佈前下跌",
-      "summary": "瑞郎在美國零售銷售數據公佈前下跌&nbsp;&nbsp;FXStreet",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "title": "美國零售銷售公布前，瑞郎下跌",
+      "summary": "美國零售銷售數據公布前，瑞郎走跌，市場等待消費數據指引利率路徑。",
+      "rationale": "略偏空。匯市在關鍵數據前轉趨保守，反映市場對美國消費與利率路徑的不確定性。",
       "category": "統計數據",
-      "score": -0.7,
+      "score": -0.3,
       "companies": [],
       "source": "FXStreet",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZGFnbkRZLXc5dmVvb0RUeDdvQVhFWXMzRURPYWZZUFE5UHBhQmhTRXRnNGNOd3h6TTVTVmZtcVF4UndaRE9IdXhyVFExNFhEWENuRlBOb2FFT0JSSXhqLWlMS3pvQmZGbWxBMkRJZ0Fxb0RCQ1RxY29rWFVuR3VjTnVEWDRsTXYwWVZBMjBDbEVMbDFyemI5YkQxUUNPM3ZHekdQRlBGNWsyWDZsbmc?oc=5"
@@ -817,11 +773,11 @@
       "date": "2026-12-15",
       "time": "05:45",
       "added_at": "2026-12-16 19:21",
-      "title": "拆解博通財報、出口管制的打地鼠遊戲，以及台積電 11 月表現疲軟｜The Circuit",
-      "summary": "拆解博通財報、出口管制的打地鼠遊戲，以及台積電 11 月表現疲軟｜The Circuit&nbsp;&nbsp;BigGo 財經",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "title": "博通財報、出口管制與台積電11月疲軟",
+      "summary": "分析拆解博通財報、晶片出口管制的反覆，以及台積電 11 月表現疲軟。",
+      "rationale": "偏空。出口管制不確定性與台積電月營收疲軟抵銷博通財報亮點，短線信心受壓。",
       "category": "重大政治人物與政策",
-      "score": -0.7,
+      "score": -0.6,
       "companies": [
         "台積電",
         "博通"
@@ -830,48 +786,18 @@
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE01QXc5aG9GZTJscFdIN0RBeVp6TEZ5MVhvZU16YjRfRHZfcjVQTTVGYkhWanRTMG44RVhDVzFPVU9QZENQb1JJbENvaUwtTEhIbkJ0TU96VjdhNXdKTEtSSEhCRQ?oc=5"
     },
     {
-      "id": "rss-5f1240842958",
-      "date": "2026-12-15",
-      "time": "21:36",
-      "added_at": "2026-12-16 19:21",
-      "title": "Fed升息壓力難消！美國11月核心PPI月增幅達預期兩倍",
-      "summary": "Fed升息壓力難消！美國11月核心PPI月增幅達預期兩倍&nbsp;&nbsp;鉅亨網",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
-      "category": "統計數據",
-      "score": -0.7,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5YZlNLRlREenJuZ3I1ckdTWmZBaHpHcmJKeVhJaTNSZThOaHVhRmlpdGxiMklOeTVGUG4tWWJtOUVUX29RRW9fRktRQy14YXc?oc=5"
-    },
-    {
       "id": "rss-d64674082ad6",
       "date": "2026-12-15",
       "time": "16:44",
       "added_at": "2026-12-16 19:21",
-      "title": "美商用不動產迎千億美元融資潮 資料中心成投資焦點 - 商傳媒",
-      "summary": "美商用不動產迎千億美元融資潮 資料中心成投資焦點&nbsp;&nbsp;商傳媒 - SUN MEDIA",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "title": "美商用不動產千億美元融資潮，資料中心受矚目",
+      "summary": "美國商用不動產迎來千億美元融資潮，資料中心成為投資焦點。",
+      "rationale": "利多。融資資金湧入顯示資料中心建設需求與資本支持仍強，有助 AI 基礎設施擴張。",
       "category": "AI 資料中心建設",
-      "score": 0.7,
+      "score": 0.8,
       "companies": [],
       "source": "SUN MEDIA",
       "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxORFkwZVoyMVhYYS1tNjhOM1kzbzJPdTVrX0ZvdUE4Yk91cUdJc2x1NjlUMUZwaEh3UUlnRVRnXzR0TkpOZm9DcWRUY2VIUVVFNkVGVTBXTHUtamNNbGQwYWRsUDczcEt5MmZaUEd5c2FDZTkxOTljVVhUVTVFSlZXbk9OSERtRkx1NW8xM3R3NjhJYkFBTm9BMEtTbTRFZHpQckZLQ2diMmlXUUozc0pDemhucUdZSE9pRXZJWVJuSGJWTU1WWTVBbElYU1E2QjV1UE50Q1hERjhMQmZJTEE3eGZiS1VMN3BsRkZqVFRBT0RaNjVtWWE4U2cxeXljY1RQekd0QUNxZ09uZDd3Z24tcW1WRnVicUZEcjNhZ0EzdnVrQW5ndlBNdmQ4b0FxbTFjYUdWLWQteHBSTFllcTRWcXJEN1ZhZ0w1NjZXUmRHRDhJSldzY1l2UXpRSmFpRnBGQTV1MHdQR0E4NnFneEt6aEEwdmQ4OWM1Y0pZ?oc=5"
-    },
-    {
-      "id": "rss-f3292cba7e3b",
-      "date": "2026-12-15",
-      "time": "09:05",
-      "added_at": "2026-12-16 19:21",
-      "title": "台股開盤承壓跌逾467點！失守3萬6千點　台積電跌50元",
-      "summary": "台股開盤承壓跌逾467點！失守3萬6千點 台積電跌50元&nbsp;&nbsp;NOWnews今日新聞",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
-      "category": "財報與資金流",
-      "score": 0.0,
-      "companies": [
-        "台積電"
-      ],
-      "source": "NOWnews今日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1yUTVSZFAxX0lmMTBDSVBTTVVqYVRPcHplbXpabVFySWVYdFlnUzFRc2ZtSHpuREhwX1MxTm1sc3NBR3hfM3JoaXlSZkrSAVJBVV95cUxNX2pzXzRnNWtxZ09zS3ZGdDd5UnNaVGdBX1ZCM2RDdktwYms0Y3JQcFZHSV84X2pzMFI4eWhwWE5vc1NFS1RjT200cmcxUVlqM1Fn?oc=5"
     },
     {
       "id": "rss-9e95fbdb14cf",
