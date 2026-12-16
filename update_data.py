@@ -39,6 +39,24 @@ BULL = ["成長", "創高", "超預期", "放量", "擴產", "訂單", "獲利",
 BEAR = ["下跌", "重挫", "賣超", "虧損", "延遲", "管制", "禁令", "升息", "利差", "違約", "下調", "缺貨", "調查", "警告", "泡沫"]
 
 
+
+CAT_RULES = [
+    ("統計數據", ["CPI", "PPI", "失業", "非農", "PCE", "GDP", "零售銷售", "通膨數據", "物價指數"]),
+    ("AI 資料中心建設", ["資料中心", "算力中心", "機房", "電力", "電網", "天然氣", "核電", "散熱", "伺服器園區"]),
+    ("重大政治人物與政策", ["川普", "習近平", "出口管制", "關稅", "禁令", "政策", "政府", "經濟部", "國發會", "白宮", "參議員", "法案", "草案", "監管", "主權"]),
+    ("各國金融體系", ["Fed", "聯準會", "央行", "升息", "降息", "殖利率", "公債", "匯率", "美元指數", "英鎊", "歐元", "日圓", "利差", "CDS"]),
+    ("財報與資金流", ["財報", "營收", "獲利", "股價", "市值", "融資", "募資", "訂單", "擴產", "外資", "賣超", "買超", "目標價", "投資", "併購", "現金流"]),
+]
+
+
+def classify(text: str, fallback: str) -> str:
+    """依關鍵字歸類；「其他」只留真正不屬於前五類者。"""
+    for cat, words in CAT_RULES:
+        if any(w in text for w in words):
+            return cat
+    return fallback
+
+
 def fetch_rss(query: str):
     url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
         {"q": query + " when:5d", "hl": "zh-TW", "gl": "TW", "ceid": "TW:zh-Hant"})
@@ -178,7 +196,7 @@ def main() -> int:
                 "title": title,
                 "summary": (re.sub(r"\s+", " ", re.sub("<[^>]+>", "", item.findtext("description") or "")).strip()[:140] or title),
                 "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
-                "category": category,
+                "category": classify(text, category),
                 "score": score_text(text),
                 "companies": [c for c in COMPANIES if c in text],
                 "source": source,
@@ -190,13 +208,16 @@ def main() -> int:
     candidates.sort(key=lambda e: importance(e, today), reverse=True)
     per_cat = {}
     for e in candidates:
-        if added >= 12 or per_cat.get(e["category"], 0) >= 3:
+        if added >= 12 or per_cat.get(e["category"], 0) >= (1 if e["category"] == "其他" else 3):
             continue
         if any(similar(e, x) for x in data["events"]):
             continue  # 與既有新聞相似性高，剔除，留重要性高者
         data["events"].append(e)
         per_cat[e["category"]] = per_cat.get(e["category"], 0) + 1
         added += 1
+    for e in data["events"]:
+        if e["category"] == "其他":
+            e["category"] = classify(e["title"] + " " + e.get("summary", ""), "其他")
     # 只保留近 5 天；總數上限 200 件，人工判讀全留，自動抓取依重要性補滿額度
     evts = [e for e in data["events"] if e["date"] >= cutoff.isoformat()]
     curated = [e for e in evts if not e["id"].startswith("rss-")]
