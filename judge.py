@@ -12,13 +12,16 @@ import os
 import re
 import subprocess
 import sys
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).parent
 DATA = ROOT / "data.json"
 LLAMA_CLI = os.environ.get("LLAMA_CLI", "./llama/llama-cli")
 MODEL_PATH = os.environ.get("MODEL_PATH", "./model.gguf")
-MAX_PER_RUN = 24          # 每輪最多判讀件數，避免 Actions 跑太久
+MAX_PER_RUN = 24
+OVERVIEW_INTERVAL_MIN = 55  # 總覽（headline/stance/sectors/watchlist）重寫節流
+TAIPEI = timezone(timedelta(hours=8))          # 每輪最多判讀件數，避免 Actions 跑太久
 SCORE_SCALE = 0.5         # 4B 模型分數幅度系統性膨脹約 2 倍，程式端縮放校準
 SCORE_CLAMP = 3.0
 
@@ -81,7 +84,7 @@ def judge_one(event):
         [LLAMA_CLI, "-m", MODEL_PATH, "-t", "4", "-c", "2048",
          "--temp", "0.2", "-n", "300", "--no-display-prompt", "--single-turn",
          "-sys", SYS, "-p", prompt],
-        capture_output=True, text=True, timeout=300, stdin=subprocess.DEVNULL)
+        capture_output=True, text=True, errors="replace", timeout=300, stdin=subprocess.DEVNULL)
     return parse_model_json(r.stdout)
 
 
@@ -115,14 +118,114 @@ def apply_judgement(event, obj):
     return True
 
 
+OVERVIEW_SYS = (
+    "你是 AI 產業行情看板的總覽撰寫員。依提供的近 5 天已判讀事件（分類、標題、影響分，"
+    "正數利多、負數利空），重寫看板總覽。只輸出一個 JSON 物件，不要任何其他文字，不要 markdown 圍欄。\n"
+    "欄位：headline（一句話整體判讀，繁體中文，50字內）、"
+    "stance（物件，含 tw 與 us，各含 label 與 text；label 只能是「利多」「利空」「中性偏多」「中性偏空」「中性」之一，"
+    "text 一句說明理由，60字內）、"
+    "sectors（陣列，依序對應使用者給的名稱清單，每項含 name（照抄清單名稱）、"
+    "stance（只能是「偏多」「偏空」「中性」「分化」「相對偏多」「相對偏空」之一）、text（一句說明，40字內））、"
+    "watchlist（4 到 5 條後續觀察重點字串，每條 50 字內）。\n"
+    "全部使用繁體中文，禁止簡體字。只能依據提供的事件寫，不得編造事件沒有的數字、公司或消息；"
+    "事件不足以判斷的項目寫中性並說明證據有限。"
+)
+STANCE_LABELS = {"利多", "利空", "中性偏多", "中性偏空", "中性"}
+SECTOR_STANCES = {"偏多", "偏空", "中性", "分化", "相對偏多", "相對偏空", "中性偏多", "中性偏空"}
+LABEL_ALIAS = {"偏多": "中性偏多", "偏空": "中性偏空"}  # 模型常這樣寫，正規化後再驗證
+
+
+def overview_due(data):
+    ts = data.get("overview_updated_at")
+    if not ts:
+        return True
+    try:
+        last = datetime.strptime(ts, "%Y-%m-%d %H:%M").replace(tzinfo=TAIPEI)
+    except (ValueError, TypeError):
+        return True
+    return datetime.now(TAIPEI) - last >= timedelta(minutes=OVERVIEW_INTERVAL_MIN)
+
+
+def _clean(v, max_len):
+    if not isinstance(v, str):
+        return None
+    v = v.strip()
+    if not v or len(v) > max_len or any(ch in SIMPLIFIED for ch in v):
+        return None
+    return v
+
+
+def rewrite_overview(data):
+    """用小模型重寫總覽；把關通過才套用並回 True，失敗保留舊內容回 False。"""
+    judged = [e for e in data.get("events", []) if not is_pending(e)]
+    judged.sort(key=lambda e: (e.get("date", ""), e.get("time", "")), reverse=True)
+    lines = [f"[{e.get('category','')}] {e.get('title','')}（{e.get('score',0):+.1f}）"
+             for e in judged[:40]]
+    names = [s.get("name", "") for s in data.get("sectors", [])]
+    prompt = ("近 5 天已判讀事件（最新在前）：\n" + "\n".join(lines) +
+              "\n\nsectors 名稱清單（依序照抄）：\n" + "\n".join(names) +
+              "\n\n請重寫總覽。")
+    r = subprocess.run(
+        [LLAMA_CLI, "-m", MODEL_PATH, "-t", "4", "-c", "4096",
+         "--temp", "0.3", "-n", "900", "--no-display-prompt", "--single-turn",
+         "-sys", OVERVIEW_SYS, "-p", prompt],
+        capture_output=True, text=True, errors="replace", timeout=600, stdin=subprocess.DEVNULL)
+    m = re.search(r'\{\s*"headline"', r.stdout)  # stdout 含 prompt 回顯，從 headline 物件起解析
+    if not m:
+        return False
+    try:
+        obj, _ = json.JSONDecoder().raw_decode(r.stdout[m.start():])
+    except json.JSONDecodeError:
+        return False
+    if not isinstance(obj, dict):
+        return False
+    headline = _clean(obj.get("headline"), 80)
+    stance_in = obj.get("stance") or {}
+    stance = {}
+    for k in ("tw", "us"):
+        item = stance_in.get(k) or {}
+        label = LABEL_ALIAS.get(item.get("label"), item.get("label"))
+        text = _clean(item.get("text"), 120)
+        if label not in STANCE_LABELS or not text:
+            return False
+        stance[k] = {"label": label, "text": text}
+    watch = obj.get("watchlist")
+    if not isinstance(watch, list) or not 4 <= len(watch) <= 6:
+        return False
+    watch = [_clean(w, 120) for w in watch]
+    if not headline or any(w is None for w in watch):
+        return False
+    # sectors：數量不符或任一不合格只放棄 sectors 部分，其餘照套
+    sectors = None
+    sec_in = obj.get("sectors")
+    if isinstance(sec_in, list) and len(sec_in) == len(names) and names:
+        cand = []
+        for name, item in zip(names, sec_in):
+            if not isinstance(item, dict):
+                cand = None
+                break
+            text = _clean(item.get("text"), 120)
+            if item.get("stance") not in SECTOR_STANCES or not text:
+                cand = None
+                break
+            cand.append({"name": name, "stance": item["stance"], "text": text})
+        sectors = cand
+    data["headline"] = headline
+    data["stance"] = stance
+    data["watchlist"] = watch
+    if sectors:
+        data["sectors"] = sectors
+    data["overview_updated_at"] = datetime.now(TAIPEI).strftime("%Y-%m-%d %H:%M")
+    return True
+
+
 def main():
     data = json.loads(DATA.read_text(encoding="utf-8"))
     pending = [e for e in data.get("events", []) if is_pending(e)]
+    due = overview_due(data)
     if "--check" in sys.argv:
-        print(len(pending))
-        return 0
-    if not pending:
-        print("judge: 無未判讀事件，跳過")
+        # workflow 以非 0 決定是否還原模型：未判讀件數 + 總覽到期(1)
+        print(len(pending) + (1 if due else 0))
         return 0
     todo = pending[:MAX_PER_RUN]
     judged = kept = 0
@@ -139,11 +242,18 @@ def main():
         else:
             kept += 1
             print(f"judge: 把關未過保留未判讀《{e.get('title', '')[:30]}》")
-    if judged:
+    overview_done = False
+    if due:
+        try:
+            overview_done = rewrite_overview(data)
+        except Exception as exc:  # 總覽失敗不影響事件判讀結果
+            print(f"judge: 總覽重寫失敗保留舊內容 {exc}")
+        print("judge: 總覽已重寫" if overview_done else "judge: 總覽把關未過保留舊內容")
+    if judged or overview_done:
         DATA.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n",
                         encoding="utf-8")
     print(f"judge: 本輪判讀 {judged} 件、保留未判讀 {kept} 件、"
-          f"待下一輪 {len(pending) - len(todo)} 件")
+          f"待下一輪 {len(pending) - len(todo)} 件、總覽重寫 {'是' if overview_done else '否'}")
     return 0
 
 
