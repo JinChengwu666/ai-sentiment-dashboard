@@ -237,6 +237,67 @@ function renderMorningArticle(article, markets){
     return head+s.body.split(/\n+/).filter(t=>t.trim()).map(t=>`<p>${esc(t.trim())}</p>`).join("");
   }).join("");
 }
+function renderMorningChips(chips){
+  // 台股籌碼卡：外資5日買賣超直條（陶土紅買超/苔蘚綠賣超）＋融資餘額大數字與5日折線。
+  // 舊資料無 chips 時整卡隱藏。
+  const box=$("#morningChipsBox"), el=$("#morningChips");
+  const f5=(chips?.foreign_5d||[]).filter(i=>i && i.net_yi!=null);
+  const margin=chips?.margin;
+  if(!f5.length && !margin){ box.hidden=true; el.innerHTML=""; return; }
+  box.hidden=false;
+  const fmtDate=d=>{ const m=/^\d{4}-(\d{2})-(\d{2})$/.exec(d||""); return m?`${+m[1]}/${+m[2]}`:""; };
+  const fmtYi=v=>`${v>0?"+":v<0?"−":""}${Math.abs(v).toFixed(0)}`;
+  let html="";
+  if(f5.length){
+    const W=340,H=172,top=24,bottom=32,zeroY=top+(H-top-bottom)/2,half=(H-top-bottom)/2-4;
+    const max=Math.max(10,...f5.map(i=>Math.abs(i.net_yi)));
+    const slot=W/f5.length, bw=Math.min(38,slot-22);
+    const bars=f5.map((item,i)=>{
+      const cx=slot*i+slot/2, v=item.net_yi;
+      const bh=Math.max(2,Math.abs(v)/max*half);
+      const y=v>=0?zeroY-bh:zeroY;
+      const color=v>0.05?COLORS.bull:v<-0.05?COLORS.bear:COLORS.neutral;
+      const labelY=v>=0?y-6:y+bh+15;
+      return `<rect x="${(cx-bw/2).toFixed(1)}" y="${y.toFixed(1)}" width="${bw}" height="${bh.toFixed(1)}" rx="4" fill="${color}"/>
+        <text x="${cx}" y="${labelY.toFixed(1)}" text-anchor="middle" font-size="12" font-weight="800" fill="${color}">${fmtYi(v)}</text>
+        <text x="${cx}" y="${H-6}" text-anchor="middle" font-size="12" font-weight="700" fill="#7a7263">${fmtDate(item.date)}</text>`;
+    }).join("");
+    const total=chips.foreign_total_yi!=null?chips.foreign_total_yi
+      :f5.reduce((sum,i)=>sum+i.net_yi,0);
+    const totalColor=total>0.05?COLORS.bull:total<-0.05?COLORS.bear:COLORS.neutral;
+    html+=`<p class="chips-sub">外資買賣超（億元）</p>
+      <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="外資五日買賣超">
+        <line x1="4" y1="${zeroY}" x2="${W-4}" y2="${zeroY}" stroke="#d8cbb2" stroke-width="1.5"/>${bars}</svg>
+      <p class="chips-total">5日合計<strong style="color:${totalColor}">${total>=0?"買超":"賣超"} ${Math.abs(total).toFixed(0)}億</strong></p>`;
+  }
+  if(margin && margin.balance_yi!=null){
+    const chg=margin.change_yi;
+    const chgHtml=chg==null?"":`<span class="chips-chg" style="color:${chg>0.05?COLORS.bull:chg<-0.05?COLORS.bear:COLORS.neutral}">${chg>=0?"▲":"▼"} ${Math.abs(chg).toFixed(1)}億</span>`;
+    let spark="";
+    const series=(margin.series||[]).filter(i=>i && i.balance_yi!=null);
+    if(series.length>=2){
+      const W=340,H=64,padX=8,top=10,bottom=18;
+      const vals=series.map(i=>i.balance_yi);
+      const min=Math.min(...vals),max=Math.max(...vals),span=(max-min)||1;
+      const X=i=>padX+(W-2*padX)*i/(series.length-1);
+      const Y=v=>top+(H-top-bottom)*(max-v)/span;
+      const line=series.map((item,i)=>`${i?"L":"M"}${X(i).toFixed(1)},${Y(item.balance_yi).toFixed(1)}`).join(" ");
+      spark=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="融資餘額五日走勢">
+        <path d="${line}" fill="none" stroke="#a98a4b" stroke-width="2.5" stroke-linejoin="round"/>
+        ${series.map((item,i)=>`<circle cx="${X(i).toFixed(1)}" cy="${Y(item.balance_yi).toFixed(1)}" r="3.5" fill="#a98a4b"/>`).join("")}
+        <text x="${X(0)}" y="${H-4}" font-size="11" font-weight="700" fill="#7a7263">${fmtDate(series[0].date)}</text>
+        <text x="${X(series.length-1)}" y="${H-4}" text-anchor="end" font-size="11" font-weight="700" fill="#7a7263">${fmtDate(series.at(-1).date)}</text></svg>`;
+    }
+    html+=`<div class="chips-margin">
+      <p class="chips-sub">融資餘額</p>
+      <p class="chips-balance">${margin.balance_yi.toLocaleString(undefined,{maximumFractionDigits:1})}<small>億</small> ${chgHtml}</p>
+      ${spark}</div>`;
+  }
+  const asOf=fmtDate(margin?.date||f5.at(-1)?.date);
+  html+=`<p class="hint">證交所盤後${asOf?`・截至 ${asOf}`:""}</p>`;
+  el.innerHTML=html;
+}
+
 function renderMorning(d){
   const sec=$("#morning"), r=d.morning_report;
   if(!r || !(r.article||r.events_text)){ sec.hidden=true; return; }
@@ -266,6 +327,7 @@ function renderMorning(d){
                     ["韓", idx.kr], ["台", idx.tw]]
     .map(([name, v]) => { const d = fmtIdxDate(v); return d ? `${name}${d}` : ""; })
     .filter(Boolean).join("・");
+  renderMorningChips(r.chips);
   $("#morningIndices").innerHTML = morningBars(idxRows)
     + `<p class="hint">前一交易日收盤漲跌（%）${idxDates ? `・${idxDates}` : ""}</p>`;
 }
