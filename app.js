@@ -9,6 +9,8 @@ const state = { data:null, sentiment:"all", category:"all", query:"", sort:"date
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt = (n, d=2) => (n>0?"+":"") + Number(n).toFixed(d);
+const isPending = e => (e.rationale||"").includes("規則初評");  // 尚未判讀整理的新聞
+const judged = events => events.filter(e=>!isPending(e));
 const sentimentOf = score => score > 0.3 ? "bull" : score < -0.3 ? "bear" : "neutral";
 const sentimentLabel = s => ({bull:"利多", bear:"利空", neutral:"中性"}[s]);
 const avg = arr => arr.length ? arr.reduce((a,b)=>a+b,0)/arr.length : 0;
@@ -55,7 +57,7 @@ function render(){
 }
 
 function renderGauge(events){
-  const score = avg(events.map(e=>e.score));
+  const score = avg(judged(events).map(e=>e.score));
   const pct = Math.max(0, Math.min(1, (score + 5) / 10));
   const angle = Math.PI * (1 - pct);
   const cx=170, cy=170, r=128;
@@ -79,7 +81,7 @@ function renderGauge(events){
 }
 function countSentiments(events){
   const c = {bull:0,bear:0,neutral:0};
-  events.forEach(e=>c[sentimentOf(e.score)]++);
+  judged(events).forEach(e=>c[sentimentOf(e.score)]++);
   return c;
 }
 function renderDonut(events){
@@ -100,7 +102,7 @@ function renderDonut(events){
 function renderCategories(events){
   $("#categories").innerHTML = CATEGORIES.map(cat=>{
     const list = events.filter(e=>e.category===cat);
-    const score = avg(list.map(e=>e.score));
+    const score = avg(judged(list).map(e=>e.score));
     const s = sentimentOf(score), pct = Math.abs(score)/5*50;
     const left = score < 0 ? 50-pct : 50;
     const note = state.data.category_notes?.[cat] || "";
@@ -119,7 +121,7 @@ function renderCategories(events){
 }
 function renderTrend(events){
   const byDay = {};
-  events.forEach(e=>{ (byDay[e.date] ||= []).push(e.score); });
+  judged(events).forEach(e=>{ (byDay[e.date] ||= []).push(e.score); });
   const [ey,em,ed] = (state.data.range?.end||"").split("/").map(Number);
   const days = [...Array(5)].map((_,i)=>{
     const d = new Date(Date.UTC(ey, em-1, ed-(4-i)));
@@ -210,7 +212,7 @@ function renderCategoryFilters(){
 }
 function filteredEvents(){
   let list=[...(state.data.events||[])];
-  if(state.sentiment!=="all") list=list.filter(e=>sentimentOf(e.score)===state.sentiment);
+  if(state.sentiment!=="all") list=list.filter(e=>!isPending(e)&&sentimentOf(e.score)===state.sentiment);
   if(state.category!=="all") list=list.filter(e=>e.category===state.category);
   if(state.query){
     const q=state.query.toLowerCase();
@@ -237,15 +239,15 @@ function renderEvents(){
   $("#moreBtn").hidden=state.shown>=list.length;
   $("#moreBtn").textContent=`顯示更多事件（還有 ${list.length-state.shown} 件）`;
   $("#eventList").innerHTML=list.slice(0,state.shown).map(e=>{
-    const s=sentimentOf(e.score), open=state.open.has(e.id);
+    const pending=isPending(e), s=pending?"neutral":sentimentOf(e.score), open=state.open.has(e.id);
     const tags=(e.companies||[]).map(c=>`<button type="button" class="${s}" data-tag="${esc(c)}">${esc(c)}</button>`).join("");
     return `<article class="event">
       <div class="event-date">${esc(e.date.slice(5).replace("-","/"))}${within3h(e)?`<span class="new-badge">8小時內</span>`:""}</div>
-      <div class="score-badge ${s}">${fmt(e.score,1)}</div>
+      <div class="score-badge ${s}">${pending?"未判讀":fmt(e.score,1)}</div>
       <div>
         <button type="button" class="event-title" data-open="${esc(e.id)}" aria-expanded="${open}">${esc(e.title)} ${open?"▴":"▾"}</button>
         <p class="event-summary">${esc(e.summary)}</p>
-        ${open?`<div class="event-detail"><strong>判讀：</strong>${esc(e.rationale||"")}
+        ${open&&!pending?`<div class="event-detail"><strong>判讀：</strong>${esc(e.rationale||"")}
           <br><strong>傾向：</strong>${sentimentLabel(s)}（影響分 ${fmt(e.score,1)}）</div>`:""}
         <div class="tags">${tags}</div>
       </div>
@@ -270,7 +272,7 @@ function renderWatch(d){
   const events=d.events||[];
   const risks=CATEGORIES.map(cat=>{
     const list=events.filter(e=>e.category===cat);
-    const pressure=Math.max(0,-avg(list.map(e=>e.score)))/5*100;
+    const pressure=Math.max(0,-avg(judged(list).map(e=>e.score)))/5*100;
     return {cat,pressure};
   });
   $("#riskMeter").innerHTML=risks.map(r=>
@@ -294,7 +296,7 @@ $("#resetBtn").addEventListener("click",()=>{
 });
 $("#copyBtn").addEventListener("click",async()=>{
   if(!state.data) return;
-  const events=state.data.events, score=avg(events.map(e=>e.score)), c=countSentiments(events);
+  const events=state.data.events, score=avg(judged(events).map(e=>e.score)), c=countSentiments(events);
   const text=`五日行情分析（${state.data.updated_at}）\n整體 ${fmt(score)}，${verdict(score)}；共 ${events.length} 件，利多 ${c.bull}、利空 ${c.bear}、中性 ${c.neutral}。\n${state.data.headline||""}`;
   try{ await navigator.clipboard.writeText(text); $("#copyBtn").textContent="已複製"; }
   catch{ $("#copyBtn").textContent="複製失敗"; }
