@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 11:17",
+  "updated_at": "2026-12-16 12:03",
   "range": {
     "start": "2026/12/12",
     "end": "2026/12/16"
@@ -14,6 +14,96 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-de6395a881d4",
+      "date": "2026-12-16",
+      "time": "11:37",
+      "added_at": "2026-12-16 12:03",
+      "title": "輝達（NVDA）傳提供甲骨文 157 億美元設備融資，AI 晶片需求轉弱了嗎？",
+      "summary": "輝達（NVDA）傳提供甲骨文 157 億美元設備融資，AI 晶片需求轉弱了嗎？&nbsp;&nbsp;口袋證券",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "輝達",
+        "甲骨文"
+      ],
+      "source": "口袋證券",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90VEpoSXVXMW9qMm13OEVZTm5wT211MjFHSnlrYS05ZXliVzdDaXlTZ01ZSHN2bVlGWUVfRjZrVXlHeG52MjJlZnp2RXBxMjhSNllTOC1fS01pRl9YZ0tVVEFNQW13UQ?oc=5"
+    },
+    {
+      "id": "rss-2e1fab5c44db",
+      "date": "2026-12-16",
+      "time": "12:00",
+      "added_at": "2026-12-16 12:03",
+      "title": "【12/16 美股收盤】甲骨文漲近 10%，輝達跌逾 3%，AI 股為何走兩樣？",
+      "summary": "【12/16 美股收盤】甲骨文漲近 10%，輝達跌逾 3%，AI 股為何走兩樣？&nbsp;&nbsp;口袋證券",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "輝達",
+        "甲骨文"
+      ],
+      "source": "口袋證券",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrRVAzQVl1akRfanpFUXNhaEFzajlJMmQzajU0Rm5EdjRJcTVBSWJmOW5NWlZhMlp0SkJhSFpWNmNmWl9NZFM4NUtkU09DamRHWndRd3VPaXZiZk9DZ0Qxa1p4S2R0QQ?oc=5"
+    },
+    {
+      "id": "rss-fb3a5ed4358c",
+      "date": "2026-12-16",
+      "time": "10:20",
+      "added_at": "2026-12-16 12:03",
+      "title": "吹風機成827億晶片走私神器! 華爾街日報記者逼問黃仁勳：你參與了嗎",
+      "summary": "吹風機成827億晶片走私神器! 華爾街日報記者逼問黃仁勳：你參與了嗎&nbsp;&nbsp;鉅亨網",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53YzNSMlRDaVFvcW9TWXlramE0R19NZk82UkVqX1dIOHNITFlkM1RhdEVQUWVQeUtnN2lzMGg3b3BUb3dMN2M3eXRNMEx3TDQ?oc=5"
+    },
+    {
+      "id": "rss-addafafc3803",
+      "date": "2026-12-16",
+      "time": "04:10",
+      "added_at": "2026-12-16 12:03",
+      "title": "12月16日 五件財經大事搶先看",
+      "summary": "12月16日 五件財經大事搶先看&nbsp;&nbsp;經濟日報",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTzZVS0l5djRXNWZaa1ZRdE9iZUdaS0pJNXdMczA2TFVLNHBHcE5QSElpc1dMQU13RzNfcVFJRl9KeURUS28yOWg1dW9jaDNseUpia2c1dktRdFAxVVNiQjBMVERuR3BMSVVjTWFpakVBS0Z3aW05dVVjclV4WnZMZk9B0gFfQVVfeXFMTndDakV5cExrX2hwMUpOZDFqUDFiaURtaTBzT2tsd3Z3MlhuWDh4Tk51bjZiSGVwcHBoblpQZ2RUZnVmUkR2aVVjc2RpYV9ldWttd2JkTkwyRzNDbVR4ZGM?oc=5"
+    },
+    {
+      "id": "rss-4fead5f97184",
+      "date": "2026-12-16",
+      "time": "00:59",
+      "added_at": "2026-12-16 12:03",
+      "title": "借鏡冷戰軍控機制 外媒籲美中建構AI安全對話與通報防線 - 商傳媒",
+      "summary": "借鏡冷戰軍控機制 外媒籲美中建構AI安全對話與通報防線&nbsp;&nbsp;商傳媒 - SUN MEDIA",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "其他",
+      "score": 0.0,
+      "companies": [],
+      "source": "SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxPbTdGNFpWSnRDNjhndkpXWmNGYTloSFFHNmVtZVRtSDlSMUIwTUMzREZkdlp6bHBINjFNWGxBU21mUHpQMmJiRGhtTnhmTy02d3NKQXNvRzVZQ0JjeXQxdE5lR0JpNnVacllJZFlZaTU1YWFZSVVibFRhNmFIWXRjM0dncVR2RzJQeURBcy01V0dZamNxazRCa1NPSzRSZjNhbmZ1T0RtXzl0MmRVSWp4dHpjN1hOek4tdy0zemkwLUM4TmxQbDVEX2dESU4zYlFNYWdxQ2NyaGNXbUlPNEd4V2VmYndZN2JXUkRqR3B4RmxYelVfTXQxdzhEWkFodk1fdFJLRkxILTlaMDdZMVhNVk82dHo1bnBWZ2Z1d1h0QzhuaV8yN1gycjM1NHIwS1ZpSk0yU2h4VTJVTHpXdENUSS04MVRFX3FfOVhqU2V5QUVBd0FCdml4aHVSY2dNRkh6ckZvc0hmS09XYjBIdHVzZ2JLb1o0MV93dHpZMnExYnd1bTdwNWxfcTZB?oc=5"
+    },
+    {
+      "id": "rss-c1765a31893d",
+      "date": "2026-12-16",
+      "time": "10:53",
+      "added_at": "2026-12-16 12:03",
+      "title": "馬斯克逆勢擴張AI版圖，SpaceX瞄準太空資料中心，明年運算基礎設施大舉擴建",
+      "summary": "馬斯克逆勢擴張AI版圖，SpaceX瞄準太空資料中心，明年運算基礎設施大舉擴建&nbsp;&nbsp;放言Fount Media",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "其他",
+      "score": 0.0,
+      "companies": [],
+      "source": "放言Fount Media",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6QU5admR0UjIyc2pOWERTSmVEal82REljdFVqc080cFA2NHdBcVp1MWxYVVd2bXRvUk5xZi1uWGpqb0Etd2t4cVNJVnhjbUY2UVE?oc=5"
+    },
     {
       "id": "rss-d4ec6ed757f1",
       "date": "2026-12-16",
@@ -481,6 +571,90 @@
       "companies": [],
       "source": "BigGo 財經",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Wd2M2ZHZBZnhVc3hEZmx2NnZlUGoxVUN5VmU5N0t4LVRzdkhOZUVUa3UwZGpjNVF5enZuNGtzRU8yOEhBRFZGZGFBa21qNEdlX0R3UFdPVmZTSlE1SS1qcmlXUQ?oc=5"
+    },
+    {
+      "id": "rss-98f6edd8e0e1",
+      "date": "2026-12-15",
+      "time": "07:40",
+      "added_at": "2026-12-16 12:03",
+      "title": "川普G20場邊連簽美越、美印貿易協議！越南取消幾乎所有美貨關稅，再砸10億美元創紀錄採購美製軍備| 中央社 | 財經",
+      "summary": "川普G20場邊連簽美越、美印貿易協議！越南取消幾乎所有美貨關稅，再砸10億美元創紀錄採購美製軍備| 中央社 | 財經&nbsp;&nbsp;風傳媒",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15bGVpRzB4ZHZGdm5KQ0pjdWh4aWM4S3ltUTBqUF93X3FDSUFva1NHRVFvMUM3bl9USTRuTk54amFNLVlHc1dlSXVmX05ZZw?oc=5"
+    },
+    {
+      "id": "rss-80b28397b96e",
+      "date": "2026-12-15",
+      "time": "06:25",
+      "added_at": "2026-12-16 12:03",
+      "title": "中國11月零售銷售料放緩，美國PPI等海外數據密集登場",
+      "summary": "中國11月零售銷售料放緩，美國PPI等海外數據密集登場&nbsp;&nbsp;BigGo 財經",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56RW5aY3ZhdEkyYTlMVHNYc1FaMmlJR09YdzVJOG5tZkNRWkdWcmplQlFkeVk1MlhVRnZZWnVlSXVFVE9QMFJpajBDbWpCVjlFb2RnbUxJLWNiN2VBZVowbWdXeVBPZmJyM1ZxMEc1X0szb2ZfYThBRTJn?oc=5"
+    },
+    {
+      "id": "rss-3676163da785",
+      "date": "2026-12-15",
+      "time": "21:44",
+      "added_at": "2026-12-16 12:03",
+      "title": "表面降溫、內裏發燒！美國11月PPI暗藏「緊縮殺機」，2027年加息三次跑不掉了？",
+      "summary": "表面降溫、內裏發燒！美國11月PPI暗藏「緊縮殺機」，2027年加息三次跑不掉了？&nbsp;&nbsp;富途牛牛",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVDE4bFVuRjJlSlZHYlpiUzVjUl96WjVxRlNDUDdDcXJyMkM2RnVFaGhlQ2pUQ003NjRmaWVVQ0h6emVTRklmMGRtdFVtSnFDSXhwVGhDeUJFcHg2cTJVYXRIcnlvOU9fMk41cFN3ZFE5MlhBV1lRelM2YVlobHN5QmlCaUJibWtzNXgxWEZMRTZpSU5fVm8xQzI0QjJFd3ZS?oc=5"
+    },
+    {
+      "id": "rss-a62c27bbcef9",
+      "date": "2026-12-15",
+      "time": "11:36",
+      "added_at": "2026-12-16 12:03",
+      "title": "美元指數在美聯儲偏鷹派政策下觸及21個月高點",
+      "summary": "美元指數在美聯儲偏鷹派政策下觸及21個月高點&nbsp;&nbsp;FXStreet",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZUl1UGRJTXBaZDZXdTNRSUh2ZG5JWUxLQ1c3M2R2SjhCQUV2bVFLZFdVZXduTlVHbVFtTHQ3WXdLakIyaERreW9wYk1zRW9HZlg1SVFSOEJnOTY2MDFSNHZvVHFUNUE5QkF1N3VBd3FLMF9hcGNrM3pYTVdiV216dHB5OE9QZ21IemxSTkpuTG16Y2IwblBudUduUW1IWW05QXVncWlldG8tcGZpOURQWGVUZ1F0X2NaeWlXTnBSdGljeUNnQXc?oc=5"
+    },
+    {
+      "id": "rss-a67f50bcdf26",
+      "date": "2026-12-15",
+      "time": "07:20",
+      "added_at": "2026-12-16 12:03",
+      "title": "MoneyDJ新聞 2026-12-15 07:11:31 李彥瑾 發佈",
+      "summary": "MoneyDJ新聞 2026-12-15 07:11:31 李彥瑾 發佈&nbsp;&nbsp;MoneyDJ",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "各國金融體系",
+      "score": 0.0,
+      "companies": [],
+      "source": "MoneyDJ",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ0c5cWVLZjcwcmtQSTV5VUk2aXFBaGJzUzhVQnVXaVoyRk5CeFpqSjRGbnRiaU9NOWZOTGxiYk5uYmlOSmtRYXMyMFU4dHR3cnN4bGQwWXBxWEkwWHBoU3FyQUpDTEdvdHc4UzdPTmNId19qODBoeFlzMHYyVm1tNlRCOE5QenVUeE8xdXNGOGxWMk0?oc=5"
+    },
+    {
+      "id": "rss-210fe1a7326c",
+      "date": "2026-12-15",
+      "time": "19:50",
+      "added_at": "2026-12-16 12:03",
+      "title": "川普G20拒邀IMF單挑北京！美中貿易休兵期有望再延長？專家剖析美三大要求：中共產能過剩死結短期仍無解！｜#財經新聞｜20261215(二)",
+      "summary": "川普G20拒邀IMF單挑北京！美中貿易休兵期有望再延長？專家剖析美三大要求：中共產能過剩死結短期仍無解！｜#財經新聞｜20261215(二)&nbsp;&nbsp;新唐人亞太電視台",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "新唐人亞太電視台",
+      "url": "https://news.google.com/rss/articles/CBMigAZBVV95cUxOM21ON3EwcHNocm9WVEgzdzhJUDk2YVRhQVJvSUhWajgyMVJfNXJmRDN4b002cG9sbjVrRl9lM0dIbE1zTEJRcmxWQXlNYVdldUZxX1FEa2d3a1Fta0J6VkFKMmxnYVpiYVV4MmZUN0ZpVkZSOW5vd3doNUgybE1Sd09QZXFmQjFta2FyY0tnNUg2bC1lc2NTVDN6TjdhY3AtSUhMcE1JOXNPYU9WS0N0RDZFbEpIeXc0OWZlWG5Wc2NTY2xqLXQyaHdBSXFLU0g0Tk5HNU5TRU83Q3lrZEhyVDFiNnRCTEYwMFFpWElpb3FhY1BfTTR5ZGk5VWV4WkktYWZZT25XdmN6dEtoT1ZkRUtvNVBiNDJIRXBXZVBoMUlFOTZyRXk0Q2ZkajlMR0syaW9URW1IaDVsNWo0dFB6M1IxbzJFRzZwLVpuak80WjNzMFpOQXpKdzNiOGd5em80VEZTUjVsdVp4VGoyRXBMekFiMjRyMVpMVG9hVjNmcjdGZnd6cnJJeEEydVotWU9wSjNFRmpKbEhackxUVlJkVnV6YU5YNGxsSV9CbjhqdlVRR1R6akEweUV3NG1URmpaMWxlaW5oYUJkVDRYZkZMb2UtN1pRNlpTd051RmM2YnlpenB1eC1JdzVMMlVpWkRMdVlGUlY3Y1R1VWdRRURmU1NxNE1IR2ItaWtuc1IzR3dieEhReEswaFY2MWh4T0lLMTR0bHdpN3FMZUxxeWxVdWVrdWlMaDR2S1lOeGhMMEZpdU9lbERVSXRocjM3aXktVEExdjFtNzM3eDJ0ZVlPcHU4LXBLbW9BSkdNcXFGd0N3SVl1WEdGbmRJSlVRYnVNc2RTZ2hHZ1VGMjF5NzhHSG1JSTNfd1pZRnVfVVQ5UzZRSGJKRFFFeG1ZemhMOHRwaTF5OFp4NXpLbXNXTjBNS3NvWVdOd2VkcnlVeC1fc0NlQnpiUnRXdWkxaHBYN2l4dkxWNnZwc1hpclNZdngwMmE1aUZxOXNOODRnUFprd0g?oc=5"
     },
     {
       "id": "rss-982de39c412a",
