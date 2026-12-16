@@ -172,37 +172,50 @@ body{overflow-x:hidden}
 .event-time{display:block;color:var(--muted);font-size:.82rem;font-weight:700}
 .new-badge{display:inline-block;background:var(--bull);color:#fff;border-radius:999px;padding:1px 8px;font-size:.72rem;font-weight:900;margin-top:4px;white-space:nowrap}
 
-/* 每日9點早報：經理人晨報文章 + 圖表 */
-.morning-card{border-top:5px solid var(--neutral)}
-.morning-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
-.morning-head h2{flex:1;margin:0}
-.morning-headline{font-size:1.25rem;font-weight:900;line-height:1.5;margin:14px 0 6px;color:var(--dark)}
-.morning-layout{display:grid;grid-template-columns:1.7fr 1fr;gap:26px;margin-top:8px}
-.morning-article p{margin:0 0 14px;line-height:1.85;text-align:justify}
-.morning-article h3{margin:20px 0 8px;font-size:1.05rem;color:var(--dark)}
-.morning-article h3:first-child{margin-top:0}
-.morning-side{display:flex;flex-direction:column;gap:16px}
-.morning-chart-box{background:#f8f3e8;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
-.morning-chart-box h3{margin:0 0 8px;font-size:.98rem}
-.morning-chart-box svg{display:block;width:100%;height:auto;max-width:100%}
-.morning-chart-box .hint{margin:6px 0 0}
-@media (max-width:980px){.morning-layout{grid-template-columns:1fr}}
-
-.morning-markets{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0 4px}
-.morning-market{border-radius:14px;padding:12px 8px;text-align:center;border:1px solid var(--line)}
-.morning-market span{display:block;font-size:.85rem;font-weight:700;color:var(--muted)}
-.morning-market strong{display:block;font-size:1.15rem;margin-top:2px}
-.morning-market.bull{background:var(--bull-soft);color:var(--bull)}
-.morning-market.bear{background:var(--bear-soft);color:var(--bear)}
-.morning-market.neutral{background:var(--neutral-soft);color:#7d6527}
-@media (max-width:560px){.morning-markets{grid-template-columns:repeat(2,1fr)}}
-/* 四大市場小卡：每市場一塊，標題+傾向徽章+一句敘述，快速掃描定位 */
-.morning-mkt-list{list-style:none;margin:0 0 14px;padding:0}
-.morning-mkt-list li{position:relative;padding-left:1.1em;margin:6px 0;line-height:1.7;text-align:left}
-.morning-mkt-list li::before{content:"•";position:absolute;left:0;font-weight:900;color:var(--neutral)}
+/* 每日9點早報：經理人晨報文章 + 圖表（大地森林系，層次與留白） */
+.morning-card{border-top:5px solid var(--neutral);padding:26px 28px 20px;background:linear-gradient(180deg,#fffdf8 0%,#fdf8ec 100%)}
+.morning-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.morning-head h2{flex:1;margin:0;font-size:1.3rem;letter-spacing:.01em}
+.morning-head h2::after{display:none}
+.morning-head .chip{background:var(--neutral-soft);color:#7d6527;white-space:nowrap}
+.morning-headline{font-size:clamp(1.25rem,2.6vw,1.55rem);font-weight:900;line-height:1.45;margin:18px 0 4px;color:var(--dark);border-left:5px solid var(--bull);padding-left:14px}
+.morning-markets{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0 2px}
+.morning-market{border-radius:14px;padding:11px 8px 9px;text-align:center;border:1px solid var(--line)}
+.morning-market span{display:block;font-size:.82rem;font-weight:700;letter-spacing:.08em;color:var(--muted)}
+.morning-market strong{display:block;font-size:1.12rem;margin-top:1px;line-height:1.35}
+.morning-market.bull{background:var(--bull-soft);color:var(--bull);border-color:#e3c3b2}
+.morning-market.bear{background:var(--bear-soft);color:var(--bear);border-color:#c4d2b6}
+.morning-market.neutral{background:var(--neutral-soft);color:#7d6527;border-color:#ddcda3}
+.morning-layout{display:grid;grid-template-columns:1.65fr 1fr;gap:30px;margin-top:18px;align-items:start}
+.morning-article{min-width:0}
+.morning-article p{margin:0 0 14px;line-height:1.9;text-align:justify;color:#3d372e}
+.morning-article h3{display:flex;align-items:center;gap:8px;margin:22px 0 10px;font-size:1.02rem;letter-spacing:.04em;color:var(--dark)}
+.morning-article h3::before{content:"";width:9px;height:9px;border-radius:3px;background:var(--neutral);flex:none}
+.morning-article h3::after{content:"";flex:1;border-top:1px dashed var(--line)}
+.morning-article h3:first-child{margin-top:2px}
+.morning-mkt-list{list-style:none;margin:0 0 6px;padding:0}
+.morning-mkt-list li{position:relative;padding:7px 0 7px 1.15em;line-height:1.75;text-align:left;border-bottom:1px dotted #e9dfca}
+.morning-mkt-list li:last-child{border-bottom:0}
+.morning-mkt-list li::before{content:"•";position:absolute;left:0;top:7px;font-weight:900;color:var(--neutral)}
 .morning-mkt-list li.bull::before{color:var(--bull)}
 .morning-mkt-list li.bear::before{color:var(--bear)}
 .morning-mkt-list strong{color:var(--dark)}
-.morning-mkt-label{font-weight:900;color:#7d6527}
+.morning-mkt-label{font-weight:900;color:#7d6527;white-space:nowrap}
 .morning-mkt-list li.bull .morning-mkt-label{color:var(--bull)}
 .morning-mkt-list li.bear .morning-mkt-label{color:var(--bear)}
+.morning-side{display:flex;flex-direction:column;gap:16px;position:sticky;top:76px}
+.morning-chart-box{background:#f8f3e8;border:1px solid var(--line);border-radius:16px;padding:16px 18px 12px}
+.morning-chart-box h3{margin:0 0 10px;font-size:.98rem;letter-spacing:.04em;color:var(--dark)}
+.morning-chart-box svg{display:block;width:100%;height:auto;max-width:100%}
+.morning-chart-box .hint{margin:8px 0 2px;font-size:.85rem;text-align:right}
+.morning-card>.hint{margin:16px 0 0;padding-top:12px;border-top:1px solid var(--line);font-size:.85rem}
+@media (max-width:980px){
+  .morning-layout{grid-template-columns:1fr;gap:20px}
+  .morning-side{position:static}
+}
+@media (max-width:560px){
+  .morning-card{padding:20px 16px 16px}
+  .morning-markets{grid-template-columns:repeat(2,1fr)}
+  .morning-headline{padding-left:11px}
+  .morning-article p{text-align:left}
+}
