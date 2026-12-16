@@ -1,0 +1,52 @@
+name: 每日9點早報
+
+on:
+  schedule:
+    - cron: "0 1 * * *"   # UTC 01:00 = 台北時間 09:00
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dashboard-data
+  cancel-in-progress: false
+
+jobs:
+  morning:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 還原判讀模型快取
+        id: cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            llama
+            model.gguf
+          key: judge-llama-b13368-qwen3-4b-q4km-v1
+      - name: 下載免費開源判讀模型（快取未命中才下載）
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          curl -L --fail -o llama.tar.gz https://github.com/ggml-org/llama.cpp/releases/download/b13368/llama-b13368-bin-ubuntu-x64.tar.gz
+          mkdir -p llama
+          tar xzf llama.tar.gz -C llama --strip-components=1
+          rm llama.tar.gz
+          curl -L --fail -o model.gguf https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF/resolve/main/Qwen3-4B-Instruct-2507-Q4_K_M.gguf
+      - name: 小模型生成每日9點早報
+        env:
+          LLAMA_CLI: ./llama/llama-cli
+          MODEL_PATH: ./model.gguf
+        run: python3 morning.py
+      - name: 有變更才提交
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json
+          git diff --cached --quiet || git commit -m "data: daily 9am morning report"
+          git pull --rebase origin main || git rebase --abort
+          git push || (git pull --rebase origin main && git push)
