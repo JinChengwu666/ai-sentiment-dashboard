@@ -13,7 +13,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="五日行情">
-<link rel="stylesheet" href="styles.css?v=20261216j">
+<link rel="stylesheet" href="styles.css?v=20261216k">
 </head>
 <body>
 <header class="topbar">
@@ -34,6 +34,32 @@
     <p class="lede">彙整 AI 公司財報與資金流、資料中心建設、各國金融體系、重大政治決策與 CPI／PPI／失業率等統計數據，逐件評分（−5 最利空 ～ +5 最利多）。</p>
     <p class="legend"><span class="dot bull"></span>陶土紅為利多　<span class="dot bear"></span>苔蘚綠為利空　<span class="dot neutral"></span>沙金色為中性</p>
     <div id="alert" class="alert" hidden></div>
+  </section>
+
+  <section id="morning" class="card morning-card" aria-label="每日9點早報" hidden>
+    <div class="morning-head">
+      <h2><span class="sq bull-bg"></span>每日9點早報 <span id="morningDate" class="muted"></span></h2>
+      <span id="morningWindow" class="chip"></span>
+    </div>
+    <p id="morningHeadline" class="morning-headline"></p>
+    <div class="morning-layout">
+      <article id="morningArticle" class="morning-article"></article>
+      <aside class="morning-side">
+        <div class="morning-chart-box">
+          <h3>四大市場指數</h3>
+          <div id="morningIndices"></div>
+        </div>
+        <div class="morning-chart-box">
+          <h3>過去24小時多空</h3>
+          <div id="morningSentiment"></div>
+        </div>
+        <div class="morning-chart-box">
+          <h3>分類平均分</h3>
+          <div id="morningCats"></div>
+        </div>
+      </aside>
+    </div>
+    <p class="hint">早報由免費開源小模型依前 24 小時已判讀事件與公開指數行情自動整理，每日 09:00（台北時間）更新；預測僅供參考，非投資建議。</p>
   </section>
 
   <section id="overview" class="grid overview" aria-label="總覽">
@@ -143,6 +169,6 @@
     <p>本頁為公開新聞整理與分析，僅供參考，不構成投資建議。投資前請自行評估風險。</p>
   </footer>
 </main>
-<script src="app.js?v=20261216k"></script>
+<script src="app.js?v=20261216l"></script>
 </body>
 </html>
