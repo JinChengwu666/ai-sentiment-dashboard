@@ -17,8 +17,9 @@ import sys
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, time as dtime, timedelta, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).parent
 DATA = ROOT / "data.json"
@@ -35,12 +36,14 @@ except Exception:  # judge.py 不在旁邊時退回最小檢查
     def is_pending(e):
         return "規則初評" in (e.get("rationale") or "")
 
+# (key, 顯示名, Yahoo 代號, 市場時區, 收盤時間)；指數統一用前一交易日收盤，
+# 避免 09:00 早報把日韓盤中價與台美收盤價混在一起比較。
 INDICES = [
-    ("us_spx", "標普500", "^GSPC"),
-    ("us_ixic", "那斯達克", "^IXIC"),
-    ("jp", "日經225", "^N225"),
-    ("kr", "韓國KOSPI", "^KS11"),
-    ("tw", "台灣加權", "^TWII"),
+    ("us_spx", "標普500", "^GSPC", "America/New_York", (16, 0)),
+    ("us_ixic", "那斯達克", "^IXIC", "America/New_York", (16, 0)),
+    ("jp", "日經225", "^N225", "Asia/Tokyo", (15, 30)),
+    ("kr", "韓國KOSPI", "^KS11", "Asia/Seoul", (15, 30)),
+    ("tw", "台灣加權", "^TWII", "Asia/Taipei", (13, 30)),
 ]
 
 SYS = (
@@ -48,6 +51,7 @@ SYS = (
     "不要任何其他文字，不要 markdown 圍欄。全部使用繁體中文，禁止簡體字。"
     "只能依據使用者提供的事件與指數數字寫作，嚴禁編造未提供的數字、公司、消息或日期；"
     "數字要照抄提供的值。傳聞性事件要標明未經證實。"
+    "指數一律是各市場前一交易日收盤（非盤中或即時價），敘述時不要寫成盤中走勢。"
     "口吻如專業經理人晨報：簡潔有力、有觀點、有取捨，每節只寫2到3句短句，先結論後理由，不要條列、不要逐則流水帳、不要把所有事件都寫進去；預測用「傾向」「留意」等保留語氣，"
     "不得保證漲跌，不得給買賣建議。"
 )
@@ -86,29 +90,44 @@ def pick_events(data, anchor):
     return pool, picked
 
 
-def fetch_index(symbol):
-    """Yahoo 公開圖表資料（免金鑰）：最新價、近 5 日收盤。失敗回 None。"""
+def fetch_index(symbol, tz_name, close_hm, now=None):
+    """Yahoo 公開圖表資料（免金鑰）：前一交易日收盤、單日與近 5 日漲跌。
+
+    日線最後一根若是該市場今天且尚未收盤（例如台北 09:00 的日經/KOSPI
+    已開盤、晚間的美股盤中），捨棄不用，改取最近一個完整交易日；
+    今天已收盤則該根即為完整收盤。失敗或資料不足回 None。
+    """
     url = ("https://query1.finance.yahoo.com/v8/finance/chart/"
-           + urllib.parse.quote(symbol) + "?range=7d&interval=1d")
+           + urllib.parse.quote(symbol) + "?range=1mo&interval=1d")
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     with urllib.request.urlopen(req, timeout=20) as resp:
         result = json.load(resp)["chart"]["result"][0]
-    closes = [c for c in result["indicators"]["quote"][0]["close"] if c]
-    price = result["meta"]["regularMarketPrice"]
-    if not closes or not price:
+    tz = ZoneInfo(tz_name)
+    stamps = result.get("timestamp") or []
+    closes = (result.get("indicators", {}).get("quote") or [{}])[0].get("close") or []
+    bars = {}
+    for ts, close in zip(stamps, closes):
+        if ts and close:
+            day = datetime.fromtimestamp(ts, tz).date()
+            bars[day] = close  # 同日重複時保留最後一筆
+    now_market = (now or datetime.now(timezone.utc)).astimezone(tz)
+    today = now_market.date()
+    closed_today = now_market.time() >= dtime(*close_hm)
+    complete = [(day, bars[day]) for day in sorted(bars)
+                if day < today or (day == today and closed_today)]
+    if len(complete) < 2:
         return None
-    series = closes[-5:]
-    series[-1] = price
-    chg1 = (series[-1] / series[-2] - 1) * 100 if len(series) >= 2 else None
-    chg5 = (series[-1] / series[0] - 1) * 100 if len(series) >= 2 else None
-    return {"price": round(price, 2), "chg1": round(chg1, 2) if chg1 is not None else None,
-            "chg5": round(chg5, 2) if chg5 is not None else None}
-
+    series = [close for _, close in complete[-5:]]
+    chg1 = (series[-1] / series[-2] - 1) * 100
+    chg5 = (series[-1] / series[0] - 1) * 100
+    return {"price": round(series[-1], 2), "chg1": round(chg1, 2),
+            "chg5": round(chg5, 2), "date": complete[-1][0].isoformat()}
 
 def fetch_indices():
     out = {}
     with ThreadPoolExecutor(max_workers=5) as ex:
-        futs = {ex.submit(fetch_index, sym): key for key, _, sym in INDICES}
+        futs = {ex.submit(fetch_index, sym, tz_name, close_hm): key
+                for key, _, sym, tz_name, close_hm in INDICES}
         for fut, key in futs.items():
             try:
                 out[key] = fut.result(timeout=30)
@@ -120,10 +139,13 @@ def fetch_indices():
 
 def index_lines(indices):
     lines = []
-    for key, label, _ in INDICES:
+    for key, label, *_ in INDICES:
         v = indices.get(key)
         if v:
-            lines.append(f"{label}：{v['price']:,.2f}點，單日{v['chg1']:+.2f}%，近5日{v['chg5']:+.2f}%")
+            day = (v.get("date") or "")[5:].replace("-", "/")
+            when = f"{day}收盤" if day else "前一交易日收盤"
+            lines.append(f"{label}（{when}）：{v['price']:,.2f}點，"
+                         f"單日{v['chg1']:+.2f}%，近5日{v['chg5']:+.2f}%")
         else:
             lines.append(f"{label}：資料暫缺（不要寫該指數數字）")
     return lines
@@ -246,7 +268,7 @@ def build_report(data, now=None):
     window = (f"{(anchor - timedelta(hours=24)).strftime('%m/%d %H:%M')} 至 "
               f"{anchor.strftime('%m/%d %H:%M')}（台北時間）")
     base = (f"早報日期 {anchor.strftime('%Y-%m-%d')}，涵蓋 {window}。\n{stats}\n"
-            "指數行情（最新）：\n" + "\n".join(idx_lines) +
+            "指數行情（統一為各市場前一交易日收盤，非盤中價）：\n" + "\n".join(idx_lines) +
             "\n\n重要事件（影響分正數利多、負數利空）：\n" + "\n".join(ev_lines))
 
     # 單次生成整篇晨報（避免 3 次呼叫重複處理長 prompt，Actions 10 分鐘內完成）
@@ -277,7 +299,7 @@ def build_report(data, now=None):
               "article（全篇300到450字，短句、不要條列，分三節，節標題照抄，每節2到3句："
               "【昨日主軸】只挑最關鍵的一兩條主軸，串連因果與資金流向，給明確判斷；"
               "【四大市場】美股、日股、韓股、台股各一句（句首寫市場名），"
-              "結合指數漲跌與事件給短線判斷，證據不足就明說；"
+              "結合指數漲跌（前一交易日收盤）與事件給短線判斷，不要寫成盤中走勢，證據不足就明說；"
               "【今日展望】未來一天傾向、催化劑與主要風險各一句，語氣保留，"
               "結尾提醒僅供參考、非投資建議）、"
               "us_label、jp_label、kr_label、tw_label（各市場短線判斷，"
