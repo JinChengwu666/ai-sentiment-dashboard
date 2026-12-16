@@ -259,8 +259,9 @@ function renderMorning(d){
                  ["韓國KOSPI",idx.kr],["台灣加權",idx.tw]]
     .filter(([,v])=>v && v.chg1!=null)
     .map(([label,v])=>({label, value:v.chg1, text:`${v.chg1>=0?"+":""}${v.chg1}%`}));
+  const idxDate = r.date ? r.date.replace(/^(\d{4})-(\d{2})-(\d{2})$/, "$2/$3") : "";
   $("#morningIndices").innerHTML = morningBars(idxRows)
-    + `<p class="hint">單日漲跌（%）</p>`;
+    + `<p class="hint">單日漲跌（%）${idxDate ? `・截至 ${idxDate} 09:00 早報` : ""}</p>`;
 }
 function renderStance(d){
   const tw=d.stance?.tw||{}, us=d.stance?.us||{};
