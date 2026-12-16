@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 08:46",
+  "updated_at": "2026-12-16 09:51",
   "range": {
     "start": "2026/12/12",
     "end": "2026/12/16"
@@ -14,6 +14,80 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-d94f529f6df5",
+      "date": "2026-12-16",
+      "time": "01:31",
+      "added_at": "2026-12-16 09:51",
+      "title": "租資料中心還要幫房東付利息？Anthropic傳分攤52.5億美元發債成本",
+      "summary": "租資料中心還要幫房東付利息？Anthropic傳分攤52.5億美元發債成本&nbsp;&nbsp;鉅亨網",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "各國金融體系",
+      "score": 0.0,
+      "companies": [
+        "Anthropic"
+      ],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kal82dXJKRmp1WVg4ZWpOc1pnbUxWb1lhalFIbVVZYVVVOTNaUUFfTHJPR1kyQWhseTQwdHNVNWN5c19PRHZMZ3d6bV9JNDQ?oc=5"
+    },
+    {
+      "id": "rss-c42783d31268",
+      "date": "2026-12-16",
+      "time": "08:25",
+      "added_at": "2026-12-16 09:51",
+      "title": "德州州長宣布：台積電選定布拉索斯郡設新半導體園區 投資226億美元 | 財經中心 | 財經",
+      "summary": "德州州長宣布：台積電選定布拉索斯郡設新半導體園區 投資226億美元 | 財經中心 | 財經&nbsp;&nbsp;風傳媒",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.7,
+      "companies": [
+        "台積電"
+      ],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1xdzZhRjMybUxGN012UW1hZHNSdFhudU5hOXpSWEItR0NEbTBva2tfSjRmaS1oTHJSY2NzVE9STDVLYnpMQktubG1lMWtMdw?oc=5"
+    },
+    {
+      "id": "rss-ffbee412e89e",
+      "date": "2026-12-16",
+      "time": "09:02",
+      "added_at": "2026-12-16 09:51",
+      "title": "英鎊因疲軟就業數據走弱，交易員為英國CPI通脹數據公布做準備",
+      "summary": "英鎊因疲軟就業數據走弱，交易員為英國CPI通脹數據公布做準備&nbsp;&nbsp;FXStreet",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQmJmSWh3bjZ2QUY4V2VsQ08yazhtNVFCM01xR0hIUlNtUmRFeERmV1NRZ0Y5M09yRWFtWFd0a19nTWNESDFtcjVZR016MW5oWmtQdFpJTkxhRzB3V3RvdDlnVkdQd0E3UnppRENvcEFrTjJIWTBXUXBHZk5EX09mblVIM05uSnhYSjY4ZVJsai1RT1dwZ0ZGRnBBcmVfYzlWZmNISkJWTE5rVEIwWlpTc2FaQkRHUVl0SXYxc2E3SkZQeWFBcWNETEs2ZDZkVnd2dkZ6MDR3Znk5VjF6dFU4SG9penZMTTZf?oc=5"
+    },
+    {
+      "id": "rss-c6940ff76780",
+      "date": "2026-12-16",
+      "time": "01:57",
+      "added_at": "2026-12-16 09:51",
+      "title": "美核心PPI攀高通膨壓力大| 全球財經| 全球",
+      "summary": "美核心PPI攀高通膨壓力大| 全球財經| 全球&nbsp;&nbsp;UDN",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KaXdpTUkxaVFSdVhkeWV3ZFRaRlphUEQ0cjNJZVVEZEFjcFp3LWNOQXpvVmxqanBicnpQVGs1cnhZaHd6OHZvV2hOcS1wNlBh?oc=5"
+    },
+    {
+      "id": "rss-05b5e74bf6f7",
+      "date": "2026-12-16",
+      "time": "03:18",
+      "added_at": "2026-12-16 09:51",
+      "title": "加拿大公債殖利率漲跌互見，市場消化美國PPI數據及股市疲軟影響 作者 Investing.com - Investing.com 香港",
+      "summary": "加拿大公債殖利率漲跌互見，市場消化美國PPI數據及股市疲軟影響 作者 Investing.com&nbsp;&nbsp;Investing.com 香港 - 股市報價& 財經新聞",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "股市報價& 財經新聞",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3NFVMamllQXI5WWhiMGpRUm5oa0NfRXplVjNyRm42TGtrSG91REdZM2FfMG5DUUhSaUJqcG5tay1Pcllrb2ZGSEZRc29LUnZWRE9mM291eC10emxleW15MXlHMUZlLUlOd19yZy0yLTI?oc=5"
+    },
     {
       "id": "rss-4909e332f5d1",
       "date": "2026-12-16",
@@ -255,6 +329,111 @@
       "companies": [],
       "source": "BigGo 財經",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Wd2M2ZHZBZnhVc3hEZmx2NnZlUGoxVUN5VmU5N0t4LVRzdkhOZUVUa3UwZGpjNVF5enZuNGtzRU8yOEhBRFZGZGFBa21qNEdlX0R3UFdPVmZTSlE1SS1qcmlXUQ?oc=5"
+    },
+    {
+      "id": "rss-fdd3cf74a476",
+      "date": "2026-12-15",
+      "time": "16:00",
+      "added_at": "2026-12-16 09:51",
+      "title": "GPT-6.3出圈，直接做出3D遊戲！但為何OpenAI還是難翻盤？",
+      "summary": "GPT-6.3出圈，直接做出3D遊戲！但為何OpenAI還是難翻盤？&nbsp;&nbsp;鉅亨號",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "鉅亨號",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBGQk5rSGEwR2J6WFRsUG1DMmZrMHFmM2hCQkZkbFpiS3hpazZXeWU1czVySzNrUEhoeHhaSUxOT1pzcnZwR0tzdw?oc=5"
+    },
+    {
+      "id": "rss-9383df0f30b3",
+      "date": "2026-12-15",
+      "time": "17:37",
+      "added_at": "2026-12-16 09:51",
+      "title": "輝達暫停向中國出貨對台積電與台股大跌的最新影響 台積電收2000元",
+      "summary": "輝達暫停向中國出貨對台積電與台股大跌的最新影響 台積電收2000元&nbsp;&nbsp;蕃新聞",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "輝達",
+        "台積電"
+      ],
+      "source": "蕃新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92UTdoRnFsY002bmgtdXA5eXpiS3VOZjdLeTFpWmNvWmlMNHFqREJPdzJoSXZHUWZQa0k0Nm9EbGJJWDBmWmp2ZEU4b3lSNDJwVWc?oc=5"
+    },
+    {
+      "id": "rss-1f06f03c90b9",
+      "date": "2026-12-15",
+      "time": "01:38",
+      "added_at": "2026-12-16 09:51",
+      "title": "川普才誇關稅有功 習近平G20接著反駁：保護主義養不出新產業！",
+      "summary": "川普才誇關稅有功 習近平G20接著反駁：保護主義養不出新產業！&nbsp;&nbsp;鉅亨網",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5fOUtMbU15UDc5SjVPV21SdUxlZDI5NUF5d1BjYWVuUVBfaG1YYUFHYktHS2hmOGkzQjJXNUU3c2NLRzg4Yk5yTURlNDJLanc?oc=5"
+    },
+    {
+      "id": "rss-5840ad481405",
+      "date": "2026-12-15",
+      "time": "11:31",
+      "added_at": "2026-12-16 09:51",
+      "title": "台積電又被川普點名！專家：贏家是魏哲家和台灣供應鏈",
+      "summary": "台積電又被川普點名！專家：贏家是魏哲家和台灣供應鏈&nbsp;&nbsp;三立新聞",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [
+        "台積電"
+      ],
+      "source": "三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9zSUR0MVljOGtYcFVNX21BRDBGWUdNWFRuX2dJMWJsT2xTVjZPYXo2SGkxOF9Ra2trT3JodnNiRTlPSGRZOWxvd0pqWQ?oc=5"
+    },
+    {
+      "id": "rss-5f7a81d585ff",
+      "date": "2026-12-15",
+      "time": "06:53",
+      "added_at": "2026-12-16 09:51",
+      "title": "G20邁阿密峰會開幕 川普力讚關稅帶來繁榮、習近平批保護主義",
+      "summary": "G20邁阿密峰會開幕 川普力讚關稅帶來繁榮、習近平批保護主義&nbsp;&nbsp;品傳媒",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "品傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MUUJ6S2Zvc1d2TXdHaDQxRWVoU3BLM3VJbk9UM2FNMG1QMTcxV3JnM051TWNEemJSZFFiMzA0REZiSVdXUTlrTEVCbFFKVjA?oc=5"
+    },
+    {
+      "id": "rss-4b54d2ccdc7f",
+      "date": "2026-12-15",
+      "time": "21:37",
+      "added_at": "2026-12-16 09:51",
+      "title": "記憶體價格可能在 6 到 12 個月內見頂｜Ted Zhang｜MTS",
+      "summary": "記憶體價格可能在 6 到 12 個月內見頂｜Ted Zhang｜MTS&nbsp;&nbsp;BigGo 財經",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "AI 資料中心建設",
+      "score": 0.0,
+      "companies": [],
+      "source": "BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MR1QtdFhUWG4wd1Z2dkJVWER5VUJvQ1pKOGRFRGxKQWtQaEVWRGlvRy1rR0trUVRpZUROclhaR3l5UDZMa1d2T0RRZ2lRb2dlckhIUk9LMXNwcW8wZXVoS2hQbw?oc=5"
+    },
+    {
+      "id": "rss-2f4ee9cb7b2e",
+      "date": "2026-12-15",
+      "time": "11:37",
+      "added_at": "2026-12-16 09:51",
+      "title": "開源模型將超越前沿實驗室｜Simran Singh｜MTS",
+      "summary": "開源模型將超越前沿實驗室｜Simran Singh｜MTS&nbsp;&nbsp;BigGo 財經",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "AI 資料中心建設",
+      "score": 0.0,
+      "companies": [],
+      "source": "BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nRDVaaWtoZnczdkFlczF2b2NnazgxdGZfdGd2VEp6MmhrSnFJRnFMUVJqVXFpZzNzOFN0U1I1ei12RmtPS0dGTkZhZXE4NDdlSUhzV29tVHRrNy1GVkxCdW5Fcw?oc=5"
     },
     {
       "id": "rss-5f1240842958",
