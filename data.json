@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 19:21",
+  "updated_at": "2026-12-16 20:07",
   "range": {
     "start": "2026/12/12",
     "end": "2026/12/16"
@@ -15,20 +15,158 @@
   },
   "events": [
     {
-      "id": "rss-cbdc82638c94",
+      "id": "rss-2527d0514746",
       "date": "2026-12-16",
-      "time": "01:02",
-      "added_at": "2026-12-16 19:21",
-      "title": "輝達暫停中國AI晶片出貨，美關稅恐升20%",
-      "summary": "輝達暫停中國 AI 晶片出貨，美國關稅恐調升 20%，中美科技戰再升溫。",
-      "rationale": "利空。出貨暫停直接衝擊輝達中國營收，關稅若調升將進一步推高成本與供應鏈不確定性；關稅幅度未經公司證實。",
+      "time": "19:31",
+      "added_at": "2026-12-16 20:07",
+      "title": "亞馬遜下單還拿認股權！意法半導體接數十億美元訂單 潛在持股達4.3%",
+      "summary": "亞馬遜下單還拿認股權！意法半導體接數十億美元訂單 潛在持股達4.3%&nbsp;&nbsp;鉅亨網",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.7,
+      "companies": [
+        "亞馬遜"
+      ],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBuSy1tZy1GSGhzX00wazB2bE5NemE2QklIdkRUTjVCaE9RZm4tUWZVRU9RanpmM3l6S05SaVB4RWJJeFVWdjhXT0gzWFpBaE0?oc=5"
+    },
+    {
+      "id": "rss-4909e332f5d1",
+      "date": "2026-12-16",
+      "time": "05:30",
+      "added_at": "2026-12-16 20:07",
+      "title": "G20》關稅政策與習交鋒 川普大讚台積電投資美國",
+      "summary": "G20》關稅政策與習交鋒 川普大讚台積電投資美國&nbsp;&nbsp;自由時報",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
       "category": "重大政治人物與政策",
-      "score": -1.5,
+      "score": 0.7,
+      "companies": [
+        "台積電"
+      ],
+      "source": "自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Zc0dzUGw2X2ZGUTZRQlhSY0hGNkRCcWt4Rm1ud2RGajQ1ZUhlV254c0FORnN0cnp0MmNpYVNkaXRqN0VaRk1NVVRzZFNDY2U3elBZNl9fN1FoWUdj0gFiQVVfeXFMTkZwVU1EOWtPRVI0Tm1taHhoMkZPNkdmZjVSTDd4NjdKUWg5VnB6Q2wybFBfRFNLcXBmQXR5NUJNT25INjlIM3pzTDkxODFUXy05dDVGWXFFS3hNVERicndXNWc?oc=5"
+    },
+    {
+      "id": "rss-034b892363cc",
+      "date": "2026-12-16",
+      "time": "07:52",
+      "added_at": "2026-12-16 20:07",
+      "title": "12／16盤前｜輝達落難免驚！甲骨文、博通前景光明AI台鏈大盤點- 證券",
+      "summary": "12／16盤前｜輝達落難免驚！甲骨文、博通前景光明AI台鏈大盤點- 證券&nbsp;&nbsp;工商時報",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "輝達",
+        "甲骨文",
+        "博通"
+      ],
+      "source": "工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhSFI0TjFLem0xQlVaQXZ2akx6N0hZa0x4S0tfajY4OUVkRlh5WndVbGlkbmhITmFNMVo1bTVTU3lITG12UlUzNVBvRzhTWll4YXU5NnI1aUh2M28yLWlz?oc=5"
+    },
+    {
+      "id": "rss-c260d8dfe0ea",
+      "date": "2026-12-16",
+      "time": "04:57",
+      "added_at": "2026-12-16 20:07",
+      "title": "【即時新聞】甲骨文(ORCL)財報亮眼股價狂飆10%，AI基礎設施強勁需求引爆市場行情",
+      "summary": "【即時新聞】甲骨文(ORCL)財報亮眼股價狂飆10%，AI基礎設施強勁需求引爆市場行情&nbsp;&nbsp;CMoney投資網誌",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.7,
+      "companies": [
+        "甲骨文"
+      ],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeEZudjdZd3dpb0M0SC11aG1taG9vSnV3OGxYb0k3QmQ0MnpPR0UxaUkwNHIySUZ2bGhhVVRTRjdLMTZTMUQwYTQtTGZYTm1Hd2hnRU8tVlRYLWptWGRydHlWUzh6NmkzdFoxWW1RRks2ZU9LYWVUcEpvdWdEa0N0Z19MYm9OeHJRaHpXczNtbnQ?oc=5"
+    },
+    {
+      "id": "rss-634997004f39",
+      "date": "2026-12-16",
+      "time": "08:40",
+      "added_at": "2026-12-16 20:07",
+      "title": "G20 川習會談了什麼？2027 美中關稅、晶片管制與台灣供應鏈全解析｜股市話題｜豐雲學堂2026 年 12 月",
+      "summary": "G20 川習會談了什麼？2027 美中關稅、晶片管制與台灣供應鏈全解析｜股市話題｜豐雲學堂2026 年 12 月&nbsp;&nbsp;永豐金證券",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": -0.7,
+      "companies": [],
+      "source": "永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxPVVljemt2Y3NBdFN6SnhTb1kxZG04UHo2Y1FWZ2JsNGtJcXBpWVNDQlVUY1piNXk0YUkyNF81MDdudzRQZm9nVmtnV21aQTgwS1dFVi1QNDdZTXVrX2NUQW9zel9GR1FYdExGdmUxdXFlUTZnX2plNXpGdm5LbVRDd21EZ3d6YnJlY01Sc2I0LUpzNHFrbmVGNVFlY3k1Vzlfb2N5aVh4N3NMVHNwUU5zY1BoM2dzczZZcURJUm1XenR4TjBROXNFd0NxZmdSRWVJNGNOY0tBc1Q3dkJ6d2RuYWRBSFJsM1U1YlppQjluejhjYUxfTHp1eGY2XzJjMVg3aHZmcXhObTZXSGR1bXF0Z1Q0S3l3N05MX19BbVRfT2lRVGI4RDVCYUZsUHlOYUw1d0szZi1JQjVpclpZcXppb2dQN0VBV09HUjhXMGNaa0VpTVJ6bE5xU2xKQ1lDRUVrQkNibG8tUHJfQkwyeDBTc2l1WUtOcmFET1pDc1pudUZ3WkRfejRlcVNsRkRud0FxcE1jYzJPRmd5WHVtQ3plQk5BTE1yQnNmUWdSVDZwY1RFYTFleVpWUUg3ZENUSWJoTldoZEREdmtiaVJDbjZCMUNFNUxGc3hhOUhhUw?oc=5"
+    },
+    {
+      "id": "rss-558a369a1c50",
+      "date": "2026-12-16",
+      "time": "08:31",
+      "added_at": "2026-12-16 20:07",
+      "title": "游庭皓的財經皓角. . 2026/12/16(三)輝達破底危機!緩跌要人命?外資大撤退 內資沒信心 央行如何接招?【早晨財經速解讀】\n\n開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。\n參加財經皓角總經訂閱：\n財經皓角會員 https://yutinghao.finance \n\n我的粉絲專頁 https://reurl.cc/n563rd\n網站參加會員手冊 https://reurl.cc/rvvqAr\n如有疑問，歡迎來信 jackieyutw@gmail.com\n\"\"\"\"\" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D \"\"\"\"\" (不提供退款服務)\n\n《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。\n\n免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。",
+      "summary": "游庭皓的財經皓角. . 2026/12/16(三)輝達破底危機!緩跌要人命?外資大撤退 內資沒信心 央行如何接招?【早晨財經速解讀】 開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事 。 參加財經皓角總經訂閱： 財經皓角會員 https://yutinghao.",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "各國金融體系",
+      "score": 0.7,
       "companies": [
         "輝達"
       ],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQWdma2lEVW9RSy1JczNac2hEN3hOZEhLcjJ4UXRWWlY4UGhZV2d2QzdEcWd1SDg3dnFKLUF4RURmYnlLZjRiZk9yTnZuRC1oVEZqYmhaM1pFSUZZOUktNlNuZDJDSTVsMmtRZXQwanlKU0lLRUIxdF9jVnVQR2dFQmtScHQyLUdPdWM5V2tHQVk?oc=5"
+      "source": "Facebook",
+      "url": "https://news.google.com/rss/articles/CBMiqARBVV95cUxOQkRVUFY1eTlzMVUzbGtJNFFsdzFCTmxLakIxSVJEYW1icndEcEJMQWp4Z0JxWktESWNmeXE4QXd4YnR6R1NlaGVqU0F3azByb2cxTWVsTkVHNmN5c0gwSkdYWC1TeVRaMS13dXZfUl9pTFloWVVpYktCMGJjVUp0X2R1cmExTHc3WFA5b2FaTnAxd0pHUzRuZjB1X2NEdHJBbERJNTdGc3JlLURFYTIweVJOTnZYaVFvQkpFM0YxV3R1bEdlWkxCTTRsOUtZczAwUkFkRG52V3l1SlVrZDBJOUo5NEVLODRXQlJwNXFCVHBiTHhGTUwwRWVOLU5XYU51R05QOHoxNFJPWGFBeDMwQW9LM0dCeG43TzhYTW5pNjRaLUp5eUJDTDRDY2EyWGRKYWZqazE5THBlZnVUUTRiTDhxcHRIWENqYU5KajFodTNPdTdxLVBZMmc4T1M0NEpTYXdNSjMtVjJuNFVFUkc3VFJoa01nOGZ5VnQzSzdXWVJkWnNDdnZ2cnViVjJIUWhSbHVFS2FFMXg3dnBvazFGNXRSUTR5RXdVdC1ab1Npcm1xb0l1bFlBb002RUZYLXBGWDVWa2RrbzN0cnczNnpBdnlFUkhYenAzbFZhdzMzeHJhaXFSZHVsX3VmbmJBMG54ZFE4RjdkSExPWUptQVhDNWZkMFZuWXBrWF8zZldPUXRfeExrX3NmT1U5MEk3WllnRk1GM1BCOFI?oc=5"
+    },
+    {
+      "id": "rss-8a98f655fecd",
+      "date": "2026-12-16",
+      "time": "12:42",
+      "added_at": "2026-12-16 20:07",
+      "title": "美國核心PPI超預期，11月通膨升溫，美聯儲利率路徑面臨什麼變化?",
+      "summary": "美國核心PPI超預期，11月通膨升溫，美聯儲利率路徑面臨什麼變化?&nbsp;&nbsp;EBC Financial Group",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.7,
+      "companies": [],
+      "source": "EBC Financial Group",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SdFd0aXdyQkZ3TVJyZ2xnU2FSRjlKbU9lci0xR2NqTGZVdUJOWC1acEVicTV2ZzJ1YmlmQzdlV01leGxwMVB3WGdBUTlYMFl5RGZRVQ?oc=5"
+    },
+    {
+      "id": "rss-001073873cdf",
+      "date": "2026-12-16",
+      "time": "09:14",
+      "added_at": "2026-12-16 20:07",
+      "title": "美國 AI 大廠加速海外建設，Anthropic 再租澳洲資料中心",
+      "summary": "美國 AI 大廠加速海外建設，Anthropic 再租澳洲資料中心&nbsp;&nbsp;TechNews 科技新報",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "AI 資料中心建設",
+      "score": 0.0,
+      "companies": [
+        "Anthropic"
+      ],
+      "source": "TechNews 科技新報",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc0dLMjRlaTZ4cUhadUFyTHFrcG9SbF9IZEIwN2NRNlRDRXRvc3FnZ0E4WWxUXzhISlRyUXpwSkpaVS1XNGNubGo4cXY2NEo3MEpQOUt0WXJhc3BsSXFpNTBVQnYxU3pVbm5sNmY1YjBuWk5XdE9peHFka2oxempnQ1RXX25aa2xfdVhMZkhwQk15U05uT2oxdWN4S1o?oc=5"
+    },
+    {
+      "id": "rss-4c13e769e123",
+      "date": "2026-12-16",
+      "time": "13:33",
+      "added_at": "2026-12-16 20:07",
+      "title": "美元/日圓價格預測：果斷突破162.14後，上揚可能延續",
+      "summary": "美元/日圓價格預測：果斷突破162.14後，上揚可能延續&nbsp;&nbsp;FXStreet",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "各國金融體系",
+      "score": 0.7,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLUdmV0FIYVEzVm5kUEtad0JHX3NDWTZLWi10d3VFTXF1X0duWGhndlFqeTl6NVI3bGtZbGtoN3lVUDJFQjRIM0tpdTZSaTZEYU94eTE1akpZQXF6UXNuaWVOMGxvMDNHNTdmem1QSEVDdlA3Um1pLTJVellRa3hxemJYRGJ4VlhUNzcyUHBORFVKaVd5MkpUTUlDSDd3N0QzSUJXWEpVTUF5SWRadzNOemttS3hrcDkzREVZejBB?oc=5"
+    },
+    {
+      "id": "rss-611de398588e",
+      "date": "2026-12-16",
+      "time": "00:00",
+      "added_at": "2026-12-16 20:07",
+      "title": "11月生產者價格錄5個月來首次下跌因汽油價格下滑財經新聞Financial News",
+      "summary": "11月生產者價格錄5個月來首次下跌因汽油價格下滑財經新聞Financial News&nbsp;&nbsp;AAstocks",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": -0.7,
+      "companies": [],
+      "source": "AAstocks",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNX2lqYllnTGRKd2tra0QyTFV3Z21RTk11QnNCVmtzU25NWWM4d0dhblp4eUFzRE9aUERBdGFLakQyb1VVeE9jd1pJSEFwZ2NoZHdoQkRRemw0QW9BSmpYUUhDeVNiMHJyMUVZeDRVeW42R3ZaMFRfM1lnQWhiSWJVM1R0cjFMUQ?oc=5"
     },
     {
       "id": "rss-b223c3af9594",
@@ -767,6 +905,34 @@
       "companies": [],
       "source": "BigGo 財經",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Wd2M2ZHZBZnhVc3hEZmx2NnZlUGoxVUN5VmU5N0t4LVRzdkhOZUVUa3UwZGpjNVF5enZuNGtzRU8yOEhBRFZGZGFBa21qNEdlX0R3UFdPVmZTSlE1SS1qcmlXUQ?oc=5"
+    },
+    {
+      "id": "rss-5f1240842958",
+      "date": "2026-12-15",
+      "time": "21:36",
+      "added_at": "2026-12-16 20:07",
+      "title": "Fed升息壓力難消！美國11月核心PPI月增幅達預期兩倍",
+      "summary": "Fed升息壓力難消！美國11月核心PPI月增幅達預期兩倍&nbsp;&nbsp;鉅亨網",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": -0.7,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5YZlNLRlREenJuZ3I1ckdTWmZBaHpHcmJKeVhJaTNSZThOaHVhRmlpdGxiMklOeTVGUG4tWWJtOUVUX29RRW9fRktRQy14YXc?oc=5"
+    },
+    {
+      "id": "rss-955b0a48f736",
+      "date": "2026-12-15",
+      "time": "05:36",
+      "added_at": "2026-12-16 20:07",
+      "title": "川普G20演說力讚關稅政策　習近平稱處理貿易失衡應擴大合作",
+      "summary": "川普G20演說力讚關稅政策 習近平稱處理貿易失衡應擴大合作&nbsp;&nbsp;自由時報",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": 0.7,
+      "companies": [],
+      "source": "自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRbV96bDZiNk1DZ3lJeElFa3lwdnNvLWZuN2JkcUEwcUhwZXk4MUsyVWhTWnhULUhKdXg1eG5xb29seEl3UWxNTHhpazRPbUJvb0NIdm5GNXQxQ3BXMTRSS0gwemJWZ9IBa0FVX3lxTE9IdUpZRkVJeHRMbmVTSVNmeXBtZXhPT1lUcU5pS1lhYm9TdFhUWHlsR1AtUHdkWHJ5UE90WUlCRkRrTGVBNGxRY2stRVBGSmM2bjZoVUtVV3paOVhXX1d6S2JfTnI3d2lkcm9B?oc=5"
     },
     {
       "id": "rss-25449d2d4ee6",
