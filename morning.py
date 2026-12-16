@@ -423,6 +423,9 @@ def build_report(data, now=None):
         if "盤中" in article or "盤中" in headline:
             print("morning: 文章出現盤中字樣，不合格")
             return None
+        if any(k in article for k in ("_label", '"headline"', '"article"')):
+            print("morning: 文章混入JSON欄位，不合格")
+            return None
         for sec in ("【昨日主軸】", "【四大市場】", "【今日展望】"):
             if sec not in article:
                 print(f"morning: 文章缺 {sec}")
