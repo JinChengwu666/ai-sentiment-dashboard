@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 06:16",
+  "updated_at": "2026-12-17 06:53",
   "range": {
     "start": "2026/12/13",
     "end": "2026/12/17"
@@ -139,20 +139,114 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-1ddf3bf92883",
+      "date": "2026-12-16",
+      "time": "23:09",
+      "added_at": "2026-12-17 06:53",
+      "title": "Anthropic股價創新高",
+      "summary": "美股早盤美光領漲！Anthropic股價創新高",
+      "rationale": "AI公司股價創新高反映市場對AI技術前景樂觀",
+      "category": "財報與資金流",
+      "score": 1.5,
+      "companies": [
+        "Anthropic",
+        "美光"
+      ],
+      "source": "Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNN0poNTRJb19qenBSWmdrVnNwbnVGZ3pPNlhHcE9pamFXRW5NYTgzWE9BRUV2aHczbU1GSmVyWnlxVGpUaWozeUtmN2l3UlpiZExhaVJuXzlwclBwWVFLT24yckJZM255b09LXzdHRXp5dmRzbzBpVnRqQWNTQ2FVZnJiYXB0dWpwTnFyYi0tR3BrQ0owYkI1ZDNJSmNmTWx4YXdTdTVaSHJPYm42TnA5ZEFGMUhzMDlhZzd2eGI2VnA1WUlwSzBnU2NEeUtycEpXWUJmNExGNGZXaUh5ZTN4R2JVdGhScHpfQndvQ0I4SWJoUXB0X2F6WnhLMDI?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-8a98f655fecd",
+      "date": "2026-12-16",
+      "time": "12:42",
+      "added_at": "2026-12-17 06:53",
+      "title": "美國核心PPI超預期通膨升溫",
+      "summary": "美國核心PPI超預期，11月通膨升溫，美聯儲利率路徑面臨什麼變化?",
+      "rationale": "通膨升溫可能導致利率上調，增加AI企業融資成本",
+      "category": "統計數據",
+      "score": -0.8,
+      "companies": [],
+      "source": "EBC Financial Group",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SdFd0aXdyQkZ3TVJyZ2xnU2FSRjlKbU9lci0xR2NqTGZVdUJOWC1acEVicTV2ZzJ1YmlmQzdlV01leGxwMVB3WGdBUTlYMFl5RGZRVQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-bf4c13779751",
+      "date": "2026-12-16",
+      "time": "18:01",
+      "added_at": "2026-12-17 06:53",
+      "title": "2027 JOLTS數據發布時間確認",
+      "summary": "2027 JOLTS數據公佈時間定了嗎?職缺和勞動力流動調查什麼時候發布?",
+      "rationale": "勞動力數據影響經濟預期，對AI產業間接影響微小",
+      "category": "統計數據",
+      "score": 0.1,
+      "companies": [],
+      "source": "EBC Financial Group",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5UUVSLXBXTEswbFNSNUtrVEUzMXMtOGwybVlJRkdWenNobWtlMzBaYVR5SDI5dGJxbUt1Uk9aazJjM21DRkhSUUhaa09qV2V5aDRhLQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-6fba734efda8",
+      "date": "2026-12-16",
+      "time": "09:35",
+      "added_at": "2026-12-17 06:53",
+      "title": "比爾艾克曼看好2027市場風險",
+      "summary": "比爾艾克曼（Bill Ackman）是誰？曾三次精準預測，他看好2027 卻警告「市場像賭場」｜美股觀察｜豐雲學堂2026 年 12 月",
+      "rationale": "市場評論未提供具體AI產業實質資訊，屬中性",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxQMi0wWEFrdlVXMmJES0g3RXk5QjdXM09ydjhrZHBHalk2QnZvMG96UFNYRUNfSDA5V0dTb290N3dXNGt4aGc3RzlNakgyWVZIWkVqcXcyQ0tGeEpwMWlXLXZrNFhWb29UcDREcmxfRjcwNVdQYzIwMXQ3a2gwUHYxRVk1dFhsT1NKSWVqZ0p0ZnkxVVRXNWxDV0k4VW1hVFJZVkRON1h3Y0hvZ0xsYVcxaVdjYWxld1R2RWpGOGNrWjVpRHk4bk82c1VQZWtoVGZ2Yl9PNE9CLVhsU1hUMUhIaUFqX196djBCTWRlZVdna3M0aEwyNjN3eUtRaDJ3ZWc3MFV6ZDB5LUZFeklyN3RaRHlZT0RTR3VLSi1TcnR5YzJCbkZ3WWhtTjJYN3RmeElCbEtKQkl3UEdVTk1JNXBYWk5UYzJ2eDNXZlY5RmJMVV9TT2c2Sm5jM2xiMEpsYWRPTV9QZHF3b1hYSjAyQVV3Sk52ckluSDhlMFNaRTlaVFlEMmtsRVhEcW9KTjZJVGljT1kyVzNHb0owSnd3VXY4UkhlRGtrTGpqNXMxU2pOUzJoOEVybkh2TGVmQUhHOUhlaW95c3UzUjBHU0hTaFU2dHpNOG1pVDFjbGRSSG5iWjNlV1YwN1Y0a2dyZllvUlljZXQxdnVZaDg?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-66b5c0f8dd09",
+      "date": "2026-12-16",
+      "time": "16:49",
+      "added_at": "2026-12-17 06:53",
+      "title": "美元漲勢持續黃金下行",
+      "summary": "在聯準會押注和伊朗風險背景下，美元漲勢未歇，黃金似乎面臨下行風險",
+      "rationale": "美元走強可能增加AI企業外資成本，屬利空",
+      "category": "重大政治人物與政策",
+      "score": -0.2,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQU1iZkkzNC13X1ZlWWh5TzJiR2F2WTJCRTdEQ0hWeHhiVUx3LXF4NnhUVl9RWkFpeUs1blgyZVdFbXJaNXFiblFyeWZKRVhlckYyY2trSE1nLVFCbHNZYzlHUDBqaDJsNXhfc2dNX0tUS3hfRm1JR1B6WWpKbC11dVQ4czd3bU1QNlhab3EyT0Z4Q2FfRXZZTVJYWFA3R19MOXZJQkNhM28wb2FfbkZOSzBrRDNHa2lpTVVYOGs3UTFzaElMcm5oNWI1elp0eElSTzZ6eTJtTDdURUd0bUNOYXk5ak9MNGFLNEZHa3h3?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-16f6c4341494",
+      "date": "2026-12-16",
+      "time": "07:11",
+      "added_at": "2026-12-17 06:53",
+      "title": "美股AI權重股回檔受避險潮影響",
+      "summary": "美股四月以來最差收盤！能源暴跌、油價探底引發避險潮、AI權重股回檔",
+      "rationale": "避險潮導致AI權重股回檔，反映市場風險偏好下降，屬利空。",
+      "category": "重大政治人物與政策",
+      "score": -0.8,
+      "companies": [],
+      "source": "CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zbkVNZHFUWW5Wem9vNGVrcUVPMG1CSGNxN1E3RElyMFM0Vms5c3RBbkpWWG1NVUdubTVjZU95c3JyaWE1VWpwNExWN053OTNsZERiaGhfTF82cFNQNDZXRnRhdG5ORUE?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-b1ff96d83187",
       "date": "2026-12-16",
       "time": "09:08",
       "added_at": "2026-12-17 06:16",
-      "title": "台股跌破3萬6大關！早盤重挫逾9百點 台積電失守2千元",
+      "title": "台股重挫台積電失守2千元",
       "summary": "台股跌破3萬6大關！早盤重挫逾9百點 台積電失守2千元",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "rationale": "台積電股價重挫反映市場對AI相關半導體信心受挫",
       "category": "重大政治人物與政策",
-      "score": -0.7,
+      "score": -1.0,
       "companies": [
         "台積電"
       ],
       "source": "民視新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtQTdKT0xEbG5kMUJnUkFuZENGRFVlcGoyWV9VYUlJNndodWdSS1BpckwzQVJDOUd4LU93RDlZMHo3UGEyTGo5UklYb256bjVGc2xYMVREaFlRSXdybTlKLQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtQTdKT0xEbG5kMUJnUkFuZENGRFVlcGoyWV9VYUlJNndodWdSS1BpckwzQVJDOUd4LU93RDlZMHo3UGEyTGo5UklYb256bjVGc2xYMVREaFlRSXdybTlKLQ?oc=5",
+      "judged_by": "model"
     },
     {
       "id": "rss-38f16c7813bc",
@@ -167,36 +261,6 @@
       "companies": [],
       "source": "AAstocks",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tVTVQbVdGOTJhQmg5VFVzWHAwZnJ2Q2Y1ejROSUR4b0xKTnM2UFVzcHR0aFZEYjNpZndSTmNEMnFpazQ5SjJyeWRudnBWM2ZlQzNJNUk4ZHB0WGFGYnJ1R3pZUHJfSzhueGluUno2Ty0?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-10080e59ff03",
-      "date": "2026-12-16",
-      "time": "19:48",
-      "added_at": "2026-12-17 06:16",
-      "title": "聯合國調查俄羅斯強迫烏克蘭兒童再教育違國際法",
-      "summary": "聯合國調查：俄羅斯強迫烏克蘭兒童接受再教育違反國際法",
-      "rationale": "與AI產業無直接關聯，未經證實",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "metrohk.com.hk",
-      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQTXEzWWx0MllXWnZmbHFqQWQwU3FSaGR1TjhJa0tyUUYxMXhlSTNPaGYwRDk0dzRoR25Sd3gxNVlUSDlZVDQyb0p0Tm02X2RzV3dRSUNVZXA4TVZZZ1ZMcWQ1SXNCd3RGaXNvUURWVkJ1eUpkdmZaNHR5eHBRV3pfWWs0UGJIZDIxTU02X3IzUWpYSTYxV2tud1VMb21BaU1EX2ZBUXowLUwwd19aM1JpbjZwRVdIMGZ6a2FNUVBVYnRwNlhuLUlvNXlxYVJyZExiOGxramdyY2hhWUEzRVA4aVp4bW4zTzh6THUxLUdJajhlMFZJX2c2aUszMWdVc2ZMUVVtbGZWTmNNSDJaaVNxeWpDVWZVREZ5SXJpaG5hN09EeHNiTmgzSHJZdTZJYWpPUHktaktiUEYyQXNtd256ckgzUU82Rmdyd0d5OXh0RG41SERtYlMwUldaTXN4bnY5RnU1S3owcTBvMXJCd0RYeHhwRUREeVhCRUZydEsyalpETm5JVTNiaEZ3WQ?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-732fa244b5a1",
-      "date": "2026-12-16",
-      "time": "11:40",
-      "added_at": "2026-12-17 06:16",
-      "title": "台股重挫千點盤中翻紅龔明鑫喊信心",
-      "summary": "台股重挫千點「盤中神逆轉」翻紅！龔明鑫喊話基本面沒問題：大家要有信心",
-      "rationale": "市場情緒波動，未明確反映AI產業基本面",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "民視新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92cUdsNTNxNDlYR3pRbVBWbzFSUlZLN0MwLU1BQ1pLbTl5czB1VWZuTG5pNEgxaDU2T0I4ZlhfYmR3YXJtYlJVWUw3NV9vLUR2R3k3eDVyaUs1bGxhcVhFMQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -1032,21 +1096,6 @@
       "companies": [],
       "source": "FXStreet",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUXVzenkyYW5yNU5nZ1gta0VBUm5CTF9tN2NuZEJnZllrM0NUampmM2QwVllRcVh0elVoYzFtaEJ5M3lVWnJRbUljSHRjV2RIbmhxNkhzNmZ4TEhXa2F6U0xDTUt2ZE1DN2xkZHdzazRQOFlVNEFxNXllYzBhODFOVmhUSWRVVDJtSG5QUWRGbnBmQ1ZnU0otZkFGUTdBZw?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-df3a5b2310fb",
-      "date": "2026-12-16",
-      "time": "16:51",
-      "added_at": "2026-12-16 22:49",
-      "title": "數位資產將主導下個貨幣時代",
-      "summary": "Matt Hougan & Ryan Rasmussen：數位資產將贏得下一個貨幣時代（資產配置浪潮）｜The Rollup",
-      "rationale": "數位資產發展可能間接影響AI資金配置，但無直接產業連結，未經證實",
-      "category": "AI 資料中心建設",
-      "score": 0.1,
-      "companies": [],
-      "source": "BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00TndYYzBGZDNmLUdCUmRfSHdxMUFLN29DbHY1bm5HMlRBZlFMa24yMWQ2U1RRNUhDQS16Skxhd0VhRXFvbmZ1ZWpOc1Q4ZGEwdFlLbEUyVHdSZHlqYXlkQXA0aw?oc=5",
       "judged_by": "model"
     },
     {
@@ -2185,20 +2234,6 @@
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qaDlqUzZGUVczVFM0bVpTT3FJYWZrczlHZzl4QTRkTFBiRkx1Njh6a2ZIcG5VS1Q5RDRpa05yaEo3UHBDeUhfbGJBUl8wMXVnUm5Eck9Td25objBzTGZscGh2bUM?oc=5"
     },
     {
-      "id": "rss-98f6edd8e0e1",
-      "date": "2026-12-15",
-      "time": "07:40",
-      "added_at": "2026-12-16 12:03",
-      "title": "川普連簽美越、美印貿易協議",
-      "summary": "川普在 G20 場邊連簽美越、美印貿易協議，越南取消幾乎所有美貨關稅。",
-      "rationale": "貿易協議降低關稅不確定性，溫和利多。",
-      "category": "重大政治人物與政策",
-      "score": 0.6,
-      "companies": [],
-      "source": "風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15bGVpRzB4ZHZGdm5KQ0pjdWh4aWM4S3ltUTBqUF93X3FDSUFva1NHRVFvMUM3bl9USTRuTk54amFNLVlHc1dlSXVmX05ZZw?oc=5"
-    },
-    {
       "id": "rss-d6225a63179d",
       "date": "2026-12-15",
       "time": "12:30",
@@ -2211,20 +2246,6 @@
       "companies": [],
       "source": "桑幣區識 Zombit",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Rc25xT25wZE5PNTYxeW44UTZBZWpfNzVOTG1GcVBYZGtCaFJhU3ZDa0NORjBLN08tMWFVNWdmZ1FfQUczZmZIbUVxNkpTdkNTZ2VIUHpnNldjQXBuNy00eVY4UDR6NlA1Uy1PTlM4WUpHSC0zWnh6c0Ytcw?oc=5"
-    },
-    {
-      "id": "rss-4e1344fe2c2d",
-      "date": "2026-12-15",
-      "time": "20:37",
-      "added_at": "2026-12-16 11:17",
-      "title": "募資5億美元推AI轉職培訓，挨批難解失業",
-      "summary": "美國前商務部長成立組織募資5億美元推AI轉職培訓，挨批難解失業潮。",
-      "rationale": "中性：培訓資源有助勞動轉型，但成效受質疑，AI就業衝擊仍是政策壓力。",
-      "category": "統計數據",
-      "score": 0.0,
-      "companies": [],
-      "source": "SUN MEDIA",
-      "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxQSE9waWpPVVlHSkZ0ZE5NZXZUblYzaFhzQWNyb19Gb2dkbHEyVkx1bDRqZS1ZX1BPRzhFWHNKQllGbjRfQVBTbjRqTERZVmQ5YmRFcTdwQ21lNXU1QkItaWUteWVDQzJ3NnpWcW9SazJLZDdBSDhNaDlYSERLMU9lMEVLTXJkREh1aHZ3VWE5ejRLM1VjSEtueGhkYXlOaml0bFNYVmFGaFBUcXV1M1F5bUZMX2dXRjN1d1ZoYXFISDY3UXYyU3NwQ2pzRk9ULVpFYWZqZHZBdDR5S3hJU3JYanQ4X2ZVS2ZoUVpFS1k4NkZVWmw5bGRxX0lKRFdSS3dXZ1YyRXB2X2FJN0pCNEY4R0pzcktjZkd5M1ZPd1ltWWc0TUtJb1dOU2REX2taSnRQTGc0U09YZnd6ZkFVdktGeDZnUS12MFdsdjRNSzZCNlVHTEZDd3FKM0VyTldrRV8xOTYxWkg0SEJWUWk5Y3pDSFRuYlJMbWQ2NExFbnRMNXI5dzZJb2lUT2s0NkVYczlBVU5nSDg0eWxueXp1V3BMbXJWSGpPcjdrbjhrSWVQRQ?oc=5"
     },
     {
       "id": "rss-fdd3cf74a476",
@@ -2563,20 +2584,6 @@
       "companies": [],
       "source": "TVBS新聞",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE94RVN0Q3EtN1pUeHNBTjJTYi1BUngwc3o2aUpIZ1lUUTd5aTIycTlDWi1yYjNGLUt5ZzJvSDFiU2xpaklZejQxVnkzVWVzVlU?oc=5"
-    },
-    {
-      "id": "rss-62249b82bf75",
-      "date": "2026-12-15",
-      "time": "19:26",
-      "added_at": "2026-12-16 00:37",
-      "title": "沙崙智慧算力中心動土，AI 聚落成形",
-      "summary": "沙崙智慧創新算力中心動土，AI 產業聚落成形。",
-      "rationale": "台灣算力基礎建設推進，利多在地 AI 供應鏈。",
-      "category": "AI 資料中心建設",
-      "score": 0.6,
-      "companies": [],
-      "source": "台灣好新聞",
-      "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxNTTZWVGEwMHFOTHJTOW5mYk5lZlVlN1VfMUtpWEsyZTdmUllkVlA1bGJfM2htU1NqYkpqNzA0Rk1nOHZpTE52TVZ0d2hFUXFWbEtEUlk5Wm9GQTdVQkxLaHZxeXprdktkSGFWQzg4ZXJFZ1gtWTdWaXh3ODB4MW5sZnd2YnlsVldvZGN6emZENXFOT0JYTGZ6Qkd4cmN1SWZuOGtDOWNHd2M0RDdSUGR3YmZKZEs2c0o2RDhXWVkwRmVzajlSbkxpOU5HcHhNQ0E5UzJ4LVpuOWEzQnl1YnljMHBPaVF3eGQ0Z21JalJrTVF4NW1VeVZ5WF9oRS1ZTk00RnNFVXlKNzNRREhNR1o3S3JyWmdMbV85VFdhVnpiSEdWcHIxVC1CNFlsVHpXQzJDSXdDcHBrcW45NllTS0tsWmpuWm9vclo0VnVXNUFFNmh0ejd0ZXJlSzhRNHZXazA0S3BKSTlkREdQcUtES0I1dzljQ3hJeGU2TXY5SUJhR0k0c2MzejVPZXo5WldOYXU0aXo1VHhKbXQtUGtOYXgyajBrU0VIakJYcEtyYXVhVlFWWTJhM1NydVJka1dKMUJjc2pweGhpWGdhQ0hyTjFDN2ZCQk1NUzROY1dCQXFnY1ZGX0xMWmY4QTRFOWV3Ry1zTW4xS0pPalIyMGc?oc=5"
     },
     {
       "id": "rss-5220a50eb095",
@@ -3064,32 +3071,32 @@
   },
   "market": {
     "gold": {
-      "value": 3678.5,
+      "value": 3676.5,
       "unit": "美元／盎司",
-      "change7d": -1.8,
+      "change7d": -1.85,
       "series": [
         3745.8,
         3743.7,
         3689.6,
         3738.1,
-        3678.5
+        3676.5
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-17 05:38（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-17 06:53（台北時間）。"
     },
     "fx": {
-      "value": 33.106,
+      "value": 33.073,
       "unit": "新台幣／美元",
-      "change7d": 0.32,
+      "change7d": 0.22,
       "series": [
         32.999,
         33.037,
         33.044,
         33.055,
-        33.106
+        33.073
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-17 05:38（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-17 06:53（台北時間）。"
     }
   },
   "sectors": [
@@ -3141,7 +3148,7 @@
     "北韓飛彈升級持續，地緣風險擴大，將影響台灣科技供應鏈。",
     "AI資料中心電力需求攀升，天然氣與電力政策將成關鍵議題。"
   ],
-  "market_updated_at": "2026-12-17 05:38",
+  "market_updated_at": "2026-12-17 06:53",
   "overview_updated_at": "2026-12-17 06:20",
   "morning_report": {
     "date": "2026-12-16",
