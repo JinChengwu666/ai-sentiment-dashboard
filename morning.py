@@ -51,7 +51,7 @@ SYS = (
     "不要任何其他文字，不要 markdown 圍欄。全部使用繁體中文，禁止簡體字。"
     "只能依據使用者提供的事件與指數數字寫作，嚴禁編造未提供的數字、公司、消息或日期；"
     "數字要照抄提供的值。傳聞性事件要標明未經證實。"
-    "指數一律是各市場前一交易日收盤（非盤中或即時價），敘述時不要寫成盤中走勢。"
+    "指數行情段是各市場前一交易日收盤，不要寫成盤中走勢；只有另行標示的「日韓盤中快照」才是今日盤中資訊，日股、韓股敘述可且應先提盤中走勢，美股、台股維持前一交易日收盤敘述。"
     "口吻如專業經理人晨報：簡潔有力、有觀點、有取捨，每節只寫2到3句短句，先結論後理由，不要條列、不要逐則流水帳、不要把所有事件都寫進去；預測用「傾向」「留意」等保留語氣，"
     "不得保證漲跌，不得給買賣建議。"
 )
@@ -135,6 +135,63 @@ def fetch_indices():
                 print(f"morning: 指數 {key} 抓取失敗略過 {exc}")
                 out[key] = None
     return out
+
+
+# 日股/韓股台北 08:00 開盤，09:00 早報生成時已盤中約 1 小時：
+# 內文納入盤中快照（圖表仍維持前一交易日收盤口徑）。
+INTRADAY = [("jp", "日經225", "^N225", "Asia/Tokyo", (9, 0), (15, 30)),
+            ("kr", "韓國KOSPI", "^KS11", "Asia/Seoul", (9, 0), (15, 30))]
+
+
+def fetch_intraday_one(symbol, tz_name, open_hm, close_hm, now=None):
+    """盤中快照：最新價、相對前收漲跌%、抓取時間（台北）、是否盤中。失敗回 None。"""
+    url = ("https://query1.finance.yahoo.com/v8/finance/chart/"
+           + urllib.parse.quote(symbol) + "?range=1d&interval=5m")
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        meta = json.load(resp)["chart"]["result"][0]["meta"]
+    price = meta.get("regularMarketPrice")
+    prev = meta.get("chartPreviousClose") or meta.get("previousClose")
+    if not price or not prev:
+        return None
+    tz = ZoneInfo(tz_name)
+    now_mkt = (now or datetime.now(timezone.utc)).astimezone(tz)
+    is_open = dtime(*open_hm) <= now_mkt.time() < dtime(*close_hm) and now_mkt.weekday() < 5
+    stamp = meta.get("regularMarketTime")
+    at = (datetime.fromtimestamp(stamp, TAIPEI) if stamp
+          else datetime.now(TAIPEI)).strftime("%H:%M")
+    return {"price": round(price, 2), "prev_close": round(prev, 2),
+            "chg": round((price / prev - 1) * 100, 2),
+            "at_taipei": at, "is_open": is_open}
+
+
+def fetch_intraday(now=None):
+    out = {}
+    with ThreadPoolExecutor(max_workers=2) as ex:
+        futs = {ex.submit(fetch_intraday_one, sym, tz, o, c, now): key
+                for key, _, sym, tz, o, c in INTRADAY}
+        for fut, key in futs.items():
+            try:
+                out[key] = fut.result(timeout=30)
+            except Exception as exc:
+                print(f"morning: 盤中快照 {key} 抓取失敗略過 {exc}")
+                out[key] = None
+    return out
+
+
+def intraday_lines(intraday):
+    """只在市場盤中時提供快照行；已收盤/未開盤不混入內文。"""
+    lines = []
+    for key, label, *_ in INTRADAY:
+        v = intraday.get(key)
+        if v and v.get("is_open"):
+            lines.append(f"{label}盤中（台北{v['at_taipei']}，開盤約1小時）："
+                         f"{v['price']:,.2f}點，相對前收{v['chg']:+.2f}%")
+        elif v:
+            lines.append(f"{label}盤中快照：目前非盤中時段，內文只寫前一交易日收盤")
+        else:
+            lines.append(f"{label}盤中快照：資料暫缺（不要寫盤中數字，內文只寫前收）")
+    return lines
 
 
 def index_lines(indices):
@@ -264,11 +321,12 @@ def build_report(data, now=None):
     bear = sum(1 for s in scores if s < -0.3)
     stats = (f"前24小時共{len(pool)}件已判讀事件，利多{bull}件、利空{bear}件、"
              f"平均影響分{avg:+.2f}（正數利多、負數利空）。")
-    allowed = allowed_numbers(ev_lines + idx_lines + [stats])
+    allowed = allowed_numbers(ev_lines + idx_lines + intra_lines + [stats])
     window = (f"{(anchor - timedelta(hours=24)).strftime('%m/%d %H:%M')} 至 "
               f"{anchor.strftime('%m/%d %H:%M')}（台北時間）")
     base = (f"早報日期 {anchor.strftime('%Y-%m-%d')}，涵蓋 {window}。\n{stats}\n"
             "指數行情（統一為各市場前一交易日收盤，非盤中價）：\n" + "\n".join(idx_lines) +
+ "\n日韓盤中快照（今日開盤後資訊，僅供日股/韓股內文使用）：\n" + "\n".join(intra_lines) +
             "\n\n重要事件（影響分正數利多、負數利空）：\n" + "\n".join(ev_lines))
 
     # 單次生成整篇晨報（避免 3 次呼叫重複處理長 prompt，Actions 10 分鐘內完成）
@@ -299,7 +357,7 @@ def build_report(data, now=None):
               "article（全篇300到450字，短句、不要條列，分三節，節標題照抄，每節2到3句："
               "【昨日主軸】只挑最關鍵的一兩條主軸，串連因果與資金流向，給明確判斷；"
               "【四大市場】美股、日股、韓股、台股各一句（句首寫市場名），"
-              "結合指數漲跌（前一交易日收盤）與事件給短線判斷，不要寫成盤中走勢，證據不足就明說；"
+              "日股、韓股先提盤中快照走勢（盤中漲跌%，延續或扭轉昨日方向）再給判斷，盤中資料暫缺時只寫前收；美股、台股結合前一交易日收盤與事件判斷，不要寫成盤中；證據不足就明說；"
               "【今日展望】未來一天傾向、催化劑與主要風險各一句，語氣保留，"
               "結尾提醒僅供參考、非投資建議）、"
               "us_label、jp_label、kr_label、tw_label（各市場短線判斷，"
@@ -327,6 +385,7 @@ def build_report(data, now=None):
         "markets": markets,
         "outlook": section("【今日展望】"),
         "indices": {k: v for k, v in indices.items() if v},
+ "intraday": {k: v for k, v in intraday.items() if v},
     }
 
 
