@@ -197,15 +197,12 @@ body{overflow-x:hidden}
 .morning-market.neutral{background:var(--neutral-soft);color:#7d6527}
 @media (max-width:560px){.morning-markets{grid-template-columns:repeat(2,1fr)}}
 /* 四大市場小卡：每市場一塊，標題+傾向徽章+一句敘述，快速掃描定位 */
-.morning-mkt-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}
-.morning-mkt-card{background:#f8f3e8;border:1px solid var(--line);border-left:5px solid var(--neutral);border-radius:12px;padding:10px 12px}
-.morning-mkt-card.bull{border-left-color:var(--bull)}
-.morning-mkt-card.bear{border-left-color:var(--bear)}
-.morning-mkt-card.neutral{border-left-color:var(--neutral)}
-.morning-mkt-head{display:flex;align-items:center;gap:8px;margin-bottom:4px}
-.morning-mkt-head strong{font-size:1.02rem;color:var(--dark)}
-.morning-mkt-badge{font-size:.8rem;font-weight:900;border-radius:999px;padding:1px 9px;background:var(--neutral-soft);color:#7d6527}
-.morning-mkt-card.bull .morning-mkt-badge{background:var(--bull-soft);color:var(--bull)}
-.morning-mkt-card.bear .morning-mkt-badge{background:var(--bear-soft);color:var(--bear)}
-.morning-mkt-card p{margin:0;line-height:1.7;text-align:left}
-@media (max-width:560px){.morning-mkt-grid{grid-template-columns:1fr}}
+.morning-mkt-list{list-style:none;margin:0 0 14px;padding:0}
+.morning-mkt-list li{position:relative;padding-left:1.1em;margin:6px 0;line-height:1.7;text-align:left}
+.morning-mkt-list li::before{content:"•";position:absolute;left:0;font-weight:900;color:var(--neutral)}
+.morning-mkt-list li.bull::before{color:var(--bull)}
+.morning-mkt-list li.bear::before{color:var(--bear)}
+.morning-mkt-list strong{color:var(--dark)}
+.morning-mkt-label{font-weight:900;color:#7d6527}
+.morning-mkt-list li.bull .morning-mkt-label{color:var(--bull)}
+.morning-mkt-list li.bear .morning-mkt-label{color:var(--bear)}
