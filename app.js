@@ -171,7 +171,7 @@ function renderCompanies(events){
     document.querySelector("#events").scrollIntoView({behavior:"smooth"});
   }));
 }
-function stanceClass(label){ return /偏多/.test(label)?"bull":/偏空/.test(label)?"bear":"neutral"; }
+function stanceClass(label){ return /(偏多|利多)/.test(label)&&!/偏空|利空/.test(label)?"bull":/(偏空|利空)/.test(label)?"bear":"neutral"; }
 function morningBars(rows, unit){
   // rows: [{label, value, text}]，以 0 為中心畫水平長條（陶土紅正、苔蘚綠負）
   if(!rows.length) return `<p class="hint">資料暫缺。</p>`;
