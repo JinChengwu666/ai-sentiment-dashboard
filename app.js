@@ -176,14 +176,15 @@ function morningBars(rows, unit){
   // rows: [{label, value, text}]，以 0 為中心畫水平長條（陶土紅正、苔蘚綠負）
   if(!rows.length) return `<p class="hint">資料暫缺。</p>`;
   const max=Math.max(0.5,...rows.map(r=>Math.abs(r.value)));
-  const W=320,H=rows.length*34+8,cx=150,half=86;
+  // 三欄固定分區：標籤欄 | 長條區（0 為中心）| 數值欄，互不重疊不裁切
+  const W=340,H=rows.length*34+8,labelW=94,valueW=56;
+  const barX0=labelW+4, barX1=W-valueW-4, cx=(barX0+barX1)/2, half=(barX1-barX0)/2-2;
   const bars=rows.map((r,i)=>{
     const y=8+i*34, w=Math.max(2,Math.abs(r.value)/max*half);
     const x=r.value>=0?cx:cx-w, color=r.value>0.05?COLORS.bull:r.value<-0.05?COLORS.bear:COLORS.neutral;
-    const tx=r.value>=0?cx+w+5:cx-w-5, anchor=r.value>=0?"start":"end";
-    return `<text x="${cx-half-8}" y="${y+16}" text-anchor="end" font-size="13" font-weight="800" fill="#4c463c">${esc(r.label)}</text>
-      <rect x="${x}" y="${y+3}" width="${w}" height="15" rx="4" fill="${color}"/>
-      <text x="${tx}" y="${y+16}" text-anchor="${anchor}" font-size="13" font-weight="800" fill="${color}">${esc(r.text)}</text>`;
+    return `<text x="0" y="${y+16}" text-anchor="start" font-size="13" font-weight="800" fill="#4c463c">${esc(r.label)}</text>
+      <rect x="${x.toFixed(1)}" y="${y+3}" width="${w.toFixed(1)}" height="15" rx="4" fill="${color}"/>
+      <text x="${W}" y="${y+16}" text-anchor="end" font-size="13" font-weight="800" fill="${color}">${esc(r.text)}</text>`;
   }).join("");
   return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="早報圖表">
     <line x1="${cx}" y1="2" x2="${cx}" y2="${H-2}" stroke="#d8cbb2" stroke-width="1.5"/>${bars}</svg>`;
