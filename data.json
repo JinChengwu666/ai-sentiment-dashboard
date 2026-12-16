@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-17 05:38",
+  "updated_at": "2026-12-17 06:16",
   "range": {
     "start": "2026/12/13",
     "end": "2026/12/17"
   },
-  "headline": "全球升息與地緣政治壓縮AI產業成長，但半導體政策支持提供短期利多",
+  "headline": "全球晶片政策博弈加熱，AI產業資金受壓但技術進展獲利多支撐",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -139,36 +139,79 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-1ddf3bf92883",
+      "id": "rss-b1ff96d83187",
       "date": "2026-12-16",
-      "time": "23:09",
-      "added_at": "2026-12-17 05:38",
-      "title": "Anthropic股價創新高",
-      "summary": "美股早盤美光領漲！Anthropic股價創新高",
-      "rationale": "AI企業股價創新高反映市場對AI技術的積極評價",
-      "category": "財報與資金流",
-      "score": 1.5,
+      "time": "09:08",
+      "added_at": "2026-12-17 06:16",
+      "title": "台股跌破3萬6大關！早盤重挫逾9百點 台積電失守2千元",
+      "summary": "台股跌破3萬6大關！早盤重挫逾9百點 台積電失守2千元",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": -0.7,
       "companies": [
-        "Anthropic",
-        "美光"
+        "台積電"
       ],
-      "source": "Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNN0poNTRJb19qenBSWmdrVnNwbnVGZ3pPNlhHcE9pamFXRW5NYTgzWE9BRUV2aHczbU1GSmVyWnlxVGpUaWozeUtmN2l3UlpiZExhaVJuXzlwclBwWVFLT24yckJZM255b09LXzdHRXp5dmRzbzBpVnRqQWNTQ2FVZnJiYXB0dWpwTnFyYi0tR3BrQ0owYkI1ZDNJSmNmTWx4YXdTdTVaSHJPYm42TnA5ZEFGMUhzMDlhZzd2eGI2VnA1WUlwSzBnU2NEeUtycEpXWUJmNExGNGZXaUh5ZTN4R2JVdGhScHpfQndvQ0I4SWJoUXB0X2F6WnhLMDI?oc=5",
+      "source": "民視新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtQTdKT0xEbG5kMUJnUkFuZENGRFVlcGoyWV9VYUlJNndodWdSS1BpckwzQVJDOUd4LU93RDlZMHo3UGEyTGo5UklYb256bjVGc2xYMVREaFlRSXdybTlKLQ?oc=5"
+    },
+    {
+      "id": "rss-38f16c7813bc",
+      "date": "2026-12-16",
+      "time": "02:03",
+      "added_at": "2026-12-17 06:16",
+      "title": "生產者價格報告美股大市普遍向下",
+      "summary": "投資者評估生產者價格報告美股大市中段普遍向下- 財經新聞Financial News",
+      "rationale": "通膨數據疲弱導致美股下跌，影響AI相關企業資金環境",
+      "category": "財報與資金流",
+      "score": -0.8,
+      "companies": [],
+      "source": "AAstocks",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tVTVQbVdGOTJhQmg5VFVzWHAwZnJ2Q2Y1ejROSUR4b0xKTnM2UFVzcHR0aFZEYjNpZndSTmNEMnFpazQ5SjJyeWRudnBWM2ZlQzNJNUk4ZHB0WGFGYnJ1R3pZUHJfSzhueGluUno2Ty0?oc=5",
       "judged_by": "model"
     },
     {
-      "id": "rss-8a98f655fecd",
+      "id": "rss-10080e59ff03",
       "date": "2026-12-16",
-      "time": "12:42",
+      "time": "19:48",
+      "added_at": "2026-12-17 06:16",
+      "title": "聯合國調查俄羅斯強迫烏克蘭兒童再教育違國際法",
+      "summary": "聯合國調查：俄羅斯強迫烏克蘭兒童接受再教育違反國際法",
+      "rationale": "與AI產業無直接關聯，未經證實",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "metrohk.com.hk",
+      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQTXEzWWx0MllXWnZmbHFqQWQwU3FSaGR1TjhJa0tyUUYxMXhlSTNPaGYwRDk0dzRoR25Sd3gxNVlUSDlZVDQyb0p0Tm02X2RzV3dRSUNVZXA4TVZZZ1ZMcWQ1SXNCd3RGaXNvUURWVkJ1eUpkdmZaNHR5eHBRV3pfWWs0UGJIZDIxTU02X3IzUWpYSTYxV2tud1VMb21BaU1EX2ZBUXowLUwwd19aM1JpbjZwRVdIMGZ6a2FNUVBVYnRwNlhuLUlvNXlxYVJyZExiOGxramdyY2hhWUEzRVA4aVp4bW4zTzh6THUxLUdJajhlMFZJX2c2aUszMWdVc2ZMUVVtbGZWTmNNSDJaaVNxeWpDVWZVREZ5SXJpaG5hN09EeHNiTmgzSHJZdTZJYWpPUHktaktiUEYyQXNtd256ckgzUU82Rmdyd0d5OXh0RG41SERtYlMwUldaTXN4bnY5RnU1S3owcTBvMXJCd0RYeHhwRUREeVhCRUZydEsyalpETm5JVTNiaEZ3WQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-732fa244b5a1",
+      "date": "2026-12-16",
+      "time": "11:40",
+      "added_at": "2026-12-17 06:16",
+      "title": "台股重挫千點盤中翻紅龔明鑫喊信心",
+      "summary": "台股重挫千點「盤中神逆轉」翻紅！龔明鑫喊話基本面沒問題：大家要有信心",
+      "rationale": "市場情緒波動，未明確反映AI產業基本面",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "民視新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92cUdsNTNxNDlYR3pRbVBWbzFSUlZLN0MwLU1BQ1pLbTl5czB1VWZuTG5pNEgxaDU2T0I4ZlhfYmR3YXJtYlJVWUw3NV9vLUR2R3k3eDVyaUs1bGxhcVhFMQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-bf689e097a70",
+      "date": "2026-12-16",
+      "time": "14:00",
       "added_at": "2026-12-17 05:38",
-      "title": "美國核心PPI超預期",
-      "summary": "美國核心PPI超預期，11月通膨升溫，美聯儲利率路徑面臨什麼變化?",
-      "rationale": "通膨升溫可能導致利率上調，增加企業融資成本，利空AI產業投資",
-      "category": "統計數據",
+      "title": "維瓦能源煉油利潤暴跌",
+      "summary": "【即時新聞】地緣政治衝擊！維瓦能源煉油利潤暴跌51%，高成本原油拖累第四季恐陷虧損",
+      "rationale": "能源業利潤暴跌反映地緣政治風險，未經證實對AI產業直接影響",
+      "category": "重大政治人物與政策",
       "score": -0.8,
       "companies": [],
-      "source": "EBC Financial Group",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SdFd0aXdyQkZ3TVJyZ2xnU2FSRjlKbU9lci0xR2NqTGZVdUJOWC1acEVicTV2ZzJ1YmlmQzdlV01leGxwMVB3WGdBUTlYMFl5RGZRVQ?oc=5",
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRjlieVZvamQzRjluZzctQUF4ZEx2b1JHNDFsbFNTSkNSS1JaWnk0bTJQZTE2b2c3UGdOT2paOFNhS0JkcGZQTXhleGRlUVNWUnNRZkhpYjQ0YmdZU3RzTk1uMUY4SU5tMnYzYnFqQnFueUR5NDdhcGswYVJYOU1ueGlJeG44WWdWUi1wOERSMjM?oc=5",
       "judged_by": "model"
     },
     {
@@ -199,21 +242,6 @@
       "companies": [],
       "source": "自由時報",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1GZThFTGJPSjJkeExveF9pTVdTTnVQdEh6dW0wWnlJUm1yR1FRMzJral9MRk56S3RueTVXaHdfenl3c2xiRExjdzlaYmwybkJ5MHBaWlhQM3c?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-bf689e097a70",
-      "date": "2026-12-16",
-      "time": "14:00",
-      "added_at": "2026-12-17 05:38",
-      "title": "維瓦能源煉油利潤暴跌",
-      "summary": "【即時新聞】地緣政治衝擊！維瓦能源煉油利潤暴跌51%，高成本原油拖累第四季恐陷虧損",
-      "rationale": "能源業利潤暴跌反映地緣政治風險，未經證實對AI產業直接影響",
-      "category": "重大政治人物與政策",
-      "score": -0.8,
-      "companies": [],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRjlieVZvamQzRjluZzctQUF4ZEx2b1JHNDFsbFNTSkNSS1JaWnk0bTJQZTE2b2c3UGdOT2paOFNhS0JkcGZQTXhleGRlUVNWUnNRZkhpYjQ0YmdZU3RzTk1uMUY4SU5tMnYzYnFqQnFueUR5NDdhcGswYVJYOU1ueGlJeG44WWdWUi1wOERSMjM?oc=5",
       "judged_by": "model"
     },
     {
@@ -2671,34 +2699,6 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mRWVIcWlucU16RFRzTnB5bi1uVDJLZ1ZtTm4xaG1nVnZhdnVwY2lQcEw5YWl3MjZfTVJOZFdteGptdWNPeS10X2pCNzdSc0U?oc=5"
     },
     {
-      "id": "rss-aaca5b867466",
-      "date": "2026-12-15",
-      "time": "17:29",
-      "added_at": "2026-12-16 00:10",
-      "title": "亞洲AI榮景催生「科技美元」 分析師：產業反轉恐成美元隱憂",
-      "summary": "亞洲 AI 榮景催生「科技美元」，分析師警告產業反轉可能成為美元隱憂。",
-      "rationale": "AI 資金流與美元連動加深，反轉時衝擊可能放大，略偏空。",
-      "category": "其他",
-      "score": -0.6,
-      "companies": [],
-      "source": "自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Wa3FycUE2RlRrS2pjR20xTXBwNWpHSzdVQlBuTmZlSWdUSERYNk82Ni1tVEtTTWczbFgzV2JVV25TSHdlZjV2ZjRHT0pEank4UjkxOFRLTlFuZmc4anpr0gFkQVVfeXFMTXlPMnI4Qk96Sk53czhMbFFzTTdlUWN6VW1wZzNaRXRrNzdUX0RlVFNNeC1mc2lldmVMcHdXdE1kdHYyXzNTbi0tenBxQ2pwOVczaFdoLXpnWURkU0hOT1cxS0oyVQ?oc=5"
-    },
-    {
-      "id": "rss-651186704139",
-      "date": "2026-12-15",
-      "time": "17:28",
-      "added_at": "2026-12-16 00:10",
-      "title": "卓揆：三大面向推動 AI，打造智慧科技島",
-      "summary": "行政院長卓榮泰出席數位韌性論壇，表示以三大面向推動 AI 發展，打造台灣成為智慧科技島。",
-      "rationale": "政府政策支持 AI 產業，長線利多台灣 AI 生態系。",
-      "category": "其他",
-      "score": 0.6,
-      "companies": [],
-      "source": "行政院",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVzhXcFVaOXBEX1UycGpEOVBTb2dITlRwQ0hxVFBINEM0MVh0TVU0cW1ZQ2dDOE5vckJtdjZYaFJlUVdud0FYMHI1MTUzM0k0WktsdExXaGhCaEdHSTdXRk1rVldISUNRclNmTXVQS3FpZFlrTU9BNGRGOEtvejZ2VGR0cklfLXc?oc=5"
-    },
-    {
       "category": "統計數據",
       "companies": [
         "聯準會"
@@ -3054,12 +3054,12 @@
   ],
   "stance": {
     "tw": {
-      "label": "中性偏空",
-      "text": "台積電受中美晶片管制衝擊，台灣科技基金資金受壓，地緣風險顯著。"
+      "label": "利空",
+      "text": "美中晶片管制升級衝擊台積電，且北韓飛彈升級引發地緣風險，台灣科技受壓。"
     },
     "us": {
-      "label": "中性偏多",
-      "text": "川普修補半導體政策、輝達獲力挺與訂單，AI晶片需求與政策支持強化。"
+      "label": "利多",
+      "text": "川普修補半導體政策、力挺黃仁勳與輝達，且中美晶片合作訊號釋出，強化AI產業信心。"
     }
   },
   "market": {
@@ -3135,14 +3135,14 @@
     }
   ],
   "watchlist": [
-    "中美晶片管制升級對台積電的長期影響仍待觀察。",
-    "川普政策對半導體出口的實際落實與擴張效果。",
-    "AI資料中心電力需求攀升對天然氣與電力布局的衝擊。",
-    "輝達晶片走私疑雲與中國軍方需求的雙重影響。",
-    "全球升息預期加劇下，AI產業資金流動性趨勢變化。"
+    "川普與習近平四會後晶片合作進度，將影響台積電與半導體產業。",
+    "輝達晶片走私疑雲與中國軍方需求，顯示地緣與技術風險並存。",
+    "全球升息預期加劇，AI產業資金受壓，需觀察資金流向變化。",
+    "北韓飛彈升級持續，地緣風險擴大，將影響台灣科技供應鏈。",
+    "AI資料中心電力需求攀升，天然氣與電力政策將成關鍵議題。"
   ],
   "market_updated_at": "2026-12-17 05:38",
-  "overview_updated_at": "2026-12-17 05:03",
+  "overview_updated_at": "2026-12-17 06:20",
   "morning_report": {
     "date": "2026-12-16",
     "updated_at": "2026-12-16 23:51",
