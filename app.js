@@ -272,7 +272,7 @@ function renderMorningChips(chips){
   }
   if(margin && margin.balance_yi!=null){
     const chg=margin.change_yi;
-    const chgHtml=chg==null?"":`<span class="chips-chg" style="color:${chg>0.05?COLORS.bull:chg<-0.05?COLORS.bear:COLORS.neutral}">${chg>=0?"▲":"▼"} ${Math.abs(chg).toFixed(1)}億</span>`;
+    const chgHtml=chg==null?"":`<span class="chips-chg" style="color:${chg>0.05?COLORS.bull:chg<-0.05?COLORS.bear:COLORS.neutral}">單日 ${chg>=0?"▲":"▼"} ${Math.abs(chg).toFixed(1)}億</span>`;
     let spark="";
     const series=(margin.series||[]).filter(i=>i && i.balance_yi!=null);
     if(series.length>=2){
@@ -329,7 +329,7 @@ function renderMorning(d){
     .filter(Boolean).join("・");
   renderMorningChips(r.chips);
   $("#morningIndices").innerHTML = morningBars(idxRows)
-    + `<p class="hint">前一交易日收盤漲跌（%）${idxDates ? `・${idxDates}` : ""}</p>`;
+    + `<p class="hint">前一交易日收盤漲跌（%）</p>`;
 }
 function renderStance(d){
   const tw=d.stance?.tw||{}, us=d.stance?.us||{};
