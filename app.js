@@ -204,13 +204,18 @@ function renderMorning(d){
     const m=t.match(/^【(.+?)】\s*([\s\S]*)$/);
     return m ? `<h3>${esc(m[1])}</h3><p>${esc(m[2])}</p>` : `<p>${esc(t)}</p>`;
   }).join("");
+  const mktNames={us:"美股",jp:"日股",kr:"韓股",tw:"台股"};
+  $("#morningMarkets").innerHTML=["us","jp","kr","tw"].map(k=>{
+    const label=r.markets?.[k]?.label||"中性";
+    return `<div class="morning-market ${stanceClass(label)}"><span>${mktNames[k]}</span><strong>${esc(label)}</strong></div>`;
+  }).join("");
   const idx=r.indices||{};
   const idxRows=[["標普500",idx.us_spx],["那斯達克",idx.us_ixic],["日經225",idx.jp],
                  ["韓國KOSPI",idx.kr],["台灣加權",idx.tw]]
     .filter(([,v])=>v && v.chg1!=null)
     .map(([label,v])=>({label, value:v.chg1, text:`${v.chg1>=0?"+":""}${v.chg1}%`}));
   $("#morningIndices").innerHTML = morningBars(idxRows)
-    + `<p class="hint">單日漲跌；點位與近5日漲跌見文章。</p>`;
+    + `<p class="hint">單日漲跌（%）</p>`;
   // 過去24小時多空與分類分數：依早報日期 09:00 往前 24 小時即時計算
   const anchor=new Date(`${r.date}T09:00:00+08:00`), start=new Date(anchor-864e5);
   const inWin=judged(d.events||[]).filter(e=>{
@@ -219,17 +224,29 @@ function renderMorning(d){
   });
   const bull=inWin.filter(e=>e.score>0.3).length, bear=inWin.filter(e=>e.score<-0.3).length;
   const neu=inWin.length-bull-bear;
-  $("#morningSentiment").innerHTML = morningBars([
-    {label:"利多",value:bull,text:`${bull}件`},
-    {label:"利空",value:-bear,text:`${bear}件`},
-    {label:"中性",value:neu,text:`${neu}件`}].filter(x=>x.value!==0))
-    + `<p class="hint">共 ${inWin.length} 件，平均分 ${fmt(avg(inWin.map(e=>e.score)))}。</p>`;
+  const avgScore=avg(inWin.map(e=>e.score))||0;
+  const pct=n=>inWin.length?(n/inWin.length*100):0;
+  const gaugePos=Math.max(0,Math.min(100,(avgScore+2)/4*100));
+  $("#morningSentiment").innerHTML =
+    `<div class="morning-gauge" role="img" aria-label="24小時平均影響分 ${fmt(avgScore)}">
+       <div class="morning-gauge-track"><i style="left:${gaugePos.toFixed(1)}%"></i></div>
+       <div class="morning-gauge-scale"><span>利空 -2</span><strong>平均分 ${fmt(avgScore)}</strong><span>+2 利多</span></div>
+     </div>
+     <div class="morning-prop" role="img" aria-label="利多${bull}件、利空${bear}件、中性${neu}件">
+       <i class="bull" style="width:${pct(bull).toFixed(1)}%"></i><i class="bear" style="width:${pct(bear).toFixed(1)}%"></i><i class="neutral" style="width:${pct(neu).toFixed(1)}%"></i>
+     </div>
+     <p class="hint">利多 ${bull} 件・利空 ${bear} 件・中性 ${neu} 件（共 ${inWin.length} 件）</p>`;
   const catRows=CATEGORIES.map(c=>{
     const arr=inWin.filter(e=>e.category===c);
     return arr.length?{label:shortCat(c),value:avg(arr.map(e=>e.score)),
       text:fmt(avg(arr.map(e=>e.score)),1)}:null;
   }).filter(Boolean);
   $("#morningCats").innerHTML = morningBars(catRows);
+  const catCountRows=CATEGORIES.map(c=>{
+    const n=inWin.filter(e=>e.category===c).length;
+    return n?{label:shortCat(c),value:n,text:`${n}件`}:null;
+  }).filter(Boolean);
+  $("#morningCatCounts").innerHTML = morningBars(catCountRows);
 }
 function renderStance(d){
   const tw=d.stance?.tw||{}, us=d.stance?.us||{};
