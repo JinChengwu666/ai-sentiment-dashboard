@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 17:26",
+  "updated_at": "2026-12-16 18:23",
   "range": {
     "start": "2026/12/12",
     "end": "2026/12/16"
@@ -14,6 +14,137 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-b223c3af9594",
+      "date": "2026-12-16",
+      "time": "17:59",
+      "added_at": "2026-12-16 18:23",
+      "title": "G20.川習會.Fed升息牽動全球！ 富蘭克林：「新平衡」概念",
+      "summary": "G20.川習會.Fed升息牽動全球！ 富蘭克林：「新平衡」概念&nbsp;&nbsp;民視財經網",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "各國金融體系",
+      "score": -0.7,
+      "companies": [],
+      "source": "民視財經網",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Wcm1aaWdEbGc3emFtMXNTTFdwR1Jtb2o2MkhTZnFJNFFIdHdBN24zdDZJVEdGUm5Xc1hRRzRaaS1DSjVfUExXa0NLWnVpcVJVbmZSenVrbGJTTnVJemZtMHdsemJpZw?oc=5"
+    },
+    {
+      "id": "rss-9f0ef42f3878",
+      "date": "2026-12-16",
+      "time": "11:16",
+      "added_at": "2026-12-16 18:23",
+      "title": "「AI央行」開始放水！輝達允許延後近1年付款 Anthropic出手補貼利息",
+      "summary": "「AI央行」開始放水！輝達允許延後近1年付款 Anthropic出手補貼利息&nbsp;&nbsp;AAstocks",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "AI 資料中心建設",
+      "score": 0.0,
+      "companies": [
+        "輝達",
+        "Anthropic"
+      ],
+      "source": "AAstocks",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvRkNOWmFVWW9KVTA0WFN2LVNyTzVCUl9rZGswUnM0RFl0TXBNXzlSR2F6LTFyM2o5QnE2c1kwLXl2R29KSU52R0pMY1ZTaWFmdWU5VWxlOVRRTmpLc3JrSWx0ZEpUaTJDTVNPalRn?oc=5"
+    },
+    {
+      "id": "rss-3b6cf70656c8",
+      "date": "2026-12-16",
+      "time": "17:47",
+      "added_at": "2026-12-16 18:23",
+      "title": "黃仁勳婚外情、晶片走私疑雲延燒，傳紐約州跟進調查輝達",
+      "summary": "黃仁勳婚外情、晶片走私疑雲延燒，傳紐約州跟進調查輝達&nbsp;&nbsp;TechNews 科技新報",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": -0.7,
+      "companies": [
+        "輝達"
+      ],
+      "source": "TechNews 科技新報",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQy1kMGhhb01DSmR6OUxXd1YzYVZHWS1Rbzk0TTBIWHBfZzZnalRLaFl3LVNmT3o3RGUtS1lGckFPLXJkR2JrVnNtZVFzMkJ4ZWdxSW5yOGR2LVV5SllsVm9KdFR0Tm9TTTdrbURLd0JwUklISVdMTHh4bUNKRTB1V1NSRmhaOV92MEpaS2thMmJIYkdZWXBxTnJCYw?oc=5"
+    },
+    {
+      "id": "rss-d28bca38c8d2",
+      "date": "2026-12-16",
+      "time": "15:13",
+      "added_at": "2026-12-16 18:23",
+      "title": "中國表示同意與美國在晶片領域開展合作",
+      "summary": "中國表示同意與美國在晶片領域開展合作&nbsp;&nbsp;FXStreet",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.7,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTklTY05IVzBLcWU5alFLMkpQSG8xWngtdXcydzBENEFob3FjTWQ1em9naGh4dnQ4Ym04X2llbXFweFZLOFlFZk9NMEt6RV9fcmxid2RlaHhmNGxCeGxxY3JwVE8xbEZKclFUMmtjMk1jR3Bxa0FKS2I4TkRaQ3dMTDZvUmRfRnc2WFdGVEJRekZCUXBJaG53YmJaVHpYZDdDUkFqMTBHbmN5S1M4aUp0bjNzbG1EYUd4YVdmVnl3?oc=5"
+    },
+    {
+      "id": "rss-34aa99f1e8e1",
+      "date": "2026-12-16",
+      "time": "16:34",
+      "added_at": "2026-12-16 18:23",
+      "title": "AI資料中心能源需求攀升 瓦斯協會呼籲善用天然氣管網資源",
+      "summary": "AI資料中心能源需求攀升 瓦斯協會呼籲善用天然氣管網資源&nbsp;&nbsp;自由時報",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "AI 資料中心建設",
+      "score": 0.0,
+      "companies": [],
+      "source": "自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5LMHpULUxtV2M1cnBad3g5Y3ZtSHdEMGUwMnJiWG1oMk4xMGE4T1hXOGxfb05TdEtkeWo1dW5janNsN255bE9PaTI1UnlxeTlEamRnd0RhYUU?oc=5"
+    },
+    {
+      "id": "rss-75153b38f419",
+      "date": "2026-12-16",
+      "time": "16:09",
+      "added_at": "2026-12-16 18:23",
+      "title": "在避險市場中，紐元徘徊於0.5332附近的17年低點水平",
+      "summary": "在避險市場中，紐元徘徊於0.5332附近的17年低點水平&nbsp;&nbsp;FXStreet",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMzdYV0xwT1UxWk9GbEZyWHpha3l0dy1FYy1HRjVHMjRQX0NfYXZiVTJEV09FbE1SbjBpLXZpNWxyQUx0TzIzX1F2Ti1xSVR0aWppQVJHZnVJYmlNNGY0ci1SX0p4RmJxaHFYc3RrMUxnQUZ6d25Qb1FfT1VLVEJXdHlmSy0yQ1FJc2xlTzhjbGwyUDBFNUdZZlBEZDFSNDZSQng2VEQtcVVNelV4RkIydlBCVXdqOUlWZHBpNlZlejhYZlU0cmRVOUh3?oc=5"
+    },
+    {
+      "id": "rss-467da98d506f",
+      "date": "2026-12-16",
+      "time": "15:22",
+      "added_at": "2026-12-16 18:23",
+      "title": "英國通脹數據走弱後，英鎊仍徘徊於20個月低點附近，市場關注PMI",
+      "summary": "英國通脹數據走弱後，英鎊仍徘徊於20個月低點附近，市場關注PMI&nbsp;&nbsp;FXStreet",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZ2RoeE5zN0ZENEhGSmtMdDZ6WTA3djRwcXBxZVdZX1VVTjFlMzhMTTItU0Z4RGxqbnlkamxZS1BuWmQzemxzV3VQR2ZQVGpHNC00WlEwWWF3dlk4UGU0N1ZzbjV0al90ZWo4T1ZITXlwbGE0eWd1TWhnODRwYVZ5b2o2VVFmVHBCQXg5YnNVMmVEXzB0UEdMY1laaFBZdWl4X283VXE5YmtURzVGMG9Oc2dPNmo0NUlBb3pCbS1heHVVT2JYZXBobmpqVFpxeTJiZDRvM00wNS1DRHc?oc=5"
+    },
+    {
+      "id": "rss-34d914aeffde",
+      "date": "2026-12-16",
+      "time": "07:00",
+      "added_at": "2026-12-16 18:23",
+      "title": "王鳳生觀點：川習四會─貿易休戰背後的晶片、超級智慧與稀土戰略 | 王鳳生 | 評論",
+      "summary": "王鳳生觀點：川習四會─貿易休戰背後的晶片、超級智慧與稀土戰略 | 王鳳生 | 評論&nbsp;&nbsp;風傳媒",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBsOEh3VmVKUzM3ZHpQWUc0SlBFaElDZjZHN3pWOTN3V2Rpb0UtbVpLVUZpZkRyVWdndXlTSDRJUkNwLWNGZVFmLW9fZkQyQQ?oc=5"
+    },
+    {
+      "id": "rss-24b692d7470a",
+      "date": "2026-12-16",
+      "time": "08:10",
+      "added_at": "2026-12-16 18:23",
+      "title": "華爾街日報》美國欲徹底癱瘓中國晶片製造業，荷蘭等盟友不滿 | 華爾街日報 | 新聞",
+      "summary": "華爾街日報》美國欲徹底癱瘓中國晶片製造業，荷蘭等盟友不滿 | 華爾街日報 | 新聞&nbsp;&nbsp;風傳媒",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5zN3gwbGJsZ3FtMWVmSjlYNVRsSDNnanVObVJqQTgzLXdmMGZOU3B6bWJDOU9BSTd1ZmNmYW4yYXptWmVXdVhpVHpfVHhMUQ?oc=5"
+    },
     {
       "id": "rss-634997004f39",
       "date": "2026-12-16",
@@ -1071,6 +1202,23 @@
       "companies": [],
       "source": "BigGo 財經",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Wd2M2ZHZBZnhVc3hEZmx2NnZlUGoxVUN5VmU5N0t4LVRzdkhOZUVUa3UwZGpjNVF5enZuNGtzRU8yOEhBRFZGZGFBa21qNEdlX0R3UFdPVmZTSlE1SS1qcmlXUQ?oc=5"
+    },
+    {
+      "id": "rss-25449d2d4ee6",
+      "date": "2026-12-15",
+      "time": "05:45",
+      "added_at": "2026-12-16 18:23",
+      "title": "拆解博通財報、出口管制的打地鼠遊戲，以及台積電 11 月表現疲軟｜The Circuit",
+      "summary": "拆解博通財報、出口管制的打地鼠遊戲，以及台積電 11 月表現疲軟｜The Circuit&nbsp;&nbsp;BigGo 財經",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "AI 資料中心建設",
+      "score": -0.7,
+      "companies": [
+        "台積電",
+        "博通"
+      ],
+      "source": "BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE01QXc5aG9GZTJscFdIN0RBeVp6TEZ5MVhvZU16YjRfRHZfcjVQTTVGYkhWanRTMG44RVhDVzFPVU9QZENQb1JJbENvaUwtTEhIbkJ0TU96VjdhNXdKTEtSSEhCRQ?oc=5"
     },
     {
       "id": "rss-11ca74051eef",
@@ -2232,20 +2380,6 @@
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zTUd2R01fNGhHbnktSHJsYzVpb2VIX3FlNUMtanBXVUM0UG5DdUI5dU1TajZNWWwtaVFXU2lUeXBUdkl6MHAxWEpOZEl6MWpmT01KN2M5d2dYcXhid2RqLU9RZHE3N3pKbE9IUVVoVno?oc=5"
     },
     {
-      "id": "rss-799fa3b9b1b9",
-      "date": "2026-12-15",
-      "time": "00:20",
-      "added_at": "2026-12-16 01:09",
-      "title": "中葡人工智能科技研修班結業",
-      "summary": "中葡人工智能科技研修班結業。",
-      "rationale": "中性。屬培訓交流活動，未帶來產業或政策新訊息。",
-      "category": "其他",
-      "score": 0.0,
-      "companies": [],
-      "source": "TDM",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE12ZHktd3hWbVpHNjZwdUM0U1p0UmZXSVVKYVlWdUpjaDNCLS16OVFfbW53c045MG9HT3F6aS1JZnBub0lqZXNJeDRsZDFtUzZQR2l4ODlOcXo?oc=5"
-    },
-    {
       "id": "rss-c88c72b027a1",
       "date": "2026-12-15",
       "time": "12:31",
@@ -2404,20 +2538,6 @@
       "companies": [],
       "source": "www.tmgm.com",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVC0zNngyUEhYcUZHLUJJOGFJSkc4U1ZrYVhoR3oxcG5uckxtOXJzTk53RUdRRXdYR2Q0RUJDTGUyQTRxRTc5NTFLT3ZIQUN4NDVDTy1KMVhYcHZJdGdaRFk5V0FoYjA0enRUUmpwTFBXdmFYNVFUZ2dUYTJlSWMtUDcxdTlfY19RTVFzalU4YlAtMDRWdGZkZzVBcGlGN2VtSU5TMGdlRFJ0cC1LSEFtUUNwN3N1Z0ExQ3R2OVZPX0J3ZUY5RS0ycDducEg?oc=5"
-    },
-    {
-      "id": "rss-04bf58bb8045",
-      "date": "2026-12-15",
-      "time": "01:54",
-      "added_at": "2026-12-16 00:20",
-      "title": "學者籲以群體觀重塑 AI 科技倫理",
-      "summary": "學者從非洲哲學反思 AI 發展，呼籲以群體觀重塑科技倫理。",
-      "rationale": "倫理討論不直接影響市場，方向中性。",
-      "category": "其他",
-      "score": 0.0,
-      "companies": [],
-      "source": "SUN MEDIA",
-      "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQSUR1ZFBHaVFGMW1RZ0Rua1MtU01wV3N2WDdyVkdKOXJ5N0g5anpNR0J5dTYyMWZsTWFQYlBtdnBUT19zUW83ekx5V2JaemQwR1pMcmtTQkRfaHJZTTBBZGhoanhSNkt5N1NHMllKTlhaMHB1QXJIQWItaHNYcW1fY0UyQkQ5U1JRV01pczFmdFNuaUhsNUlNUHFSUkZDWFBxMV9CbGRSUVBwSExGdkhMSHZhUVh0RzR0SGNuVGR6Q3pKaHMyRXVTZnI2WDRraWlzdnc3b3Q1VWo1UmFjWDR3dWQyN2xSMFpFWkFIOThrNEtmWXd5SEQ2SGxSQ2lmX3FFY3hMZGxiRENWNzMzcndBbDVNMzh3cWNBOFVwYjlNQ19SY0JBbWxMcWYwdG53NGF2UVNHU3M0VGRLcUljZHdpTWlrREhqSFo3VWxjcWhjUGkxZERZUFlFRjBzX3NERkFJaksxT1pR?oc=5"
     },
     {
       "id": "rss-6ab6fb48bc78",
