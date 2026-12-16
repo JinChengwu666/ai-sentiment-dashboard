@@ -315,7 +315,7 @@ function renderMorning(d){
     return `<div class="morning-market ${stanceClass(label)}"><span>${mktNames[k]}</span><strong>${esc(label)}</strong></div>`;
   }).join("");
   const idx=r.indices||{};
-  const idxRows=[["標普500",idx.us_spx],["那斯達克",idx.us_ixic],["日經225",idx.jp],
+  const idxRows=[["費半",idx.us_sox],["標普500",idx.us_spx],["那斯達克",idx.us_ixic],["日經225",idx.jp],
                  ["韓國KOSPI",idx.kr],["台灣加權",idx.tw]]
     .filter(([,v])=>v && v.chg1!=null)
     .map(([label,v])=>({label, value:v.chg1, text:`${v.chg1>=0?"+":""}${v.chg1}%`}));
