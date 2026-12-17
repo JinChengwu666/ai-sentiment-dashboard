@@ -285,41 +285,6 @@ function renderCategories(events){
     evSec.scrollIntoView({behavior:REDUCED?"auto":"smooth"});
     evSec.classList.remove("flash"); void evSec.offsetWidth; evSec.classList.add("flash");
   };
-  if(window.echarts){
-    const el=$("#categories"); el.innerHTML=""; ecBindResize();
-    const bound=Math.max(1,Math.ceil(Math.max(...catData.map(d=>Math.abs(d.score)))*2)/2);
-    const chart=ecMount(el,236);
-    chart.setOption({...ecAnim(),
-      tooltip:{...ecTip,formatter:p=>`${shortCat(catData[p.dataIndex].cat)} 平均 ${fmt(p.value)}・${catData[p.dataIndex].n} 件（點選篩選）`},
-      grid:{left:4,right:52,top:6,bottom:2,containLabel:true},
-      xAxis:{type:"value",min:-bound,max:bound,axisLabel:{show:false},
-        splitLine:{lineStyle:{color:GRID,type:"dashed",opacity:.55}}},
-      yAxis:{type:"category",inverse:true,
-        data:catData.map(d=>`${shortCat(d.cat)}（${d.n}）`),
-        axisLine:{show:false},axisTick:{show:false},
-        axisLabel:{...ecAxisLabel,fontSize:13,color:"#4c463c"}},
-      series:[{type:"bar",barWidth:16,...ecTrack,emphasis:ecBarEmph,cursor:"pointer",
-        data:catData.map(d=>{const c=d.score>0.05?COLORS.bull:d.score<-0.05?COLORS.bear:COLORS.neutral;return {value:+d.score.toFixed(2),
-          itemStyle:{color:ecGrad(c,d.score>=0?"h":"hr"),
-            borderRadius:d.score>=0?[3,9,9,3]:[9,3,3,9],
-            opacity:state.category==="all"||state.category===d.cat?1:.32}};}),
-        label:{show:true,position:p=>p.value>=0?"right":"left",formatter:p=>fmt(p.value),
-          fontWeight:900,fontSize:13,color:INK,...ecLabelPill},
-        markLine:{silent:true,symbol:"none",label:{show:false},
-          lineStyle:{color:"#cbbd9d",width:1.5},data:[{xAxis:0}]}}]});
-    chart.on("click",p=>toggleCat(catData[p.dataIndex].cat));
-    el.insertAdjacentHTML("beforeend", catData.map(({cat,n,score})=>{
-      const note=state.data.category_notes?.[cat]||"";
-      return `<button type="button" class="cat ${state.category===cat?"active":""}" data-category="${esc(cat)}" aria-pressed="${state.category===cat}">
-        <span class="cat-top"><span class="sq" style="background:${COLORS[sentimentOf(score)]}"></span>
-        <span class="cat-name">${esc(shortCat(cat))}</span><span class="cat-count">（${n} 件）</span>
-        <span class="cat-score" style="color:${COLORS[sentimentOf(score)]}">${fmt(score)}</span></span>
-        ${note?`<p>${esc(note)}</p>`:""}</button>`;
-    }).join(""));
-    document.querySelectorAll(".cat").forEach(btn=>
-      btn.addEventListener("click",()=>toggleCat(btn.dataset.category)));
-    return;
-  }
   $("#categories").innerHTML = CATEGORIES.map(cat=>{
     const list = events.filter(e=>e.category===cat);
     const score = avg(judged(list).map(e=>e.score));
