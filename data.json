@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 13:50",
+  "updated_at": "2026-12-17 14:32",
   "range": {
     "start": "2026/12/13",
     "end": "2026/12/17"
@@ -14,6 +14,23 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-a004257278bb",
+      "date": "2026-12-17",
+      "time": "00:00",
+      "added_at": "2026-12-17 14:32",
+      "title": "川普晶片鬆綁推動AI股反轉",
+      "summary": "費半狂噴近6%、輝達卻只漲3.4%！川普「晶片鬆綁」三箭齊發，是真反轉還是掩蓋AI信用黑洞？ 商傳媒",
+      "rationale": "晶片鬆綁政策利多AI供應鏈，但信用黑洞未證實，仍存疑，未經證實。",
+      "category": "重大政治人物與政策",
+      "score": 0.8,
+      "companies": [
+        "輝達"
+      ],
+      "source": "SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOX1ZrTmNJOEpXY2dXbC1YNUVwS3hYb1Zrc1BVR3pCMFpjbEdaWDREQXZiU0l3UGhsdERjOTdpR0RCbTJTSGdvYVhJYVR1Q1BxaDlPa2lsZW9OV0RWX1EyMEo3OFYxN1YyT1FheUFyMVM3NTNxMGgzdjVsOGFzQlpqMWwwbVZ6NWQ3M05WOGxzdDhtUWdFY0d1WnZZQzIxSUgtbUhOZnJVanVCa3RtbDBUYXJHZTVfVnZKRjZ0dWhQeHNpbVdOZFZpd1JtT1JCbHFndEE0Tzk5TE1kdw?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-dda75e8a2263",
       "date": "2026-12-17",
@@ -657,36 +674,63 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-1ddf3bf92883",
+      "id": "rss-4c13e769e123",
       "date": "2026-12-16",
-      "time": "23:09",
-      "added_at": "2026-12-17 13:50",
-      "title": "Anthropic股價創新高",
-      "summary": "美股早盤美光領漲！Anthropic股價創新高",
-      "rationale": "AI公司股價創新高反映市場對AI技術的積極評價",
-      "category": "財報與資金流",
-      "score": 1.5,
-      "companies": [
-        "Anthropic",
-        "美光"
-      ],
-      "source": "Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNN0poNTRJb19qenBSWmdrVnNwbnVGZ3pPNlhHcE9pamFXRW5NYTgzWE9BRUV2aHczbU1GSmVyWnlxVGpUaWozeUtmN2l3UlpiZExhaVJuXzlwclBwWVFLT24yckJZM255b09LXzdHRXp5dmRzbzBpVnRqQWNTQ2FVZnJiYXB0dWpwTnFyYi0tR3BrQ0owYkI1ZDNJSmNmTWx4YXdTdTVaSHJPYm42TnA5ZEFGMUhzMDlhZzd2eGI2VnA1WUlwSzBnU2NEeUtycEpXWUJmNExGNGZXaUh5ZTN4R2JVdGhScHpfQndvQ0I4SWJoUXB0X2F6WnhLMDI?oc=5",
+      "time": "13:33",
+      "added_at": "2026-12-17 14:32",
+      "title": "美元日圓突破162.14上揚",
+      "summary": "美元/日圓價格預測：若明確突破162.14，上揚可能延續",
+      "rationale": "匯率變動影響外資資金流向，屬微幅利空",
+      "category": "各國金融體系",
+      "score": -0.1,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLUdmV0FIYVEzVm5kUEtad0JHX3NDWTZLWi10d3VFTXF1X0duWGhndlFqeTl6NVI3bGtZbGtoN3lVUDJFQjRIM0tpdTZSaTZEYU94eTE1akpZQXF6UXNuaWVOMGxvMDNHNTdmem1QSEVDdlA3Um1pLTJVellRa3hxemJYRGJ4VlhUNzcyUHBORFVKaVd5MkpUTUlDSDd3N0QzSUJXWEpVTUF5SWRadzNOemttS3hrcDkzREVZejBB?oc=5",
       "judged_by": "model"
     },
     {
-      "id": "rss-858097cd2cb2",
+      "id": "rss-bf4c13779751",
       "date": "2026-12-16",
-      "time": "13:08",
-      "added_at": "2026-12-17 13:50",
-      "title": "瑞郎下跌",
-      "summary": "瑞郎在美國零售銷售數據公佈前下跌",
-      "rationale": "外幣波動可能間接影響國際資金流向，但與AI產業無直接關聯",
+      "time": "18:01",
+      "added_at": "2026-12-17 14:32",
+      "title": "2027 JOLTS數據發布時間確認",
+      "summary": "2027 JOLTS數據公佈時間定了嗎?職缺和勞動力流動調查什麼時候發布?",
+      "rationale": "勞動力數據與AI產業無直接關聯，屬中性",
       "category": "統計數據",
-      "score": 0.1,
+      "score": 0.0,
+      "companies": [],
+      "source": "EBC Financial Group",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5UUVSLXBXTEswbFNSNUtrVEUzMXMtOGwybVlJRkdWenNobWtlMzBaYVR5SDI5dGJxbUt1Uk9aazJjM21DRkhSUUhaa09qV2V5aDRhLQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-10080e59ff03",
+      "date": "2026-12-16",
+      "time": "19:48",
+      "added_at": "2026-12-17 14:32",
+      "title": "俄羅斯再教育違反國際法",
+      "summary": "聯合國調查：俄羅斯強迫烏克蘭兒童接受再教育違反國際法",
+      "rationale": "無直接關聯AI產業或相關股票，屬中性",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "metrohk.com.hk",
+      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQTXEzWWx0MllXWnZmbHFqQWQwU3FSaGR1TjhJa0tyUUYxMXhlSTNPaGYwRDk0dzRoR25Sd3gxNVlUSDlZVDQyb0p0Tm02X2RzV3dRSUNVZXA4TVZZZ1ZMcWQ1SXNCd3RGaXNvUURWVkJ1eUpkdmZaNHR5eHBRV3pfWWs0UGJIZDIxTU02X3IzUWpYSTYxV2tud1VMb21BaU1EX2ZBUXowLUwwd19aM1JpbjZwRVdIMGZ6a2FNUVBVYnRwNlhuLUlvNXlxYVJyZExiOGxramdyY2hhWUEzRVA4aVp4bW4zTzh6THUxLUdJajhlMFZJX2c2aUszMWdVc2ZMUVVtbGZWTmNNSDJaaVNxeWpDVWZVREZ5SXJpaG5hN09EeHNiTmgzSHJZdTZJYWpPUHktaktiUEYyQXNtd256ckgzUU82Rmdyd0d5OXh0RG41SERtYlMwUldaTXN4bnY5RnU1S3owcTBvMXJCd0RYeHhwRUREeVhCRUZydEsyalpETm5JVTNiaEZ3WQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-66b5c0f8dd09",
+      "date": "2026-12-16",
+      "time": "16:49",
+      "added_at": "2026-12-17 14:32",
+      "title": "美元上漲壓抑黃金價格",
+      "summary": "在聯準會押注和伊朗風險背景下，美元漲勢未歇，黃金似乎面臨下行風險",
+      "rationale": "美元走強可能增加AI企業融資成本，屬輕度利空",
+      "category": "重大政治人物與政策",
+      "score": -0.2,
       "companies": [],
       "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZGFnbkRZLXc5dmVvb0RUeDdvQVhFWXMzRURPYWZZUFE5UHBhQmhTRXRnNGNOd3h6TTVTVmZtcVF4UndaRE9IdXhyVFExNFhEWENuRlBOb2FFT0JSSXhqLWlMS3pvQmZGbWxBMkRJZ0Fxb0RCQ1RxY29rWFVuR3VjTnVEWDRsTXYwWVZBMjBDbEVMbDFyemI5YkQxUUNPM3ZHekdQRlBGNWsyWDZsbmc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQU1iZkkzNC13X1ZlWWh5TzJiR2F2WTJCRTdEQ0hWeHhiVUx3LXF4NnhUVl9RWkFpeUs1blgyZVdFbXJaNXFiblFyeWZKRVhlckYyY2trSE1nLVFCbHNZYzlHUDBqaDJsNXhfc2dNX0tUS3hfRm1JR1B6WWpKbC11dVQ4czd3bU1QNlhab3EyT0Z4Q2FfRXZZTVJYWFA3R19MOXZJQkNhM28wb2FfbkZOSzBrRDNHa2lpTVVYOGs3UTFzaElMcm5oNWI1elp0eElSTzZ6eTJtTDdURUd0bUNOYXk5ak9MNGFLNEZHa3h3?oc=5",
       "judged_by": "model"
     },
     {
@@ -2268,20 +2312,6 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiM3hadHk1SUdDNFZad052YVdBZ2t3d3lLdGZFVEVLMjdhLWpfNXYxaWF5b1FkYTRGeHoyVm5ONDFaSW5sUGtlR1otN0trMEZPbDRVNUZwVEx0YTJk?oc=5"
     },
     {
-      "id": "rss-74c0be1f111a",
-      "date": "2026-12-16",
-      "time": "01:58",
-      "added_at": "2026-12-16 02:29",
-      "title": "中國數據疲弱，澳幣徘徊13個月低點",
-      "summary": "中國經濟數據疲弱，加上澳洲央行政策前景不明，澳幣徘徊於13個月低點附近。",
-      "rationale": "略偏空。中國需求疲弱與政策不確定性壓抑風險貨幣，反映亞太景氣與原物料需求偏弱。",
-      "category": "統計數據",
-      "score": -0.5,
-      "companies": [],
-      "source": "www.tmgm.com",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcnlUMDhZVU5tQnZhcWNCMjZCNlJNRG90T2tvcUlnUC03X0h6S2tWYXFvWWFkWWdQelBrWXJNS3pMdDNINDZIYU9RRGVDQ3l3cEdfLXFtbTNzTXZ6LUxLemFvaGd5OHFWM21kSUI1UGFvLXdkdm45YzQwU0JVTDhwaTRzRDBORjB6dFczWDRiNG5ZeDJpM0NCU1RKcE94bWhvaXNOTC1zNDl2LTBVWTBaYXpjcVpaUnFwdkVsOTUyQVV3MFJTQ3VhampYcFlKWU5feGtyWGVSOXI1X0I2WDVvMXJFSQ?oc=5"
-    },
-    {
       "id": "rss-25449d2d4ee6",
       "date": "2026-12-15",
       "time": "05:45",
@@ -2477,20 +2507,6 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkZLeEd6U3UyQ2Y3UThrTFFvaVp6XzVVLXk4SmlUbk55WU94S1ZOLWphT2pvdnRHWU01X0xQc0xtREJNYUR6V05qc0FEWmJEcEtBallpSVlNZ2pIMl83RTJBRlNjZE5HZVI1TVpaVG9vNmFQMnNhYi00TGtUOXRXQkZrNUZyckMzVzBsZzU2akFNV1RBaTFES3BfSEVXT0F6OWs1cw?oc=5"
     },
     {
-      "id": "rss-747ddd085fa0",
-      "date": "2026-12-15",
-      "time": "11:20",
-      "added_at": "2026-12-16 06:25",
-      "title": "小摩砍記憶體三巨頭目標價",
-      "summary": "小摩大砍記憶體三巨頭目標價，估 NAND 明年見頂、HBM 再旺兩年。",
-      "rationale": "目標價下修利空記憶體，HBM 展望部分抵銷。",
-      "category": "AI 資料中心建設",
-      "score": -1.0,
-      "companies": [],
-      "source": "AAstocks",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CRXVmd3ZLQ3BNY1hXWVc4dzNFblVoUkU5a3V2RGdiemdyZFhTS3lseEI2U2ZSamJTbENvN0NMbi01UFB1azd1ODkzSTdqWkFsb3NicWRfX280eVpBWTJDNHM3bzFIQ3NKcWpSZnVR?oc=5"
-    },
-    {
       "id": "rss-64fe9d01b75b",
       "date": "2026-12-15",
       "time": "18:02",
@@ -2519,20 +2535,6 @@
       "companies": [],
       "source": "ETtoday新聞雲",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FSDhpWlhKWTlaVlQwWFp4UFNXZUZBSVJHOUJaWFYyejlPNGljeXBFT3R0Mnh0RUdqbXJ5Q2VsYXZwbGUyUno2WHNtNllJOHfSAU5BVV95cUxQSlVjY0N2dmVrN09OWlpwalB0aUctdS11Z2hyNlN4TndTNWNaUndMRGx0NDY0SGpJSFlGdW9mTURIM3hES0dOdVRuUFRjbWc?oc=5"
-    },
-    {
-      "id": "rss-7d95197b7ff1",
-      "date": "2026-12-15",
-      "time": "11:20",
-      "added_at": "2026-12-16 03:57",
-      "title": "印度稱手機輸美維持零關稅",
-      "summary": "印度商工部長稱，手機輸美維持零關稅。",
-      "rationale": "略偏多。零關稅維持有利印度手機出口與供應鏈布局，降低貿易成本上升的疑慮。",
-      "category": "重大政治人物與政策",
-      "score": 0.4,
-      "companies": [],
-      "source": "LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaFlQYm13MEpxMnJSOEFfTXZvcDl2bGF5U1VsT0JyRUxRSDR6S21fMllBNzdiTWpBaGg3RFAycTVvcldaUE5tS2xtUnFNUXh2bEY3N0FPc0JHUWxkeWVtTGZDcXhzb0xmRmFhcXlHUWhrXzAzQUFwQXBPSEJMc19EOElHb1lwZ3c?oc=5"
     },
     {
       "id": "rss-4a7c2eef765a",
