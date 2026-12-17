@@ -230,6 +230,9 @@ def importance(e: dict, today) -> float:
     if not e.get("companies") and not any(k in _t for k in _mkt):
         v -= 6.0
     # 投資策略/教學/選股文不是新聞事件，降權不進榜
+    # 無名專家/分析師預測文降權；具名大咖（川普、華許、黃仁勳等）保留
+    if any(k in _t for k in ["專家：","專家指出","分析師認為","分析師指出","專家警告","專家預測"]) and not any(k in _t for k in ["川普","華許","黃仁勳","鮑爾","貝森特","馬斯克","蘇姿丰","魏哲家","劉德音","張忠謀"]):
+        v -= 6.0
     if any(k in _t for k in ["選股","存股","持股篩選","投資策略","理財","ETF怎麼選","該買嗎","值得買","懶人包","教學","換股","配息","除息","成分股調整"]):
         v -= 6.0
     v += max([w for k, w in AUTHORITY.items() if k in e.get("source", "")], default=0.5)
