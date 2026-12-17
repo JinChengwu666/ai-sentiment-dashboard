@@ -330,7 +330,7 @@ body{background:
   --bull:#b4552d; --bull-soft:#f0d9cc; --bear:#5f7a52; --bear-soft:#dbe3d2;
   --neutral:#a07c46; --neutral-soft:#eadfc6; --dark:#2b2723; --bronze:#8a6844;
   --radius:30px; --shadow:0 24px 60px rgba(74,60,40,.13),0 4px 16px rgba(74,60,40,.07);
-  --serif:"Noto Serif TC","Songti TC","PMingLiU",serif;
+  --serif:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
 }
 html{scroll-behavior:smooth;scroll-padding-top:96px}
 body{background:
@@ -493,3 +493,10 @@ body{background:
   *,*::before,*::after{animation-duration:.001s!important;animation-delay:0s!important;transition-duration:.001s!important}
   .js-anim .hero,.js-anim .card{opacity:1;transform:none}
 }
+
+/* ===== ECharts + GSAP ===== */
+.ec-chart{width:100%}
+#rotationChart .ec-chart{background:rgba(255,253,248,.55);border:1px solid rgba(255,255,255,.65);border-radius:24px}
+.chart .ec-chart{flex:1}
+.gsap-on .hero,.gsap-on .card{transition:box-shadow .35s}
+.gsap-on .card.in:hover{transform:none}
