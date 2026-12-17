@@ -743,3 +743,7 @@ body{background:linear-gradient(180deg,#efe8da,#f6f1e7 420px)}
 @media (prefers-reduced-motion:reduce){
   .js-anim .overlap-row{opacity:1;transform:none}
 }
+
+/* 質感背景圖 */
+body{background-image:var(--img-wafer);background-size:cover;background-attachment:fixed;background-position:center}
+.banner-circuit{background-image:var(--img-tex)}
