@@ -129,7 +129,7 @@ function renderRotation(d){
   $("#rotationDate").textContent=sr.date?`・${sr.date} 盤後`:"";
   $("#rotationNote").textContent=sr.source_label||"";
   $("#rotationVerdict").textContent=sr.verdict||"";
-  const top=[...sr.items].sort((a,b)=>Math.abs(b.delta_pp)-Math.abs(a.delta_pp)).slice(0,10);
+  const top=[...sr.items].sort((a,b)=>Math.abs(b.delta_pp)-Math.abs(a.delta_pp)).slice(0,10).sort((a,b)=>b.delta_pp-a.delta_pp);
   if(window.echarts){
     const el=$("#rotationChart");
     el.innerHTML=`<p class="rot-head">資金輪動前10名（占比變化百分點，紅流入／綠流出）</p>`;
@@ -144,6 +144,7 @@ function renderRotation(d){
         splitLine:{lineStyle:{color:GRID,type:"dashed",opacity:.55}}},
       series:[{type:"bar",barWidth:"54%",...ecTrack,emphasis:ecBarEmph,
         data:top.map(x=>{const c=x.delta_pp>=0?COLORS.bull:COLORS.bear;return {value:x.delta_pp,
+          label:{color:x.delta_pp>0?"#b4552d":x.delta_pp<0?"#47603c":INK},
           itemStyle:{color:ecGrad(c,x.delta_pp>=0?"vr":"v"),
             borderRadius:x.delta_pp>=0?[9,9,3,3]:[3,3,9,9]}};}),
         label:{show:true,position:"outside",formatter:p=>fmt(p.value),
