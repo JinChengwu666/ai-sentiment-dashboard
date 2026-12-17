@@ -13,6 +13,7 @@ import time
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
@@ -313,146 +314,165 @@ def _fetch_json(url: str):
     raise last
 
 
-def fetch_tw_volume():
-    """證交所/櫃買中心公開盤後成交量（免費免金鑰）。
-    回 ({代號: {shares, value, date}}, {市場: 日期})；單一市場失敗就只用另一邊。"""
-    want = set(TW_ALL.values())
-    volume, dates = {}, {}
-    try:  # 上市：證交所 STOCK_DAY_ALL（最新交易日全市場）
-        rows = _fetch_json("https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL")
-        for r in rows:
-            if r.get("Code") in want:
-                volume[r["Code"]] = {"shares": int(float(r.get("TradeVolume") or 0)),
-                                     "value": int(float(r.get("TradeValue") or 0)),
-                                     "date": _roc_date(r.get("Date"))}
-                dates["上市"] = _roc_date(r.get("Date"))
-    except Exception as exc:
-        print(f"tw volume 上市失敗: {exc}", file=sys.stderr)
-    try:  # 上櫃：櫃買中心每日收盤行情
-        rows = _fetch_json("https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes")
-        for r in rows:
+def _num(v):
+    """盤後欄位轉 float；'--'/空值回 None。"""
+    try:
+        return float(str(v).replace(",", "").replace("+", "").strip())
+    except (TypeError, ValueError):
+        return None
+
+
+# 證交所產業別代碼 → 名稱（上市公司產業分類公開資料 t187ap03_L / 上櫃 mopsfin_t187ap03_O）
+TW_INDUSTRY = {
+    "01": "水泥", "02": "食品", "03": "塑膠", "04": "紡織纖維", "05": "電機機械",
+    "06": "電器電纜", "07": "化學生技醫療", "08": "玻璃陶瓷", "09": "造紙",
+    "10": "鋼鐵", "11": "橡膠", "12": "汽車", "13": "電子", "14": "建材營造",
+    "15": "航運", "16": "觀光餐旅", "17": "金融保險", "18": "貿易百貨",
+    "19": "綜合", "20": "其他", "21": "化學", "22": "生技醫療", "23": "油電燃氣",
+    "24": "半導體", "25": "電腦及週邊設備", "26": "光電", "27": "通信網路",
+    "28": "電子零組件", "29": "電子通路", "30": "資訊服務", "31": "其他電子",
+    "32": "文化創意", "33": "農業科技", "34": "電子商務", "35": "綠能環保",
+    "36": "數位雲端", "37": "運動休閒", "38": "居家生活", "91": "存託憑證",
+}
+
+
+def fetch_tw_industry(markets=("上市", "上櫃")):
+    """上市/上櫃公司產業別對照 {代號: 產業名}（公開資料，只取產業欄位）。
+    任一市場失敗就少那邊，不影響成交金額榜本身。"""
+    def listed():
+        out = {}
+        for r in _fetch_json("https://openapi.twse.com.tw/v1/opendata/t187ap03_L"):
+            name = TW_INDUSTRY.get(str(r.get("產業別", "")).strip())
+            if r.get("公司代號") and name:
+                out[r["公司代號"]] = name
+        return out
+
+    def otc():
+        out = {}
+        for r in _fetch_json("https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O"):
+            name = TW_INDUSTRY.get(str(r.get("SecuritiesIndustryCode", "")).strip())
             code = r.get("SecuritiesCompanyCode")
-            if code in want and code not in volume:
-                volume[code] = {"shares": int(float(r.get("TradingShares") or 0)),
-                                "value": int(float(r.get("TransactionAmount") or 0)),
-                                "date": _roc_date(r.get("Date"))}
-                dates["上櫃"] = _roc_date(r.get("Date"))
-    except Exception as exc:
-        print(f"tw volume 上櫃失敗: {exc}", file=sys.stderr)
-    return volume, dates
+            if code and name:
+                out[code] = name
+        return out
+
+    jobs = {"上市": listed, "上櫃": otc}
+    industry = {}
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        futures = {m: pool.submit(jobs[m]) for m in markets if m in jobs}
+        for m, fut in futures.items():
+            try:
+                for code, name in fut.result().items():
+                    industry.setdefault(code, name)
+            except Exception as exc:
+                print(f"tw industry {m}失敗: {exc}", file=sys.stderr)
+    return industry
 
 
-def compute_tw_hot(events, today, volume):
-    """台股熱門榜（利多熱議版）：近 3 天有新聞提及的台股個股/ETF 才入榜，
-    只列利多傾向標的（平均分>0.3 或利多事件佔多數），不足 10 家以中性依熱度補，
-    不硬湊利空。熱門分 = 100 × (0.45 提及熱度 + 0.30 利多強度 + 0.25 成交值)；
-    利多強度 = 正分事件分數加總、利空事件扣半分，取正規化；成交值取 log min-max。
-    無成交量時權重改提及 0.6 / 利多 0.4。提及含未判讀，利多強度只算已判讀。"""
-    start = (today - timedelta(days=2)).isoformat()
-    stats = {}
-    for e in events:
-        if e.get("date", "") < start:
-            continue
-        pending = "規則初評" in (e.get("rationale") or "")
-        # companies 欄位 + 標題/摘要即時偵測（ETF 代號等新別名舊事件未標）
-        names = {canonical_tw(r) for r in e.get("companies") or []}
-        names |= {canonical_tw(r) for r in detect_companies(
-            (e.get("title") or "") + " " + (e.get("summary") or ""))}
-        for name in names:
-            if not name:
+def _turnover_item(code, name, value, close, change, market, shares=None):
+    chg_pct = None
+    if close is not None and change is not None and close - change > 0:
+        chg_pct = round(change / (close - change) * 100, 2)
+    return {"code": code, "name": name, "market": market,
+            # 台股 ETF 代號以 00 開頭（0050、00631L、00400A 等），照實列並標示
+            "is_etf": code.startswith("00"),
+            "value_yi": round(value / 1e8, 1), "close": close,
+            "change": change, "chg_pct": chg_pct,
+            "volume_lots": round(shares / 1000) if shares else None,
+            "industry": "ETF" if code.startswith("00") else None}
+
+
+def fetch_tw_turnover():
+    """台股成交金額前10大：證交所/櫃買中心公開盤後資料（免費免金鑰）。
+    上市 STOCK_DAY_ALL 與上櫃每日收盤行情同交易日才合併排序；日期不一致時
+    （上市盤後資料常晚一天公布）只用上市，避免不同日期混排失真。
+    回 (items, source_label)；兩邊都抓不到回 ([], "")。"""
+    listed, otc, dates = [], [], {}
+
+    def fetch_listed():
+        rows = _fetch_json("https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL")
+        items, date = [], ""
+        for r in rows:
+            value = _num(r.get("TradeValue"))
+            if not r.get("Code") or not value:
                 continue
-            s = stats.setdefault(name, {"name": name, "code": TW_ALL[name],
-                                        "n": 0, "judged_n": 0, "score_sum": 0.0,
-                                        "bull_sum": 0.0, "bear_sum": 0.0,
-                                        "bull_n": 0, "bear_n": 0})
-            s["n"] += 1
-            if not pending:
-                sc = e.get("score", 0)
-                s["judged_n"] += 1
-                s["score_sum"] += sc
-                if sc > 0.3:
-                    s["bull_sum"] += sc; s["bull_n"] += 1
-                elif sc < -0.3:
-                    s["bear_sum"] += sc; s["bear_n"] += 1
-    rows = list(stats.values())
-    if not rows:
-        return []
-    for r in rows:
-        r["bull_strength_raw"] = max(0.0, r["bull_sum"] + 0.5 * r["bear_sum"])
-        avg = r["score_sum"] / r["judged_n"] if r["judged_n"] else None
-        r["_avg"] = avg
-        r["_bullish"] = avg is not None and (avg > 0.3 or (r["bull_n"] > r["bear_n"] and avg > 0))
-        r["_bearish"] = avg is not None and avg < -0.3 and r["bear_n"] >= r["bull_n"]
-    pool = [r for r in rows if not r["_bearish"]]
-    if not pool:
-        return []
-    max_n = max(r["n"] for r in pool)
-    max_bull = max(r["bull_strength_raw"] for r in pool) or 1.0
-    logs = {}
-    for r in pool:
-        v = volume.get(r["code"])
-        if v and v["value"] > 0:
-            logs[r["name"]] = math.log10(v["value"])
-    has_volume = bool(logs)
-    lo = min(logs.values()) if logs else 0.0
-    hi = max(logs.values()) if logs else 1.0
-    for r in pool:
-        news = r["n"] / max_n
-        bull = r["bull_strength_raw"] / max_bull
-        if has_volume:
-            vol = (logs[r["name"]] - lo) / (hi - lo) if r["name"] in logs and hi > lo else 0.0
-            hot = 100 * (0.45 * news + 0.30 * bull + 0.25 * vol)
-        else:
-            vol = None
-            hot = 100 * (0.6 * news + 0.4 * bull)
-        avg_score = round(r["_avg"], 2) if r["_avg"] is not None else None
-        label = "利多" if r["_bullish"] else "中性"
-        v = volume.get(r["code"]) or {}
-        r.update({"avg_score": avg_score, "label": label, "hot": round(hot, 1),
-                  "parts": {"news": round(news, 3), "bull": round(bull, 3),
-                            "volume": None if vol is None else round(vol, 3)},
-                  "volume_shares": v.get("shares"), "value_yi": (
-                      round(v["value"] / 1e8, 1) if v.get("value") else None),
-                  "bull_score": round(r.pop("bull_strength_raw"), 2)})
-        for k in ("score_sum", "judged_n", "bull_sum", "bear_sum", "bull_n", "bear_n", "_avg", "_bullish", "_bearish"):
-            r.pop(k, None)
-    # 利多優先（依熱門分），不足 10 家以中性補
-    bullish = sorted([r for r in pool if r["label"] == "利多"],
-                     key=lambda r: (-r["hot"], -r["n"], r["name"]))
-    neutral = sorted([r for r in pool if r["label"] != "利多"],
-                     key=lambda r: (-r["hot"], -r["n"], r["name"]))
-    return (bullish + neutral)[:10]
+            date = _roc_date(r.get("Date"))
+            items.append(_turnover_item(r["Code"], r.get("Name", ""), value,
+                                        _num(r.get("ClosingPrice")),
+                                        _num(r.get("Change")), "上市",
+                                        _num(r.get("TradeVolume"))))
+        return items, date
+
+    def fetch_otc():
+        rows = _fetch_json("https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes")
+        items, date = [], ""
+        for r in rows:
+            value = _num(r.get("TransactionAmount"))
+            code = r.get("SecuritiesCompanyCode")
+            if not code or not value:
+                continue
+            date = _roc_date(r.get("Date"))
+            items.append(_turnover_item(code, r.get("CompanyName", ""), value,
+                                        _num(r.get("Close")), _num(r.get("Change")), "上櫃",
+                                        _num(r.get("TradingShares"))))
+        return items, date
+
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        futures = {"上市": pool.submit(fetch_listed), "上櫃": pool.submit(fetch_otc)}
+        for market, fut in futures.items():
+            try:
+                items, date = fut.result()
+                if market == "上市":
+                    listed = items
+                else:
+                    otc = items
+                if date:
+                    dates[market] = date
+            except Exception as exc:
+                print(f"tw turnover {market}失敗: {exc}", file=sys.stderr)
+    if listed and otc and dates.get("上市") == dates.get("上櫃"):
+        pool, scope = listed + otc, "上市＋上櫃"
+        date_txt = dates["上市"][5:].replace("-", "/")
+    elif listed:
+        pool, scope = listed, "上市"
+        date_txt = dates["上市"][5:].replace("-", "/")
+    elif otc:
+        pool, scope = otc, "上櫃"
+        date_txt = dates["上櫃"][5:].replace("-", "/")
+    else:
+        return [], ""
+    items = sorted(pool, key=lambda x: -x["value_yi"])[:10]
+    industry = fetch_tw_industry(tuple({x["market"] for x in items}))
+    for x in items:
+        if not x["is_etf"]:
+            x["industry"] = industry.get(x["code"])
+    source = (f"{date_txt} 盤後成交金額排名（{scope}，含ETF）；"
+              "資料來源：證交所/櫃買中心公開盤後資料。")
+    return items, source
 
 
-def update_tw_hot(data: dict, now) -> None:
-    """台股熱門榜約每小時更新一次（成交量為盤後資料，不需每 10 分鐘抓）。
-    量抓不到：有舊榜就保留舊榜；沒有舊榜才先以新聞分數出榜並標示，下輪重試。"""
-    last = data.get("tw_hot_updated_at", "")
+def update_tw_turnover(data: dict, now) -> None:
+    """台股成交金額前10約每小時更新一次（盤後資料，不需每 10 分鐘抓）。
+    抓不到保留舊榜、不寫節流時間，下一輪重試。"""
+    last = data.get("tw_turnover_updated_at", "")
     try:
         if (now - datetime.strptime(last, "%Y-%m-%d %H:%M").replace(tzinfo=TAIPEI)
-                < timedelta(minutes=55)) and data.get("tw_hot", {}).get("items"):
+                < timedelta(minutes=55)) and data.get("tw_turnover_top10", {}).get("items"):
             return
     except ValueError:
         pass
-    volume, dates = fetch_tw_volume()
-    if not volume and data.get("tw_hot", {}).get("items"):
-        return  # 保留舊榜，不寫節流時間，下一輪重試
-    today = now.date()
-    items = compute_tw_hot(data.get("events", []), today, volume)
-    if volume:
-        date_txt = "、".join(f"{m} {d[5:].replace('-', '/')}" for m, d in sorted(dates.items()))
-        source = f"近3天熱議利多個股與ETF：提及熱度、利多強度與成交值綜合排名；成交量為證交所/櫃買中心盤後資料（{date_txt}）。"
-        data["tw_hot_updated_at"] = now.strftime("%Y-%m-%d %H:%M")
-    else:
-        source = "近3天熱議利多個股與ETF：提及熱度與利多強度排名；成交量資料暫缺，稍後自動補上。"
-    data["tw_hot"] = {
+    items, source = fetch_tw_turnover()
+    if not items:
+        return  # 保留舊榜，下一輪重試
+    data["tw_turnover_top10"] = {
         "updated_at": now.strftime("%Y-%m-%d %H:%M"),
-        "window_start": (today - timedelta(days=2)).isoformat(),
-        "window_end": today.isoformat(),
-        "volume_dates": dates,
         "source_label": source,
         "items": items,
     }
+    data["tw_turnover_updated_at"] = now.strftime("%Y-%m-%d %H:%M")
+    data.pop("tw_hot", None)  # 舊熱門榜欄位退場，避免前端/晨報誤讀舊資料
+    data.pop("tw_hot_updated_at", None)
+
 
 # --- 台股資金輪動（證交所類股成交量值，免費免金鑰）---
 # BFIAMU 各類指數日成交量值：分類指數名稱/成交股數/成交金額/成交筆數/漲跌指數(點)
@@ -792,7 +812,7 @@ def main() -> int:
     auto = auto[:max(0, 200 - len(curated))]
     data["events"] = sorted(curated + auto,
                             key=lambda e: (e["date"], e.get("added_at", "")), reverse=True)
-    # 既有事件補標台股公司（舊事件只標了少數公司，熱門榜需要完整提及）
+    # 既有事件補標台股公司（舊事件只標了少數公司，補齊提及標籤）
     for e in data["events"]:
         detected = detect_companies(e.get("title", "") + " " + e.get("summary", ""))
         merged = list(e.get("companies") or [])
@@ -802,7 +822,7 @@ def main() -> int:
         e["companies"] = merged
     now = datetime.now(TAIPEI)
     update_market(data, now)
-    update_tw_hot(data, now)
+    update_tw_turnover(data, now)
     update_sector_rotation(data, now)
     data["updated_at"] = now.strftime("%Y-%m-%d %H:%M")
     data["range"] = {"start": cutoff.strftime("%Y/%m/%d"), "end": today.strftime("%Y/%m/%d")}
