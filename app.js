@@ -149,30 +149,44 @@ function renderGauge(events){
   const color = COLORS[sentimentOf(score)];
   if(window.echarts){
     const el=$("#gauge"); el.innerHTML=""; ecBindResize();
-    ecMount(el,205).setOption({...ecAnim(),
+    // 分歧式儀表：ECharts gauge 的 progress 固定由 min(-5) 起畫，改 custom series
+    // 自繪弧線，由中間 0 向左（負）或向右（正）延伸，弧長依分數
+    ecMount(el,200).setOption({...ecAnim(),
       tooltip:{...ecTip,formatter:()=>`整體分數 ${fmt(score)}・${verdict(score)}`},
-      series:[{type:"gauge",min:-5,max:5,startAngle:180,endAngle:0,
-        center:["50%","68%"],radius:"108%",
-        progress:{show:true,width:26,roundCap:true,itemStyle:{color}},
-        axisLine:{roundCap:true,lineStyle:{width:26,color:[[1,"#e9e0cd"]]}},
-        pointer:{show:false},anchor:{show:true,size:20,showAbove:true,
-          itemStyle:{color:"#fffdf8",borderColor:color,borderWidth:6}},
-        axisTick:{show:false},splitLine:{show:false},
-        axisLabel:{distance:-42,color:MUTED,fontWeight:700,fontSize:13,
-          formatter:v=>[-5,0,5].includes(v)?(v>0?"+"+v:v):""},
-        detail:{show:false},data:[{value:+score.toFixed(2)}]}]});
+      xAxis:{show:false},yAxis:{show:false},
+      series:[{type:"custom",coordinateSystem:"none",data:[score],
+        renderItem:(params,api)=>{
+          const w=api.getWidth(),h=api.getHeight();
+          const ccx=w/2,ccy=h*0.74,rr=Math.max(50,Math.min(w/2-52,ccy-40));
+          const top=-Math.PI/2, end=top+(score/5)*(Math.PI/2);
+          const arc=(a,b,clockwise,stroke)=>({type:"arc",
+            shape:{cx:ccx,cy:ccy,r:rr,startAngle:a,endAngle:b,clockwise},
+            style:{stroke,fill:"none",lineWidth:26,lineCap:"round"}});
+          const label=(text,x,y)=>({type:"text",x,y,
+            style:{text,fill:MUTED,fontWeight:700,fontSize:13,
+              textAlign:"center",textVerticalAlign:"middle"}});
+          const kids=[arc(Math.PI,0,true,"#e9e0cd")];
+          if(Math.abs(score)>0.02){
+            const prog=arc(top,end,score>0,color);
+            prog.enterFrom={shape:{endAngle:top}};
+            kids.push(prog);
+          }
+          kids.push(label("0",ccx,ccy-rr-26),
+            label("−5 利空",ccx-rr,ccy+28),
+            label("+5 利多",ccx+rr,ccy+28));
+          return {type:"group",children:kids};
+        }}]});
     el.insertAdjacentHTML("beforeend",
-      `<div class="scale"><span>−5 利空</span><span>+5 利多</span></div>
-       <div class="score" data-count="${score}" data-dec="2" data-sign="1" style="color:${color}">${fmt(score)}</div>
+      `<div class="score" data-count="${score}" data-dec="2" data-sign="1" style="color:${color}">${fmt(score)}</div>
        <div class="verdict">${verdict(score)}</div>`);
   } else $("#gauge").innerHTML = `
-    <svg viewBox="0 0 340 198" width="340" aria-hidden="true">
+    <svg viewBox="0 0 340 214" width="340" aria-hidden="true">
       <path d="M ${cx-r} ${cy} A ${r} ${r} 0 0 1 ${cx+r} ${cy}" fill="none" stroke="#e9e0cd" stroke-width="26" stroke-linecap="round"/>
-      <path class="draw-arc" pathLength="100" d="M ${cx} ${cy-r} A ${r} ${r} 0 0 ${score<0?0:1} ${x.toFixed(1)} ${y.toFixed(1)}" fill="none" stroke="${color}" stroke-width="26" stroke-linecap="round"/>
-      <circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="13" fill="#fffdf8" stroke="${color}" stroke-width="6"/>
+      ${Math.abs(score)>0.02?`<path class="draw-arc" pathLength="100" d="M ${cx} ${cy-r} A ${r} ${r} 0 0 ${score<0?0:1} ${x.toFixed(1)} ${y.toFixed(1)}" fill="none" stroke="${color}" stroke-width="26" stroke-linecap="round"/>`:""}
       <text x="${cx}" y="20" text-anchor="middle" fill="#7a7264" font-weight="700">0</text>
+      <text x="${cx-r}" y="${cy+26}" text-anchor="middle" fill="#7a7264" font-weight="700">−5 利空</text>
+      <text x="${cx+r}" y="${cy+26}" text-anchor="middle" fill="#7a7264" font-weight="700">+5 利多</text>
     </svg>
-    <div class="scale"><span>−5 利空</span><span>+5 利多</span></div>
     <div class="score" data-count="${score}" data-dec="2" data-sign="1" style="color:${color}">${fmt(score)}</div>
     <div class="verdict">${verdict(score)}</div>`;
   const counts = countSentiments(events);
