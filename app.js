@@ -523,6 +523,7 @@ function renderMorningChips(chips){
       series:[{type:"bar",barWidth:"48%",...ecTrack,emphasis:ecBarEmph,
         data:f5.map(i=>{const c=i.net_yi>0.05?COLORS.bull:i.net_yi<-0.05?COLORS.bear:COLORS.neutral;
           return {value:+i.net_yi.toFixed(1),
+          label:{color:i.net_yi>0?"#b4552d":i.net_yi<0?"#47603c":INK},
           itemStyle:{color:ecGrad(c,i.net_yi>=0?"vr":"v"),
             borderRadius:i.net_yi>=0?[8,8,3,3]:[3,3,8,8]}};}),
         label:{show:true,position:"outside",formatter:p=>fmtYi(p.value),
@@ -579,6 +580,7 @@ function renderMorning(d){
       series:[{type:"bar",barWidth:17,...ecTrack,emphasis:ecBarEmph,
         data:idxRows.map(r=>{const c=r.value>0.05?COLORS.bull:r.value<-0.05?COLORS.bear:COLORS.neutral;
           return {value:r.value,
+          label:{color:r.value>0?"#b4552d":r.value<0?"#47603c":INK},
           itemStyle:{color:ecGrad(c,r.value>=0?"h":"hr"),
             borderRadius:r.value>=0?[3,9,9,3]:[9,3,3,9]}};}),
         label:{show:true,position:p=>p.value>=0?"right":"left",distance:8,
