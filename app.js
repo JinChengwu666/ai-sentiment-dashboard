@@ -81,13 +81,15 @@ async function load(){
     const res = await fetch("data.json", {cache:"no-store"});
     if(!res.ok) throw new Error(res.status);
     state.data = await res.json();
-    render();
   }catch(e){
+    // 錯誤橫幅只在 fetch/解析失敗時顯示；render 各區塊各自 try/catch，不進這裡
     const a = $("#alert");
     a.hidden = false;
     a.textContent = "資料載入失敗，請重新整理頁面；若持續發生，代表 data.json 尚未更新完成。";
     $("#updatedChip").textContent = "資料載入失敗";
+    return;
   }
+  render();
 }
 
 function render(){
@@ -103,10 +105,22 @@ function render(){
   setInterval(paintChip, 30000);
   $("#rangeLine").textContent = `近 5 天 AI 消息分析・${d.range?.start || ""} 至 ${d.range?.end || ""}・更新於 ${d.updated_at || ""}（台北時間）`;
   $("#headline").textContent = d.headline || "";
-  renderMorning(d); renderRotation(d);
-  renderGauge(events); renderDonut(events); renderCategories(events);
-  renderTrend(events); renderStance(d); renderMarkets(d);
-  renderCategoryFilters(); renderEvents(); renderSectors(d); renderWatch(d); initMotion();
+  // 各區塊獨立 try/catch：一區塊失敗不拖垮其他區塊（曾因趨勢圖 visualMap
+  // throw，導致傾向/金價/事件全空白並誤觸「資料載入失敗」橫幅）
+  const safe=(name,fn)=>{ try{ fn(); }catch(e){ console.error("render "+name+" failed",e); } };
+  safe("morning",()=>renderMorning(d));
+  safe("rotation",()=>renderRotation(d));
+  safe("gauge",()=>renderGauge(events));
+  safe("donut",()=>renderDonut(events));
+  safe("categories",()=>renderCategories(events));
+  safe("trend",()=>renderTrend(events));
+  safe("stance",()=>renderStance(d));
+  safe("markets",()=>renderMarkets(d));
+  safe("categoryFilters",()=>renderCategoryFilters());
+  safe("events",()=>renderEvents());
+  safe("sectors",()=>renderSectors(d));
+  safe("watch",()=>renderWatch(d));
+  safe("motion",()=>initMotion());
 }
 
 function renderRotation(d){
@@ -208,7 +222,11 @@ function renderGauge(events){
     <div class="score" data-count="${score}" data-dec="2" data-sign="1" style="color:${color}">${fmt(score)}</div>
     <div class="verdict">${verdict(score)}</div>`;
   const counts = countSentiments(events);
-  const setStat=(sel,v)=>{ const el=$(sel); if(el) el.dataset.count=v; };
+  // 直接填文字再設 dataset.count 給 countUp 動畫；initMotion 失敗也有值，不留「—」
+  const setStat=(sel,v)=>{ const el=$(sel); if(!el) return; el.dataset.count=v;
+    const dec=+el.dataset.dec||0;
+    el.textContent=(el.dataset.sign&&v>0?"+":"")
+      +Number(v).toLocaleString(undefined,{minimumFractionDigits:dec,maximumFractionDigits:dec}); };
   setStat("#statScore",score); setStat("#statTotal",events.length);
   setStat("#statBull",counts.bull); setStat("#statBear",counts.bear);
   $("#countChips").innerHTML =
@@ -340,7 +358,12 @@ function renderTrend(events){
     const pad=Math.max(0.35,(hi-lo)*0.28); lo-=pad; hi+=pad;
     if(hi-lo<1.4){ const c=(hi+lo)/2; lo=c-0.7; hi=c+0.7; }
     ecMount(el,300).setOption({...ecAnim(),
-      visualMap:{show:false,pieces:[{lt:0,color:GRAD.bear[1]},{gte:0,color:GRAD.bull[0]}]},
+      // 注意：visualMap 用 pieces:[{lt,gte}] 在 ECharts 5.5 會 throw
+      // "Cannot read properties of undefined (reading 'coord')"（實測），
+      // 改 splitNumber:2 + 對稱 min/max，0 恰為兩色分界
+      visualMap:{type:"piecewise",show:false,dimension:1,splitNumber:2,
+        min:-Math.max(Math.abs(lo),Math.abs(hi)),max:Math.max(Math.abs(lo),Math.abs(hi)),
+        inRange:{color:[GRAD.bear[1],GRAD.bull[0]]}},
       tooltip:{...ecTip,trigger:"axis",
         formatter:ps=>{const p=all[ps[0].dataIndex];
           return `${p.day.slice(5).replace("-","/")} 平均 ${fmt(p.score??0)}・${p.n} 件`;}},
@@ -796,7 +819,7 @@ $("#copyBtn").addEventListener("click",async()=>{
 // ===== 動態呈現：進場淡入上浮、數字跳動、導覽 scrollspy（尊重 prefers-reduced-motion） =====
 const REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
 if(!REDUCED) document.documentElement.classList.add("js-anim");
-setTimeout(()=>document.querySelectorAll(".hero,.card,.stat-strip,.photo-banner").forEach(el=>el.classList.add("in")),2500);
+setTimeout(()=>document.querySelectorAll(".hero,.card,.stat-strip,.photo-banner,.overlap-row").forEach(el=>el.classList.add("in")),2500);
 if(window.gsap && !REDUCED) document.documentElement.classList.add("gsap-on");
 function countUp(el){
   const target=parseFloat(el.dataset.count), dec=+el.dataset.dec||0, sign=el.dataset.sign;
@@ -863,7 +886,7 @@ function initMotion(){
   if(motionInit) return; motionInit=true;
   initInteractions();
   if(REDUCED || !("IntersectionObserver" in window)){
-    document.querySelectorAll(".card,.hero,.stat-strip,.photo-banner").forEach(el=>el.classList.add("in")); return;
+    document.querySelectorAll(".card,.hero,.stat-strip,.photo-banner,.overlap-row").forEach(el=>el.classList.add("in")); return;
   }
   const io=new IntersectionObserver(es=>es.forEach(en=>{
     if(!en.isIntersecting) return;
@@ -876,7 +899,7 @@ function initMotion(){
          delay:(+el.dataset.stagger||0)*.07,clearProps:"transform,opacity,visibility"});
     } else el.classList.add("in");
   }),{threshold:.08,rootMargin:"0px 0px -40px 0px"});
-  document.querySelectorAll(".hero,.stat-strip,.photo-banner,.card").forEach((el,i)=>{
+  document.querySelectorAll(".hero,.overlap-row,.stat-strip,.photo-banner,.card").forEach((el,i)=>{
     el.dataset.stagger=Math.min(i,3);
     if(!window.gsap) el.style.transitionDelay=(Math.min(i,3)*70)+"ms";
     io.observe(el);
@@ -903,11 +926,11 @@ function initMotion(){
     });
   }
   // 導覽膠囊 scrollspy：目前區塊對應連結變深色膠囊
-  const links=[...document.querySelectorAll(".topnav a")];
+  const links=[...document.querySelectorAll(".topnav a,.side-rail a")];
   const spy=new IntersectionObserver(es=>es.forEach(en=>{
     if(en.isIntersecting) links.forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+en.target.id));
   }),{rootMargin:"-35% 0px -55% 0px"});
-  ["overview","trend","markets","events"].forEach(id=>{ const el=document.getElementById(id); if(el) spy.observe(el); });
+  ["morning","rotation","overview","trend","markets","events"].forEach(id=>{ const el=document.getElementById(id); if(el) spy.observe(el); });
 }
 
 load();
