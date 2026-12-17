@@ -46,6 +46,12 @@ QUERIES = [
     ("重大政治人物與政策", "(台海 OR 南海 OR 北韓) (開戰 OR 空襲 OR 入侵 OR 封鎖 OR 制裁 OR 衝突升級) (台股 OR 股市 OR 供應鏈 OR 航運)"),  # 例行軍演/試射/繞台不抓，只抓實質衝突
     ("重大政治人物與政策", "(原油 OR 油價) (封鎖 OR 制裁 OR 飆升 OR 暴跌) 市場"),
     ("財報與資金流", "(地震 OR 颱風) (工廠 OR 停工 OR 供應鏈中斷)"),
+    # 台灣國內政策/金融決策：央行、國安基金、立院財委會、財金部會，影響台股不能漏
+    ("各國金融體系", "台灣 央行 理監事 利率 決策 升息 降息 重貼現率"),
+    ("各國金融體系", "國安基金 護盤 規模 台股"),
+    ("重大政治人物與政策", "立法院 財委會 公聽會 財政 金融 政策"),
+    ("重大政治人物與政策", "財政部長 OR 金管會 政策 台股 金融"),
+    ("重大政治人物與政策", "美國 財長 晶片 出口 中國 低階晶片"),
 ]
 COMPANIES = ["輝達", "Anthropic", "OpenAI", "甲骨文", "博通",
              "微軟", "Meta", "Google", "亞馬遜", "CoreWeave", "Nscale", "美光", "SK海力士", "三星電子"]
@@ -112,7 +118,7 @@ def detect_companies(text: str) -> list:
             found.append(canon)
         masked = masked.replace(name, "　" * len(name))
     return found
-BULL = ["成長", "創高", "超預期", "放量", "擴產", "訂單", "獲利", "上調", "突破", "投資", "合作", "核准", "放寬", "停火", "和平協議"]
+BULL = ["成長", "創高", "超預期", "放量", "擴產", "訂單", "獲利", "上調", "突破", "投資", "合作", "核准", "放寬", "停火", "和平協議", "護盤"]
 BEAR = ["下跌", "重挫", "賣超", "虧損", "延遲", "管制", "禁令", "升息", "利差", "違約", "下調", "缺貨", "調查", "警告", "泡沫", "戰爭", "開戰", "空襲", "入侵", "制裁", "封鎖", "衝突升級"]  # 飛彈試射/軍演/繞台屬例行動作，不計利空
 
 
@@ -121,8 +127,10 @@ CAT_RULES = [
     ("統計數據", ["CPI", "PPI", "失業", "非農", "PCE", "GDP", "零售銷售", "通膨數據", "物價指數"]),
     ("重大政治人物與政策", ["戰爭", "開戰", "空襲", "停火", "制裁", "封鎖", "飛彈", "核武", "伊朗", "以色列", "烏克蘭", "俄羅斯", "北韓", "台海", "南海", "原油", "油價", "軍演", "衝突升級"]),
     ("AI 資料中心建設", ["資料中心", "算力中心", "機房", "電力", "電網", "天然氣", "核電", "散熱", "伺服器園區"]),
-    ("重大政治人物與政策", ["川普", "習近平", "出口管制", "關稅", "禁令", "政策", "政府", "經濟部", "國發會", "白宮", "參議員", "法案", "草案", "監管", "主權"]),
-    ("各國金融體系", ["Fed", "聯準會", "央行", "升息", "降息", "殖利率", "公債", "匯率", "美元指數", "英鎊", "歐元", "日圓", "利差", "CDS"]),
+    # 台灣金融決策歸金融體系（須在泛用「政策」規則前，否則央行政策會被攔去政治政策）
+    ("各國金融體系", ["央行", "理監事", "國安基金", "護盤", "金管會"]),
+    ("重大政治人物與政策", ["川普", "習近平", "出口管制", "關稅", "禁令", "政策", "政府", "經濟部", "國發會", "白宮", "參議員", "法案", "草案", "監管", "主權", "財委會", "公聽會", "財政部長", "財長", "晶片出口"]),
+    ("各國金融體系", ["Fed", "聯準會", "升息", "降息", "殖利率", "公債", "匯率", "美元指數", "英鎊", "歐元", "日圓", "利差", "CDS"]),
     ("財報與資金流", ["財報", "營收", "獲利", "股價", "市值", "融資", "募資", "訂單", "擴產", "外資", "賣超", "買超", "目標價", "投資", "併購", "現金流"]),
 ]
 
@@ -181,7 +189,9 @@ AUTHORITY = {"CNN": 3, "Bloomberg": 3, "彭博": 3, "華爾街日報": 3, "WSJ":
 KEY_EVENTS = ["財報", "營收", "管制", "禁令", "升息", "降息", "CPI", "PPI", "失業",
               "關稅", "融資", "違約", "訂單", "擴產", "停工", "政策", "公告", "Fed",
               "戰爭", "開戰", "空襲", "入侵", "停火", "制裁", "封鎖", "原油", "油價",
-              "核武", "衝突升級", "伊朗", "航運中斷", "供應鏈中斷"]
+              "核武", "衝突升級", "伊朗", "航運中斷", "供應鏈中斷",
+              "國安基金", "護盤", "理監事", "財委會", "公聽會", "財政部長",
+              "財長", "金管會", "晶片出口"]
 # 地緣門檻：例行動作（多年反覆的飛彈試射、繞台軍演）不算重大衝擊，降權不靠前；
 # 只有確實打起來或造成實質市場/供應鏈影響才高排名。
 ROUTINE_GEO = ["飛彈試射", "試射", "繞台", "軍演", "飛彈"]
@@ -197,6 +207,11 @@ def importance(e: dict, today) -> float:
     title = e.get("title", "")
     if any(k in title for k in ROUTINE_GEO) and not any(k in title for k in SUBSTANTIVE_GEO):
         v -= 4.0  # 例行地緣動作降權，不擠掉真正影響股市的新聞
+    push = str(e.get("ptt_push", ""))
+    if push == "爆":
+        v += 20.0  # PTT 爆文必抓：推文破百，熱度最高優先進榜
+    elif push.isdigit():
+        v += min(int(push), 99) / 20.0  # 推文數加分，上限約 +5
     try:
         age = (today - datetime.fromisoformat(e["date"]).date()).days
     except Exception:
@@ -399,6 +414,131 @@ def update_tw_hot(data: dict, now) -> None:
     }
 
 
+# --- PTT 股票板 [新聞] 來源（公開頁、免登入；抓不到就跳過，不影響其他來源）---
+PTT_MEDIA = {"cna.com.tw": "中央社", "udn.com": "聯合新聞網", "ltn.com.tw": "自由財經",
+             "chinatimes.com": "中時新聞網", "ettoday.net": "ETtoday財經雲",
+             "nownews.com": "NOWnews", "cnyes.com": "鉅亨網", "moneydj.com": "MoneyDJ",
+             "ctee.com.tw": "工商時報", "money.udn.com": "經濟日報", "tvbs.com.tw": "TVBS新聞網",
+             "setn.com": "三立新聞網", "ftvnews.com.tw": "民視財經網", "ebc.net.tw": "東森財經新聞",
+             "yahoo.com": "Yahoo股市", "businesstoday.com.tw": "今周刊", "wealth.com.tw": "財訊",
+             "cw.com.tw": "天下雜誌", "bnext.com.tw": "數位時代", "technews.tw": "科技新報",
+             "reuters.com": "Reuters", "bloomberg.com": "Bloomberg", "wsj.com": "華爾街日報",
+             "cnbc.com": "CNBC", "cnn.com": "CNN", "nikkei.com": "Nikkei"}
+
+
+def _ptt_get(url: str) -> str:
+    req = urllib.request.Request(url, headers={
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                      "(KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+        "Accept-Language": "zh-TW,zh;q=0.9", "Cookie": "over18=1"})
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        return resp.read().decode("utf-8", "ignore")
+
+
+def parse_ptt_index(page_html: str) -> tuple:
+    """解析 PTT 看板列表頁：回 ([{title,url,date}], 上一頁URL或None)。只取 [新聞] 開頭。"""
+    posts = []
+    for block in re.split(r'<div class="r-ent">', page_html)[1:]:
+        m = re.search(r'<div class="title">\s*<a href="([^"]+)">([^<]+)</a>', block)
+        if not m:
+            continue
+        title = html.unescape(m.group(2)).strip()
+        if not title.startswith("[新聞]"):
+            continue
+        d = re.search(r'<div class="date">([^<]+)</div>', block)
+        n = re.search(r'<div class="nrec">.*?<span[^>]*>([^<]+)</span>', block, re.S)
+        push = n.group(1).strip() if n else ""
+        posts.append({"title": title[len("[新聞]"):].strip(),
+                      "url": urllib.parse.urljoin("https://www.ptt.cc", m.group(1)),
+                      "date": d.group(1).strip() if d else "",
+                      "push": push})
+    prev = re.search(r'href="(/bbs/Stock/index\d+\.html)"[^>]*>‹ 上頁', page_html)
+    return posts, (urllib.parse.urljoin("https://www.ptt.cc", prev.group(1)) if prev else None)
+
+
+def parse_ptt_article(page_html: str) -> tuple:
+    """解析 PTT 內文：回 (新聞連結, 來源媒體名, 摘要, 發文時間字串)。
+    連結優先新聞媒體網域；找不到回 PTT 貼文連結由呼叫端處理。"""
+    m = re.search(r'<div id="main-content"[^>]*>(.*?)</div>\s*<div id="article-polling"', page_html, re.S)
+    body = m.group(1) if m else page_html
+    when = ""
+    tm = re.search(r'<span class="article-meta-tag">時間</span>\s*'
+                   r'<span class="article-meta-value">([^<]+)</span>', body)
+    if tm:
+        when = tm.group(1).strip()
+    urls = [html.unescape(u) for u in re.findall(r"https?://[^\s<>\"\']+", body)]
+    urls = [u.rstrip(").,，。") for u in urls if "ptt.cc" not in u and "imgur" not in u]
+    link, source = "", "PTT股票板"
+    for u in urls:  # 優先已知新聞媒體網域
+        host = urllib.parse.urlparse(u).netloc.lower()
+        hit = next((name for dom, name in PTT_MEDIA.items() if dom in host), None)
+        if hit:
+            link, source = u, hit
+            break
+    if not link and urls:
+        link = urls[0]
+    text = re.sub(r'<div class="push">.*?</div>', " ", body, flags=re.S)  # 去推文
+    text = re.sub(r'<[^>]+>', " ", text)
+    text = html.unescape(text)
+    text = re.split(r'※ 發信站|--\s*\n', text)[0]  # 去簽名檔
+    text = re.sub(r'https?://\S+', " ", text)
+    text = re.sub(r'\s+', " ", text).strip()
+    # 去掉作者/看板/標題/時間等 meta 前綴，取內文前段當摘要
+    text = re.sub(r'^.*?時間\s*\w{3}\s+\w{3}\s+\d+\s+[\d:]+\s+\d{4}\s+', "", text, count=1)
+    text = re.sub(r'^原文連結\s*', "", text)
+    return link, source, text[:140], when
+
+
+def fetch_ptt_stock(existing: set, titles: set, today) -> list:
+    """抓 PTT Stock 最新 3 頁 [新聞] 貼文，進內文找新聞連結，組事件候選。
+    禮貌抓取：每頁/每篇間隔 0.5 秒、最多進 12 篇內文；任何失敗跳過該篇/整體。
+    注意：PTT 會擋部分機房 IP（403），GitHub Actions 若被擋則本來源自動停用、
+    其他來源不受影響；未被擋時每輪進榜上限 3 件（見 main 挑選邏輯）。"""
+    candidates, url, seen_posts = [], "https://www.ptt.cc/bbs/Stock/index.html", 0
+    try:
+        for _ in range(3):
+            posts, prev = parse_ptt_index(_ptt_get(url))
+            for post in posts:
+                if seen_posts >= 12:
+                    break
+                eid = "rss-ptt-" + hashlib.sha1(post["url"].encode()).hexdigest()[:12]
+                if eid in existing or re.sub(r"\W+", "", post["title"])[:24] in titles:
+                    continue
+                seen_posts += 1
+                time.sleep(0.5)
+                try:
+                    link, source, summary, when = parse_ptt_article(_ptt_get(post["url"]))
+                except Exception:
+                    link, source, summary, when = "", "PTT股票板", "", ""
+                day, clock = today, ""
+                try:  # 例：Thu Dec 17 18:30:00 2026
+                    dt = datetime.strptime(when, "%a %b %d %H:%M:%S %Y")
+                    day, clock = dt.date(), dt.strftime("%H:%M")
+                except Exception:
+                    pass
+                if day < today - timedelta(days=1) or day > today:
+                    continue
+                text = post["title"] + " " + summary
+                candidates.append({
+                    "id": eid, "date": day.isoformat(), "time": clock,
+                    "added_at": datetime.now(TAIPEI).strftime("%Y-%m-%d %H:%M"),
+                    "title": post["title"], "summary": summary or post["title"],
+                    "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+                    "category": classify(text, "財報與資金流"),
+                    "score": score_text(text), "companies": detect_companies(text),
+                    "source": source, "url": link or post["url"], "ptt_push": post.get("push",""),
+                })
+                existing.add(eid)
+                titles.add(re.sub(r"\W+", "", post["title"])[:24])
+            if not prev or seen_posts >= 12:
+                break
+            url = prev
+            time.sleep(0.5)
+    except Exception as exc:
+        print(f"skip PTT Stock: {exc}", file=sys.stderr)
+    return candidates
+
+
 def main() -> int:
     data = json.loads(DATA.read_text(encoding="utf-8"))
     existing = {e["id"] for e in data.get("events", [])}
@@ -447,16 +587,22 @@ def main() -> int:
             })
             existing.add(eid)
             titles.add(re.sub(r"\W+", "", title)[:24])
-    # 依重要性挑選：每輪最多 12 件、每分類最多 3 件，重要的先留
+    candidates.extend(fetch_ptt_stock(existing, titles, today))
+    # 依重要性挑選：每輪最多 12 件、每分類最多 3 件、PTT 來源最多 3 件，重要的先留
     candidates.sort(key=lambda e: importance(e, today), reverse=True)
     per_cat = {}
+    ptt_added = 0
     for e in candidates:
+        if e["id"].startswith("rss-ptt-") and ptt_added >= 3 and e.get("ptt_push") != "爆":
+            continue
         if added >= 12 or per_cat.get(e["category"], 0) >= (1 if e["category"] == "其他" else 3):
             continue
         if any(similar(e, x) for x in data["events"]):
             continue  # 與既有新聞相似性高，剔除，留重要性高者
         data["events"].append(e)
         per_cat[e["category"]] = per_cat.get(e["category"], 0) + 1
+        if e["id"].startswith("rss-ptt-"):
+            ptt_added += 1
         added += 1
     for e in data["events"]:
         if e["category"] == "其他":
