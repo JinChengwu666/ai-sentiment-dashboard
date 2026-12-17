@@ -22,7 +22,7 @@
 <link rel="stylesheet" href="images7.css?v=20261217b">
 <link rel="stylesheet" href="images8.css?v=20261217a">
 <link rel="stylesheet" href="images9.css?v=20261217a">
-<link rel="stylesheet" href="styles.css?v=20261217z">
+<link rel="stylesheet" href="styles.css?v=20261218a">
 </head>
 <body>
 <header class="topbar">
@@ -52,6 +52,7 @@
       <p id="rangeLine" class="eyebrow">近 5 天 AI 消息分析</p>
       <h1>五日<br>行情分析</h1>
       <p class="lede">彙整 AI 公司財報與資金流、資料中心建設、各國金融體系、重大政治決策與 CPI／PPI／失業率等統計數據，逐件評分（−5 最利空 ～ +5 最利多）。</p>
+      <div class="hero-score"><small>整體情緒・近5天</small><strong id="heroScore" data-count="0" data-dec="2" data-sign="1">—</strong><span id="heroVerdict"></span></div>
       <p class="legend"><span class="dot bull"></span>陶土紅為利多　<span class="dot bear"></span>苔蘚綠為利空　<span class="dot neutral"></span>沙金色為中性</p>
       <div id="alert" class="alert" hidden></div>
     </div>
@@ -200,6 +201,9 @@
 <script defer src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-<script defer src="app.js?v=20261217ap"></script>
+<script defer src="app.js?v=20261218a"></script>
+<nav class="bottom-nav" aria-label="手機導覽">
+  <a href="#overview">總覽</a><a href="#morning">早報</a><a href="#trend">趨勢</a><a href="#events">事件</a>
+</nav>
 </body>
 </html>
