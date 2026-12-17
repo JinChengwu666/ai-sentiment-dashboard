@@ -24,6 +24,40 @@ function verdict(score){
   return "整體明顯偏多";
 }
 
+
+// ===== ECharts（CDN 免費開源）共用設定；CDN 載入失敗時各圖表自動降級回手刻 SVG =====
+const INK="#2b2723", MUTED="#7a7264", GRID="#e7dcc6";
+const ecTip={backgroundColor:"rgba(43,39,35,.95)",borderWidth:0,padding:[8,14],
+  textStyle:{color:"#f7f2e9",fontSize:13,fontWeight:700},
+  extraCssText:"border-radius:14px;box-shadow:0 14px 34px rgba(43,39,35,.35)"};
+const ecAnim=()=> (typeof REDUCED!=="undefined"&&REDUCED)?{animation:false}
+  :{animation:true,animationDuration:950,animationEasing:"cubicOut",animationDelay:i=>i*60};
+let ecCharts=[];
+function ecMount(el,height){
+  // 在 el 內建圖表容器並初始化；同容器舊實例先銷毀（分類重繪等情境）
+  el.querySelectorAll(".ec-chart").forEach(dom=>{
+    const old=echarts.getInstanceByDom(dom); if(old) old.dispose();
+  });
+  ecCharts=ecCharts.filter(c=>{ if(c.isDisposed()) return false;
+    if(!c.getDom().isConnected){ c.dispose(); return false; } return true; });
+  const dom=document.createElement("div");
+  dom.className="ec-chart"; dom.style.height=height+"px";
+  el.appendChild(dom);
+  const chart=echarts.init(dom,null,{renderer:"canvas"});
+  const origSet=chart.setOption.bind(chart);
+  chart.setOption=opt=>origSet({textStyle:{fontFamily:'"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif'},...opt});
+  ecCharts.push(chart);
+  return chart;
+}
+let ecResizeBound=false;
+function ecBindResize(){
+  if(ecResizeBound) return; ecResizeBound=true;
+  let t; addEventListener("resize",()=>{ clearTimeout(t);
+    t=setTimeout(()=>{ ecCharts=ecCharts.filter(c=>!c.isDisposed());
+      ecCharts.forEach(c=>c.resize()); },120); });
+}
+const ecAxisLabel={color:MUTED,fontSize:12,fontWeight:700};
+
 async function load(){
   ["#gauge","#donut","#trendChart","#eventList"].forEach(sel=>{
     const el=$(sel); if(el && !el.innerHTML) el.innerHTML=`<div class="skl" style="height:${sel==="#eventList"?220:180}px"></div>`;
@@ -68,6 +102,27 @@ function renderRotation(d){
   $("#rotationNote").textContent=sr.source_label||"";
   $("#rotationVerdict").textContent=sr.verdict||"";
   const top=[...sr.items].sort((a,b)=>Math.abs(b.delta_pp)-Math.abs(a.delta_pp)).slice(0,10);
+  if(window.echarts){
+    const el=$("#rotationChart");
+    el.innerHTML=`<p class="rot-head">資金輪動前10名（占比變化百分點，紅流入／綠流出）</p>`;
+    ecBindResize();
+    ecMount(el,230).setOption({...ecAnim(),
+      tooltip:{...ecTip,formatter:p=>`${p.name} 占比變化 ${fmt(p.value)}pp・占比 ${top[p.dataIndex].share}%`},
+      grid:{left:8,right:8,top:30,bottom:4,containLabel:true},
+      xAxis:{type:"category",data:top.map(x=>x.name),
+        axisLine:{lineStyle:{color:"#cbbd9d"}},axisTick:{show:false},
+        axisLabel:{...ecAxisLabel,interval:0,rotate:innerWidth<640?32:0}},
+      yAxis:{type:"value",axisLabel:{show:false},
+        splitLine:{lineStyle:{color:GRID,type:"dashed"}}},
+      series:[{type:"bar",barWidth:"52%",
+        data:top.map(x=>({value:x.delta_pp,
+          itemStyle:{color:x.delta_pp>=0?COLORS.bull:COLORS.bear,borderRadius:x.delta_pp>=0?[7,7,0,0]:[0,0,7,7]}})),
+        label:{show:true,position:"outside",formatter:p=>fmt(p.value),
+          fontWeight:800,fontSize:12,color:INK},
+        markLine:{silent:true,symbol:"none",label:{show:false},
+          lineStyle:{color:"#cbbd9d",width:1.5},data:[{yAxis:0}]}}]});
+    return;
+  }
   const max=Math.max(0.3,...top.map(x=>Math.abs(x.delta_pp)));
   const W=680,H=190,base=H/2,slot=W/top.length,bw=Math.min(44,slot*0.55);
   const bars=top.map((x,i)=>{
@@ -92,7 +147,25 @@ function renderGauge(events){
   const x = cx + r*Math.cos(angle), y = cy - r*Math.sin(angle);
   const large = pct > .5 ? 1 : 0;
   const color = COLORS[sentimentOf(score)];
-  $("#gauge").innerHTML = `
+  if(window.echarts){
+    const el=$("#gauge"); el.innerHTML=""; ecBindResize();
+    ecMount(el,205).setOption({...ecAnim(),
+      tooltip:{...ecTip,formatter:()=>`整體分數 ${fmt(score)}・${verdict(score)}`},
+      series:[{type:"gauge",min:-5,max:5,startAngle:180,endAngle:0,
+        center:["50%","68%"],radius:"108%",
+        progress:{show:true,width:26,roundCap:true,itemStyle:{color}},
+        axisLine:{roundCap:true,lineStyle:{width:26,color:[[1,"#e9e0cd"]]}},
+        pointer:{show:false},anchor:{show:true,size:20,showAbove:true,
+          itemStyle:{color:"#fffdf8",borderColor:color,borderWidth:6}},
+        axisTick:{show:false},splitLine:{show:false},
+        axisLabel:{distance:-42,color:MUTED,fontWeight:700,fontSize:13,
+          formatter:v=>[-5,0,5].includes(v)?(v>0?"+"+v:v):""},
+        detail:{show:false},data:[{value:+score.toFixed(2)}]}]});
+    el.insertAdjacentHTML("beforeend",
+      `<div class="scale"><span>−5 利空</span><span>+5 利多</span></div>
+       <div class="score" data-count="${score}" data-dec="2" data-sign="1" style="color:${color}">${fmt(score)}</div>
+       <div class="verdict">${verdict(score)}</div>`);
+  } else $("#gauge").innerHTML = `
     <svg viewBox="0 0 340 198" width="340" aria-hidden="true">
       <path d="M ${cx-r} ${cy} A ${r} ${r} 0 0 1 ${cx+r} ${cy}" fill="none" stroke="#e9e0cd" stroke-width="26" stroke-linecap="round"/>
       <path class="draw-arc" pathLength="100" d="M ${cx} ${cy-r} A ${r} ${r} 0 0 ${score<0?0:1} ${x.toFixed(1)} ${y.toFixed(1)}" fill="none" stroke="${color}" stroke-width="26" stroke-linecap="round"/>
@@ -114,6 +187,23 @@ function countSentiments(events){
 }
 function renderDonut(events){
   const c = countSentiments(events), total = Math.max(1, events.length);
+  if(window.echarts){
+    const el=$("#donut"); el.innerHTML=""; ecBindResize();
+    const parts=[["bear",c.bear],["bull",c.bull],["neutral",c.neutral]];
+    ecMount(el,262).setOption({...ecAnim(),
+      title:{text:String(events.length),subtext:"事件總數",left:"center",top:"40%",
+        textStyle:{color:INK,fontSize:42,fontWeight:900},
+        subtextStyle:{color:MUTED,fontSize:15,fontWeight:700},itemGap:2},
+      tooltip:{...ecTip,formatter:p=>`${p.name} ${p.value} 件・${p.percent}%`},
+      series:[{type:"pie",radius:["60%","84%"],center:["50%","52%"],
+        itemStyle:{borderColor:"#fdf9f0",borderWidth:3,borderRadius:7},
+        label:{show:false},emphasis:{scaleSize:6},
+        data:parts.map(([k,v])=>({name:sentimentLabel(k),value:v,
+          itemStyle:{color:COLORS[k]}}))}]});
+    $("#ratioRows").innerHTML = parts.map(([k,v]) =>
+      `<div><span class="sq" style="background:${COLORS[k]}"></span>${sentimentLabel(k)}<b>${v} 件・${(v/total*100).toFixed(1)}%</b></div>`).join("");
+    return;
+  }
   const parts = [["bear",c.bear],["bull",c.bull],["neutral",c.neutral]];
   let acc = 0; const R=78, CIRC=2*Math.PI*R;
   const segs = parts.map(([k,v])=>{
@@ -128,6 +218,52 @@ function renderDonut(events){
     `<div><span class="sq" style="background:${COLORS[k]}"></span>${sentimentLabel(k)}<b>${v} 件・${(v/total*100).toFixed(1)}%</b></div>`).join("");
 }
 function renderCategories(events){
+  const catData=CATEGORIES.map(cat=>{
+    const list=events.filter(e=>e.category===cat);
+    return {cat,n:list.length,score:avg(judged(list).map(e=>e.score))};
+  });
+  const toggleCat=cat=>{
+    state.category = state.category===cat ? "all" : cat;
+    state.shown = 15; renderCategories(state.data.events); renderCategoryFilters(); renderEvents();
+    const evSec=document.querySelector("#events");
+    evSec.scrollIntoView({behavior:REDUCED?"auto":"smooth"});
+    evSec.classList.remove("flash"); void evSec.offsetWidth; evSec.classList.add("flash");
+  };
+  if(window.echarts){
+    const el=$("#categories"); el.innerHTML=""; ecBindResize();
+    const bound=Math.max(1,Math.ceil(Math.max(...catData.map(d=>Math.abs(d.score)))*2)/2);
+    const chart=ecMount(el,236);
+    chart.setOption({...ecAnim(),
+      tooltip:{...ecTip,formatter:p=>`${shortCat(catData[p.dataIndex].cat)} 平均 ${fmt(p.value)}・${catData[p.dataIndex].n} 件（點選篩選）`},
+      grid:{left:4,right:52,top:6,bottom:2,containLabel:true},
+      xAxis:{type:"value",min:-bound,max:bound,axisLabel:{show:false},
+        splitLine:{lineStyle:{color:GRID,type:"dashed"}}},
+      yAxis:{type:"category",inverse:true,
+        data:catData.map(d=>`${shortCat(d.cat)}（${d.n}）`),
+        axisLine:{show:false},axisTick:{show:false},
+        axisLabel:{...ecAxisLabel,fontSize:13,color:"#4c463c"}},
+      series:[{type:"bar",barWidth:15,
+        data:catData.map(d=>({value:+d.score.toFixed(2),
+          itemStyle:{color:COLORS[sentimentOf(d.score)],
+            borderRadius:d.score>=0?[0,8,8,0]:[8,0,0,8],
+            opacity:state.category==="all"||state.category===d.cat?1:.35}})),
+        label:{show:true,position:"right",formatter:p=>fmt(p.value),
+          fontWeight:900,fontSize:13,color:INK},
+        markLine:{silent:true,symbol:"none",label:{show:false},
+          lineStyle:{color:"#cbbd9d",width:1.5},data:[{xAxis:0}]}}]});
+    chart.on("click",p=>toggleCat(catData[p.dataIndex].cat));
+    el.insertAdjacentHTML("beforeend", catData.map(({cat,n,score})=>{
+      const note=state.data.category_notes?.[cat]||"";
+      return `<button type="button" class="cat ${state.category===cat?"active":""}" data-category="${esc(cat)}" aria-pressed="${state.category===cat}">
+        <span class="cat-top"><span class="sq" style="background:${COLORS[sentimentOf(score)]}"></span>
+        <span class="cat-name">${esc(shortCat(cat))}</span><span class="cat-count">（${n} 件）</span>
+        <span class="cat-score" style="color:${COLORS[sentimentOf(score)]}">${fmt(score)}</span></span>
+        ${note?`<p>${esc(note)}</p>`:""}</button>`;
+    }).join(""));
+    document.querySelectorAll(".cat").forEach(btn=>
+      btn.addEventListener("click",()=>toggleCat(btn.dataset.category)));
+    return;
+  }
   $("#categories").innerHTML = CATEGORIES.map(cat=>{
     const list = events.filter(e=>e.category===cat);
     const score = avg(judged(list).map(e=>e.score));
@@ -141,13 +277,8 @@ function renderCategories(events){
       <span class="bar"><i class="grow-x" style="left:${left}%;width:${pct}%;background:${COLORS[s]};transform-origin:${score<0?"100%":"0%"} 50%"></i></span>
       ${note?`<p>${esc(note)}</p>`:""}</button>`;
   }).join("");
-  document.querySelectorAll(".cat").forEach(btn=>btn.addEventListener("click",()=>{
-    state.category = state.category===btn.dataset.category ? "all" : btn.dataset.category;
-    state.shown = 15; renderCategories(state.data.events); renderCategoryFilters(); renderEvents();
-    const evSec=document.querySelector("#events");
-    evSec.scrollIntoView({behavior:REDUCED?"auto":"smooth"});
-    evSec.classList.remove("flash"); void evSec.offsetWidth; evSec.classList.add("flash");
-  }));
+  document.querySelectorAll(".cat").forEach(btn=>
+    btn.addEventListener("click",()=>toggleCat(btn.dataset.category)));
 }
 function renderTrend(events){
   const byDay = {};
@@ -164,6 +295,37 @@ function renderTrend(events){
   $("#trendNote").textContent = pts.length
     ? `每日事件的平均影響分。最弱在 ${worst.day.slice(5).replace("-","/")}（${fmt(worst.score)}），相對最強在 ${best.day.slice(5).replace("-","/")}（${fmt(best.score)}）。`
     : "";
+  if(window.echarts){
+    const el=$("#trendChart"); el.innerHTML=""; ecBindResize();
+    const vals=all.map(p=>p.score??0);
+    let lo=Math.min(0,...vals), hi=Math.max(0,...vals);
+    const pad=Math.max(0.35,(hi-lo)*0.28); lo-=pad; hi+=pad;
+    if(hi-lo<1.4){ const c=(hi+lo)/2; lo=c-0.7; hi=c+0.7; }
+    ecMount(el,300).setOption({...ecAnim(),
+      tooltip:{...ecTip,trigger:"axis",
+        formatter:ps=>{const p=all[ps[0].dataIndex];
+          return `${p.day.slice(5).replace("-","/")} 平均 ${fmt(p.score??0)}・${p.n} 件`;}},
+      grid:{left:6,right:26,top:36,bottom:4,containLabel:true},
+      xAxis:{type:"category",boundaryGap:false,
+        data:all.map(p=>p.day.slice(5).replace("-","/")),
+        axisLine:{lineStyle:{color:"#cbbd9d"}},axisTick:{show:false},
+        axisLabel:{...ecAxisLabel,fontSize:13,
+          formatter:(v,i)=>`${v}\n${all[i].n} 件`}},
+      yAxis:{type:"value",min:+lo.toFixed(2),max:+hi.toFixed(2),
+        axisLabel:{...ecAxisLabel,formatter:v=>(v>0?"+":"")+v},
+        splitLine:{lineStyle:{color:GRID,type:"dashed"}}},
+      series:[{type:"line",smooth:.35,symbol:"circle",symbolSize:10,
+        data:vals.map(v=>+v.toFixed(2)),
+        lineStyle:{width:3.5,color:COLORS.bear},
+        itemStyle:{color:"#a98a4b",borderColor:"#fffdf8",borderWidth:2},
+        areaStyle:{color:{type:"linear",x:0,y:0,x2:0,y2:1,colorStops:[
+          {offset:0,color:"rgba(95,122,82,.28)"},{offset:1,color:"rgba(95,122,82,.02)"}]}},
+        label:{show:true,position:"top",formatter:p=>fmt(p.value),
+          fontWeight:800,fontSize:13,color:"#4c463c"},
+        markLine:{silent:true,symbol:"none",label:{show:false},
+          lineStyle:{color:"#b9ac8f"},data:[{yAxis:0}]}}]});
+    return;
+  }
   const W=620,H=300,P={l:44,r:42,t:34,b:52};
   const vals=all.map(p=>p.score??0);
   let lo=Math.min(0,...vals), hi=Math.max(0,...vals);
@@ -332,10 +494,11 @@ function renderMorningChips(chips){
     const total=chips.foreign_total_yi!=null?chips.foreign_total_yi
       :f5.reduce((sum,i)=>sum+i.net_yi,0);
     const totalColor=total>0.05?COLORS.bull:total<-0.05?COLORS.bear:COLORS.neutral;
-    html+=`<p class="chips-sub">外資買賣超（億元）</p>
-      <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="外資五日買賣超">
-        <line x1="4" y1="${zeroY}" x2="${W-4}" y2="${zeroY}" stroke="#d8cbb2" stroke-width="1.5"/>${bars}</svg>
-      <p class="chips-total">5日合計<strong style="color:${totalColor}">${total>=0?"買超":"賣超"} ${Math.abs(total).toFixed(0)}億</strong></p>`;
+    html+=`<p class="chips-sub">外資買賣超（億元）</p>`
+      +(window.echarts?`<div class="ec-foreign"></div>`
+        :`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="外資五日買賣超">
+        <line x1="4" y1="${zeroY}" x2="${W-4}" y2="${zeroY}" stroke="#d8cbb2" stroke-width="1.5"/>${bars}</svg>`)
+      +`<p class="chips-total">5日合計<strong style="color:${totalColor}">${total>=0?"買超":"賣超"} ${Math.abs(total).toFixed(0)}億</strong></p>`;
   }
   if(margin && margin.balance_yi!=null){
     const chg=margin.change_yi;
@@ -349,7 +512,8 @@ function renderMorningChips(chips){
       const X=i=>padX+(W-2*padX)*i/(series.length-1);
       const Y=v=>top+(H-top-bottom)*(max-v)/span;
       const line=series.map((item,i)=>`${i?"L":"M"}${X(i).toFixed(1)},${Y(item.balance_yi).toFixed(1)}`).join(" ");
-      spark=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="融資餘額五日走勢">
+      spark=window.echarts?`<div class="ec-margin"></div>`
+        :`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="融資餘額五日走勢">
         <path class="draw-line" pathLength="100" d="${line}" fill="none" stroke="#a98a4b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
         ${series.map((item,i)=>`<circle cx="${X(i).toFixed(1)}" cy="${Y(item.balance_yi).toFixed(1)}" r="3.5" fill="#a98a4b"/>`).join("")}
         <text x="${X(0)}" y="${H-4}" font-size="11" font-weight="700" fill="#7a7263">${fmtDate(series[0].date)}</text>
@@ -363,6 +527,42 @@ function renderMorningChips(chips){
   const asOf=fmtDate(margin?.date||f5.at(-1)?.date);
   html+=`<p class="hint">證交所盤後${asOf?`・截至 ${asOf}`:""}</p>`;
   el.innerHTML=html;
+  if(window.echarts){
+    ecBindResize();
+    const fEl=el.querySelector(".ec-foreign");
+    if(fEl && f5.length) ecMount(fEl,178).setOption({...ecAnim(),
+      tooltip:{...ecTip,formatter:p=>{const i=f5[p.dataIndex];
+        return `${fmtDate(i.date)} 外資 ${i.net_yi>=0?"買超":"賣超"} ${Math.abs(i.net_yi).toFixed(1)}億`;}},
+      grid:{left:6,right:6,top:28,bottom:2,containLabel:true},
+      xAxis:{type:"category",data:f5.map(i=>fmtDate(i.date)),
+        axisLine:{lineStyle:{color:"#cbbd9d"}},axisTick:{show:false},
+        axisLabel:{...ecAxisLabel}},
+      yAxis:{type:"value",axisLabel:{show:false},
+        splitLine:{lineStyle:{color:GRID,type:"dashed"}}},
+      series:[{type:"bar",barWidth:"46%",
+        data:f5.map(i=>({value:+i.net_yi.toFixed(1),
+          itemStyle:{color:i.net_yi>0.05?COLORS.bull:i.net_yi<-0.05?COLORS.bear:COLORS.neutral,
+            borderRadius:i.net_yi>=0?[6,6,0,0]:[0,0,6,6]}})),
+        label:{show:true,position:"outside",formatter:p=>fmtYi(p.value),
+          fontWeight:800,fontSize:12,color:INK},
+        markLine:{silent:true,symbol:"none",label:{show:false},
+          lineStyle:{color:"#cbbd9d",width:1.5},data:[{yAxis:0}]}}]});
+    const mEl=el.querySelector(".ec-margin");
+    const series=(margin?.series||[]).filter(i=>i && i.balance_yi!=null);
+    if(mEl && series.length>=2) ecMount(mEl,84).setOption({...ecAnim(),
+      tooltip:{...ecTip,trigger:"axis",formatter:ps=>{const i=series[ps[0].dataIndex];
+        return `${fmtDate(i.date)} 融資餘額 ${i.balance_yi.toLocaleString()}億`;}},
+      grid:{left:6,right:10,top:14,bottom:2,containLabel:true},
+      xAxis:{type:"category",boundaryGap:false,data:series.map(i=>fmtDate(i.date)),
+        axisLine:{show:false},axisTick:{show:false},axisLabel:{...ecAxisLabel,fontSize:11}},
+      yAxis:{type:"value",scale:true,axisLabel:{show:false},splitLine:{show:false}},
+      series:[{type:"line",smooth:.35,symbol:"circle",symbolSize:7,
+        data:series.map(i=>i.balance_yi),
+        lineStyle:{width:2.5,color:"#a98a4b"},
+        itemStyle:{color:"#a98a4b",borderColor:"#fffdf8",borderWidth:2},
+        areaStyle:{color:{type:"linear",x:0,y:0,x2:0,y2:1,colorStops:[
+          {offset:0,color:"rgba(169,138,75,.3)"},{offset:1,color:"rgba(169,138,75,.02)"}]}}}]});
+  }
 }
 
 function renderMorning(d){
@@ -382,8 +582,31 @@ function renderMorning(d){
     .filter(([,v])=>v && v.chg1!=null)
     .map(([label,v])=>({label, value:v.chg1, text:`${v.chg1>=0?"+":""}${v.chg1}%`}));
   renderMorningChips(r.chips);
-  $("#morningIndices").innerHTML = morningBars(idxRows)
-    + `<p class="hint">最新交易日收盤漲跌（%）</p>`;
+  const idxEl=$("#morningIndices");
+  if(window.echarts && idxRows.length){
+    idxEl.innerHTML=""; ecBindResize();
+    ecMount(idxEl,idxRows.length*40+16).setOption({...ecAnim(),
+      tooltip:{...ecTip,formatter:p=>`${p.name} ${idxRows[p.dataIndex].text}`},
+      grid:{left:4,right:58,top:4,bottom:2,containLabel:true},
+      xAxis:{type:"value",axisLabel:{show:false},
+        splitLine:{lineStyle:{color:GRID,type:"dashed"}}},
+      yAxis:{type:"category",inverse:true,data:idxRows.map(r=>r.label),
+        axisLine:{show:false},axisTick:{show:false},
+        axisLabel:{...ecAxisLabel,fontSize:13,color:"#4c463c"}},
+      series:[{type:"bar",barWidth:16,
+        data:idxRows.map(r=>({value:r.value,
+          itemStyle:{color:r.value>0.05?COLORS.bull:r.value<-0.05?COLORS.bear:COLORS.neutral,
+            borderRadius:r.value>=0?[0,8,8,0]:[8,0,0,8]}})),
+        label:{show:true,position:"right",
+          formatter:p=>idxRows[p.dataIndex].text,
+          fontWeight:800,fontSize:13,color:INK},
+        markLine:{silent:true,symbol:"none",label:{show:false},
+          lineStyle:{color:"#cbbd9d",width:1.5},data:[{xAxis:0}]}}]});
+    idxEl.insertAdjacentHTML("beforeend",`<p class="hint">最新交易日收盤漲跌（%）</p>`);
+  } else {
+    idxEl.innerHTML = morningBars(idxRows)
+      + `<p class="hint">最新交易日收盤漲跌（%）</p>`;
+  }
 }
 function renderStance(d){
   const tw=d.stance?.tw||{}, us=d.stance?.us||{};
@@ -406,11 +629,32 @@ function sparkline(series,color){
 function marketBox(el,m){
   if(!m||m.value==null){ el.innerHTML=`<p class="hint">資料更新中。</p>`; return; }
   const ch=m.change7d;
+  const useEc=window.echarts && m.series && m.series.length>=2;
   el.innerHTML=`<div><span class="market-value" data-count="${Number(m.value)||0}" data-dec="${String(m.value).includes(".")?String(m.value).split(".")[1].length:0}">${esc(m.value)}</span>
     ${ch==null?"":`<span class="market-change ${ch>=0?"up":"down"}">五日 ${ch>=0?"+":""}${ch}%</span>`}
     <span class="muted">${esc(m.unit||"")}</span></div>
-    ${sparkline(m.series,"#a98a4b")}
+    ${useEc?`<div class="ec-market"></div>`:sparkline(m.series,"#a98a4b")}
     <p>${esc(m.note||"")}</p><p class="hint">${esc(m.source_label||"")}</p>`;
+  if(useEc){
+    ecBindResize();
+    const series=m.series;
+    ecMount(el.querySelector(".ec-market"),215).setOption({...ecAnim(),
+      tooltip:{...ecTip,trigger:"axis",
+        formatter:ps=>`${Number(series[ps[0].dataIndex]).toLocaleString()} ${esc(m.unit||"")}`},
+      grid:{left:14,right:64,top:30,bottom:8,containLabel:false},
+      xAxis:{type:"category",boundaryGap:false,data:series.map((_,i)=>i+1),
+        axisLine:{show:false},axisTick:{show:false},axisLabel:{show:false}},
+      yAxis:{type:"value",scale:true,axisLabel:{show:false},
+        splitLine:{lineStyle:{color:GRID,type:"dashed"}}},
+      series:[{type:"line",smooth:.35,symbol:"circle",symbolSize:9,
+        data:series,lineStyle:{width:3.5,color:"#a98a4b"},
+        itemStyle:{color:"#a98a4b",borderColor:"#fffdf8",borderWidth:2},
+        areaStyle:{color:{type:"linear",x:0,y:0,x2:0,y2:1,colorStops:[
+          {offset:0,color:"rgba(169,138,75,.3)"},{offset:1,color:"rgba(169,138,75,.02)"}]}},
+        label:{show:true,fontWeight:800,fontSize:14,color:"#4c463c",
+          formatter:p=>(p.dataIndex===0||p.dataIndex===series.length-1)
+            ?Number(p.value).toLocaleString():""}}]});
+  }
 }
 function renderMarkets(d){
   marketBox($("#goldBox"), d.market?.gold);
@@ -527,10 +771,18 @@ $("#copyBtn").addEventListener("click",async()=>{
 // ===== 動態呈現：進場淡入上浮、數字跳動、導覽 scrollspy（尊重 prefers-reduced-motion） =====
 const REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
 if(!REDUCED) document.documentElement.classList.add("js-anim");
+if(window.gsap && !REDUCED) document.documentElement.classList.add("gsap-on");
 function countUp(el){
   const target=parseFloat(el.dataset.count), dec=+el.dataset.dec||0, sign=el.dataset.sign;
   if(!isFinite(target)) return;
   if(REDUCED){ el.textContent=(sign&&target>0?"+":"")+target.toLocaleString(undefined,{minimumFractionDigits:dec,maximumFractionDigits:dec}); return; }
+  if(window.gsap){
+    const obj={v:0};
+    gsap.to(obj,{v:target,duration:1.15,ease:"power3.out",onUpdate:()=>{
+      el.textContent=(sign&&obj.v>0?"+":"")+obj.v.toLocaleString(undefined,{minimumFractionDigits:dec,maximumFractionDigits:dec});
+    }});
+    return;
+  }
   const t0=performance.now(), dur=1100;
   const tick=t=>{
     const k=Math.min(1,(t-t0)/dur), e=1-Math.pow(1-k,3), v=target*e;
@@ -588,11 +840,28 @@ function initMotion(){
     document.querySelectorAll(".card,.hero").forEach(el=>el.classList.add("in")); return;
   }
   const io=new IntersectionObserver(es=>es.forEach(en=>{
-    if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); }
+    if(!en.isIntersecting) return;
+    const el=en.target; io.unobserve(el);
+    if(window.gsap){
+      // GSAP 接管進場（.gsap-on 已停用 CSS transition，避免雙重動畫）
+      el.classList.add("in");
+      gsap.fromTo(el,{y:26,autoAlpha:0},
+        {y:0,autoAlpha:1,duration:.75,ease:"power3.out",
+         delay:(+el.dataset.stagger||0)*.07,clearProps:"transform,opacity,visibility"});
+    } else el.classList.add("in");
   }),{threshold:.08,rootMargin:"0px 0px -40px 0px"});
   document.querySelectorAll(".hero,.card").forEach((el,i)=>{
-    el.style.transitionDelay=(Math.min(i,3)*70)+"ms"; io.observe(el);
+    el.dataset.stagger=Math.min(i,3);
+    if(!window.gsap) el.style.transitionDelay=(Math.min(i,3)*70)+"ms";
+    io.observe(el);
   });
+  if(window.gsap){
+    // hover 微動（GSAP，取代 CSS hover 位移避免衝突）
+    document.querySelectorAll(".card").forEach(el=>{
+      el.addEventListener("mouseenter",()=>gsap.to(el,{y:-3,duration:.35,ease:"power2.out",overwrite:"auto"}));
+      el.addEventListener("mouseleave",()=>gsap.to(el,{y:0,duration:.35,ease:"power2.out",overwrite:"auto",clearProps:"transform"}));
+    });
+  }
   // 導覽膠囊 scrollspy：目前區塊對應連結變深色膠囊
   const links=[...document.querySelectorAll(".topnav a")];
   const spy=new IntersectionObserver(es=>es.forEach(en=>{
