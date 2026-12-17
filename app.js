@@ -715,13 +715,35 @@ function renderEvents(){
     </article>`;
   }).join("");
   document.querySelectorAll("[data-open]").forEach(b=>b.addEventListener("click",()=>{
+    // 只開合這一列的判讀，不重建整個清單（重建會讓每列進場動畫重播、畫面閃一下）
     const id=b.dataset.open;
+    const ev=(state.data.events||[]).find(e=>e.id===id);
+    if(!ev || isPending(ev)) return;
     const detail=b.parentElement.querySelector(".event-detail");
-    if(state.open.has(id) && detail && !REDUCED){
-      detail.classList.add("closing");
-      setTimeout(()=>{ state.open.delete(id); renderEvents(); },260);
+    const setArrow=open=>{ b.setAttribute("aria-expanded",open);
+      b.textContent=`${ev.title} ${open?"▴":"▾"}`; };
+    if(detail){
+      state.open.delete(id); setArrow(false);
+      if(REDUCED){ detail.remove(); return; }
+      detail.style.height=detail.scrollHeight+"px";
+      requestAnimationFrame(()=>{ detail.style.height="0px"; detail.style.opacity="0";
+        detail.style.paddingTop="0"; detail.style.paddingBottom="0"; detail.style.margin="0"; });
+      setTimeout(()=>detail.remove(),320);
     }else{
-      state.open.has(id)?state.open.delete(id):state.open.add(id); renderEvents();
+      state.open.add(id); setArrow(true);
+      const s=sentimentOf(ev.score);
+      const div=document.createElement("div");
+      div.className="event-detail";
+      div.innerHTML=`<strong>判讀：</strong>${esc(ev.rationale||"")}
+          <br><strong>傾向：</strong>${sentimentLabel(s)}（影響分 ${fmt(ev.score,1)}）`;
+      b.parentElement.querySelector(".event-summary").after(div);
+      if(REDUCED) return;
+      const h=div.scrollHeight;
+      div.style.height="0px"; div.style.opacity="0";
+      div.style.paddingTop="0"; div.style.paddingBottom="0"; div.style.margin="0";
+      requestAnimationFrame(()=>{ div.style.height=h+"px"; div.style.opacity="1";
+        div.style.paddingTop=""; div.style.paddingBottom=""; div.style.margin=""; });
+      setTimeout(()=>{ div.style.height=""; },340);
     }
   }));
   document.querySelectorAll("[data-tag]").forEach(b=>b.addEventListener("click",()=>{
