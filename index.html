@@ -16,7 +16,9 @@
 <link rel="stylesheet" href="images1.css?v=20261217a">
 <link rel="stylesheet" href="images2.css?v=20261217a">
 <link rel="stylesheet" href="images3.css?v=20261217a">
-<link rel="stylesheet" href="styles.css?v=20261217m">
+<link rel="stylesheet" href="images4.css?v=20261217a">
+<link rel="stylesheet" href="images5.css?v=20261217a">
+<link rel="stylesheet" href="styles.css?v=20261217n">
 </head>
 <body>
 <header class="topbar">
@@ -39,7 +41,14 @@
     <div id="alert" class="alert" hidden></div>
   </section>
 
-  <div class="photo-banner banner-dc" role="img" aria-label="AI 資料中心黃昏"><span>AI INFRASTRUCTURE</span></div>
+  <section class="stat-strip" aria-label="五日數據總覽">
+    <div class="stat"><strong id="statScore" data-count="0" data-dec="2" data-sign="1">—</strong><span>整體分數</span></div>
+    <div class="stat"><strong id="statTotal" data-count="0">—</strong><span>事件總數</span></div>
+    <div class="stat bull"><strong id="statBull" data-count="0">—</strong><span>利多件數</span></div>
+    <div class="stat bear"><strong id="statBear" data-count="0">—</strong><span>利空件數</span></div>
+  </section>
+
+  <div class="photo-banner banner-dc" data-parallax role="img" aria-label="AI 資料中心黃昏"><span>AI INFRASTRUCTURE</span></div>
   <section id="morning" class="card morning-card" aria-label="每日8點早報" hidden>
     <div class="morning-head">
       <h2><span class="sq bull-bg"></span>每日8點早報 <span id="morningDate" class="muted"></span></h2>
@@ -69,7 +78,7 @@
     <div id="rotationChart"></div>
   </section>
 
-  <div class="photo-banner banner-tp" role="img" aria-label="台北天際線金色時刻"><span>TAIPEI MARKET</span></div>
+  <div class="photo-banner banner-tp" data-parallax role="img" aria-label="台北天際線金色時刻"><span>TAIPEI MARKET</span></div>
   <section id="overview" class="grid overview" aria-label="總覽">
     <article class="card gauge-card">
       <h2><span class="sq bear-bg"></span>整體多空儀表</h2>
@@ -130,6 +139,7 @@
     </article>
   </section>
 
+  <div class="photo-banner banner-circuit" data-parallax role="img" aria-label="金色電路板特寫"><span>SEMICONDUCTOR SIGNALS</span></div>
   <section id="events" class="card" aria-label="事件清單">
     <div class="events-head">
       <h2><span class="sq bear-bg"></span>事件清單 <span id="eventCount" class="muted"></span></h2>
@@ -172,6 +182,7 @@
 </main>
 <script defer src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-<script defer src="app.js?v=20261217s"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script defer src="app.js?v=20261217t"></script>
 </body>
 </html>
