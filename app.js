@@ -90,7 +90,7 @@ function render(){
   $("#headline").textContent = d.headline || "";
   renderMorning(d); renderRotation(d);
   renderGauge(events); renderDonut(events); renderCategories(events);
-  renderTrend(events); renderTwTurnover(d); renderStance(d); renderMarkets(d);
+  renderTrend(events); renderStance(d); renderMarkets(d);
   renderCategoryFilters(); renderEvents(); renderSectors(d); renderWatch(d); initMotion();
 }
 
@@ -365,60 +365,6 @@ function renderTrend(events){
     <text x="${X(i)}" y="${H-5}" text-anchor="middle" fill="#7a7264" font-size="13">${p.n} 件</text>`).join("");
   $("#trendChart").innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="每日平均影響分折線圖">${grid}
     <path class="fade-area" d="${area}" fill="#5f7a52" opacity=".12"/><path class="draw-line" pathLength="100" d="${line}" fill="none" stroke="#5f7a52" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>${dots}</svg>`;
-}
-// 台股成交金額前10大（證交所/櫃買中心盤後資料，update_data.py 每小時更新）
-let turnoverSort = {key:"value_yi", dir:-1};  // 預設成交金額降序
-function renderTwTurnover(d){
-  const card=$("#twTurnoverCard"), items=d.tw_turnover_top10?.items||[];
-  card.hidden=false;
-  if(!items.length){
-    // 資料尚未產生（下一輪抓取才有）：顯示提示、隱藏排序、卡片高度收斂，不留空卡
-    card.classList.add("is-empty");
-    $("#twTurnoverNote").textContent="";
-    $("#twTurnoverSort").hidden=true;
-    $("#companies").innerHTML=`<p class="turnover-empty">資料更新中，下一輪抓取後顯示。</p>`;
-    return;
-  }
-  card.classList.remove("is-empty");
-  $("#twTurnoverSort").hidden=false;
-  $("#twTurnoverNote").textContent=d.tw_turnover_top10.source_label||"";
-  document.querySelectorAll("#twTurnoverSort button").forEach(b=>{
-    const active=b.dataset.sort===turnoverSort.key;
-    b.classList.toggle("active",active);
-    b.textContent=b.dataset.label+(active?(turnoverSort.dir<0?" ↓":" ↑"):"");
-    b.onclick=()=>{
-      if(turnoverSort.key===b.dataset.sort) turnoverSort.dir*=-1;
-      else turnoverSort={key:b.dataset.sort, dir:b.dataset.sort==="industry"?1:-1};
-      renderTwTurnover(d);
-    };
-  });
-  const {key,dir}=turnoverSort;
-  const sorted=[...items].sort((a,b)=>{
-    if(key==="industry"){
-      const c=String(a.industry||"其他").localeCompare(String(b.industry||"其他"),"zh-Hant");
-      return c!==0 ? c*dir : b.value_yi-a.value_yi;  // 同產業內依成交金額降序
-    }
-    const av=a[key], bv=b[key];
-    if(av==null&&bv==null) return b.value_yi-a.value_yi;
-    if(av==null) return 1; if(bv==null) return -1;
-    return (av-bv)*dir || b.value_yi-a.value_yi;
-  });
-  const max=Math.max(1,...items.map(x=>x.value_yi||0));
-  const palette=["#5f7a52","#b5563c","#a98a4b","#7d6a4f","#8a9a5b","#4f766e","#c07a4a","#6b7f59","#96613f","#7a5c58"];
-  const volTxt=v=>v==null?"量 —":v>=10000?`量 ${(v/10000).toFixed(1)}萬張`:`量 ${v.toLocaleString()}張`;
-  $("#companies").innerHTML=sorted.map((c,i)=>{
-    const col=palette[items.indexOf(c)%palette.length];
-    const chg=c.chg_pct, chgCol=chg>0?COLORS.bull:chg<0?COLORS.bear:COLORS.neutral;
-    const chgTxt=chg==null?"—":`${fmt(chg)}%`;
-    const sub=[c.industry||"—", volTxt(c.volume_lots),
-               c.close!=null?`收盤 ${c.close}`:""].filter(Boolean).join("・");
-    return `<div class="company" title="${esc(c.name)}（${esc(c.code)}）成交 ${c.value_yi}億・${esc(sub)}">
-      <span class="rank" style="background:${col}">${i+1}</span>
-      <div class="co-main"><strong>${esc(c.name)}<small class="co-code">${esc(c.code)}</small></strong>
-        <small class="co-sub">${esc(sub)}</small>
-        <span class="track"><i class="grow-x" style="width:${(c.value_yi||0)/max*100}%;background:${col};opacity:.85;animation-delay:${i*50}ms"></i></span></div>
-      <span class="n">${c.value_yi}億<br><span style="color:${chgCol};font-weight:900">${chgTxt}</span></span></div>`;
-  }).join("");
 }
 function stanceClass(label){ return /(偏多|利多)/.test(label)&&!/偏空|利空/.test(label)?"bull":/(偏空|利空)/.test(label)?"bear":"neutral"; }
 function morningBars(rows, unit){
@@ -865,7 +811,7 @@ function initInteractions(){
   document.addEventListener("touchstart",e=>{ const el=e.target.closest("[data-tip]");
     if(el){ const r=el.getBoundingClientRect(); show(el,r.left+r.width/2,r.top); setTimeout(()=>tip.classList.remove("show"),1800); } },{passive:true});
   // 篩選滑動指示（分類篩選會重繪，用 MutationObserver 跟上）
-  const segs=["#sentimentFilters","#categoryFilters","#twTurnoverSort"].map(sel=>$(sel)).filter(Boolean);
+  const segs=["#sentimentFilters","#categoryFilters"].map(sel=>$(sel)).filter(Boolean);
   const paintAll=()=>requestAnimationFrame(()=>segs.forEach(paintThumb));
   paintAll(); addEventListener("resize",paintAll);
   segs.forEach(c=>new MutationObserver(muts=>{
