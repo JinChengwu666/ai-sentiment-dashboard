@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""每日 9 點早報：由 GitHub Actions 在台北時間 09:00 全自動生成並寫入 data.json。
+"""每日 8 點早報：由 GitHub Actions 約台北時間 07:15 觸發（排程常延遲，
+提前觸發讓公布落在 08:00 前後），全自動生成並寫入 data.json。
 
-- 內容：前一天 09:00 到當天 09:00（前 24 小時）已判讀事件的大事摘要、
+- 內容：前一天 08:00 到當天 08:00（前 24 小時）已判讀事件的大事摘要、
   美股／日股／韓股／台股分析、今日展望與風險。
 - 免費開源小模型（Qwen3-4B）在 Actions 內單次生成整篇，不用帳號、不用金鑰、
   不經 Muse、不需人工批准；指數行情用 Yahoo 公開圖表資料（免金鑰），抓不到就略過不編造。
@@ -37,7 +38,7 @@ except Exception:  # judge.py 不在旁邊時退回最小檢查
         return "規則初評" in (e.get("rationale") or "")
 
 # (key, 顯示名, Yahoo 代號, 市場時區, 收盤時間)；指數統一用前一交易日收盤，
-# 避免 09:00 早報把日韓盤中價與台美收盤價混在一起比較。
+# 避免早報把日韓盤中價與台美收盤價混在一起比較（07:15 觸發時日韓台尚未開盤）。
 INDICES = [
     ("us_sox", "費半", "^SOX", "America/New_York", (16, 0)),
     ("us_spx", "標普500", "^GSPC", "America/New_York", (16, 0)),
@@ -94,7 +95,7 @@ def pick_events(data, anchor):
 def fetch_index(symbol, tz_name, close_hm, now=None):
     """Yahoo 公開圖表資料（免金鑰）：前一交易日收盤、單日與近 5 日漲跌。
 
-    日線最後一根若是該市場今天且尚未收盤（例如台北 09:00 的日經/KOSPI
+    日線最後一根若是該市場今天且尚未收盤（例如台北上午的日經/KOSPI
     已開盤、晚間的美股盤中），捨棄不用，改取最近一個完整交易日；
     今天已收盤則該根即為完整收盤。失敗或資料不足回 None。
     """
@@ -140,7 +141,7 @@ def fetch_indices():
 
 # 台股籌碼：證交所公開盤後資料（免費免金鑰）。外資買賣超 BFI82U 三大法人
 # 買賣金額統計表；融資餘額 MI_MARGN 信用交易統計（融資金額，仟元）。
-# 早報 09:00 生成時取前一交易日盤後，口徑與指數圖一致；晚間手動觸發
+# 早報清晨生成時取前一交易日盤後，口徑與指數圖一致；晚間手動觸發
 # （21:00 後融資已公布）則含當日。抓不到回 None，顯示資料暫缺不編造。
 def _twse_json(url):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0",
@@ -383,8 +384,8 @@ def segment(prompt, validate, label, max_tokens=800):
 
 def build_report(data, now=None):
     now = now or datetime.now(TAIPEI)
-    anchor = now.replace(hour=9, minute=0, second=0, microsecond=0)
-    if now.hour < 8:  # 凌晨手動觸發：歸屬前一天的早報
+    anchor = now.replace(hour=8, minute=0, second=0, microsecond=0)
+    if now.hour < 6:  # 凌晨手動觸發：歸屬前一天的早報（07:15 排程觸發歸屬當天）
         anchor -= timedelta(days=1)
     pool, picked = pick_events(data, anchor)
     if len(picked) < 5:
