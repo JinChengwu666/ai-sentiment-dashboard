@@ -18,7 +18,7 @@
 <link rel="stylesheet" href="images3.css?v=20261217a">
 <link rel="stylesheet" href="images4.css?v=20261217a">
 <link rel="stylesheet" href="images5.css?v=20261217a">
-<link rel="stylesheet" href="styles.css?v=20261217q">
+<link rel="stylesheet" href="styles.css?v=20261217r">
 </head>
 <body>
 <header class="topbar">
@@ -32,20 +32,44 @@
   </div>
 </header>
 
+<aside class="side-rail" aria-label="側邊導覽">
+  <a href="#top" aria-label="回到頂部" title="頂部"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-6v-6H10v6H4z"/></svg></a>
+  <a href="#morning" aria-label="每日8點早報" title="早報"><svg viewBox="0 0 24 24"><path d="M12 3a5 5 0 0 1 5 5H7a5 5 0 0 1 5-5zM2 18h20v2H2zM4 14h16v2H4z"/></svg></a>
+  <a href="#rotation" aria-label="台股資金輪動" title="資金輪動"><svg viewBox="0 0 24 24"><path d="M7 4v13M4 14l3 4 3-4M17 20V7m-3 3l3-4 3 4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  <a href="#overview" aria-label="總覽" title="總覽"><svg viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg></a>
+  <a href="#trend" aria-label="每日趨勢" title="趨勢"><svg viewBox="0 0 24 24"><path d="M3 19L9 11l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  <a href="#markets" aria-label="即時多空傾向" title="市場"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M12 7v5l4 3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></a>
+  <a href="#events" aria-label="事件清單" title="事件"><svg viewBox="0 0 24 24"><path d="M5 5h14v3H5zM5 11h14v3H5zM5 17h9v3H5z"/></svg></a>
+</aside>
+
 <main id="top" class="wrap">
   <section class="hero">
-    <p id="rangeLine" class="eyebrow">近 5 天 AI 消息分析</p>
-    <h1>五日行情分析</h1>
-    <p class="lede">彙整 AI 公司財報與資金流、資料中心建設、各國金融體系、重大政治決策與 CPI／PPI／失業率等統計數據，逐件評分（−5 最利空 ～ +5 最利多）。</p>
-    <p class="legend"><span class="dot bull"></span>陶土紅為利多　<span class="dot bear"></span>苔蘚綠為利空　<span class="dot neutral"></span>沙金色為中性</p>
-    <div id="alert" class="alert" hidden></div>
+    <div class="hero-text">
+      <p id="rangeLine" class="eyebrow">近 5 天 AI 消息分析</p>
+      <h1>五日<br>行情分析</h1>
+      <p class="lede">彙整 AI 公司財報與資金流、資料中心建設、各國金融體系、重大政治決策與 CPI／PPI／失業率等統計數據，逐件評分（−5 最利空 ～ +5 最利多）。</p>
+      <p class="legend"><span class="dot bull"></span>陶土紅為利多　<span class="dot bear"></span>苔蘚綠為利空　<span class="dot neutral"></span>沙金色為中性</p>
+      <div id="alert" class="alert" hidden></div>
+    </div>
+    <div class="hero-visual" data-parallax role="img" aria-label="金色海面與數據光"></div>
   </section>
 
-  <section class="stat-strip" aria-label="五日數據總覽">
-    <div class="stat"><strong id="statScore" data-count="0" data-dec="2" data-sign="1">—</strong><span>整體分數</span></div>
-    <div class="stat"><strong id="statTotal" data-count="0">—</strong><span>事件總數</span></div>
-    <div class="stat bull"><strong id="statBull" data-count="0">—</strong><span>利多件數</span></div>
-    <div class="stat bear"><strong id="statBear" data-count="0">—</strong><span>利空件數</span></div>
+  <section class="overlap-row" aria-label="重點卡片">
+    <a class="overlap-card feature-card" href="#morning">
+      <span class="feature-thumb" role="img" aria-label="AI 資料中心黃昏"></span>
+      <span class="feature-body"><small>FEATURED</small><strong>每日8點早報</strong>
+      <span>台美科技大環境與台股分析，清晨自動整理。</span><em>看早報 →</em></span>
+    </a>
+    <div class="overlap-card stat-strip" aria-label="五日數據總覽">
+      <div class="stat"><strong id="statScore" data-count="0" data-dec="2" data-sign="1">—</strong><span>整體分數</span></div>
+      <div class="stat"><strong id="statTotal" data-count="0">—</strong><span>事件總數</span></div>
+      <div class="stat bull"><strong id="statBull" data-count="0">—</strong><span>利多件數</span></div>
+      <div class="stat bear"><strong id="statBear" data-count="0">—</strong><span>利空件數</span></div>
+    </div>
+    <a class="overlap-card dark-card" href="#markets">
+      <small>即時判讀</small><strong>台股／美股<br>多空傾向</strong>
+      <span>每小時依近 5 天事件重寫判讀。</span><em>看傾向 ↗</em>
+    </a>
   </section>
 
   <div class="photo-banner banner-dc" data-parallax role="img" aria-label="AI 資料中心黃昏"><span>AI INFRASTRUCTURE</span></div>
@@ -117,7 +141,7 @@
     </div>
   </section>
 
-  <section class="grid two" aria-label="金價與匯率">
+  <section class="grid two market-grid" aria-label="金價與匯率">
     <article class="card">
       <h2><span class="sq neutral-bg"></span>金價趨勢</h2>
       <div id="goldBox"></div>
@@ -172,6 +196,6 @@
 <script defer src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-<script defer src="app.js?v=20261217z"></script>
+<script defer src="app.js?v=20261217ab"></script>
 </body>
 </html>
