@@ -65,8 +65,13 @@ a{color:inherit}
 .bar::after{content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;background:#fff8}
 .cat p{margin:4px 0 0;color:#4c463c;font-size:.95rem}
 .chart svg,.donut svg,.gauge svg{max-width:100%;height:auto}
-.company{display:grid;grid-template-columns:30px 92px 1fr 52px;align-items:center;gap:10px;width:100%;background:none;border:0;border-bottom:1px solid #f0e8d8;padding:8px 2px;cursor:pointer;font:inherit;color:inherit;text-align:left}
+.company{display:grid;grid-template-columns:30px 104px 1fr 128px;align-items:center;gap:10px;width:100%;background:none;border:0;border-bottom:1px solid #f0e8d8;padding:8px 2px;cursor:pointer;font:inherit;color:inherit;text-align:left}
 .company:hover{background:#faf5ea}
+.company .co-code{color:var(--muted);font-weight:700;font-size:.78rem;margin-left:5px}
+.company .hot-label{display:inline-block;border-radius:999px;padding:1px 8px;font-size:.8rem;font-weight:900;margin-right:6px}
+.company .hot-label.bull{background:var(--bull-soft);color:var(--bull)}
+.company .hot-label.bear{background:var(--bear-soft);color:var(--bear)}
+.company .hot-label.neutral{background:var(--neutral-soft);color:#7d6527}
 .rank{width:26px;height:26px;border-radius:50%;color:#fff;display:grid;place-items:center;font-weight:900;font-size:.85rem}
 .company .track{height:13px;background:#eee5d2;border-radius:999px;overflow:hidden}
 .company .track i{display:block;height:100%;border-radius:999px}
@@ -146,7 +151,7 @@ body{overflow-x:hidden}
   .gauge .score{font-size:clamp(2.4rem,11vw,3.4rem)}
   .gauge .scale{max-width:min(340px,100%)}
   .market-value{font-size:clamp(1.7rem,8vw,2.2rem)}
-  .company{grid-template-columns:28px 78px 1fr 46px;gap:8px;font-size:.94rem}
+  .company{grid-template-columns:28px 84px 1fr 112px;gap:8px;font-size:.94rem}
   .filters{gap:10px}
   .segmented{width:100%}
   .segmented button{flex:1;padding:8px 6px}
@@ -163,7 +168,8 @@ body{overflow-x:hidden}
   .brand span:last-child{display:none}
   .card{padding:14px 12px}
   .chips span{padding:3px 10px;font-size:.84rem}
-  .company{grid-template-columns:26px 68px 1fr 42px;font-size:.9rem}
+  .company{grid-template-columns:26px 76px 1fr 104px;gap:6px;font-size:.9rem}
+  .company .co-code{display:none}
   .event{grid-template-columns:44px 60px 1fr;gap:8px}
   .cat-score{font-size:1.4rem}
   .market-change{margin-left:4px;font-size:.82rem}
