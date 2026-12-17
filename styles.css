@@ -775,3 +775,23 @@ body{background-image:linear-gradient(rgba(247,242,233,.82),rgba(247,242,233,.88
 .cat .bar i{transition:width 1s cubic-bezier(.22,1,.36,1)}
 .cat .cat-score{transition:transform .35s}
 .cat:hover .cat-score{transform:scale(1.12)}
+
+/* Hero大字分數・事件色條・手機底部導覽 */
+.hero-score{display:flex;align-items:baseline;gap:14px;margin:18px 0 6px;flex-wrap:wrap}
+.hero-score small{font-size:.85rem;font-weight:700;letter-spacing:.08em;color:var(--muted,#8a7f72)}
+.hero-score strong{font-size:clamp(3rem,7vw,4.6rem);line-height:1;font-weight:900;letter-spacing:-.02em}
+.hero-score span{font-weight:700;color:var(--muted,#8a7f72)}
+.event{border-left:5px solid #c9a45c}
+.event.bull{border-left-color:#b4552d}
+.event.bear{border-left-color:#5f7a52}
+.event.neutral{border-left-color:#c9a45c}
+.event.pending{border-left-color:#b9b2a6}
+.bottom-nav{display:none}
+@media (max-width:760px){
+  .bottom-nav{display:flex;position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:60;
+    background:rgba(43,39,35,.92);backdrop-filter:blur(10px);border-radius:999px;padding:8px;justify-content:space-around;
+    box-shadow:0 10px 30px rgba(43,39,35,.28)}
+  .bottom-nav a{color:#f2ead9;text-decoration:none;font-weight:700;font-size:.95rem;padding:8px 16px;border-radius:999px}
+  .bottom-nav a:active{background:rgba(242,234,217,.18)}
+  body{padding-bottom:84px}
+}
