@@ -25,6 +25,9 @@ function verdict(score){
 }
 
 async function load(){
+  ["#gauge","#donut","#trendChart","#eventList"].forEach(sel=>{
+    const el=$(sel); if(el && !el.innerHTML) el.innerHTML=`<div class="skl" style="height:${sel==="#eventList"?220:180}px"></div>`;
+  });
   try{
     const res = await fetch("data.json", {cache:"no-store"});
     if(!res.ok) throw new Error(res.status);
@@ -54,7 +57,7 @@ function render(){
   renderMorning(d); renderRotation(d);
   renderGauge(events); renderDonut(events); renderCategories(events);
   renderTrend(events); renderTwTurnover(d); renderStance(d); renderMarkets(d);
-  renderCategoryFilters(); renderEvents(); renderSectors(d); renderWatch(d);
+  renderCategoryFilters(); renderEvents(); renderSectors(d); renderWatch(d); initMotion();
 }
 
 function renderRotation(d){
@@ -72,7 +75,7 @@ function renderRotation(d){
     const h=Math.max(3,Math.abs(x.delta_pp)/max*(base-34));
     const cx=slot*i+slot/2, y=pos?base-h:base;
     const ly=pos?y-6:y+h+16;
-    return `<rect x="${cx-bw/2}" y="${y}" width="${bw}" height="${h}" rx="5" fill="${col}" opacity=".88"><title>${esc(x.name)} 占比變化 ${fmt(x.delta_pp)}pp</title></rect>`
+    return `<rect class="grow-bar" data-tip="${esc(x.name)} 占比變化 ${fmt(x.delta_pp)}pp・占比 ${x.share}%" style="transform-origin:50% ${pos?100:0}%;animation-delay:${i*60}ms" x="${cx-bw/2}" y="${y}" width="${bw}" height="${h}" rx="7" fill="${col}" opacity=".9"><title>${esc(x.name)} 占比變化 ${fmt(x.delta_pp)}pp</title></rect>`
       +`<text x="${cx}" y="${ly}" text-anchor="middle" font-size="13" font-weight="800" fill="${col}">${fmt(x.delta_pp)}</text>`
       +`<text x="${cx}" y="${H-6}" text-anchor="middle" font-size="13" font-weight="700" fill="#5b4a38">${esc(x.name)}</text>`;
   }).join("");
@@ -92,12 +95,12 @@ function renderGauge(events){
   $("#gauge").innerHTML = `
     <svg viewBox="0 0 340 198" width="340" aria-hidden="true">
       <path d="M ${cx-r} ${cy} A ${r} ${r} 0 0 1 ${cx+r} ${cy}" fill="none" stroke="#e9e0cd" stroke-width="26" stroke-linecap="round"/>
-      <path d="M ${cx} ${cy-r} A ${r} ${r} 0 0 ${score<0?0:1} ${x.toFixed(1)} ${y.toFixed(1)}" fill="none" stroke="${color}" stroke-width="26" stroke-linecap="round"/>
+      <path class="draw-arc" pathLength="100" d="M ${cx} ${cy-r} A ${r} ${r} 0 0 ${score<0?0:1} ${x.toFixed(1)} ${y.toFixed(1)}" fill="none" stroke="${color}" stroke-width="26" stroke-linecap="round"/>
       <circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="13" fill="#fffdf8" stroke="${color}" stroke-width="6"/>
       <text x="${cx}" y="20" text-anchor="middle" fill="#7a7264" font-weight="700">0</text>
     </svg>
     <div class="scale"><span>−5 利空</span><span>+5 利多</span></div>
-    <div class="score" style="color:${color}">${fmt(score)}</div>
+    <div class="score" data-count="${score}" data-dec="2" data-sign="1" style="color:${color}">${fmt(score)}</div>
     <div class="verdict">${verdict(score)}</div>`;
   const counts = countSentiments(events);
   $("#countChips").innerHTML =
@@ -115,11 +118,11 @@ function renderDonut(events){
   let acc = 0; const R=78, CIRC=2*Math.PI*R;
   const segs = parts.map(([k,v])=>{
     const frac=v/total, dash=frac*CIRC, off=-acc*CIRC; acc+=frac;
-    return `<circle cx="100" cy="100" r="${R}" fill="none" stroke="${COLORS[k]}" stroke-width="30"
+    return `<circle data-tip="${sentimentLabel(k)} ${v} 件・${(v/total*100).toFixed(1)}%" cx="100" cy="100" r="${R}" fill="none" stroke="${COLORS[k]}" stroke-width="30"
       stroke-dasharray="${dash.toFixed(1)} ${CIRC.toFixed(1)}" stroke-dashoffset="${off.toFixed(1)}" transform="rotate(-90 100 100)"/>`;
   }).join("");
   $("#donut").innerHTML = `<svg viewBox="0 0 200 200" width="210" aria-hidden="true">${segs}
-    <text x="100" y="100" text-anchor="middle" font-size="42" font-weight="900" fill="#2f2a24">${events.length}</text>
+    <text class="count-num" data-count="${events.length}" data-dec="0" x="100" y="100" text-anchor="middle" font-size="42" font-weight="900" fill="#2b2723">${events.length}</text>
     <text x="100" y="128" text-anchor="middle" font-size="15" fill="#7a7264">事件總數</text></svg>`;
   $("#ratioRows").innerHTML = parts.map(([k,v]) =>
     `<div><span class="sq" style="background:${COLORS[k]}"></span>${sentimentLabel(k)}<b>${v} 件・${(v/total*100).toFixed(1)}%</b></div>`).join("");
@@ -135,13 +138,15 @@ function renderCategories(events){
       <span class="cat-top"><span class="sq" style="background:${COLORS[s]}"></span>
       <span class="cat-name">${esc(shortCat(cat))}</span><span class="cat-count">（${list.length} 件）</span>
       <span class="cat-score" style="color:${COLORS[s]}">${fmt(score)}</span></span>
-      <span class="bar"><i style="left:${left}%;width:${pct}%;background:${COLORS[s]}"></i></span>
+      <span class="bar"><i class="grow-x" style="left:${left}%;width:${pct}%;background:${COLORS[s]};transform-origin:${score<0?"100%":"0%"} 50%"></i></span>
       ${note?`<p>${esc(note)}</p>`:""}</button>`;
   }).join("");
   document.querySelectorAll(".cat").forEach(btn=>btn.addEventListener("click",()=>{
     state.category = state.category===btn.dataset.category ? "all" : btn.dataset.category;
     state.shown = 15; renderCategories(state.data.events); renderCategoryFilters(); renderEvents();
-    document.querySelector("#events").scrollIntoView({behavior:"smooth"});
+    const evSec=document.querySelector("#events");
+    evSec.scrollIntoView({behavior:REDUCED?"auto":"smooth"});
+    evSec.classList.remove("flash"); void evSec.offsetWidth; evSec.classList.add("flash");
   }));
 }
 function renderTrend(events){
@@ -175,12 +180,12 @@ function renderTrend(events){
     <text x="${P.l-8}" y="${Y(v)+5}" text-anchor="end" fill="#7a7264" font-size="14">${v>0?"+":""}${v}</text>`).join("");
   const line=all.map((p,i)=>`${i?"L":"M"}${X(i).toFixed(1)},${Y(p.score??0).toFixed(1)}`).join(" ");
   const area=`${line} L${X(all.length-1).toFixed(1)},${Y(0)} L${X(0).toFixed(1)},${Y(0)} Z`;
-  const dots=all.map((p,i)=>`<circle cx="${X(i)}" cy="${Y(p.score??0)}" r="6" fill="#a98a4b" stroke="#fffdf8" stroke-width="2"/>
+  const dots=all.map((p,i)=>`<circle class="pop-dot" data-tip="${p.day.slice(5).replace("-","/")} 平均 ${fmt(p.score??0)}・${p.n} 件" style="animation-delay:${350+i*140}ms" cx="${X(i)}" cy="${Y(p.score??0)}" r="6" fill="#a98a4b" stroke="#fffdf8" stroke-width="2"/>
     <text x="${X(i)}" y="${Y(p.score??0)-14}" text-anchor="middle" font-weight="800" fill="#4c463c">${fmt(p.score??0)}</text>
     <text x="${X(i)}" y="${H-24}" text-anchor="middle" fill="#5c5546" font-weight="700">${p.day.slice(5).replace("-","/")}</text>
     <text x="${X(i)}" y="${H-5}" text-anchor="middle" fill="#7a7264" font-size="13">${p.n} 件</text>`).join("");
   $("#trendChart").innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="每日平均影響分折線圖">${grid}
-    <path d="${area}" fill="#5f7a52" opacity=".12"/><path d="${line}" fill="none" stroke="#5f7a52" stroke-width="3.5" stroke-linejoin="round"/>${dots}</svg>`;
+    <path class="fade-area" d="${area}" fill="#5f7a52" opacity=".12"/><path class="draw-line" pathLength="100" d="${line}" fill="none" stroke="#5f7a52" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>${dots}</svg>`;
 }
 // 台股成交金額前10大（證交所/櫃買中心盤後資料，update_data.py 每小時更新）
 let turnoverSort = {key:"value_yi", dir:-1};  // 預設成交金額降序
@@ -223,7 +228,7 @@ function renderTwTurnover(d){
       <span class="rank" style="background:${col}">${i+1}</span>
       <div class="co-main"><strong>${esc(c.name)}<small class="co-code">${esc(c.code)}</small></strong>
         <small class="co-sub">${esc(sub)}</small>
-        <span class="track"><i style="width:${(c.value_yi||0)/max*100}%;background:${col};opacity:.8"></i></span></div>
+        <span class="track"><i class="grow-x" style="width:${(c.value_yi||0)/max*100}%;background:${col};opacity:.85;animation-delay:${i*50}ms"></i></span></div>
       <span class="n">${c.value_yi}億<br><span style="color:${chgCol};font-weight:900">${chgTxt}</span></span></div>`;
   }).join("");
 }
@@ -239,7 +244,7 @@ function morningBars(rows, unit){
     const y=8+i*34, w=Math.max(2,Math.abs(r.value)/max*half);
     const x=r.value>=0?cx:cx-w, color=r.value>0.05?COLORS.bull:r.value<-0.05?COLORS.bear:COLORS.neutral;
     return `<text x="0" y="${y+16}" text-anchor="start" font-size="13" font-weight="800" fill="#4c463c">${esc(r.label)}</text>
-      <rect x="${x.toFixed(1)}" y="${y+3}" width="${w.toFixed(1)}" height="15" rx="4" fill="${color}"/>
+      <rect class="grow-x-svg" data-tip="${esc(r.label)} ${esc(r.text)}" style="transform-origin:${r.value>=0?0:100}% 50%;animation-delay:${i*70}ms" x="${x.toFixed(1)}" y="${y+3}" width="${w.toFixed(1)}" height="15" rx="7" fill="${color}"/>
       <text x="${W}" y="${y+16}" text-anchor="end" font-size="13" font-weight="800" fill="${color}">${esc(r.text)}</text>`;
   }).join("");
   return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="早報圖表">
@@ -320,7 +325,7 @@ function renderMorningChips(chips){
       const y=v>=0?zeroY-bh:zeroY;
       const color=v>0.05?COLORS.bull:v<-0.05?COLORS.bear:COLORS.neutral;
       const labelY=v>=0?y-6:y+bh+15;
-      return `<rect x="${(cx-bw/2).toFixed(1)}" y="${y.toFixed(1)}" width="${bw}" height="${bh.toFixed(1)}" rx="4" fill="${color}"/>
+      return `<rect class="grow-bar" data-tip="${fmtDate(item.date)} 外資 ${v>=0?"買超":"賣超"} ${Math.abs(v).toFixed(1)}億" style="transform-origin:50% ${v>=0?100:0}%;animation-delay:${i*70}ms" x="${(cx-bw/2).toFixed(1)}" y="${y.toFixed(1)}" width="${bw}" height="${bh.toFixed(1)}" rx="6" fill="${color}"/>
         <text x="${cx}" y="${labelY.toFixed(1)}" text-anchor="middle" font-size="12" font-weight="800" fill="${color}">${fmtYi(v)}</text>
         <text x="${cx}" y="${H-6}" text-anchor="middle" font-size="12" font-weight="700" fill="#7a7263">${fmtDate(item.date)}</text>`;
     }).join("");
@@ -345,7 +350,7 @@ function renderMorningChips(chips){
       const Y=v=>top+(H-top-bottom)*(max-v)/span;
       const line=series.map((item,i)=>`${i?"L":"M"}${X(i).toFixed(1)},${Y(item.balance_yi).toFixed(1)}`).join(" ");
       spark=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="融資餘額五日走勢">
-        <path d="${line}" fill="none" stroke="#a98a4b" stroke-width="2.5" stroke-linejoin="round"/>
+        <path class="draw-line" pathLength="100" d="${line}" fill="none" stroke="#a98a4b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
         ${series.map((item,i)=>`<circle cx="${X(i).toFixed(1)}" cy="${Y(item.balance_yi).toFixed(1)}" r="3.5" fill="#a98a4b"/>`).join("")}
         <text x="${X(0)}" y="${H-4}" font-size="11" font-weight="700" fill="#7a7263">${fmtDate(series[0].date)}</text>
         <text x="${X(series.length-1)}" y="${H-4}" text-anchor="end" font-size="11" font-weight="700" fill="#7a7263">${fmtDate(series.at(-1).date)}</text></svg>`;
@@ -393,15 +398,15 @@ function sparkline(series,color){
   const X=i=>P+(W-2*P)*i/(series.length-1), Y=v=>P+(H-2*P)*(max-v)/span;
   const line=series.map((v,i)=>`${i?"L":"M"}${X(i).toFixed(1)},${Y(v).toFixed(1)}`).join(" ");
   return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="五日走勢圖">
-    <path d="${line}" fill="none" stroke="${color}" stroke-width="3.5" stroke-linejoin="round"/>
-    ${series.map((v,i)=>`<circle cx="${X(i)}" cy="${Y(v)}" r="${i===series.length-1?8:6}" fill="${color}"/>`).join("")}
+    <path class="draw-line" pathLength="100" d="${line}" fill="none" stroke="${color}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    ${series.map((v,i)=>`<circle class="pop-dot" data-tip="${Number(v).toLocaleString()}" style="animation-delay:${300+i*150}ms" cx="${X(i)}" cy="${Y(v)}" r="${i===series.length-1?8:6}" fill="${color}"/>`).join("")}
     <text x="${X(0)-12}" y="${Y(series[0])+6}" text-anchor="end" font-size="20" font-weight="800" fill="#4c463c">${Number(series[0]).toLocaleString()}</text>
     <text x="${X(series.length-1)+14}" y="${Y(series.at(-1))+6}" font-size="20" font-weight="800" fill="#4c463c">${Number(series.at(-1)).toLocaleString()}</text></svg>`;
 }
 function marketBox(el,m){
   if(!m||m.value==null){ el.innerHTML=`<p class="hint">資料更新中。</p>`; return; }
   const ch=m.change7d;
-  el.innerHTML=`<div><span class="market-value">${esc(m.value)}</span>
+  el.innerHTML=`<div><span class="market-value" data-count="${Number(m.value)||0}" data-dec="${String(m.value).includes(".")?String(m.value).split(".")[1].length:0}">${esc(m.value)}</span>
     ${ch==null?"":`<span class="market-change ${ch>=0?"up":"down"}">五日 ${ch>=0?"+":""}${ch}%</span>`}
     <span class="muted">${esc(m.unit||"")}</span></div>
     ${sparkline(m.series,"#a98a4b")}
@@ -448,10 +453,10 @@ function renderEvents(){
   $("#emptyState").hidden=list.length>0;
   $("#moreBtn").hidden=state.shown>=list.length;
   $("#moreBtn").textContent=`顯示更多事件（還有 ${list.length-state.shown} 件）`;
-  $("#eventList").innerHTML=list.slice(0,state.shown).map(e=>{
+  $("#eventList").innerHTML=list.slice(0,state.shown).map((e,idx)=>{
     const pending=isPending(e), s=pending?"neutral":sentimentOf(e.score), open=state.open.has(e.id);
     const tags=(e.companies||[]).map(c=>`<button type="button" class="${s}" data-tag="${esc(c)}">${esc(c)}</button>`).join("");
-    return `<article class="event">
+    return `<article class="event" style="animation-delay:${Math.min(idx,10)*35}ms">
       <div class="event-date">${esc(e.date.slice(5).replace("-","/"))}${within3h(e)?`<span class="new-badge">8小時內</span>`:""}</div>
       <div class="score-badge ${s}">${pending?"未判讀":fmt(e.score,1)}</div>
       <div>
@@ -466,7 +471,14 @@ function renderEvents(){
     </article>`;
   }).join("");
   document.querySelectorAll("[data-open]").forEach(b=>b.addEventListener("click",()=>{
-    const id=b.dataset.open; state.open.has(id)?state.open.delete(id):state.open.add(id); renderEvents();
+    const id=b.dataset.open;
+    const detail=b.parentElement.querySelector(".event-detail");
+    if(state.open.has(id) && detail && !REDUCED){
+      detail.classList.add("closing");
+      setTimeout(()=>{ state.open.delete(id); renderEvents(); },260);
+    }else{
+      state.open.has(id)?state.open.delete(id):state.open.add(id); renderEvents();
+    }
   }));
   document.querySelectorAll("[data-tag]").forEach(b=>b.addEventListener("click",()=>{
     state.query=b.dataset.tag; $("#searchInput").value=state.query; state.shown=15; renderEvents();
@@ -512,4 +524,81 @@ $("#copyBtn").addEventListener("click",async()=>{
   catch{ $("#copyBtn").textContent="複製失敗"; }
   setTimeout(()=>$("#copyBtn").textContent="複製摘要",1800);
 });
+// ===== 動態呈現：進場淡入上浮、數字跳動、導覽 scrollspy（尊重 prefers-reduced-motion） =====
+const REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
+if(!REDUCED) document.documentElement.classList.add("js-anim");
+function countUp(el){
+  const target=parseFloat(el.dataset.count), dec=+el.dataset.dec||0, sign=el.dataset.sign;
+  if(!isFinite(target)) return;
+  if(REDUCED){ el.textContent=(sign&&target>0?"+":"")+target.toLocaleString(undefined,{minimumFractionDigits:dec,maximumFractionDigits:dec}); return; }
+  const t0=performance.now(), dur=1100;
+  const tick=t=>{
+    const k=Math.min(1,(t-t0)/dur), e=1-Math.pow(1-k,3), v=target*e;
+    el.textContent=(sign&&v>0?"+":"")+v.toLocaleString(undefined,{minimumFractionDigits:dec,maximumFractionDigits:dec});
+    if(k<1) requestAnimationFrame(tick);
+  };
+  requestAnimationFrame(tick);
+}
+
+// ===== 互動 UI：tooltip、篩選滑動膠囊、回到頂部 =====
+function paintThumb(c){
+  if(!c) return;
+  let thumb=c.querySelector(".seg-thumb");
+  if(!thumb){ thumb=document.createElement("span"); thumb.className="seg-thumb"; c.prepend(thumb); c.classList.add("has-thumb"); }
+  const active=c.querySelector("button.active");
+  if(!active){ thumb.style.opacity="0"; return; }
+  thumb.style.opacity="1";
+  thumb.style.left=active.offsetLeft+"px"; thumb.style.top=active.offsetTop+"px";
+  thumb.style.width=active.offsetWidth+"px"; thumb.style.height=active.offsetHeight+"px";
+  const s=active.dataset.sentiment;
+  thumb.style.background=s==="bull"?"#b5563c":s==="bear"?"#5f7a52":s==="neutral"?"#c9a45c":"#2b2723";
+}
+function initInteractions(){
+  // tooltip（滑鼠跟隨＋觸控點按）
+  const tip=document.createElement("div"); tip.id="tooltip"; document.body.appendChild(tip);
+  const show=(el,x,y)=>{ tip.textContent=el.dataset.tip;
+    tip.style.left=Math.max(70,Math.min(innerWidth-70,x))+"px"; tip.style.top=y+"px"; tip.classList.add("show"); };
+  document.addEventListener("mouseover",e=>{ const el=e.target.closest("[data-tip]"); if(el) show(el,e.clientX,e.clientY); });
+  document.addEventListener("mousemove",e=>{ if(tip.classList.contains("show")){
+    tip.style.left=Math.max(70,Math.min(innerWidth-70,e.clientX))+"px"; tip.style.top=e.clientY+"px"; } });
+  document.addEventListener("mouseout",e=>{ if(e.target.closest("[data-tip]")) tip.classList.remove("show"); });
+  document.addEventListener("touchstart",e=>{ const el=e.target.closest("[data-tip]");
+    if(el){ const r=el.getBoundingClientRect(); show(el,r.left+r.width/2,r.top); setTimeout(()=>tip.classList.remove("show"),1800); } },{passive:true});
+  // 篩選滑動指示（分類篩選會重繪，用 MutationObserver 跟上）
+  const segs=["#sentimentFilters","#categoryFilters","#twTurnoverSort"].map(sel=>$(sel)).filter(Boolean);
+  const paintAll=()=>requestAnimationFrame(()=>segs.forEach(paintThumb));
+  paintAll(); addEventListener("resize",paintAll);
+  segs.forEach(c=>new MutationObserver(muts=>{
+    if(muts.every(m=>m.target.classList?.contains("seg-thumb"))) return;
+    paintAll();
+  }).observe(c,{childList:true,subtree:true,attributes:true,attributeFilter:["class"]}));
+  // 回到頂部
+  const toTop=document.createElement("button"); toTop.id="toTop"; toTop.type="button";
+  toTop.textContent="↑"; toTop.setAttribute("aria-label","回到頂部"); document.body.appendChild(toTop);
+  addEventListener("scroll",()=>toTop.classList.toggle("show",scrollY>600),{passive:true});
+  toTop.addEventListener("click",()=>scrollTo({top:0,behavior:REDUCED?"auto":"smooth"}));
+}
+
+let motionInit=false;
+function initMotion(){
+  document.querySelectorAll("[data-count]").forEach(countUp);
+  if(motionInit) return; motionInit=true;
+  initInteractions();
+  if(REDUCED || !("IntersectionObserver" in window)){
+    document.querySelectorAll(".card,.hero").forEach(el=>el.classList.add("in")); return;
+  }
+  const io=new IntersectionObserver(es=>es.forEach(en=>{
+    if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); }
+  }),{threshold:.08,rootMargin:"0px 0px -40px 0px"});
+  document.querySelectorAll(".hero,.card").forEach((el,i)=>{
+    el.style.transitionDelay=(Math.min(i,3)*70)+"ms"; io.observe(el);
+  });
+  // 導覽膠囊 scrollspy：目前區塊對應連結變深色膠囊
+  const links=[...document.querySelectorAll(".topnav a")];
+  const spy=new IntersectionObserver(es=>es.forEach(en=>{
+    if(en.isIntersecting) links.forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+en.target.id));
+  }),{rootMargin:"-35% 0px -55% 0px"});
+  ["overview","trend","markets","events"].forEach(id=>{ const el=document.getElementById(id); if(el) spy.observe(el); });
+}
+
 load();
