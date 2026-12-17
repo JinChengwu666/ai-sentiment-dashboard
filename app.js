@@ -570,7 +570,7 @@ function renderMorning(d){
     idxEl.innerHTML=""; ecBindResize();
     ecMount(idxEl,idxRows.length*40+16).setOption({...ecAnim(),
       tooltip:{...ecTip,formatter:p=>`${p.name} ${idxRows[p.dataIndex].text}`},
-      grid:{left:4,right:58,top:4,bottom:2,containLabel:true},
+      grid:{left:4,right:76,top:4,bottom:2,containLabel:true},
       xAxis:{type:"value",axisLabel:{show:false},
         splitLine:{lineStyle:{color:GRID,type:"dashed",opacity:.55}}},
       yAxis:{type:"category",inverse:true,data:idxRows.map(r=>r.label),
@@ -581,7 +581,7 @@ function renderMorning(d){
           return {value:r.value,
           itemStyle:{color:ecGrad(c,r.value>=0?"h":"hr"),
             borderRadius:r.value>=0?[3,9,9,3]:[9,3,3,9]}};}),
-        label:{show:true,position:p=>p.value>=0?"right":"left",
+        label:{show:true,position:p=>p.value>=0?"right":"left",distance:8,
           formatter:p=>idxRows[p.dataIndex].text,
           fontWeight:800,fontSize:13,color:p=>p.value>0?"#b4552d":p.value<0?"#47603c":INK},
         markLine:{silent:true,symbol:"none",label:{show:false},
