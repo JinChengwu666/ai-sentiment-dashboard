@@ -617,112 +617,59 @@ body{background:
 .card:hover .ec-chart{filter:saturate(1.08)}
 @media (prefers-reduced-motion:reduce){.ec-chart{transition:none}}
 
-/* ===== 去扁平化：立體光影 / 景深 / 浮雕（維持米灰高級感） ===== */
-:root{--depth-card:0 1px 0 rgba(255,255,255,.9) inset,0 -18px 34px rgba(196,164,120,.10) inset,
-  0 2px 4px rgba(74,60,40,.08),0 14px 30px rgba(74,60,40,.13),0 38px 74px rgba(74,60,40,.16);
-  --depth-card-hover:0 1px 0 rgba(255,255,255,.95) inset,0 -18px 34px rgba(196,164,120,.10) inset,
-  0 4px 8px rgba(74,60,40,.10),0 24px 46px rgba(74,60,40,.18),0 54px 96px rgba(74,60,40,.20);
-  --depth-inset:inset 0 2px 7px rgba(120,98,60,.20),inset 0 -1px 0 rgba(255,255,255,.85);
-  --depth-chip:0 1px 0 rgba(255,255,255,.85) inset,0 -6px 12px rgba(120,98,60,.10) inset,
-  0 5px 12px rgba(74,60,40,.18),0 1px 3px rgba(74,60,40,.14)}
-/* 卡片：多層陰影＋頂部高光邊＋表面光澤 */
-.card{position:relative;border:1px solid rgba(255,255,255,.85);
-  background:linear-gradient(165deg,rgba(255,255,253,.98),rgba(253,249,240,.94) 42%,rgba(244,236,220,.92));
-  box-shadow:var(--depth-card)}
-.card::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
-  background:linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,0) 26%)}
-.card:hover{transform:translateY(-6px);box-shadow:var(--depth-card-hover)}
-.js-anim .card.in:hover{transform:translateY(-6px)}
+/* ===== 扁平化設計：乾淨平面、細邊框、無景深 ===== */
+.card{background:#fffdf8;border:1px solid var(--line);box-shadow:none}
+.card:hover{transform:translateY(-2px);box-shadow:none}
+.js-anim .card.in:hover{transform:translateY(-2px)}
 .gsap-on .card.in:hover{transform:none}
-.card h2{text-shadow:0 1px 0 rgba(255,255,255,.8)}
-/* 頂欄 / 品牌 / 導覽 */
-.topbar{box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 10px 24px rgba(74,60,40,.14),0 30px 60px rgba(74,60,40,.16)}
-.brand-mark{background:radial-gradient(circle at 32% 28%,#5a5148,#2b2723 68%);
-  box-shadow:0 1px 0 rgba(255,255,255,.35) inset,0 10px 22px rgba(43,39,35,.42),0 3px 0 #171310}
-.topnav{box-shadow:var(--depth-inset)}
-.topnav a.active{background:linear-gradient(165deg,#4a4238,#211d19);
-  box-shadow:0 1px 0 rgba(255,255,255,.28) inset,0 10px 22px rgba(43,39,35,.38),0 3px 0 #141110}
-.chip{box-shadow:var(--depth-chip);background:linear-gradient(165deg,#fffdf8,#efe5cf)}
-/* 按鈕立體按壓感 */
-.btn{box-shadow:0 1px 0 rgba(255,255,255,.32) inset,0 -10px 18px rgba(0,0,0,.22) inset,
-  0 14px 28px rgba(43,39,35,.34),0 4px 0 #141110;transition:transform .16s,box-shadow .16s,background .2s}
-.btn:hover{transform:translateY(-3px);
-  box-shadow:0 1px 0 rgba(255,255,255,.32) inset,0 -10px 18px rgba(0,0,0,.22) inset,
-  0 20px 38px rgba(43,39,35,.38),0 6px 0 #141110}
-.btn:active{transform:translateY(2px);
-  box-shadow:0 1px 0 rgba(255,255,255,.25) inset,0 -6px 12px rgba(0,0,0,.25) inset,
-  0 6px 14px rgba(43,39,35,.3),0 1px 0 #141110}
-.btn.ghost{box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 8px 18px rgba(74,60,40,.14),0 3px 0 #c9b992}
-.btn.ghost:active{box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 4px 10px rgba(74,60,40,.14),0 1px 0 #c9b992}
-#copyBtn::after{box-shadow:0 1px 0 #fff inset,0 3px 7px rgba(0,0,0,.35)}
-/* 篩選膠囊：凹槽容器＋浮起選中 */
-.segmented{box-shadow:var(--depth-inset)}
-.segmented button{transition:color .25s,transform .16s}
-.segmented button:active{transform:translateY(1px)}
-.segmented button.active,.wrap-seg button.active{
-  box-shadow:0 1px 0 rgba(255,255,255,.3) inset,0 -8px 14px rgba(0,0,0,.2) inset,
-  0 12px 24px rgba(43,39,35,.36),0 3px 0 #141110}
-.seg-thumb{background:linear-gradient(165deg,#4a4238,#211d19);
-  box-shadow:0 1px 0 rgba(255,255,255,.3) inset,0 -8px 14px rgba(0,0,0,.2) inset,
-  0 12px 24px rgba(43,39,35,.36),0 3px 0 #141110}
-/* 徽章浮雕 */
-.stance,.score-badge,.chips span,#countChips span,.market-change,.tags button,.hot-label,.new-badge{
-  box-shadow:var(--depth-chip)}
-.tags button{transition:transform .16s,box-shadow .16s,filter .16s}
-.tags button:hover{transform:translateY(-2px);
-  box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 9px 18px rgba(74,60,40,.22),0 3px 0 rgba(160,124,70,.45)}
-.tags button:active{transform:translateY(1px);box-shadow:var(--depth-inset)}
-.score-badge.bull{background:linear-gradient(165deg,#f8e2d2,#eec3a6)}
-.score-badge.bear{background:linear-gradient(165deg,#e2ecd6,#c2d4ae)}
-.score-badge.neutral{background:linear-gradient(165deg,#f4e9c9,#e2cf96)}
-/* 球面色點 / 名次 */
-.sq,.legend .dot{box-shadow:0 1px 0 rgba(255,255,255,.55) inset,0 -3px 5px rgba(0,0,0,.22) inset,0 4px 9px rgba(74,60,40,.35)}
-.rank{background:radial-gradient(circle at 32% 28%,#5a5148,#211d19 70%)!important;
-  box-shadow:0 1px 0 rgba(255,255,255,.35) inset,0 8px 16px rgba(43,39,35,.4),0 3px 0 #141110}
-/* 輸入凹槽 */
-.search input,.sort select{box-shadow:var(--depth-inset),0 2px 6px rgba(74,60,40,.06)}
-.search input:focus,.sort select:focus{box-shadow:var(--depth-inset),0 0 0 4px rgba(196,164,120,.28),0 10px 22px rgba(74,60,40,.14)}
-/* 表頭 / 事件列抬升 */
-.table-head{background:linear-gradient(165deg,#4a4238,#211d19);
-  box-shadow:0 1px 0 rgba(255,255,255,.28) inset,0 -10px 18px rgba(0,0,0,.22) inset,0 16px 32px rgba(43,39,35,.32)}
-.event{transition:transform .22s cubic-bezier(.22,1,.36,1),box-shadow .22s,background .22s}
-.event:hover{transform:translateY(-2px);background:rgba(255,253,248,.92);
-  box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 14px 30px rgba(74,60,40,.14)}
-.event-detail{box-shadow:var(--depth-inset)}
-/* 內嵌面板凹凸 */
-.headline,.rotation-verdict,.ratio-rows,.morning-chart-box,.stance-grid>div{
-  box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 10px 24px rgba(74,60,40,.10)}
-.stance-grid>div{transition:transform .25s cubic-bezier(.22,1,.36,1),box-shadow .25s}
-.stance-grid>div:hover{transform:translateY(-4px);
-  box-shadow:0 1px 0 rgba(255,255,255,.95) inset,0 22px 42px rgba(74,60,40,.18)}
-.cat{transition:transform .2s,box-shadow .2s,background .2s}
-.cat:hover{transform:translateX(3px) translateY(-2px);
-  box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 14px 28px rgba(74,60,40,.13)}
-/* 進度槽凹陷＋填充光澤 */
-.bar,.company .track{background:linear-gradient(180deg,#d9c9a6,#e9dec6);
-  box-shadow:inset 0 2px 5px rgba(120,98,60,.35),inset 0 -1px 0 rgba(255,255,255,.8)}
-.bar i,.company .track i{position:relative;box-shadow:0 1px 0 rgba(255,255,255,.55) inset,0 -4px 7px rgba(0,0,0,.2) inset,0 5px 12px rgba(74,60,40,.35)}
-/* 圖片景深 */
-.photo-banner{filter:drop-shadow(0 34px 44px rgba(74,60,40,.34)) drop-shadow(0 8px 14px rgba(74,60,40,.22))}
-.morning-side::before{box-shadow:0 1px 0 rgba(255,255,255,.5) inset,0 24px 44px rgba(74,60,40,.3),0 6px 14px rgba(74,60,40,.2)}
-.hero h1{text-shadow:0 2px 0 rgba(0,0,0,.18),0 10px 34px rgba(0,0,0,.55)}
-/* 數據大字立體 */
-.stat strong{text-shadow:0 1px 0 #fff,0 3px 0 rgba(196,164,120,.35),0 14px 28px rgba(74,60,40,.22)}
-.gauge .score{text-shadow:0 1px 0 #fff,0 4px 0 rgba(196,164,120,.3),0 18px 34px rgba(74,60,40,.25)}
-.market-value{text-shadow:0 1px 0 #fff,0 12px 26px rgba(74,60,40,.2)}
-/* 圖表容器景深 */
-.ec-chart{filter:drop-shadow(0 18px 26px rgba(74,60,40,.14))}
-#rotationChart .ec-chart{box-shadow:var(--depth-inset)}
-.card:hover .ec-chart{filter:saturate(1.1) drop-shadow(0 24px 32px rgba(74,60,40,.18))}
-/* 頁尾 / 回頂 / tooltip */
-.footer{box-shadow:var(--depth-card)}
-#toTop{background:radial-gradient(circle at 32% 28%,#5a5148,#211d19 70%);
-  box-shadow:0 1px 0 rgba(255,255,255,.35) inset,0 20px 40px rgba(43,39,35,.45),0 4px 0 #141110}
-#toTop:hover{transform:translateY(-4px)}
-#toTop:active{transform:translateY(1px);box-shadow:0 1px 0 rgba(255,255,255,.3) inset,0 8px 18px rgba(43,39,35,.4),0 1px 0 #141110}
-#tooltip{box-shadow:0 1px 0 rgba(255,255,255,.25) inset,0 22px 44px rgba(43,39,35,.45)}
+.topbar{box-shadow:none;border-bottom:1px solid var(--line)}
+.brand-mark{box-shadow:none}
+.topnav{box-shadow:none}
+.topnav a.active{box-shadow:none}
+.chip{box-shadow:inset 0 0 0 1px var(--line)}
+.btn{box-shadow:none;transition:transform .16s,background .2s,filter .2s}
+.btn:hover{transform:translateY(-1px);box-shadow:none;filter:brightness(1.06)}
+.btn:active{transform:translateY(0);box-shadow:none;filter:brightness(.96)}
+.btn.ghost{box-shadow:inset 0 0 0 1.5px #b9ab90}
+.btn.ghost:active{box-shadow:inset 0 0 0 1.5px #b9ab90}
+#copyBtn::after{box-shadow:none}
+.segmented{box-shadow:none}
+.segmented button{transition:color .25s}
+.segmented button.active,.wrap-seg button.active{box-shadow:none}
+.seg-thumb{box-shadow:none}
+.stance,.score-badge,.chips span,#countChips span,.market-change,.tags button,.hot-label,.new-badge{box-shadow:none}
+.tags button{transition:background .16s,filter .16s}
+.tags button:hover{transform:none;box-shadow:none;filter:brightness(1.04)}
+.tags button:active{transform:none;box-shadow:none}
+.sq,.legend .dot{box-shadow:none}
+.rank{box-shadow:none}
+.search input,.sort select{box-shadow:none}
+.search input:focus,.sort select:focus{box-shadow:0 0 0 3px rgba(196,164,120,.25)}
+.table-head{box-shadow:none}
+.event{transition:background .2s}
+.event:hover{transform:none;box-shadow:none}
+.event-detail{box-shadow:none}
+.headline,.rotation-verdict,.ratio-rows,.morning-chart-box,.stance-grid>div{box-shadow:none}
+.stance-grid>div{transition:background .2s}
+.stance-grid>div:hover{transform:none;box-shadow:none}
+.cat{transition:background .2s}
+.cat:hover{transform:none;box-shadow:none}
+.bar,.company .track{background:#ece1c9;box-shadow:none}
+.bar i,.company .track i{box-shadow:none}
+#companies .company{box-shadow:none}
+#companies .company:hover{transform:none;box-shadow:none;border-color:#d9c89e}
+.photo-banner{filter:none;box-shadow:none}
+.morning-side::before{box-shadow:none}
+.stat strong,.gauge .score,.market-value{text-shadow:none}
+.ec-chart{filter:none}
+#rotationChart .ec-chart{box-shadow:none}
+.card:hover .ec-chart{filter:saturate(1.05)}
+.footer{box-shadow:none}
+#toTop{box-shadow:none}
+#toTop:hover{transform:translateY(-2px)}
+#toTop:active{transform:none;box-shadow:none}
+#tooltip{box-shadow:0 4px 14px rgba(43,39,35,.18)}
 @media (prefers-reduced-motion:reduce){
-  .card:hover,.js-anim .card.in:hover,.btn:hover,.event:hover,.stance-grid>div:hover,
-  .cat:hover,.tags button:hover,#toTop:hover{transform:none}
+  .card:hover,.js-anim .card.in:hover,.btn:hover,#toTop:hover{transform:none}
   .ec-chart,.card:hover .ec-chart{transition:none}
 }
