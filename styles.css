@@ -584,3 +584,35 @@ body{background:
 @media (prefers-reduced-motion:reduce){
   .js-anim .stat-strip,.js-anim .photo-banner{opacity:1;transform:none}
 }
+
+/* 現代化雙色調：主要色塊改漸層，避免平塗純色 */
+:root{--grad-bull:linear-gradient(135deg,#d97b4a,#9c3f1e);
+  --grad-bear:linear-gradient(135deg,#8aa874,#47603c);
+  --grad-neutral:linear-gradient(135deg,#cdb06a,#8f7034)}
+.sq{background:var(--grad-neutral);box-shadow:0 3px 8px rgba(143,112,52,.4)}
+.bull-bg{background:var(--grad-bull)!important}
+.bear-bg{background:var(--grad-bear)!important}
+.neutral-bg{background:var(--grad-neutral)!important}
+.stance.bull{background:linear-gradient(135deg,#f6ddcb,#eec3a6);color:#9c3f1e;
+  box-shadow:0 4px 12px rgba(180,85,45,.25),inset 0 0 0 1px rgba(180,85,45,.25)}
+.stance.bear{background:linear-gradient(135deg,#dde8d2,#c2d4ae);color:#47603c;
+  box-shadow:0 4px 12px rgba(95,122,82,.25),inset 0 0 0 1px rgba(95,122,82,.25)}
+.stance.neutral{background:linear-gradient(135deg,#f2e6c4,#e2cf96);color:#7d5f24;
+  box-shadow:0 4px 12px rgba(169,138,75,.28),inset 0 0 0 1px rgba(169,138,75,.3)}
+#countChips span{box-shadow:0 6px 16px rgba(74,60,40,.14)}
+#countChips .bull{background:linear-gradient(135deg,#f6ddcb,#eec3a6)}
+#countChips .bear{background:linear-gradient(135deg,#dde8d2,#c2d4ae)}
+#countChips .neutral{background:linear-gradient(135deg,#f2e6c4,#e2cf96)}
+.segmented button.active,.wrap-seg button.active{
+  background:linear-gradient(135deg,#4a4238,#2b2723);color:#f7f2e9;
+  box-shadow:0 8px 20px rgba(43,39,35,.32)}
+.btn:not(.ghost){background:linear-gradient(135deg,#4a4238,#211d19);
+  box-shadow:0 10px 24px rgba(43,39,35,.3)}
+.bar i{box-shadow:0 4px 12px rgba(74,60,40,.3)}
+.rank{background:linear-gradient(135deg,#4a4238,#211d19)!important;
+  box-shadow:0 6px 14px rgba(43,39,35,.3)}
+.market-change.up{background:linear-gradient(135deg,#f6ddcb,#eec3a6)}
+.market-change.down{background:linear-gradient(135deg,#dde8d2,#c2d4ae)}
+.ec-chart{transition:filter .35s}
+.card:hover .ec-chart{filter:saturate(1.08)}
+@media (prefers-reduced-motion:reduce){.ec-chart{transition:none}}
