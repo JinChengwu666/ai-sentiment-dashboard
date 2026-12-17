@@ -27,11 +27,26 @@ function verdict(score){
 
 // ===== ECharts（CDN 免費開源）共用設定；CDN 載入失敗時各圖表自動降級回手刻 SVG =====
 const INK="#2b2723", MUTED="#7a7264", GRID="#e7dcc6";
-const ecTip={backgroundColor:"rgba(43,39,35,.95)",borderWidth:0,padding:[8,14],
-  textStyle:{color:"#f7f2e9",fontSize:13,fontWeight:700},
-  extraCssText:"border-radius:14px;box-shadow:0 14px 34px rgba(43,39,35,.35)"};
+const ecTip={backgroundColor:"rgba(43,39,35,.92)",borderColor:"rgba(247,242,233,.22)",borderWidth:1,
+  padding:[9,16],textStyle:{color:"#f7f2e9",fontSize:13,fontWeight:700},
+  axisPointer:{lineStyle:{color:"rgba(169,138,75,.55)",type:"dashed",width:1.5},
+    crossStyle:{color:"rgba(169,138,75,.35)"}},
+  extraCssText:"border-radius:999px;box-shadow:0 16px 38px rgba(43,39,35,.35);backdrop-filter:blur(8px)"};
 const ecAnim=()=> (typeof REDUCED!=="undefined"&&REDUCED)?{animation:false}
-  :{animation:true,animationDuration:950,animationEasing:"cubicOut",animationDelay:i=>i*60};
+  :{animation:true,animationDuration:1150,animationEasing:"cubicOut",
+    animationDelay:i=>i*75,animationDurationUpdate:650,animationEasingUpdate:"cubicOut"};
+// 雙色調漸層（不用平塗純色）：陶土紅/苔蘚綠/沙金各有深淺兩端
+const GRAD={bull:["#d97b4a","#9c3f1e"],bear:["#8aa874","#47603c"],neutral:["#cdb06a","#8f7034"]};
+const gradOf=c=>c===COLORS.bull?GRAD.bull:c===COLORS.bear?GRAD.bear:GRAD.neutral;
+const ecGrad=(c,dir="v")=>{const [a,b]=gradOf(c);return {type:"linear",
+  x:0,y:dir==="vr"?1:0,x2:dir==="h"?1:dir==="hr"?0:0,y2:dir==="v"?1:dir==="vr"?0:0,
+  colorStops:[{offset:0,color:a},{offset:1,color:b}]};};
+const ecArea=c=>{const [a]=gradOf(c);return {type:"linear",x:0,y:0,x2:0,y2:1,
+  colorStops:[{offset:0,color:a+"59"},{offset:.55,color:a+"26"},{offset:1,color:a+"03"}]};};
+const ecGlow=c=>({shadowBlur:16,shadowColor:c+"66",shadowOffsetY:5});
+const ecBarEmph={focus:"self",itemStyle:{shadowBlur:22,shadowColor:"rgba(43,39,35,.4)",shadowOffsetY:6}};
+const ecTrack={showBackground:true,backgroundStyle:{color:"rgba(214,198,164,.28)",borderRadius:9}};
+const ecLabelPill={backgroundColor:"rgba(255,253,248,.88)",borderRadius:999,padding:[3,8]};
 let ecCharts=[];
 function ecMount(el,height){
   // 在 el 內建圖表容器並初始化；同容器舊實例先銷毀（分類重繪等情境）
@@ -110,15 +125,16 @@ function renderRotation(d){
       tooltip:{...ecTip,formatter:p=>`${p.name} 占比變化 ${fmt(p.value)}pp・占比 ${top[p.dataIndex].share}%`},
       grid:{left:26,right:26,top:32,bottom:4,containLabel:true},
       xAxis:{type:"category",data:top.map(x=>x.name),
-        axisLine:{lineStyle:{color:"#cbbd9d"}},axisTick:{show:false},
+        axisLine:{lineStyle:{color:"rgba(203,189,157,.55)"}},axisTick:{show:false},
         axisLabel:{...ecAxisLabel,interval:0,rotate:innerWidth<640?32:0}},
       yAxis:{type:"value",axisLabel:{show:false},
-        splitLine:{lineStyle:{color:GRID,type:"dashed"}}},
-      series:[{type:"bar",barWidth:"52%",
-        data:top.map(x=>({value:x.delta_pp,
-          itemStyle:{color:x.delta_pp>=0?COLORS.bull:COLORS.bear,borderRadius:x.delta_pp>=0?[7,7,0,0]:[0,0,7,7]}})),
+        splitLine:{lineStyle:{color:GRID,type:"dashed",opacity:.55}}},
+      series:[{type:"bar",barWidth:"54%",...ecTrack,emphasis:ecBarEmph,
+        data:top.map(x=>{const c=x.delta_pp>=0?COLORS.bull:COLORS.bear;return {value:x.delta_pp,
+          itemStyle:{color:ecGrad(c,x.delta_pp>=0?"vr":"v"),...ecGlow(c),
+            borderRadius:x.delta_pp>=0?[9,9,3,3]:[3,3,9,9]}};}),
         label:{show:true,position:"outside",formatter:p=>fmt(p.value),
-          fontWeight:800,fontSize:12,color:INK},
+          fontWeight:800,fontSize:12,color:INK,...ecLabelPill},
         markLine:{silent:true,symbol:"none",label:{show:false},
           lineStyle:{color:"#cbbd9d",width:1.5},data:[{yAxis:0}]}}]});
     return;
@@ -159,17 +175,21 @@ function renderGauge(events){
           const w=api.getWidth(),h=api.getHeight();
           const ccx=w/2,ccy=h*0.74,rr=Math.max(50,Math.min(w/2-52,ccy-40));
           const top=-Math.PI/2, end=top+(score/5)*(Math.PI/2);
-          const arc=(a,b,clockwise,stroke)=>({type:"arc",
+          const arc=(a,b,clockwise,stroke,glow)=>({type:"arc",
             shape:{cx:ccx,cy:ccy,r:rr,startAngle:a,endAngle:b,clockwise},
-            style:{stroke,fill:"none",lineWidth:26,lineCap:"round"}});
+            style:{stroke,fill:"none",lineWidth:28,lineCap:"round",
+              ...(glow?{shadowBlur:20,shadowColor:color+"80",shadowOffsetY:6}:{})}});
           const label=(text,x,y)=>({type:"text",x,y,
             style:{text,fill:MUTED,fontWeight:700,fontSize:13,
               textAlign:"center",textVerticalAlign:"middle"}});
-          const kids=[arc(Math.PI,0,true,"#e9e0cd")];
+          const kids=[arc(Math.PI,0,true,"#eadfc6")];
           if(Math.abs(score)>0.02){
-            const prog=arc(top,end,score>0,color);
+            const prog=arc(top,end,score>0,gradOf(color)[0],true);
             prog.enterFrom={shape:{endAngle:top}};
-            kids.push(prog);
+            kids.push(prog,{type:"circle",
+              shape:{cx:ccx+rr*Math.cos(end),cy:ccy+rr*Math.sin(end),r:9},
+              style:{fill:"#fffdf8",stroke:gradOf(color)[1],lineWidth:4,
+                shadowBlur:14,shadowColor:color+"99"}});
           }
           kids.push(label("0",ccx,ccy-rr-26),
             label("−5 利空",ccx-rr,ccy+28),
@@ -212,11 +232,15 @@ function renderDonut(events){
         textStyle:{color:INK,fontSize:42,fontWeight:900},
         subtextStyle:{color:MUTED,fontSize:15,fontWeight:700},itemGap:2},
       tooltip:{...ecTip,formatter:p=>`${p.name} ${p.value} 件・${p.percent}%`},
-      series:[{type:"pie",radius:["60%","84%"],center:["50%","52%"],
-        itemStyle:{borderColor:"#fdf9f0",borderWidth:3,borderRadius:7},
-        label:{show:false},emphasis:{scaleSize:6},
+      series:[{type:"pie",radius:["58%","85%"],center:["50%","52%"],
+        animationType:"scale",animationEasing:"elasticOut",
+        itemStyle:{borderColor:"#fdf9f0",borderWidth:3,borderRadius:9,
+          shadowBlur:18,shadowColor:"rgba(43,39,35,.25)",shadowOffsetY:6},
+        label:{show:false},
+        emphasis:{scaleSize:11,label:{show:true,formatter:"{d}%",
+          fontWeight:900,fontSize:15,color:INK,...ecLabelPill}},
         data:parts.map(([k,v])=>({name:sentimentLabel(k),value:v,
-          itemStyle:{color:COLORS[k]}}))}]});
+          itemStyle:{color:ecGrad(COLORS[k])}}))}]});
     $("#ratioRows").innerHTML = parts.map(([k,v]) =>
       `<div><span class="sq" style="background:${COLORS[k]}"></span>${sentimentLabel(k)}<b>${v} 件・${(v/total*100).toFixed(1)}%</b></div>`).join("");
     return;
@@ -254,18 +278,18 @@ function renderCategories(events){
       tooltip:{...ecTip,formatter:p=>`${shortCat(catData[p.dataIndex].cat)} 平均 ${fmt(p.value)}・${catData[p.dataIndex].n} 件（點選篩選）`},
       grid:{left:4,right:52,top:6,bottom:2,containLabel:true},
       xAxis:{type:"value",min:-bound,max:bound,axisLabel:{show:false},
-        splitLine:{lineStyle:{color:GRID,type:"dashed"}}},
+        splitLine:{lineStyle:{color:GRID,type:"dashed",opacity:.55}}},
       yAxis:{type:"category",inverse:true,
         data:catData.map(d=>`${shortCat(d.cat)}（${d.n}）`),
         axisLine:{show:false},axisTick:{show:false},
         axisLabel:{...ecAxisLabel,fontSize:13,color:"#4c463c"}},
-      series:[{type:"bar",barWidth:15,
-        data:catData.map(d=>({value:+d.score.toFixed(2),
-          itemStyle:{color:COLORS[sentimentOf(d.score)],
-            borderRadius:d.score>=0?[0,8,8,0]:[8,0,0,8],
-            opacity:state.category==="all"||state.category===d.cat?1:.35}})),
+      series:[{type:"bar",barWidth:16,...ecTrack,emphasis:ecBarEmph,cursor:"pointer",
+        data:catData.map(d=>{const c=COLORS[sentimentOf(d.score)];return {value:+d.score.toFixed(2),
+          itemStyle:{color:ecGrad(c,d.score>=0?"h":"hr"),...ecGlow(c),
+            borderRadius:d.score>=0?[3,9,9,3]:[9,3,3,9],
+            opacity:state.category==="all"||state.category===d.cat?1:.32}};}),
         label:{show:true,position:"right",formatter:p=>fmt(p.value),
-          fontWeight:900,fontSize:13,color:INK},
+          fontWeight:900,fontSize:13,color:INK,...ecLabelPill},
         markLine:{silent:true,symbol:"none",label:{show:false},
           lineStyle:{color:"#cbbd9d",width:1.5},data:[{xAxis:0}]}}]});
     chart.on("click",p=>toggleCat(catData[p.dataIndex].cat));
@@ -319,26 +343,32 @@ function renderTrend(events){
     const pad=Math.max(0.35,(hi-lo)*0.28); lo-=pad; hi+=pad;
     if(hi-lo<1.4){ const c=(hi+lo)/2; lo=c-0.7; hi=c+0.7; }
     ecMount(el,300).setOption({...ecAnim(),
+      visualMap:{show:false,pieces:[{lt:0,color:GRAD.bear[1]},{gte:0,color:GRAD.bull[0]}]},
       tooltip:{...ecTip,trigger:"axis",
         formatter:ps=>{const p=all[ps[0].dataIndex];
           return `${p.day.slice(5).replace("-","/")} 平均 ${fmt(p.score??0)}・${p.n} 件`;}},
       grid:{left:8,right:36,top:36,bottom:4,containLabel:true},
       xAxis:{type:"category",boundaryGap:true,
         data:all.map(p=>p.day.slice(5).replace("-","/")),
-        axisLine:{lineStyle:{color:"#cbbd9d"}},axisTick:{show:false},
+        axisLine:{lineStyle:{color:"rgba(203,189,157,.55)"}},axisTick:{show:false},
         axisLabel:{...ecAxisLabel,fontSize:13,
           formatter:(v,i)=>`${v}\n${all[i].n} 件`}},
       yAxis:{type:"value",min:+lo.toFixed(2),max:+hi.toFixed(2),
         axisLabel:{...ecAxisLabel,formatter:v=>(v>0?"+":"")+v},
-        splitLine:{lineStyle:{color:GRID,type:"dashed"}}},
-      series:[{type:"line",smooth:.35,symbol:"circle",symbolSize:10,
+        splitLine:{lineStyle:{color:GRID,type:"dashed",opacity:.55}}},
+      series:[{type:"line",smooth:.45,symbol:"circle",symbolSize:11,
         data:vals.map(v=>+v.toFixed(2)),
-        lineStyle:{width:3.5,color:COLORS.bear},
-        itemStyle:{color:"#a98a4b",borderColor:"#fffdf8",borderWidth:2},
-        areaStyle:{color:{type:"linear",x:0,y:0,x2:0,y2:1,colorStops:[
-          {offset:0,color:"rgba(95,122,82,.28)"},{offset:1,color:"rgba(95,122,82,.02)"}]}},
-        label:{show:true,position:"top",formatter:p=>fmt(p.value),
-          fontWeight:800,fontSize:13,color:"#4c463c"},
+        lineStyle:{width:4,shadowBlur:14,shadowColor:"rgba(95,122,82,.45)",shadowOffsetY:5},
+        itemStyle:{color:GRAD.neutral[0],borderColor:"#fffdf8",borderWidth:2.5,
+          shadowBlur:10,shadowColor:"rgba(169,138,75,.55)"},
+        emphasis:{scale:1.7,itemStyle:{shadowBlur:18,shadowColor:"rgba(43,39,35,.45)"}},
+        areaStyle:{color:ecArea(COLORS.bear)},
+        markPoint:{symbol:"pin",symbolSize:42,silent:true,
+          label:{color:"#fffdf8",fontWeight:900,fontSize:11,formatter:p=>fmt(p.value)},
+          data:[{type:"max",itemStyle:{color:ecGrad(COLORS.bull)}},
+                {type:"min",itemStyle:{color:ecGrad(COLORS.bear)}}]},
+        label:{show:true,position:"top",distance:10,formatter:p=>fmt(p.value),
+          fontWeight:800,fontSize:13,color:"#4c463c",...ecLabelPill},
         markLine:{silent:true,symbol:"none",label:{show:false},
           lineStyle:{color:"#b9ac8f"},data:[{yAxis:0}]}}]});
     return;
@@ -507,16 +537,17 @@ function renderMorningChips(chips){
         return `${fmtDate(i.date)} 外資 ${i.net_yi>=0?"買超":"賣超"} ${Math.abs(i.net_yi).toFixed(1)}億`;}},
       grid:{left:24,right:24,top:30,bottom:2,containLabel:true},
       xAxis:{type:"category",data:f5.map(i=>fmtDate(i.date)),
-        axisLine:{lineStyle:{color:"#cbbd9d"}},axisTick:{show:false},
+        axisLine:{lineStyle:{color:"rgba(203,189,157,.55)"}},axisTick:{show:false},
         axisLabel:{...ecAxisLabel}},
       yAxis:{type:"value",axisLabel:{show:false},
-        splitLine:{lineStyle:{color:GRID,type:"dashed"}}},
-      series:[{type:"bar",barWidth:"46%",
-        data:f5.map(i=>({value:+i.net_yi.toFixed(1),
-          itemStyle:{color:i.net_yi>0.05?COLORS.bull:i.net_yi<-0.05?COLORS.bear:COLORS.neutral,
-            borderRadius:i.net_yi>=0?[6,6,0,0]:[0,0,6,6]}})),
+        splitLine:{lineStyle:{color:GRID,type:"dashed",opacity:.55}}},
+      series:[{type:"bar",barWidth:"48%",...ecTrack,emphasis:ecBarEmph,
+        data:f5.map(i=>{const c=i.net_yi>0.05?COLORS.bull:i.net_yi<-0.05?COLORS.bear:COLORS.neutral;
+          return {value:+i.net_yi.toFixed(1),
+          itemStyle:{color:ecGrad(c,i.net_yi>=0?"vr":"v"),...ecGlow(c),
+            borderRadius:i.net_yi>=0?[8,8,3,3]:[3,3,8,8]}};}),
         label:{show:true,position:"outside",formatter:p=>fmtYi(p.value),
-          fontWeight:800,fontSize:12,color:INK},
+          fontWeight:800,fontSize:12,color:INK,...ecLabelPill},
         markLine:{silent:true,symbol:"none",label:{show:false},
           lineStyle:{color:"#cbbd9d",width:1.5},data:[{yAxis:0}]}}]});
     const mEl=el.querySelector(".ec-margin");
@@ -528,12 +559,15 @@ function renderMorningChips(chips){
       xAxis:{type:"category",boundaryGap:false,data:series.map(i=>fmtDate(i.date)),
         axisLine:{show:false},axisTick:{show:false},axisLabel:{...ecAxisLabel,fontSize:11}},
       yAxis:{type:"value",scale:true,axisLabel:{show:false},splitLine:{show:false}},
-      series:[{type:"line",smooth:.35,symbol:"circle",symbolSize:7,
+      series:[{type:"line",smooth:.45,symbol:"circle",symbolSize:8,
         data:series.map(i=>i.balance_yi),
-        lineStyle:{width:2.5,color:"#a98a4b"},
-        itemStyle:{color:"#a98a4b",borderColor:"#fffdf8",borderWidth:2},
-        areaStyle:{color:{type:"linear",x:0,y:0,x2:0,y2:1,colorStops:[
-          {offset:0,color:"rgba(169,138,75,.3)"},{offset:1,color:"rgba(169,138,75,.02)"}]}}}]});
+        lineStyle:{width:3,color:{type:"linear",x:0,y:0,x2:1,y2:0,colorStops:[
+          {offset:0,color:GRAD.neutral[0]},{offset:1,color:GRAD.neutral[1]}]},
+          shadowBlur:12,shadowColor:"rgba(169,138,75,.5)",shadowOffsetY:4},
+        itemStyle:{color:GRAD.neutral[0],borderColor:"#fffdf8",borderWidth:2,
+          shadowBlur:8,shadowColor:"rgba(169,138,75,.55)"},
+        emphasis:{scale:1.7},
+        areaStyle:{color:ecArea(COLORS.neutral)}}]});
   }
 }
 
@@ -561,17 +595,18 @@ function renderMorning(d){
       tooltip:{...ecTip,formatter:p=>`${p.name} ${idxRows[p.dataIndex].text}`},
       grid:{left:4,right:58,top:4,bottom:2,containLabel:true},
       xAxis:{type:"value",axisLabel:{show:false},
-        splitLine:{lineStyle:{color:GRID,type:"dashed"}}},
+        splitLine:{lineStyle:{color:GRID,type:"dashed",opacity:.55}}},
       yAxis:{type:"category",inverse:true,data:idxRows.map(r=>r.label),
         axisLine:{show:false},axisTick:{show:false},
         axisLabel:{...ecAxisLabel,fontSize:13,color:"#4c463c"}},
-      series:[{type:"bar",barWidth:16,
-        data:idxRows.map(r=>({value:r.value,
-          itemStyle:{color:r.value>0.05?COLORS.bull:r.value<-0.05?COLORS.bear:COLORS.neutral,
-            borderRadius:r.value>=0?[0,8,8,0]:[8,0,0,8]}})),
+      series:[{type:"bar",barWidth:17,...ecTrack,emphasis:ecBarEmph,
+        data:idxRows.map(r=>{const c=r.value>0.05?COLORS.bull:r.value<-0.05?COLORS.bear:COLORS.neutral;
+          return {value:r.value,
+          itemStyle:{color:ecGrad(c,r.value>=0?"h":"hr"),...ecGlow(c),
+            borderRadius:r.value>=0?[3,9,9,3]:[9,3,3,9]}};}),
         label:{show:true,position:"right",
           formatter:p=>idxRows[p.dataIndex].text,
-          fontWeight:800,fontSize:13,color:INK},
+          fontWeight:800,fontSize:13,color:INK,...ecLabelPill},
         markLine:{silent:true,symbol:"none",label:{show:false},
           lineStyle:{color:"#cbbd9d",width:1.5},data:[{xAxis:0}]}}]});
     idxEl.insertAdjacentHTML("beforeend",`<p class="hint">最新交易日收盤漲跌（%）</p>`);
@@ -617,13 +652,17 @@ function marketBox(el,m){
       xAxis:{type:"category",boundaryGap:false,data:series.map((_,i)=>i+1),
         axisLine:{show:false},axisTick:{show:false},axisLabel:{show:false}},
       yAxis:{type:"value",scale:true,axisLabel:{show:false},
-        splitLine:{lineStyle:{color:GRID,type:"dashed"}}},
-      series:[{type:"line",smooth:.35,symbol:"circle",symbolSize:9,
-        data:series,lineStyle:{width:3.5,color:"#a98a4b"},
-        itemStyle:{color:"#a98a4b",borderColor:"#fffdf8",borderWidth:2},
-        areaStyle:{color:{type:"linear",x:0,y:0,x2:0,y2:1,colorStops:[
-          {offset:0,color:"rgba(169,138,75,.3)"},{offset:1,color:"rgba(169,138,75,.02)"}]}},
-        label:{show:true,fontWeight:800,fontSize:14,color:"#4c463c",
+        splitLine:{lineStyle:{color:GRID,type:"dashed",opacity:.55}}},
+      series:[{type:"line",smooth:.45,symbol:"circle",symbolSize:10,
+        data:series,
+        lineStyle:{width:4,color:{type:"linear",x:0,y:0,x2:1,y2:0,colorStops:[
+          {offset:0,color:GRAD.neutral[0]},{offset:.55,color:"#b4552d"},{offset:1,color:GRAD.neutral[1]}]},
+          shadowBlur:16,shadowColor:"rgba(169,138,75,.5)",shadowOffsetY:5},
+        itemStyle:{color:GRAD.neutral[0],borderColor:"#fffdf8",borderWidth:2.5,
+          shadowBlur:10,shadowColor:"rgba(169,138,75,.55)"},
+        emphasis:{scale:1.7,itemStyle:{shadowBlur:18,shadowColor:"rgba(43,39,35,.45)"}},
+        areaStyle:{color:ecArea(COLORS.neutral)},
+        label:{show:true,fontWeight:800,fontSize:14,color:"#4c463c",...ecLabelPill,
           formatter:p=>(p.dataIndex===0||p.dataIndex===series.length-1)
             ?Number(p.value).toLocaleString():""}}]});
   }
