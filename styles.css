@@ -526,3 +526,9 @@ body{background:
 .mountains svg{width:100%;height:90px;display:block}
 .footer{margin-top:0}
 @media(max-width:760px){.hero{padding:74px 18px 96px}.photo-banner{height:160px}.photo-banner span{left:20px;bottom:20px}.banner-tp span{right:20px}}
+
+/* 成交金額前10無資料：提示＋高度收斂；hidden 不被 .grid .card 的 flex 蓋掉 */
+[hidden]{display:none!important}
+#twTurnoverCard.is-empty{align-self:start}
+.turnover-empty{margin:10px 0 4px;padding:18px;border:1px dashed var(--line);
+  border-radius:18px;text-align:center;color:var(--muted);font-weight:700;background:rgba(255,253,248,.6)}
