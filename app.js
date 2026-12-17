@@ -163,15 +163,22 @@ const TW_NAMES = new Set([
   "華新科","信昌電","臻鼎","台郡","嘉聯益","由田","漢唐","帆宣","家登","弘塑",
   "辛耘","均華","萬潤","鈦昇","雷虎","漢翔","中光電","群創","友達","彩晶",
   "元太","TPK","GIS","玉晶光","大立光","亞光","今國光","聯亞","光環","華星光",
-  "波若威","眾達","啟碁","中磊","智易","明泰","正文","合勤控","神準","訊舟"
+  "波若威","眾達","啟碁","中磊","智易","明泰","正文","合勤控","神準","訊舟",
+  "元大台灣50","元大高股息","國泰永續高股息","群益台灣精選高息","復華台灣科技優息",
+  "元大台灣價值高息","富邦台50","元大台灣高息低波","凱基優選高股息30","大華優利高填息30",
+  "國泰台灣5G+","野村臺灣新科技50","中信上游半導體","台新臺灣IC設計","凱基台灣AI50","主動野村臺灣優選"
 ]);
 const TW_ALIASES = {"日月光投控":"日月光","世芯-KY":"世芯","矽力*-KY":"矽力","矽力-KY":"矽力",
   "譜瑞-KY":"譜瑞","臻鼎-KY":"臻鼎","眾達-KY":"眾達","眾達-ky":"眾達","愛普*":"愛普","國巨*":"國巨",
   "中光電投控":"中光電","TPK-KY":"TPK","宸鴻":"TPK","GIS-KY":"GIS","業成":"GIS",
-  "台新金":"台新新光金","新光金":"台新新光金"};
+  "台新金":"台新新光金","新光金":"台新新光金",
+  "0050":"元大台灣50","0056":"元大高股息","00878":"國泰永續高股息","00919":"群益台灣精選高息",
+  "00929":"復華台灣科技優息","00940":"元大台灣價值高息","006208":"富邦台50","00713":"元大台灣高息低波",
+  "00915":"凱基優選高股息30","00918":"大華優利高填息30","00881":"國泰台灣5G+","00935":"野村臺灣新科技50",
+  "00941":"中信上游半導體","00947":"台新臺灣IC設計","00952":"凱基台灣AI50","00980A":"主動野村臺灣優選"};
 const canonicalTw = n => TW_NAMES.has(n) ? n : (TW_ALIASES[n] || null);
 function twHotFallback(d){
-  // data.json 尚無 tw_hot（舊版資料/量抓取未跑）時，先以近3天新聞提及與多空強度排名
+  // data.json 尚無 tw_hot 時，先以近3天提及熱度與利多強度排名（只列利多，不足補中性）
   const end=(d.range?.end||"").replaceAll("/","-");
   const startDate=new Date(end+"T00:00:00Z"); startDate.setUTCDate(startDate.getUTCDate()-2);
   const start=startDate.toISOString().slice(0,10);
@@ -183,43 +190,47 @@ function twHotFallback(d){
     TW_NAMES.forEach(n=>{ if(text.includes(n)) found.add(n); });
     Object.keys(TW_ALIASES).forEach(a=>{ if(text.includes(a)) found.add(TW_ALIASES[a]); });
     found.forEach(name=>{
-      const cur=map.get(name)||{name,n:0,judged:0,sum:0,abs:0};
-      cur.n++; if(!pending){cur.judged++;cur.sum+=e.score;cur.abs+=Math.abs(e.score);}
+      const cur=map.get(name)||{name,n:0,judged:0,sum:0,bull:0,bear:0,bullN:0,bearN:0};
+      cur.n++; if(!pending){cur.judged++;cur.sum+=e.score;
+        if(e.score>0.3){cur.bull+=e.score;cur.bullN++;}
+        else if(e.score<-0.3){cur.bear+=e.score;cur.bearN++;}}
       map.set(name,cur);
     });
   });
-  const rows=[...map.values()];
-  const maxN=Math.max(1,...rows.map(r=>r.n)), maxAbs=Math.max(1,...rows.map(r=>r.abs));
-  return rows.map(r=>{
-    const avgScore=r.judged?r.sum/r.judged:null;
-    return {name:r.name, code:"", n:r.n, avg_score:avgScore,
-      label:avgScore===null?"中性":sentimentLabel(sentimentOf(avgScore)),
-      hot:100*(0.6*r.n/maxN+0.4*r.abs/maxAbs), value_yi:null};
-  }).sort((a,b)=>b.hot-a.hot||b.n-a.n).slice(0,10);
+  const rows=[...map.values()].map(r=>{
+    const avg=r.judged?r.sum/r.judged:null;
+    return {...r,avg,bullRaw:Math.max(0,r.bull+0.5*r.bear),
+      bullish:avg!==null&&(avg>0.3||(r.bullN>r.bearN&&avg>0)),
+      bearish:avg!==null&&avg<-0.3&&r.bearN>=r.bullN};
+  }).filter(r=>!r.bearish);
+  const maxN=Math.max(1,...rows.map(r=>r.n)), maxBull=Math.max(0.01,...rows.map(r=>r.bullRaw));
+  const scored=rows.map(r=>({name:r.name,code:"",n:r.n,
+      avg_score:r.avg===null?null:Math.round(r.avg*100)/100,
+      label:r.bullish?"利多":"中性",value_yi:null,
+      hot:100*(0.6*r.n/maxN+0.4*r.bullRaw/maxBull)}));
+  const byHot=(a,b)=>b.hot-a.hot||b.n-a.n;
+  return [...scored.filter(r=>r.label==="利多").sort(byHot),
+          ...scored.filter(r=>r.label!=="利多").sort(byHot)].slice(0,10);
 }
 function renderTwHot(d){
   const items=(d.tw_hot?.items?.length?d.tw_hot.items:twHotFallback(d));
   $("#twHotNote").textContent=d.tw_hot?.source_label
-    || "近3天新聞提及與多空強度排名；成交量更新後自動納入。點公司可搜尋相關事件。";
+    || "近3天熱議利多個股與ETF：提及熱度與利多強度排名；成交量更新後自動納入。";
   const box=$("#companies");
-  if(!items.length){ box.innerHTML=`<p class="hint">近3天尚無台股公司新聞提及。</p>`; return; }
+  if(!items.length){ box.innerHTML=`<p class="hint">近3天尚無熱議利多個股或ETF。</p>`; return; }
   const max=Math.max(1,...items.map(x=>x.hot||0));
   const palette=["#5f7a52","#b5563c","#a98a4b","#7d6a4f","#8a9a5b","#4f766e","#c07a4a","#6b7f59","#96613f","#7a5c58"];
   box.innerHTML=items.map((c,i)=>{
     const col=palette[i%palette.length];
     const label=c.label||"中性";
     const meta=c.value_yi!=null?`${c.n} 件・成交 ${c.value_yi}億`:`${c.n} 件`;
-    return `<button type="button" class="company" data-company="${esc(c.name)}"
+    return `<div class="company"
         title="熱門分 ${(c.hot||0).toFixed(1)}${c.avg_score!=null?`・近3天平均分 ${fmt(c.avg_score)}`:""}">
       <span class="rank" style="background:${col}">${i+1}</span>
       <strong>${esc(c.name)}${c.code?`<small class="co-code">${esc(c.code)}</small>`:""}</strong>
       <span class="track"><i style="width:${(c.hot||0)/max*100}%;background:${col};opacity:.8"></i></span>
-      <span class="n"><span class="hot-label ${stanceClass(label)}">${esc(label)}</span>${meta}</span></button>`;
+      <span class="n"><span class="hot-label ${stanceClass(label)}">${esc(label)}</span>${meta}</span></div>`;
   }).join("");
-  box.querySelectorAll(".company").forEach(b=>b.addEventListener("click",()=>{
-    state.query=b.dataset.company; $("#searchInput").value=state.query; state.shown=15; renderEvents();
-    document.querySelector("#events").scrollIntoView({behavior:"smooth"});
-  }));
 }
 function stanceClass(label){ return /(偏多|利多)/.test(label)&&!/偏空|利空/.test(label)?"bull":/(偏空|利空)/.test(label)?"bear":"neutral"; }
 function morningBars(rows, unit){
@@ -472,21 +483,21 @@ function renderEvents(){
   }));
 }
 function renderSectors(d){
-  $("#sectors").innerHTML=(d.sectors||[]).map(s=>
-    `<div class="sector"><span class="stance ${stanceClass(s.stance)}">${esc(s.stance)}</span>
-     <div><strong>${esc(s.name)}：</strong>${esc(s.text)}</div></div>`).join("");
+  // removed section
+  // removed section
+  // removed section
 }
 function renderWatch(d){
-  $("#watchlist").innerHTML=(d.watchlist||[]).map(w=>`<li>${esc(w)}</li>`).join("");
+  // removed section
   const events=d.events||[];
-  const risks=CATEGORIES.map(cat=>{
-    const list=events.filter(e=>e.category===cat);
-    const pressure=Math.max(0,-avg(judged(list).map(e=>e.score)))/5*100;
-    return {cat,pressure};
-  });
-  $("#riskMeter").innerHTML=risks.map(r=>
-    `<div class="risk-row"><span>${esc(shortCat(r.cat))}</span>
-     <span class="track"><i style="width:${r.pressure.toFixed(0)}%"></i></span><span>${r.pressure.toFixed(0)}%</span></div>`).join("");
+  // removed section
+  // removed section
+  // removed section
+  // removed section
+  // removed section
+  // removed section
+  // removed section
+  // removed section
 }
 
 document.querySelectorAll("#sentimentFilters button").forEach(b=>b.addEventListener("click",()=>{
