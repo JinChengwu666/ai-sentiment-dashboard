@@ -51,12 +51,42 @@ function render(){
   setInterval(paintChip, 30000);
   $("#rangeLine").textContent = `近 5 天 AI 消息分析・${d.range?.start || ""} 至 ${d.range?.end || ""}・更新於 ${d.updated_at || ""}（台北時間）`;
   $("#headline").textContent = d.headline || "";
-  renderMorning(d);
+  renderMorning(d); renderRotation(d);
   renderGauge(events); renderDonut(events); renderCategories(events);
   renderTrend(events); renderTwHot(d); renderStance(d); renderMarkets(d);
   renderCategoryFilters(); renderEvents(); renderSectors(d); renderWatch(d);
 }
 
+function renderRotation(d){
+  const sr=d.sector_rotation, sec=$("#rotation");
+  if(!sr?.items?.length){ sec.hidden=true; return; }
+  sec.hidden=false;
+  $("#rotationDate").textContent=sr.date?`・${sr.date} 盤後`:"";
+  $("#rotationNote").textContent=sr.source_label||"";
+  $("#rotationVerdict").textContent=sr.verdict||"";
+  const items=[...sr.items].sort((a,b)=>b.delta_pp-a.delta_pp);
+  const shown=[...items.slice(0,10),...items.slice(-10).filter(x=>!items.slice(0,10).includes(x))];
+  const max=Math.max(0.3,...shown.map(x=>Math.abs(x.delta_pp)));
+  const row=x=>{
+    const pos=x.delta_pp>0.02, neg=x.delta_pp<-0.02;
+    const col=pos?COLORS.bull:neg?COLORS.bear:COLORS.neutral;
+    const w=Math.max(1.5,Math.abs(x.delta_pp)/max*50);
+    const bar=pos?`left:50%;width:${w}%`:`right:50%;width:${w}%`;
+    const chg=x.chg_pct!=null?`指數 ${fmt(x.chg_pct)}%`:"";
+    const val=x.value_yi!=null?`成交 ${x.value_yi}億`:"";
+    return `<div class="rot-row" title="${esc(x.name)}：成交占比 ${x.share}%（前${sr.prev_days||5}日平均 ${x.avg_share}%）${val?"・"+val:""}">
+      <span class="rot-name">${esc(x.name)}</span>
+      <span class="rot-track"><i style="${bar};background:${col}"></i></span>
+      <span class="rot-val" style="color:${col}">${fmt(x.delta_pp)}pp</span>
+      <span class="rot-meta">${esc([chg,val].filter(Boolean).join("・"))}</span></div>`;
+  };
+  const inflow=shown.filter(x=>x.delta_pp>0.02), outflow=shown.filter(x=>x.delta_pp<-0.02);
+  const mid=shown.filter(x=>Math.abs(x.delta_pp)<=0.02);
+  $("#rotationChart").innerHTML=
+    `<p class="rot-head bull-t">資金流入（占比上升）</p>`+inflow.map(row).join("")+
+    (mid.length?`<p class="rot-head">變化不大</p>`+mid.map(row).join(""):"")+
+    `<p class="rot-head bear-t">資金流出（占比下降）</p>`+outflow.map(row).join("");
+}
 function renderGauge(events){
   const score = avg(judged(events).map(e=>e.score));
   const pct = Math.max(0, Math.min(1, (score + 5) / 10));
@@ -376,11 +406,6 @@ function renderMorning(d){
     ...["us","tw"].map(k=>r.markets?.[k]?.text).filter(Boolean),
     r.outlook].filter(Boolean).join("\n\n");
   $("#morningArticle").innerHTML = renderMorningArticle(article, r.markets);
-  const mktNames={us:"昨日美股行情",tw:"昨日台股行情"};
-  $("#morningMarkets").innerHTML=["tw","us"].map(k=>{
-    const label=r.markets?.[k]?.label||"中性";
-    return `<div class="morning-market ${stanceClass(label)}"><span>${mktNames[k]}</span><strong>${esc(label)}</strong></div>`;
-  }).join("");
   const idx=r.indices||{};
   const idxRows=[["費半",idx.us_sox],["標普500",idx.us_spx],["那斯達克",idx.us_ixic],
                  ["台灣加權",idx.tw]]
