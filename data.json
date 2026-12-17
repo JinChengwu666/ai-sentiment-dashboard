@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 05:25",
+  "updated_at": "2026-12-18 06:07",
   "range": {
     "start": "2026/12/14",
     "end": "2026/12/18"
@@ -15,33 +15,38 @@
   },
   "events": [
     {
-      "id": "rss-e38defdaeaf4",
+      "id": "rss-6c3106b4f98b",
       "date": "2026-12-18",
-      "time": "01:46",
-      "added_at": "2026-12-18 05:24",
-      "title": "賴士葆批國安基金政治性護盤",
-      "summary": "賴士葆批國安基金政治性護盤 阮清華：股市沒有顏色",
-      "rationale": "批評政治護盤，無實質產業影響，屬中性",
-      "category": "各國金融體系",
-      "score": 0.0,
+      "time": "04:10",
+      "added_at": "2026-12-18 06:06",
+      "title": "升息潮影響台股利率環境",
+      "summary": "升息潮來了 台灣跟進》談Fed利率政策 鮑曼唱「鴿」、貝森特憂「升」過頭",
+      "rationale": "升息增加企業負債成本，利空AI產業資金環境",
+      "category": "重大政治人物與政策",
+      "score": -0.5,
       "companies": [],
-      "source": "報新聞 Mega News",
-      "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPdm44OWVuNFFkMk9KWGJiYTJVMUZQc1NBSTU3RmdZODNQa2ExbEFBOGJhNDBVRW1BekQycnpOb1kycDN1S2dQdm92V21DbV9IeWItTHVVZnZJbVlOaDJuTXZ6MGh5QndpX0taSFNFLVViM080Mi1pcjRscXBWdGk5NWFzb0V2WXFoUGkxVHA4dDVrQWpkQ0c0UFVjOVloeVk3bmxkSUprOHlHSk1CaWE2bnZRcXJ3bVBLdWRGZmZiMGI4T285RUQ3SnNmSmtyN3lPZXY0SEVUNUpxWVhOd3BRS1cwVFQwZVFpVm5mZ09neU9JSUxOcWN2V00zNXR5cUJxZzZ6VWdCcHhCVVU1SmJMN2NpMlo3WUVCQThtMDlSbUdNVy1na2lucV9ydHh2dXF2NF9FMWpnR0QtNG8tQkFVbEs3U2lCcXFEaGdvMGtKSTZLbnk4b0Q4SzRUeUd1bnMyZDhFZE9vOA?oc=5",
+      "source": "中時新聞網",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CbzBTQ2EyT0RJdlFaV1ZpVVFJNnNLRHY4ZXVwd2l1OUotc3pDV0RvbTNBRjBDSVhDN1FGdDc4QXdvX3VJWGZpNDFMX1dzNkdwekk2ZTBvNjg5T3c2TG9Jb01obU9ldkhtRVZJ?oc=5",
       "judged_by": "model"
     },
     {
-      "id": "rss-b0c0e04b4bd0",
+      "id": "rss-3d8dd151162e",
       "date": "2026-12-18",
-      "time": "04:01",
-      "added_at": "2026-12-18 05:24",
-      "title": "AI資料中心借款成本上升",
-      "summary": "AI資料中心還借得到錢嗎？華爾街更挑案子 借款成本與撥款門檻雙升",
-      "rationale": "資金成本升高影響AI資料中心擴建與投資，屬利空",
-      "category": "AI 資料中心建設",
+      "time": "05:32",
+      "added_at": "2026-12-18 06:06",
+      "title": "40億訂單遞延衝擊台廠",
+      "summary": "40億美元訂單遞延？輝達改當「包租公」衝擊台廠 台積電、鴻海、廣達…產業專家拆解5大咖命運：最慘苦主是它",
+      "rationale": "訂單遞延導致台廠收入受挫，未經證實",
+      "category": "財報與資金流",
       "score": -1.0,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA4Wll4d1ZnM01PUHUzblNGblhubWRUWG5ManQ3Y1phVEhMSDhkYnd2UThXd0RKRXNlSU9rbGpwX3V1M3poOGI2dXlLZkZJYWM?oc=5",
+      "companies": [
+        "輝達",
+        "台積電",
+        "鴻海",
+        "廣達"
+      ],
+      "source": "旺得富理財網",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pTDJRblJOT0VydG9zVklwbTNvWDVEYTB4d2FLd3ltNUYxNVRsOXpaYWNnWUxYeXZ6ZnNmNFo4LU9STU1fM3pxd2J0VjBGRVRxSjlMM2cwS0xUUDNlMjNIWFJ0UHRWRWRuWkE?oc=5",
       "judged_by": "model"
     },
     {
@@ -57,6 +62,21 @@
       "companies": [],
       "source": "中時新聞網",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuekRXbXEzV3VlYy1ZdERJYVRhMmF0ZlZEUXNTLUxhRzFPTlBFazlOd3F1OG45UjY2azNYYjFOZEJ5a2lCN1NDNGRrcW8xSkp3SWFUc0NKMmZaQll2MmdZeW5XcEJLdGxyMFU4?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-e38defdaeaf4",
+      "date": "2026-12-18",
+      "time": "01:46",
+      "added_at": "2026-12-18 05:24",
+      "title": "賴士葆批國安基金政治性護盤",
+      "summary": "賴士葆批國安基金政治性護盤 阮清華：股市沒有顏色",
+      "rationale": "批評政治護盤，無實質產業影響，屬中性",
+      "category": "各國金融體系",
+      "score": 0.0,
+      "companies": [],
+      "source": "報新聞 Mega News",
+      "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPdm44OWVuNFFkMk9KWGJiYTJVMUZQc1NBSTU3RmdZODNQa2ExbEFBOGJhNDBVRW1BekQycnpOb1kycDN1S2dQdm92V21DbV9IeWItTHVVZnZJbVlOaDJuTXZ6MGh5QndpX0taSFNFLVViM080Mi1pcjRscXBWdGk5NWFzb0V2WXFoUGkxVHA4dDVrQWpkQ0c0UFVjOVloeVk3bmxkSUprOHlHSk1CaWE2bnZRcXJ3bVBLdWRGZmZiMGI4T285RUQ3SnNmSmtyN3lPZXY0SEVUNUpxWVhOd3BRS1cwVFQwZVFpVm5mZ09neU9JSUxOcWN2V00zNXR5cUJxZzZ6VWdCcHhCVVU1SmJMN2NpMlo3WUVCQThtMDlSbUdNVy1na2lucV9ydHh2dXF2NF9FMWpnR0QtNG8tQkFVbEs3U2lCcXFEaGdvMGtKSTZLbnk4b0Q4SzRUeUd1bnMyZDhFZE9vOA?oc=5",
       "judged_by": "model"
     },
     {
@@ -226,18 +246,63 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-8adab5c654a3",
+      "id": "rss-c730022b78a6",
       "date": "2026-12-17",
-      "time": "10:54",
-      "added_at": "2026-12-18 05:24",
-      "title": "國安基金銀彈捉襟見肘",
-      "summary": "5000億銀彈「捉襟見肘」！國安基金操盤手阮清華吐心聲：誰來護盤都會非常辛苦",
-      "rationale": "護盤資金不足反映信用擴張風險，屬利空",
+      "time": "21:28",
+      "added_at": "2026-12-18 06:06",
+      "title": "歐洲央行升息對通膨影響",
+      "summary": "對抗通膨衝擊 歐洲央行宣布今年第三度升息1碼",
+      "rationale": "外資成本上升，影響全球AI設備訂單需求",
       "category": "各國金融體系",
+      "score": -0.2,
+      "companies": [],
+      "source": "民視財經網",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KZDk2V0E3MU12MWExbHZWU2FVY3ZLY28wcU9yRnV0X0U4LWNCVU15SjBhUFN2OE5kRzdROVlCUUR5WlpRTndfcjZYZXJLd1JycjR4SFM3N2UyVFZYdjJjTHhYS19zdw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-f0936113c00c",
+      "date": "2026-12-17",
+      "time": "16:55",
+      "added_at": "2026-12-18 06:06",
+      "title": "央行升息加碼房貸門檻",
+      "summary": "快訊／央行宣布升息半碼！刪除第2戶貸款成數、豪宅門檻也提高",
+      "rationale": "資金成本上升，抑制企業投資與擴產決策",
+      "category": "各國金融體系",
+      "score": -0.8,
+      "companies": [],
+      "source": "TVBS新聞",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE43UnY2Zk8xMXRKZU5nbWhGbW5KZENuVXhYWjhQWFlYV1lyUmxaTm1oVWNqVHAySjJzUTJzdXp0cllDNW5wV2pqTlh6OExEUU0?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-8597e04dccf2",
+      "date": "2026-12-17",
+      "time": "15:28",
+      "added_at": "2026-12-18 06:06",
+      "title": "阮清華護盤卻無人跟進",
+      "summary": "阮清華首曝此次護盤心聲 進場點火台股卻「沒人跟」",
+      "rationale": "市場缺乏參與，反映投資人信心不足",
+      "category": "各國金融體系",
+      "score": -0.2,
+      "companies": [],
+      "source": "Rti 中央廣播電臺",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0cUxIbThlWEVELXVGWHAxQklkdklxVFR4Zy1Edk9TRTlzajBYc2c1cTFieUpELS1DbjVUQk5VRm9PS0xWOFZ5THVucmRBeEdnbE9mVk1zalM?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-4369051381cd",
+      "date": "2026-12-17",
+      "time": "07:43",
+      "added_at": "2026-12-18 06:06",
+      "title": "川普提出增加對中晶片出口",
+      "summary": "[新聞] 川普：增加對中晶片出口- 看板 Stock",
+      "rationale": "出口管制升級，增加供應鏈不確定性與政治壓力",
+      "category": "重大政治人物與政策",
       "score": -1.0,
       "companies": [],
-      "source": "Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxOYWJmR0ZaREYtVTFjQ3BNNmNRUUZYUFhFdFJxV1R0NFlXRTJlaDh6emJ5cXg0VUpvakh5d0xUS1JUUENoQ2JvUS1IMnJiMGdwSmhBdFRzdVhJQ0xfQVc2ZUNRSGRwcWlFT3dRWFJXaFlUTUVaTFFPMTRZc2VRQUN0aHNzUF9ZQ1hQak5yU3E2U3Y1OXNMUHg0TGpiT2tvN081ZWt0UHZwTklzczRZOUI0LVQzQXJyX0VvY3R6OGxLOXJtelBBd0NmT2JlMTBWeEZNenJQaGVCZWtsaldVb0lJYUpUMWlEeWhDb0diUDhvMEp1UUEydUlGMm1vbDd4UkRuQ0s5UlRvbW9yRVJYWnVxcnRLbEJiMUt6emFnc2tUYUxSUGR2NkxNTmlfMkJUU2JUUzlxM05GQUR6NkU1SzM0VmJ6QTFJOS1UODFuMUR6QmQ3emFsZUVGUWlvMHpxc3VYY2hKMG00TFJvQURFZXRMS3BSdW5uTldFVTAzUXVzRmNMenNZOFhHWFQ1RHpGZHRLUG9LemhndUxPVk1jdEcybDhxQ3FWZ0pFX0didXI4UEEzOVduSVItVTFrTkVjR0lEbkxoTk1uSnJRaDJkY3VCX3BlNVFLMnhjdHc4YUVwcjVtLVE0LVNuaWFOc1ZyV2hrRWpuOWtEaEs?oc=5",
+      "source": "ptt.cc",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RcEk4QkdfZThkNVk5X0lmTDVMdzZ5d1MwR2Qtc1FEeko5TXFJRi03WGY4Q3dtOU9FSHBnRjJYVVU5RHIzc2wxYnZZRmx5ZXpTeW9WQmdGcXhDYnRnSU9jNjRR?oc=5",
       "judged_by": "model"
     },
     {
@@ -423,21 +488,6 @@
       "companies": [],
       "source": "中時新聞網",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zRGRaMmR2MUJkVGZFeEh5dWpJbFJYYTVMWDVnM0ZoMEpSaGM0WXJ0aHdFRlZucHQyeV94Z3AyQUNNM18zU3h5MEhEOFRubFZuTjlQbGtQZ1ItWm1USG5IQ0NTUGJsaF9YRjFmV1hR?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-f35555b8ca9d",
-      "date": "2026-12-17",
-      "time": "08:32",
-      "added_at": "2026-12-18 04:03",
-      "title": "台股盤前早報法說最速報",
-      "summary": "📊 2026-12-17 台股盤前早報｜理柴知道:法說最速報! - 方格子",
-      "rationale": "法說資訊有限，未明確指向AI產業關鍵動向",
-      "category": "重大政治人物與政策",
-      "score": 0.1,
-      "companies": [],
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HS3phcDR6alE4S25YcmRjTW1RVkRuamFvWGtHWnZZRTB5WHdkUGFiREJPdTlYbTNhcE9USlB5eFpnYmp3TjFhRE4zdnJIanRUZmo3RVQzQXZlMWJUQUHSAWNBVV95cUxORXZpQ2w1VS1yX3dMbmtOMnpZM0g2amZseFBieGVFdm9Gby1UQnBranNLVHowX1l3LVVldENQZWpuTFo5eXR2VUR4bWg1eXVQejgtYmJuTnJDY01FXzVhVGhmQ0U?oc=5",
       "judged_by": "model"
     },
     {
@@ -721,21 +771,6 @@
       "source": "NOWnews",
       "url": "https://www.nownews.com/news/6901529",
       "ptt_push": "爆",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-931e9ab1be34",
-      "date": "2026-12-17",
-      "time": "11:23",
-      "added_at": "2026-12-18 01:14",
-      "title": "國安基金護盤引議論 股價血壓飆高",
-      "summary": "護盤護到血壓飆到130！國安基金操盤手阮清華吐苦水：這次點火沒人跟",
-      "rationale": "市場護盤引發資金動能爭議，反映投資人信心受挫，未經證實",
-      "category": "各國金融體系",
-      "score": -0.8,
-      "companies": [],
-      "source": "Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxOMUZILTFfTlVHTVVMZHEyTlVQX1BJb3hiUkQxOUYwZGFjeUpZSU8tczhPOVVOT2ItaE0ycExuY2hLVW5ibWJxWUxESkNrSUtKR0JyNjRrbEdTRm93VENqc1JMUklJR0NNb2ZSdVFOeWpDYjJ4RVZpU0hRWFRLenVLcGNVZ1RGYlVLeTZua2p0azl2VzRyRkotbHVOTG8tRnpQNmtGVkZGYUkwY0tBT21tQ2F1dl9COVdmM1A4QUVfbG5aZk5qaEhtQXJkVXNTUEFKZ08xT1k4WGc4ZG5XS3RfYm9JUU4yRjJGX05XUmcwMzM3RkpLd3dlSDUxMFhiZnNqU1h3VjVhdmZJMzVaMU9DQzBZSUN5MnViUldtUDFZbFhjZ0hCZm5PcFZQMXY1NGtWVWpsTFRscnF4bTNEd0VnZ2x1M2swZVh2eWJZU0toVnhSZWU1WjlhQmhJWVlFU24xZ2VRUFdEQ0hqd1FQOUQxSnZXSzZyRUx2bDktV2MyUGJUajlJUkdIeWduOWV6YzZReUhZZ25GajZWS0h4blQ1bUJlbW96RlFPTHRzYjBBanNaTmRLdE13UXU5MzBjUjBVbko4UnZucw?oc=5",
       "judged_by": "model"
     },
     {
@@ -2767,20 +2802,6 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fbGNvMEVaUGZpRDZMS2ZTVWpJa2ZISHg3WG94OEZhUTU3cnhrWmNTVUJZU2ZYTkhkRHViM1JVV0hyV2lyeVg5QktIT1dpbm52dVRoYmw4dDJyR1ZuRW1oSUx6NVdaUQ?oc=5"
     },
     {
-      "id": "rss-fb664cb19b7b",
-      "date": "2026-12-15",
-      "time": "10:47",
-      "added_at": "2026-12-16 02:29",
-      "title": "IDC警告半導體2028年恐迎修正",
-      "summary": "IDC警告，半導體產業可能於2028年迎來修正。",
-      "rationale": "利空。權威機構示警2028年修正風險，提醒AI資本支出週期終將降溫，壓抑長線估值想像。",
-      "category": "重大政治人物與政策",
-      "score": -1.2,
-      "companies": [],
-      "source": "自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4OTdOMWxUQ0xTSUtTVzU2LTNYNjA3SHlpeFN5aHB0c2EwNWI1dkJpellzcWxjN0s1V2FkSXpFUnh1QmgwU2hEVW5nN0R6R2dONmt4YVI4V2Vaam9jTFUw0gFkQVVfeXFMUHRmb0lYRUlIVHc2a1dlTEMxcVJGTG9BQnRZVGNyTEVaeFNMdkR2RFZlQnNLQ05BM2FyN1FrWm96Zk1WUl93VDBPWDlybjNIcEJudlJWOGFJcktWS1VlWm5iOU1xNw?oc=5"
-    },
-    {
       "id": "rss-c88c72b027a1",
       "date": "2026-12-15",
       "time": "12:31",
@@ -2807,20 +2828,6 @@
       "companies": [],
       "source": "中央社好生活",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KdlhvVnI1eDZFU001S1lINk9fTS13ZTJRaUxOWnBxV2pJamZ0Y3ZBdmZzbGNOWmtJSHl2c3dwMUlZcEttb1ZaYjZid2VjQklzU296dTlxZmJsMWhFSXdBeV9ncDc?oc=5"
-    },
-    {
-      "id": "rss-481ed3325e3a",
-      "date": "2026-12-15",
-      "time": "10:50",
-      "added_at": "2026-12-16 00:37",
-      "title": "川習會登場，貿易休戰與 AI 晶片管制受矚目",
-      "summary": "G20 川習會登場，貿易休戰、AI 晶片管制與對台軍售成焦點。",
-      "rationale": "會談結果未明，晶片管制與軍售議題帶來不確定性，偏空。",
-      "category": "重大政治人物與政策",
-      "score": -0.6,
-      "companies": [],
-      "source": "TVBS新聞",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE94RVN0Q3EtN1pUeHNBTjJTYi1BUngwc3o2aUpIZ1lUUTd5aTIycTlDWi1yYjNGLUt5ZzJvSDFiU2xpaklZejQxVnkzVWVzVlU?oc=5"
     },
     {
       "id": "rss-5220a50eb095",
