@@ -38,6 +38,7 @@ QUERIES = [
     ("財報與資金流", "台股 AI 伺服器 鴻海 廣達 緯創 台達電 訂單 營收"),
     ("財報與資金流", "台股 半導體 聯發科 日月光 聯電 封測 訂單"),
     ("財報與資金流", "台股 熱門股 成交量 外資買超 漲停"),
+    ("財報與資金流", "台股 ETF 高股息 0050 00878 00919 配息 申購"),
     ("財報與資金流", "奇鋐 雙鴻 欣興 台光電 AI 散熱 PCB 營收"),
     ("其他", "AI 人工智慧 科技 產業 新聞"),
     # 重大地緣/宏觀事件：分類只是歸類，影響股市的重要性優先，不能漏
@@ -82,6 +83,18 @@ TW_STOCKS = {
     "智易": "3596", "明泰": "3380", "正文": "4906", "合勤控": "3704", "神準": "3558",
     "訊舟": "3047",
 }
+
+# 熱門 ETF（顯示名用新聞常用名；代號與別名供提及偵測）
+TW_ETFS = {
+    "元大台灣50": "0050", "元大高股息": "0056", "國泰永續高股息": "00878",
+    "群益台灣精選高息": "00919", "復華台灣科技優息": "00929", "元大台灣價值高息": "00940",
+    "富邦台50": "006208", "元大台灣高息低波": "00713", "凱基優選高股息30": "00915",
+    "大華優利高填息30": "00918", "國泰台灣5G+": "00881", "野村臺灣新科技50": "00935",
+    "中信上游半導體": "00941", "台新臺灣IC設計": "00947", "凱基台灣AI50": "00952",
+    "主動野村臺灣優選": "00980A",
+}
+TW_ALL = {**TW_STOCKS, **TW_ETFS}
+
 # 新聞/官方全名與舊名 → 顯示名（偵測與統計時歸一）
 TW_ALIASES = {
     "日月光投控": "日月光", "世芯-KY": "世芯", "矽力*-KY": "矽力", "矽力-KY": "矽力",
@@ -89,6 +102,12 @@ TW_ALIASES = {
     "愛普*": "愛普", "國巨*": "國巨", "中光電投控": "中光電", "TPK-KY": "TPK",
     "宸鴻": "TPK", "GIS-KY": "GIS", "業成": "GIS", "台新金": "台新新光金",
     "新光金": "台新新光金",
+    "0050": "元大台灣50", "0056": "元大高股息", "00878": "國泰永續高股息",
+    "00919": "群益台灣精選高息", "00929": "復華台灣科技優息", "00940": "元大台灣價值高息",
+    "006208": "富邦台50", "00713": "元大台灣高息低波", "00915": "凱基優選高股息30",
+    "00918": "大華優利高填息30", "00881": "國泰台灣5G+", "00935": "野村臺灣新科技50",
+    "00941": "中信上游半導體", "00947": "台新臺灣IC設計", "00952": "凱基台灣AI50",
+    "00980A": "主動野村臺灣優選", "台灣50": "元大台灣50", "高股息ETF": "元大高股息",
 }
 # 與日常詞彙同名的公司：須同時出現股市語境詞才算提及，避免誤標
 TW_AMBIGUOUS = {"創意", "光環", "正文", "統一", "南亞", "愛普", "神準", "陽明", "明泰"}
@@ -98,7 +117,7 @@ TW_CONTEXT = ["股", "營收", "財報", "訂單", "法說", "漲", "跌", "買�
 
 def canonical_tw(name: str):
     """公司名歸一為台股顯示名；非台股回 None。"""
-    if name in TW_STOCKS:
+    if name in TW_ALL:
         return name
     return TW_ALIASES.get(name)
 
@@ -107,7 +126,7 @@ def detect_companies(text: str) -> list:
     """偵測事件涉及公司：外國公司 + 台股（長名優先並遮罩，避免統一超誤標統一）。"""
     found = [c for c in COMPANIES if c in text]
     masked = text
-    names = sorted(list(TW_STOCKS) + list(TW_ALIASES), key=len, reverse=True)
+    names = sorted(list(TW_ALL) + list(TW_ALIASES), key=len, reverse=True)
     for name in names:
         if name not in masked:
             continue
@@ -297,7 +316,7 @@ def _fetch_json(url: str):
 def fetch_tw_volume():
     """證交所/櫃買中心公開盤後成交量（免費免金鑰）。
     回 ({代號: {shares, value, date}}, {市場: 日期})；單一市場失敗就只用另一邊。"""
-    want = set(TW_STOCKS.values())
+    want = set(TW_ALL.values())
     volume, dates = {}, {}
     try:  # 上市：證交所 STOCK_DAY_ALL（最新交易日全市場）
         rows = _fetch_json("https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL")
@@ -324,63 +343,85 @@ def fetch_tw_volume():
 
 
 def compute_tw_hot(events, today, volume):
-    """台股熱門榜：近 3 天有新聞提及的台股公司才入榜。
-    熱門分 = 100 × (0.45 新聞提及 + 0.25 多空強度 + 0.30 成交值)，
-    各分項以入榜公司最大值正規化（成交值取 log 後 min-max，避免權值股碾壓）；
-    無成交量資料時權重改為新聞 0.6 / 強度 0.4。
-    提及件數含未判讀，平均分與強度只算已判讀（與看板統計口徑一致）。"""
+    """台股熱門榜（利多熱議版）：近 3 天有新聞提及的台股個股/ETF 才入榜，
+    只列利多傾向標的（平均分>0.3 或利多事件佔多數），不足 10 家以中性依熱度補，
+    不硬湊利空。熱門分 = 100 × (0.45 提及熱度 + 0.30 利多強度 + 0.25 成交值)；
+    利多強度 = 正分事件分數加總、利空事件扣半分，取正規化；成交值取 log min-max。
+    無成交量時權重改提及 0.6 / 利多 0.4。提及含未判讀，利多強度只算已判讀。"""
     start = (today - timedelta(days=2)).isoformat()
     stats = {}
     for e in events:
         if e.get("date", "") < start:
             continue
         pending = "規則初評" in (e.get("rationale") or "")
-        for raw in e.get("companies") or []:
-            name = canonical_tw(raw)
+        # companies 欄位 + 標題/摘要即時偵測（ETF 代號等新別名舊事件未標）
+        names = {canonical_tw(r) for r in e.get("companies") or []}
+        names |= {canonical_tw(r) for r in detect_companies(
+            (e.get("title") or "") + " " + (e.get("summary") or ""))}
+        for name in names:
             if not name:
                 continue
-            s = stats.setdefault(name, {"name": name, "code": TW_STOCKS[name],
-                                        "n": 0, "judged_n": 0, "score_sum": 0.0, "abs_sum": 0.0})
+            s = stats.setdefault(name, {"name": name, "code": TW_ALL[name],
+                                        "n": 0, "judged_n": 0, "score_sum": 0.0,
+                                        "bull_sum": 0.0, "bear_sum": 0.0,
+                                        "bull_n": 0, "bear_n": 0})
             s["n"] += 1
             if not pending:
+                sc = e.get("score", 0)
                 s["judged_n"] += 1
-                s["score_sum"] += e.get("score", 0)
-                s["abs_sum"] += abs(e.get("score", 0))
+                s["score_sum"] += sc
+                if sc > 0.3:
+                    s["bull_sum"] += sc; s["bull_n"] += 1
+                elif sc < -0.3:
+                    s["bear_sum"] += sc; s["bear_n"] += 1
     rows = list(stats.values())
     if not rows:
         return []
-    max_n = max(r["n"] for r in rows)
-    max_abs = max(r["abs_sum"] for r in rows) or 1.0
-    logs = {}
     for r in rows:
+        r["bull_strength_raw"] = max(0.0, r["bull_sum"] + 0.5 * r["bear_sum"])
+        avg = r["score_sum"] / r["judged_n"] if r["judged_n"] else None
+        r["_avg"] = avg
+        r["_bullish"] = avg is not None and (avg > 0.3 or (r["bull_n"] > r["bear_n"] and avg > 0))
+        r["_bearish"] = avg is not None and avg < -0.3 and r["bear_n"] >= r["bull_n"]
+    pool = [r for r in rows if not r["_bearish"]]
+    if not pool:
+        return []
+    max_n = max(r["n"] for r in pool)
+    max_bull = max(r["bull_strength_raw"] for r in pool) or 1.0
+    logs = {}
+    for r in pool:
         v = volume.get(r["code"])
         if v and v["value"] > 0:
             logs[r["name"]] = math.log10(v["value"])
     has_volume = bool(logs)
     lo = min(logs.values()) if logs else 0.0
     hi = max(logs.values()) if logs else 1.0
-    for r in rows:
+    for r in pool:
         news = r["n"] / max_n
-        strength = r["abs_sum"] / max_abs
+        bull = r["bull_strength_raw"] / max_bull
         if has_volume:
             vol = (logs[r["name"]] - lo) / (hi - lo) if r["name"] in logs and hi > lo else 0.0
-            hot = 100 * (0.45 * news + 0.25 * strength + 0.30 * vol)
+            hot = 100 * (0.45 * news + 0.30 * bull + 0.25 * vol)
         else:
             vol = None
-            hot = 100 * (0.6 * news + 0.4 * strength)
-        avg_score = round(r["score_sum"] / r["judged_n"], 2) if r["judged_n"] else None
-        label = "中性" if avg_score is None else (
-            "利多" if avg_score > 0.3 else "利空" if avg_score < -0.3 else "中性")
+            hot = 100 * (0.6 * news + 0.4 * bull)
+        avg_score = round(r["_avg"], 2) if r["_avg"] is not None else None
+        label = "利多" if r["_bullish"] else "中性"
         v = volume.get(r["code"]) or {}
         r.update({"avg_score": avg_score, "label": label, "hot": round(hot, 1),
-                  "parts": {"news": round(news, 3), "strength": round(strength, 3),
+                  "parts": {"news": round(news, 3), "bull": round(bull, 3),
                             "volume": None if vol is None else round(vol, 3)},
                   "volume_shares": v.get("shares"), "value_yi": (
                       round(v["value"] / 1e8, 1) if v.get("value") else None),
-                  "abs_score": round(r.pop("abs_sum"), 2)})
-        r.pop("score_sum"); r.pop("judged_n")
-    rows.sort(key=lambda r: (-r["hot"], -r["n"], -r["abs_score"], r["name"]))
-    return rows[:10]
+                  "bull_score": round(r.pop("bull_strength_raw"), 2)})
+        for k in ("score_sum", "judged_n", "bull_sum", "bear_sum", "bull_n", "bear_n", "_avg", "_bullish", "_bearish"):
+            r.pop(k, None)
+    # 利多優先（依熱門分），不足 10 家以中性補
+    bullish = sorted([r for r in pool if r["label"] == "利多"],
+                     key=lambda r: (-r["hot"], -r["n"], r["name"]))
+    neutral = sorted([r for r in pool if r["label"] != "利多"],
+                     key=lambda r: (-r["hot"], -r["n"], r["name"]))
+    return (bullish + neutral)[:10]
 
 
 def update_tw_hot(data: dict, now) -> None:
@@ -400,10 +441,10 @@ def update_tw_hot(data: dict, now) -> None:
     items = compute_tw_hot(data.get("events", []), today, volume)
     if volume:
         date_txt = "、".join(f"{m} {d[5:].replace('-', '/')}" for m, d in sorted(dates.items()))
-        source = f"近3天新聞提及、多空強度與成交值綜合排名；成交量為證交所/櫃買中心盤後資料（{date_txt}）。"
+        source = f"近3天熱議利多個股與ETF：提及熱度、利多強度與成交值綜合排名；成交量為證交所/櫃買中心盤後資料（{date_txt}）。"
         data["tw_hot_updated_at"] = now.strftime("%Y-%m-%d %H:%M")
     else:
-        source = "近3天新聞提及與多空強度排名；成交量資料暫缺，稍後自動補上。"
+        source = "近3天熱議利多個股與ETF：提及熱度與利多強度排名；成交量資料暫缺，稍後自動補上。"
     data["tw_hot"] = {
         "updated_at": now.strftime("%Y-%m-%d %H:%M"),
         "window_start": (today - timedelta(days=2)).isoformat(),
