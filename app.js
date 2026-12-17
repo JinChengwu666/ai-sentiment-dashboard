@@ -53,7 +53,7 @@ function render(){
   $("#headline").textContent = d.headline || "";
   renderMorning(d);
   renderGauge(events); renderDonut(events); renderCategories(events);
-  renderTrend(events); renderCompanies(events); renderStance(d); renderMarkets(d);
+  renderTrend(events); renderTwHot(d); renderStance(d); renderMarkets(d);
   renderCategoryFilters(); renderEvents(); renderSectors(d); renderWatch(d);
 }
 
@@ -151,22 +151,72 @@ function renderTrend(events){
   $("#trendChart").innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="每日平均影響分折線圖">${grid}
     <path d="${area}" fill="#5f7a52" opacity=".12"/><path d="${line}" fill="none" stroke="#5f7a52" stroke-width="3.5" stroke-linejoin="round"/>${dots}</svg>`;
 }
-function renderCompanies(events){
+// 台股熱門榜：只列台灣上市/上櫃公司（與 update_data.py TW_STOCKS 同步維護）
+const TW_NAMES = new Set([
+  "台積電","鴻海","聯發科","廣達","緯創","台達電","日月光","聯電","華碩","宏碁",
+  "技嘉","微星","研華","智邦","奇鋐","雙鴻","健策","世芯","創意","力積電",
+  "南亞科","華邦電","群聯","威剛","光寶科","仁寶","英業達","緯穎","和碩","台光電",
+  "欣興","南電","景碩","聯詠","瑞昱","矽力","祥碩","信驊","譜瑞","愛普",
+  "力旺","M31","晶心科","長榮","陽明","萬海","台塑","南亞","台化","中鋼",
+  "富邦金","國泰金","中信金","玉山金","兆豐金","第一金","合庫金","華南金","元大金","凱基金",
+  "台新新光金","永豐金","統一","統一超","中華電","台灣大","遠傳","台泥","亞泥","國巨",
+  "華新科","信昌電","臻鼎","台郡","嘉聯益","由田","漢唐","帆宣","家登","弘塑",
+  "辛耘","均華","萬潤","鈦昇","雷虎","漢翔","中光電","群創","友達","彩晶",
+  "元太","TPK","GIS","玉晶光","大立光","亞光","今國光","聯亞","光環","華星光",
+  "波若威","眾達","啟碁","中磊","智易","明泰","正文","合勤控","神準","訊舟"
+]);
+const TW_ALIASES = {"日月光投控":"日月光","世芯-KY":"世芯","矽力*-KY":"矽力","矽力-KY":"矽力",
+  "譜瑞-KY":"譜瑞","臻鼎-KY":"臻鼎","眾達-KY":"眾達","眾達-ky":"眾達","愛普*":"愛普","國巨*":"國巨",
+  "中光電投控":"中光電","TPK-KY":"TPK","宸鴻":"TPK","GIS-KY":"GIS","業成":"GIS",
+  "台新金":"台新新光金","新光金":"台新新光金"};
+const canonicalTw = n => TW_NAMES.has(n) ? n : (TW_ALIASES[n] || null);
+function twHotFallback(d){
+  // data.json 尚無 tw_hot（舊版資料/量抓取未跑）時，先以近3天新聞提及與多空強度排名
+  const end=(d.range?.end||"").replaceAll("/","-");
+  const startDate=new Date(end+"T00:00:00Z"); startDate.setUTCDate(startDate.getUTCDate()-2);
+  const start=startDate.toISOString().slice(0,10);
   const map=new Map();
-  events.forEach(e=>(e.companies||[]).forEach(c=>{
-    const cur=map.get(c)||{name:c,n:0,score:0}; cur.n++; cur.score+=e.score; map.set(c,cur);
-  }));
-  const list=[...map.values()].sort((a,b)=>b.n-a.n||a.score-b.score).slice(0,10);
-  const max=Math.max(1,...list.map(x=>x.n));
+  (d.events||[]).filter(e=>e.date>=start).forEach(e=>{
+    const pending=isPending(e);
+    const text=`${e.title||""} ${e.summary||""}`;
+    const found=new Set((e.companies||[]).map(canonicalTw).filter(Boolean));
+    TW_NAMES.forEach(n=>{ if(text.includes(n)) found.add(n); });
+    Object.keys(TW_ALIASES).forEach(a=>{ if(text.includes(a)) found.add(TW_ALIASES[a]); });
+    found.forEach(name=>{
+      const cur=map.get(name)||{name,n:0,judged:0,sum:0,abs:0};
+      cur.n++; if(!pending){cur.judged++;cur.sum+=e.score;cur.abs+=Math.abs(e.score);}
+      map.set(name,cur);
+    });
+  });
+  const rows=[...map.values()];
+  const maxN=Math.max(1,...rows.map(r=>r.n)), maxAbs=Math.max(1,...rows.map(r=>r.abs));
+  return rows.map(r=>{
+    const avgScore=r.judged?r.sum/r.judged:null;
+    return {name:r.name, code:"", n:r.n, avg_score:avgScore,
+      label:avgScore===null?"中性":sentimentLabel(sentimentOf(avgScore)),
+      hot:100*(0.6*r.n/maxN+0.4*r.abs/maxAbs), value_yi:null};
+  }).sort((a,b)=>b.hot-a.hot||b.n-a.n).slice(0,10);
+}
+function renderTwHot(d){
+  const items=(d.tw_hot?.items?.length?d.tw_hot.items:twHotFallback(d));
+  $("#twHotNote").textContent=d.tw_hot?.source_label
+    || "近3天新聞提及與多空強度排名；成交量更新後自動納入。點公司可搜尋相關事件。";
+  const box=$("#companies");
+  if(!items.length){ box.innerHTML=`<p class="hint">近3天尚無台股公司新聞提及。</p>`; return; }
+  const max=Math.max(1,...items.map(x=>x.hot||0));
   const palette=["#5f7a52","#b5563c","#a98a4b","#7d6a4f","#8a9a5b","#4f766e","#c07a4a","#6b7f59","#96613f","#7a5c58"];
-  $("#companies").innerHTML=list.map((c,i)=>{
+  box.innerHTML=items.map((c,i)=>{
     const col=palette[i%palette.length];
-    return `<button type="button" class="company" data-company="${esc(c.name)}">
-      <span class="rank" style="background:${col}">${i+1}</span><strong>${esc(c.name)}</strong>
-      <span class="track"><i style="width:${c.n/max*100}%;background:${col};opacity:.8"></i></span>
-      <span class="n">${c.n} 件</span></button>`;
+    const label=c.label||"中性";
+    const meta=c.value_yi!=null?`${c.n} 件・成交 ${c.value_yi}億`:`${c.n} 件`;
+    return `<button type="button" class="company" data-company="${esc(c.name)}"
+        title="熱門分 ${(c.hot||0).toFixed(1)}${c.avg_score!=null?`・近3天平均分 ${fmt(c.avg_score)}`:""}">
+      <span class="rank" style="background:${col}">${i+1}</span>
+      <strong>${esc(c.name)}${c.code?`<small class="co-code">${esc(c.code)}</small>`:""}</strong>
+      <span class="track"><i style="width:${(c.hot||0)/max*100}%;background:${col};opacity:.8"></i></span>
+      <span class="n"><span class="hot-label ${stanceClass(label)}">${esc(label)}</span>${meta}</span></button>`;
   }).join("");
-  document.querySelectorAll(".company").forEach(b=>b.addEventListener("click",()=>{
+  box.querySelectorAll(".company").forEach(b=>b.addEventListener("click",()=>{
     state.query=b.dataset.company; $("#searchInput").value=state.query; state.shown=15; renderEvents();
     document.querySelector("#events").scrollIntoView({behavior:"smooth"});
   }));
@@ -315,8 +365,8 @@ function renderMorning(d){
     ...["us","tw"].map(k=>r.markets?.[k]?.text).filter(Boolean),
     r.outlook].filter(Boolean).join("\n\n");
   $("#morningArticle").innerHTML = renderMorningArticle(article, r.markets);
-  const mktNames={us:"美股",tw:"台股"};
-  $("#morningMarkets").innerHTML=["us","tw"].map(k=>{
+  const mktNames={us:"昨日美股行情",tw:"昨日台股行情"};
+  $("#morningMarkets").innerHTML=["tw","us"].map(k=>{
     const label=r.markets?.[k]?.label||"中性";
     return `<div class="morning-market ${stanceClass(label)}"><span>${mktNames[k]}</span><strong>${esc(label)}</strong></div>`;
   }).join("");
@@ -331,6 +381,7 @@ function renderMorning(d){
 }
 function renderStance(d){
   const tw=d.stance?.tw||{}, us=d.stance?.us||{};
+  const su=$("#stanceUpdated"); if(su) su.textContent=d.overview_updated_at?`更新時間：${d.overview_updated_at.slice(5,7)}/${d.overview_updated_at.slice(8,10)} ${d.overview_updated_at.slice(11,16)}`:"";
   $("#twStance").textContent=tw.label||""; $("#twStance").className="stance "+stanceClass(tw.label||"");
   $("#usStance").textContent=us.label||""; $("#usStance").className="stance "+stanceClass(us.label||"");
   $("#twText").textContent=tw.text||""; $("#usText").textContent=us.text||"";
