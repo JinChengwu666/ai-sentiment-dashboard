@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-17 23:50",
+  "updated_at": "2026-12-18 00:27",
   "range": {
-    "start": "2026/12/13",
-    "end": "2026/12/17"
+    "start": "2026/12/14",
+    "end": "2026/12/18"
   },
   "headline": "AI投資擴張與晶片政策調整帶動科技股，地緣與金融政策形成雙重壓力",
   "category_notes": {
@@ -14,6 +14,201 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-ptt-c6eb3da71235",
+      "date": "2026-12-17",
+      "time": "09:16",
+      "added_at": "2026-12-18 00:27",
+      "title": "三星加碼美國晶片投資至1330億",
+      "summary": "三星電子宣布，把美國得州的半導體投資由逾370億美元加碼至最高1,330億美元，並額外興建三座晶圓廠，生產2納米及以下先進製程邏輯晶片。其中約750億美元用於泰勒市新廠",
+      "rationale": "重大投資擴產，強化先進製程供應，利多AI晶片產業",
+      "category": "財報與資金流",
+      "score": 1.0,
+      "companies": [
+        "三星電子"
+      ],
+      "source": "PTT股票板",
+      "url": "https://www.pttweb.cc/bbs/Stock/M.1797470185.A.4BA",
+      "ptt_push": "55",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-ee422d7cc30d",
+      "date": "2026-12-17",
+      "time": "18:33",
+      "added_at": "2026-12-18 00:27",
+      "title": "央行升息並鬆房貸管制",
+      "summary": "央行今（17）日召開今年最後一場理監事聯席會議，決議升息半碼，終結利率「連10凍」，卻同步祭出房市管制4大鬆綁措施。央行總裁楊金龍在會後記者會上表示，「我不是Mr. Surprise（驚奇先生），這一次也不是」，並揭露升息及放寬房市管制的政策考量。. 楊金龍在記者會一開場，先向媒",
+      "rationale": "利率上升增加企業負債成本，不利AI產業投資",
+      "category": "各國金融體系",
+      "score": -0.2,
+      "companies": [],
+      "source": "PTT股票板",
+      "url": "https://myppt.cc/sbx8es",
+      "ptt_push": "61",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-86b5a1fc6f85",
+      "date": "2026-12-17",
+      "time": "22:58",
+      "added_at": "2026-12-18 00:27",
+      "title": "輝達美股漲逾7%科技股反彈",
+      "summary": "AFP 法新社報導. 美國華爾街股市週四早盤延續前一天的反彈動能全面走高，科技股為主的那斯達克指數大漲超過2%，投資人積極逢低布局，同時評估人工智慧類股近期的回檔是否告一段落。. 美股主要指數在過去兩",
+      "rationale": "輝達股價大幅上漲反映市場對AI股強烈買盤",
+      "category": "財報與資金流",
+      "score": 1.0,
+      "companies": [
+        "輝達"
+      ],
+      "source": "民視財經網",
+      "url": "https://www.ftvnews.com.tw/news/detail/2026C17W0749",
+      "ptt_push": "27",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-8adab5c654a3",
+      "date": "2026-12-17",
+      "time": "10:54",
+      "added_at": "2026-12-18 00:27",
+      "title": "5000億銀彈捉襟見肘 警告護盤極度辛苦",
+      "summary": "5000億銀彈「捉襟見肘」！國安基金操盤手阮清華吐心聲：誰來護盤都會非常辛苦",
+      "rationale": "政府資金緊張，顯示政策支持弱化，利空產業信心",
+      "category": "各國金融體系",
+      "score": -0.8,
+      "companies": [],
+      "source": "Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxOYWJmR0ZaREYtVTFjQ3BNNmNRUUZYUFhFdFJxV1R0NFlXRTJlaDh6emJ5cXg0VUpvakh5d0xUS1JUUENoQ2JvUS1IMnJiMGdwSmhBdFRzdVhJQ0xfQVc2ZUNRSGRwcWlFT3dRWFJXaFlUTUVaTFFPMTRZc2VRQUN0aHNzUF9ZQ1hQak5yU3E2U3Y1OXNMUHg0TGpiT2tvN081ZWt0UHZwTklzczRZOUI0LVQzQXJyX0VvY3R6OGxLOXJtelBBd0NmT2JlMTBWeEZNenJQaGVCZWtsaldVb0lJYUpUMWlEeWhDb0diUDhvMEp1UUEydUlGMm1vbDd4UkRuQ0s5UlRvbW9yRVJYWnVxcnRLbEJiMUt6emFnc2tUYUxSUGR2NkxNTmlfMkJUU2JUUzlxM05GQUR6NkU1SzM0VmJ6QTFJOS1UODFuMUR6QmQ3emFsZUVGUWlvMHpxc3VYY2hKMG00TFJvQURFZXRMS3BSdW5uTldFVTAzUXVzRmNMenNZOFhHWFQ1RHpGZHRLUG9LemhndUxPVk1jdEcybDhxQ3FWZ0pFX0didXI4UEEzOVduSVItVTFrTkVjR0lEbkxoTk1uSnJRaDJkY3VCX3BlNVFLMnhjdHc4YUVwcjVtLVE0LVNuaWFOc1ZyV2hrRWpuOWtEaEs?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-931e9ab1be34",
+      "date": "2026-12-17",
+      "time": "11:23",
+      "added_at": "2026-12-18 00:27",
+      "title": "國安基金護盤血壓飆高 警告點火無人跟",
+      "summary": "護盤護到血壓飆到130！國安基金操盤手阮清華吐苦水：這次點火沒人跟",
+      "rationale": "護盤成效不佳，反映市場信心不足，屬信用擴張風險",
+      "category": "各國金融體系",
+      "score": -0.6,
+      "companies": [],
+      "source": "Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxOMUZILTFfTlVHTVVMZHEyTlVQX1BJb3hiUkQxOUYwZGFjeUpZSU8tczhPOVVOT2ItaE0ycExuY2hLVW5ibWJxWUxESkNrSUtKR0JyNjRrbEdTRm93VENqc1JMUklJR0NNb2ZSdVFOeWpDYjJ4RVZpU0hRWFRLenVLcGNVZ1RGYlVLeTZua2p0azl2VzRyRkotbHVOTG8tRnpQNmtGVkZGYUkwY0tBT21tQ2F1dl9COVdmM1A4QUVfbG5aZk5qaEhtQXJkVXNTUEFKZ08xT1k4WGc4ZG5XS3RfYm9JUU4yRjJGX05XUmcwMzM3RkpLd3dlSDUxMFhiZnNqU1h3VjVhdmZJMzVaMU9DQzBZSUN5MnViUldtUDFZbFhjZ0hCZm5PcFZQMXY1NGtWVWpsTFRscnF4bTNEd0VnZ2x1M2swZVh2eWJZU0toVnhSZWU1WjlhQmhJWVlFU24xZ2VRUFdEQ0hqd1FQOUQxSnZXSzZyRUx2bDktV2MyUGJUajlJUkdIeWduOWV6YzZReUhZZ25GajZWS0h4blQ1bUJlbW96RlFPTHRzYjBBanNaTmRLdE13UXU5MzBjUjBVbko4UnZucw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-39e37cb81217",
+      "date": "2026-12-17",
+      "time": "16:27",
+      "added_at": "2026-12-18 00:27",
+      "title": "美光財報記憶體浴火重生 台股強彈",
+      "summary": "台股兩天強彈近3500點 美光財報揭曉記憶體將「浴火重生」？",
+      "rationale": "記憶體財報優於預期，帶動台股與半導體相關產業利多",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [
+        "美光"
+      ],
+      "source": "鏡週刊Mirror Media",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mMTNTOVZyTFRveFRaWlhNWGVLQ2h1SHJXZ1FDOHJFdXdyLVNoX3o0dHJHNXFpX1BlajZJWVZvdmFjb3RoOEpNZEJHLUd2amVEb0F5V1ljMHEzaGVMbFVoaWZYdU1VZw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-b65c7da8fdb1",
+      "date": "2026-12-17",
+      "time": "23:09",
+      "added_at": "2026-12-18 00:27",
+      "title": "輝達晶片銷中爭議美商務部長獲川普力挺",
+      "summary": "輝達晶片銷中爭議美商務部長出席聽證獲川普力挺| 民視新聞網",
+      "rationale": "美商務部聽證獲川普力挺，顯示政策支持，未經證實",
+      "category": "重大政治人物與政策",
+      "score": 0.2,
+      "companies": [
+        "輝達"
+      ],
+      "source": "LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BZ2ZFU092MnBlcXNWSDE0UU1Rb3gyZVAxQjJCODNuZXliTU1XcktGbFRBRG1CdDRJNUR2aVJBelU1ZHlWMkk2N3JXOVlLLVk5ZGtaUTBTNWs4cDFOaVowdGwzYXdBTnMzWnpNLVc0TTRQRm5r?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-b398f79ea727",
+      "date": "2026-12-17",
+      "time": "20:46",
+      "added_at": "2026-12-18 00:27",
+      "title": "科技股反彈帶動股指期貨上升",
+      "summary": "科技股反彈帶動股指期貨上升 市場關注美光業績",
+      "rationale": "市場關注美光業績，但未提及AI相關具體動向",
+      "category": "重大政治人物與政策",
+      "score": 0.1,
+      "companies": [
+        "美光"
+      ],
+      "source": "AAstocks",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyTUZFM2gtZjk1a3o5VXFIc2JWQ0ctT01UWjhWTy0yVy1JclZIalphcG5obmhaMF9tVkN3LTFWTTNBVDctcTBHUENOODBlRVlOQ0o0YjBENG1FLTE3enpKSE1qU1l6aTRVTUY5cHJFOHk?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-0d887663c0da",
+      "date": "2026-12-17",
+      "time": "22:52",
+      "added_at": "2026-12-18 00:27",
+      "title": "貝森特禁售先進AI晶片予中國",
+      "summary": "貝森特劃紅線：禁售較輝達H200先進AI晶片予中國",
+      "rationale": "限制晶片出口將提升國際AI供應鏈緊張，利多美國產業",
+      "category": "重大政治人物與政策",
+      "score": 0.8,
+      "companies": [
+        "輝達"
+      ],
+      "source": "星島頭條",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQMHo1TGphSXdtdmRDbmdMZFF1NFluMEp3Sm5MQzVlNTVjVFR4ZTZWRWdHTkplSXR4QnlJTWloTTU3ZmJiamZCR0F3Y01VWUdyd0JLLTZQZ05pTUJjUHNUcUcteHJkaWRkdkFwVmtseGkyWUU5QnROR0tKeWJ4OUEyOWNSWWR3MExsM1FITkwtUTJYXzEyOWtWQVY3dERfUVA1bFVVR1prbXYwVVk0RjAxdkRzZF96NUFNWk5tMWxoR0RVYlV4UzRPa3FwQ3NadUQ0ZUNEYlI0R0VjNGY5NjlZMVNWME9CSzFkNWxQc0Y1NTlKdzNTblh4RTlZMVJjR3g0N0hmNXZ3bzV5eFM4OVEwXzNxOTNuV0dqcXN0QXNIbVdKclBaNnF4eTlwRXExdzVNbVAtc0M4VklFNmMwR3ow?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-3850ec0b912b",
+      "date": "2026-12-17",
+      "time": "12:19",
+      "added_at": "2026-12-18 00:27",
+      "title": "英國警示矽谷依賴 預告本土AI發展最後機會",
+      "summary": "英國AI部長示警依賴矽谷風險 直言本土發展迎最後機會",
+      "rationale": "本土AI發展受重視，可能刺激政策與投資，利多本土產業",
+      "category": "其他",
+      "score": 0.5,
+      "companies": [],
+      "source": "蕃新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTeEk5Q2VNS1BaR055MEExbzQyM0sybW94QTVEU2VTT05hVnQwT1g4dDNDUFJma2Q4VVU4c2ZzaWdBNDVXWDd0YVJHOW14NkVIVnc?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-0b14e2e2a792",
+      "date": "2026-12-17",
+      "time": "15:06",
+      "added_at": "2026-12-18 00:27",
+      "title": "美CPI數據觀望道指微跌 歐股升跌不一",
+      "summary": "觀望本周美CPI數據道指期貨微跌不足0.1% 歐股早段升跌不一DAX破頂- 財經新聞Financial News",
+      "rationale": "CPI數據未明確影響AI產業，市場情緒偏中性",
+      "category": "統計數據",
+      "score": 0.1,
+      "companies": [],
+      "source": "AAstocks",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80N210U1g0b1dsMHZvdTRJeWZIZXdYUFd0aXhwVkZjUXQyREhWZDVlNXI2RG1WbkV0d3pSX2ZwYWpOVE5GSUR2Si0ybmVlTzJ3NmRZdXFOVjdFNnJDRjEwZmNPMU5UZkFXTExQSzNfZnE?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-df3a5b2310fb",
+      "date": "2026-12-17",
+      "time": "16:44",
+      "added_at": "2026-12-18 00:27",
+      "title": "數位資產將贏得下一個貨幣時代",
+      "summary": "Matt Hougan & Ryan Rasmussen：數位資產將贏得下一個貨幣時代（資產配置浪潮）｜The Rollup",
+      "rationale": "屬資產配置論述，無實質AI產業影響",
+      "category": "AI 資料中心建設",
+      "score": 0.0,
+      "companies": [],
+      "source": "BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00TndYYzBGZDNmLUdCUmRfSHdxMUFLN29DbHY1bm5HMlRBZlFMa24yMWQ2U1RRNUhDQS16Skxhd0VhRXFvbmZ1ZWpOc1Q4ZGEwdFlLbEUyVHdSZHlqYXlkQXA0aw?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-ptt-a6a67cba4492",
       "date": "2026-12-17",
@@ -989,24 +1184,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-1ddf3bf92883",
-      "date": "2026-12-16",
-      "time": "23:09",
-      "added_at": "2026-12-17 23:50",
-      "title": "Anthropic股價創新高，美光領漲",
-      "summary": "美股早盤美光領漲！Anthropic股價創新高",
-      "rationale": "AI概念股股價創新高反映市場對AI投資信心強",
-      "category": "財報與資金流",
-      "score": 0.5,
-      "companies": [
-        "Anthropic",
-        "美光"
-      ],
-      "source": "Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNN0poNTRJb19qenBSWmdrVnNwbnVGZ3pPNlhHcE9pamFXRW5NYTgzWE9BRUV2aHczbU1GSmVyWnlxVGpUaWozeUtmN2l3UlpiZExhaVJuXzlwclBwWVFLT24yckJZM255b09LXzdHRXp5dmRzbzBpVnRqQWNTQ2FVZnJiYXB0dWpwTnFyYi0tR3BrQ0owYkI1ZDNJSmNmTWx4YXdTdTVaSHJPYm42TnA5ZEFGMUhzMDlhZzd2eGI2VnA1WUlwSzBnU2NEeUtycEpXWUJmNExGNGZXaUh5ZTN4R2JVdGhScHpfQndvQ0I4SWJoUXB0X2F6WnhLMDI?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-2a7d83c47e00",
       "date": "2026-12-16",
       "time": "13:49",
@@ -1906,20 +2083,6 @@
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbDdTLTJjdXBVR0lkWWNMNmlXSHRmQUxMak8yQ3dXRmN0T0JJbTl4UFVPOVY1c3ltei1CdEZJcGlRYl9qV2J0bTNkM1VUSDV4aFlfQ3U2X0p3WDZpZEZJRm4zbHZGdHlIanR6QngxdzVJYXVHVVdMeTVqellkam9vdWNIWEFGOFhpN1dodTcyNzZTM1pvWUVpeFJlV04yMnpicDIxYW1zVzRSMDRjaW9lR0NjUXNfLXhJNUkxazFnSkU3OXVmX3FWVm8tdllOVXZkODRKNHpnMXhPMEpPNXRwRXlJZjNuTkowZ1E?oc=5"
     },
     {
-      "id": "rss-bd27f0d83903",
-      "date": "2026-12-16",
-      "time": "15:15",
-      "added_at": "2026-12-16 16:27",
-      "title": "英國CPI低於預期，英鎊兌日圓大跌",
-      "summary": "英國CPI增幅低於預期，英鎊兌日圓大幅下跌。",
-      "rationale": "利多為主：通膨降溫有助緩和升息壓力，對AI等成長股估值較友善；匯率大跌顯示市場仍在重新定價利率路徑。",
-      "category": "統計數據",
-      "score": 0.4,
-      "companies": [],
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbGw3eTVUclNFX1JyeTBKNkd3eHdGN01GYmlsN0JQdy1lMmZkZ21nRDZ1bzlQeHFlX29PdzVnWGZGbWJMU1lhZFhNRzJQMUdEY1hlNkhBUVR0dm1rR09GWTdFZy03QWI2Zk9mcnpVRkhFRHZ6LVNMaVRVSzZQM2o4cTRYSUdpb20wQmp2M0F3RmZGNFkzT2xnMHR3TmJqYXlKM3hTbnBxZXZCS2pLZ1E?oc=5"
-    },
-    {
       "id": "rss-150f2dc74bf5",
       "date": "2026-12-16",
       "time": "14:46",
@@ -2466,20 +2629,6 @@
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE94VDlCUVJxX0VGQ1F6a3Jfa2FVdzZ4R3NVQXJvb1VjVWJjZFgydlNPSjR6X29ZT3JpTE4tT3h0VkVvcV92SVc3UllvX2UzZw?oc=5"
     },
     {
-      "id": "rss-6d7d1820f8ee",
-      "date": "2026-12-15",
-      "time": "15:20",
-      "added_at": "2026-12-16 06:25",
-      "title": "英國失業率上升，英鎊走弱",
-      "summary": "英國失業率上升，英鎊兌日圓走弱。",
-      "rationale": "就業轉弱顯示景氣放緩，偏空。",
-      "category": "統計數據",
-      "score": -0.6,
-      "companies": [],
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkZLeEd6U3UyQ2Y3UThrTFFvaVp6XzVVLXk4SmlUbk55WU94S1ZOLWphT2pvdnRHWU01X0xQc0xtREJNYUR6V05qc0FEWmJEcEtBallpSVlNZ2pIMl83RTJBRlNjZE5HZVI1TVpaVG9vNmFQMnNhYi00TGtUOXRXQkZrNUZyckMzVzBsZzU2akFNV1RBaTFES3BfSEVXT0F6OWs1cw?oc=5"
-    },
-    {
       "id": "rss-51ecdd0efb9b",
       "date": "2026-12-15",
       "time": "17:00",
@@ -3007,72 +3156,6 @@
       "summary": "美國參議院銀行委員會四名議員12月14日致函商務部，要求取消或暫停輝達對中國及東南亞中介商的AI晶片出口許可。",
       "title": "美參議員要求取消輝達對中出口許可",
       "url": "https://diesignal.com/articles/123-60-nvidia-hits-19-month-low-as-lawmakers-demand-china-export-freeze",
-      "added_at": "2026-12-15 22:59"
-    },
-    {
-      "category": "財報與資金流",
-      "companies": [
-        "美光",
-        "輝達"
-      ],
-      "date": "2026-12-13",
-      "id": "2026-12-13-micron-hbm-preview",
-      "rationale": "HBM供不應求與訂金入帳支撐記憶體漲價循環，利多美光與台系記憶體、封測供應鏈。",
-      "score": 1.5,
-      "source": "VLSI.kr",
-      "summary": "美光將於12月17日公布財報，市場檢視615億美元營收指引能否達成；公司稱HBM至2027年底已全數訂滿，客戶策略承諾220億美元中已收180億美元現金訂金。",
-      "title": "美光12月17日財報前瞻：HBM至2027年底全數訂滿",
-      "url": "https://www.vlsi.kr/zh-tw/micron-fq1-2027-earnings-test-zh-tw/",
-      "added_at": "2026-12-15 22:59"
-    },
-    {
-      "category": "AI 資料中心建設",
-      "companies": [
-        "微軟"
-      ],
-      "date": "2026-12-13",
-      "id": "2026-12-13-microsoft-busan-grid",
-      "rationale": "亞洲電網審查同樣趨嚴，跨國資料中心布局面臨延宕風險，偏利空。",
-      "score": -1.5,
-      "source": "Chip Dispatch（引韓國經濟日報）",
-      "summary": "據韓國經濟日報引述未具名消息（未經公司證實），微軟釜山第三座125MW AI資料中心未通過韓國新制電網影響評估，公司評估將投資轉往日本；微軟在釜山已有兩座合計約85MW設施。",
-      "title": "傳微軟釜山125MW資料中心未過電網評估",
-      "url": "https://chipdispatch.com/articles/microsoft-may-shelve-125-mw-busan-ai-site-as-grid-review-stalls",
-      "added_at": "2026-12-15 22:59"
-    },
-    {
-      "category": "AI 資料中心建設",
-      "companies": [
-        "TeraWulf",
-        "Anthropic",
-        "Google"
-      ],
-      "date": "2026-12-13",
-      "id": "2026-12-13-terawulf-bond",
-      "rationale": "高成本舉債與信用支持啟動時點落差，提高專案風險，利空新雲端與資料中心開發商。",
-      "score": -1.8,
-      "source": "AInvest",
-      "summary": "TeraWulf準備發行約52.5億美元高收益債，支應肯塔基州401MW Anthropic園區；該案20年租約約190億美元，Google信用支持須待最後一座機房交付後才啟動，發債後債務約翻倍。",
-      "title": "TeraWulf擬發52.5億美元高收益債建Anthropic園區",
-      "url": "https://www.ainvest.com/news/terawulfs-19-billion-lease-has-a-backstop-its-stock-does-not-2612/",
-      "added_at": "2026-12-15 22:59"
-    },
-    {
-      "category": "財報與資金流",
-      "companies": [
-        "亞馬遜",
-        "Alphabet",
-        "Meta",
-        "甲骨文"
-      ],
-      "date": "2026-12-13",
-      "id": "2026-12-13-hyperscaler-debt",
-      "rationale": "AI擴張由自有現金流轉向舉債融資，提高利率敏感度與信用風險，利空AI類股估值。",
-      "score": -2.5,
-      "source": "StockDecider",
-      "summary": "分析SEC申報指出，亞馬遜、Alphabet、Meta與甲骨文一年內債務增加3,137億至5,155億美元，近12個月資本支出5,551億美元已高於營運現金流5,279億美元。",
-      "title": "四大雲端巨頭一年新增債務3,137億美元",
-      "url": "https://stockdecider.com/research/big-tech-ai-debt-2026",
       "added_at": "2026-12-15 22:59"
     }
   ],
