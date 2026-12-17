@@ -13,7 +13,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="五日行情">
-<link rel="stylesheet" href="styles.css?v=20261217b">
+<link rel="stylesheet" href="styles.css?v=20261217c">
 </head>
 <body>
 <header class="topbar">
@@ -42,7 +42,6 @@
       <span id="morningWindow" class="chip"></span>
     </div>
     <p id="morningHeadline" class="morning-headline"></p>
-    <div id="morningMarkets" class="morning-markets" aria-label="美台市場傾向"></div>
     <div class="morning-layout">
       <article id="morningArticle" class="morning-article"></article>
       <aside class="morning-side">
@@ -57,6 +56,13 @@
       </aside>
     </div>
     <p class="hint">早報為清晨快照：由免費開源小模型依前 24 小時已判讀事件與公開指數行情自動整理，每日約 08:00（台北時間）更新，白天不隨行情變動；即時判讀請看下方「即時台股／美股多空傾向」。僅供參考，非投資建議。</p>
+  </section>
+
+<section id="rotation" class="card" aria-label="台股資金輪動" hidden>
+    <h2><span class="sq neutral-bg"></span>台股資金輪動 <span id="rotationDate" class="muted"></span></h2>
+    <p class="hint" id="rotationNote"></p>
+    <p id="rotationVerdict" class="rotation-verdict"></p>
+    <div id="rotationChart"></div>
   </section>
 
   <section id="overview" class="grid overview" aria-label="總覽">
@@ -152,6 +158,6 @@
     <p>本頁為公開新聞整理與分析，僅供參考，不構成投資建議。投資前請自行評估風險。</p>
   </footer>
 </main>
-<script src="app.js?v=20261217f"></script>
+<script src="app.js?v=20261217g"></script>
 </body>
 </html>
