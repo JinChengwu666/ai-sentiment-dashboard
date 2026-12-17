@@ -47,71 +47,20 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-ptt-a6a67cba4492",
-      "date": "2026-12-17",
-      "time": "10:54",
-      "added_at": "2026-12-17 22:22",
-      "title": "全台股ETF最快明年Q1掛牌",
-      "summary": "臺灣指數公司已公布「臺灣全市場核心指數」編製規則，追蹤該指數的台股全市場ETF預計最快明年第一季上市，投資達人清流君指出，雖能買下上市櫃全市場，但仍須留意總費用率與追蹤誤差",
-      "rationale": "擴大投資標的，但未直接影響AI產業，費用與追蹤誤差為隱憂",
-      "category": "財報與資金流",
-      "score": 0.1,
-      "companies": [],
-      "source": "東森財經新聞",
-      "url": "https://fnc.ebc.net.tw/fncnews/stock/224866",
-      "ptt_push": "爆",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ptt-00ab639af553",
       "date": "2026-12-17",
       "time": "14:01",
       "added_at": "2026-12-17 22:22",
       "title": "美財長稱賣低階晶片給中國是好事",
       "summary": "美財長稱「賣低階晶片給中國賺錢是好事」",
-      "rationale": "暗示對華晶片貿易政策鬆動，引發出口管制升級風險，未經證實",
+      "rationale": "偏多：美財長公開稱賣低階晶片給中國賺錢是好事，顯示出口管制有鬆動空間，有助晶片廠中國市場收入；頂級晶片限制未變，支撐有限。",
       "category": "重大政治人物與政策",
-      "score": -0.8,
+      "score": 0.6,
       "companies": [],
       "source": "PTT股票板",
       "url": "https://www.pttweb.cc/bbs/Stock/M.1797487276.A.458",
       "ptt_push": "爆",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-86cecb8662c3",
-      "date": "2026-12-17",
-      "time": "19:28",
-      "added_at": "2026-12-17 22:22",
-      "title": "央行升息房市鬆綁影響台股金融股",
-      "summary": "央行宣布升息半碼、房市管制鬆綁！升息對於台股、金融股影響一次看，一表回顧台灣近10年升降息歷史｜股市話題",
-      "rationale": "升息增加金融負債成本，利空台股與金融股",
-      "category": "各國金融體系",
-      "score": -0.6,
-      "companies": [
-        "永豐金"
-      ],
-      "source": "永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMiogVBVV95cUxPaUtHODhZa0I0ZHhGOE5wdUJaVU9vNUhiejhwel9rS3ZhcmdZamppVVZjYjRuRjVlbl94MFpwOXhaNDF4bEdtYVQwU0cyUmpDQzBOV2p5b3N6S25qRmxlWXZpekszV2RXQzZhd2stTHNsaVN5MDhyX2hxY2pXWVJyM0lIZzZKSWJkX1ZfVkE4WmczU3NybUdqeXVPRmVwWnZtUm9ldFZ3eWdHbTdWX2J1WFpXX2VhSTU4czd1WTVJc1R5WGlueFA4TWM0MGQ3ZmlXbVpNdmFmNVZra3NxUHlvcnZsdDlNZjRTdWNWODlkbUNXRGZLdEhRdE5nT210d0ZkYmtQczM3NWZLQ19wNTdFVXBPUjdvMG5tQjY4bExOX05GbllObnZCZkRWZnF2eURDQUVQakgwS3htLTdTNDV2MG1GWWhQWEJjaFBycER2cExUa3lVNFBJdXBWODlOS0pWM1ptMV9WSDJnT1F4Ylpxb2l1dURjT1o0RXg5RWJZRnZzdTFFak9kZWVUTHpRcUsyS2pVS1pCYWRIUXlIUTNyMXBtNi1XeFBBUzg4NlgyZkl4UXMtZ2JHYlRiM2Jybmo0cVJnLUNwcFhtMWlWbXA1YUNpTDVXajY4cjRUYjJIQ05jc2lnN3U4TzJpVEx2YmRkN2JjemFQalh0VW1KMDBGQ2NHaEdvNFl3Umc2eWFLd3F6Zl9XeWdNZVRrUk9aV2xRVERjUkx0eXFidjVHc29hTmF0T3phYU9GUlBTeGFmdHF2cThoQmlCeExocUdmdUEyWTNacW5yWFNtUTRsSTF5bFY0NWNiRFdNbXlMV1hyUG1aR3FTZGRZbTJaTENkZjhLUXhrRzVHdXBKNHZKbUdTbTEtV2VCRzNJVDRnQzVEZEdPQQ?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-2d8d0f7d79f0",
-      "date": "2026-12-17",
-      "time": "17:48",
-      "added_at": "2026-12-17 22:22",
-      "title": "中信金配息換股調整成分股",
-      "summary": "00919 第四季配息 1.25 元、12 月換股 8 進 8 出！中信金剔除，最新成分股一次看",
-      "rationale": "配息與換股屬例行操作，對AI產業影響微小",
-      "category": "財報與資金流",
-      "score": 0.1,
-      "companies": [
-        "群益台灣精選高息",
-        "中信金"
-      ],
-      "source": "經理人",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vUzRuNFVXUk91cGZoYmFQcWhaQ1RDSWZNc2dUOEYwVUFzOEpkR1lqMFlDaVhxQjl4NXlONHZwZjhDR2ljVGF4aE95SVRaLUhOYUtzXzJ5UUtVTTR4NUhqaw?oc=5",
-      "judged_by": "model"
+      "judged_by": "muse"
     },
     {
       "id": "rss-51c5c97a7139",
@@ -137,30 +86,15 @@
       "added_at": "2026-12-17 22:22",
       "title": "美財長稱台產97%高價值晶片涉銷陸限",
       "summary": "美財長稱台生產全球97%高價值晶片 曝輝達這款產品是銷陸上限",
-      "rationale": "曝光晶片銷陸受限，引發出口管制與政治壓力，未經證實",
+      "rationale": "略偏空：美財長點名台灣生產全球97%高價值晶片並提及銷陸上限，凸顯供應集中與管制壓力；屬公開談話、未宣布新限制，衝擊有限。",
       "category": "重大政治人物與政策",
-      "score": -1.0,
+      "score": -0.4,
       "companies": [
         "輝達"
       ],
       "source": "知新聞",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CbEpDSUZTTlo2czJ4SmlKS3M3TVN2QWR4c2x1cTgwcHg0amMzTTVmb3JqRXRTTjR2cXJ6OU84UzJpOE82dzAyaXNINzVrak9MLXozS1JYVEVteXFVLVMyRmRERmdqQ29Ea1QteDlUbw?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-83de10df8b26",
-      "date": "2026-12-17",
-      "time": "16:57",
-      "added_at": "2026-12-17 21:24",
-      "title": "央行升息憂第二輪通膨",
-      "summary": "〈央行理監事會〉2年半來首度升息半碼 憂心「恐有第二輪通膨效應」",
-      "rationale": "利率上升增加企業成本，利空AI產業資金投入",
-      "category": "各國金融體系",
-      "score": -0.8,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9mYU1OODdDSlIzWTRHRlR3N044ajh4RC1zdWd0ZDY1VGpNeUdtdERzR0ZiWFUxdGx3U3Bmek5nTkUyWGhuTkhmUzBDQTRJMG8?oc=5",
-      "judged_by": "model"
+      "judged_by": "muse"
     },
     {
       "id": "rss-36bd92b41bcf",
@@ -193,54 +127,6 @@
       "companies": [],
       "source": "ptt.cc",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE54M2pWa2ZzNlNrbGZlZWxpZjhjMmRCRmFVM0ZoeDJka0xJZC1WVHhNb2VmdW4yYUpMSkFSaHgxWFhQVC1ocFMzYS1odmxsWU0tVTNNVHlubU5YZlpSdkV4dG1R?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-b75a54aacec4",
-      "date": "2026-12-17",
-      "time": "18:09",
-      "added_at": "2026-12-17 21:24",
-      "title": "用持股篩選方法選個股",
-      "summary": "從指數型0050、高股息00878、主動式00981A，用持股篩選個股的方法",
-      "rationale": "無產業影響，僅為投資策略討論，屬中性",
-      "category": "財報與資金流",
-      "score": 0.0,
-      "companies": [
-        "國泰永續高股息",
-        "元大台灣50"
-      ],
-      "source": "Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNLUgzSVJvRnFtTTYxN0VaYlAxZmU0OW1BUk1mOTZrNDA2MkFMMGxyeTF1OFdJN2UtNTVtcTBKWWV2enEtRTh5YWpHQkd4QjlCOGFBRTZLVEpJRWFxd0R4bTJOLTJ5b3BSZWNtYlJMWmp4ckRIcmRacDRzSHk0R0JZYnc3SHRKRlJLZHhGWlA5azhzVDJGMU0wdUhPeDRZWWtmdHhsZC11OGRUYVVxWHBoemh6VnowNmJ2QjB2WDk2cy1QOVc5NFdoN2hXcVdMU3JwRUowWVdLWkY2bGVqREV4emhYZWw5ckkxdjFKb1VqQTFaUlU5M0I0bF9KVHhXSnpMYldDWjFkRGRhQlBIUXIyM0FsWVF1dFk5QnpVSE5oa180bGdxSXpKUENpN1JKT21HVUsxSlI2MnloRFBGYjRXakMzQjdmM2lFY3ZjVlpaOTN6eksyZjloaTVHWWZmaHBNM0E4?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-8e229b5e2f0c",
-      "date": "2026-12-17",
-      "time": "20:37",
-      "added_at": "2026-12-17 21:24",
-      "title": "KuCoin駁斥歐盟禁令將上訴",
-      "summary": "KuCoin 駁斥歐盟交易禁令並稱將上訴！強調非資產凍結、2026 年 10 月已退俄白市場",
-      "rationale": "未經證實，歐盟制裁影響未明確，對AI產業直接關聯弱",
-      "category": "重大政治人物與政策",
-      "score": 0.1,
-      "companies": [],
-      "source": "動區動趨",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa0VTYmtIUFQzQW1ZQ2EzcU5ncFB0WVlkT05xS2k0ZWd5YzA5eDFwTTd3RXo4N1RWZFlmR2ZCNGpUMFd6WkdUZlhIYUUtcGFrSVp3eDdaUTFsS0o3VHJ1NDgyLTZUT0dadmVvb2JNTTNfTUF4VDRtcGpoX0s5aDREUDdPX2hWMW1FWEVZ?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ad5a52bd0ce1",
-      "date": "2026-12-17",
-      "time": "15:45",
-      "added_at": "2026-12-17 21:24",
-      "title": "澤連斯基反駁特朗普戰爭說法",
-      "summary": "澤連斯基反駁特朗普：稱烏不想結束戰爭屬無稽之談",
-      "rationale": "軍事政治議題，與AI產業無直接關聯",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "metrohk.com.hk",
-      "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOR2xHakg2aW5OVUFsdzRza01USXBBZGY0WE53NXFCM0xLN1g4SG02bTZ6OWlUS2xqYVJ3WjYzZ1ZkYkVRZFlYS0FjMDNaMUppcnBwbTg0c2FVV3Z2NFVrcEpUbGd0QmJzYllxTzdtTmotNHZMWk90R0MtdV9BRjB6OFN1V3VEcU1GRGRvY3ZaYWJzYU9wYUJ3eG85OXlacmdUQWsxVG1wbFpwMG92ZlFPbGtZak5UYVBaSkl4bVJreTBUQ1hmLWpQWWZBUlFSUG55LU9oS3RvVGRIQUMwTWZ0ZE9nMmRGVUpFcXRLYXZqRnl5TEstenpFdTRZb29XTGRvamY5WjVHVU5GNUxYSjJpbjRFNE5KMUV2eEtHVWROVGcxQmVMb01qTlpZTzBBMDZmNlMtdDNLZVctTjNHQTZ1Z0ZtV0lTRXY5dGkxazF0SkZ3RDlEempMRnNSdU50SzMyQXdScDVjbw?oc=5",
       "judged_by": "model"
     },
     {
@@ -294,21 +180,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-5f0436063fa0",
-      "date": "2026-12-17",
-      "time": "14:52",
-      "added_at": "2026-12-17 20:15",
-      "title": "加元上漲因CPI疲軟",
-      "summary": "儘管CPI通脹數據疲軟，加元為何上漲？",
-      "rationale": "與AI產業無直接關聯，屬中性",
-      "category": "統計數據",
-      "score": 0.0,
-      "companies": [],
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOelNxdmNiMnA3eWNNUENVZ0V3eE50Z0ZrbWxtS29hbURjTFdFWDRDai02ZUlPVnZhSGR1UkVGTHpoVVVCbVJ3eHE4TGxJZ2paWFB1OGpmOVAyRS0xb2tmVmpHNlpNRHNJVTF3TnQtTmVlVnl5NmZSempUT1Bsa2IwLUdHQjdKTE42T0dOd1RoRElKR25VSC1RRU54TU16M0U?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-5f5dac303c50",
       "date": "2026-12-17",
       "time": "18:31",
@@ -341,25 +212,6 @@
       ],
       "source": "UDN",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16YTJzRllySTlERTdnRXZwelV4VlkwUVBVLU5mbFhDSlpIWnYyN3VoY1dHWV9aWjVHbnItX2FwRV9rR2lhbDYtTTZUVjZPczJQ?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-17fc7da8cce7",
-      "date": "2026-12-17",
-      "time": "18:41",
-      "added_at": "2026-12-17 19:39",
-      "title": "0056 00878 00919換股完成",
-      "summary": "0056、00878、00919換股了！新面孔一次看",
-      "rationale": "換股屬公司內部調整，無直接產業影響，中性",
-      "category": "財報與資金流",
-      "score": 0.0,
-      "companies": [
-        "國泰永續高股息",
-        "群益台灣精選高息",
-        "元大高股息"
-      ],
-      "source": "鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uaWVzNklGWFBpcUZuY0V5R0xOSUdqMlVQTERoUmJ1bnEyR3BzcmhONmhwVGhvYXUwTllJZFp6UUszSm9kWjV1NF95akthdk1NM2VEMFQ4bEtPZFp6?oc=5",
       "judged_by": "model"
     },
     {
@@ -469,21 +321,6 @@
       "companies": [],
       "source": "CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU09kR1ZKV1BNeGcwRVZxXzBmbkxjR1pZQ3p1ZjZVYmUtWnp1dGJXTjNyQmZ3NUtHZHBnTTNJdzY2Smp2dEJXUkR0TDZ6UmJGdjJPWkh2djFfM0w5VXFrRndKbURzaDY1SXBPT1dYbW9PNFhkMWU3UU1waXFlZng2cHRoZDE1Q3N5YXgyMmFB?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-9f232670edb7",
-      "date": "2026-12-17",
-      "time": "14:15",
-      "added_at": "2026-12-17 19:00",
-      "title": "FedEx與越南航空簽署合作探索物流基建",
-      "summary": "FedEx(FDX.US)與越南航空簽署合作備忘錄 共同探索物流基建發展機遇",
-      "rationale": "物流基建合作與AI產業無直接關聯，屬中性",
-      "category": "各國金融體系",
-      "score": 0.0,
-      "companies": [],
-      "source": "AAstocks",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzclpIX1NRajc0UG5hVDd3dUluYjNybVdqakE0WmdIZVVVcV9iVWJsOTVscnpZWDZNTi15X3N4MEs2OWVxbHdJVTRBVmtUQ0t6V25sdERiYmF4SGIzVHZiaHVOU0hibjNrNlJIZE1jSGs?oc=5",
       "judged_by": "model"
     },
     {
@@ -632,36 +469,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-c603c977c842",
-      "date": "2026-12-17",
-      "time": "06:36",
-      "added_at": "2026-12-17 13:06",
-      "title": "澳元跌至18個月低點",
-      "summary": "澳元在澳大利亞就業數據公布前跌至18個月低點",
-      "rationale": "外幣走勢影響國際資金流動，對AI產業影響有限，屬微幅",
-      "category": "統計數據",
-      "score": 0.1,
-      "companies": [],
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSGdCd0Z4VXk4ckVPSi1wazVGZ2doWnozakxMMExWVzR6am5lQWJvUi1vaFJZNmFRSlJPcVNsdE5ZaXdOMDBpWHo4S0lHTHdyN2lIUUVoOHdUVTNpcFNfcVpiendKTWdDUFpIT0dWWXVRbHVHV1VRa3lZMjVBVDRsYzBoYjFxdkw2aG1zM2VXSllpMUZQbDVsZ2dwNUpiZ3RGQWtTUnQ2aXBENHc0c1hZTmFJQURFOUlT?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ce2cc7102a5c",
-      "date": "2026-12-17",
-      "time": "12:33",
-      "added_at": "2026-12-17 13:06",
-      "title": "新北AI警政系統獲創新獎",
-      "summary": "新北AI科技警政獲產業肯定！「110智能報案系統」勇奪2026雲端物聯網創新獎| 鄧亦涵 | 地方新聞",
-      "rationale": "地方AI應用獲肯定，具體產業影響有限，屬局部利多",
-      "category": "其他",
-      "score": 0.1,
-      "companies": [],
-      "source": "風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE93NVl5LUFxX185dTVKVGU2bEY1TFdfcmZwTU04ZjkwNXpQajFZTkhyNXR3Q1hSSS10dE40ak1JS3JYOTNCU2xFbmZDOXVZQQ?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-32cea4eef080",
       "date": "2026-12-17",
       "time": "12:10",
@@ -706,21 +513,6 @@
       "companies": [],
       "source": "引新聞",
       "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNWDBzWEdNQk9UVXF5WDN2RV81d2JYS0tMQXNhTlhGNkp1MWpWSHVyeUlreHNxbkpuRlpTMGpRdDlhVWcwdmtHY1ZETFl2MDJ4LXJCTmhRb09QZzZNU0xnSzNnYmdqZ09hVHEwWE10YlZieEdRTm83SENjWGY4aGRZSWphZW9hVjM1VVhPTmNxa19xYkhFYk1hVVNHeXRmQ3VYSFkwNUNoUjRfdjlJdWgzbEVrNkJDNDBMMDlSZU5rSWZhR0hYelA3ODhCd1ZRWTNJZG5lTlZWbTR2OTN6NTVqMjI4amx3Q0dRTGVBanpMb0QtTGRvdjZLM0RFbnh6ZFNsXzlKVV80eFpwLXFKN2RZMG9majA2Y0hGdUJsNDFfMmYweTl0LXRjMTJCNm9qNVdXRi1mdVZtLUNRZDMyQ05VYXo4MnROdw?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-50ec334474e7",
-      "date": "2026-12-17",
-      "time": "06:37",
-      "added_at": "2026-12-17 12:17",
-      "title": "美國庫存下降油價上漲",
-      "summary": "美國原油庫存意外降210萬桶 國際油價週三盤中漲逾2%",
-      "rationale": "油價上漲屬能源市場動態，與AI產業無直接關聯",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "品傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tNy1SWllUTGhHb0d4eGxjem5DWVQ0TkpJcGhuQ2FYZlVuRk8zdmVLeExEV3RJRExDaFJQeGZFMXJLME1qLUREZ2tfSXZLNk0?oc=5",
       "judged_by": "model"
     },
     {
@@ -1119,21 +911,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-bf4c13779751",
-      "date": "2026-12-16",
-      "time": "18:01",
-      "added_at": "2026-12-17 22:22",
-      "title": "2027 JOLTS數據發布時間未定",
-      "summary": "2027 JOLTS數據公佈時間定了嗎?職缺和勞動力流動調查什麼時候發布?",
-      "rationale": "勞動力數據與AI產業無直接關聯，屬中性資訊",
-      "category": "統計數據",
-      "score": 0.0,
-      "companies": [],
-      "source": "EBC Financial Group",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5UUVSLXBXTEswbFNSNUtrVEUzMXMtOGwybVlJRkdWenNobWtlMzBaYVR5SDI5dGJxbUt1Uk9aazJjM21DRkhSUUhaa09qV2V5aDRhLQ?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-f444d8d1eb4c",
       "date": "2026-12-16",
       "time": "15:02",
@@ -1148,21 +925,6 @@
       ],
       "source": "CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVDZ4S2pjbkVpZ2JPNVc0VHlleFFmVVVDcDVsblpBemJJQjVscW9vSmppZnpEQkdLdzdYRlVmRlV4RFFhYkl4b0k3SHRka21RRkFuWk1EUTJSRW9rT1p1X1dheDVIOXJLcFB1MUFYanpSSGVJcTQzMG1pdTJpV2hycEw5eFVNMUF1MGc4dVNWTEw?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-d4df650fc8f9",
-      "date": "2026-12-16",
-      "time": "10:55",
-      "added_at": "2026-12-17 21:24",
-      "title": "PPI後美元持穩日元徘徊",
-      "summary": "紐約匯市：美國PPI數據公布後美元持穩 日元徘徊於162附近",
-      "rationale": "匯率穩定反映外需壓力，未直接影響AI產業，影響微弱",
-      "category": "統計數據",
-      "score": -0.2,
-      "companies": [],
-      "source": "風火輪傳媒有限公司",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BRWxYRzRpeXJLQzIyQThTYk5HOEt1Z2lHd0d4TURpb21sdUM3aXhhandxM3p6ZE1WM2RNZ0ZLeXFXRUpIZDBzNnlMVGxHLWZwZmxNOUl3Z1BoaFZlbTZSYXhISXZGSG9FTW9FSWhZV1M0M2tX?oc=5",
       "judged_by": "model"
     },
     {
