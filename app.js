@@ -227,7 +227,9 @@ function renderGauge(events){
     const dec=+el.dataset.dec||0;
     el.textContent=(el.dataset.sign&&v>0?"+":"")
       +Number(v).toLocaleString(undefined,{minimumFractionDigits:dec,maximumFractionDigits:dec}); };
-  setStat("#statScore",score); setStat("#statTotal",events.length);
+  setStat("#statScore",score); setStat("#heroScore",score);
+  const hs=$("#heroScore"); if(hs) hs.style.color=score>0.3?"#b4552d":score<-0.3?"#47603c":"#a98a4b";
+  const hv=$("#heroVerdict"); if(hv) hv.textContent=verdict(score)+"・"+events.length+"件事件"; setStat("#statTotal",events.length);
   setStat("#statBull",counts.bull); setStat("#statBear",counts.bear);
   $("#countChips").innerHTML =
     `<span class="all">共 ${events.length} 件事件</span><span class="bull">利多 ${counts.bull} 件</span>` +
@@ -689,7 +691,7 @@ function renderEvents(){
   $("#eventList").innerHTML=list.slice(0,state.shown).map((e,idx)=>{
     const pending=isPending(e), s=pending?"neutral":sentimentOf(e.score), open=state.open.has(e.id);
     const tags=(e.companies||[]).map(c=>`<button type="button" class="${s}" data-tag="${esc(c)}">${esc(c)}</button>`).join("");
-    return `<article class="event" style="animation-delay:${Math.min(idx,10)*35}ms">
+    return `<article class="event ${pending?"pending":s}" style="animation-delay:${Math.min(idx,10)*35}ms">
       <div class="event-date">${esc(e.date.slice(5).replace("-","/"))}${within3h(e)?`<span class="new-badge">8小時內</span>`:""}</div>
       <div class="score-badge ${s}">${pending?"未判讀":fmt(e.score,1)}</div>
       <div>
