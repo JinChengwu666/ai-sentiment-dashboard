@@ -132,7 +132,7 @@ function renderRotation(d){
   const top=[...sr.items].sort((a,b)=>Math.abs(b.delta_pp)-Math.abs(a.delta_pp)).slice(0,10).sort((a,b)=>b.delta_pp-a.delta_pp);
   if(window.echarts){
     const el=$("#rotationChart");
-    el.innerHTML=`<p class="rot-head">資金輪動前10名（與5日平均相比）</p>`;
+    el.innerHTML=`<p class="rot-head">資金輪動前10名（佔大盤%數，成長變化）</p>`;
     ecBindResize();
     ecMount(el,230).setOption({...ecAnim(),
       tooltip:{...ecTip,formatter:p=>`${p.name} 占比變化 ${fmt(p.value)}pp・占比 ${top[p.dataIndex].share}%`},
@@ -165,7 +165,7 @@ function renderRotation(d){
       +`<text x="${cx}" y="${H-6}" text-anchor="middle" font-size="13" font-weight="700" fill="#5b4a38">${esc(x.name)}</text>`;
   }).join("");
   $("#rotationChart").innerHTML=
-    `<p class="rot-head">資金輪動前10名（與5日平均相比）</p>`
+    `<p class="rot-head">資金輪動前10名（佔大盤%數，成長變化）</p>`
     +`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="台股資金輪動直條圖">`
     +`<line x1="0" y1="${base}" x2="${W}" y2="${base}" stroke="#cbbd9d" stroke-width="1.5"/>${bars}</svg>`;
 }
