@@ -821,6 +821,7 @@ $("#copyBtn").addEventListener("click",async()=>{
 // ===== 動態呈現：進場淡入上浮、數字跳動、導覽 scrollspy（尊重 prefers-reduced-motion） =====
 const REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
 if(!REDUCED) document.documentElement.classList.add("js-anim");
+setTimeout(()=>document.querySelectorAll(".hero,.card,.stat-strip,.photo-banner").forEach(el=>el.classList.add("in")),2500);
 if(window.gsap && !REDUCED) document.documentElement.classList.add("gsap-on");
 function countUp(el){
   const target=parseFloat(el.dataset.count), dec=+el.dataset.dec||0, sign=el.dataset.sign;
