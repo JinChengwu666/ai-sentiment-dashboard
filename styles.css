@@ -179,7 +179,7 @@ body{overflow-x:hidden}
 .morning-head h2::after{display:none}
 .morning-head .chip{background:var(--neutral-soft);color:#7d6527;white-space:nowrap}
 .morning-headline{font-size:clamp(1.25rem,2.6vw,1.55rem);font-weight:900;line-height:1.45;margin:18px 0 4px;color:var(--dark);border-left:5px solid var(--bull);padding-left:14px}
-.morning-markets{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0 2px}
+.morning-markets{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:16px 0 2px}
 .morning-market{border-radius:14px;padding:11px 8px 9px;text-align:center;border:1px solid var(--line)}
 .morning-market span{display:block;font-size:.82rem;font-weight:700;letter-spacing:.08em;color:var(--muted)}
 .morning-market strong{display:block;font-size:1.12rem;margin-top:1px;line-height:1.35}
