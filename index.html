@@ -13,7 +13,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="五日行情">
-<link rel="stylesheet" href="styles.css?v=20261217c">
+<link rel="stylesheet" href="styles.css?v=20261217d">
 </head>
 <body>
 <header class="topbar">
@@ -87,15 +87,21 @@
     </article>
   </section>
 
-  <section id="trend" class="grid two" aria-label="趨勢與台股熱門榜">
+  <section id="trend" class="grid two" aria-label="趨勢與台股成交金額前10大">
     <article class="card">
       <h2><span class="sq bear-bg"></span>每日趨勢</h2>
       <p id="trendNote" class="hint"></p>
       <div id="trendChart" class="chart"></div>
     </article>
-    <article class="card">
-      <h2><span class="sq bull-bg"></span>台股熱門榜</h2>
-      <p class="hint" id="twHotNote">近3天熱議利多個股與ETF：提及熱度、利多強度與成交值綜合排名。</p>
+    <article class="card" id="twTurnoverCard" hidden>
+      <h2><span class="sq bull-bg"></span>台股成交金額前10大</h2>
+      <p class="hint" id="twTurnoverNote"></p>
+      <div class="segmented turnover-sort" id="twTurnoverSort" role="group" aria-label="排序方式">
+        <button type="button" data-sort="value_yi" data-label="成交金額">成交金額</button>
+        <button type="button" data-sort="volume_lots" data-label="成交量">成交量</button>
+        <button type="button" data-sort="chg_pct" data-label="漲跌%">漲跌%</button>
+        <button type="button" data-sort="industry" data-label="產業">產業</button>
+      </div>
       <div id="companies"></div>
     </article>
   </section>
@@ -158,6 +164,6 @@
     <p>本頁為公開新聞整理與分析，僅供參考，不構成投資建議。投資前請自行評估風險。</p>
   </footer>
 </main>
-<script src="app.js?v=20261217g"></script>
+<script src="app.js?v=20261217h"></script>
 </body>
 </html>
