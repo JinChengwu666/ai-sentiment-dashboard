@@ -36,16 +36,25 @@ const ecAnim=()=> (typeof REDUCED!=="undefined"&&REDUCED)?{animation:false}
   :{animation:true,animationDuration:1150,animationEasing:"cubicOut",
     animationDelay:i=>i*75,animationDurationUpdate:650,animationEasingUpdate:"cubicOut"};
 // 雙色調漸層（不用平塗純色）：陶土紅/苔蘚綠/沙金各有深淺兩端
-const GRAD={bull:["#d97b4a","#9c3f1e"],bear:["#8aa874","#47603c"],neutral:["#cdb06a","#8f7034"]};
+const GRAD={bull:["#d97b4a","#9c3f1e","#f2b183"],bear:["#8aa874","#47603c","#bcd2a4"],neutral:["#cdb06a","#8f7034","#ecd9a3"]};
 const gradOf=c=>c===COLORS.bull?GRAD.bull:c===COLORS.bear?GRAD.bear:GRAD.neutral;
-const ecGrad=(c,dir="v")=>{const [a,b]=gradOf(c);return {type:"linear",
+const ecGrad=(c,dir="v")=>{const [a,b,hi]=gradOf(c);return {type:"linear",
   x:0,y:dir==="vr"?1:0,x2:dir==="h"?1:dir==="hr"?0:0,y2:dir==="v"?1:dir==="vr"?0:0,
-  colorStops:[{offset:0,color:a},{offset:1,color:b}]};};
+  colorStops:[{offset:0,color:hi},{offset:.38,color:a},{offset:1,color:b}]};};
 const ecArea=c=>{const [a]=gradOf(c);return {type:"linear",x:0,y:0,x2:0,y2:1,
-  colorStops:[{offset:0,color:a+"59"},{offset:.55,color:a+"26"},{offset:1,color:a+"03"}]};};
-const ecGlow=c=>({shadowBlur:16,shadowColor:c+"66",shadowOffsetY:5});
-const ecBarEmph={focus:"self",itemStyle:{shadowBlur:22,shadowColor:"rgba(43,39,35,.4)",shadowOffsetY:6}};
-const ecTrack={showBackground:true,backgroundStyle:{color:"rgba(214,198,164,.28)",borderRadius:9}};
+  colorStops:[{offset:0,color:a+"7a"},{offset:.45,color:a+"38"},{offset:1,color:a+"05"}]};};
+const ecGlow=c=>({shadowBlur:24,shadowColor:c+"80",shadowOffsetY:9,shadowOffsetX:2,
+  borderColor:"rgba(255,253,248,.55)",borderWidth:1});
+// 柱體立體面：斜向細紋 decal 模擬受光側面，避免平塗
+const ecBarFace={decal:{symbol:"rect",symbolSize:1,dashArrayX:[1,0],dashArrayY:[2,6],
+  rotation:-0.62,color:"rgba(255,255,255,.16)"}};
+const ecBarEmph={focus:"self",itemStyle:{shadowBlur:34,shadowColor:"rgba(43,39,35,.5)",
+  shadowOffsetY:12,shadowOffsetX:3,borderColor:"rgba(255,253,248,.85)",borderWidth:1.5}};
+const ecTrack={showBackground:true,backgroundStyle:{borderRadius:9,
+  color:{type:"linear",x:0,y:0,x2:0,y2:1,colorStops:[
+    {offset:0,color:"rgba(190,170,130,.34)"},{offset:.5,color:"rgba(226,213,184,.22)"},
+    {offset:1,color:"rgba(255,253,248,.35)"}]},
+  shadowBlur:6,shadowColor:"rgba(120,98,60,.25)",shadowOffsetY:2}};
 const ecLabelPill={backgroundColor:"rgba(255,253,248,.88)",borderRadius:999,padding:[3,8]};
 let ecCharts=[];
 function ecMount(el,height){
@@ -131,7 +140,7 @@ function renderRotation(d){
         splitLine:{lineStyle:{color:GRID,type:"dashed",opacity:.55}}},
       series:[{type:"bar",barWidth:"54%",...ecTrack,emphasis:ecBarEmph,
         data:top.map(x=>{const c=x.delta_pp>=0?COLORS.bull:COLORS.bear;return {value:x.delta_pp,
-          itemStyle:{color:ecGrad(c,x.delta_pp>=0?"vr":"v"),...ecGlow(c),
+          itemStyle:{color:ecGrad(c,x.delta_pp>=0?"vr":"v"),...ecGlow(c),...ecBarFace,
             borderRadius:x.delta_pp>=0?[9,9,3,3]:[3,3,9,9]}};}),
         label:{show:true,position:"outside",formatter:p=>fmt(p.value),
           fontWeight:800,fontSize:12,color:INK,...ecLabelPill},
@@ -178,18 +187,24 @@ function renderGauge(events){
           const arc=(a,b,clockwise,stroke,glow)=>({type:"arc",
             shape:{cx:ccx,cy:ccy,r:rr,startAngle:a,endAngle:b,clockwise},
             style:{stroke,fill:"none",lineWidth:28,lineCap:"round",
-              ...(glow?{shadowBlur:20,shadowColor:color+"80",shadowOffsetY:6}:{})}});
+              ...(glow?{shadowBlur:28,shadowColor:color+"99",shadowOffsetY:9,shadowOffsetX:2}:{})}});
           const label=(text,x,y)=>({type:"text",x,y,
             style:{text,fill:MUTED,fontWeight:700,fontSize:13,
               textAlign:"center",textVerticalAlign:"middle"}});
-          const kids=[arc(Math.PI,0,true,"#eadfc6")];
+          const track=arc(Math.PI,0,true,"#e2d4b8");
+          track.style.shadowBlur=10; track.style.shadowColor="rgba(120,98,60,.35)";
+          track.style.shadowOffsetY=4;
+          const kids=[track];
           if(Math.abs(score)>0.02){
             const prog=arc(top,end,score>0,gradOf(color)[0],true);
             prog.enterFrom={shape:{endAngle:top}};
-            kids.push(prog,{type:"circle",
+            const gloss={type:"arc",shape:{cx:ccx,cy:ccy,r:rr-8,startAngle:top,endAngle:end,clockwise:score>0},
+              style:{stroke:"rgba(255,255,255,.5)",fill:"none",lineWidth:7,lineCap:"round"},
+              enterFrom:{shape:{endAngle:top}}};
+            kids.push(prog,gloss,{type:"circle",
               shape:{cx:ccx+rr*Math.cos(end),cy:ccy+rr*Math.sin(end),r:9},
               style:{fill:"#fffdf8",stroke:gradOf(color)[1],lineWidth:4,
-                shadowBlur:14,shadowColor:color+"99"}});
+                shadowBlur:20,shadowColor:color+"aa",shadowOffsetY:4}});
           }
           kids.push(label("0",ccx,ccy-rr-26),
             label("−5 利空",ccx-rr,ccy+28),
@@ -234,10 +249,12 @@ function renderDonut(events){
       tooltip:{...ecTip,formatter:p=>`${p.name} ${p.value} 件・${p.percent}%`},
       series:[{type:"pie",radius:["58%","85%"],center:["50%","52%"],
         animationType:"scale",animationEasing:"elasticOut",
-        itemStyle:{borderColor:"#fdf9f0",borderWidth:3,borderRadius:9,
-          shadowBlur:18,shadowColor:"rgba(43,39,35,.25)",shadowOffsetY:6},
+        itemStyle:{borderColor:"#fdf9f0",borderWidth:4,borderRadius:10,
+          shadowBlur:30,shadowColor:"rgba(74,60,40,.4)",shadowOffsetY:12,shadowOffsetX:3,
+          decal:{symbol:"rect",symbolSize:1,dashArrayX:[1,0],dashArrayY:[2,7],
+            rotation:-0.62,color:"rgba(255,255,255,.14)"}},
         label:{show:false},
-        emphasis:{scaleSize:11,label:{show:true,formatter:"{d}%",
+        emphasis:{scaleSize:13,itemStyle:{shadowBlur:40,shadowColor:"rgba(74,60,40,.5)",shadowOffsetY:16},label:{show:true,formatter:"{d}%",
           fontWeight:900,fontSize:15,color:INK,...ecLabelPill}},
         data:parts.map(([k,v])=>({name:sentimentLabel(k),value:v,
           itemStyle:{color:ecGrad(COLORS[k])}}))}]});
@@ -285,7 +302,7 @@ function renderCategories(events){
         axisLabel:{...ecAxisLabel,fontSize:13,color:"#4c463c"}},
       series:[{type:"bar",barWidth:16,...ecTrack,emphasis:ecBarEmph,cursor:"pointer",
         data:catData.map(d=>{const c=COLORS[sentimentOf(d.score)];return {value:+d.score.toFixed(2),
-          itemStyle:{color:ecGrad(c,d.score>=0?"h":"hr"),...ecGlow(c),
+          itemStyle:{color:ecGrad(c,d.score>=0?"h":"hr"),...ecGlow(c),...ecBarFace,
             borderRadius:d.score>=0?[3,9,9,3]:[9,3,3,9],
             opacity:state.category==="all"||state.category===d.cat?1:.32}};}),
         label:{show:true,position:"right",formatter:p=>fmt(p.value),
@@ -358,7 +375,7 @@ function renderTrend(events){
         splitLine:{lineStyle:{color:GRID,type:"dashed",opacity:.55}}},
       series:[{type:"line",smooth:.45,symbol:"circle",symbolSize:11,
         data:vals.map(v=>+v.toFixed(2)),
-        lineStyle:{width:4,shadowBlur:14,shadowColor:"rgba(95,122,82,.45)",shadowOffsetY:5},
+        lineStyle:{width:4.5,shadowBlur:22,shadowColor:"rgba(95,122,82,.55)",shadowOffsetY:8,shadowOffsetX:2},
         itemStyle:{color:GRAD.neutral[0],borderColor:"#fffdf8",borderWidth:2.5,
           shadowBlur:10,shadowColor:"rgba(169,138,75,.55)"},
         emphasis:{scale:1.7,itemStyle:{shadowBlur:18,shadowColor:"rgba(43,39,35,.45)"}},
@@ -544,7 +561,7 @@ function renderMorningChips(chips){
       series:[{type:"bar",barWidth:"48%",...ecTrack,emphasis:ecBarEmph,
         data:f5.map(i=>{const c=i.net_yi>0.05?COLORS.bull:i.net_yi<-0.05?COLORS.bear:COLORS.neutral;
           return {value:+i.net_yi.toFixed(1),
-          itemStyle:{color:ecGrad(c,i.net_yi>=0?"vr":"v"),...ecGlow(c),
+          itemStyle:{color:ecGrad(c,i.net_yi>=0?"vr":"v"),...ecGlow(c),...ecBarFace,
             borderRadius:i.net_yi>=0?[8,8,3,3]:[3,3,8,8]}};}),
         label:{show:true,position:"outside",formatter:p=>fmtYi(p.value),
           fontWeight:800,fontSize:12,color:INK,...ecLabelPill},
@@ -563,7 +580,7 @@ function renderMorningChips(chips){
         data:series.map(i=>i.balance_yi),
         lineStyle:{width:3,color:{type:"linear",x:0,y:0,x2:1,y2:0,colorStops:[
           {offset:0,color:GRAD.neutral[0]},{offset:1,color:GRAD.neutral[1]}]},
-          shadowBlur:12,shadowColor:"rgba(169,138,75,.5)",shadowOffsetY:4},
+          shadowBlur:20,shadowColor:"rgba(169,138,75,.6)",shadowOffsetY:7,shadowOffsetX:2},
         itemStyle:{color:GRAD.neutral[0],borderColor:"#fffdf8",borderWidth:2,
           shadowBlur:8,shadowColor:"rgba(169,138,75,.55)"},
         emphasis:{scale:1.7},
@@ -602,7 +619,7 @@ function renderMorning(d){
       series:[{type:"bar",barWidth:17,...ecTrack,emphasis:ecBarEmph,
         data:idxRows.map(r=>{const c=r.value>0.05?COLORS.bull:r.value<-0.05?COLORS.bear:COLORS.neutral;
           return {value:r.value,
-          itemStyle:{color:ecGrad(c,r.value>=0?"h":"hr"),...ecGlow(c),
+          itemStyle:{color:ecGrad(c,r.value>=0?"h":"hr"),...ecGlow(c),...ecBarFace,
             borderRadius:r.value>=0?[3,9,9,3]:[9,3,3,9]}};}),
         label:{show:true,position:"right",
           formatter:p=>idxRows[p.dataIndex].text,
@@ -657,7 +674,7 @@ function marketBox(el,m){
         data:series,
         lineStyle:{width:4,color:{type:"linear",x:0,y:0,x2:1,y2:0,colorStops:[
           {offset:0,color:GRAD.neutral[0]},{offset:.55,color:"#b4552d"},{offset:1,color:GRAD.neutral[1]}]},
-          shadowBlur:16,shadowColor:"rgba(169,138,75,.5)",shadowOffsetY:5},
+          shadowBlur:24,shadowColor:"rgba(169,138,75,.6)",shadowOffsetY:8,shadowOffsetX:2},
         itemStyle:{color:GRAD.neutral[0],borderColor:"#fffdf8",borderWidth:2.5,
           shadowBlur:10,shadowColor:"rgba(169,138,75,.55)"},
         emphasis:{scale:1.7,itemStyle:{shadowBlur:18,shadowColor:"rgba(43,39,35,.45)"}},
