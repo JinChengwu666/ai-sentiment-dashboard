@@ -232,3 +232,17 @@ body{overflow-x:hidden}
 .chips-balance{margin:0 0 2px;font-size:1.55rem;font-weight:900;line-height:1.25;color:var(--dark)}
 .chips-balance small{font-size:.9rem;font-weight:800;margin:0 8px 0 2px;color:var(--muted)}
 .chips-chg{font-size:.95rem;font-weight:900;white-space:nowrap}
+.rotation-verdict{font-weight:700;background:#f8f3e8;border-left:4px solid var(--neutral);border-radius:0 12px 12px 0;padding:10px 14px;margin:0 0 14px}
+.rot-head{font-weight:900;margin:14px 0 6px;color:var(--muted)}
+.rot-head.bull-t{color:var(--bull)} .rot-head.bear-t{color:var(--bear)}
+.rot-row{display:grid;grid-template-columns:92px 1fr 74px 168px;align-items:center;gap:10px;padding:4px 0;border-top:1px dashed var(--line);font-size:.94rem}
+.rot-name{font-weight:800;white-space:nowrap}
+.rot-track{position:relative;height:14px;background:#f1e9d8;border-radius:7px}
+.rot-track::before{content:"";position:absolute;left:50%;top:-2px;bottom:-2px;width:1.5px;background:#cbbd9d}
+.rot-track i{position:absolute;top:0;height:100%;border-radius:7px;opacity:.85}
+.rot-val{font-weight:900;text-align:right;white-space:nowrap}
+.rot-meta{color:var(--muted);font-size:.86rem;white-space:nowrap}
+@media (max-width:760px){
+  .rot-row{grid-template-columns:76px 1fr 66px;gap:8px;font-size:.9rem}
+  .rot-meta{display:none}
+}
