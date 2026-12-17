@@ -79,12 +79,9 @@ function renderRotation(d){
       <span class="rot-track"><i style="${bar};background:${col}"></i></span>
 </div>`;
   };
-  const inflow=shown.filter(x=>x.delta_pp>0.02), outflow=shown.filter(x=>x.delta_pp<-0.02);
-  const mid=shown.filter(x=>Math.abs(x.delta_pp)<=0.02);
+  const inflow=items.filter(x=>x.delta_pp>0.02).slice(0,10);
   $("#rotationChart").innerHTML=
-    `<p class="rot-head bull-t">資金流入（占比上升）</p>`+inflow.map(row).join("")+
-    (mid.length?`<p class="rot-head">變化不大</p>`+mid.map(row).join(""):"")+
-    `<p class="rot-head bear-t">資金流出（占比下降）</p>`+outflow.map(row).join("");
+    `<p class="rot-head bull-t">資金流入（成交占比上升）</p>`+inflow.map(row).join("");
 }
 function renderGauge(events){
   const score = avg(judged(events).map(e=>e.score));
