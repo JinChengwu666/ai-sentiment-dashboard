@@ -77,8 +77,7 @@ function renderRotation(d){
     return `<div class="rot-row" title="${esc(x.name)}：成交占比 ${x.share}%（前${sr.prev_days||5}日平均 ${x.avg_share}%）${val?"・"+val:""}">
       <span class="rot-name">${esc(x.name)}</span>
       <span class="rot-track"><i style="${bar};background:${col}"></i></span>
-      <span class="rot-val" style="color:${col}">${fmt(x.delta_pp)}pp</span>
-      <span class="rot-meta">${esc([chg,val].filter(Boolean).join("・"))}</span></div>`;
+</div>`;
   };
   const inflow=shown.filter(x=>x.delta_pp>0.02), outflow=shown.filter(x=>x.delta_pp<-0.02);
   const mid=shown.filter(x=>Math.abs(x.delta_pp)<=0.02);
