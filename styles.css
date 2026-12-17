@@ -65,8 +65,7 @@ a{color:inherit}
 .bar::after{content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;background:#fff8}
 .cat p{margin:4px 0 0;color:#4c463c;font-size:.95rem}
 .chart svg,.donut svg,.gauge svg{max-width:100%;height:auto}
-.company{display:grid;grid-template-columns:30px 104px 1fr 128px;align-items:center;gap:10px;width:100%;background:none;border:0;border-bottom:1px solid #f0e8d8;padding:8px 2px;cursor:pointer;font:inherit;color:inherit;text-align:left}
-.company:hover{background:#faf5ea}
+.company{display:grid;grid-template-columns:30px 104px 1fr 128px;align-items:center;gap:10px;width:100%;border-bottom:1px solid #f0e8d8;padding:8px 2px}
 .company .co-code{color:var(--muted);font-weight:700;font-size:.78rem;margin-left:5px}
 .company .hot-label{display:inline-block;border-radius:999px;padding:1px 8px;font-size:.8rem;font-weight:900;margin-right:6px}
 .company .hot-label.bull{background:var(--bull-soft);color:var(--bull)}
