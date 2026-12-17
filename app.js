@@ -534,7 +534,7 @@ function renderMorningChips(chips){
     if(mEl && series.length>=2) ecMount(mEl,84).setOption({...ecAnim(),
       tooltip:{...ecTip,trigger:"axis",formatter:ps=>{const i=series[ps[0].dataIndex];
         return `${fmtDate(i.date)} 融資餘額 ${i.balance_yi.toLocaleString()}億`;}},
-      grid:{left:14,right:14,top:14,bottom:2,containLabel:true},
+      grid:{left:22,right:26,top:14,bottom:2,containLabel:true},
       xAxis:{type:"category",boundaryGap:false,data:series.map(i=>fmtDate(i.date)),
         axisLine:{show:false},axisTick:{show:false},axisLabel:{...ecAxisLabel,fontSize:11}},
       yAxis:{type:"value",scale:true,axisLabel:{show:false},splitLine:{show:false}},
