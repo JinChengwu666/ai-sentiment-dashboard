@@ -745,7 +745,7 @@ body{background:linear-gradient(180deg,#efe8da,#f6f1e7 420px)}
 }
 
 /* 質感背景圖 */
-body{background-image:var(--img-wafer);background-size:cover;background-attachment:fixed;background-position:center}
+body{background-image:linear-gradient(rgba(247,242,233,.82),rgba(247,242,233,.88)),var(--img-wafer);background-size:cover;background-attachment:fixed;background-position:center}
 .banner-circuit{background-image:var(--img-tex)}
 
 /* 不對稱排版：區塊偏一側、另一側生成圖 */
