@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 01:14",
+  "updated_at": "2026-12-18 01:55",
   "range": {
     "start": "2026/12/14",
     "end": "2026/12/18"
@@ -67,6 +67,160 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-3245e0d651b8",
+      "date": "2026-12-17",
+      "time": "19:51",
+      "added_at": "2026-12-18 01:55",
+      "title": "Fed將升息台央行升息創18年新高",
+      "summary": "Fed明年恐再升兩碼美財長呼籲勿過度緊縮！台央行升息半碼創18年新高｜#財經新聞｜20261217(四)",
+      "rationale": "高利率增加企業融資成本，不利AI產業投資",
+      "category": "各國金融體系",
+      "score": -0.8,
+      "companies": [],
+      "source": "新唐人亞太電視台",
+      "url": "https://news.google.com/rss/articles/CBMitwRBVV95cUxQVGpZMlpraVM0T2dFa0NyQUJWQkZJMmVsNl9QNERrbl8xVVA1RUx1R2k2aUJ2SlpzYjBxMW91VWlxcXo4NnBWaVpVSDJ0VTJlQ3UxSVRDSE5FajhYNzBLWXZHRDI1NTVydVNCNnNCVXNRLVlxMmtiY3QtVVcza2lIdXRWd1hFM2g1dHdtX2FHR0FJZEJJcExQQUNUR0ZrRk10SEFVZnVEX2IxVVlqc25uRTNrUG45ZW1EOEp4dU5WanZIVVFpY0xZUGxGTnRRMVBRVWZRWTg1RDVQUDgzZ0JQM3hyLV9sNEFFUlNJOTZKcE4tdks3ZHYtQmVOSDh1RnUzcHdmTFl1emgtTzQwY3ZxRFRWNFIzU3c1ZzgtdjNfbVp3X2NKZXRBU1JvWS00YlFwM0pIc3B0ajBieDh5RlVQSElhOEt3dXJvaE1wdEd1VEM3TmpkZzAxSGpndVA1VFlKU2FkUHE2Y0tVMjZMSjlBMGdNNE9XeUNIbGZ6R1h4YXhaSzdobHRfT3VlNDNBaW80Z3puTGI5WUpTNFhSa2F5cDRhSldNa3lIY0VKX2tWMmkxU2Q2MWFrUlNrOGdwd1VUTUhlckJhSUJrS0k1b1hPeWsxVEdIVFBXeUc5S2g1aVc4UUtSOTRGODlMUUwyQVRZcnlvMXpKZHc0YkxydWd3NmFrTzFDVWZvamx4LWNwYUZxdVZTd3dwWi1IemZMeTY1M3JHRnBQSVZKdXpSeExzQlZXclFVakE?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-e10f3353f653",
+      "date": "2026-12-17",
+      "time": "19:03",
+      "added_at": "2026-12-18 01:55",
+      "title": "鴻佰GPU晶片遭竊疑主管涉案",
+      "summary": "鴻海（2317）旗下鴻佰科技傳出新竹湖口廠近百片輝達（NVIDIA）晶片遭竊，疑有主管及員工涉案。鴻海17日表示，鴻海集團一向秉持合法合規的經營原則，對任何違法行為均採零容忍態度。. 關於此案，鴻海說，該公司已於發現異常後，第一時間主動向警方報案並全力配合",
+      "rationale": "晶片竊盜涉內部違法，暴露安全風險且未經證實",
+      "category": "財報與資金流",
+      "score": -1.0,
+      "companies": [
+        "輝達",
+        "鴻海"
+      ],
+      "source": "聯合新聞網",
+      "url": "https://money.udn.com/money/story/5612/9946760",
+      "ptt_push": "22",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-b1a26f691d94",
+      "date": "2026-12-17",
+      "time": "15:04",
+      "added_at": "2026-12-18 01:55",
+      "title": "國安基金修法不應僅護盤",
+      "summary": "【張其祿專欄】國安基金修法，不應只是增加護盤銀彈",
+      "rationale": "無實質產業影響，屬政策討論，無直接關聯",
+      "category": "各國金融體系",
+      "score": 0.0,
+      "companies": [],
+      "source": "Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOTzk3SVhBNzV5dFNQeTBuMjVLd2YtUDgwRUdUTTNDaEdFZTd4RTZqSWNrb1dCczVQM0pMNnlZQ3BXWXJjU1AyeEZNZjQyUkZ3VnRNNVpfLXlleU44S3Y0bDVvVDVOR1BiRlpLeDUzUWxncjB2Qms3TjVXOGtpRzBaaDVVSEhfLXF3U2tQSkljbURqaWpNMEpfNUtPTUJMWDJCdXBpal9MaFFsRm9OREM1elpJTEF1bGNYNlJYZUgyU3Y2eE9SeG43VTFVeUtpMko5SExwTXhraVcxOVVTMEdmYkxpTzdxTHRNVmxDdmlUWkh1V0ZDcHluNWV1ejZoc1hEdWt3U3pPM253MVNpaFhGOHNPRU1PT1daUEcwdmt2UWgzV3BlYnpsM2kyUWV0TjJwUlNrQ3IyZ3EwS1I2cl90MVZhTVk5S0VfM2ZsQjlvS3EzQ2FvUnZXbWtR?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-23690a6b22fc",
+      "date": "2026-12-17",
+      "time": "11:18",
+      "added_at": "2026-12-18 01:55",
+      "title": "市場信心不足護盤失敗",
+      "summary": "市場信心不足 國安基金執行秘書：點火卻沒人跟 是這次護盤一大問題",
+      "rationale": "市場信心不足導致護盤失敗，反映資金動能弱，屬信用擴張風險，未經證實",
+      "category": "各國金融體系",
+      "score": -1.1,
+      "companies": [],
+      "source": "UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9kOFRCWkQzUWlGUG1mR25VaDVFdlJEOU1LSzZ2M3R6LUdoU3BHakJ3UnpRMWpJUlU1dnExYlMwUVZUZFhzODhFbWd2Qk1DZ3BO0gFWQVVfeXFMTWVGc0FXT1o2dVppRHhxbHVLbTBpZ2FqcFNtSUpJWk4xa0dDUzdkYWFkZWZ5OG5YYlR6MXdTcU5wTnhPTFUzZTVHOWRtdGlpZVYwLUJ2NWc?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-3efd909c5994",
+      "date": "2026-12-17",
+      "time": "22:39",
+      "added_at": "2026-12-18 01:55",
+      "title": "阿里視訊AI爆火賺300億",
+      "summary": "阿里視訊AI爆火，大賺300億",
+      "rationale": "AI產品大熱且獲利顯著，反映市場需求強勁",
+      "category": "財報與資金流",
+      "score": 1.5,
+      "companies": [],
+      "source": "鉅亨號",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcHlEaUJIZHI0UUVLV2pYbU9pN29ySU9jREx2d2xNMnJlTUQzZnViMXBHalVtLW8wVTNETlRhVjFHSGdFYkN6bHNwWUk4NXNsVnlVVHMzOEdydlNVVjJCdjJCdTBoa0JlVEV2QlUzVHFwM0pQVTF1UC1pRHR0czdxdVJMTHFMZXdfVjNMd0VsVQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-e7f90d2d0a5d",
+      "date": "2026-12-17",
+      "time": "15:00",
+      "added_at": "2026-12-18 01:55",
+      "title": "台股強彈外資調節三大法人買超",
+      "summary": "台股強彈1400點 外資反手調節96億、三大法人買超129.5億元",
+      "rationale": "市場資金流入反映投資者對科技股信心提升",
+      "category": "財報與資金流",
+      "score": 0.5,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qbXpGVWhUQmZ3OFlWTUV6UThPY2hEc0ZMYWY2WlpyODZRT1VpVHRVanZFekxTS3doMmk4WHMzdUR5dERwem5JMzNhbEdEdVE?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-525cceb8bd60",
+      "date": "2026-12-17",
+      "time": "21:25",
+      "added_at": "2026-12-18 01:55",
+      "title": "貝森特設定中晶片H200紅線",
+      "summary": "貝森特劃下對中晶片紅線：H200為上限，隨新世代處理器問世將再上調",
+      "rationale": "設定晶片性能上限可能限制技術進步，未經證實",
+      "category": "重大政治人物與政策",
+      "score": 0.8,
+      "companies": [],
+      "source": "BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9LMUlNNkRic2xJanZyNGRzTE5GQy1tem5ScHBsaVExcElQQkxMc0cwVmswYnhEUGFuNGdkTXFqUDFKbjFKT2RfZVFjWnFQaEplOFBrZzJFa1Jicy1XNk1hY0tyeXk4Y2U0b3pIa180anRUS0RySVlqQlZn?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-4369051381cd",
+      "date": "2026-12-17",
+      "time": "07:43",
+      "added_at": "2026-12-18 01:55",
+      "title": "川普擬擴大對中晶片出口",
+      "summary": "[新聞] 川普：增加對中晶片出口- 看板 Stock",
+      "rationale": "可能提升AI晶片供應，未經證實",
+      "category": "重大政治人物與政策",
+      "score": 0.8,
+      "companies": [],
+      "source": "ptt.cc",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RcEk4QkdfZThkNVk5X0lmTDVMdzZ5d1MwR2Qtc1FEeko5TXFJRi03WGY4Q3dtOU9FSHBnRjJYVVU5RHIzc2wxYnZZRmx5ZXpTeW9WQmdGcXhDYnRnSU9jNjRR?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-802445d4ff3f",
+      "date": "2026-12-17",
+      "time": "05:56",
+      "added_at": "2026-12-18 01:55",
+      "title": "G20美中AI貿易對峙升溫",
+      "summary": "G20峰會美中貿易與AI攻防｜新聞事件整理與重點摘要",
+      "rationale": "美中AI領域貿易對峙升溫，增加技術出口管制風險，不利AI產業發展",
+      "category": "重大政治人物與政策",
+      "score": 0.8,
+      "companies": [],
+      "source": "Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wVENaRzZTUktTZm4yZkhEOHpuVHpKSXZkaEU0QTNQdFJtU0xjNnd3QnpCeURuRVlTQWhhTVVwcDlqMGtsYzlBVXdPSWRLRHRYbWhDeFl6RHZPRzJ6c0RsS2ZOaHNnTmVYS1IxQ1FrVkNNUmVwbFFja09xSVJIOHc?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-f37ad1d28178",
+      "date": "2026-12-17",
+      "time": "00:00",
+      "added_at": "2026-12-18 01:55",
+      "title": "iKnow無具體內容無影響",
+      "summary": "iKnow",
+      "rationale": "無具體資訊，無法判讀對AI產業影響",
+      "category": "其他",
+      "score": 0.0,
+      "companies": [],
+      "source": "科技產業資訊室",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQV2JKdlR5ZnM4elpfUHZqN3ZyMmFuaFIzNWRCZm91ZmdxblgwdVBNNGkzMDBNbWdIWEo0dmM0RHFlLXpEUzNUR3RaMWs1cjJMdUswYmZkdVFEUQ?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-ptt-0a6881d286a8",
       "date": "2026-12-17",
       "time": "23:06",
@@ -82,37 +236,6 @@
       "source": "NOWnews",
       "url": "https://www.nownews.com/news/6901529",
       "ptt_push": "爆",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ptt-ee422d7cc30d",
-      "date": "2026-12-17",
-      "time": "18:33",
-      "added_at": "2026-12-18 01:14",
-      "title": "央行升息並鬆房貸管制",
-      "summary": "央行今（17）日召開今年最後一場理監事聯席會議，決議升息半碼，終結利率「連10凍」，卻同步祭出房市管制4大鬆綁措施。央行總裁楊金龍在會後記者會上表示，「我不是Mr. Surprise（驚奇先生），這一次也不是」，並揭露升息及放寬房市管制的政策考量。. 楊金龍在記者會一開場，先向媒",
-      "rationale": "房市政策調整與AI產業無直接關聯，未經證實",
-      "category": "各國金融體系",
-      "score": 0.0,
-      "companies": [],
-      "source": "PTT股票板",
-      "url": "https://myppt.cc/sbx8es",
-      "ptt_push": "61",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-8adab5c654a3",
-      "date": "2026-12-17",
-      "time": "10:54",
-      "added_at": "2026-12-18 01:14",
-      "title": "國安基金5000億捉襟見肘護盤艱難",
-      "summary": "5000億銀彈「捉襟見肘」！國安基金操盤手阮清華吐心聲：誰來護盤都會非常辛苦",
-      "rationale": "國安基金資金不足導致護盤困難，反映政策支持弱，未經證實",
-      "category": "各國金融體系",
-      "score": -1.4,
-      "companies": [],
-      "source": "Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxOYWJmR0ZaREYtVTFjQ3BNNmNRUUZYUFhFdFJxV1R0NFlXRTJlaDh6emJ5cXg0VUpvakh5d0xUS1JUUENoQ2JvUS1IMnJiMGdwSmhBdFRzdVhJQ0xfQVc2ZUNRSGRwcWlFT3dRWFJXaFlUTUVaTFFPMTRZc2VRQUN0aHNzUF9ZQ1hQak5yU3E2U3Y1OXNMUHg0TGpiT2tvN081ZWt0UHZwTklzczRZOUI0LVQzQXJyX0VvY3R6OGxLOXJtelBBd0NmT2JlMTBWeEZNenJQaGVCZWtsaldVb0lJYUpUMWlEeWhDb0diUDhvMEp1UUEydUlGMm1vbDd4UkRuQ0s5UlRvbW9yRVJYWnVxcnRLbEJiMUt6emFnc2tUYUxSUGR2NkxNTmlfMkJUU2JUUzlxM05GQUR6NkU1SzM0VmJ6QTFJOS1UODFuMUR6QmQ3emFsZUVGUWlvMHpxc3VYY2hKMG00TFJvQURFZXRMS3BSdW5uTldFVTAzUXVzRmNMenNZOFhHWFQ1RHpGZHRLUG9LemhndUxPVk1jdEcybDhxQ3FWZ0pFX0didXI4UEEzOVduSVItVTFrTkVjR0lEbkxoTk1uSnJRaDJkY3VCX3BlNVFLMnhjdHc4YUVwcjVtLVE0LVNuaWFOc1ZyV2hrRWpuOWtEaEs?oc=5",
       "judged_by": "model"
     },
     {
@@ -176,6 +299,21 @@
       "companies": [],
       "source": "17news民生好報",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFByTndORHB4Vy1PVmV3MWpBVlFNZlo5ZnM0YkdFWnFwR0w0NEVYelNJX2dVUEF5bDNPQ2EzUU8tUGRnbENVLXRmbkhR?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-8adab5c654a3",
+      "date": "2026-12-17",
+      "time": "10:54",
+      "added_at": "2026-12-18 01:14",
+      "title": "國安基金5000億捉襟見肘護盤艱難",
+      "summary": "5000億銀彈「捉襟見肘」！國安基金操盤手阮清華吐心聲：誰來護盤都會非常辛苦",
+      "rationale": "國安基金資金不足導致護盤困難，反映政策支持弱，未經證實",
+      "category": "各國金融體系",
+      "score": -1.4,
+      "companies": [],
+      "source": "Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxOYWJmR0ZaREYtVTFjQ3BNNmNRUUZYUFhFdFJxV1R0NFlXRTJlaDh6emJ5cXg0VUpvakh5d0xUS1JUUENoQ2JvUS1IMnJiMGdwSmhBdFRzdVhJQ0xfQVc2ZUNRSGRwcWlFT3dRWFJXaFlUTUVaTFFPMTRZc2VRQUN0aHNzUF9ZQ1hQak5yU3E2U3Y1OXNMUHg0TGpiT2tvN081ZWt0UHZwTklzczRZOUI0LVQzQXJyX0VvY3R6OGxLOXJtelBBd0NmT2JlMTBWeEZNenJQaGVCZWtsaldVb0lJYUpUMWlEeWhDb0diUDhvMEp1UUEydUlGMm1vbDd4UkRuQ0s5UlRvbW9yRVJYWnVxcnRLbEJiMUt6emFnc2tUYUxSUGR2NkxNTmlfMkJUU2JUUzlxM05GQUR6NkU1SzM0VmJ6QTFJOS1UODFuMUR6QmQ3emFsZUVGUWlvMHpxc3VYY2hKMG00TFJvQURFZXRMS3BSdW5uTldFVTAzUXVzRmNMenNZOFhHWFQ1RHpGZHRLUG9LemhndUxPVk1jdEcybDhxQ3FWZ0pFX0didXI4UEEzOVduSVItVTFrTkVjR0lEbkxoTk1uSnJRaDJkY3VCX3BlNVFLMnhjdHc4YUVwcjVtLVE0LVNuaWFOc1ZyV2hrRWpuOWtEaEs?oc=5",
       "judged_by": "model"
     },
     {
@@ -576,21 +714,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-ff375d175bae",
-      "date": "2026-12-17",
-      "time": "14:36",
-      "added_at": "2026-12-17 19:39",
-      "title": "中美停購伊朗石油 海空封鎖",
-      "summary": "美國財長稱中國已停購伊朗石油 海空封鎖切斷海上輸油",
-      "rationale": "與AI產業無直接關聯，未經證實，中性",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "品傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mTnBuN3VLekFITElsUHR0T2VoQzkxV01ndDJPa2pFaC1EcWpuU3F0UTlCMG9JYlNOM2pWT2lzLURKMDIzT0dhVmtBMU9jLWM?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-2b777381ceec",
       "date": "2026-12-17",
       "time": "18:50",
@@ -798,21 +921,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-315f5f8bfb8f",
-      "date": "2026-12-17",
-      "time": "12:24",
-      "added_at": "2026-12-17 13:06",
-      "title": "伊朗攻擊油輪升溫，布蘭特原油站上 87 美元、連兩日上漲",
-      "summary": "伊朗攻擊油輪升溫，布蘭特原油站上 87 美元、連兩日上漲",
-      "rationale": "能源價格上漲與AI產業無直接關聯，屬中性",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "鏈新聞 ABMedia",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2RmFlbllBVW5jR2x3ajFRZVpEZEVNempiNlB6RTRhU3VNWkJCdU5DcXFlMkVuVGdveTBjaWRwOGYzN1A0dDJ3NmlRd2ZWOTN6Ml84XzhiS215YmlCbVBzSThmUzktZw?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-32cea4eef080",
       "date": "2026-12-17",
       "time": "12:10",
@@ -951,21 +1059,6 @@
       ],
       "source": "LINE TODAY",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1meW5jbG5lajE0cUszMWtweTExeGJKTEVqV3B0QThwc2JFaDJ2ODhsOWNzNVRiZHExOGxVa3JDNXRicGthTEJ3bmNvVWlhSnBQR3FKTXVB?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-178bd25cf232",
-      "date": "2026-12-17",
-      "time": "00:07",
-      "added_at": "2026-12-17 10:44",
-      "title": "債市指標失靈 華爾街忽略美國衰退風險",
-      "summary": "曾預警美國8次經濟衰退 債市這項王牌指標如今嚇不了華爾街",
-      "rationale": "債市衰退預警失效，反映經濟風險降低，對AI產業資金需求具微利多，但未經證實",
-      "category": "各國金融體系",
-      "score": 0.1,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CYmRFVUxzQkJaa1VBUzI3QUFLdk5oMTVDZ2JMcWxodTNKZ0pPUHptb3NVS0ttaElKVjFkaExWdDNtOW5zSU93M0tjZEM1TkE?oc=5",
       "judged_by": "model"
     },
     {
@@ -1129,21 +1222,6 @@
       "judged_by": "muse"
     },
     {
-      "id": "rss-efa9423861e6",
-      "date": "2026-12-17",
-      "time": "00:29",
-      "added_at": "2026-12-17 03:37",
-      "title": "黃仁勳婚外情傳聞 巴倫周刊撤買入建議",
-      "summary": "黃仁勳傳再認兩段婚外情 否認偽證 巴倫周刊撤買入建議轉倡沽 看100美元支持|香港",
-      "rationale": "個人傳聞未經證實，影響企業形象，屬利空",
-      "category": "財報與資金流",
-      "score": -0.8,
-      "companies": [],
-      "source": "香港經濟日報HKET",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNbWZzNDdkWWdPV1RoSkhGNi0tbVZCTmc1RWFoZHpMZEVXcFQzYWFqaHhEamo1bVBSdjNJY3pOYU5reGpPU2RJV2dqWmZ3aU5HZHJHNE5JQ1o1WmFwQ21Ybk1QY2d0eGk1TGU5UDZqTlRYX0pzSmc1SW9vZkFuN3J2YWkxNGJGeW5FMjBsTEx2VkVfQ2lxcW04NFRnMTlGQnBpUjZmVTdjQVU2MzdhYkczZHZtZzgxUnRkclc0a1RxZzlTbVNVRDRHZHlIQ1JnRzA5bXVMbzV3M09xVmQ3eWxEd2VyeTBmTlhNVHgxRFl1M0VyNlQwXzFOeDBBM3JBaFJBUXhqU2hhbUpBQQ?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-97b725fe581f",
       "date": "2026-12-17",
       "time": "01:24",
@@ -1288,21 +1366,6 @@
       "source": "CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVDZ4S2pjbkVpZ2JPNVc0VHlleFFmVVVDcDVsblpBemJJQjVscW9vSmppZnpEQkdLdzdYRlVmRlV4RFFhYkl4b0k3SHRka21RRkFuWk1EUTJSRW9rT1p1X1dheDVIOXJLcFB1MUFYanpSSGVJcTQzMG1pdTJpV2hycEw5eFVNMUF1MGc4dVNWTEw?oc=5",
       "judged_by": "model"
-    },
-    {
-      "id": "rss-b5f24269b8ed",
-      "date": "2026-12-16",
-      "time": "12:23",
-      "added_at": "2026-12-17 20:15",
-      "title": "國安基金護盤台股卻跌9%",
-      "summary": "國安基金踢鐵板？進場護盤滿月台股卻跌9% 財長這樣回應",
-      "rationale": "偏空：國安基金進場護盤滿月台股仍跌9%，市場質疑護盤成效，壓抑信心。",
-      "category": "各國金融體系",
-      "score": -1.1,
-      "companies": [],
-      "source": "Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNeWVHd2xxWFJ4Vi1ackhfdmtXSkpPR1h5QzhwNEJKeW93ODI4QnRFbmdDQXZvT2R5Z1U5UGlvVEVtLVJXM1RyYV9LblN5UnhKZWZURE9hZUphNzVHQnhDMnVybXBzY3N4dkd2TjVrVFFGX0hIaGZsejBJdFFZM2RINTQtOE9qWHJoZzg4QXVscVhVcS1nYWo3Vmt5djVNa1phQ1BWTE5JaVA2NU9Pb3pVb3N6T0FCemFmY2Y4ckRrZVJKUGdub29SQU10YUl5UU02M05GVkdLMXBSYnQ1ZkY2X3FXTVNfZHRQYUxOTklfSTg5dGhWX193NURkNnVOLWVMbGQtX2hCV3JQY09mT3lRVnp5YWdha0dzS2dYZk52UmpoZEtMc3dwVmtJeVEtRm1aLVF2a3AxZC1DdlFaa1lUajVfUzJuSG42S2g0aUR3WWRUdnpxR0NqWk9nUUpzS3FBdnRpQ0pKLWxmbFU5ektfOE55RQ?oc=5",
-      "judged_by": "muse"
     },
     {
       "id": "rss-2488554659d5",
@@ -1483,21 +1546,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-6101b73bd6b1",
-      "date": "2026-12-16",
-      "time": "13:29",
-      "added_at": "2026-12-17 09:57",
-      "title": "川普談俄烏戰爭籲烏舉行大選",
-      "summary": "川普再談俄烏戰爭！稱烏克蘭「丟28%國土」籲澤倫斯基舉行大選",
-      "rationale": "軍用需求曝光升高出口管制與政治壓力，利空AI產業",
-      "category": "重大政治人物與政策",
-      "score": -1.0,
-      "companies": [],
-      "source": "Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxPdjdscTFxbkROTS16b3hfYUxYNEtaQWhnMC1ybWV2aWd5UUFaT1ZhVnBDVG9jbE54TnRRbWRYU1BxYTVHYUpVVEU3a2JTU2dNYjFFekYyX0FIT0Zzd09JSWhQQ0pkbzJkcW1xaUQ3Y3RNQ0JXMk5NS21jTzhjMS1FOXI5bktEN0YxeWdTX21PT3IwVEJuR3pTbV9xeHRITm1UWVBsMXpaNThhdDNnR2o5dTU3QTg5bkdpUHZwX2Z2TFdvVkp0dFctcmROTXhOalRLSkNPVTEtT0NVLUJSWlk5U0JkckZiRGZWRXAyTUVjaG9kMXgtNXZDaWJDR3lOenJnZXh1RmZ3N1ByM3FaRlp0NEI1WkJXM0ZldTNxMkhlQ1RvdC1mVUxkOXpLb2FQTnNwQzkyTjdncWZpQlBQOURrQ2RFdmtXN1VtZmdjREFlR2hubmNQSFh1NjNiRjBYazlqRkJwdmFFYjcxUzh6c2xRUjBNTzRPeVV3U1ZV?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-16f6c4341494",
       "date": "2026-12-16",
       "time": "07:11",
@@ -1525,21 +1573,6 @@
       "companies": [],
       "source": "CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRjlieVZvamQzRjluZzctQUF4ZEx2b1JHNDFsbFNTSkNSS1JaWnk0bTJQZTE2b2c3UGdOT2paOFNhS0JkcGZQTXhleGRlUVNWUnNRZkhpYjQ0YmdZU3RzTk1uMUY4SU5tMnYzYnFqQnFueUR5NDdhcGswYVJYOU1ueGlJeG44WWdWUi1wOERSMjM?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-8a5a4a11e967",
-      "date": "2026-12-16",
-      "time": "08:55",
-      "added_at": "2026-12-17 04:59",
-      "title": "北韓強化核武措施升級態勢",
-      "summary": "北韓宣布重設核態勢 金正恩視察核武基地、年底全會將提強化核武措施",
-      "rationale": "核武升級加劇國際政治壓力，未經證實",
-      "category": "重大政治人物與政策",
-      "score": -0.9,
-      "companies": [],
-      "source": "品傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5GTmdPS1NDTXVrRHNQSGV5SUMwR2tleC1wSEtIbExUVU9jZFdGbzBnbUpXSEdhQzNzSXpXTzAyZktPOG5PR3oxVDFYM1BBSFE?oc=5",
       "judged_by": "model"
     },
     {
@@ -1753,21 +1786,6 @@
       "source": "Radio-Canada",
       "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQQnI2dURQODgzQlV6VTlfcm9rUjhVLTlWWENadDRPSnA4Z2hoV2tZZXd0eUxWWXJwQUd1Q3ZRWk5JUnR5dmZoZGJ0Rm10Y1NjcGV5SENRbVhIVU90dTV5WTVtQ3F5TjdfaHVxT1dqS3dBRDV2RXhXTnh0aUNlNjdMc3VkUmRjQnAyeE10amJxOW5Vd2I2cEd6VE8tdGVpVHl4d2djUEoxQmZ1WUI1QjlXNGo0cVFld2RaOWp5b3Q2Zk9BaTFzZ3JCTjdWbS1uRWZZYXotblo0cHp4N0dfOWRMYUswd3dhMHNYNUEyaS13TWV4Z2tMaVFqcnVSTXljaHczMTBHeVdHbE5EaHZTbC1rYzlVTElsM2lLTlR4TDY1Z2VRWV9ZdHN3cDcyZVB2TldMOURQMTNsYjJCUS1SbkRLZVEtUHk0ek1RQVlDODFXMmhYeE5hWHNv?oc=5",
       "judged_by": "muse"
-    },
-    {
-      "id": "rss-e940ce2a5b76",
-      "date": "2026-12-16",
-      "time": "06:46",
-      "added_at": "2026-12-16 23:28",
-      "title": "伊朗警告以新政府勿發動戰爭",
-      "summary": "伊朗警告以新政府勿發動戰爭",
-      "rationale": "與AI產業無直接關聯，未經證實",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "澳門日報",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LdURGLU9kaWMxMTdYVzI3bnBwa3V6YXhkekJlSTNRdlVMbDhvbzNQTFZieVhGMDFqNXFZaGxFY25JQnU5OUJETFRSRUlsN1VULTU0OHNHQmhQSVRRdVVaZkZJR2hzV0g3?oc=5",
-      "judged_by": "model"
     },
     {
       "id": "rss-b663c976a47b",
@@ -2744,20 +2762,6 @@
       ],
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IU3p0Mk1FdGhWY2NyN1hQWktQNXFDV3ZWMy0yX09IUEhiaGdlUjVBVDJPSWpRZ05mMTU0eUNENFI0LUFmRWk1ZU5vRmFjMW8?oc=5"
-    },
-    {
-      "id": "rss-b5786728f5b9",
-      "date": "2026-12-15",
-      "time": "22:21",
-      "added_at": "2026-12-16 01:09",
-      "title": "美CPI、PPI環比雙轉負，大摩喊逢低買入",
-      "summary": "美國CPI、PPI環比雙雙轉負，PPI五個月來首度下跌，大摩「逢低買入」呼聲漸起。",
-      "rationale": "略偏多。通膨數據轉弱降低升息壓力，大摩喊逢低買入提振風險偏好；但核心通膨仍需觀察。",
-      "category": "統計數據",
-      "score": 0.4,
-      "companies": [],
-      "source": "股市報價& 財經新聞",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zTUd2R01fNGhHbnktSHJsYzVpb2VIX3FlNUMtanBXVUM0UG5DdUI5dU1TajZNWWwtaVFXU2lUeXBUdkl6MHAxWEpOZEl6MWpmT01KN2M5d2dYcXhid2RqLU9RZHE3N3pKbE9IUVVoVno?oc=5"
     },
     {
       "id": "rss-c88c72b027a1",
