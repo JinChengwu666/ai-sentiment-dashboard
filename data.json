@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 10:44",
+  "updated_at": "2026-12-17 11:26",
   "range": {
     "start": "2026/12/13",
     "end": "2026/12/17"
@@ -14,6 +14,81 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-38302a4dd61e",
+      "date": "2026-12-17",
+      "time": "09:15",
+      "added_at": "2026-12-17 11:26",
+      "title": "高盛預警美國衰退AI投資降溫Fed升息拖累經濟",
+      "summary": "高盛預警：美國衰退機率上升至20% AI投資降溫+Fed升息拖累明年經濟",
+      "rationale": "AI投資降溫與經濟衰退風險，顯著利空產業前景",
+      "category": "各國金融體系",
+      "score": -1.5,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5yN2dQT1F0dlQ1d1hRS05JVzY0clRzaWVDaExSSkZ5ZnhVeGRJSWhHWmFmNGJqQkM0NWxhMmRJek03NGo1RmZfZzNqOTdiX2c?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-0d79c3ca3a61",
+      "date": "2026-12-17",
+      "time": "09:47",
+      "added_at": "2026-12-17 11:26",
+      "title": "川習會談AI護欄與晶片合作川普願售非頂級晶片",
+      "summary": "川習會談 AI 護欄與晶片合作，川普：願售中國非頂級晶片 TechNews",
+      "rationale": "軍用需求曝光引出口管制升級與政治壓力，偏利空",
+      "category": "重大政治人物與政策",
+      "score": -1.2,
+      "companies": [],
+      "source": "TechNews 科技新報",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQelZLRHdSVTJzVXpnbU5YTmVTMW5ISl96aUxST0lmVWZYTWt5WkkxN2VHNWNIQ05jMmpfX1VDTXNxcGdYWHI4b0x1ZjZyaElYdVJ3OEVPZ3BYVnlWUDFZdW9sekxpZ2FjOWZxWUVYRTdiRGxoTVlCZ2M2cUtLTHpkdl9FZw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-a1f91ca0d960",
+      "date": "2026-12-17",
+      "time": "11:09",
+      "added_at": "2026-12-17 11:26",
+      "title": "思科前執行長警告半數AI公司五年內倒閉",
+      "summary": "思科前執行長警告：未來五年內半數AI公司恐倒閉",
+      "rationale": "未經證實，預警AI公司倒閉風險，屬重大利空",
+      "category": "其他",
+      "score": -1.5,
+      "companies": [],
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQTlNaQkpnSGpjT3ZTUnEwV200Z0YtYTVFaTd4d3Nldi1ieG1QQ3otcURrSE5kOUxTQUxuTl8tMFF4S3FDVXUwTEhpN3ZXVWZPd1VobnE0Z3dZWDRWQlFzSG9Uanc?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-60614a0e0a4c",
+      "date": "2026-12-17",
+      "time": "10:52",
+      "added_at": "2026-12-17 11:26",
+      "title": "科技巨頭擴大AI投資亞股美股齊揚",
+      "summary": "科技巨頭擴大AI投資 亞股與美股齊揚台北股市勁揚近4%",
+      "rationale": "科技巨頭擴大AI投資，反映產業擴產與資金流入，利多",
+      "category": "財報與資金流",
+      "score": 2.0,
+      "companies": [],
+      "source": "民視財經網",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zMkdDc0FLWmNiUkJEQzBuVkFnOEk1Zkh0RWpUTkd2bVpLS3hBNjY3X2RYelozakhnWHlGMFhXOHdaV2VPa0I2UE42WGc1aFVnTTF0WkJSMDZlT3A5Vk85RmpmcGFwQQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-dd33a74d1072",
+      "date": "2026-12-17",
+      "time": "09:35",
+      "added_at": "2026-12-17 11:26",
+      "title": "金融業年終平均縮水1.95個月",
+      "summary": "年終平均比去年縮水 金融業1.95個月仍稱冠",
+      "rationale": "與AI產業無直接關聯，屬中性",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [],
+      "source": "PChome Online 新聞",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMnJQUGhMQUE3bHlTQlhwSWlYZVhmMWhWeFpNREpOV0FYbTJNQVc1NHFTRFFMV1gzcUpYVklBdHRFQjF5ME5VNWRpR0FuMU9BQkFRMXJOSl90T1FJQjIzSk91c2NKd0Utd0w2VnJWVEVsSmZyNWpVa24wVUNGRmRETkVSYjNjU3p2aVQ4?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-82fe2df0d574",
       "date": "2026-12-17",
@@ -381,51 +456,78 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-1ddf3bf92883",
+      "id": "rss-2294ca5c5ff2",
       "date": "2026-12-16",
-      "time": "23:09",
-      "added_at": "2026-12-17 10:44",
-      "title": "美光領漲 Anthropic股價創新高",
-      "summary": "美股早盤美光領漲！Anthropic股價創新高",
-      "rationale": "美光與Anthropic股價上漲反映AI相關投資熱絡，顯示市場對AI產業信心強化。",
-      "category": "財報與資金流",
-      "score": 0.6,
-      "companies": [
-        "Anthropic",
-        "美光"
-      ],
-      "source": "Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNN0poNTRJb19qenBSWmdrVnNwbnVGZ3pPNlhHcE9pamFXRW5NYTgzWE9BRUV2aHczbU1GSmVyWnlxVGpUaWozeUtmN2l3UlpiZExhaVJuXzlwclBwWVFLT24yckJZM255b09LXzdHRXp5dmRzbzBpVnRqQWNTQ2FVZnJiYXB0dWpwTnFyYi0tR3BrQ0owYkI1ZDNJSmNmTWx4YXdTdTVaSHJPYm42TnA5ZEFGMUhzMDlhZzd2eGI2VnA1WUlwSzBnU2NEeUtycEpXWUJmNExGNGZXaUh5ZTN4R2JVdGhScHpfQndvQ0I4SWJoUXB0X2F6WnhLMDI?oc=5",
+      "time": "20:59",
+      "added_at": "2026-12-17 11:26",
+      "title": "美瑞央行政策分歧瑞郎觸及20個月新低",
+      "summary": "突破0.8700：美聯儲與瑞士央行政策分歧令瑞郎觸及20個月新低",
+      "rationale": "外幣波動影響資金流動，但對AI產業影響微小",
+      "category": "重大政治人物與政策",
+      "score": 0.1,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOHNDNDZuZ1lHeEQtSThSeGJaZXhaYXNqY3RMZnUxTUZnUXM3bmM4bzh4bFpnQ1JPbE1QZ2RkakRJZUR5M3NlZTJVcUNERVF6elVYczlfbXhYZjhNd2ozVmVCSG9MaVNJT0FjeFhnLUpRSkRTbGJxQVNJQVlIQ3JETS1DY09lMWE5SlBObnJ5ZXNlV3d3amQ3WDRzSk16cWpCNnRJMlZmRUV3X2xqYjJJTl9kNUFOZGdDek5MNXNtcWhOWlRUcjhYTUFqUGxTRWdjMjRNQXc1eGVBdEpxSnhHOTZzRQ?oc=5",
       "judged_by": "model"
     },
     {
-      "id": "rss-611de398588e",
+      "id": "rss-4c13e769e123",
       "date": "2026-12-16",
-      "time": "00:00",
-      "added_at": "2026-12-17 10:44",
-      "title": "生產者價格下跌因汽油價格下滑",
-      "summary": "11月生產者價格錄5個月來首次下跌因汽油價格下滑財經新聞Financial News",
-      "rationale": "與AI產業無直接關聯，未經證實影響",
-      "category": "重大政治人物與政策",
+      "time": "13:33",
+      "added_at": "2026-12-17 11:26",
+      "title": "美元日圓突破162.14預測上揚",
+      "summary": "美元/日圓價格預測：若明確突破162.14，上揚可能延續",
+      "rationale": "匯率變動可能間接影響外資資金流動，但影響有限",
+      "category": "各國金融體系",
+      "score": 0.1,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLUdmV0FIYVEzVm5kUEtad0JHX3NDWTZLWi10d3VFTXF1X0duWGhndlFqeTl6NVI3bGtZbGtoN3lVUDJFQjRIM0tpdTZSaTZEYU94eTE1akpZQXF6UXNuaWVOMGxvMDNHNTdmem1QSEVDdlA3Um1pLTJVellRa3hxemJYRGJ4VlhUNzcyUHBORFVKaVd5MkpUTUlDSDd3N0QzSUJXWEpVTUF5SWRadzNOemttS3hrcDkzREVZejBB?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-bf4c13779751",
+      "date": "2026-12-16",
+      "time": "18:01",
+      "added_at": "2026-12-17 11:26",
+      "title": "2027 JOLTS職缺數據發布時間確認",
+      "summary": "2027 JOLTS數據公佈時間定了嗎?職缺和勞動力流動調查什麼時候發布?",
+      "rationale": "勞動力數據與AI產業無直接關聯，未經證實",
+      "category": "統計數據",
       "score": 0.0,
+      "companies": [],
+      "source": "EBC Financial Group",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5UUVSLXBXTEswbFNSNUtrVEUzMXMtOGwybVlJRkdWenNobWtlMzBaYVR5SDI5dGJxbUt1Uk9aazJjM21DRkhSUUhaa09qV2V5aDRhLQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-38f16c7813bc",
+      "date": "2026-12-16",
+      "time": "02:03",
+      "added_at": "2026-12-17 11:26",
+      "title": "生產者價格報告美股大市中段向下",
+      "summary": "投資者評估生產者價格報告美股大市中段普遍向下- 財經新聞Financial News",
+      "rationale": "通膨數據惡化導致美股下挫，利空科技股與AI相關投資",
+      "category": "財報與資金流",
+      "score": -0.6,
       "companies": [],
       "source": "AAstocks",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNX2lqYllnTGRKd2tra0QyTFV3Z21RTk11QnNCVmtzU25NWWM4d0dhblp4eUFzRE9aUERBdGFLakQyb1VVeE9jd1pJSEFwZ2NoZHdoQkRRemw0QW9BSmpYUUhDeVNiMHJyMUVZeDRVeW42R3ZaMFRfM1lnQWhiSWJVM1R0cjFMUQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tVTVQbVdGOTJhQmg5VFVzWHAwZnJ2Q2Y1ejROSUR4b0xKTnM2UFVzcHR0aFZEYjNpZndSTmNEMnFpazQ5SjJyeWRudnBWM2ZlQzNJNUk4ZHB0WGFGYnJ1R3pZUHJfSzhueGluUno2Ty0?oc=5",
       "judged_by": "model"
     },
     {
-      "id": "rss-99fb5127f216",
+      "id": "rss-10080e59ff03",
       "date": "2026-12-16",
-      "time": "03:42",
-      "added_at": "2026-12-17 10:44",
-      "title": "德國呼籲俄烏和談",
-      "summary": "德國總理呼籲俄羅斯全面和談 盼俄烏戰爭盡早落幕 | 民視新聞網",
-      "rationale": "無直接影響AI產業，未經證實",
+      "time": "19:48",
+      "added_at": "2026-12-17 11:26",
+      "title": "俄羅斯強迫烏克蘭兒童再教育違國際法",
+      "summary": "聯合國調查：俄羅斯強迫烏克蘭兒童接受再教育違反國際法",
+      "rationale": "無直接AI產業或相關股票影響，未經證實",
       "category": "重大政治人物與政策",
       "score": 0.0,
       "companies": [],
-      "source": "LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oTnlrWUFERnhBTUIySVN1dE5tQUo1RnJvdVRaOUYxa2VCc2dFa1NycG1IcEhRVGJsM2k5cjIzWDNrSUxHeVliY2hfeGNuY3JwaUFhSGdn?oc=5",
+      "source": "metrohk.com.hk",
+      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQTXEzWWx0MllXWnZmbHFqQWQwU3FSaGR1TjhJa0tyUUYxMXhlSTNPaGYwRDk0dzRoR25Sd3gxNVlUSDlZVDQyb0p0Tm02X2RzV3dRSUNVZXA4TVZZZ1ZMcWQ1SXNCd3RGaXNvUURWVkJ1eUpkdmZaNHR5eHBRV3pfWWs0UGJIZDIxTU02X3IzUWpYSTYxV2tud1VMb21BaU1EX2ZBUXowLUwwd19aM1JpbjZwRVdIMGZ6a2FNUVBVYnRwNlhuLUlvNXlxYVJyZExiOGxramdyY2hhWUEzRVA4aVp4bW4zTzh6THUxLUdJajhlMFZJX2c2aUszMWdVc2ZMUVVtbGZWTmNNSDJaaVNxeWpDVWZVREZ5SXJpaG5hN09EeHNiTmgzSHJZdTZJYWpPUHktaktiUEYyQXNtd256ckgzUU82Rmdyd0d5OXh0RG41SERtYlMwUldaTXN4bnY5RnU1S3owcTBvMXJCd0RYeHhwRUREeVhCRUZydEsyalpETm5JVTNiaEZ3WQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -443,6 +545,21 @@
       ],
       "source": "經濟日報",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mYU1xUFJuVGlwRVpYUmpUQy1EM21henhOcmplT1lIWXVydjNycldxZ2tUU3c0dGVVVTZ6RmJpdzRGYWNvNDVqMllQaFpQSlJSTkJfUW9VWFhJUdIBX0FVX3lxTE1TWC1EUnN5aTE5eS1VNFVsVkpDdEpLMFNCOVRpMHRKVWxFZEVGcXRsNndrcHZ0TTU4V0xtZjVxdm81RGFuWXA4dkF2dGxGUWg2WThENk1vZjdmM1JnNTFn?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-611de398588e",
+      "date": "2026-12-16",
+      "time": "00:00",
+      "added_at": "2026-12-17 10:44",
+      "title": "生產者價格下跌因汽油價格下滑",
+      "summary": "11月生產者價格錄5個月來首次下跌因汽油價格下滑財經新聞Financial News",
+      "rationale": "與AI產業無直接關聯，未經證實影響",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "AAstocks",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNX2lqYllnTGRKd2tra0QyTFV3Z21RTk11QnNCVmtzU25NWWM4d0dhblp4eUFzRE9aUERBdGFLakQyb1VVeE9jd1pJSEFwZ2NoZHdoQkRRemw0QW9BSmpYUUhDeVNiMHJyMUVZeDRVeW42R3ZaMFRfM1lnQWhiSWJVM1R0cjFMUQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -595,21 +712,6 @@
       "companies": [],
       "source": "CMoney",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zbkVNZHFUWW5Wem9vNGVrcUVPMG1CSGNxN1E3RElyMFM0Vms5c3RBbkpWWG1NVUdubTVjZU95c3JyaWE1VWpwNExWN053OTNsZERiaGhfTF82cFNQNDZXRnRhdG5ORUE?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-66b5c0f8dd09",
-      "date": "2026-12-16",
-      "time": "16:49",
-      "added_at": "2026-12-17 06:53",
-      "title": "美元漲勢持續黃金下行",
-      "summary": "在聯準會押注和伊朗風險背景下，美元漲勢未歇，黃金似乎面臨下行風險",
-      "rationale": "美元走強可能增加AI企業外資成本，屬利空",
-      "category": "重大政治人物與政策",
-      "score": -0.2,
-      "companies": [],
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQU1iZkkzNC13X1ZlWWh5TzJiR2F2WTJCRTdEQ0hWeHhiVUx3LXF4NnhUVl9RWkFpeUs1blgyZVdFbXJaNXFiblFyeWZKRVhlckYyY2trSE1nLVFCbHNZYzlHUDBqaDJsNXhfc2dNX0tUS3hfRm1JR1B6WWpKbC11dVQ4czd3bU1QNlhab3EyT0Z4Q2FfRXZZTVJYWFA3R19MOXZJQkNhM28wb2FfbkZOSzBrRDNHa2lpTVVYOGs3UTFzaElMcm5oNWI1elp0eElSTzZ6eTJtTDdURUd0bUNOYXk5ak9MNGFLNEZHa3h3?oc=5",
       "judged_by": "model"
     },
     {
@@ -1063,21 +1165,6 @@
       "source": "FXStreet",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQmJmSWh3bjZ2QUY4V2VsQ08yazhtNVFCM01xR0hIUlNtUmRFeERmV1NRZ0Y5M09yRWFtWFd0a19nTWNESDFtcjVZR016MW5oWmtQdFpJTkxhRzB3V3RvdDlnVkdQd0E3UnppRENvcEFrTjJIWTBXUXBHZk5EX09mblVIM05uSnhYSjY4ZVJsai1RT1dwZ0ZGRnBBcmVfYzlWZmNISkJWTE5rVEIwWlpTc2FaQkRHUVl0SXYxc2E3SkZQeWFBcWNETEs2ZDZkVnd2dkZ6MDR3Znk5VjF6dFU4SG9penZMTTZf?oc=5",
       "judged_by": "model"
-    },
-    {
-      "id": "rss-cdf49b586cef",
-      "date": "2026-12-16",
-      "time": "17:49",
-      "added_at": "2026-12-16 23:28",
-      "title": "歐元疲軟影響AI相關投資",
-      "summary": "歐元區PMI初值數據疲軟後，歐元跌至21個月新低",
-      "rationale": "略偏空：歐元區PMI疲軟、歐元跌至低點反映景氣轉弱，對AI需求與資金面屬間接利空。",
-      "category": "各國金融體系",
-      "score": -0.2,
-      "companies": [],
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNjBIWVg0eGliLTlYaFZEWTNNTXI4QlF2TjVrUm1LLTlsVmNJdjRaM2NNbGJiLVZqRkVYb09mREVwNkg4MXcwZjhtUUhhOW5IYTFINDcyY1RaQUlIQU5mdjNxR3hicE1fc0k0OEliUWxrYzFFcGRJQk9TN2xzbUhaUnlQNWxkdjJIbzVjdnpBYzlRbnJUcVFwZzVCSHhZa1RXbzJTV202SkNLVGdBc3JiQkZpVzY?oc=5",
-      "judged_by": "muse"
     },
     {
       "id": "rss-b663c976a47b",
@@ -1598,20 +1685,6 @@
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tdjRsMWlaVUc3a2huanNMaGRGcFNvN0pCR2JkSEpzU3BZc3k3c252SmFVX18yUlRsSFRZVnNhYzFIMV8ybm9NLUlCOUttUjhOaGFXMXN3?oc=5"
     },
     {
-      "id": "rss-a130d45995eb",
-      "date": "2026-12-16",
-      "time": "07:30",
-      "added_at": "2026-12-16 15:27",
-      "title": "金價反彈至3,700美元上方",
-      "summary": "儘管市場押注美聯儲加息，金價仍反彈至3,700美元上方。",
-      "rationale": "中性偏空：加息押注壓抑成長股估值，金價走強也反映避險需求未退。",
-      "category": "統計數據",
-      "score": -0.2,
-      "companies": [],
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNLWZRZGpMTThQc24xeElaR3QzWVZRbGVMT0tYeUtQMmsyZm9WZ2JtcnI3Q3ZWaVR1VXU1VXg3cXduazAxSHVES3U4blhmSjdQaU0yMHRiR2k3VFd1bkw2eWZ0MUtmc0daZExsMXhVaExhMlRGNXpzMXg3NVdaVnYwRTdBc3l0ZzZ2Q0VoaDExSGpUTW9YRWt2NUZOSjB2NkIzcjhFYWNvbkNHdUVraXBEZVY4dlpTUlR1bGJOVlZ1V3Bfa1hESUtES2tBYTk?oc=5"
-    },
-    {
       "id": "rss-fa50489498e4",
       "date": "2026-12-16",
       "time": "14:01",
@@ -1682,20 +1755,6 @@
       "companies": [],
       "source": "蕃新聞",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GZEFXMHJ1c1hnWHFBS2x4dFR5Zk9GU3hkb01wcTZuZ1JBYWgzczNMLXVIQ19xYWhIWUxVU2N5b2F6MVFBSllKS0lwWUk4SVRYQkE?oc=5"
-    },
-    {
-      "id": "rss-b027799d4dbf",
-      "date": "2026-12-16",
-      "time": "13:29",
-      "added_at": "2026-12-16 14:14",
-      "title": "AI重塑智財管理，企業兼顧應用與風險",
-      "summary": "AI浪潮重塑智財管理，德勤商務法律提醒企業兼顧應用與風險。",
-      "rationale": "中性偏多：智財管理受重視有助AI商用秩序，但合規成本與侵權風險同步上升。",
-      "category": "其他",
-      "score": 0.2,
-      "companies": [],
-      "source": "udn",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MRHFWQjdvRmJkVlRreDFhTW5QQUtua0VmWDBaRWRZajk2WTRZaEZ6U2JlNmFlTy1wVWtSNGR1dk42dV9mSHBIV19GRUk2VUFw0gFWQVVfeXFMT1hYcldER0FoNTVRZmZ5THRVMmxoN0I0aUlsN0FBNHhtVlFHVzhZZ2RORUo1QkhhbW9vRnJQTkxVaFA4Z1FwZTZjT3VJUUhjQWVxN2J4ZGc?oc=5"
     },
     {
       "id": "rss-a3cf894a7641",
@@ -1997,20 +2056,6 @@
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE16SnlWMUxQMHBnVkNlbWtTRk1td3hxMUM3YjZ0Q3kxVk9tejc1SUIzUUZxVFpDY19KUGIzdkRyYmVCVFZTQVdUanFwSGZsQQ?oc=5"
     },
     {
-      "id": "rss-1b4ac13ca8be",
-      "date": "2026-12-16",
-      "time": "07:49",
-      "added_at": "2026-12-16 08:46",
-      "title": "AI引爆資訊產業兩極化，併購面臨分水嶺",
-      "summary": "AI發展引爆資訊產業兩極化，企業併購與供應鏈面臨策略分水嶺。",
-      "rationale": "中性偏空：產業分化使弱勢企業淘汰與整合壓力升高，龍頭集中度上升。",
-      "category": "財報與資金流",
-      "score": -0.2,
-      "companies": [],
-      "source": "SUN MEDIA",
-      "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxNT0JDeXBTbFRlaDBCcHpEQWVzdjZUY1RCTVFJN2NveW4tRzg5NzFTQ1dOdk1WdVVhbml1Q3MzRnMzdUY3a2NCSmNLLUZWek5ORVJDVDZpb3hqeDBSMV9YUWdSaGt0dWRGQ0haYWlkemxDN0xnYmZEQUp4eEh2NndhRUdkMmFKTlZkZmFRbDU0OU01M3ZxeFBUSHFFaFJjVFNkVjVjRXlqeThyaTMxZFg2WG1GalBPMUJXTloyU190N2JYWXFnV0ktZ0dCSXZyU2lYWnRDMHMwemx0OTBmenBIbkh5ZkNqVmZCX19IXzRGaldTRnZOU0xKVUtrNkM4c1hPZFktNlRrOThwSUpra0dlZ0lJX0p6TnM1RS1PUlBXeWNFY3Fhd3V0Xy00X1I1UXU5LWVaNjFXVHZVWEo5RTJISHk2XzgteElTWjJyaDhaZXdLR0xjLXZ1a28wMjNsd3IyTHJoQ1Z5UjlkanRod2d0SE01RTV2ckxBaEV5T2hUMzRSdEJqQklad0tvNE5ZbHY2d21nQVpXeVdqX0doc1UxdmlB?oc=5"
-    },
-    {
       "id": "rss-e06961e0d159",
       "date": "2026-12-16",
       "time": "04:10",
@@ -2189,22 +2234,6 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZExKMTh4MzJUT0ZXX25MZDJWaUREeUViWWJadTRldERyY1NQVXlKaVMwYWFyS01nTjI3SHVSZjhxVGFnMEVKWjhSSmJOVmNOLUpqQkhXbU5pNlVZbzk0dGdlZFg4NEVxRkRudUhaYnJYV2oySTAwYWJudzhSYjJDYVk3cElzUQ?oc=5"
     },
     {
-      "id": "rss-9107ccceb734",
-      "date": "2026-12-15",
-      "time": "19:20",
-      "added_at": "2026-12-16 15:27",
-      "title": "Anthropic 373億解禁前，華爾街看多幣圈做空",
-      "summary": "Anthropic 373億解禁前夜，華爾街集體看多，幣圈重倉做空。",
-      "rationale": "中性：機構看多與做空部位對峙，解禁賣壓與估值支撐拉鋸，方向待市場驗證。",
-      "category": "財報與資金流",
-      "score": 0.0,
-      "companies": [
-        "Anthropic"
-      ],
-      "source": "PANews",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSUswTm8tbnNWRXpuOGUyYURoU2JiRTVTVjFwVFFoNGVZWVBoQW8zZ1ZlN3JlS3JZSVZmYmoycFU1M25NaHVLUFUwT2xDQzdaRXpoNk1qQUp1a3V2N1NXYWVna3JrenAzZHNKVTd0NjNmNkZGWllRZ3BGdmlMMG9jbVNPdzJ2Zw?oc=5"
-    },
-    {
       "id": "rss-cac1389f45c3",
       "date": "2026-12-15",
       "time": "16:52",
@@ -2233,20 +2262,6 @@
       "companies": [],
       "source": "中華民國總統府",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMM19PcXVsbTIzMmpUMUFhblFXUDNHRXA4akhNRXJJRUtrMF8tNzFCNTRpeVVXeG41NkZfWVN4YTR3OWhmaFBNaEVZWTNjWElY?oc=5"
-    },
-    {
-      "id": "rss-dd9a4766c630",
-      "date": "2026-12-15",
-      "time": "22:46",
-      "added_at": "2026-12-16 13:29",
-      "title": "美參議員提草案嚴管AI，高層恐面刑責",
-      "summary": "美國參議員提草案嚴管AI，釀嚴重危害時高層恐面臨刑責。",
-      "rationale": "利空：監管與刑責風險升高，AI公司合規成本與產品推出速度受壓。",
-      "category": "重大政治人物與政策",
-      "score": -0.7,
-      "companies": [],
-      "source": "PChome Online 新聞",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR09sV1F0eUZ3c09zb0thaHhkRDNlMW0wZ21pR0RNNFFmM2UySE93MG9oaVhXaHI4YlYyaVRXV3lBNEtnVk9UMmxoZ1RobnppRXdDQ1VsNENHQkp3dW4tYWZHRXJrR0FOZXJzOE1NM1RKQXlMdTN6Z25lN29qQm5TWmYtd2NNUm9PV2VnWg?oc=5"
     },
     {
       "id": "rss-a2146642a34a",
@@ -2423,20 +2438,6 @@
       "companies": [],
       "source": "風傳媒",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1sOFRmRDB5Qm9FS2FEeU43OTdJeXFlNl94TzROR1RYOXNQc08zdUV3bk9FSEp0Q3V1MGJtYlZZQVQ5eTlkbUtuYjRZbWJuQQ?oc=5"
-    },
-    {
-      "id": "rss-ed0136fb0977",
-      "date": "2026-12-15",
-      "time": "09:00",
-      "added_at": "2026-12-16 05:07",
-      "title": "路博邁談核心債券2027分散作用",
-      "summary": "路博邁投信投資長探討核心債券在2027年能否發揮分散投資組合的作用。",
-      "rationale": "中性。屬資產配置觀點，未帶來利率或信用市場新數據。",
-      "category": "各國金融體系",
-      "score": 0.0,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE01REtZOWk3cUo2bWxnTVNNdU1neUtTdVYtMnlKdjNUZU5KNERlZ3FIUzVLVFFBcWJ0UUl0SVBYS0RQUHUzUGJienl2dUkwTDQ?oc=5"
     },
     {
       "id": "rss-64fe9d01b75b",
