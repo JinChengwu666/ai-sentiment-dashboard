@@ -303,7 +303,7 @@ function renderMorning(d){
   if(!r || !(r.article||r.events_text)){ sec.hidden=true; return; }
   sec.hidden=false;
   $("#morningDate").textContent = r.date ? `・${r.date}` : "";
-  $("#morningWindow").textContent = r.window ? `涵蓋 ${r.window}` : "每日 09:00 更新";
+  $("#morningWindow").textContent = r.window ? `涵蓋 ${r.window}` : "每日約 08:00 更新";
   $("#morningHeadline").textContent = r.headline || "";
   const article = r.article || [r.events_text,
     ...["us","jp","kr","tw"].map(k=>r.markets?.[k]?.text).filter(Boolean),
