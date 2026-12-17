@@ -322,8 +322,8 @@ function renderTrend(events){
       tooltip:{...ecTip,trigger:"axis",
         formatter:ps=>{const p=all[ps[0].dataIndex];
           return `${p.day.slice(5).replace("-","/")} 平均 ${fmt(p.score??0)}・${p.n} 件`;}},
-      grid:{left:24,right:30,top:36,bottom:4,containLabel:true},
-      xAxis:{type:"category",boundaryGap:false,
+      grid:{left:8,right:36,top:36,bottom:4,containLabel:true},
+      xAxis:{type:"category",boundaryGap:true,
         data:all.map(p=>p.day.slice(5).replace("-","/")),
         axisLine:{lineStyle:{color:"#cbbd9d"}},axisTick:{show:false},
         axisLabel:{...ecAxisLabel,fontSize:13,
