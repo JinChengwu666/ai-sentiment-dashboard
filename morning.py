@@ -33,6 +33,15 @@ MAX_EVENTS = 20          # 早報取材事件上限（依影響強度）
 PER_CATEGORY_CAP = 10    # 單一分類上限，避免單一題材洗版
 
 try:
+    from update_data import TW_ALL, TW_ALIASES
+except Exception:  # update_data.py 不在旁邊時退回常用台股名單（僅供點名檢查）
+    TW_ALL = {n: "" for n in (
+        "台積電", "鴻海", "聯發科", "廣達", "緯創", "台達電", "日月光", "聯電",
+        "華碩", "技嘉", "微星", "研華", "智邦", "奇鋐", "雙鴻", "世芯", "創意",
+        "緯穎", "和碩", "欣興", "聯詠", "瑞昱", "中華電", "富邦金", "國泰金")}
+    TW_ALIASES = {}
+
+try:
     from judge import SIMPLIFIED, is_pending
 except Exception:  # judge.py 不在旁邊時退回最小檢查
     SIMPLIFIED = set("这们为国时过进远运还对开关闭门问间图团圆园场坏块网页现观规视觉频类项顺须顾预领头买卖实宝将专属层岁岛广庆应张强归当录忆忧怀态总链锁销锋锐错键长么个万亿仅从价众优会伟传伤伦体余债倾储儿兑党兰关兴养内册写军农冲决况冻净凉减凤凭凯击刘则刚创删剂剑剥剧劝办务动励劲劳势区医华协单卖卢卧卫却厂厅历厉压厌厕厦厨县参")
@@ -289,6 +298,68 @@ def index_lines(indices):
     return lines
 
 
+def hot_lines(data):
+    """台股成交金額前10素材（個股/ETF）；無資料回空清單，不編造。
+    相容舊 tw_hot 熱門榜欄位（新欄位 tw_turnover_top10 優先）。"""
+    items = ((data.get("tw_turnover_top10") or {}).get("items") or [])[:6]
+    if items:
+        parts = []
+        for i in items:
+            seg = f"{i.get('name','')}（{i.get('code','')}"
+            if i.get("industry"):
+                seg += f"，{i['industry']}"
+            if i.get("value_yi") is not None:
+                seg += f"，成交{i['value_yi']}億"
+            if i.get("chg_pct") is not None:
+                seg += f"，漲跌{i['chg_pct']:+.2f}%"
+            parts.append(seg + "）")
+        return ["台股成交金額前10大（盤後成交值排名，含ETF，供個股段挑選點名對象）："
+                + "、".join(parts) + "。"]
+    items = ((data.get("tw_hot") or {}).get("items") or [])[:8]
+    if not items:
+        return []
+    parts = []
+    for i in items:
+        seg = f"{i.get('name','')}（{i.get('code','')}，{i.get('label','')}，近3天提及{i.get('n',0)}件"
+        if i.get("value_yi") is not None:
+            seg += f"，成交{i['value_yi']}億"
+        parts.append(seg + "）")
+    return ["台股熱門榜（近3天熱議利多標的，供個股段挑選點名對象）："
+            + "、".join(parts) + "。"]
+
+
+def rotation_lines(data):
+    """資金輪動素材（判讀句＋流入/流出前段）；無資料回空清單，不編造。"""
+    sr = data.get("sector_rotation") or {}
+    items = sr.get("items") or []
+    if not items:
+        return []
+    inflow = [i for i in items if (i.get("delta_pp") or 0) > 0.05][:4]
+    outflow = [i for i in reversed(items) if (i.get("delta_pp") or 0) < -0.05][:4]
+    lines = []
+    if sr.get("verdict"):
+        # 判讀句尾段含占比%數字，台股分析段禁寫%，餵素材前先去掉數字句
+        verdict = re.split(r"[；;]", sr["verdict"])[0]
+        lines.append(f"台股資金輪動（證交所類股成交占比變化）：{verdict}。")
+    if inflow:
+        lines.append("資金流入類股：" + "、".join(i["name"] for i in inflow) + "。")
+    if outflow:
+        lines.append("資金流出類股：" + "、".join(i["name"] for i in outflow) + "。")
+    return lines
+
+
+def named_tw_stocks(text):
+    """台股分析段點名的台股公司（對照表名稱比對，別名歸一，長名優先遮罩）。"""
+    found, masked = [], text or ""
+    for name in sorted(list(TW_ALL) + list(TW_ALIASES), key=len, reverse=True):
+        if name and name in masked:
+            canon = name if name in TW_ALL else TW_ALIASES.get(name)
+            if canon and canon not in found:
+                found.append(canon)
+            masked = masked.replace(name, "　" * len(name))
+    return found
+
+
 def event_lines(events):
     return [f"[{e.get('date','')[5:]} {e.get('time') or ''}][{e.get('category','')}]"
             f"{e.get('title','')}（{e.get('score',0):+.1f}）{(e.get('rationale','') or '')[:60]}"
@@ -408,12 +479,15 @@ def build_report(data, now=None):
     bear = sum(1 for s in scores if s < -0.3)
     stats = (f"前24小時共{len(pool)}件已判讀事件，利多{bull}件、利空{bear}件、"
              f"平均影響分{avg:+.2f}（正數利多、負數利空）。")
-    allowed = allowed_numbers(ev_lines + idx_lines + chip_lines + [stats])
+    extra_lines = hot_lines(data) + rotation_lines(data)
+    allowed = allowed_numbers(ev_lines + idx_lines + chip_lines + extra_lines + [stats])
     window = (f"{(anchor - timedelta(hours=24)).strftime('%m/%d %H:%M')} 至 "
               f"{anchor.strftime('%m/%d %H:%M')}（台北時間）")
     base = (f"早報日期 {anchor.strftime('%Y-%m-%d')}，涵蓋 {window}。\n{stats}\n"
             "指數行情（統一為各市場前一交易日收盤）：\n" + "\n".join(idx_lines) +
             "\n台股籌碼（證交所盤後，僅供台股內文使用）：\n" + "\n".join(chip_lines) +
+            ("\n台股成交金額前10大與資金輪動（僅供台股分析段參考）：\n" + "\n".join(extra_lines)
+             if extra_lines else "") +
             "\n\n重要事件（影響分正數利多、負數利空）：\n" + "\n".join(ev_lines))
 
     # 單次生成整篇晨報（避免 3 次呼叫重複處理長 prompt，Actions 10 分鐘內完成）
@@ -437,6 +511,12 @@ def build_report(data, now=None):
             print("morning: 文章出現已取消的舊節名，不合格")
             return None
         tw_sec = article.split("【台股分析】", 1)[-1]
+        # 軟檢查：台股分析段至少點名 2 檔不同台股（prompt 要求 3 檔，
+        # 把關門檻放寬到 2 檔避免誤殺；只圍繞單一公司視為不合格退回重寫）
+        named = named_tw_stocks(tw_sec)
+        if len(named) < 2:
+            print(f"morning: 台股分析段只點名 {named}，個股太單一，不合格")
+            return None
         if re.search(r"[+\-−]?\d+(?:\.\d+)?\s*[%％]", tw_sec):
             print("morning: 台股分析段寫了漲跌%數字（圖表已有），不合格")
             return None
@@ -458,8 +538,8 @@ def build_report(data, now=None):
               "【昨日主軸】以台灣、美國科技股大環境為主軸，分析美股與台股：串連最關鍵的一兩條主線、因果與資金流向，多寫科技發展與權值股動向（如輝達、台積電、博通、微軟等AI與半導體權值股的訂單、財報、擴產與股價反應），給明確判斷；不寫指數漲跌%數字，只用收紅、收黑、走強、走弱等方向詞；"
               "【台股分析】專注台灣科技股在今早發布之前的走勢、與台灣個股的關係和新聞，從技術層面與新聞層面探討走勢與判斷，不得出現「盤中」二字，也不得寫指數單日或近5日漲跌%數字（圖表已有），只用收紅、收黑、走強、走弱、連漲、連跌等方向詞。"
               "分三到四個短段落，每段以小標開頭（走勢面：／個股與供應鏈：／籌碼面：／判斷：）："
-              "走勢面寫台灣加權與科技權值股近期走勢方向與強弱（依提供的單日與近5日方向判斷趨勢是延續、反彈或轉弱，不寫%數字）；"
-              "個股與供應鏈寫台積電等權值股及供應鏈個股動向、與美股科技股的連動、相關新聞事件對個股的影響，證據不足就明說；"
+              "走勢面寫台灣加權與科技權值股近期走勢方向與強弱（依提供的單日與近5日方向判斷趨勢是延續、反彈或轉弱，不寫%數字），可引用資金輪動的類股方向（資金由哪些類股流出、轉向哪些類股，只寫方向與類股名，不抄成交占比或百分點數字）；"
+              "個股與供應鏈段至少點名 3 檔不同台股公司（依事件與台股成交金額前10大素材挑，如台積電、鴻海、聯發科、廣達、緯創、台達電、日月光、智邦、奇鋐等），不得整段只圍繞單一公司；寫各權值股及供應鏈個股動向、彼此與美股科技股的連動、相關新聞事件對個股的影響，證據不足就明說；"
               "籌碼面寫外資連買或連賣、5日合計買超或賣超、融資增減的意涵，籌碼資料暫缺時不寫籌碼數字；"
               "判斷段給技術面與新聞面綜合判斷和後續觀察點，語氣保留。技術面只能用提供的指數方向、近5日走勢與籌碼推論，不得編造均線、支撐壓力價位、成交量等未提供的數字。"
               "文章結尾提醒僅供參考、非投資建議）、"
