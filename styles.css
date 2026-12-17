@@ -532,3 +532,55 @@ body{background:
 #twTurnoverCard.is-empty{align-self:start}
 .turnover-empty{margin:10px 0 4px;padding:18px;border:1px dashed var(--line);
   border-radius:18px;text-align:center;color:var(--muted);font-weight:700;background:rgba(255,253,248,.6)}
+
+/* ===== 排版多元化：數據大字條 / 圖文交錯 / 卡片牆 / 大留白節奏 ===== */
+.wrap{padding-bottom:90px}
+.card{margin-top:34px}
+.grid{margin-top:34px;gap:26px}
+.photo-banner{margin-top:52px;height:280px}
+.banner-circuit{background-image:linear-gradient(90deg,rgba(43,37,28,.5),transparent 58%),var(--img-circuit)}
+/* Hero 後數據大字條（咖啡站 10K+/4.8★/3 Locations 式） */
+.stat-strip{display:grid;grid-template-columns:repeat(4,1fr);max-width:980px;margin:6px auto 0;
+  padding:34px 10px 8px;text-align:center}
+.stat{padding:6px 12px}
+.stat+.stat{border-left:1px solid var(--line)}
+.stat strong{display:block;font-size:clamp(2rem,4.6vw,3.1rem);font-weight:900;line-height:1.05;color:var(--ink);letter-spacing:.01em}
+.stat span{display:block;margin-top:8px;font-size:.82rem;font-weight:800;letter-spacing:.28em;color:var(--muted)}
+.stat.bull strong{color:#b4552d}.stat.bear strong{color:#5f7a52}
+/* 晨報圖文左右：右欄頂部加資料中心小圖 */
+.morning-side::before{content:"";display:block;height:150px;border-radius:24px;
+  background:linear-gradient(180deg,transparent 55%,rgba(43,37,28,.35)),var(--img-dc) center/cover no-repeat;
+  box-shadow:0 16px 36px rgba(74,60,40,.18)}
+.morning-card{padding:40px 42px 30px}
+.morning-layout{gap:40px}
+/* 資金輪動：山巒日出圖背景段（淺色罩保圖表可讀） */
+#rotation{background:linear-gradient(180deg,rgba(255,253,248,.88),rgba(247,242,233,.93) 62%),var(--img-sunrise) center 18%/cover no-repeat;
+  padding:40px 42px 36px}
+#rotationChart .ec-chart,#rotationChart svg{background:rgba(255,253,248,.72)}
+/* 成交前10卡片牆感：每列獨立小卡、hover 浮起 */
+#companies{display:grid;gap:10px;margin-top:14px}
+#companies .company{background:rgba(255,253,248,.85);border:1px solid rgba(255,255,255,.7);
+  border-radius:20px;padding:13px 16px;box-shadow:0 8px 22px rgba(74,60,40,.07);
+  transition:transform .3s cubic-bezier(.22,1,.36,1),box-shadow .3s}
+#companies .company:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(74,60,40,.13)}
+/* 總覽/市場大留白段 */
+#overview{margin-top:40px}
+#markets{padding:40px 42px}
+.stance-grid{gap:30px}
+#events{margin-top:34px;padding:36px 38px}
+.footer{padding:34px 38px}
+.js-anim .stat-strip,.js-anim .photo-banner{opacity:0;transform:translateY(26px);
+  transition:opacity .8s cubic-bezier(.22,1,.36,1),transform .8s cubic-bezier(.22,1,.36,1)}
+.js-anim .stat-strip.in,.js-anim .photo-banner.in{opacity:1;transform:none}
+@media(max-width:760px){
+  .card{margin-top:22px}.grid{margin-top:22px;gap:18px}
+  .photo-banner{margin-top:34px;height:180px}
+  .stat-strip{grid-template-columns:repeat(2,1fr);gap:22px 0;padding:26px 4px 4px}
+  .stat:nth-child(3){border-left:0}
+  .morning-card{padding:26px 20px 20px}
+  .morning-side::before{height:120px}
+  #rotation,#markets,#events{padding:26px 20px}
+}
+@media (prefers-reduced-motion:reduce){
+  .js-anim .stat-strip,.js-anim .photo-banner{opacity:1;transform:none}
+}
