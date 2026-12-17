@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 02:42",
+  "updated_at": "2026-12-18 03:27",
   "range": {
     "start": "2026/12/14",
     "end": "2026/12/18"
@@ -14,6 +14,38 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-5eaf6f10cf52",
+      "date": "2026-12-18",
+      "time": "03:22",
+      "added_at": "2026-12-18 03:27",
+      "title": "美國限制對華AI晶片高階技術轉移",
+      "summary": "美國財長劃定對華AI晶片出口紅線 限制高階技術轉移",
+      "rationale": "限制對華AI晶片技術轉移，提升技術自主與供應鏈安全，利多AI產業",
+      "category": "重大政治人物與政策",
+      "score": 1.0,
+      "companies": [],
+      "source": "Singtaousa",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaHotc2w5NGRaNFZfTFB5d21CU1ZEcVJ4cV9CN1Nab0RYM2ZwU2ZhTnR4LUltYlFhaUY5NnBpQ0RtZ0d0eFVDcXNKSnpyQjl1NF9sNHd5Q0s0aEVXclVTb1M5TTdLazMwVTFhWHUybHVJZGl4UzU4WF84cm4tMzZ3bU5CNA?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-cffe5ccd7f75",
+      "date": "2026-12-18",
+      "time": "02:07",
+      "added_at": "2026-12-18 03:27",
+      "title": "傳輝達重大危機PwC考慮辭職",
+      "summary": "Re: [新聞] 輝達又爆重大危機？傳PwC考慮辭掉會計職- 看板 Stock",
+      "rationale": "未經證實之重大危機傳聞，可能影響輝達營運穩定性",
+      "category": "財報與資金流",
+      "score": -0.5,
+      "companies": [
+        "輝達"
+      ],
+      "source": "ptt.cc",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE56cVowcFdNM0hSNXV4M3ZrMWFzc3ZoY3VmaWVpNlI4Wm1JbXpGdlZTaFd5ekNqUEZWcVJOVHBZbzlvLTBkaE5MemdTcmZFY21UdHNaMXB3RUFiNWhmUEVUdHhB?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-0db417fb3b34",
       "date": "2026-12-18",
@@ -84,6 +116,114 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-2cf51df2749e",
+      "date": "2026-12-17",
+      "time": "16:13",
+      "added_at": "2026-12-18 03:27",
+      "title": "央行升息護盤國安基金銀彈吃緊",
+      "summary": "央行升息半碼「護盤血壓飆」擬增銀彈2／國安基金「銀彈吃緊」規模增到1兆？ 阮清華：護盤到高血壓",
+      "rationale": "升息增加企業負債壓力，銀彈吃緊反映資金緊張，利空產業",
+      "category": "各國金融體系",
+      "score": -0.8,
+      "companies": [],
+      "source": "鏡新聞",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tWTQ2RldGeWJvREFfdktZY2dFamtzM05CUHotTHRfeU44ZFFfZWotLW5Lc0xCUUdQWl8xZUp1cXJXWDRoTjlDeUU4bHkxUnFHak9WLXE5M2o?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-9112275e25da",
+      "date": "2026-12-17",
+      "time": "11:06",
+      "added_at": "2026-12-18 03:27",
+      "title": "國安基金增銀彈 支持1兆2兆晶片投資",
+      "summary": "國安基金增銀彈！學者贊成1兆可行、2兆不嫌多 並可檢視這些條件 | 股匯投資 | 財經",
+      "rationale": "國安基金加大晶片投資，顯示政策支持與產業擴張，利多AI產業發展",
+      "category": "各國金融體系",
+      "score": 1.1,
+      "companies": [],
+      "source": "NOWnews今日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5keF9LUUVQaDBjTUpIUjdqS1JCVnNoT28zSzRfeWNyN2wxQ0lIbDVYa3ZYcW1yLVdzbWxydDJPbG1sbVNjVlpidFlIMXQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-31601d46571c",
+      "date": "2026-12-17",
+      "time": "17:38",
+      "added_at": "2026-12-18 03:27",
+      "title": "央行鬆綁豪宅限貸門檻",
+      "summary": "央行最新理監事會再度鬆綁多項房市管制，其中最受到關注的就是長達12年沒有變動的高價住宅（豪宅）限貸令，這次竟然全數將門檻拉高1千萬元，且刪除自然人第二戶房貸成數管制措施，房產業者指出，此舉就像是央行在聖誕節前夕對房市發送聖誕禮物，預期對房市多少有提振作用。. 此次央行鬆綁的房市管",
+      "rationale": "房市政策調整，與AI產業無直接關聯，屬中性",
+      "category": "各國金融體系",
+      "score": 0.0,
+      "companies": [],
+      "source": "自由財經",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5676022",
+      "ptt_push": "37",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-01a747bb2f7c",
+      "date": "2026-12-17",
+      "time": "10:38",
+      "added_at": "2026-12-18 03:27",
+      "title": "美議員調查輝達晶片流入台灣等地",
+      "summary": "盧特尼克作證前出招！美議員查輝達晶片是否流入解放軍台、韓等10地納調查- 國際",
+      "rationale": "美調查晶片外流，升高出口管制與政治壓力，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -1.5,
+      "companies": [
+        "輝達"
+      ],
+      "source": "中時新聞網",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ySEFGZFVsTHViaS1IUVNoY29qeWEwM0xrcFc3RjJWaUVmMk42bmR3M2g1Sm5QdDBmSFJ0LTI3VGFNUUJVRVY2YjVRWk9fUHdTaHZOWGxUMTJ5aEFpNWpjclU3cFZKX3NDcGxoOVdB?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-008890681696",
+      "date": "2026-12-17",
+      "time": "23:00",
+      "added_at": "2026-12-18 03:27",
+      "title": "禾伸堂受惠AI電源供不應求",
+      "summary": "【即時新聞】禾伸堂受惠AI電源升級供不應求，股價爆量直奔368.5元漲停板",
+      "rationale": "AI電源需求暴增，供不應求，顯示產業擴產與訂單成長，利多",
+      "category": "財報與資金流",
+      "score": 1.5,
+      "companies": [],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUzlJSFpsU01FMUNYbjRpdkRURjQycnpRdkg5WW1FLWVpSmZPOUx5RnF5dXVyWUkxNl9DMEJxZWduNjgzYlpCWThmX0cwV3ExbFR3QTd5YkxmUVJwNWZPQ3JLRlUtcEh5WF9Fei10SE9lWklKcEM3MjhMSnFra29YbWNXTXV3dXFpM1lQM0JTdkg?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-c9826e381281",
+      "date": "2026-12-17",
+      "time": "15:59",
+      "added_at": "2026-12-18 03:27",
+      "title": "台股爆漲外資賣超後市緊盯4指標",
+      "summary": "台股爆漲1400點 外資竟賣超 法人：後市緊盯4指標",
+      "rationale": "外資賣超顯示資金調度不穩，反映市場信心動盪，屬信用擴張風險",
+      "category": "財報與資金流",
+      "score": -0.2,
+      "companies": [],
+      "source": "東森電視",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GbHRYcXJGdmcxb0g3NXp5OUt3NUZESVRnaEkxaW9FcTJNUERuSVZjYTJDUDdvYnNLRUtIWlY5QlRwTGE4RVN3dElTWkZWVkJIeGNBcnBB?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-4369051381cd",
+      "date": "2026-12-17",
+      "time": "07:43",
+      "added_at": "2026-12-18 03:27",
+      "title": "川普提出增加對中晶片出口",
+      "summary": "[新聞] 川普：增加對中晶片出口- 看板 Stock",
+      "rationale": "出口政策調整可能引發地緣衝突，增加供應鏈不確定性，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -1.2,
+      "companies": [],
+      "source": "ptt.cc",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RcEk4QkdfZThkNVk5X0lmTDVMdzZ5d1MwR2Qtc1FEeko5TXFJRi03WGY4Q3dtOU9FSHBnRjJYVVU5RHIzc2wxYnZZRmx5ZXpTeW9WQmdGcXhDYnRnSU9jNjRR?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-ptt-ee422d7cc30d",
       "date": "2026-12-17",
       "time": "18:33",
@@ -115,21 +255,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-fe60cc7d3c58",
-      "date": "2026-12-17",
-      "time": "16:05",
-      "added_at": "2026-12-18 02:41",
-      "title": "國安基金護盤股市壓力大",
-      "summary": "「我的血壓往上飆」: 國安基金操盤手稱此次護盤台灣股市特別難",
-      "rationale": "涉及股市操盤與政策護盤，未直接影響AI產業基本面",
-      "category": "各國金融體系",
-      "score": 0.0,
-      "companies": [],
-      "source": "Yahoo 財經",
-      "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxPems3VFhxVDM1NUhTQWQzSjYwc3U3MDJwazJtNkpSSzdmTUFtZXM3dmVVclNva0NrbVI0SDVPRTY3blZ6VXBQZUZwcEh5TGhBajBpcTctWlJRVG9EMlZQeXdOVzRSeW03WG9qdUFTRUdPeDlodFVFRHI5NVY2Nk13UnVCNTZWck1yMF9jbElFLUtSbHJyeE9kVTVmSjNYZy1Od3M2Mm5iWTRoZlJzS1pUYUxwZjYwTzlTaGx1eENxRWd0ZmUxUzNMNVZrVTA5ZXlma3NNRzdoWXZzc1BUNC02OEpxR3V2WmI3NjZZVzRHNEI2T3ZEVktSMmxKa2Z2eU5ySGU0S0Z4TFBiSmhoclJIRXBQSUlkNWFaT1FJTW92U0pORE1JYzdPSWNEMWRrd203Z2NCNExLRWFlLU9HY0VuLVhocy1XMDAxS1BhbUxhX3BQNlQxR1dKc000eGRFOEdrWjkzOGtGUWhlNkptckI1WVVEQWNmRWhpbHpsSnRueEM5ZDMtbHFwWWJNdnFYb0g0X044VjROSQ?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-1d590d8f3943",
       "date": "2026-12-17",
       "time": "13:59",
@@ -147,21 +272,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-87c19b1ade7c",
-      "date": "2026-12-17",
-      "time": "13:27",
-      "added_at": "2026-12-18 02:41",
-      "title": "Graham Capital談AI與市場波動",
-      "summary": "Graham Capital 談總體投資、AI 與市場波動｜Goldman Sachs: Great Investors",
-      "rationale": "提及AI與市場波動，顯示投資者對AI產業仍具關注與正面評價",
-      "category": "財報與資金流",
-      "score": 0.5,
-      "companies": [],
-      "source": "BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE91QS1HY1M5NEEzZEs5RUNxanlnbFdJamJIZWZZMm5ZWDRUZlVUUElUaGxZSGk5cE1zcThCenB4UG03TFNYYmp0WXpfZ24xazZzVVdwZS1remxyNXlIbF8zS3Q1Zw?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-cbb455500335",
       "date": "2026-12-17",
       "time": "11:00",
@@ -174,6 +284,21 @@
       "companies": [],
       "source": "風傳媒",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB2c0dxSy01V240aVg0ZlpGOUpuOFZhRWFTSm04VmJBUFdqSTQ1RndkT0k1dmFuNVp4ai15MlhLNnRmWmpUV1JwM0dndExwUQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-87c19b1ade7c",
+      "date": "2026-12-17",
+      "time": "13:27",
+      "added_at": "2026-12-18 02:41",
+      "title": "Graham Capital談AI與市場波動",
+      "summary": "Graham Capital 談總體投資、AI 與市場波動｜Goldman Sachs: Great Investors",
+      "rationale": "提及AI與市場波動，顯示投資者對AI產業仍具關注與正面評價",
+      "category": "財報與資金流",
+      "score": 0.5,
+      "companies": [],
+      "source": "BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE91QS1HY1M5NEEzZEs5RUNxanlnbFdJamJIZWZZMm5ZWDRUZlVUUElUaGxZSGk5cE1zcThCenB4UG03TFNYYmp0WXpfZ24xazZzVVdwZS1remxyNXlIbF8zS3Q1Zw?oc=5",
       "judged_by": "model"
     },
     {
@@ -313,21 +438,6 @@
       "companies": [],
       "source": "Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wVENaRzZTUktTZm4yZkhEOHpuVHpKSXZkaEU0QTNQdFJtU0xjNnd3QnpCeURuRVlTQWhhTVVwcDlqMGtsYzlBVXdPSWRLRHRYbWhDeFl6RHZPRzJ6c0RsS2ZOaHNnTmVYS1IxQ1FrVkNNUmVwbFFja09xSVJIOHc?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-b1a26f691d94",
-      "date": "2026-12-17",
-      "time": "15:04",
-      "added_at": "2026-12-18 01:55",
-      "title": "國安基金修法不應僅護盤",
-      "summary": "【張其祿專欄】國安基金修法，不應只是增加護盤銀彈",
-      "rationale": "無實質產業影響，屬政策討論，無直接關聯",
-      "category": "各國金融體系",
-      "score": 0.0,
-      "companies": [],
-      "source": "Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOTzk3SVhBNzV5dFNQeTBuMjVLd2YtUDgwRUdUTTNDaEdFZTd4RTZqSWNrb1dCczVQM0pMNnlZQ3BXWXJjU1AyeEZNZjQyUkZ3VnRNNVpfLXlleU44S3Y0bDVvVDVOR1BiRlpLeDUzUWxncjB2Qms3TjVXOGtpRzBaaDVVSEhfLXF3U2tQSkljbURqaWpNMEpfNUtPTUJMWDJCdXBpal9MaFFsRm9OREM1elpJTEF1bGNYNlJYZUgyU3Y2eE9SeG43VTFVeUtpMko5SExwTXhraVcxOVVTMEdmYkxpTzdxTHRNVmxDdmlUWkh1V0ZDcHluNWV1ejZoc1hEdWt3U3pPM253MVNpaFhGOHNPRU1PT1daUEcwdmt2UWgzV3BlYnpsM2kyUWV0TjJwUlNrQ3IyZ3EwS1I2cl90MVZhTVk5S0VfM2ZsQjlvS3EzQ2FvUnZXbWtR?oc=5",
       "judged_by": "model"
     },
     {
@@ -543,21 +653,6 @@
       "companies": [],
       "source": "蕃新聞",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTeEk5Q2VNS1BaR055MEExbzQyM0sybW94QTVEU2VTT05hVnQwT1g4dDNDUFJma2Q4VVU4c2ZzaWdBNDVXWDd0YVJHOW14NkVIVnc?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-0b14e2e2a792",
-      "date": "2026-12-17",
-      "time": "15:06",
-      "added_at": "2026-12-18 00:27",
-      "title": "美CPI數據觀望道指微跌 歐股升跌不一",
-      "summary": "觀望本周美CPI數據道指期貨微跌不足0.1% 歐股早段升跌不一DAX破頂- 財經新聞Financial News",
-      "rationale": "CPI數據未明確影響AI產業，市場情緒偏中性",
-      "category": "統計數據",
-      "score": 0.1,
-      "companies": [],
-      "source": "AAstocks",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80N210U1g0b1dsMHZvdTRJeWZIZXdYUFd0aXhwVkZjUXQyREhWZDVlNXI2RG1WbkV0d3pSX2ZwYWpOVE5GSUR2Si0ybmVlTzJ3NmRZdXFOVjdFNnJDRjEwZmNPMU5UZkFXTExQSzNfZnE?oc=5",
       "judged_by": "model"
     },
     {
@@ -1351,21 +1446,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-bac2b447c69c",
-      "date": "2026-12-17",
-      "time": "00:24",
-      "added_at": "2026-12-17 00:53",
-      "title": "美股期波動擴大",
-      "summary": "美股期 波動擴大",
-      "rationale": "市場波動擴大反映投資者風險偏好下降，利空AI股",
-      "category": "財報與資金流",
-      "score": -0.8,
-      "companies": [],
-      "source": "經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLUVKWnNkUUVtQXdvNnl2cS01WlZ2bTZ2SlZPeDdyX3NHVEE0a1BrbThHaG9DTXJDUnFha2dWUnJQVi1IRlBzc3RhRTVqTi00OTFya081WTBrakdZdU56aUNBTHBQdTlUdGIyZzZNTmhlV29MMmVDQmI0OXRlOU5KS3NB0gFgQVVfeXFMT3FLZTZqWmVkSFFPOEpDZjNkUmNkV1lTdS1OdEx3YjAtT1Y5Qk01ZU5HX25Cc0RLbFViSkdZMFM3X0oxcWRBTXNTVDZMZVU5R1gxY01HSEF6RUtXWWR3N0dn?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-00adf5b94f46",
       "date": "2026-12-16",
       "time": "05:25",
@@ -1551,21 +1631,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-6fba734efda8",
-      "date": "2026-12-16",
-      "time": "09:35",
-      "added_at": "2026-12-17 13:50",
-      "title": "比爾艾克曼看好2027市場",
-      "summary": "比爾艾克曼（Bill Ackman）是誰？曾三次精準預測，他看好2027 卻警告「市場像賭場」｜美股觀察｜豐雲學堂2026 年 12 月",
-      "rationale": "知名投資者看好未來市場，帶動AI相關資產信心",
-      "category": "重大政治人物與政策",
-      "score": 0.8,
-      "companies": [],
-      "source": "永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxQMi0wWEFrdlVXMmJES0g3RXk5QjdXM09ydjhrZHBHalk2QnZvMG96UFNYRUNfSDA5V0dTb290N3dXNGt4aGc3RzlNakgyWVZIWkVqcXcyQ0tGeEpwMWlXLXZrNFhWb29UcDREcmxfRjcwNVdQYzIwMXQ3a2gwUHYxRVk1dFhsT1NKSWVqZ0p0ZnkxVVRXNWxDV0k4VW1hVFJZVkRON1h3Y0hvZ0xsYVcxaVdjYWxld1R2RWpGOGNrWjVpRHk4bk82c1VQZWtoVGZ2Yl9PNE9CLVhsU1hUMUhIaUFqX196djBCTWRlZVdna3M0aEwyNjN3eUtRaDJ3ZWc3MFV6ZDB5LUZFeklyN3RaRHlZT0RTR3VLSi1TcnR5YzJCbkZ3WWhtTjJYN3RmeElCbEtKQkl3UEdVTk1JNXBYWk5UYzJ2eDNXZlY5RmJMVV9TT2c2Sm5jM2xiMEpsYWRPTV9QZHF3b1hYSjAyQVV3Sk52ckluSDhlMFNaRTlaVFlEMmtsRVhEcW9KTjZJVGljT1kyVzNHb0owSnd3VXY4UkhlRGtrTGpqNXMxU2pOUzJoOEVybkh2TGVmQUhHOUhlaW95c3UzUjBHU0hTaFU2dHpNOG1pVDFjbGRSSG5iWjNlV1YwN1Y0a2dyZllvUlljZXQxdnVZaDg?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-2294ca5c5ff2",
       "date": "2026-12-16",
       "time": "20:59",
@@ -1608,21 +1673,6 @@
       "companies": [],
       "source": "CMoney",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zbkVNZHFUWW5Wem9vNGVrcUVPMG1CSGNxN1E3RElyMFM0Vms5c3RBbkpWWG1NVUdubTVjZU95c3JyaWE1VWpwNExWN053OTNsZERiaGhfTF82cFNQNDZXRnRhdG5ORUE?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-bf689e097a70",
-      "date": "2026-12-16",
-      "time": "14:00",
-      "added_at": "2026-12-17 05:38",
-      "title": "維瓦能源煉油利潤暴跌",
-      "summary": "【即時新聞】地緣政治衝擊！維瓦能源煉油利潤暴跌51%，高成本原油拖累第四季恐陷虧損",
-      "rationale": "能源業利潤暴跌反映地緣政治風險，未經證實對AI產業直接影響",
-      "category": "重大政治人物與政策",
-      "score": -0.8,
-      "companies": [],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRjlieVZvamQzRjluZzctQUF4ZEx2b1JHNDFsbFNTSkNSS1JaWnk0bTJQZTE2b2c3UGdOT2paOFNhS0JkcGZQTXhleGRlUVNWUnNRZkhpYjQ0YmdZU3RzTk1uMUY4SU5tMnYzYnFqQnFueUR5NDdhcGswYVJYOU1ueGlJeG44WWdWUi1wOERSMjM?oc=5",
       "judged_by": "model"
     },
     {
@@ -1902,21 +1952,6 @@
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9wd2NjOEd5RDBxSVh5MUdsOXJYS3RpUlcySmlmejNMNEx1RmpSTlpsclpxVWFnZVdCQTE5MkNTZjhOOVdsYzN5akxyYTlrVnc?oc=5",
       "judged_by": "muse"
-    },
-    {
-      "id": "rss-1deeb5e967c2",
-      "date": "2026-12-16",
-      "time": "20:16",
-      "added_at": "2026-12-16 21:53",
-      "title": "全球股市跌創新低美元強勢",
-      "summary": "耶誕行情落空！全球股市跌至八個月新低 美元強勢攀升",
-      "rationale": "全球股市下跌反映市場風險偏好降低，AI產業股受連動利空，未經證實",
-      "category": "各國金融體系",
-      "score": -1.0,
-      "companies": [],
-      "source": "民視財經網",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2U3pRc2lwTXZtMnZ4Umd2cF91SHZWNGZ5Ym1SeHJPLUlxcjg3Q05vdnBsc2ozejEyUkFtVFJ3c05Ld2ZCeUJHS3BOUWk5Qm9xd3NSTldmdy04V0FodEdwWnV4aV8ydw?oc=5",
-      "judged_by": "model"
     },
     {
       "id": "rss-8ff03a367e0a",
@@ -2200,20 +2235,6 @@
       "companies": [],
       "source": "udn",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA0QU04bkx4MGlhSkhJUWRnMXlWTkwzTkFNZFkyOUJaSjNGeXRZaWkzbE1MSzE1RXljTmRaTWg0S0pTYXF1TEZRQzB3RU1Pc1BD0gFWQVVfeXFMT295d3p0dEVubEVzcHU5M19SNzNTTUUzNndjX2NtX0xFdjhielNJSjBFOHNkMVlENnRZd2FWWFVxQURYSDBWZ3ZYWUU4aFVFeVM3dVFJalE?oc=5"
-    },
-    {
-      "id": "rss-22539f4158ba",
-      "date": "2026-12-16",
-      "time": "13:40",
-      "added_at": "2026-12-16 14:14",
-      "title": "交易員押注10年期美債殖利率回落",
-      "summary": "交易員看好12月美債行情，巨額資金押注10年期殖利率將大幅回落。",
-      "rationale": "利多：殖利率回落有助緩和資料中心融資成本與成長股折現壓力，惟屬交易押注、非確定走勢。",
-      "category": "各國金融體系",
-      "score": 0.5,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DNDR0b0E2d0FmdU5qeVJWazVjYnFtZGhyWGtrQ0RzMTJaQ2JFX3ozajhyaU5XZWQ1NnZWREpMYXhqT1Bhbm9ZS3pHd09tUnM?oc=5"
     },
     {
       "id": "rss-bc3af78ffb26",
@@ -2674,22 +2695,6 @@
       "companies": [],
       "source": "ETtoday新聞雲",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FSDhpWlhKWTlaVlQwWFp4UFNXZUZBSVJHOUJaWFYyejlPNGljeXBFT3R0Mnh0RUdqbXJ5Q2VsYXZwbGUyUno2WHNtNllJOHfSAU5BVV95cUxQSlVjY0N2dmVrN09OWlpwalB0aUctdS11Z2hyNlN4TndTNWNaUndMRGx0NDY0SGpJSFlGdW9mTURIM3hES0dOdVRuUFRjbWc?oc=5"
-    },
-    {
-      "id": "rss-64fe9d01b75b",
-      "date": "2026-12-15",
-      "time": "18:02",
-      "added_at": "2026-12-16 03:57",
-      "title": "甲骨文業績超預期，股價漲超3%",
-      "summary": "甲骨文業績超預期提振股價漲超3%，技術面顯示本輪反彈最高上看120美元。",
-      "rationale": "利多。業績超預期帶動股價反彈，緩解市場對AI債務的疑慮；上看120美元為技術面推估，非公司指引。",
-      "category": "財報與資金流",
-      "score": 0.8,
-      "companies": [
-        "甲骨文"
-      ],
-      "source": "TradingKey",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOFpOemcwRUR5ZkZLVFVKQmZqeGdFZ3hKZ1Z4MnFxeFA2SDFRRkpXdTFoakgtX1lQT0tmWTRyV3VUOWFDVlJkeFNYUkVCbWNSZ3c4TXZveVBRODFfb1NOWVZlQTk3azZCQ255eE93M2MzbXR5dm9sbUQ2UDVDNDVXbDZfbmpndE5RM2ctejRJR1FhVXhQZFZjSDBzdVNScy1hcTdmTDVqM3I2eDdUamRyNlN6aE5DdTBtTVE?oc=5"
     },
     {
       "id": "rss-4a7c2eef765a",
