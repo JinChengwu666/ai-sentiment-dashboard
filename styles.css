@@ -763,3 +763,9 @@ body{background-image:linear-gradient(rgba(247,242,233,.82),rgba(247,242,233,.88
  .gauge .ec-chart{height:190px!important}
  .donut .ec-chart{height:230px!important}
 }
+/* 參考圖排版：大圓角重疊卡 */
+.overlap-row{margin-top:-72px}
+.overlap-card{border-radius:36px}
+.feature-card{display:grid;grid-template-columns:38% 1fr;gap:18px;align-items:center}
+.feature-thumb{height:100%;min-height:150px;border-radius:26px;background-image:var(--img-dc);background-size:cover;background-position:center}
+.dark-card{background:#2b2723;color:#f7f2e9;border-radius:36px}
