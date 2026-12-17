@@ -39,7 +39,7 @@ const ecAnim=()=> (typeof REDUCED!=="undefined"&&REDUCED)?{animation:false}
 const GRAD={bull:["#d97b4a","#9c3f1e","#f2b183"],bear:["#8aa874","#47603c","#bcd2a4"],neutral:["#cdb06a","#8f7034","#ecd9a3"]};
 const gradOf=c=>c===COLORS.bull?GRAD.bull:c===COLORS.bear?GRAD.bear:GRAD.neutral;
 const ecGrad=(c,dir="v")=>{const [a,b,hi]=gradOf(c);return {type:"linear",
-  x:0,y:dir==="vr"?1:0,x2:dir==="h"?1:dir==="hr"?0:0,y2:dir==="v"?1:dir==="vr"?0:0,
+  x:dir==="hr"?1:0,y:dir==="vr"?1:0,x2:dir==="h"?1:0,y2:dir==="v"?1:dir==="vr"?0:0,
   colorStops:[{offset:0,color:hi},{offset:.38,color:a},{offset:1,color:b}]};};
 const ecArea=c=>{const [a]=gradOf(c);return {type:"linear",x:0,y:0,x2:0,y2:1,
   colorStops:[{offset:0,color:a+"7a"},{offset:.45,color:a+"38"},{offset:1,color:a+"05"}]};};
@@ -303,7 +303,7 @@ function renderCategories(events){
           itemStyle:{color:ecGrad(c,d.score>=0?"h":"hr"),
             borderRadius:d.score>=0?[3,9,9,3]:[9,3,3,9],
             opacity:state.category==="all"||state.category===d.cat?1:.32}};}),
-        label:{show:true,position:"right",formatter:p=>fmt(p.value),
+        label:{show:true,position:p=>p.value>=0?"right":"left",formatter:p=>fmt(p.value),
           fontWeight:900,fontSize:13,color:INK,...ecLabelPill},
         markLine:{silent:true,symbol:"none",label:{show:false},
           lineStyle:{color:"#cbbd9d",width:1.5},data:[{xAxis:0}]}}]});
