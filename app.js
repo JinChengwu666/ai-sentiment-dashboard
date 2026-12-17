@@ -64,24 +64,22 @@ function renderRotation(d){
   $("#rotationDate").textContent=sr.date?`・${sr.date} 盤後`:"";
   $("#rotationNote").textContent=sr.source_label||"";
   $("#rotationVerdict").textContent=sr.verdict||"";
-  const items=[...sr.items].sort((a,b)=>b.delta_pp-a.delta_pp);
-  const shown=[...items.slice(0,10),...items.slice(-10).filter(x=>!items.slice(0,10).includes(x))];
-  const max=Math.max(0.3,...shown.map(x=>Math.abs(x.delta_pp)));
-  const row=x=>{
-    const pos=x.delta_pp>0.02, neg=x.delta_pp<-0.02;
-    const col=pos?COLORS.bull:neg?COLORS.bear:COLORS.neutral;
-    const w=Math.max(1.5,Math.abs(x.delta_pp)/max*50);
-    const bar=pos?`left:50%;width:${w}%`:`right:50%;width:${w}%`;
-    const chg=x.chg_pct!=null?`指數 ${fmt(x.chg_pct)}%`:"";
-    const val=x.value_yi!=null?`成交 ${x.value_yi}億`:"";
-    return `<div class="rot-row" title="${esc(x.name)}：成交占比 ${x.share}%（前${sr.prev_days||5}日平均 ${x.avg_share}%）${val?"・"+val:""}">
-      <span class="rot-name">${esc(x.name)}</span>
-      <span class="rot-track"><i style="${bar};background:${col}"></i></span>
-</div>`;
-  };
-  const top=[...items].sort((a,b)=>Math.abs(b.delta_pp)-Math.abs(a.delta_pp)).slice(0,10);
+  const top=[...sr.items].sort((a,b)=>Math.abs(b.delta_pp)-Math.abs(a.delta_pp)).slice(0,10);
+  const max=Math.max(0.3,...top.map(x=>Math.abs(x.delta_pp)));
+  const W=680,H=300,base=H/2,slot=W/top.length,bw=Math.min(44,slot*0.55);
+  const bars=top.map((x,i)=>{
+    const pos=x.delta_pp>=0, col=pos?COLORS.bull:COLORS.bear;
+    const h=Math.max(3,Math.abs(x.delta_pp)/max*(base-34));
+    const cx=slot*i+slot/2, y=pos?base-h:base;
+    const ly=pos?y-6:y+h+16;
+    return `<rect x="${cx-bw/2}" y="${y}" width="${bw}" height="${h}" rx="5" fill="${col}" opacity=".88"><title>${esc(x.name)} 占比變化 ${fmt(x.delta_pp)}pp</title></rect>`
+      +`<text x="${cx}" y="${ly}" text-anchor="middle" font-size="13" font-weight="800" fill="${col}">${fmt(x.delta_pp)}</text>`
+      +`<text x="${cx}" y="${H-6}" text-anchor="middle" font-size="13" font-weight="700" fill="#5b4a38">${esc(x.name)}</text>`;
+  }).join("");
   $("#rotationChart").innerHTML=
-    `<p class="rot-head">資金輪動前10名（占比變化絕對值）</p>`+top.map(row).join("");
+    `<p class="rot-head">資金輪動前10名（占比變化百分點，紅流入／綠流出）</p>`
+    +`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="台股資金輪動直條圖">`
+    +`<line x1="0" y1="${base}" x2="${W}" y2="${base}" stroke="#cbbd9d" stroke-width="1.5"/>${bars}</svg>`;
 }
 function renderGauge(events){
   const score = avg(judged(events).map(e=>e.score));
