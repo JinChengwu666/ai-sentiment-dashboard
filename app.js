@@ -358,7 +358,7 @@ function renderMorning(d){
   const sec=$("#morning"), r=d.morning_report;
   if(!r || !(r.article||r.events_text)){ sec.hidden=true; return; }
   sec.hidden=false;
-  $("#morningDate").textContent = r.date ? `・${r.date}` : "";
+  $("#morningDate").textContent = r.date ? `・${r.date}${r.updated_at?` 更新 ${r.updated_at.slice(11,16)}`:""}` : "";
   $("#morningWindow").textContent = r.window ? `涵蓋 ${r.window}` : "每日約 08:00 更新";
   $("#morningHeadline").textContent = r.headline || "";
   const article = r.article || [r.events_text,
