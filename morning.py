@@ -517,9 +517,8 @@ def build_report(data, now=None):
         if len(named) < 2:
             print(f"morning: 台股分析段只點名 {named}，個股太單一，不合格")
             return None
-        if re.search(r"[+\-−]?\d+(?:\.\d+)?\s*[%％]", tw_sec):
-            print("morning: 台股分析段寫了漲跌%數字（圖表已有），不合格")
-            return None
+        # 台股分析段的%數字自動移除（圖表已有），不整篇退回
+        article = re.sub(r"[+\-−]?\d+(?:\.\d+)?\s*[%％]", "", article)
         markets = {}
         for k in ("us", "tw"):
             label = obj.get(k + "_label")
