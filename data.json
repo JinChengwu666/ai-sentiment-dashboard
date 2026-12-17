@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 06:42",
+  "updated_at": "2026-12-18 07:14",
   "range": {
     "start": "2026/12/14",
     "end": "2026/12/18"
@@ -15,18 +15,18 @@
   },
   "events": [
     {
-      "id": "rss-53fc61a42b37",
+      "id": "rss-b0c0e04b4bd0",
       "date": "2026-12-18",
-      "time": "02:43",
-      "added_at": "2026-12-18 06:42",
-      "title": "台股戲劇性上漲764點收36866點",
-      "summary": "【台股盤後】戲劇性破底翻！台股上漲764點 收36866點 留長下影線1028點",
-      "rationale": "大盤上漲反映市場信心，對AI相關股具正面溢出效應",
-      "category": "財報與資金流",
-      "score": 0.8,
+      "time": "04:01",
+      "added_at": "2026-12-18 07:13",
+      "title": "AI資料中心借款成本上升",
+      "summary": "AI資料中心還借得到錢嗎？華爾街更挑案子 借款成本與撥款門檻雙升",
+      "rationale": "借款成本與門檻升高，反映資金獲取困難，增加業者負擔，屬利空。",
+      "category": "AI 資料中心建設",
+      "score": -1.1,
       "companies": [],
-      "source": "非凡新聞台",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnOElLNUVNRF9fN2hNYUFmUjJJeVNRRWZaZXVMQlRrRVhLR2x3NTZ0Z29OWmIwX0Q2ZGs5RHdreHJxVGNWcHRkOVNUa1JzRUh5UVZHN1Z3em5zb0FZLWtwblRoSEVreWFrRVQ2QXBiaVE?oc=5",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA4Wll4d1ZnM01PUHUzblNGblhubWRUWG5ManQ3Y1phVEhMSDhkYnd2UThXd0RKRXNlSU9rbGpwX3V1M3poOGI2dXlLZkZJYWM?oc=5",
       "judged_by": "model"
     },
     {
@@ -46,6 +46,21 @@
       ],
       "source": "旺得富理財網",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XOGZIXzREdDdQMW9TLUo3T0NiQ2VCNjJ6VVIxMmF1YUVVbVpQZ3ZyaDJuVGdXbzk5UjF5Z29mRTJXdmFBMjJhREE4RWFDNGFSODBlQ3VDWkJFVDNObml6SkU5TTlKemZDeVE?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-53fc61a42b37",
+      "date": "2026-12-18",
+      "time": "02:43",
+      "added_at": "2026-12-18 06:42",
+      "title": "台股戲劇性上漲764點收36866點",
+      "summary": "【台股盤後】戲劇性破底翻！台股上漲764點 收36866點 留長下影線1028點",
+      "rationale": "大盤上漲反映市場信心，對AI相關股具正面溢出效應",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [],
+      "source": "非凡新聞台",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnOElLNUVNRF9fN2hNYUFmUjJJeVNRRWZaZXVMQlRrRVhLR2x3NTZ0Z29OWmIwX0Q2ZGs5RHdreHJxVGNWcHRkOVNUa1JzRUh5UVZHN1Z3em5zb0FZLWtwblRoSEVreWFrRVQ2QXBiaVE?oc=5",
       "judged_by": "model"
     },
     {
@@ -280,18 +295,48 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-1990c22b37b1",
+      "id": "rss-4952c34b4562",
       "date": "2026-12-17",
-      "time": "18:22",
-      "added_at": "2026-12-18 06:42",
-      "title": "台股注意股標準放寬權值股減少",
-      "summary": "台股注意股標準18日再放寬 金管會估權值股落入次數減9成",
-      "rationale": "政策調整微調市場監管，對產業影響有限",
+      "time": "21:03",
+      "added_at": "2026-12-18 07:14",
+      "title": "台股3萬8回來了 阮清華喊國安基金規模至1兆",
+      "summary": "台股3萬8回來了 阮清華喊國安基金規模至1兆",
+      "rationale": "國安基金規模擴大反映政策支持，利多AI產業發展與相關股",
       "category": "各國金融體系",
-      "score": 0.1,
+      "score": 0.6,
       "companies": [],
-      "source": "經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdGJPSy1OZ2EyNDltY1NraG9DaXJiMDcydzluUUdxT1loX3lBazR2d2hkR3NSQVV3eklzWTlNRXZwRmVtRmFMdzQwc0k0UUlRVlhvN1hXME5VOV9QUFMwZ2VURTZxNW44XzBxU0NJTGlxRWxFUzNvU3cxRE1SWjEzd1RnLVhUcGhudWQtc3prQzXSAV9BVV95cUxPSnM0c1ppTEFKSmc2MUZ2LUhoVEJ4djNoUGtLQXlLbnk1V1NKaGRLRHNONEtZejRVaTdWY0N5dUdIU3Z0UnBPUjNHbnN5RXhFOGVGOFNOQVNEel9oVW5vUQ?oc=5",
+      "source": "東森電視",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByeHVaODZ1QmVuWldJM0tuMXZIMDExblBBb3lUYWVFOXEtRmc2ckZvRWtQMkxsLURFOUxmM2lMMThrZzc1Z2F0OHZ3YVVBSko2amF6Z2pQRThfZw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-4ca09dc35ae3",
+      "date": "2026-12-17",
+      "time": "12:30",
+      "added_at": "2026-12-18 07:14",
+      "title": "國安基金擴至1兆穩定AI市場",
+      "summary": "靠2000億穩定市場「捉襟見肘」 阮清華喊話：國安基金擴大到1兆 | 太報",
+      "rationale": "國安基金擴大至1兆顯示強烈政策支持，穩定產業資金，利多AI發展",
+      "category": "各國金融體系",
+      "score": 1.5,
+      "companies": [],
+      "source": "LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KemZPTHd6eUx2cElVeGI4Zndhbi1mVktQdGVPeDh2cVpkUUdaaVp3WURCLXlyVk5fMUdWY3h6MmJIQ01QVFFtajZfM05qY3pmMHExWEJ3?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-4369051381cd",
+      "date": "2026-12-17",
+      "time": "07:43",
+      "added_at": "2026-12-18 07:13",
+      "title": "川普擬擴大對中晶片出口",
+      "summary": "[新聞] 川普：增加對中晶片出口- 看板 Stock",
+      "rationale": "可能提升AI晶片供應，未經證實",
+      "category": "重大政治人物與政策",
+      "score": 0.8,
+      "companies": [],
+      "source": "ptt.cc",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RcEk4QkdfZThkNVk5X0lmTDVMdzZ5d1MwR2Qtc1FEeko5TXFJRi03WGY4Q3dtOU9FSHBnRjJYVVU5RHIzc2wxYnZZRmx5ZXpTeW9WQmdGcXhDYnRnSU9jNjRR?oc=5",
       "judged_by": "model"
     },
     {
@@ -615,21 +660,6 @@
       "source": "自由財經",
       "url": "https://ec.ltn.com.tw/article/breakingnews/5676022",
       "ptt_push": "37",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-c9826e381281",
-      "date": "2026-12-17",
-      "time": "15:59",
-      "added_at": "2026-12-18 03:27",
-      "title": "台股爆漲外資賣超後市緊盯4指標",
-      "summary": "台股爆漲1400點 外資竟賣超 法人：後市緊盯4指標",
-      "rationale": "外資賣超顯示資金調度不穩，反映市場信心動盪，屬信用擴張風險",
-      "category": "財報與資金流",
-      "score": -0.2,
-      "companies": [],
-      "source": "東森電視",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GbHRYcXJGdmcxb0g3NXp5OUt3NUZESVRnaEkxaW9FcTJNUERuSVZjYTJDUDdvYnNLRUtIWlY5QlRwTGE4RVN3dElTWkZWVkJIeGNBcnBB?oc=5",
       "judged_by": "model"
     },
     {
@@ -2666,22 +2696,6 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZExKMTh4MzJUT0ZXX25MZDJWaUREeUViWWJadTRldERyY1NQVXlKaVMwYWFyS01nTjI3SHVSZjhxVGFnMEVKWjhSSmJOVmNOLUpqQkhXbU5pNlVZbzk0dGdlZFg4NEVxRkRudUhaYnJYV2oySTAwYWJudzhSYjJDYVk3cElzUQ?oc=5"
     },
     {
-      "id": "rss-cac1389f45c3",
-      "date": "2026-12-15",
-      "time": "16:52",
-      "added_at": "2026-12-16 13:29",
-      "title": "DeepSeek升級模型，用輝達與華為晶片",
-      "summary": "DeepSeek升級AI模型，同時採用輝達與華為晶片訓練。",
-      "rationale": "中性偏空：中國模型進展與華為晶片採用顯示替代供應成形，輝達中國市占壓力增加。",
-      "category": "財報與資金流",
-      "score": -0.5,
-      "companies": [
-        "輝達"
-      ],
-      "source": "华尔街日报中文网",
-      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNSTFqcWJaazdHV21vSFlIZkJyT0hOSGc4X3BVM2M2akRiUW82MWFnLXhXazNueXdTMFBpYUlOQ1NVV1FkS0NySWQ2X054ZnYyNU5XRHhzbERJQzVTamRXdlVHZERXb1VCMy1NY1NGNjBrZzV3TGZ5cW5iX1Y4STkzVHZSRnNLcWZrRWY5MG1Edmt5eHNWWHlrUExyMHZ5Zi1mUDJyd0xIX2NFU1RDWHI2bjBpV3ZtT0Nwd1RDNWhBM1RMRmxrUkdYUF9naTByRk1Qakh3aWFyUjBmNjJzSElsU0EwcHlFbW1EeGlBT0gwLWJ0bUtWWVFYT1lSUXFua0J3dVY0WDNBemJHNk9DX2ZlU1NwT0s1aUFEUmJhTkhmYnFHUDVpeF9UWA?oc=5"
-    },
-    {
       "id": "rss-a2146642a34a",
       "date": "2026-12-15",
       "time": "04:48",
@@ -2694,22 +2708,6 @@
       "companies": [],
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ERUlTTHlnNWo1NzdyM3k0blFZb2pubFVQd0Y3ZGZaNUZqdVp1S1B0WXlBUDE3eWJVSzhPdTZldmhFSDBocXV0U1NWbDhWa2c?oc=5"
-    },
-    {
-      "id": "rss-54cc04b0bb14",
-      "date": "2026-12-15",
-      "time": "00:29",
-      "added_at": "2026-12-16 12:52",
-      "title": "輝達擬推 GPU 只租不賣模式",
-      "summary": "輝達擬推行 GPU 只租不賣模式，有望緩解 Neoclouds 融資困境。",
-      "rationale": "新模式緩解客戶融資壓力，溫和利多。",
-      "category": "AI 資料中心建設",
-      "score": 0.5,
-      "companies": [
-        "輝達"
-      ],
-      "source": "TradingKey",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWEJOMGdrLWRoRkdDc1VjdF9tLTB5QURVLUZFN2ozeWstX3dtTnRSTktJdXJTQUJ3N3o0eVEyVFJBc0owdmdqa3hTbmVtbFJ5VUxHOEZJRXFRbldYUEo2OHMzcE1wSkRldXdDYUJoWTJvVm95dUNfRVlSMHZMTm85eUpnNlBDNTFPMjRobVFoVmhwOWEzWUVQMWcwSmp0aWlCNVFEUTF0ODV2dTZxa0lydmd2aXF1S2p4d2J6cXVCUlFqNHp5clE?oc=5"
     },
     {
       "id": "rss-d6225a63179d",
