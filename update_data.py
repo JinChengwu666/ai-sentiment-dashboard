@@ -224,6 +224,11 @@ SUBSTANTIVE_GEO = ["開戰", "空襲", "入侵", "封鎖", "制裁", "衝突升�
 def importance(e: dict, today) -> float:
     """重要性：影響分強度 + 涉及公司數 + 來源權威 + 關鍵事件詞 + 新近程度。"""
     v = abs(e.get("score", 0)) * 2 + len(e.get("companies", [])) * 1.5
+    # 與股市/科技無關（無公司、無市場關鍵詞）大幅降權，不進榜
+    _t = e.get("title", "") + e.get("summary", "")
+    _mkt = ["股","台積電","輝達","AI","晶片","半導體","市場","央行","利率","關稅","制裁","油價","原油","供應鏈","財報","營收","Fed","通膨","就業","GDP","出口","訂單","投資","融資","ETF","指數","匯率","金價","科技"]
+    if not e.get("companies") and not any(k in _t for k in _mkt):
+        v -= 6.0
     v += max([w for k, w in AUTHORITY.items() if k in e.get("source", "")], default=0.5)
     v += sum(1.2 for k in KEY_EVENTS if k in e.get("title", ""))
     title = e.get("title", "")
