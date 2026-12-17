@@ -190,6 +190,9 @@ function renderGauge(events){
     <div class="score" data-count="${score}" data-dec="2" data-sign="1" style="color:${color}">${fmt(score)}</div>
     <div class="verdict">${verdict(score)}</div>`;
   const counts = countSentiments(events);
+  const setStat=(sel,v)=>{ const el=$(sel); if(el) el.dataset.count=v; };
+  setStat("#statScore",score); setStat("#statTotal",events.length);
+  setStat("#statBull",counts.bull); setStat("#statBear",counts.bear);
   $("#countChips").innerHTML =
     `<span class="all">共 ${events.length} 件事件</span><span class="bull">利多 ${counts.bull} 件</span>` +
     `<span class="bear">利空 ${counts.bear} 件</span><span class="neutral">中性 ${counts.neutral} 件</span>`;
@@ -882,7 +885,7 @@ function initMotion(){
   if(motionInit) return; motionInit=true;
   initInteractions();
   if(REDUCED || !("IntersectionObserver" in window)){
-    document.querySelectorAll(".card,.hero").forEach(el=>el.classList.add("in")); return;
+    document.querySelectorAll(".card,.hero,.stat-strip,.photo-banner").forEach(el=>el.classList.add("in")); return;
   }
   const io=new IntersectionObserver(es=>es.forEach(en=>{
     if(!en.isIntersecting) return;
@@ -895,7 +898,7 @@ function initMotion(){
          delay:(+el.dataset.stagger||0)*.07,clearProps:"transform,opacity,visibility"});
     } else el.classList.add("in");
   }),{threshold:.08,rootMargin:"0px 0px -40px 0px"});
-  document.querySelectorAll(".hero,.card").forEach((el,i)=>{
+  document.querySelectorAll(".hero,.stat-strip,.photo-banner,.card").forEach((el,i)=>{
     el.dataset.stagger=Math.min(i,3);
     if(!window.gsap) el.style.transitionDelay=(Math.min(i,3)*70)+"ms";
     io.observe(el);
@@ -905,6 +908,20 @@ function initMotion(){
     document.querySelectorAll(".card").forEach(el=>{
       el.addEventListener("mouseenter",()=>gsap.to(el,{y:-3,duration:.35,ease:"power2.out",overwrite:"auto"}));
       el.addEventListener("mouseleave",()=>gsap.to(el,{y:0,duration:.35,ease:"power2.out",overwrite:"auto",clearProps:"transform"}));
+    });
+  }
+  // ScrollTrigger 捲動視差：Hero 與圖片橫幅背景緩移（CDN 缺席自動略過）
+  if(window.gsap && window.ScrollTrigger){
+    gsap.registerPlugin(ScrollTrigger);
+    gsap.to(".hero",{backgroundPositionY:"62%",ease:"none",
+      scrollTrigger:{trigger:".hero",start:"top top",end:"bottom top",scrub:true}});
+    document.querySelectorAll("[data-parallax]").forEach(el=>{
+      gsap.fromTo(el,{backgroundPositionY:"32%"},{backgroundPositionY:"68%",ease:"none",
+        scrollTrigger:{trigger:el,start:"top bottom",end:"bottom top",scrub:true}});
+    });
+    gsap.utils.toArray(".stat").forEach((el,i)=>{
+      gsap.from(el,{y:22,autoAlpha:0,duration:.7,delay:i*.09,ease:"power3.out",
+        scrollTrigger:{trigger:".stat-strip",start:"top 88%",once:true}});
     });
   }
   // 導覽膠囊 scrollspy：目前區塊對應連結變深色膠囊
