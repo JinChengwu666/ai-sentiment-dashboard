@@ -66,7 +66,7 @@ function renderRotation(d){
   $("#rotationVerdict").textContent=sr.verdict||"";
   const top=[...sr.items].sort((a,b)=>Math.abs(b.delta_pp)-Math.abs(a.delta_pp)).slice(0,10);
   const max=Math.max(0.3,...top.map(x=>Math.abs(x.delta_pp)));
-  const W=680,H=300,base=H/2,slot=W/top.length,bw=Math.min(44,slot*0.55);
+  const W=680,H=190,base=H/2,slot=W/top.length,bw=Math.min(44,slot*0.55);
   const bars=top.map((x,i)=>{
     const pos=x.delta_pp>=0, col=pos?COLORS.bull:COLORS.bear;
     const h=Math.max(3,Math.abs(x.delta_pp)/max*(base-34));
