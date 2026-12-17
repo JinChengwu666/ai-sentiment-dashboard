@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-17 13:06",
+  "updated_at": "2026-12-17 13:50",
   "range": {
     "start": "2026/12/13",
     "end": "2026/12/17"
   },
-  "headline": "AI投資熱絡但融資與政策風險並存，半導體與資本市場呈分化格局",
+  "headline": "AI投資熱絡，科技股反彈，地緣與供應鏈風險仍存",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -15,18 +15,20 @@
   },
   "events": [
     {
-      "id": "rss-315f5f8bfb8f",
+      "id": "rss-dda75e8a2263",
       "date": "2026-12-17",
-      "time": "12:24",
+      "time": "06:36",
       "added_at": "2026-12-17 13:06",
-      "title": "伊朗攻擊油輪升溫，布蘭特原油站上 87 美元、連兩日上漲",
-      "summary": "伊朗攻擊油輪升溫，布蘭特原油站上 87 美元、連兩日上漲",
-      "rationale": "能源價格上漲與AI產業無直接關聯，屬中性",
+      "title": "輝達反彈領軍半導體齊揚",
+      "summary": "輝達反彈領軍半導體齊揚 美股週三開盤科技獨秀道瓊走跌 商傳媒",
+      "rationale": "輝達領軍半導體表現，反映AI芯片需求強勁，利多AI產業，未經證實。",
       "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "鏈新聞 ABMedia",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2RmFlbllBVW5jR2x3ajFRZVpEZEVNempiNlB6RTRhU3VNWkJCdU5DcXFlMkVuVGdveTBjaWRwOGYzN1A0dDJ3NmlRd2ZWOTN6Ml84XzhiS215YmlCbVBzSThmUzktZw?oc=5",
+      "score": 1.5,
+      "companies": [
+        "輝達"
+      ],
+      "source": "SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPWHlCRExuYVUyOWY1WXlWOFlua1dJM29tamtaSURxVkxSNTNSVlNQYlBoTE1tQVJLWG9ZS1RJdjBmNC1WdGpKRnlxeHVjemZKT3JDa1FVOU1oR0NCeHN3QWZ0OXYtejJ2Sy1XYjBQOEd5YmVXeFhiWDNTS0VaTFFUbld0eEdpdjNmZ3BDaWVGbnVIcGg1dDAwd3dwNWMxaWlJX0YtMVVjd1F4elpXMGFRbVBsY2lJMGppVmRhY3I4RS1aU0pvSGtZN1g0Wkd3YzFUMUkxbnNWYlp3ajdiMkdMQWV6SFVueXotVGNDRk04QklkX1lFSEVZTFhrcU9fcGIyZ2dBWUVBczVlSTFqeFZGRmZkTlRCV0ZoYm5qWnQzMzBnYTBuMHRuT3dnZDBmbFd2Z1VkRG80VE1rblM4TllVZTh5MGZzbTZlSjN5Q05sRU1Oa2dDLWcwcGN0czlqM3c5eUFwR3lVWUp5WUZGcUk2YWtTVE1UYlpXczhfbl9BLUpQdWJwSjRWMWo0VEE5VzQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -62,35 +64,18 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-dda75e8a2263",
+      "id": "rss-315f5f8bfb8f",
       "date": "2026-12-17",
-      "time": "06:36",
+      "time": "12:24",
       "added_at": "2026-12-17 13:06",
-      "title": "輝達反彈領軍半導體齊揚",
-      "summary": "輝達反彈領軍半導體齊揚 美股週三開盤科技獨秀道瓊走跌 商傳媒",
-      "rationale": "輝達領軍半導體表現，反映AI芯片需求強勁，利多AI產業，未經證實。",
+      "title": "伊朗攻擊油輪升溫，布蘭特原油站上 87 美元、連兩日上漲",
+      "summary": "伊朗攻擊油輪升溫，布蘭特原油站上 87 美元、連兩日上漲",
+      "rationale": "能源價格上漲與AI產業無直接關聯，屬中性",
       "category": "重大政治人物與政策",
-      "score": 1.5,
-      "companies": [
-        "輝達"
-      ],
-      "source": "SUN MEDIA",
-      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPWHlCRExuYVUyOWY1WXlWOFlua1dJM29tamtaSURxVkxSNTNSVlNQYlBoTE1tQVJLWG9ZS1RJdjBmNC1WdGpKRnlxeHVjemZKT3JDa1FVOU1oR0NCeHN3QWZ0OXYtejJ2Sy1XYjBQOEd5YmVXeFhiWDNTS0VaTFFUbld0eEdpdjNmZ3BDaWVGbnVIcGg1dDAwd3dwNWMxaWlJX0YtMVVjd1F4elpXMGFRbVBsY2lJMGppVmRhY3I4RS1aU0pvSGtZN1g0Wkd3YzFUMUkxbnNWYlp3ajdiMkdMQWV6SFVueXotVGNDRk04QklkX1lFSEVZTFhrcU9fcGIyZ2dBWUVBczVlSTFqeFZGRmZkTlRCV0ZoYm5qWnQzMzBnYTBuMHRuT3dnZDBmbFd2Z1VkRG80VE1rblM4TllVZTh5MGZzbTZlSjN5Q05sRU1Oa2dDLWcwcGN0czlqM3c5eUFwR3lVWUp5WUZGcUk2YWtTVE1UYlpXczhfbl9BLUpQdWJwSjRWMWo0VEE5VzQ?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-c603c977c842",
-      "date": "2026-12-17",
-      "time": "06:36",
-      "added_at": "2026-12-17 13:06",
-      "title": "澳元跌至18個月低點",
-      "summary": "澳元在澳大利亞就業數據公布前跌至18個月低點",
-      "rationale": "外幣走勢影響國際資金流動，對AI產業影響有限，屬微幅",
-      "category": "統計數據",
-      "score": 0.1,
+      "score": 0.0,
       "companies": [],
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSGdCd0Z4VXk4ckVPSi1wazVGZ2doWnozakxMMExWVzR6am5lQWJvUi1vaFJZNmFRSlJPcVNsdE5ZaXdOMDBpWHo4S0lHTHdyN2lIUUVoOHdUVTNpcFNfcVpiendKTWdDUFpIT0dWWXVRbHVHV1VRa3lZMjVBVDRsYzBoYjFxdkw2aG1zM2VXSllpMUZQbDVsZ2dwNUpiZ3RGQWtTUnQ2aXBENHc0c1hZTmFJQURFOUlT?oc=5",
+      "source": "鏈新聞 ABMedia",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2RmFlbllBVW5jR2x3ajFRZVpEZEVNempiNlB6RTRhU3VNWkJCdU5DcXFlMkVuVGdveTBjaWRwOGYzN1A0dDJ3NmlRd2ZWOTN6Ml84XzhiS215YmlCbVBzSThmUzktZw?oc=5",
       "judged_by": "model"
     },
     {
@@ -106,6 +91,21 @@
       "companies": [],
       "source": "TVBS新聞",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0ydlZhZWRsWUJMZzM4OVpTbUJGeHNwb25XYjhURTEyZmZ6NHZRTWo0djBIeVVEeGtGYTdfbm1yOExLTW1vbDBCZnAwejBKOFE?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-c603c977c842",
+      "date": "2026-12-17",
+      "time": "06:36",
+      "added_at": "2026-12-17 13:06",
+      "title": "澳元跌至18個月低點",
+      "summary": "澳元在澳大利亞就業數據公布前跌至18個月低點",
+      "rationale": "外幣走勢影響國際資金流動，對AI產業影響有限，屬微幅",
+      "category": "統計數據",
+      "score": 0.1,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSGdCd0Z4VXk4ckVPSi1wazVGZ2doWnozakxMMExWVzR6am5lQWJvUi1vaFJZNmFRSlJPcVNsdE5ZaXdOMDBpWHo4S0lHTHdyN2lIUUVoOHdUVTNpcFNfcVpiendKTWdDUFpIT0dWWXVRbHVHV1VRa3lZMjVBVDRsYzBoYjFxdkw2aG1zM2VXSllpMUZQbDVsZ2dwNUpiZ3RGQWtTUnQ2aXBENHc0c1hZTmFJQURFOUlT?oc=5",
       "judged_by": "model"
     },
     {
@@ -657,48 +657,66 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-4c13e769e123",
+      "id": "rss-1ddf3bf92883",
       "date": "2026-12-16",
-      "time": "13:33",
-      "added_at": "2026-12-17 13:06",
-      "title": "美元日圓突破162.14上揚",
-      "summary": "美元/日圓價格預測：若明確突破162.14，上揚可能延續",
-      "rationale": "匯率變動可能影響外資流向，對AI產業影響微弱",
-      "category": "各國金融體系",
+      "time": "23:09",
+      "added_at": "2026-12-17 13:50",
+      "title": "Anthropic股價創新高",
+      "summary": "美股早盤美光領漲！Anthropic股價創新高",
+      "rationale": "AI公司股價創新高反映市場對AI技術的積極評價",
+      "category": "財報與資金流",
+      "score": 1.5,
+      "companies": [
+        "Anthropic",
+        "美光"
+      ],
+      "source": "Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNN0poNTRJb19qenBSWmdrVnNwbnVGZ3pPNlhHcE9pamFXRW5NYTgzWE9BRUV2aHczbU1GSmVyWnlxVGpUaWozeUtmN2l3UlpiZExhaVJuXzlwclBwWVFLT24yckJZM255b09LXzdHRXp5dmRzbzBpVnRqQWNTQ2FVZnJiYXB0dWpwTnFyYi0tR3BrQ0owYkI1ZDNJSmNmTWx4YXdTdTVaSHJPYm42TnA5ZEFGMUhzMDlhZzd2eGI2VnA1WUlwSzBnU2NEeUtycEpXWUJmNExGNGZXaUh5ZTN4R2JVdGhScHpfQndvQ0I4SWJoUXB0X2F6WnhLMDI?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-858097cd2cb2",
+      "date": "2026-12-16",
+      "time": "13:08",
+      "added_at": "2026-12-17 13:50",
+      "title": "瑞郎下跌",
+      "summary": "瑞郎在美國零售銷售數據公佈前下跌",
+      "rationale": "外幣波動可能間接影響國際資金流向，但與AI產業無直接關聯",
+      "category": "統計數據",
       "score": 0.1,
       "companies": [],
       "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLUdmV0FIYVEzVm5kUEtad0JHX3NDWTZLWi10d3VFTXF1X0duWGhndlFqeTl6NVI3bGtZbGtoN3lVUDJFQjRIM0tpdTZSaTZEYU94eTE1akpZQXF6UXNuaWVOMGxvMDNHNTdmem1QSEVDdlA3Um1pLTJVellRa3hxemJYRGJ4VlhUNzcyUHBORFVKaVd5MkpUTUlDSDd3N0QzSUJXWEpVTUF5SWRadzNOemttS3hrcDkzREVZejBB?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZGFnbkRZLXc5dmVvb0RUeDdvQVhFWXMzRURPYWZZUFE5UHBhQmhTRXRnNGNOd3h6TTVTVmZtcVF4UndaRE9IdXhyVFExNFhEWENuRlBOb2FFT0JSSXhqLWlMS3pvQmZGbWxBMkRJZ0Fxb0RCQ1RxY29rWFVuR3VjTnVEWDRsTXYwWVZBMjBDbEVMbDFyemI5YkQxUUNPM3ZHekdQRlBGNWsyWDZsbmc?oc=5",
       "judged_by": "model"
     },
     {
-      "id": "rss-bf4c13779751",
+      "id": "rss-6fba734efda8",
       "date": "2026-12-16",
-      "time": "18:01",
-      "added_at": "2026-12-17 13:06",
-      "title": "2027 JOLTS數據發布時間確定",
-      "summary": "2027 JOLTS數據公佈時間定了嗎?職缺和勞動力流動調查什麼時候發布?",
-      "rationale": "勞動力數據與AI產業無實質關聯，屬中性",
-      "category": "統計數據",
-      "score": 0.0,
-      "companies": [],
-      "source": "EBC Financial Group",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5UUVSLXBXTEswbFNSNUtrVEUzMXMtOGwybVlJRkdWenNobWtlMzBaYVR5SDI5dGJxbUt1Uk9aazJjM21DRkhSUUhaa09qV2V5aDRhLQ?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-10080e59ff03",
-      "date": "2026-12-16",
-      "time": "19:48",
-      "added_at": "2026-12-17 13:06",
-      "title": "聯合國調查俄羅斯再教育違法",
-      "summary": "聯合國調查：俄羅斯強迫烏克蘭兒童接受再教育違反國際法",
-      "rationale": "涉及國際政治衝突，與AI產業無直接關聯，屬中性",
+      "time": "09:35",
+      "added_at": "2026-12-17 13:50",
+      "title": "比爾艾克曼看好2027市場",
+      "summary": "比爾艾克曼（Bill Ackman）是誰？曾三次精準預測，他看好2027 卻警告「市場像賭場」｜美股觀察｜豐雲學堂2026 年 12 月",
+      "rationale": "知名投資者看好未來市場，帶動AI相關資產信心",
       "category": "重大政治人物與政策",
-      "score": 0.0,
+      "score": 0.8,
       "companies": [],
-      "source": "metrohk.com.hk",
-      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQTXEzWWx0MllXWnZmbHFqQWQwU3FSaGR1TjhJa0tyUUYxMXhlSTNPaGYwRDk0dzRoR25Sd3gxNVlUSDlZVDQyb0p0Tm02X2RzV3dRSUNVZXA4TVZZZ1ZMcWQ1SXNCd3RGaXNvUURWVkJ1eUpkdmZaNHR5eHBRV3pfWWs0UGJIZDIxTU02X3IzUWpYSTYxV2tud1VMb21BaU1EX2ZBUXowLUwwd19aM1JpbjZwRVdIMGZ6a2FNUVBVYnRwNlhuLUlvNXlxYVJyZExiOGxramdyY2hhWUEzRVA4aVp4bW4zTzh6THUxLUdJajhlMFZJX2c2aUszMWdVc2ZMUVVtbGZWTmNNSDJaaVNxeWpDVWZVREZ5SXJpaG5hN09EeHNiTmgzSHJZdTZJYWpPUHktaktiUEYyQXNtd256ckgzUU82Rmdyd0d5OXh0RG41SERtYlMwUldaTXN4bnY5RnU1S3owcTBvMXJCd0RYeHhwRUREeVhCRUZydEsyalpETm5JVTNiaEZ3WQ?oc=5",
+      "source": "永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxQMi0wWEFrdlVXMmJES0g3RXk5QjdXM09ydjhrZHBHalk2QnZvMG96UFNYRUNfSDA5V0dTb290N3dXNGt4aGc3RzlNakgyWVZIWkVqcXcyQ0tGeEpwMWlXLXZrNFhWb29UcDREcmxfRjcwNVdQYzIwMXQ3a2gwUHYxRVk1dFhsT1NKSWVqZ0p0ZnkxVVRXNWxDV0k4VW1hVFJZVkRON1h3Y0hvZ0xsYVcxaVdjYWxld1R2RWpGOGNrWjVpRHk4bk82c1VQZWtoVGZ2Yl9PNE9CLVhsU1hUMUhIaUFqX196djBCTWRlZVdna3M0aEwyNjN3eUtRaDJ3ZWc3MFV6ZDB5LUZFeklyN3RaRHlZT0RTR3VLSi1TcnR5YzJCbkZ3WWhtTjJYN3RmeElCbEtKQkl3UEdVTk1JNXBYWk5UYzJ2eDNXZlY5RmJMVV9TT2c2Sm5jM2xiMEpsYWRPTV9QZHF3b1hYSjAyQVV3Sk52ckluSDhlMFNaRTlaVFlEMmtsRVhEcW9KTjZJVGljT1kyVzNHb0owSnd3VXY4UkhlRGtrTGpqNXMxU2pOUzJoOEVybkh2TGVmQUhHOUhlaW95c3UzUjBHU0hTaFU2dHpNOG1pVDFjbGRSSG5iWjNlV1YwN1Y0a2dyZllvUlljZXQxdnVZaDg?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-2e4c6b4eebfb",
+      "date": "2026-12-16",
+      "time": "03:50",
+      "added_at": "2026-12-17 13:50",
+      "title": "美航司尋求補貼",
+      "summary": "美航司因油價飆升尋求提高小城鎮航線補貼",
+      "rationale": "油價飆升導致航運成本上升，反映經濟壓力，未經證實與AI產業直接相關",
+      "category": "重大政治人物與政策",
+      "score": -0.6,
+      "companies": [],
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBJU3FTbW5pU3ktNllsZXRmM3dFSXY1b0JTc2tTZlRzdnFqZnBKZGpWdUE5dy10V3hNbUo4VE5HbmZwbFlIVnZCVmF5TGpYVDhmU2pBNWtQZGNRckpqdjlWNkZYY1I0TnFWdGpHRXpMSVNBVFRTT3Rj?oc=5",
       "judged_by": "model"
     },
     {
@@ -2517,20 +2535,6 @@
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaFlQYm13MEpxMnJSOEFfTXZvcDl2bGF5U1VsT0JyRUxRSDR6S21fMllBNzdiTWpBaGg3RFAycTVvcldaUE5tS2xtUnFNUXh2bEY3N0FPc0JHUWxkeWVtTGZDcXhzb0xmRmFhcXlHUWhrXzAzQUFwQXBPSEJMc19EOElHb1lwZ3c?oc=5"
     },
     {
-      "id": "rss-28a7165c1ba1",
-      "date": "2026-12-15",
-      "time": "09:13",
-      "added_at": "2026-12-16 03:57",
-      "title": "川習仍有分歧，台股跌400點失守3萬7",
-      "summary": "市場憂心反彈僅一日行情，川習仍有分歧，台股下跌400點、失守3萬7。",
-      "rationale": "利空。川習分歧未解壓抑風險偏好，台股跌幅顯示資金對貿易與晶片管制仍戒慎。",
-      "category": "重大政治人物與政策",
-      "score": -1.0,
-      "companies": [],
-      "source": "鏡報",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqb0YxMWdPM015Y3FxcThGbFdCM21PVFlub29HVm5LSmcydXJ3enE4QlpEaVczSWQ1OUU1QzJqM0duaUN5UzhvYXpoX2Y2TjE2UjVF?oc=5"
-    },
-    {
       "id": "rss-4a7c2eef765a",
       "date": "2026-12-15",
       "time": "19:00",
@@ -3098,95 +3102,95 @@
   ],
   "stance": {
     "tw": {
-      "label": "中性偏多",
-      "text": "台股反彈與AI半導體資金流入，但資金流動性與政策風險仍存，整體趨勢中性偏多"
+      "label": "利多",
+      "text": "亞股科技股反攻，台積電漲幅顯著，資金流向AI半導體領域。"
     },
     "us": {
-      "label": "中性偏多",
-      "text": "美國AI政策鬆動與科技股強勢反彈，雖有升息擔憂，但AI投資持續擴張，整體偏多"
+      "label": "利多",
+      "text": "美國科技股強勢反彈，半導體指數上揚，AI投資持續擴張。"
     }
   },
   "market": {
     "gold": {
-      "value": 3702.0,
+      "value": 3698.7,
       "unit": "美元／盎司",
-      "change7d": -1.11,
+      "change7d": -1.2,
       "series": [
         3743.7,
         3689.6,
         3738.1,
         3638.8,
-        3702.0
+        3698.7
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-17 12:17（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-17 13:50（台北時間）。"
     },
     "fx": {
-      "value": 33.066,
+      "value": 33.056,
       "unit": "新台幣／美元",
-      "change7d": 0.09,
+      "change7d": 0.06,
       "series": [
         33.037,
         33.044,
         33.055,
         33.104,
-        33.066
+        33.056
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-17 12:17（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-17 13:50（台北時間）。"
     }
   },
   "sectors": [
     {
       "name": "輝達",
       "stance": "分化",
-      "text": "晶片出口受中美角力影響，市場憂風險，但風波中亦見轉機"
+      "text": "晶片輸中引憂，但反彈領軍，市場看法分歧。"
     },
     {
       "name": "台積電",
       "stance": "偏多",
-      "text": "科技股強勁反彈，AI投資持續推動需求，表現領先"
+      "text": "科技股反攻，開盤漲幅顯著，資金強烈支持。"
     },
     {
       "name": "聯發科／博通",
       "stance": "偏多",
-      "text": "博通AI晶片營收暴增，強化半導體競爭力"
+      "text": "博通AI營收暴增，聯發科未被提及，但整體景氣向好。"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "偏多",
-      "text": "雲端收入提振AI債券市場，表現穩健"
+      "text": "雲端收入提振市場，AI債券情緒改善。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "資金持續流入，科技股與AI投資強勁"
+      "text": "科技股全面反彈，資金集中於AI與半導體領域。"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性",
-      "text": "缺乏具體事件支持，資金動向不明顯"
+      "text": "無直接事件，資金流動未明顯反映。"
     },
     {
       "name": "資安基金／ETF",
       "stance": "中性",
-      "text": "無直接相關事件，缺乏明確利多或利空證據"
+      "text": "無相關事件，未見明顯資金動向。"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性偏空",
-      "text": "市場憂經濟放緩，高股息受壓，資金流出"
+      "text": "市場聚焦成長股，高股息受資金流出影響。"
     }
   ],
   "watchlist": [
-    "輝達晶片出口政策調整對中資與全球供應鏈影響",
-    "博通與SpaceX對抗輝達的AI晶片戰局發展",
-    "川普政策鬆動對美國AI監管與晶片出口的實際效果",
-    "AI融資風險與金融業資金流動性變化",
-    "全球升息預期加劇對AI股價與資金配置的衝擊"
+    "輝達晶片輸中引發的AI融資風險持續受關注。",
+    "川普修補出口管制可能影響全球半導體供應鏈。",
+    "伊朗戰爭導致能源結構變化，影響亞洲電價與供應。",
+    "博通AI晶片營收暴增，反映市場對替代方案的期待。",
+    "美國升息壓力與AI投資降溫間的平衡點將決定後續走向。"
   ],
-  "market_updated_at": "2026-12-17 12:17",
-  "overview_updated_at": "2026-12-17 12:24",
+  "market_updated_at": "2026-12-17 13:50",
+  "overview_updated_at": "2026-12-17 13:54",
   "morning_report": {
     "date": "2026-12-17",
     "updated_at": "2026-12-17 09:42",
