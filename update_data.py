@@ -454,6 +454,138 @@ def update_tw_hot(data: dict, now) -> None:
         "items": items,
     }
 
+# --- 台股資金輪動（證交所類股成交量值，免費免金鑰）---
+# BFIAMU 各類指數日成交量值：分類指數名稱/成交股數/成交金額/成交筆數/漲跌指數(點)
+# MI_INDEX type=IND：各類指數收盤漲跌百分比。排除彙總類（電子類含電子次類股、
+# 化學生技醫療含化學+生技醫療），避免占比重複計算；其餘 32 類股占比合計約 100%。
+SECTOR_SKIP = {"電子類指數", "化學生技醫療類指數"}
+SECTOR_SHORT = {"電腦及週邊設備": "電腦週邊", "航運業": "航運", "紡織纖維": "紡織",
+                "電機機械": "電機"}
+
+
+def _sector_name(raw: str) -> str:
+    name = raw.strip().removesuffix("類指數")
+    return SECTOR_SHORT.get(name, name)
+
+
+def fetch_sector_day(day) -> dict:
+    """抓單一交易日類股成交金額與指數漲跌%；非交易日/抓不到回 {}。"""
+    stamp = day.strftime("%Y%m%d")
+    vol = _fetch_json("https://www.twse.com.tw/rwd/zh/afterTrading/BFIAMU"
+                      f"?date={stamp}&response=json")
+    if vol.get("stat") != "OK" or not vol.get("data"):
+        return {}
+    values = {}
+    for row in vol["data"]:
+        raw = row[0].strip()
+        if raw in SECTOR_SKIP:
+            continue
+        try:
+            values[_sector_name(raw)] = int(row[2].replace(",", ""))
+        except (ValueError, IndexError):
+            continue
+    if not values:
+        return {}
+    chg = {}
+    try:
+        idx = _fetch_json("https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX"
+                          f"?date={stamp}&type=IND&response=json")
+        for table in idx.get("tables", []):
+            if "價格指數(臺灣證券交易所)" not in (table.get("title") or ""):
+                continue
+            for row in table.get("data", []):
+                raw = row[0].strip()
+                if raw in SECTOR_SKIP:
+                    continue
+                try:
+                    chg[_sector_name(raw)] = float(row[4].replace(",", ""))
+                except (ValueError, IndexError):
+                    continue
+    except Exception as exc:
+        print(f"sector chg {stamp} 失敗: {exc}", file=sys.stderr)
+    total = sum(values.values())
+    return {"date": day.isoformat(),
+            "shares": {k: round(v / total * 100, 3) for k, v in values.items()},
+            "values_yi": {k: round(v / 1e8, 1) for k, v in values.items()},
+            "chg": chg}
+
+
+def update_sector_rotation(data: dict, now) -> None:
+    """台股資金輪動約每小時更新：保留近 6 個交易日類股成交占比，
+    今日占比 vs 前 5 日平均占比，差值（百分點）正=資金流入、負=流出。
+    歷史存 data.json 累積（只存占比，欄位精簡）；缺的日期往回補抓，
+    抓不到保留舊資料不覆蓋。"""
+    last = data.get("sector_rotation_updated_at", "")
+    try:
+        if (now - datetime.strptime(last, "%Y-%m-%d %H:%M").replace(tzinfo=TAIPEI)
+                < timedelta(minutes=55)) and data.get("sector_rotation", {}).get("items"):
+            return
+    except ValueError:
+        pass
+    old = data.get("sector_rotation") or {}
+    history = {h["date"]: h for h in old.get("history", []) if h.get("shares")}
+    # 往回探 14 天，補齊近 6 個交易日（今日盤後未出就用最近交易日）
+    day, probes = now.date(), 0
+    while len(history) < 6 and probes < 14:
+        if day.isoformat() not in history:
+            try:
+                got = fetch_sector_day(day)
+            except Exception as exc:
+                print(f"sector {day} 失敗: {exc}", file=sys.stderr)
+                got = {}
+            if got:
+                history[got["date"]] = {"date": got["date"], "shares": got["shares"]}
+                if "latest" not in locals() or got["date"] > latest["date"]:
+                    latest = got
+            probes += 1
+        day -= timedelta(days=1)
+    if not history:
+        return  # 完全抓不到，保留舊資料（或維持無此區塊）
+    dates = sorted(history)[-6:]
+    history = {d: history[d] for d in dates}
+    today_date = dates[-1]
+    # 最新日完整資料（成交金額/漲跌%）：本次有抓到就用，否則沿用舊 items 對應值
+    if "latest" not in locals() or latest["date"] != today_date:
+        try:
+            latest = fetch_sector_day(datetime.fromisoformat(today_date).date())
+        except Exception:
+            latest = {}
+    prev_dates = dates[:-1]
+    items = []
+    for name, share in history[today_date]["shares"].items():
+        prev = [history[d]["shares"][name] for d in prev_dates
+                if name in history[d]["shares"]]
+        avg_share = round(sum(prev) / len(prev), 3) if prev else share
+        items.append({
+            "name": name, "share": round(share, 2), "avg_share": round(avg_share, 2),
+            "delta_pp": round(share - avg_share, 2),
+            "value_yi": (latest.get("values_yi") or {}).get(name),
+            "chg_pct": (latest.get("chg") or {}).get(name),
+        })
+    items.sort(key=lambda x: -x["delta_pp"])
+    inflow = [x["name"] for x in items if x["delta_pp"] > 0.05][:3]
+    outflow = [x["name"] for x in reversed(items) if x["delta_pp"] < -0.05][:3]
+    if inflow and outflow:
+        verdict = (f"資金由{'、'.join(outflow)}流出，轉向{'、'.join(inflow)}；"
+                   f"{inflow[0]}成交占比升至 {items[0]['share']}%，"
+                   f"較前{len(prev_dates)}日平均增加 {items[0]['delta_pp']} 個百分點。")
+    elif inflow:
+        verdict = f"資金集中流入{'、'.join(inflow)}，其餘類股占比變化不大。"
+    else:
+        verdict = "各類股成交占比變化不大，資金輪動不明顯。"
+    data["sector_rotation"] = {
+        "updated_at": now.strftime("%Y-%m-%d %H:%M"),
+        "date": today_date,
+        "prev_days": len(prev_dates),
+        "history": [history[d] for d in dates],
+        "items": items,
+        "verdict": verdict,
+        "source_label": (f"證交所類股成交量值（{today_date[5:].replace('-', '/')} 盤後）；"
+                         f"占比變化＝今日成交占比減前{len(prev_dates)}個交易日平均占比，"
+                         "正值為資金流入、負值為流出。"),
+    }
+    data["sector_rotation_updated_at"] = now.strftime("%Y-%m-%d %H:%M")
+
 
 # --- PTT 股票板 [新聞] 來源（公開頁、免登入；抓不到就跳過，不影響其他來源）---
 PTT_MEDIA = {"cna.com.tw": "中央社", "udn.com": "聯合新聞網", "ltn.com.tw": "自由財經",
@@ -671,6 +803,7 @@ def main() -> int:
     now = datetime.now(TAIPEI)
     update_market(data, now)
     update_tw_hot(data, now)
+    update_sector_rotation(data, now)
     data["updated_at"] = now.strftime("%Y-%m-%d %H:%M")
     data["range"] = {"start": cutoff.strftime("%Y/%m/%d"), "end": today.strftime("%Y/%m/%d")}
     for e in data["events"]:
