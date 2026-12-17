@@ -108,7 +108,7 @@ function renderRotation(d){
     ecBindResize();
     ecMount(el,230).setOption({...ecAnim(),
       tooltip:{...ecTip,formatter:p=>`${p.name} 占比變化 ${fmt(p.value)}pp・占比 ${top[p.dataIndex].share}%`},
-      grid:{left:8,right:8,top:30,bottom:4,containLabel:true},
+      grid:{left:26,right:26,top:32,bottom:4,containLabel:true},
       xAxis:{type:"category",data:top.map(x=>x.name),
         axisLine:{lineStyle:{color:"#cbbd9d"}},axisTick:{show:false},
         axisLabel:{...ecAxisLabel,interval:0,rotate:innerWidth<640?32:0}},
@@ -319,7 +319,7 @@ function renderTrend(events){
       tooltip:{...ecTip,trigger:"axis",
         formatter:ps=>{const p=all[ps[0].dataIndex];
           return `${p.day.slice(5).replace("-","/")} 平均 ${fmt(p.score??0)}・${p.n} 件`;}},
-      grid:{left:6,right:26,top:36,bottom:4,containLabel:true},
+      grid:{left:24,right:30,top:36,bottom:4,containLabel:true},
       xAxis:{type:"category",boundaryGap:false,
         data:all.map(p=>p.day.slice(5).replace("-","/")),
         axisLine:{lineStyle:{color:"#cbbd9d"}},axisTick:{show:false},
@@ -367,8 +367,17 @@ function renderTrend(events){
 let turnoverSort = {key:"value_yi", dir:-1};  // 預設成交金額降序
 function renderTwTurnover(d){
   const card=$("#twTurnoverCard"), items=d.tw_turnover_top10?.items||[];
-  if(!items.length){ card.hidden=true; return; }
   card.hidden=false;
+  if(!items.length){
+    // 資料尚未產生（下一輪抓取才有）：顯示提示、隱藏排序、卡片高度收斂，不留空卡
+    card.classList.add("is-empty");
+    $("#twTurnoverNote").textContent="";
+    $("#twTurnoverSort").hidden=true;
+    $("#companies").innerHTML=`<p class="turnover-empty">資料更新中，下一輪抓取後顯示。</p>`;
+    return;
+  }
+  card.classList.remove("is-empty");
+  $("#twTurnoverSort").hidden=false;
   $("#twTurnoverNote").textContent=d.tw_turnover_top10.source_label||"";
   document.querySelectorAll("#twTurnoverSort button").forEach(b=>{
     const active=b.dataset.sort===turnoverSort.key;
@@ -547,7 +556,7 @@ function renderMorningChips(chips){
     if(fEl && f5.length) ecMount(fEl,178).setOption({...ecAnim(),
       tooltip:{...ecTip,formatter:p=>{const i=f5[p.dataIndex];
         return `${fmtDate(i.date)} 外資 ${i.net_yi>=0?"買超":"賣超"} ${Math.abs(i.net_yi).toFixed(1)}億`;}},
-      grid:{left:6,right:6,top:28,bottom:2,containLabel:true},
+      grid:{left:24,right:24,top:30,bottom:2,containLabel:true},
       xAxis:{type:"category",data:f5.map(i=>fmtDate(i.date)),
         axisLine:{lineStyle:{color:"#cbbd9d"}},axisTick:{show:false},
         axisLabel:{...ecAxisLabel}},
@@ -566,7 +575,7 @@ function renderMorningChips(chips){
     if(mEl && series.length>=2) ecMount(mEl,84).setOption({...ecAnim(),
       tooltip:{...ecTip,trigger:"axis",formatter:ps=>{const i=series[ps[0].dataIndex];
         return `${fmtDate(i.date)} 融資餘額 ${i.balance_yi.toLocaleString()}億`;}},
-      grid:{left:6,right:10,top:14,bottom:2,containLabel:true},
+      grid:{left:14,right:14,top:14,bottom:2,containLabel:true},
       xAxis:{type:"category",boundaryGap:false,data:series.map(i=>fmtDate(i.date)),
         axisLine:{show:false},axisTick:{show:false},axisLabel:{...ecAxisLabel,fontSize:11}},
       yAxis:{type:"value",scale:true,axisLabel:{show:false},splitLine:{show:false}},
@@ -655,7 +664,7 @@ function marketBox(el,m){
     ecMount(el.querySelector(".ec-market"),215).setOption({...ecAnim(),
       tooltip:{...ecTip,trigger:"axis",
         formatter:ps=>`${Number(series[ps[0].dataIndex]).toLocaleString()} ${esc(m.unit||"")}`},
-      grid:{left:14,right:64,top:30,bottom:8,containLabel:false},
+      grid:{left:46,right:46,top:32,bottom:8,containLabel:false},
       xAxis:{type:"category",boundaryGap:false,data:series.map((_,i)=>i+1),
         axisLine:{show:false},axisTick:{show:false},axisLabel:{show:false}},
       yAxis:{type:"value",scale:true,axisLabel:{show:false},
