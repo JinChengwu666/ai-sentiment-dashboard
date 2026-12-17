@@ -453,9 +453,7 @@ body{background:
 .grow-x-svg{transform-box:fill-box;animation:growX .9s cubic-bezier(.22,1,.36,1) both;cursor:pointer;transition:filter .2s}
 @keyframes eventIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 .event{animation:eventIn .45s ease both}
-@keyframes detailOpen{from{max-height:0;opacity:0;padding-top:0;padding-bottom:0}to{max-height:320px;opacity:1}}
-.event-detail{animation:detailOpen .38s cubic-bezier(.22,1,.36,1) both}
-.event-detail.closing{transition:max-height .26s ease,opacity .26s ease,padding .26s ease;max-height:0!important;opacity:0;padding-top:0;padding-bottom:0}
+.event-detail{overflow:hidden;transition:height .32s cubic-bezier(.22,1,.36,1),opacity .28s ease,padding .32s ease,margin .32s ease}
 @keyframes flashRing{0%{box-shadow:0 0 0 0 rgba(160,124,70,.55)}100%{box-shadow:0 0 0 18px rgba(160,124,70,0)}}
 .flash{animation:flashRing .9s ease-out 2}
 /* tooltip */
