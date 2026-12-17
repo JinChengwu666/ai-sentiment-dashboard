@@ -13,7 +13,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="五日行情">
-<link rel="stylesheet" href="styles.css?v=20261216r">
+<link rel="stylesheet" href="styles.css?v=20261217a">
 </head>
 <body>
 <header class="topbar">
@@ -56,7 +56,7 @@
         </div>
       </aside>
     </div>
-    <p class="hint">早報由免費開源小模型依前 24 小時已判讀事件與公開指數行情自動整理，每日約 08:00（台北時間）更新；預測僅供參考，非投資建議。</p>
+    <p class="hint">早報為清晨快照：由免費開源小模型依前 24 小時已判讀事件與公開指數行情自動整理，每日約 08:00（台北時間）更新，白天不隨行情變動；即時判讀請看下方「即時台股／美股多空傾向」。僅供參考，非投資建議。</p>
   </section>
 
   <section id="overview" class="grid overview" aria-label="總覽">
@@ -81,23 +81,22 @@
     </article>
   </section>
 
-  <section id="trend" class="grid two" aria-label="趨勢與熱度">
+  <section id="trend" class="grid two" aria-label="趨勢與台股熱門榜">
     <article class="card">
       <h2><span class="sq bear-bg"></span>每日趨勢</h2>
       <p id="trendNote" class="hint"></p>
       <div id="trendChart" class="chart"></div>
     </article>
     <article class="card">
-      <h2><span class="sq bull-bg"></span>公司熱度排行</h2>
-      <p class="hint">近 5 天事件提及次數。點公司可搜尋相關事件。</p>
+      <h2><span class="sq bull-bg"></span>台股熱門榜</h2>
+      <p class="hint" id="twHotNote">近3天新聞提及、多空強度與成交值綜合排名。點公司可搜尋相關事件。</p>
       <div id="companies"></div>
     </article>
   </section>
 
   <section id="markets" class="card" aria-label="台股美股傾向">
-    <h2><span class="sq neutral-bg"></span>台股／美股多空傾向</h2>
-    <p class="hint">依近 5 天事件分別判讀，不是投資建議。</p>
-    <div class="stance-grid">
+    <h2><span class="sq neutral-bg"></span>即時台股／美股多空傾向 <span id="stanceUpdated" class="muted"></span></h2>
+        <div class="stance-grid">
       <div><h3>台股 <span id="twStance" class="stance"></span></h3><p id="twText"></p></div>
       <div><h3>美股 <span id="usStance" class="stance"></span></h3><p id="usText"></p></div>
     </div>
@@ -166,6 +165,6 @@
     <p>本頁為公開新聞整理與分析，僅供參考，不構成投資建議。投資前請自行評估風險。</p>
   </footer>
 </main>
-<script src="app.js?v=20261217b"></script>
+<script src="app.js?v=20261217c"></script>
 </body>
 </html>
