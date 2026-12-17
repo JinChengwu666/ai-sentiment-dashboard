@@ -511,10 +511,10 @@ function renderMorningChips(chips){
   if(window.echarts){
     ecBindResize();
     const fEl=el.querySelector(".ec-foreign");
-    if(fEl && f5.length) ecMount(fEl,178).setOption({...ecAnim(),
+    if(fEl && f5.length) ecMount(fEl,215).setOption({...ecAnim(),
       tooltip:{...ecTip,formatter:p=>{const i=f5[p.dataIndex];
         return `${fmtDate(i.date)} 外資 ${i.net_yi>=0?"買超":"賣超"} ${Math.abs(i.net_yi).toFixed(1)}億`;}},
-      grid:{left:24,right:24,top:30,bottom:2,containLabel:true},
+      grid:{left:24,right:24,top:34,bottom:26,containLabel:true},
       xAxis:{type:"category",data:f5.map(i=>fmtDate(i.date)),
         axisLine:{lineStyle:{color:"rgba(203,189,157,.55)"}},axisTick:{show:false},
         axisLabel:{...ecAxisLabel}},
