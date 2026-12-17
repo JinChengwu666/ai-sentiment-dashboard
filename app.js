@@ -526,7 +526,7 @@ function renderMorningChips(chips){
           itemStyle:{color:ecGrad(c,i.net_yi>=0?"vr":"v"),
             borderRadius:i.net_yi>=0?[8,8,3,3]:[3,3,8,8]}};}),
         label:{show:true,position:"outside",formatter:p=>fmtYi(p.value),
-          fontWeight:800,fontSize:12,color:INK,...ecLabelPill},
+          fontWeight:800,fontSize:12,color:p=>p.value>0?"#b4552d":p.value<0?"#47603c":INK},
         markLine:{silent:true,symbol:"none",label:{show:false},
           lineStyle:{color:"#cbbd9d",width:1.5},data:[{yAxis:0}]}}]});
     const mEl=el.querySelector(".ec-margin");
