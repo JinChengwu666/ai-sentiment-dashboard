@@ -755,3 +755,11 @@ body{background-image:var(--img-wafer);background-size:cover;background-attachme
  #markets{margin-right:12%;margin-left:0;position:relative}
  #markets::after{content:"";position:absolute;right:-13.5%;top:0;width:11%;height:100%;border-radius:30px;background-image:var(--img-side-r);background-size:cover;background-position:center}
 }
+
+/* 總覽卡片收斂空白 */
+@media(min-width:981px){
+ .grid.overview{grid-template-columns:1fr 1fr}
+ .grid.overview .categories-card{grid-column:1/-1}
+ .gauge .ec-chart{height:190px!important}
+ .donut .ec-chart{height:230px!important}
+}
