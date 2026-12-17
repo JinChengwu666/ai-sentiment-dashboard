@@ -213,7 +213,8 @@ function splitMorningMarkets(body){
   return {intro, parts};
 }
 function renderMorningArticle(article, markets){
-  // 依【節標題】切段（不依賴換行）；【四大市場】再拆成條列清單快速掃描
+  // 依【節標題】切段（不依賴換行）；舊晨報【四大市場】拆條列且只留美股/台股，
+  // 新晨報【台股分析】段落小標（走勢面：等）加粗呈現
   const sections=[]; const re=/【(.+?)】/g; let m, last=0, title=null;
   while((m=re.exec(article))!==null){
     if(title!==null || m.index>0) sections.push({title, body:article.slice(last,m.index).trim()});
@@ -225,7 +226,7 @@ function renderMorningArticle(article, markets){
     if(s.title && /四大市場/.test(s.title)){
       const split=splitMorningMarkets(s.body);
       if(split){
-        const items=split.parts.map(p=>{
+        const items=split.parts.filter(p=>p.key==="us"||p.key==="tw").map(p=>{
           const label=markets?.[p.key]?.label||"中性";
           const text=p.text.startsWith(p.name)?p.text.slice(p.name.length).replace(/^[，、：:]\s*/,""):p.text;
           return `<li class="${stanceClass(label)}"><strong>${esc(p.name)}</strong><span class="morning-mkt-label">（${esc(label)}）</span>：${esc(text)}</li>`;
@@ -234,7 +235,12 @@ function renderMorningArticle(article, markets){
           +`<ul class="morning-mkt-list">${items}</ul>`;
       }
     }
-    return head+s.body.split(/\n+/).filter(t=>t.trim()).map(t=>`<p>${esc(t.trim())}</p>`).join("");
+    return head+s.body.split(/\n+/).filter(t=>t.trim()).map(t=>{
+      const txt=t.trim();
+      const m=/^(走勢面|個股與供應鏈|籌碼面|判斷)：/.exec(txt);
+      return m?`<p><strong>${esc(m[1])}：</strong>${esc(txt.slice(m[0].length))}</p>`
+              :`<p>${esc(txt)}</p>`;
+    }).join("");
   }).join("");
 }
 function renderMorningChips(chips){
@@ -306,27 +312,19 @@ function renderMorning(d){
   $("#morningWindow").textContent = r.window ? `涵蓋 ${r.window}` : "每日約 08:00 更新";
   $("#morningHeadline").textContent = r.headline || "";
   const article = r.article || [r.events_text,
-    ...["us","jp","kr","tw"].map(k=>r.markets?.[k]?.text).filter(Boolean),
+    ...["us","tw"].map(k=>r.markets?.[k]?.text).filter(Boolean),
     r.outlook].filter(Boolean).join("\n\n");
   $("#morningArticle").innerHTML = renderMorningArticle(article, r.markets);
-  const mktNames={us:"美股",jp:"日股",kr:"韓股",tw:"台股"};
-  $("#morningMarkets").innerHTML=["us","jp","kr","tw"].map(k=>{
+  const mktNames={us:"美股",tw:"台股"};
+  $("#morningMarkets").innerHTML=["us","tw"].map(k=>{
     const label=r.markets?.[k]?.label||"中性";
     return `<div class="morning-market ${stanceClass(label)}"><span>${mktNames[k]}</span><strong>${esc(label)}</strong></div>`;
   }).join("");
   const idx=r.indices||{};
-  const idxRows=[["費半",idx.us_sox],["標普500",idx.us_spx],["那斯達克",idx.us_ixic],["日經225",idx.jp],
-                 ["韓國KOSPI",idx.kr],["台灣加權",idx.tw]]
+  const idxRows=[["費半",idx.us_sox],["標普500",idx.us_spx],["那斯達克",idx.us_ixic],
+                 ["台灣加權",idx.tw]]
     .filter(([,v])=>v && v.chg1!=null)
     .map(([label,v])=>({label, value:v.chg1, text:`${v.chg1>=0?"+":""}${v.chg1}%`}));
-  const fmtIdxDate = v => {
-    const m = /^\d{4}-(\d{2})-(\d{2})$/.exec(v?.date || "");
-    return m ? `${+m[1]}/${+m[2]}` : "";
-  };
-  const idxDates = [["美", idx.us_spx || idx.us_ixic], ["日", idx.jp],
-                    ["韓", idx.kr], ["台", idx.tw]]
-    .map(([name, v]) => { const d = fmtIdxDate(v); return d ? `${name}${d}` : ""; })
-    .filter(Boolean).join("・");
   renderMorningChips(r.chips);
   $("#morningIndices").innerHTML = morningBars(idxRows)
     + `<p class="hint">最新交易日收盤漲跌（%）</p>`;
