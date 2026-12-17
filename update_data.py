@@ -386,12 +386,42 @@ def _turnover_item(code, name, value, close, change, market, shares=None):
 
 def fetch_tw_turnover():
     """台股成交金額前10大：證交所/櫃買中心公開盤後資料（免費免金鑰）。
-    上市 STOCK_DAY_ALL 與上櫃每日收盤行情同交易日才合併排序；日期不一致時
-    （上市盤後資料常晚一天公布）只用上市，避免不同日期混排失真。
+    上市優先 MI_INDEX 當日盤後（公開資料 STOCK_DAY_ALL 常晚一天，僅作備援），
+    上櫃用櫃買中心公開資料；同交易日才合併排序，日期不一致時只用上市，
+    避免不同日期混排失真。
     回 (items, source_label)；兩邊都抓不到回 ([], "")。"""
     listed, otc, dates = [], [], {}
 
     def fetch_listed():
+        # STOCK_DAY_ALL 公開資料常晚一個交易日（2026-12-17 晚仍是 12/16），
+        # 改優先用 MI_INDEX 每日收盤行情（與資金輪動同源，當日盤後即有）：
+        # 由今天往回探 7 天，第一個有資料的交易日即最新盤後；抓不到再退回公開資料。
+        today = datetime.now(TAIPEI).date()
+        for back in range(7):
+            day = today - timedelta(days=back)
+            try:
+                resp = _fetch_json(
+                    "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX"
+                    f"?date={day:%Y%m%d}&type=ALLBUT0999&response=json")
+            except Exception:
+                continue
+            for table in resp.get("tables", []) if isinstance(resp, dict) else []:
+                if "每日收盤行情" not in (table.get("title") or ""):
+                    continue
+                items = []
+                for r in table.get("data", []):
+                    # 欄位：代號,名稱,成交股數,成交筆數,成交金額,開,高,低,收盤,漲跌(+/-),漲跌價差,...
+                    value = _num(r[4]) if len(r) > 10 else None
+                    if not r or not r[0] or not value:
+                        continue
+                    diff = _num(r[10])
+                    if diff is not None and "-" in str(r[9]):
+                        diff = -diff
+                    items.append(_turnover_item(
+                        r[0].strip(), r[1].strip(), value, _num(r[8]), diff,
+                        "上市", _num(r[2])))
+                if items:
+                    return items, day.isoformat()
         rows = _fetch_json("https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL")
         items, date = [], ""
         for r in rows:
@@ -684,55 +714,130 @@ def parse_ptt_article(page_html: str) -> tuple:
     return link, source, text[:140], when
 
 
-def fetch_ptt_stock(existing: set, titles: set, today) -> list:
-    """抓 PTT Stock 最新 3 頁 [新聞] 貼文，進內文找新聞連結，組事件候選。
-    禮貌抓取：每頁/每篇間隔 0.5 秒、最多進 12 篇內文；任何失敗跳過該篇/整體。
-    注意：PTT 會擋部分機房 IP（403），GitHub Actions 若被擋則本來源自動停用、
-    其他來源不受影響；未被擋時每輪進榜上限 3 件（見 main 挑選邏輯）。"""
-    candidates, url, seen_posts = [], "https://www.ptt.cc/bbs/Stock/index.html", 0
-    try:
-        for _ in range(3):
-            posts, prev = parse_ptt_index(_ptt_get(url))
-            for post in posts:
-                if seen_posts >= 12:
-                    break
-                eid = "rss-ptt-" + hashlib.sha1(post["url"].encode()).hexdigest()[:12]
-                if eid in existing or re.sub(r"\W+", "", post["title"])[:24] in titles:
-                    continue
-                seen_posts += 1
-                time.sleep(0.5)
-                try:
-                    link, source, summary, when = parse_ptt_article(_ptt_get(post["url"]))
-                except Exception:
-                    link, source, summary, when = "", "PTT股票板", "", ""
-                day, clock = today, ""
-                try:  # 例：Thu Dec 17 18:30:00 2026
-                    dt = datetime.strptime(when, "%a %b %d %H:%M:%S %Y")
-                    day, clock = dt.date(), dt.strftime("%H:%M")
-                except Exception:
-                    pass
-                if day < today - timedelta(days=1) or day > today:
-                    continue
-                text = post["title"] + " " + summary
-                candidates.append({
-                    "id": eid, "date": day.isoformat(), "time": clock,
-                    "added_at": datetime.now(TAIPEI).strftime("%Y-%m-%d %H:%M"),
-                    "title": post["title"], "summary": summary or post["title"],
-                    "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
-                    "category": classify(text, "財報與資金流"),
-                    "score": score_text(text), "companies": detect_companies(text),
-                    "source": source, "url": link or post["url"], "ptt_push": post.get("push",""),
-                })
-                existing.add(eid)
-                titles.add(re.sub(r"\W+", "", post["title"])[:24])
-            if not prev or seen_posts >= 12:
-                break
-            url = prev
-            time.sleep(0.5)
-    except Exception as exc:
-        print(f"skip PTT Stock: {exc}", file=sys.stderr)
-    return candidates
+def parse_pttweb_index(page_html: str) -> list:
+    """解析 pttweb.cc 看板列表：回 [{title,url,push,ts}]，只取 [新聞] 開頭。
+    推文數 >=100 或顯示「爆」一律記「爆」（爆文必抓）。ts 為貼文 epoch 秒。"""
+    posts = []
+    for block in re.split(r'class="e7-container"', page_html)[1:]:
+        m = re.search(r'href="(/bbs/Stock/M\.(\d+)\.[^"]+)"[^>]*>'
+                      r'<span class="e7-title[^"]*"[^>]*>'
+                      r'<span class="e7-show-if-device-is-not-xs"[^>]*>'
+                      r'<span[^>]*>([^<]+)</span>'
+                      r'(?:<span class="__e7-full-title-appended-part"[^>]*>([^<]*)</span>)?',
+                      block)
+        if not m:
+            continue
+        title = html.unescape(m.group(3) + (m.group(4) or "")).strip()
+        if not title.startswith("[新聞]"):
+            continue
+        n = re.search(r'e7-recommendScore[^>]*>.*?</i>\s*(?:<span[^>]*>)?\s*([^<\s]+)', block, re.S)
+        push = n.group(1).strip() if n else ""
+        if push.isdigit() and int(push) >= 100:
+            push = "爆"
+        posts.append({"title": title[len("[新聞]"):].strip(),
+                      "url": urllib.parse.urljoin("https://www.pttweb.cc", m.group(1)),
+                      "push": push, "ts": int(m.group(2))})
+    return posts
 
+
+def parse_pttweb_article(page_html: str) -> tuple:
+    """解析 pttweb.cc 內文 og:description：回 (新聞連結, 來源媒體名, 摘要, 發布時間字串)。
+    og 內含「原文連結：… 發布時間：YYYY/MM/DD HH:MM … 原文內容：…」。"""
+    m = re.search(r'property="og:description" content="([^"]*)"', page_html)
+    desc = html.unescape(m.group(1)) if m else ""
+    link, source, when = "", "PTT股票板", ""
+    lm = re.search(r'原文連結：\s*(https?://[^\s。]+)', desc)
+    if lm:
+        link = lm.group(1).rstrip(").,，。")
+        host = urllib.parse.urlparse(link).netloc.lower()
+        source = next((name for dom, name in PTT_MEDIA.items() if dom in host), source)
+    tm = re.search(r'發布時間：\s*(\d{4}/\d{2}/\d{2}\s+\d{2}:\d{2})', desc)
+    if tm:
+        when = tm.group(1)
+    cm = re.search(r'原文內容：\s*\.?\s*(.*)', desc, re.S)
+    summary = re.sub(r'\s+', " ", cm.group(1)).strip()[:140] if cm else ""
+    if not link:  # og 沒給連結時，退回全文找媒體網域
+        urls = [html.unescape(u).rstrip(").,，。") for u in
+                re.findall(r"https?://[^\s<>\"\']+", page_html)]
+        for u in urls:
+            if "pttweb.cc" in u or "imgur" in u:
+                continue
+            host = urllib.parse.urlparse(u).netloc.lower()
+            hit = next((name for dom, name in PTT_MEDIA.items() if dom in host), None)
+            if hit:
+                link, source = u, hit
+                break
+    return link, source, summary, when
+
+
+def fetch_ptt_stock(existing: set, titles: set, today) -> list:
+    """抓 PTT Stock [新聞] 貼文，進內文找新聞連結，組事件候選。
+    優先 pttweb.cc（不擋機房 IP）；失敗退回 ptt.cc 直抓；Google News
+    site:ptt.cc 查詢在 QUERIES 中另行備援。禮貌抓取：間隔 0.5 秒、
+    最多進 12 篇內文；任何失敗跳過該篇/整體，不影響其他來源。"""
+    candidates, seen_posts = [], 0
+
+    def collect(posts, parse_article):
+        nonlocal seen_posts
+        for post in posts:
+            if seen_posts >= 12:
+                break
+            eid = "rss-ptt-" + hashlib.sha1(post["url"].encode()).hexdigest()[:12]
+            if eid in existing or re.sub(r"\W+", "", post["title"])[:24] in titles:
+                continue
+            seen_posts += 1
+            time.sleep(0.5)
+            try:
+                link, source, summary, when = parse_article(_ptt_get(post["url"]))
+            except Exception:
+                link, source, summary, when = "", "PTT股票板", "", ""
+            day, clock = today, ""
+            parsed = None
+            for fmt in ("%Y/%m/%d %H:%M", "%a %b %d %H:%M:%S %Y"):
+                try:
+                    parsed = datetime.strptime(when, fmt)
+                    break
+                except Exception:
+                    continue
+            if parsed:
+                day, clock = parsed.date(), parsed.strftime("%H:%M")
+            elif post.get("ts"):  # pttweb 貼文時間 epoch
+                dt = datetime.fromtimestamp(post["ts"], TAIPEI)
+                day, clock = dt.date(), dt.strftime("%H:%M")
+            if day < today - timedelta(days=1) or day > today:
+                continue
+            text = post["title"] + " " + summary
+            candidates.append({
+                "id": eid, "date": day.isoformat(), "time": clock,
+                "added_at": datetime.now(TAIPEI).strftime("%Y-%m-%d %H:%M"),
+                "title": post["title"], "summary": summary or post["title"],
+                "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+                "category": classify(text, "財報與資金流"),
+                "score": score_text(text), "companies": detect_companies(text),
+                "source": source, "url": link or post["url"], "ptt_push": post.get("push", ""),
+            })
+            existing.add(eid)
+            titles.add(re.sub(r"\W+", "", post["title"])[:24])
+
+    try:  # 主來源：pttweb.cc 一頁約 60 篇，足夠涵蓋近兩天
+        posts = parse_pttweb_index(_ptt_get("https://www.pttweb.cc/bbs/Stock"))
+        posts.sort(key=lambda x: x["push"] != "爆")  # 爆文優先進內文，必抓
+        collect(posts, parse_pttweb_article)
+    except Exception as exc:
+        print(f"skip pttweb Stock: {exc}", file=sys.stderr)
+    if not candidates:  # 備援：ptt.cc 直抓最新 3 頁（機房 IP 可能 403）
+        try:
+            url = "https://www.ptt.cc/bbs/Stock/index.html"
+            for _ in range(3):
+                posts, prev = parse_ptt_index(_ptt_get(url))
+                collect(posts, parse_ptt_article)
+                if not prev or seen_posts >= 12:
+                    break
+                url = prev
+                time.sleep(0.5)
+        except Exception as exc:
+            print(f"skip PTT Stock: {exc}", file=sys.stderr)
+    return candidates
 
 def main() -> int:
     data = json.loads(DATA.read_text(encoding="utf-8"))
