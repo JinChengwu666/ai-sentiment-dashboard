@@ -44,9 +44,8 @@ const ecGrad=(c,dir="v")=>{const [a,b,hi]=gradOf(c);return {type:"linear",
 const ecArea=c=>{const [a]=gradOf(c);return {type:"linear",x:0,y:0,x2:0,y2:1,
   colorStops:[{offset:0,color:a+"7a"},{offset:.45,color:a+"38"},{offset:1,color:a+"05"}]};};
 const ecBarEmph={focus:"self",itemStyle:{borderColor:"rgba(255,253,248,.9)",borderWidth:1}};
-const ecTrack={showBackground:true,backgroundStyle:{borderRadius:9,
-  color:"rgba(226,213,184,.35)"}};
-const ecLabelPill={backgroundColor:"rgba(255,253,248,.88)",borderRadius:999,padding:[3,8]};
+const ecTrack={showBackground:false};
+const ecLabelPill={};
 let ecCharts=[];
 function ecMount(el,height){
   // 在 el 內建圖表容器並初始化；同容器舊實例先銷毀（分類重繪等情境）
