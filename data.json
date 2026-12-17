@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-17 19:39",
+  "updated_at": "2026-12-17 20:15",
   "range": {
     "start": "2026/12/13",
     "end": "2026/12/17"
   },
-  "headline": "AI半導體需求強勁，美政策調整帶動科技股反彈，但融資風險與市場過熱引憂。",
+  "headline": "AI投資熱絡但泡沫風險上升，地緣與政策衝突加劇科技股波動",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,101 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-83de10df8b26",
+      "date": "2026-12-17",
+      "time": "16:57",
+      "added_at": "2026-12-17 20:15",
+      "title": "央行升息恐引發第二輪通膨效應",
+      "summary": "〈央行理監事會〉2年半來首度升息半碼 憂心「恐有第二輪通膨效應」",
+      "rationale": "升息增加企業成本，不利AI產業投資與擴產，屬利空",
+      "category": "各國金融體系",
+      "score": -0.5,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9mYU1OODdDSlIzWTRHRlR3N044ajh4RC1zdWd0ZDY1VGpNeUdtdERzR0ZiWFUxdGx3U3Bmek5nTkUyWGhuTkhmUzBDQTRJMG8?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-1fc31a68acc7",
+      "date": "2026-12-17",
+      "time": "12:49",
+      "added_at": "2026-12-17 20:15",
+      "title": "國安基金被質疑護盤護票",
+      "summary": "國安基金公聽會》遭質疑「護盤兼護票」 阮清華反駁、揭進場5大考量",
+      "rationale": "質疑基金介入市場，引發市場信任危機，屬利空",
+      "category": "各國金融體系",
+      "score": -0.5,
+      "companies": [],
+      "source": "Newtalk新聞",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FcnpuSjM1elFqcTRmVnVfMWYyVW1melA3cFY5bGNiQ2l1UWFJN0IwWXFsZWxQRHREUjNKd18yWWtPaG4tZXJvazRjcjkwMS1HMXZKWE1TM0l0VkE?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-d53eb3839c87",
+      "date": "2026-12-17",
+      "time": "20:10",
+      "added_at": "2026-12-17 20:15",
+      "title": "甲骨文財報揭明年AI交易會三大關鍵變數",
+      "summary": "明年的AI交易會是什麼樣？甲骨文財報揭示三大關鍵變數與產業線索",
+      "rationale": "財報揭示產業線索，反映AI交易會發展趨勢，具利多意義",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [
+        "甲骨文"
+      ],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1XMVNaNHQtWEUzNEEtazFDSzBKR3h1NGlzODh1MGV3WnZoeURxcTZVUlFudTdKZGhId1hnQnctMVZkLXloWWZKNUV1NzVtMGM?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-772165994669",
+      "date": "2026-12-17",
+      "time": "13:57",
+      "added_at": "2026-12-17 20:15",
+      "title": "CoreWeave營收暴增仍遭剔除納指",
+      "summary": "CoreWeave 的千億算力帝國，是 AI 印鈔機還是高槓桿豪賭？為何營收暴增仍遭剔除那斯達克 100？｜股市話題",
+      "rationale": "高槓桿營運風險暴露，反映產業資金危機，屬利空",
+      "category": "財報與資金流",
+      "score": -0.8,
+      "companies": [
+        "CoreWeave",
+        "永豐金"
+      ],
+      "source": "永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMiygRBVV95cUxNUWNqUzh0bjU0ZVRPOER0LWUwczNYd0NRRjhwOXUwWldhRUNNNVdOTVJyX05VWnhyUXBzR19nTmpCUFExOHhRV1ZfQU9xNHVnVjR4dnpZLVRGYjhLQmxKNTZqRXpHaDRPTTRkaEFHdmMxa3J1QzhLeGhsMUhQa3BFTnhhQTZlZkJfOF92Y0ZwS3JyYlU3ZUE0el81dm1qcjV1R2Vxb3N0bVRubE81RUhKQnZwUEZkTDdmV2dPSDNLWG5UVklmNWJ3eVFzSVdBMW1IblJkVHpLRDdnRzMxQ00tTTRyM0dPY01ObTRCd2RKV29TUFZGRFhMWVd1Rl9OSFlHSS1pU0ZKSTBYUlIteFhWM1BRSGJiUDdPYjJHSUYzQkNCUFZHNXZGX3gwVEtyMDNiRW9NR2ZoaEVsd1hDVUM2R3BRWG9TMF9YTnpvdHJ0OGc5QzJYdmplUlBBNmlRQTJIcldBRFBpZkRSWGh4ZkZsb1lIUWNBVTZBTFZlTDJDY0FUQk9HMFhKcC1uWHVvT3BYNjQwZGdkbFppQ3Vpd0x0VFAzNzdxSkpmY2dLV3VYcWtYN0RBeWNBVDRMWmR2OVhJYUNkUnpRNWZxUHhKZWd1SWVGVDZ3d2hwX3NueEdyZUNwWlc2clFFM0FieHVGMXdNdm5FdDBsUEZFUEVsdUxhSll4RUpYT2dKbjk3aEtZY3RIdHdvWV8zVWR0X1JyZGVhNWV0RVFnanNyOHEzVmwxX1BpbzFtRmFMcEdjVTlIZjhxLW1iamllZFlB?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-462a97be16be",
+      "date": "2026-12-17",
+      "time": "19:43",
+      "added_at": "2026-12-17 20:15",
+      "title": "台灣高價值晶片產量遭川普要求移美",
+      "summary": "貝森特：全球97%高價值晶片產自台灣 川普盼其中3至5成產量移美",
+      "rationale": "產量移美引發出口管制升級與供應鏈不穩，屬利空",
+      "category": "重大政治人物與政策",
+      "score": -1.0,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Zalg3RWVhRTdRSnFnUTdRNklnR3FwM1VjVDhybEhkX0ZwOVQ2Z3c1U1I5VzM2X2M0UkpDdXNyeGZCWWhDeGdGS25xTm1Md3M?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-5f0436063fa0",
+      "date": "2026-12-17",
+      "time": "14:52",
+      "added_at": "2026-12-17 20:15",
+      "title": "加元上漲因CPI疲軟",
+      "summary": "儘管CPI通脹數據疲軟，加元為何上漲？",
+      "rationale": "與AI產業無直接關聯，屬中性",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOelNxdmNiMnA3eWNNUENVZ0V3eE50Z0ZrbWxtS29hbURjTFdFWDRDai02ZUlPVnZhSGR1UkVGTHpoVVVCbVJ3eHE4TGxJZ2paWFB1OGpmOVAyRS0xb2tmVmpHNlpNRHNJVTF3TnQtTmVlVnl5NmZSempUT1Bsa2IwLUdHQjdKTE42T0dOd1RoRElKR25VSC1RRU54TU16M0U?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-5f5dac303c50",
       "date": "2026-12-17",
@@ -32,35 +127,21 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-cf4577bf8036",
+      "id": "rss-d2d61ff6ef44",
       "date": "2026-12-17",
-      "time": "18:33",
+      "time": "13:51",
       "added_at": "2026-12-17 19:39",
-      "title": "央行升息半碼終止連10凍",
-      "summary": "央行宣布升息半碼、利率終結連 10 凍，升息對於台股、金融股影響一次看！一表回顧台灣近10年升降息歷史｜股市話題",
-      "rationale": "升息增加企業負債成本，利空AI產業資金需求與相關股",
-      "category": "各國金融體系",
-      "score": -0.5,
+      "title": "東南亞迎美資料中心建設 台達電鴻海沾光",
+      "summary": "東南亞製造業迎美資料中心建設潮彭博商周點名台達電、鴻海沾光| 全球財經| 全球",
+      "rationale": "美在東南亞建資料中心，帶動台商訂單擴產，利多AI相關股",
+      "category": "AI 資料中心建設",
+      "score": 0.8,
       "companies": [
-        "永豐金"
+        "台達電",
+        "鴻海"
       ],
-      "source": "永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMipwVBVV95cUxQb2VhQ1lVMC1PY1AzR2xVcUNaSnh1Mjdvb3ZwMmNFaW14ZlBsZEZocmtOeG9feHdQbXFLMGZfRGI1ZmdFaUNkVjBKbjRnVGpKU0VRSVBjNzRkdGNEYy0xeWE3VndwNDIzYVFndkgyRU9aSklFTXdZVmxBc29vR0NrVkt5VlBwQ0MxLVBJNkxUTGM1SEZpYVVHMmFuTmR6WjJmN1I4MDNNOVVhYy1HN254WFlZSGZpU0NtT2VHR3NGNGNfZGtpREVyTDdFeXJiSzZFaHVfQVNoaWlsNUt6R0pydDIxejQweDd5MUYtT3VmTnRvTE80bnhWbmd2ak5saHJJOGlfWWlQU1RFb2dhZm9OVzlGZ3Z3OEpPOFI2djJFSnZvcVZ4RTZiRkRnNHV6b3l5M2NfQmxveXhiNGdnTEVjdHpNcGpYOXJsQ0dTY0VfR29HS1J6cFN4MVQwWDNUNHFDXzYtWmpodE9RMy1jRUxzb0c0dFBLcE9SUl9IWlB6VHpkMUxWdlR1dFJaeUlGNkRFd0pnLUVIMzZZOU1BOWlTamg1b3NoVlladUUtU3RadkJ5S3lVclYtYTIybVlQVHcwZ0w4eDVia05PUEJocmJFVWJxdnBxUVE2QjBpbnF4LTRVbUJUY3JSSUtZOE8xSjk1U0lYcDlKMWpfVkNab1l5MVZXZ0NmUGZQbkdxMFBTeUFsYlI4dzdPNTJucFI2V3V0cnFjNFo1emdKTGtOQjhNSWE2TFk5TGltRFFrb1Q3N25zQWlBaGxBeWlGcG5RUjdSNGVhMGt1VU0xZ2I2VGNmbk9qeDBDYS0wVVdhRTdOWnBmM2U0UWdYOGs4cUl5dmxFZExJMzZxYU05TlRkeUx5TjZFRk8zZXJOdjJEQ3pMVDlNQ0NxbUpv?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ff375d175bae",
-      "date": "2026-12-17",
-      "time": "14:36",
-      "added_at": "2026-12-17 19:39",
-      "title": "中美停購伊朗石油 海空封鎖",
-      "summary": "美國財長稱中國已停購伊朗石油 海空封鎖切斷海上輸油",
-      "rationale": "與AI產業無直接關聯，未經證實，中性",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "品傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mTnBuN3VLekFITElsUHR0T2VoQzkxV01ndDJPa2pFaC1EcWpuU3F0UTlCMG9JYlNOM2pWT2lzLURKMDIzT0dhVmtBMU9jLWM?oc=5",
+      "source": "UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16YTJzRllySTlERTdnRXZwelV4VlkwUVBVLU5mbFhDSlpIWnYyN3VoY1dHWV9aWjVHbnItX2FwRV9rR2lhbDYtTTZUVjZPczJQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -83,21 +164,37 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-d2d61ff6ef44",
+      "id": "rss-cf4577bf8036",
       "date": "2026-12-17",
-      "time": "13:51",
+      "time": "18:33",
       "added_at": "2026-12-17 19:39",
-      "title": "東南亞迎美資料中心建設 台達電鴻海沾光",
-      "summary": "東南亞製造業迎美資料中心建設潮彭博商周點名台達電、鴻海沾光| 全球財經| 全球",
-      "rationale": "美在東南亞建資料中心，帶動台商訂單擴產，利多AI相關股",
-      "category": "AI 資料中心建設",
-      "score": 0.8,
+      "title": "央行升息半碼終止連10凍",
+      "summary": "央行宣布升息半碼、利率終結連 10 凍，升息對於台股、金融股影響一次看！一表回顧台灣近10年升降息歷史｜股市話題",
+      "rationale": "升息增加企業負債成本，利空AI產業資金需求與相關股",
+      "category": "各國金融體系",
+      "score": -0.5,
       "companies": [
-        "台達電",
-        "鴻海"
+        "永豐金"
       ],
-      "source": "UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16YTJzRllySTlERTdnRXZwelV4VlkwUVBVLU5mbFhDSlpIWnYyN3VoY1dHWV9aWjVHbnItX2FwRV9rR2lhbDYtTTZUVjZPczJQ?oc=5",
+      "source": "永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMipwVBVV95cUxQb2VhQ1lVMC1PY1AzR2xVcUNaSnh1Mjdvb3ZwMmNFaW14ZlBsZEZocmtOeG9feHdQbXFLMGZfRGI1ZmdFaUNkVjBKbjRnVGpKU0VRSVBjNzRkdGNEYy0xeWE3VndwNDIzYVFndkgyRU9aSklFTXdZVmxBc29vR0NrVkt5VlBwQ0MxLVBJNkxUTGM1SEZpYVVHMmFuTmR6WjJmN1I4MDNNOVVhYy1HN254WFlZSGZpU0NtT2VHR3NGNGNfZGtpREVyTDdFeXJiSzZFaHVfQVNoaWlsNUt6R0pydDIxejQweDd5MUYtT3VmTnRvTE80bnhWbmd2ak5saHJJOGlfWWlQU1RFb2dhZm9OVzlGZ3Z3OEpPOFI2djJFSnZvcVZ4RTZiRkRnNHV6b3l5M2NfQmxveXhiNGdnTEVjdHpNcGpYOXJsQ0dTY0VfR29HS1J6cFN4MVQwWDNUNHFDXzYtWmpodE9RMy1jRUxzb0c0dFBLcE9SUl9IWlB6VHpkMUxWdlR1dFJaeUlGNkRFd0pnLUVIMzZZOU1BOWlTamg1b3NoVlladUUtU3RadkJ5S3lVclYtYTIybVlQVHcwZ0w4eDVia05PUEJocmJFVWJxdnBxUVE2QjBpbnF4LTRVbUJUY3JSSUtZOE8xSjk1U0lYcDlKMWpfVkNab1l5MVZXZ0NmUGZQbkdxMFBTeUFsYlI4dzdPNTJucFI2V3V0cnFjNFo1emdKTGtOQjhNSWE2TFk5TGltRFFrb1Q3N25zQWlBaGxBeWlGcG5RUjdSNGVhMGt1VU0xZ2I2VGNmbk9qeDBDYS0wVVdhRTdOWnBmM2U0UWdYOGs4cUl5dmxFZExJMzZxYU05TlRkeUx5TjZFRk8zZXJOdjJEQ3pMVDlNQ0NxbUpv?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-0a82e6977492",
+      "date": "2026-12-17",
+      "time": "11:22",
+      "added_at": "2026-12-17 19:39",
+      "title": "雙鴻12月量產ASIC散熱強攻漲停",
+      "summary": "焦點股》雙鴻：12月量產ASIC散熱 強攻漲停",
+      "rationale": "提前量產ASIC散熱，顯示產能擴張與市場需求強勁",
+      "category": "AI 資料中心建設",
+      "score": 1.0,
+      "companies": [
+        "雙鴻"
+      ],
+      "source": "自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KWkZ0VVN6b0k1U1JUYUpzc2ZFNnVlX1d0blJBRWs4MzU1T0Eyd1RHQlRzZ3JPV3BZUWVSWGRGZmNmaVMxUHZqeFFwbEdmTHZ1eXhPaHU0cHZIQVBkU1k40gFkQVVfeXFMTnRfMWJBMDBKUTVORWFPYW5fUlRyYUd6WFBuMWtick9ERjFhVzNkWUVzaWRvQ1E3ODR4WjNjZHBCOTNURkg4TzVXaGpMQTBhTHhCUFlCOXJQZlVYcERJbmNBSGd0SA?oc=5",
       "judged_by": "model"
     },
     {
@@ -118,20 +215,18 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-0a82e6977492",
+      "id": "rss-ff375d175bae",
       "date": "2026-12-17",
-      "time": "11:22",
+      "time": "14:36",
       "added_at": "2026-12-17 19:39",
-      "title": "雙鴻12月量產ASIC散熱強攻漲停",
-      "summary": "焦點股》雙鴻：12月量產ASIC散熱 強攻漲停",
-      "rationale": "提前量產ASIC散熱，顯示產能擴張與市場需求強勁",
-      "category": "AI 資料中心建設",
-      "score": 1.0,
-      "companies": [
-        "雙鴻"
-      ],
-      "source": "自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KWkZ0VVN6b0k1U1JUYUpzc2ZFNnVlX1d0blJBRWs4MzU1T0Eyd1RHQlRzZ3JPV3BZUWVSWGRGZmNmaVMxUHZqeFFwbEdmTHZ1eXhPaHU0cHZIQVBkU1k40gFkQVVfeXFMTnRfMWJBMDBKUTVORWFPYW5fUlRyYUd6WFBuMWtick9ERjFhVzNkWUVzaWRvQ1E3ODR4WjNjZHBCOTNURkg4TzVXaGpMQTBhTHhCUFlCOXJQZlVYcERJbmNBSGd0SA?oc=5",
+      "title": "中美停購伊朗石油 海空封鎖",
+      "summary": "美國財長稱中國已停購伊朗石油 海空封鎖切斷海上輸油",
+      "rationale": "與AI產業無直接關聯，未經證實，中性",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "品傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mTnBuN3VLekFITElsUHR0T2VoQzkxV01ndDJPa2pFaC1EcWpuU3F0UTlCMG9JYlNOM2pWT2lzLURKMDIzT0dhVmtBMU9jLWM?oc=5",
       "judged_by": "model"
     },
     {
@@ -842,6 +937,98 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-b5f24269b8ed",
+      "date": "2026-12-16",
+      "time": "12:23",
+      "added_at": "2026-12-17 20:15",
+      "title": "國安基金護盤台股卻跌9%",
+      "summary": "國安基金踢鐵板？進場護盤滿月台股卻跌9% 財長這樣回應",
+      "rationale": "台股跌9%反映市場對政策護盤效果不信任，顯示資金流動性風險，未經證實",
+      "category": "各國金融體系",
+      "score": -1.1,
+      "companies": [],
+      "source": "Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNeWVHd2xxWFJ4Vi1ackhfdmtXSkpPR1h5QzhwNEJKeW93ODI4QnRFbmdDQXZvT2R5Z1U5UGlvVEVtLVJXM1RyYV9LblN5UnhKZWZURE9hZUphNzVHQnhDMnVybXBzY3N4dkd2TjVrVFFGX0hIaGZsejBJdFFZM2RINTQtOE9qWHJoZzg4QXVscVhVcS1nYWo3Vmt5djVNa1phQ1BWTE5JaVA2NU9Pb3pVb3N6T0FCemFmY2Y4ckRrZVJKUGdub29SQU10YUl5UU02M05GVkdLMXBSYnQ1ZkY2X3FXTVNfZHRQYUxOTklfSTg5dGhWX193NURkNnVOLWVMbGQtX2hCV3JQY09mT3lRVnp5YWdha0dzS2dYZk52UmpoZEtMc3dwVmtJeVEtRm1aLVF2a3AxZC1DdlFaa1lUajVfUzJuSG42S2g0aUR3WWRUdnpxR0NqWk9nUUpzS3FBdnRpQ0pKLWxmbFU5ektfOE55RQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-2488554659d5",
+      "date": "2026-12-16",
+      "time": "12:19",
+      "added_at": "2026-12-17 20:15",
+      "title": "高盛上調台積電獲利預測",
+      "summary": "標題 [新聞] 台積電遭錯殺？高盛逆勢上調獲利預測 目3",
+      "rationale": "台積電為AI芯片關鍵供應商，獲利上調反映產業成長動能，未經證實",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [
+        "台積電"
+      ],
+      "source": "ptt.cc",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XN2VWY2c2Wmp1ZWhBWlk0Q0NjSVByaXJLWjhJSXgwTFl0VWxiUEl1WTF1QUU5bVpfU1U4cHotTHd5eXh2YUkxa3ZUTHo5LXd3ekFuQ0JubnpVYUx2QWU2SWxn?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-f8f25b223180",
+      "date": "2026-12-16",
+      "time": "07:15",
+      "added_at": "2026-12-17 20:15",
+      "title": "美國資安政策利多瑞祺電通",
+      "summary": "買盤受惠美國資安政策，瑞祺電通(6416)連兩日漲停-CMoney研究員發文",
+      "rationale": "美國資安政策推動買盤，利多AI供應鏈企業",
+      "category": "重大政治人物與政策",
+      "score": 1.5,
+      "companies": [],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUnhRbHJtUUJ6THNya29IcDFhUnMxZjNZY0EzbzIwTmlaMzNiVVEtT2l4M3Zxd2ZyWWxaQ2ZTaXd5R1VhcXFuVDFZSlBCRUVWQ1JGSnl1dVo4Y2NSeGxuT1BpZE9KZHVtVGYtUXFmUHQ5NVlkR2dBQVVLOENHZWgySHQzZUVOQ3VxMmc?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-87cd6dfa4536",
+      "date": "2026-12-16",
+      "time": "15:07",
+      "added_at": "2026-12-17 20:15",
+      "title": "澤倫斯基願為停戰做一事",
+      "summary": "被川普指「不願意戰爭結束」 澤倫斯基亮底牌：為停戰願馬上做「這一件事」 | 謝駒蕥 | 新聞",
+      "rationale": "無直接關聯至AI產業或相關股票，未經證實",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5kYTZPSXd6U3VfNXRSU09KODNaNUxlYzNHNUV1NWNCZ2o3V2pzUnVkcXdqamxiZENHQm1GTEtEZFBUX3Y1c005bzBwcnVSQQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-858097cd2cb2",
+      "date": "2026-12-16",
+      "time": "13:08",
+      "added_at": "2026-12-17 20:15",
+      "title": "瑞郎跌勢受零售數據影響",
+      "summary": "瑞郎在美國零售銷售數據公佈前下跌",
+      "rationale": "美元走強影響匯率，與AI產業無直接關聯",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZGFnbkRZLXc5dmVvb0RUeDdvQVhFWXMzRURPYWZZUFE5UHBhQmhTRXRnNGNOd3h6TTVTVmZtcVF4UndaRE9IdXhyVFExNFhEWENuRlBOb2FFT0JSSXhqLWlMS3pvQmZGbWxBMkRJZ0Fxb0RCQ1RxY29rWFVuR3VjTnVEWDRsTXYwWVZBMjBDbEVMbDFyemI5YkQxUUNPM3ZHekdQRlBGNWsyWDZsbmc?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-bf4c13779751",
+      "date": "2026-12-16",
+      "time": "18:01",
+      "added_at": "2026-12-17 20:15",
+      "title": "2027 JOLTS發布時間未定",
+      "summary": "2027 JOLTS數據公佈時間定了嗎?職缺和勞動力流動調查什麼時候發布?",
+      "rationale": "未經證實，且與AI產業無直接關聯",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "EBC Financial Group",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5UUVSLXBXTEswbFNSNUtrVEUzMXMtOGwybVlJRkdWenNobWtlMzBaYVR5SDI5dGJxbUt1Uk9aazJjM21DRkhSUUhaa09qV2V5aDRhLQ?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-e6e0dba5357d",
       "date": "2026-12-16",
       "time": "06:28",
@@ -859,6 +1046,24 @@
       ],
       "source": "旺得富理財網",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15cnBESU5WWTJ6a1dKX01udTNsMmhBYzRyMmI0dG1xVE9YVEhmUnpHWlhoUjN1amNyY1JseFRLcFl6QTI0akR0bVIwMGpQYWJTdTJQaUtaaDZnTHFBRmYyZnFVcXJPUl85Znc?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-e55a932f3b83",
+      "date": "2026-12-16",
+      "time": "12:00",
+      "added_at": "2026-12-17 19:39",
+      "title": "BIS晶片新令東南亞AI資料中心撿屍潮",
+      "summary": "BIS晶片新令系列3一東南亞AI資料中心爆「撿屍潮」！鴻海、廣達相對穩了，7家台廠為何在海嘯第一排？",
+      "rationale": "出口管制升級導致台廠遭殃，屬重大利空，未經證實",
+      "category": "AI 資料中心建設",
+      "score": -1.5,
+      "companies": [
+        "鴻海",
+        "廣達"
+      ],
+      "source": "今周刊",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQXlyN2tHSlNZdUJpeTVhV0JSOEJ2SWdrSmpVcVR2MkZGazBmZlpkUVdGM3Z6QXBJZE5rS25zX2NKMXNkRjFna09yTzZucHVuVldYQTZuV0x5dHVVUGxCT1NVQjl3dExPRm9sUHZjMnF4Z08wUm9TcXJVRjFHNVdKeg?oc=5",
       "judged_by": "model"
     },
     {
@@ -892,24 +1097,6 @@
       ],
       "source": "經濟日報",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yZzZuSFA1aWpNcmFycVNLV01VVWRyRWY1ZmlaSEhvQzBlbFBENjI4U3VOUGZKSmVHb1Ric3FtVkVGLXc3eG9XNlUwZk12VnJKX09CQlk5MGtOUdIBX0FVX3lxTE9jam5NMUVXMTAxNlQ1eXNrb2Z5NjhOVlZtWHNaamJVOXY3cUJIa0pUR3dQb2VvNlVXcmJuTEZXNUhBaGwwN0dHTWowOEVjS3NPRmJaZDM0a1ZHXzcxeXo0?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-e55a932f3b83",
-      "date": "2026-12-16",
-      "time": "12:00",
-      "added_at": "2026-12-17 19:39",
-      "title": "BIS晶片新令東南亞AI資料中心撿屍潮",
-      "summary": "BIS晶片新令系列3一東南亞AI資料中心爆「撿屍潮」！鴻海、廣達相對穩了，7家台廠為何在海嘯第一排？",
-      "rationale": "出口管制升級導致台廠遭殃，屬重大利空，未經證實",
-      "category": "AI 資料中心建設",
-      "score": -1.5,
-      "companies": [
-        "鴻海",
-        "廣達"
-      ],
-      "source": "今周刊",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQXlyN2tHSlNZdUJpeTVhV0JSOEJ2SWdrSmpVcVR2MkZGazBmZlpkUVdGM3Z6QXBJZE5rS25zX2NKMXNkRjFna09yTzZucHVuVldYQTZuV0x5dHVVUGxCT1NVQjl3dExPRm9sUHZjMnF4Z08wUm9TcXJVRjFHNVdKeg?oc=5",
       "judged_by": "model"
     },
     {
@@ -978,21 +1165,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-d4df650fc8f9",
-      "date": "2026-12-16",
-      "time": "10:55",
-      "added_at": "2026-12-17 19:00",
-      "title": "美國PPI數據發布後美元持穩",
-      "summary": "紐約匯市：美國PPI數據公布後美元持穩 日元徘徊於162附近",
-      "rationale": "匯率變化影響全球資金流，但未直接觸及AI產業，屬中性",
-      "category": "統計數據",
-      "score": 0.0,
-      "companies": [],
-      "source": "風火輪傳媒有限公司",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BRWxYRzRpeXJLQzIyQThTYk5HOEt1Z2lHd0d4TURpb21sdUM3aXhhandxM3p6ZE1WM2RNZ0ZLeXFXRUpIZDBzNnlMVGxHLWZwZmxNOUl3Z1BoaFZlbTZSYXhISXZGSG9FTW9FSWhZV1M0M2tX?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-2c1ae47709f0",
       "date": "2026-12-16",
       "time": "12:54",
@@ -1005,21 +1177,6 @@
       "companies": [],
       "source": "品傳媒",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5VbHZ0ZVRJVG9uM1FrakoyR2stQmxtYTFuWlFrUTI3U3JVNUNtOWljNVkxU2tSYXpWUnRrLVNKSDhxQVh5VUNLR2tDUDZVVHc?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-4fade7d279af",
-      "date": "2026-12-16",
-      "time": "20:01",
-      "added_at": "2026-12-17 17:23",
-      "title": "美國原油庫存下降帶動WTI原油小幅走高，但仍受壓於77.00美元下方",
-      "summary": "美國原油庫存下降帶動WTI原油小幅走高，但仍受壓於77.00美元下方",
-      "rationale": "屬能源市場訊號，與AI產業無直接關聯",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "www.tmgm.com",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOd2N1bGRPa196UjF3NzMwNnVWMzZFZ1ZadUpwZ3laZDJ1ODNFRVRZc2NNYXo1X19VeTNSeU1BcjE5NWNQSE5hUFZMeGZoSUVOM0tRbzA2RGpVeUpUazlzWHRUcXpYLXZ2TGNISjA5VnU4c0xodnBOMndZZEpDSFFiRHV5YllXSjN6aURaS3FGLTFLc0J4M1FPamM2Znd5UlJ1ZHRubkVrZHdfTnV5YnJOSTdvRUMxNFBHTXJTTFFac05Eb3JVNVJ1WTVKRE9PQW8?oc=5",
       "judged_by": "model"
     },
     {
@@ -1050,36 +1207,6 @@
       "companies": [],
       "source": "永豐金證券",
       "url": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxQMi0wWEFrdlVXMmJES0g3RXk5QjdXM09ydjhrZHBHalk2QnZvMG96UFNYRUNfSDA5V0dTb290N3dXNGt4aGc3RzlNakgyWVZIWkVqcXcyQ0tGeEpwMWlXLXZrNFhWb29UcDREcmxfRjcwNVdQYzIwMXQ3a2gwUHYxRVk1dFhsT1NKSWVqZ0p0ZnkxVVRXNWxDV0k4VW1hVFJZVkRON1h3Y0hvZ0xsYVcxaVdjYWxld1R2RWpGOGNrWjVpRHk4bk82c1VQZWtoVGZ2Yl9PNE9CLVhsU1hUMUhIaUFqX196djBCTWRlZVdna3M0aEwyNjN3eUtRaDJ3ZWc3MFV6ZDB5LUZFeklyN3RaRHlZT0RTR3VLSi1TcnR5YzJCbkZ3WWhtTjJYN3RmeElCbEtKQkl3UEdVTk1JNXBYWk5UYzJ2eDNXZlY5RmJMVV9TT2c2Sm5jM2xiMEpsYWRPTV9QZHF3b1hYSjAyQVV3Sk52ckluSDhlMFNaRTlaVFlEMmtsRVhEcW9KTjZJVGljT1kyVzNHb0owSnd3VXY4UkhlRGtrTGpqNXMxU2pOUzJoOEVybkh2TGVmQUhHOUhlaW95c3UzUjBHU0hTaFU2dHpNOG1pVDFjbGRSSG5iWjNlV1YwN1Y0a2dyZllvUlljZXQxdnVZaDg?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-2e4c6b4eebfb",
-      "date": "2026-12-16",
-      "time": "03:50",
-      "added_at": "2026-12-17 13:50",
-      "title": "美航司尋求補貼",
-      "summary": "美航司因油價飆升尋求提高小城鎮航線補貼",
-      "rationale": "油價飆升導致航運成本上升，反映經濟壓力，未經證實與AI產業直接相關",
-      "category": "重大政治人物與政策",
-      "score": -0.6,
-      "companies": [],
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBJU3FTbW5pU3ktNllsZXRmM3dFSXY1b0JTc2tTZlRzdnFqZnBKZGpWdUE5dy10V3hNbUo4VE5HbmZwbFlIVnZCVmF5TGpYVDhmU2pBNWtQZGNRckpqdjlWNkZYY1I0TnFWdGpHRXpMSVNBVFRTT3Rj?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-99fb5127f216",
-      "date": "2026-12-16",
-      "time": "03:42",
-      "added_at": "2026-12-17 12:17",
-      "title": "德國總理呼籲俄羅斯和談盼戰爭落幕",
-      "summary": "德國總理呼籲俄羅斯全面和談 盼俄烏戰爭盡早落幕 | 民視新聞網",
-      "rationale": "無直接影響AI產業或相關股票，屬中性",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oTnlrWUFERnhBTUIySVN1dE5tQUo1RnJvdVRaOUYxa2VCc2dFa1NycG1IcEhRVGJsM2k5cjIzWDNrSUxHeVliY2hfeGNuY3JwaUFhSGdn?oc=5",
       "judged_by": "model"
     },
     {
@@ -1143,21 +1270,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-732fa244b5a1",
-      "date": "2026-12-16",
-      "time": "11:40",
-      "added_at": "2026-12-17 07:31",
-      "title": "台股重挫千點盤中翻紅 龔明鑫喊有信心",
-      "summary": "台股重挫千點「盤中神逆轉」翻紅！龔明鑫喊話基本面沒問題：大家要有信心",
-      "rationale": "股價重挫反映市場信心受挫，顯示資金風險擴張，屬利空",
-      "category": "重大政治人物與政策",
-      "score": -0.6,
-      "companies": [],
-      "source": "民視新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92cUdsNTNxNDlYR3pRbVBWbzFSUlZLN0MwLU1BQ1pLbTl5czB1VWZuTG5pNEgxaDU2T0I4ZlhfYmR3YXJtYlJVWUw3NV9vLUR2R3k3eDVyaUs1bGxhcVhFMQ?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-16f6c4341494",
       "date": "2026-12-16",
       "time": "07:11",
@@ -1188,21 +1300,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-c979d29b47ba",
-      "date": "2026-12-16",
-      "time": "10:00",
-      "added_at": "2026-12-17 05:38",
-      "title": "國際油價跌至新低",
-      "summary": "國際油價跌跌不休！摔至4個月新低 市場害怕的是明年「這件事」",
-      "rationale": "油價下跌屬能源市場事件，與AI產業無直接關聯",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1GZThFTGJPSjJkeExveF9pTVdTTnVQdEh6dW0wWnlJUm1yR1FRMzJral9MRk56S3RueTVXaHdfenl3c2xiRExjdzlaYmwybkJ5MHBaWlhQM3c?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-8a5a4a11e967",
       "date": "2026-12-16",
       "time": "08:55",
@@ -1215,21 +1312,6 @@
       "companies": [],
       "source": "品傳媒",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5GTmdPS1NDTXVrRHNQSGV5SUMwR2tleC1wSEtIbExUVU9jZFdGbzBnbUpXSEdhQzNzSXpXTzAyZktPOG5PR3oxVDFYM1BBSFE?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-88fe2c8293d6",
-      "date": "2026-12-16",
-      "time": "10:44",
-      "added_at": "2026-12-17 04:59",
-      "title": "美國汽油價格跌至三年來最低",
-      "summary": "美國汽油價格跌至3月初以來最低，但12月中旬名義價格仍處於高位",
-      "rationale": "能源價格變化與AI產業無直接關聯，屬中性",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "風火輪傳媒有限公司",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UazNIbVptaEZFX2FGMU93TFBHZ2g3VDBBejBEZzA0SG15YVNSbkhGWm4zZktzNDVnX0pVZEU3blI4dF91Z2J1NllPc0lQVUN2cVJ6VXNqdG56N0xjRmhoYzVkLXFoWjhqTkt4OGE3VGYwblpa?oc=5",
       "judged_by": "model"
     },
     {
@@ -1308,21 +1390,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-cea45e47d4d5",
-      "date": "2026-12-16",
-      "time": "06:42",
-      "added_at": "2026-12-17 02:10",
-      "title": "特朗普G20峰會避提烏克蘭戰爭",
-      "summary": "特朗普主辦G20峰會宣言避提烏克蘭戰爭",
-      "rationale": "未經證實，且與AI產業無直接關聯",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "metrohk.com.hk",
-      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxON1h3WFZGNmQxU1p6Z2FyakctNFNDUHJIRzlvMWNzUFZ4Tmd4NEt0TkNuMnRMRTdPM2o1YWFNYUZheWY3czNVb3otOW40WUY1Q1pVU2o1cTQwcmVLVlBnMGV5cVpsWUdRd3JDUTNVZTNHem14TE56ZGF2QmdIU1E2UldsTUxNVFZRN2h5eTBTeG1NSkhPZEZpWkNWelZFUDRLVFhBU2I5bXJfR3Q2dUl4NGtjUUF5UHdGd1VGd0g2VzNZTGktWDNMdVdVQnpVaWNCN19JQ0c4SW5fR2w4RTkyUzFseDZWQktnTHpGLWpwSlRJSE8xQlo3dHVGcDdwNkFHV0VTZXd5TXhtbzhZcjhFaWZ0NWk0QmIwYWJGVXJiQ1NfUQ?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-0e5082c457a9",
       "date": "2026-12-16",
       "time": "16:27",
@@ -1365,36 +1432,6 @@
       "companies": [],
       "source": "SUN MEDIA",
       "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxNQjBNRWJ4eDFBZ3RsQS14bHFDOXBHMUtQYkJiZWMybGRnR3I3OHpTVkRnTVE0XzFVeHJ0eUcxNEdiRXh2SEpHckxQSTdTM2Eya3NrNDcwUkNHSFA4eTNLWVAyWEM1V2tBZWVwbVNfMVJwenNyQ1BPTUlOQ2puQW1UM1dJTkpaS2tmdTdJbVgyNEJQYU9YZElDVkdPUkItYzJ2U3hBNGJEM01TaEp6bGxnd2pTdzZabWJiUFZWN2NlaWpiRUZkalZrZkl1SEJzMDduWkd1eW5UclFiSDFRSG9yTGZ0U3hDc2VHcWVITGREQ2hCUWNydEF5aGVnMFpQTnNnXzZmODV4aFFxaVdIcVlUTUw5dGZDRFJaMmhkeWZlUEZYUU9DS0h6d1VqNW5NeURqdllUa2J4M3lEUU40M3BOV2xYamo0bzVnb2NpeG4zV2o5QlRpR01xSDU1X1pNNzZkVGwtUWdsU0w5RXU3WXNhajRSdXpZMjNhTWx4YTB5aGE2ZmFlU0FKRkR3?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-b4fd8495d8d0",
-      "date": "2026-12-16",
-      "time": "03:45",
-      "added_at": "2026-12-17 01:32",
-      "title": "特朗普稱對伊戰爭接近結束",
-      "summary": "特朗普稱對伊戰爭“接近結束”",
-      "rationale": "未經證實，且與AI產業無直接關聯",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "Radio-Canada",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPejZfOHR4Zi1jYk5PY0FBMTZVNFlWUl95NDQyWVlHUXFtMk9CbHRwTDNKNzZ0Ti13T1IweUYxUVJZYzRiajZpVzRfQ284V3FMN19EQndnNS1WYks2RDVaVzcwdEREMmkza09VRERQRngybktHaGhMZHUzcHRudDZCQ3J4QnVhS0JwQzhsc3ZraEVhaUtvY2N6cGlnb2MwMGkzXzVnRlBEWVIxMU44d2xVNHl0LXQ5V1lPZEd4Y3Y4YVZmX3BSYk01S3RjM01yNUQ2TDF1cnJ0ZDJqSk9rX0wtUzhxeUN0VjJvNFlSN3FIbzc4aGpOcmFDWEJWT251UU0?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-c9a1ea665d72",
-      "date": "2026-12-16",
-      "time": "13:21",
-      "added_at": "2026-12-17 01:32",
-      "title": "澤連斯基願下台換結束俄烏戰爭",
-      "summary": "澤連斯基：願下台換取結束俄烏戰爭美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-      "rationale": "未經證實，且與AI產業無直接關聯",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "AAstocks",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeGdMZ2F4NVVXYXZnREVETTJmRE4xa3BPOExKcHN0em1yclFWTG5zMm9jcTMweElVVlZfLUo2WlFVTXl3UndobXhJTEtvWnRYeU10ZVZZczhJNklicnFaX204SEYzM29tb1huLXRLVGM3Q2pPeU9vdDNCMld5aHYtYlotNW81aFBMcWhJ?oc=5",
       "judged_by": "model"
     },
     {
@@ -1548,21 +1585,6 @@
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2VXpjUmcwSW9hbnk4S1JFZGZhaHpHRExIODloYVlERlFuemdGNkZKRzVpSzNLSWdScEtWTmtuT0pmd1ltX3lwYUQyVWx1RHRvTnkwaDJDS3RkN0dsVnRRVVk4N1VxWVXSAWxBVV95cUxQdXduMHZSbGtpQVlMaDNPcTU5ekhGUzBjdERENjhCU01sUkVJNWdRUEVONTBDcFZYN3o3bVhMTjY1c05JNHFtUk5GdW5vSkpnQWlZX0c5clJEMFF1bDlUMjZUaGVkZXRSMGYza3U?oc=5",
       "judged_by": "muse"
-    },
-    {
-      "id": "rss-ffbee412e89e",
-      "date": "2026-12-16",
-      "time": "09:02",
-      "added_at": "2026-12-16 23:28",
-      "title": "英鎊疲軟因就業數據走弱，交易員準備CPI數據",
-      "summary": "英鎊因疲軟就業數據走弱，交易員為英國CPI通脹數據公布做準備",
-      "rationale": "與AI產業無直接關聯，未經證實",
-      "category": "統計數據",
-      "score": 0.0,
-      "companies": [],
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQmJmSWh3bjZ2QUY4V2VsQ08yazhtNVFCM01xR0hIUlNtUmRFeERmV1NRZ0Y5M09yRWFtWFd0a19nTWNESDFtcjVZR016MW5oWmtQdFpJTkxhRzB3V3RvdDlnVkdQd0E3UnppRENvcEFrTjJIWTBXUXBHZk5EX09mblVIM05uSnhYSjY4ZVJsai1RT1dwZ0ZGRnBBcmVfYzlWZmNISkJWTE5rVEIwWlpTc2FaQkRHUVl0SXYxc2E3SkZQeWFBcWNETEs2ZDZkVnd2dkZ6MDR3Znk5VjF6dFU4SG9penZMTTZf?oc=5",
-      "judged_by": "model"
     },
     {
       "id": "rss-b663c976a47b",
@@ -2066,20 +2088,6 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DNDR0b0E2d0FmdU5qeVJWazVjYnFtZGhyWGtrQ0RzMTJaQ2JFX3ozajhyaU5XZWQ1NnZWREpMYXhqT1Bhbm9ZS3pHd09tUnM?oc=5"
     },
     {
-      "id": "rss-a3cf894a7641",
-      "date": "2026-12-16",
-      "time": "13:25",
-      "added_at": "2026-12-16 13:29",
-      "title": "川習四會難有突破，關稅科技未解",
-      "summary": "報導指川習四會難有突破，台灣國安局分析關稅與科技議題未解。",
-      "rationale": "利空：關稅與科技管制未解，晶片供應鏈與出口不確定性延續。",
-      "category": "重大政治人物與政策",
-      "score": -0.4,
-      "companies": [],
-      "source": "新唐人亞太電視台",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LUk5GbTgzVnZuZFo2alJUZ2U2b0stRzEzMzVEam9GeGwzWFNnQVRtd2x2ZjZUOEZWMnlWMXR1RUJwZ3FKNVFYV2k3RFFsOC1yamhUWDQzc0pkTnVkNWJ4QlhvODE?oc=5"
-    },
-    {
       "id": "rss-bc3af78ffb26",
       "date": "2026-12-16",
       "time": "12:57",
@@ -2094,6 +2102,20 @@
       ],
       "source": "NOWnews今日新聞",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Qak1TQzFaZ1pSN1FoTk9HNDAtWUNQUVdMZ2FLakJhSTJfcjBQZkkzb184UU1vX1lCN2FCUWd5MVFyRGJNVEpBcDBjdnTSAVJBVV95cUxOdFdmWTVOaUZfa19JZUtFMFROMk14T3hHX3BrdXNVTVFrMmxNZFItaXFWRDJpRmE5TnN2VFVuVDhTOGpnUEljQkdKTVBEM2VPWVh3?oc=5"
+    },
+    {
+      "id": "rss-a3cf894a7641",
+      "date": "2026-12-16",
+      "time": "13:25",
+      "added_at": "2026-12-16 13:29",
+      "title": "川習四會難有突破，關稅科技未解",
+      "summary": "報導指川習四會難有突破，台灣國安局分析關稅與科技議題未解。",
+      "rationale": "利空：關稅與科技管制未解，晶片供應鏈與出口不確定性延續。",
+      "category": "重大政治人物與政策",
+      "score": -0.4,
+      "companies": [],
+      "source": "新唐人亞太電視台",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LUk5GbTgzVnZuZFo2alJUZ2U2b0stRzEzMzVEam9GeGwzWFNnQVRtd2x2ZjZUOEZWMnlWMXR1RUJwZ3FKNVFYV2k3RFFsOC1yamhUWDQzc0pkTnVkNWJ4QlhvODE?oc=5"
     },
     {
       "id": "rss-55307eed350d",
@@ -2186,20 +2208,6 @@
       "companies": [],
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53YzNSMlRDaVFvcW9TWXlramE0R19NZk82UkVqX1dIOHNITFlkM1RhdEVQUWVQeUtnN2lzMGg3b3BUb3dMN2M3eXRNMEx3TDQ?oc=5"
-    },
-    {
-      "id": "rss-c1765a31893d",
-      "date": "2026-12-16",
-      "time": "10:53",
-      "added_at": "2026-12-16 12:03",
-      "title": "SpaceX瞄準太空資料中心，明年擴建",
-      "summary": "馬斯克逆勢擴張AI版圖，SpaceX瞄準太空資料中心，明年運算基礎設施大舉擴建。",
-      "rationale": "利多：新算力場景與擴建計畫顯示資本支出延續，惟太空資料中心可行性與成本仍待驗證。",
-      "category": "AI 資料中心建設",
-      "score": 0.6,
-      "companies": [],
-      "source": "放言Fount Media",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6QU5admR0UjIyc2pOWERTSmVEal82REljdFVqc080cFA2NHdBcVp1MWxYVVd2bXRvUk5xZi1uWGpqb0Etd2t4cVNJVnhjbUY2UVE?oc=5"
     },
     {
       "id": "rss-d4ec6ed757f1",
@@ -3139,94 +3147,94 @@
   "stance": {
     "tw": {
       "label": "中性偏多",
-      "text": "台積電受科技股反彈帶動，AI投資與半導體需求強勁，資金流入科技戰線。"
+      "text": "台產晶片政策受關注，但美禁令與市場壓力並存，整體趨勢未明確轉向利多。"
     },
     "us": {
-      "label": "中性偏多",
-      "text": "美國政策微調與科技股反彈帶動市場，但融資風險與經濟放緩憂慮仍存。"
+      "label": "利空",
+      "text": "AI投資過熱引發泡沫擔憂，Fed升息與經濟衰退預警強化市場負面情緒。"
     }
   },
   "market": {
     "gold": {
-      "value": 3696.6,
+      "value": 3697.4,
       "unit": "美元／盎司",
-      "change7d": -1.26,
+      "change7d": -1.24,
       "series": [
         3743.7,
         3689.6,
         3738.1,
         3638.8,
-        3696.6
+        3697.4
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-17 19:00（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-17 20:15（台北時間）。"
     },
     "fx": {
-      "value": 33.081,
+      "value": 33.105,
       "unit": "新台幣／美元",
-      "change7d": 0.13,
+      "change7d": 0.21,
       "series": [
         33.037,
         33.044,
         33.055,
         33.104,
-        33.081
+        33.105
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-17 19:00（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-17 20:15（台北時間）。"
     }
   },
   "sectors": [
     {
       "name": "輝達",
-      "stance": "相對偏多",
-      "text": "晶片需求強勁，市場反彈領軍，政策鬆動帶動資金回流。"
+      "stance": "偏空",
+      "text": "風波與國會爭議持續，市場對其AI生態穩定性存疑。"
     },
     {
       "name": "台積電",
       "stance": "偏多",
-      "text": "科技股反彈領軍，AI投資持續推升需求與市場信心。"
+      "text": "科技股反彈帶動，財報與AI需求強勁支持表現。"
     },
     {
       "name": "聯發科／博通",
-      "stance": "分化",
-      "text": "博通AI晶片對抗輝達引關注，聯發科受資金流動影響不明。"
+      "stance": "中性",
+      "text": "晶片產能受政策影響，但無重大利多或利空事件明確支持。"
     },
     {
       "name": "甲骨文／CoreWeave",
-      "stance": "中性",
-      "text": "AI應用擴張但無重大政策或財報催化，表現平穩。"
+      "stance": "偏多",
+      "text": "AI伺服器需求成長，財報與電力融資推動成長動能。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "半導體需求爆增，資金持續流入科技相關基金。"
+      "text": "全球AI建設熱絡，台灣半導體產能受重視，資金流入明顯。"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性偏空",
-      "text": "缺乏明確利多，資金流動受大廠動能影響，發展緩慢。"
+      "text": "缺乏具體事件支撐，資金流動與市場風險未顯著改善。"
     },
     {
       "name": "資安基金／ETF",
       "stance": "中性",
-      "text": "無直接AI或地緣事件觸發，資安議題未顯著抬升。"
+      "text": "無直接相關事件，資安議題未成為市場主軸。"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性偏空",
-      "text": "科技股反彈拉高成長型資金，高股息資金受擠壓。"
+      "text": "AI投資放緩，資金轉向成長股，高股息吸引力下降。"
     }
   ],
   "watchlist": [
-    "輝達晶片輸中引發AI融資風險，需觀察供應鏈與資金動能。",
-    "美國政策鬆動與半導體出口調整，影響全球供應鏈穩定性。",
-    "AI電力需求爆增導致電力審批停擺，電力成本與綠能轉型受關注。",
-    "OpenAI融資遇阻反映市場對AI泡沫的擔憂，需持續觀察資金動向。",
-    "科技巨頭擴大AI投資，可能引發市場過熱與估值重估風險。"
+    "美國AI投資降溫與Fed升息恐引發第二輪通膨，影響全球科技資金配置。",
+    "台產晶片政策與美禁令持續衝突，台灣供應鏈安全面臨壓力。",
+    "AI電力需求爆增導致德州停審批，反映能源與基建風險上升。",
+    "輝達風波與國會爭議延續，可能影響其AI生態與市場信心。",
+    "伊朗油價上漲與亞洲能源結構受擾，引發供應鏈成本壓力。"
   ],
-  "market_updated_at": "2026-12-17 19:00",
-  "overview_updated_at": "2026-12-17 19:06",
+  "market_updated_at": "2026-12-17 20:15",
+  "overview_updated_at": "2026-12-17 20:24",
   "morning_report": {
     "date": "2026-12-17",
     "updated_at": "2026-12-17 19:28",
@@ -3320,179 +3328,6 @@
         ]
       }
     }
-  },
-  "tw_hot_updated_at": "2026-12-17 19:39",
-  "tw_hot": {
-    "updated_at": "2026-12-17 19:39",
-    "window_start": "2026-12-15",
-    "window_end": "2026-12-17",
-    "volume_dates": {
-      "上市": "2026-12-16",
-      "上櫃": "2026-12-17"
-    },
-    "source_label": "近3天熱議利多個股與ETF：提及熱度、利多強度與成交值綜合排名；成交量為證交所/櫃買中心盤後資料（上市 12/16、上櫃 12/17）。",
-    "items": [
-      {
-        "name": "台積電",
-        "code": "2330",
-        "n": 14,
-        "avg_score": 0.11,
-        "label": "利多",
-        "hot": 100.0,
-        "parts": {
-          "news": 1.0,
-          "bull": 1.0,
-          "volume": 1.0
-        },
-        "volume_shares": 41136712,
-        "value_yi": 821.6,
-        "bull_score": 4.7
-      },
-      {
-        "name": "中華電",
-        "code": "2412",
-        "n": 1,
-        "avg_score": 0.5,
-        "label": "利多",
-        "hot": 11.2,
-        "parts": {
-          "news": 0.071,
-          "bull": 0.106,
-          "volume": 0.192
-        },
-        "volume_shares": 20745551,
-        "value_yi": 35.9,
-        "bull_score": 0.5
-      },
-      {
-        "name": "元大台灣50",
-        "code": "0050",
-        "n": 1,
-        "avg_score": null,
-        "label": "中性",
-        "hot": 20.1,
-        "parts": {
-          "news": 0.071,
-          "bull": 0.0,
-          "volume": 0.677
-        },
-        "volume_shares": 279012288,
-        "value_yi": 234.6,
-        "bull_score": 0.0
-      },
-      {
-        "name": "台達電",
-        "code": "2308",
-        "n": 1,
-        "avg_score": null,
-        "label": "中性",
-        "hot": 18.9,
-        "parts": {
-          "news": 0.071,
-          "bull": 0.0,
-          "volume": 0.628
-        },
-        "volume_shares": 20965989,
-        "value_yi": 194.3,
-        "bull_score": 0.0
-      },
-      {
-        "name": "緯穎",
-        "code": "6669",
-        "n": 1,
-        "avg_score": null,
-        "label": "中性",
-        "hot": 14.2,
-        "parts": {
-          "news": 0.071,
-          "bull": 0.0,
-          "volume": 0.441
-        },
-        "volume_shares": 6525746,
-        "value_yi": 94.2,
-        "bull_score": 0.0
-      },
-      {
-        "name": "廣達",
-        "code": "2382",
-        "n": 2,
-        "avg_score": null,
-        "label": "中性",
-        "hot": 11.3,
-        "parts": {
-          "news": 0.143,
-          "bull": 0.0,
-          "volume": 0.195
-        },
-        "volume_shares": 13838143,
-        "value_yi": 36.3,
-        "bull_score": 0.0
-      },
-      {
-        "name": "群益台灣精選高息",
-        "code": "00919",
-        "n": 1,
-        "avg_score": null,
-        "label": "中性",
-        "hot": 10.8,
-        "parts": {
-          "news": 0.071,
-          "bull": 0.0,
-          "volume": 0.304
-        },
-        "volume_shares": 228789688,
-        "value_yi": 55.4,
-        "bull_score": 0.0
-      },
-      {
-        "name": "元大高股息",
-        "code": "0056",
-        "n": 2,
-        "avg_score": null,
-        "label": "中性",
-        "hot": 10.6,
-        "parts": {
-          "news": 0.143,
-          "bull": 0.0,
-          "volume": 0.166
-        },
-        "volume_shares": 76322182,
-        "value_yi": 32.4,
-        "bull_score": 0.0
-      },
-      {
-        "name": "雙鴻",
-        "code": "3324",
-        "n": 1,
-        "avg_score": null,
-        "label": "中性",
-        "hot": 8.6,
-        "parts": {
-          "news": 0.071,
-          "bull": 0.0,
-          "volume": 0.215
-        },
-        "volume_shares": 4597001,
-        "value_yi": 39.2,
-        "bull_score": 0.0
-      },
-      {
-        "name": "永豐金",
-        "code": "2890",
-        "n": 2,
-        "avg_score": null,
-        "label": "中性",
-        "hot": 8.5,
-        "parts": {
-          "news": 0.143,
-          "bull": 0.0,
-          "volume": 0.081
-        },
-        "volume_shares": 68118502,
-        "value_yi": 23.3,
-        "bull_score": 0.0
-      }
-    ]
   },
   "sector_rotation": {
     "updated_at": "2026-12-17 19:39",
@@ -3983,5 +3818,132 @@
     "verdict": "資金由玻璃陶瓷、其他電子、塑膠流出，轉向半導體、電腦週邊、電子通路；半導體成交占比升至 38.15%，較前5日平均增加 1.52 個百分點。",
     "source_label": "證交所類股成交量值（12/17 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-17 19:39"
+  "sector_rotation_updated_at": "2026-12-17 19:39",
+  "tw_turnover_top10": {
+    "updated_at": "2026-12-17 20:15",
+    "source_label": "12/16 盤後成交金額排名（上市，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
+    "items": [
+      {
+        "code": "2330",
+        "name": "台積電",
+        "market": "上市",
+        "is_etf": false,
+        "value_yi": 821.6,
+        "close": 2020.0,
+        "change": 20.0,
+        "chg_pct": 1.0,
+        "volume_lots": 41137,
+        "industry": "半導體"
+      },
+      {
+        "code": "2454",
+        "name": "聯發科",
+        "market": "上市",
+        "is_etf": false,
+        "value_yi": 448.5,
+        "close": 3510.0,
+        "change": 155.0,
+        "chg_pct": 4.62,
+        "volume_lots": 13229,
+        "industry": "半導體"
+      },
+      {
+        "code": "3661",
+        "name": "世芯-KY",
+        "market": "上市",
+        "is_etf": false,
+        "value_yi": 289.8,
+        "close": 4495.0,
+        "change": 405.0,
+        "chg_pct": 9.9,
+        "volume_lots": 6905,
+        "industry": "半導體"
+      },
+      {
+        "code": "3037",
+        "name": "欣興",
+        "market": "上市",
+        "is_etf": false,
+        "value_yi": 247.4,
+        "close": 597.0,
+        "change": 33.0,
+        "chg_pct": 5.85,
+        "volume_lots": 45296,
+        "industry": "電子零組件"
+      },
+      {
+        "code": "0050",
+        "name": "元大台灣50",
+        "market": "上市",
+        "is_etf": true,
+        "value_yi": 234.6,
+        "close": 86.5,
+        "change": 1.5,
+        "chg_pct": 1.76,
+        "volume_lots": 279012,
+        "industry": "ETF"
+      },
+      {
+        "code": "3443",
+        "name": "創意",
+        "market": "上市",
+        "is_etf": false,
+        "value_yi": 222.4,
+        "close": 6605.0,
+        "change": 600.0,
+        "chg_pct": 9.99,
+        "volume_lots": 3658,
+        "industry": "半導體"
+      },
+      {
+        "code": "2383",
+        "name": "台光電",
+        "market": "上市",
+        "is_etf": false,
+        "value_yi": 212.7,
+        "close": 3775.0,
+        "change": 225.0,
+        "chg_pct": 6.34,
+        "volume_lots": 6028,
+        "industry": "電子零組件"
+      },
+      {
+        "code": "1303",
+        "name": "南亞",
+        "market": "上市",
+        "is_etf": false,
+        "value_yi": 211.1,
+        "close": 196.0,
+        "change": 9.5,
+        "chg_pct": 5.09,
+        "volume_lots": 115603,
+        "industry": "塑膠"
+      },
+      {
+        "code": "3189",
+        "name": "景碩",
+        "market": "上市",
+        "is_etf": false,
+        "value_yi": 209.3,
+        "close": 406.0,
+        "change": 17.0,
+        "chg_pct": 4.37,
+        "volume_lots": 55606,
+        "industry": "半導體"
+      },
+      {
+        "code": "2308",
+        "name": "台達電",
+        "market": "上市",
+        "is_etf": false,
+        "value_yi": 194.3,
+        "close": 971.0,
+        "change": 52.0,
+        "chg_pct": 5.66,
+        "volume_lots": 20966,
+        "industry": "電子零組件"
+      }
+    ]
+  },
+  "tw_turnover_updated_at": "2026-12-17 20:15"
 }
