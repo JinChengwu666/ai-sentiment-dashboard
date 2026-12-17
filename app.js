@@ -299,7 +299,7 @@ function renderCategories(events){
         axisLine:{show:false},axisTick:{show:false},
         axisLabel:{...ecAxisLabel,fontSize:13,color:"#4c463c"}},
       series:[{type:"bar",barWidth:16,...ecTrack,emphasis:ecBarEmph,cursor:"pointer",
-        data:catData.map(d=>{const c=COLORS[sentimentOf(d.score)];return {value:+d.score.toFixed(2),
+        data:catData.map(d=>{const c=d.score>0.05?COLORS.bull:d.score<-0.05?COLORS.bear:COLORS.neutral;return {value:+d.score.toFixed(2),
           itemStyle:{color:ecGrad(c,d.score>=0?"h":"hr"),
             borderRadius:d.score>=0?[3,9,9,3]:[9,3,3,9],
             opacity:state.category==="all"||state.category===d.cat?1:.32}};}),
