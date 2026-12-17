@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 09:05",
+  "updated_at": "2026-12-17 09:57",
   "range": {
     "start": "2026/12/13",
     "end": "2026/12/17"
@@ -14,6 +14,73 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-7bbd17341ec9",
+      "date": "2026-12-17",
+      "time": "09:04",
+      "added_at": "2026-12-17 09:57",
+      "title": "美股科技股強彈台積電開盤漲60元",
+      "summary": "美股科技股強彈！台股開盤大漲逾621點 台積電開2080元漲60元 | 股匯投資 | 財經",
+      "rationale": "台積電財報優於預期帶動科技股強勢，利多AI產業供應鏈",
+      "category": "財報與資金流",
+      "score": 1.5,
+      "companies": [
+        "台積電"
+      ],
+      "source": "NOWnews今日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1sa3o2bUNhczdPOFVpaml6WWhoV2c1NktpLUtjRkhqVEp6cWxBWDlWX0FDdTBnTjNRSmJFeE13MllDYWUtakVaVVY5c18?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-5a272cbe3580",
+      "date": "2026-12-17",
+      "time": "08:25",
+      "added_at": "2026-12-17 09:57",
+      "title": "白宮擴大智慧協議允許亞馬遜微軟簽署",
+      "summary": "白宮超級智慧協議擴大！川普宣布亞馬遜、微軟獲准簽署",
+      "rationale": "重大貿易協議擴大，顯示AI產業國際合作深化，利多",
+      "category": "重大政治人物與政策",
+      "score": 2.2,
+      "companies": [
+        "微軟",
+        "亞馬遜"
+      ],
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xa2g5dl9SXzVIalhUcnBVM0NsY2R4Sktjd2NkeFZQU1JVa0lLdU5Gb2pHckhiTkhqQ0ZpSVIwX0V4ZlgwSVNibEc3azhFQlphWnd0OUJMTXM0MmthQlRR0gFfQVVfeXFMTjFraDl2X1JfNUhqWFRycFUzQ2xjZHhKS2N3Y2R4VlBTUlVrSUt1TkZvakdySGJOSGpDRmlJUjBfRXhmWDBJU2JsRzdrOEVCWmFad3Q5QkxNczQya2FCVFE?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-5d1017dd14f2",
+      "date": "2026-12-17",
+      "time": "07:06",
+      "added_at": "2026-12-17 09:57",
+      "title": "ChatGPT機率衝上58%Google Gemini跌至第三",
+      "summary": "ChatGPT獲選最佳AI機率衝上58% Google Gemini跌至第三",
+      "rationale": "市場對ChatGPT優勢認可，反映AI產品需求升溫，利多",
+      "category": "財報與資金流",
+      "score": 1.0,
+      "companies": [
+        "Google"
+      ],
+      "source": "蕃新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMbmllbTRUU1RHWFFrTEVzOE5aRHFaQTQ4c3NfNjJrUzJKSWlVODY1b1JHaF9FamNPcnFyMXVfalBLZzNxd3BpSnVhN21LVnRHWmc?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-88264928ac01",
+      "date": "2026-12-17",
+      "time": "07:52",
+      "added_at": "2026-12-17 09:57",
+      "title": "紐西蘭元因GDP疲弱跌至18年低點",
+      "summary": "紐西蘭元在國內生產總值（GDP）數據疲弱後跌至接近0.5300的18年低點",
+      "rationale": "外幣波動與經濟數據無直接關聯，對AI產業影響微弱",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPaTFyV2ZfWjBKd0lGdDBnQjlqMERPS29wSjBOZ1ZVQ0dhNE9RMnhKbU5BeUhCQW9SMjU0MTdlOG5PVFlUU1Vwb243MWJvaFhsLVJUaHZrV3doYUYwSHZnVF9sdzgwVFhQQUVpVEVFT0lxejE1NmFLellhNDNtTDQzOXI3dE9rMjAyTUpDcm81X2hvZzhmMl9UVDlQWklacjFUVFdmaElTMnZvUlZiZ1huOF82cUxlQzVqVXc0eFNYZnRBQlgwd09ScjNaVEUzR2IxS3BabXJRZ2tTMVg0ZmMyYUs5WQ?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-9e0225b431b7",
       "date": "2026-12-17",
@@ -265,51 +332,63 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-99fb5127f216",
+      "id": "rss-6101b73bd6b1",
       "date": "2026-12-16",
-      "time": "03:42",
-      "added_at": "2026-12-17 09:05",
-      "title": "德國呼籲俄烏和談",
-      "summary": "德國總理呼籲俄羅斯全面和談 盼俄烏戰爭盡早落幕 | 民視新聞網",
-      "rationale": "文化交流無實質產業影響，與AI產業無關",
+      "time": "13:29",
+      "added_at": "2026-12-17 09:57",
+      "title": "川普談俄烏戰爭籲烏舉行大選",
+      "summary": "川普再談俄烏戰爭！稱烏克蘭「丟28%國土」籲澤倫斯基舉行大選",
+      "rationale": "軍用需求曝光升高出口管制與政治壓力，利空AI產業",
       "category": "重大政治人物與政策",
-      "score": 0.0,
+      "score": -1.0,
       "companies": [],
-      "source": "LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oTnlrWUFERnhBTUIySVN1dE5tQUo1RnJvdVRaOUYxa2VCc2dFa1NycG1IcEhRVGJsM2k5cjIzWDNrSUxHeVliY2hfeGNuY3JwaUFhSGdn?oc=5",
+      "source": "Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxPdjdscTFxbkROTS16b3hfYUxYNEtaQWhnMC1ybWV2aWd5UUFaT1ZhVnBDVG9jbE54TnRRbWRYU1BxYTVHYUpVVEU3a2JTU2dNYjFFekYyX0FIT0Zzd09JSWhQQ0pkbzJkcW1xaUQ3Y3RNQ0JXMk5NS21jTzhjMS1FOXI5bktEN0YxeWdTX21PT3IwVEJuR3pTbV9xeHRITm1UWVBsMXpaNThhdDNnR2o5dTU3QTg5bkdpUHZwX2Z2TFdvVkp0dFctcmROTXhOalRLSkNPVTEtT0NVLUJSWlk5U0JkckZiRGZWRXAyTUVjaG9kMXgtNXZDaWJDR3lOenJnZXh1RmZ3N1ByM3FaRlp0NEI1WkJXM0ZldTNxMkhlQ1RvdC1mVUxkOXpLb2FQTnNwQzkyTjdncWZpQlBQOURrQ2RFdmtXN1VtZmdjREFlR2hubmNQSFh1NjNiRjBYazlqRkJwdmFFYjcxUzh6c2xRUjBNTzRPeVV3U1ZV?oc=5",
       "judged_by": "model"
     },
     {
-      "id": "rss-1ddf3bf92883",
+      "id": "rss-43cdfe3e563e",
       "date": "2026-12-16",
-      "time": "23:09",
-      "added_at": "2026-12-17 09:04",
-      "title": "Anthropic股價創新高",
-      "summary": "美股早盤美光領漲！Anthropic股價創新高",
-      "rationale": "AI企業股價創新高反映市場對AI技術的積極評價",
+      "time": "04:31",
+      "added_at": "2026-12-17 09:57",
+      "title": "北韓加速擴核圖以裁軍換制裁",
+      "summary": "專家分析北韓加速擴核圖以裁軍換制裁- 國際",
+      "rationale": "軍用需求曝光升高出口管制與政治壓力，屬利空",
+      "category": "重大政治人物與政策",
+      "score": -1.0,
+      "companies": [],
+      "source": "旺得富理財網",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lZ3NYVnI3R0lNRFFLd2xtQUI5ZXpJVlB5R2EtZVhVelFEaVBSd1BDeTR1UkhzMkJ5RldackVBcW16VzVRdWtkbVV1M3d5dEJEUlVoZnlYMl91R3hzd0U3NkNnVmE4Z3cwVXc?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-88c5a3fc6a12",
+      "date": "2026-12-16",
+      "time": "13:43",
+      "added_at": "2026-12-17 09:57",
+      "title": "中國官媒報中美同意半導體合作",
+      "summary": "中國官媒：中美同意在半導體領域開展合作",
+      "rationale": "半導體合作提升供應鏈穩定性，利多AI產業發展",
       "category": "財報與資金流",
       "score": 1.5,
-      "companies": [
-        "Anthropic",
-        "美光"
-      ],
-      "source": "Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNN0poNTRJb19qenBSWmdrVnNwbnVGZ3pPNlhHcE9pamFXRW5NYTgzWE9BRUV2aHczbU1GSmVyWnlxVGpUaWozeUtmN2l3UlpiZExhaVJuXzlwclBwWVFLT24yckJZM255b09LXzdHRXp5dmRzbzBpVnRqQWNTQ2FVZnJiYXB0dWpwTnFyYi0tR3BrQ0owYkI1ZDNJSmNmTWx4YXdTdTVaSHJPYm42TnA5ZEFGMUhzMDlhZzd2eGI2VnA1WUlwSzBnU2NEeUtycEpXWUJmNExGNGZXaUh5ZTN4R2JVdGhScHpfQndvQ0I4SWJoUXB0X2F6WnhLMDI?oc=5",
+      "companies": [],
+      "source": "华尔街日报中文网",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPbUtSeWxtdjhfR0RLaDlVVDBCRjdqbE42QnIwRVJHUjQwZnhqOElMMExQbXRIZ1JjRTR6WkZwV3hzblBhY2VQQUR1Mk9yQkR3aEJPdjFEZEtrNnljTFd1MVUta0VfUGFBUUdjR3JISGVib1lXZUhyMDRxb2xjZ0M3RFhsVFc2Z2NYSXA5bUwyaXVBS1VwLW5mb1JEaXNwQWRfcTl0OWRVZEowOVJDRnhtVmR0VWg4YnlSSVE1djJadGs3aVFDQzNTWXc5M2lsRW5jTVM5bWlzTjlCOW44aXR4Y1kxcEY2TkdHOWFNVHdwWWZlWUhpX25GMHNjbkFwS0xtejFrM1RWRmh3ZVM3NjQzaDVETUQ1Z0dHN1Y5Q3A5QmtEYXFXdWJJ?oc=5",
       "judged_by": "model"
     },
     {
-      "id": "rss-8a98f655fecd",
+      "id": "rss-05b5e74bf6f7",
       "date": "2026-12-16",
-      "time": "12:42",
-      "added_at": "2026-12-17 09:04",
-      "title": "美國通膨超預期影響利率路徑",
-      "summary": "美國核心PPI超預期，11月通膨升溫，美聯儲利率路徑面臨什麼變化?",
-      "rationale": "通膨升溫可能延後AI企業融資與投資，未經證實",
+      "time": "03:18",
+      "added_at": "2026-12-17 09:57",
+      "title": "加拿大公債殖利率受美國PPI與股市影響",
+      "summary": "加拿大公債殖利率漲跌互見，市場消化美國PPI數據及股市疲軟影響 作者 Investing.com Investing.com 香港",
+      "rationale": "未涉及AI產業實質影響，屬中性",
       "category": "統計數據",
-      "score": -0.8,
+      "score": 0.0,
       "companies": [],
-      "source": "EBC Financial Group",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SdFd0aXdyQkZ3TVJyZ2xnU2FSRjlKbU9lci0xR2NqTGZVdUJOWC1acEVicTV2ZzJ1YmlmQzdlV01leGxwMVB3WGdBUTlYMFl5RGZRVQ?oc=5",
+      "source": "股市報價& 財經新聞",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3NFVMamllQXI5WWhiMGpRUm5oa0NfRXplVjNyRm42TGtrSG91REdZM2FfMG5DUUhSaUJqcG5tay1Pcllrb2ZGSEZRc29LUnZWRE9mM291eC10emxleW15MXlHMUZlLUlOd19yZy0yLTI?oc=5",
       "judged_by": "model"
     },
     {
@@ -330,21 +409,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-d4df650fc8f9",
-      "date": "2026-12-16",
-      "time": "10:55",
-      "added_at": "2026-12-17 09:04",
-      "title": "PPI數據後美元持穩",
-      "summary": "紐約匯市：美國PPI數據公布後美元持穩 日元徘徊於162附近",
-      "rationale": "美元穩定可能間接影響AI企業國際資金成本",
-      "category": "統計數據",
-      "score": 0.1,
-      "companies": [],
-      "source": "風火輪傳媒有限公司",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BRWxYRzRpeXJLQzIyQThTYk5HOEt1Z2lHd0d4TURpb21sdUM3aXhhandxM3p6ZE1WM2RNZ0ZLeXFXRUpIZDBzNnlMVGxHLWZwZmxNOUl3Z1BoaFZlbTZSYXhISXZGSG9FTW9FSWhZV1M0M2tX?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-c6940ff76780",
       "date": "2026-12-16",
       "time": "01:57",
@@ -357,6 +421,36 @@
       "companies": [],
       "source": "UDN",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KaXdpTUkxaVFSdVhkeWV3ZFRaRlphUEQ0cjNJZVVEZEFjcFp3LWNOQXpvVmxqanBicnpQVGs1cnhZaHd6OHZvV2hOcS1wNlBh?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-8a98f655fecd",
+      "date": "2026-12-16",
+      "time": "12:42",
+      "added_at": "2026-12-17 09:04",
+      "title": "美國通膨超預期影響利率路徑",
+      "summary": "美國核心PPI超預期，11月通膨升溫，美聯儲利率路徑面臨什麼變化?",
+      "rationale": "通膨升溫可能延後AI企業融資與投資，未經證實",
+      "category": "統計數據",
+      "score": -0.8,
+      "companies": [],
+      "source": "EBC Financial Group",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SdFd0aXdyQkZ3TVJyZ2xnU2FSRjlKbU9lci0xR2NqTGZVdUJOWC1acEVicTV2ZzJ1YmlmQzdlV01leGxwMVB3WGdBUTlYMFl5RGZRVQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-d4df650fc8f9",
+      "date": "2026-12-16",
+      "time": "10:55",
+      "added_at": "2026-12-17 09:04",
+      "title": "PPI數據後美元持穩",
+      "summary": "紐約匯市：美國PPI數據公布後美元持穩 日元徘徊於162附近",
+      "rationale": "美元穩定可能間接影響AI企業國際資金成本",
+      "category": "統計數據",
+      "score": 0.1,
+      "companies": [],
+      "source": "風火輪傳媒有限公司",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BRWxYRzRpeXJLQzIyQThTYk5HOEt1Z2lHd0d4TURpb21sdUM3aXhhandxM3p6ZE1WM2RNZ0ZLeXFXRUpIZDBzNnlMVGxHLWZwZmxNOUl3Z1BoaFZlbTZSYXhISXZGSG9FTW9FSWhZV1M0M2tX?oc=5",
       "judged_by": "model"
     },
     {
@@ -387,21 +481,6 @@
       "companies": [],
       "source": "民視新聞網",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92cUdsNTNxNDlYR3pRbVBWbzFSUlZLN0MwLU1BQ1pLbTl5czB1VWZuTG5pNEgxaDU2T0I4ZlhfYmR3YXJtYlJVWUw3NV9vLUR2R3k3eDVyaUs1bGxhcVhFMQ?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-10080e59ff03",
-      "date": "2026-12-16",
-      "time": "19:48",
-      "added_at": "2026-12-17 07:31",
-      "title": "聯合國調查俄烏兒童再教育違法",
-      "summary": "聯合國調查：俄羅斯強迫烏克蘭兒童接受再教育違反國際法",
-      "rationale": "無關AI產業或相關股票，屬國際政治事件，無實質產業影響",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "metrohk.com.hk",
-      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQTXEzWWx0MllXWnZmbHFqQWQwU3FSaGR1TjhJa0tyUUYxMXhlSTNPaGYwRDk0dzRoR25Sd3gxNVlUSDlZVDQyb0p0Tm02X2RzV3dRSUNVZXA4TVZZZ1ZMcWQ1SXNCd3RGaXNvUURWVkJ1eUpkdmZaNHR5eHBRV3pfWWs0UGJIZDIxTU02X3IzUWpYSTYxV2tud1VMb21BaU1EX2ZBUXowLUwwd19aM1JpbjZwRVdIMGZ6a2FNUVBVYnRwNlhuLUlvNXlxYVJyZExiOGxramdyY2hhWUEzRVA4aVp4bW4zTzh6THUxLUdJajhlMFZJX2c2aUszMWdVc2ZMUVVtbGZWTmNNSDJaaVNxeWpDVWZVREZ5SXJpaG5hN09EeHNiTmgzSHJZdTZJYWpPUHktaktiUEYyQXNtd256ckgzUU82Rmdyd0d5OXh0RG41SERtYlMwUldaTXN4bnY5RnU1S3owcTBvMXJCd0RYeHhwRUREeVhCRUZydEsyalpETm5JVTNiaEZ3WQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -570,21 +649,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-64eedc66a2cc",
-      "date": "2026-12-16",
-      "time": "20:30",
-      "added_at": "2026-12-17 02:55",
-      "title": "北韓試射短程彈道飛彈",
-      "summary": "北韓朝黃海試射 南韓證實為數枚短程彈道飛彈",
-      "rationale": "軍用飛彈試射升高出口管制與政治壓力，對AI出口構成利空",
-      "category": "重大政治人物與政策",
-      "score": -1.0,
-      "companies": [],
-      "source": "經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IMlhhaGdLcDVwdG42bnpzS01uYm9yVWhSOHpzZm1VMk5CcVhRRzJ2Mlg3MHBrcWV2djJnRE9wM0JXRVI0aEVfRUQtbXZoQ0FGVHFHZDREU3BPQdIBX0FVX3lxTFB0elZ0N0VWRnY5a0pYRU5IZlU2QnFJalZ4LTJzZzZOci1IZGZTUzRqNUZPaVJxMGxzcnhZdExlTHFNWnVYa05jbVVWdHVMNmpzZE1yZUxheFZJdjNpcS00?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-24b692d7470a",
       "date": "2026-12-16",
       "time": "08:10",
@@ -657,36 +721,6 @@
       "companies": [],
       "source": "AAstocks",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hUEdJZ2ZMdFZqWG4wQjV5c093QWV3c2xPbFlDYlQxdkNRZUZBZTRnZElocUlvbVlZN3NHUVpZX2xnaXdWYTBJVkplRTNfR2lYUTV5SVlFOW1qM0FuLXNSb0FFc1Nqb3dzRzdPczN1RVpVbGs?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-75153b38f419",
-      "date": "2026-12-16",
-      "time": "16:09",
-      "added_at": "2026-12-17 02:10",
-      "title": "紐元跌至17年低點反映避險情緒",
-      "summary": "紐元空頭在避險市場中測試17年低點0.5332",
-      "rationale": "略偏空：紐元跌至17年低點反映避險情緒升溫，風險偏好轉弱。",
-      "category": "統計數據",
-      "score": -0.1,
-      "companies": [],
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMzdYV0xwT1UxWk9GbEZyWHpha3l0dy1FYy1HRjVHMjRQX0NfYXZiVTJEV09FbE1SbjBpLXZpNWxyQUx0TzIzX1F2Ti1xSVR0aWppQVJHZnVJYmlNNGY0ci1SX0p4RmJxaHFYc3RrMUxnQUZ6d25Qb1FfT1VLVEJXdHlmSy0yQ1FJc2xlTzhjbGwyUDBFNUdZZlBEZDFSNDZSQng2VEQtcVVNelV4RkIydlBCVXdqOUlWZHBpNlZlejhYZlU0cmRVOUh3?oc=5",
-      "judged_by": "muse"
-    },
-    {
-      "id": "rss-5545200b7ebb",
-      "date": "2026-12-16",
-      "time": "04:09",
-      "added_at": "2026-12-17 02:10",
-      "title": "中葡舉辦AI科技研修班結業",
-      "summary": "中葡人工智能科技研修班结业",
-      "rationale": "促進國際AI技術交流，具潛在合作意願",
-      "category": "其他",
-      "score": 0.1,
-      "companies": [],
-      "source": "TDM",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQWllWGJFX2U4S3pDYzhsekVodDgtaFpTRDhtWWJVYXZLZ1BiTXkzS05jemRUdW1JU3ZYTnJaczZaLTNkeHNnZjhvNFRjbUQ1cC1XTFlXaTVBdk1FN1NUUEtzcGZndHhTMFBwQ2ZncFJ5MHlIMEFMd3B5SW9uNURjZzljVFI0ZlBsTkV3Q0xrclBBZ2pWVW56Q3Y4Z3BDdw?oc=5",
       "judged_by": "model"
     },
     {
@@ -810,21 +844,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-0040a06690ff",
-      "date": "2026-12-16",
-      "time": "19:01",
-      "added_at": "2026-12-17 01:32",
-      "title": "英鎊測試20個月新低",
-      "summary": "商業活動數據疲軟後，英鎊測試20個月新低",
-      "rationale": "略偏空：商業活動疲軟使英鎊測試20個月新低，景氣與資金面偏弱。",
-      "category": "各國金融體系",
-      "score": -0.1,
-      "companies": [],
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUThkUkxoQjVIcFhJVWNieHR0c1B5Z1VfNEhNaXlFVUYzamsyNWtBc0dITnozNzJJOXhOeVZKS0hXTF9pVFBDVDUtdXdES1Z5RG5zNDN5ZUJZSzVvYnFQeVprcGhiOC1WenA2WHpJZ052akJMVTZuTEJ6U0piZzNxYktYNHR5SGQzZHpnN3dLSjd5UFU3TUFtcW9uSThvWG4wV1dOQlJkMXFBTDJpNURDVw?oc=5",
-      "judged_by": "muse"
-    },
-    {
       "id": "rss-cab38d794ef7",
       "date": "2026-12-16",
       "time": "08:20",
@@ -882,21 +901,6 @@
       "companies": [],
       "source": "風傳媒",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDUG51WHcyM0ZTdW44MDVYYkhBNHZhclM4dFJUMFpaYVhSU3dmVzJybzUxOVBlTVV5US01ZFpFQkdURVpXTTVzSTdYbFltQQ?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-611de398588e",
-      "date": "2026-12-16",
-      "time": "00:00",
-      "added_at": "2026-12-17 00:53",
-      "title": "生產者價格5月來首跌因汽油下滑",
-      "summary": "11月生產者價格錄5個月來首次下跌因汽油價格下滑財經新聞Financial News",
-      "rationale": "PPI下跌反映通膨緩和，可能利好企業成本與擴產",
-      "category": "重大政治人物與政策",
-      "score": 0.1,
-      "companies": [],
-      "source": "AAstocks",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNX2lqYllnTGRKd2tra0QyTFV3Z21RTk11QnNCVmtzU25NWWM4d0dhblp4eUFzRE9aUERBdGFLakQyb1VVeE9jd1pJSEFwZ2NoZHdoQkRRemw0QW9BSmpYUUhDeVNiMHJyMUVZeDRVeW42R3ZaMFRfM1lnQWhiSWJVM1R0cjFMUQ?oc=5",
       "judged_by": "model"
     },
     {
