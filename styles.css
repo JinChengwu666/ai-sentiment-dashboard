@@ -393,13 +393,13 @@ body{background:
 .rank{background:var(--dark)!important;box-shadow:none;width:28px;height:28px}
 .company .track{background:#e3d7bf}
 /* 深炭強調卡：即時傾向（參考圖右下黑卡） */
-#markets{background:linear-gradient(150deg,#35302a,#211d19 70%);color:#f1e9da;border-color:rgba(255,255,255,.08)}
-#markets h2{color:#f7f2e9}
-#markets h2::after{border-top-color:rgba(247,242,233,.18)}
-#markets .muted{color:#b7a98f}
-.stance-grid>div{background:rgba(247,242,233,.06);border:1px solid rgba(247,242,233,.13);border-radius:24px;padding:20px 24px}
+#markets{background:linear-gradient(150deg,#fffdf8,#f7f1e3 70%);color:var(--ink)}
+#markets h2{color:var(--ink)}
+#markets h2::after{border-top-color:var(--line)}
+#markets .muted{color:var(--muted)}
+.stance-grid>div{background:linear-gradient(180deg,#faf4e6,#f5eedb);border:1px solid #e9dec4;border-radius:24px;padding:20px 24px}
 .stance-grid h3{font-family:var(--serif);letter-spacing:.08em}
-.stance-grid p{color:#ddd2bd}
+.stance-grid p{color:#453e35}
 .market-value{font-family:var(--serif);color:var(--ink)}
 /* 晨報 */
 .morning-card{border-radius:34px;padding:32px 34px 24px;box-shadow:var(--shadow)}
