@@ -42,7 +42,7 @@ a{color:inherit}
 .gauge{text-align:center}
 .gauge .score{font-size:3.4rem;font-weight:900;line-height:1.05}
 .gauge .verdict{font-size:1.25rem;font-weight:800}
-.gauge .scale{display:flex;justify-content:space-between;color:var(--muted);font-weight:700;font-size:.9rem;max-width:340px;margin:-16px auto 6px;padding:0 2px}
+.gauge .scale{display:flex;justify-content:space-between;width:100%;color:var(--muted);font-weight:700;font-size:.9rem;max-width:340px;margin:4px auto 8px;padding:0 2px}
 .headline{margin:14px 0}
 .chips{display:flex;gap:8px;flex-wrap:wrap}
 .chips span{border-radius:999px;padding:4px 14px;font-weight:800;font-size:.9rem}
@@ -498,3 +498,9 @@ body{background:
 .chart .ec-chart{flex:1}
 .gsap-on .hero,.gsap-on .card{transition:box-shadow .35s}
 .gsap-on .card.in:hover{transform:none}
+
+/* 儀表排版修正 */
+.gauge{align-items:center}
+.gauge .ec-chart{width:100%}
+.gauge .score{margin-top:2px}
+.gauge .verdict{margin-bottom:4px}
