@@ -147,7 +147,7 @@ function renderRotation(d){
           itemStyle:{color:ecGrad(c,x.delta_pp>=0?"vr":"v"),
             borderRadius:x.delta_pp>=0?[9,9,3,3]:[3,3,9,9]}};}),
         label:{show:true,position:"outside",formatter:p=>fmt(p.value),
-          fontWeight:800,fontSize:12,color:INK,...ecLabelPill},
+          fontWeight:800,fontSize:12,color:p=>p.value>0?"#b4552d":p.value<0?"#47603c":INK},
         markLine:{silent:true,symbol:"none",label:{show:false},
           lineStyle:{color:"#cbbd9d",width:1.5},data:[{yAxis:0}]}}]});
     return;
@@ -581,9 +581,9 @@ function renderMorning(d){
           return {value:r.value,
           itemStyle:{color:ecGrad(c,r.value>=0?"h":"hr"),
             borderRadius:r.value>=0?[3,9,9,3]:[9,3,3,9]}};}),
-        label:{show:true,position:"right",
+        label:{show:true,position:p=>p.value>=0?"right":"left",
           formatter:p=>idxRows[p.dataIndex].text,
-          fontWeight:800,fontSize:13,color:INK,...ecLabelPill},
+          fontWeight:800,fontSize:13,color:p=>p.value>0?"#b4552d":p.value<0?"#47603c":INK},
         markLine:{silent:true,symbol:"none",label:{show:false},
           lineStyle:{color:"#cbbd9d",width:1.5},data:[{xAxis:0}]}}]});
     idxEl.insertAdjacentHTML("beforeend",`<p class="hint">最新交易日收盤漲跌（%）</p>`);
