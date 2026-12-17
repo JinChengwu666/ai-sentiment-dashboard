@@ -769,3 +769,9 @@ body{background-image:linear-gradient(rgba(247,242,233,.82),rgba(247,242,233,.88
 .feature-card{display:grid;grid-template-columns:38% 1fr;gap:18px;align-items:center}
 .feature-thumb{height:100%;min-height:150px;border-radius:26px;background-image:var(--img-dc);background-size:cover;background-position:center}
 .dark-card{background:#2b2723;color:#f7f2e9;border-radius:36px}
+/* 分類卡動態（平面設計不變） */
+.cat{transition:transform .35s cubic-bezier(.22,1,.36,1),background .35s}
+.cat:hover{transform:translateY(-4px)}
+.cat .bar i{transition:width 1s cubic-bezier(.22,1,.36,1)}
+.cat .cat-score{transition:transform .35s}
+.cat:hover .cat-score{transform:scale(1.12)}
