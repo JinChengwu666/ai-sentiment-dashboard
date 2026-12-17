@@ -6,8 +6,10 @@
 import hashlib
 import html
 import json
+import math
 import re
 import sys
+import time
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -32,6 +34,11 @@ QUERIES = [
     ("重大政治人物與政策", "川普 Truth Social 社群 AI 晶片 關稅"),
     ("重大政治人物與政策", "政府公告 AI 半導體 政策 經濟部 國發會 白宮"),
     ("財報與資金流", "NOWnews 今日新聞 AI 半導體 台股"),
+    # 台股熱門榜來源：台股供應鏈與熱門股新聞（入榜需近3天有提及）
+    ("財報與資金流", "台股 AI 伺服器 鴻海 廣達 緯創 台達電 訂單 營收"),
+    ("財報與資金流", "台股 半導體 聯發科 日月光 聯電 封測 訂單"),
+    ("財報與資金流", "台股 熱門股 成交量 外資買超 漲停"),
+    ("財報與資金流", "奇鋐 雙鴻 欣興 台光電 AI 散熱 PCB 營收"),
     ("其他", "AI 人工智慧 科技 產業 新聞"),
     # 重大地緣/宏觀事件：分類只是歸類，影響股市的重要性優先，不能漏
     ("重大政治人物與政策", "(伊朗 OR 以色列) (戰爭 OR 空襲 OR 開戰) (股市 OR 油價 OR 市場)"),
@@ -40,8 +47,71 @@ QUERIES = [
     ("重大政治人物與政策", "(原油 OR 油價) (封鎖 OR 制裁 OR 飆升 OR 暴跌) 市場"),
     ("財報與資金流", "(地震 OR 颱風) (工廠 OR 停工 OR 供應鏈中斷)"),
 ]
-COMPANIES = ["輝達", "台積電", "Anthropic", "OpenAI", "甲骨文", "博通", "聯發科",
+COMPANIES = ["輝達", "Anthropic", "OpenAI", "甲骨文", "博通",
              "微軟", "Meta", "Google", "亞馬遜", "CoreWeave", "Nscale", "美光", "SK海力士", "三星電子"]
+# 台股熱門榜：只列台灣上市/上櫃公司（美光等外國公司排除）。
+# 代號經證交所/櫃買中心公開資料核對（2026-12-17）；顯示名用新聞常用簡稱。
+TW_STOCKS = {
+    "台積電": "2330", "鴻海": "2317", "聯發科": "2454", "廣達": "2382", "緯創": "3231",
+    "台達電": "2308", "日月光": "3711", "聯電": "2303", "華碩": "2357", "宏碁": "2353",
+    "技嘉": "2376", "微星": "2377", "研華": "2395", "智邦": "2345", "奇鋐": "3017",
+    "雙鴻": "3324", "健策": "3653", "世芯": "3661", "創意": "3443", "力積電": "6770",
+    "南亞科": "2408", "華邦電": "2344", "群聯": "8299", "威剛": "3260", "光寶科": "2301",
+    "仁寶": "2324", "英業達": "2356", "緯穎": "6669", "和碩": "4938", "台光電": "2383",
+    "欣興": "3037", "南電": "8046", "景碩": "3189", "聯詠": "3034", "瑞昱": "2379",
+    "矽力": "6415", "祥碩": "5269", "信驊": "5274", "譜瑞": "4966", "愛普": "6531",
+    "力旺": "3529", "M31": "6643", "晶心科": "6533", "長榮": "2603", "陽明": "2609",
+    "萬海": "2615", "台塑": "1301", "南亞": "1303", "台化": "1326", "中鋼": "2002",
+    "富邦金": "2881", "國泰金": "2882", "中信金": "2891", "玉山金": "2884", "兆豐金": "2886",
+    "第一金": "2892", "合庫金": "5880", "華南金": "2880", "元大金": "2885", "凱基金": "2883",
+    "台新新光金": "2887", "永豐金": "2890", "統一": "1216", "統一超": "2912",
+    "中華電": "2412", "台灣大": "3045", "遠傳": "4904", "台泥": "1101", "亞泥": "1102",
+    "國巨": "2327", "華新科": "2492", "信昌電": "6173", "臻鼎": "4958", "台郡": "6269",
+    "嘉聯益": "6153", "由田": "3455", "漢唐": "2404", "帆宣": "6196", "家登": "3680",
+    "弘塑": "3131", "辛耘": "3583", "均華": "6640", "萬潤": "6187", "鈦昇": "8027",
+    "雷虎": "8033", "漢翔": "2634", "中光電": "3718", "群創": "3481", "友達": "2409",
+    "彩晶": "6116", "元太": "8069", "TPK": "3673", "GIS": "6456", "玉晶光": "3406",
+    "大立光": "3008", "亞光": "3019", "今國光": "6209", "聯亞": "3081", "光環": "3234",
+    "華星光": "4979", "波若威": "3163", "眾達": "4977", "啟碁": "6285", "中磊": "5388",
+    "智易": "3596", "明泰": "3380", "正文": "4906", "合勤控": "3704", "神準": "3558",
+    "訊舟": "3047",
+}
+# 新聞/官方全名與舊名 → 顯示名（偵測與統計時歸一）
+TW_ALIASES = {
+    "日月光投控": "日月光", "世芯-KY": "世芯", "矽力*-KY": "矽力", "矽力-KY": "矽力",
+    "譜瑞-KY": "譜瑞", "臻鼎-KY": "臻鼎", "眾達-KY": "眾達", "眾達-ky": "眾達",
+    "愛普*": "愛普", "國巨*": "國巨", "中光電投控": "中光電", "TPK-KY": "TPK",
+    "宸鴻": "TPK", "GIS-KY": "GIS", "業成": "GIS", "台新金": "台新新光金",
+    "新光金": "台新新光金",
+}
+# 與日常詞彙同名的公司：須同時出現股市語境詞才算提及，避免誤標
+TW_AMBIGUOUS = {"創意", "光環", "正文", "統一", "南亞", "愛普", "神準", "陽明", "明泰"}
+TW_CONTEXT = ["股", "營收", "財報", "訂單", "法說", "漲", "跌", "買超", "賣超",
+              "目標價", "除息", "配息", "獲利", "EPS", "上市", "上櫃", "市值"]
+
+
+def canonical_tw(name: str):
+    """公司名歸一為台股顯示名；非台股回 None。"""
+    if name in TW_STOCKS:
+        return name
+    return TW_ALIASES.get(name)
+
+
+def detect_companies(text: str) -> list:
+    """偵測事件涉及公司：外國公司 + 台股（長名優先並遮罩，避免統一超誤標統一）。"""
+    found = [c for c in COMPANIES if c in text]
+    masked = text
+    names = sorted(list(TW_STOCKS) + list(TW_ALIASES), key=len, reverse=True)
+    for name in names:
+        if name not in masked:
+            continue
+        canon = canonical_tw(name)
+        if canon in TW_AMBIGUOUS and not any(w in text for w in TW_CONTEXT):
+            continue
+        if canon not in found:
+            found.append(canon)
+        masked = masked.replace(name, "　" * len(name))
+    return found
 BULL = ["成長", "創高", "超預期", "放量", "擴產", "訂單", "獲利", "上調", "突破", "投資", "合作", "核准", "放寬", "停火", "和平協議"]
 BEAR = ["下跌", "重挫", "賣超", "虧損", "延遲", "管制", "禁令", "升息", "利差", "違約", "下調", "缺貨", "調查", "警告", "泡沫", "戰爭", "開戰", "空襲", "入侵", "制裁", "封鎖", "衝突升級"]  # 飛彈試射/軍演/繞台屬例行動作，不計利空
 
@@ -187,6 +257,148 @@ def update_market(data: dict, now) -> None:
     data["market_updated_at"] = stamp
 
 
+def _roc_date(s: str) -> str:
+    """民國日期 1151216 → 2026-12-16；格式異常回原字串。"""
+    s = str(s or "").strip()
+    if len(s) == 7 and s.isdigit():
+        return f"{int(s[:3]) + 1911}-{s[3:5]}-{s[5:]}"
+    return s
+
+
+def _fetch_json(url: str):
+    last = None
+    for attempt in range(2):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                return json.load(resp)
+        except Exception as exc:
+            last = exc
+            if attempt == 0:
+                time.sleep(2)
+    raise last
+
+
+def fetch_tw_volume():
+    """證交所/櫃買中心公開盤後成交量（免費免金鑰）。
+    回 ({代號: {shares, value, date}}, {市場: 日期})；單一市場失敗就只用另一邊。"""
+    want = set(TW_STOCKS.values())
+    volume, dates = {}, {}
+    try:  # 上市：證交所 STOCK_DAY_ALL（最新交易日全市場）
+        rows = _fetch_json("https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL")
+        for r in rows:
+            if r.get("Code") in want:
+                volume[r["Code"]] = {"shares": int(float(r.get("TradeVolume") or 0)),
+                                     "value": int(float(r.get("TradeValue") or 0)),
+                                     "date": _roc_date(r.get("Date"))}
+                dates["上市"] = _roc_date(r.get("Date"))
+    except Exception as exc:
+        print(f"tw volume 上市失敗: {exc}", file=sys.stderr)
+    try:  # 上櫃：櫃買中心每日收盤行情
+        rows = _fetch_json("https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes")
+        for r in rows:
+            code = r.get("SecuritiesCompanyCode")
+            if code in want and code not in volume:
+                volume[code] = {"shares": int(float(r.get("TradingShares") or 0)),
+                                "value": int(float(r.get("TransactionAmount") or 0)),
+                                "date": _roc_date(r.get("Date"))}
+                dates["上櫃"] = _roc_date(r.get("Date"))
+    except Exception as exc:
+        print(f"tw volume 上櫃失敗: {exc}", file=sys.stderr)
+    return volume, dates
+
+
+def compute_tw_hot(events, today, volume):
+    """台股熱門榜：近 3 天有新聞提及的台股公司才入榜。
+    熱門分 = 100 × (0.45 新聞提及 + 0.25 多空強度 + 0.30 成交值)，
+    各分項以入榜公司最大值正規化（成交值取 log 後 min-max，避免權值股碾壓）；
+    無成交量資料時權重改為新聞 0.6 / 強度 0.4。
+    提及件數含未判讀，平均分與強度只算已判讀（與看板統計口徑一致）。"""
+    start = (today - timedelta(days=2)).isoformat()
+    stats = {}
+    for e in events:
+        if e.get("date", "") < start:
+            continue
+        pending = "規則初評" in (e.get("rationale") or "")
+        for raw in e.get("companies") or []:
+            name = canonical_tw(raw)
+            if not name:
+                continue
+            s = stats.setdefault(name, {"name": name, "code": TW_STOCKS[name],
+                                        "n": 0, "judged_n": 0, "score_sum": 0.0, "abs_sum": 0.0})
+            s["n"] += 1
+            if not pending:
+                s["judged_n"] += 1
+                s["score_sum"] += e.get("score", 0)
+                s["abs_sum"] += abs(e.get("score", 0))
+    rows = list(stats.values())
+    if not rows:
+        return []
+    max_n = max(r["n"] for r in rows)
+    max_abs = max(r["abs_sum"] for r in rows) or 1.0
+    logs = {}
+    for r in rows:
+        v = volume.get(r["code"])
+        if v and v["value"] > 0:
+            logs[r["name"]] = math.log10(v["value"])
+    has_volume = bool(logs)
+    lo = min(logs.values()) if logs else 0.0
+    hi = max(logs.values()) if logs else 1.0
+    for r in rows:
+        news = r["n"] / max_n
+        strength = r["abs_sum"] / max_abs
+        if has_volume:
+            vol = (logs[r["name"]] - lo) / (hi - lo) if r["name"] in logs and hi > lo else 0.0
+            hot = 100 * (0.45 * news + 0.25 * strength + 0.30 * vol)
+        else:
+            vol = None
+            hot = 100 * (0.6 * news + 0.4 * strength)
+        avg_score = round(r["score_sum"] / r["judged_n"], 2) if r["judged_n"] else None
+        label = "中性" if avg_score is None else (
+            "利多" if avg_score > 0.3 else "利空" if avg_score < -0.3 else "中性")
+        v = volume.get(r["code"]) or {}
+        r.update({"avg_score": avg_score, "label": label, "hot": round(hot, 1),
+                  "parts": {"news": round(news, 3), "strength": round(strength, 3),
+                            "volume": None if vol is None else round(vol, 3)},
+                  "volume_shares": v.get("shares"), "value_yi": (
+                      round(v["value"] / 1e8, 1) if v.get("value") else None),
+                  "abs_score": round(r.pop("abs_sum"), 2)})
+        r.pop("score_sum"); r.pop("judged_n")
+    rows.sort(key=lambda r: (-r["hot"], -r["n"], -r["abs_score"], r["name"]))
+    return rows[:10]
+
+
+def update_tw_hot(data: dict, now) -> None:
+    """台股熱門榜約每小時更新一次（成交量為盤後資料，不需每 10 分鐘抓）。
+    量抓不到：有舊榜就保留舊榜；沒有舊榜才先以新聞分數出榜並標示，下輪重試。"""
+    last = data.get("tw_hot_updated_at", "")
+    try:
+        if (now - datetime.strptime(last, "%Y-%m-%d %H:%M").replace(tzinfo=TAIPEI)
+                < timedelta(minutes=55)) and data.get("tw_hot", {}).get("items"):
+            return
+    except ValueError:
+        pass
+    volume, dates = fetch_tw_volume()
+    if not volume and data.get("tw_hot", {}).get("items"):
+        return  # 保留舊榜，不寫節流時間，下一輪重試
+    today = now.date()
+    items = compute_tw_hot(data.get("events", []), today, volume)
+    if volume:
+        date_txt = "、".join(f"{m} {d[5:].replace('-', '/')}" for m, d in sorted(dates.items()))
+        source = f"近3天新聞提及、多空強度與成交值綜合排名；成交量為證交所/櫃買中心盤後資料（{date_txt}）。"
+        data["tw_hot_updated_at"] = now.strftime("%Y-%m-%d %H:%M")
+    else:
+        source = "近3天新聞提及與多空強度排名；成交量資料暫缺，稍後自動補上。"
+    data["tw_hot"] = {
+        "updated_at": now.strftime("%Y-%m-%d %H:%M"),
+        "window_start": (today - timedelta(days=2)).isoformat(),
+        "window_end": today.isoformat(),
+        "volume_dates": dates,
+        "source_label": source,
+        "items": items,
+    }
+
+
 def main() -> int:
     data = json.loads(DATA.read_text(encoding="utf-8"))
     existing = {e["id"] for e in data.get("events", [])}
@@ -229,7 +441,7 @@ def main() -> int:
                 "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
                 "category": classify(text, category),
                 "score": score_text(text),
-                "companies": [c for c in COMPANIES if c in text],
+                "companies": detect_companies(text),
                 "source": source,
                 "url": link,
             })
@@ -261,8 +473,17 @@ def main() -> int:
     auto = auto[:max(0, 200 - len(curated))]
     data["events"] = sorted(curated + auto,
                             key=lambda e: (e["date"], e.get("added_at", "")), reverse=True)
+    # 既有事件補標台股公司（舊事件只標了少數公司，熱門榜需要完整提及）
+    for e in data["events"]:
+        detected = detect_companies(e.get("title", "") + " " + e.get("summary", ""))
+        merged = list(e.get("companies") or [])
+        for c in detected:
+            if c not in merged:
+                merged.append(c)
+        e["companies"] = merged
     now = datetime.now(TAIPEI)
     update_market(data, now)
+    update_tw_hot(data, now)
     data["updated_at"] = now.strftime("%Y-%m-%d %H:%M")
     data["range"] = {"start": cutoff.strftime("%Y/%m/%d"), "end": today.strftime("%Y/%m/%d")}
     for e in data["events"]:
