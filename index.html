@@ -13,13 +13,13 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="五日行情">
-<link rel="stylesheet" href="styles.css?v=20261217a">
+<link rel="stylesheet" href="styles.css?v=20261217b">
 </head>
 <body>
 <header class="topbar">
   <a class="brand" href="#top" aria-label="回到頂部"><span class="brand-mark">AI</span><span>利多／利空看板</span></a>
   <nav class="topnav" aria-label="頁面導覽">
-    <a href="#overview">總覽</a><a href="#trend">趨勢</a><a href="#markets">市場</a><a href="#events">事件</a><a href="#watch">觀察</a>
+    <a href="#overview">總覽</a><a href="#trend">趨勢</a><a href="#markets">市場</a><a href="#events">事件</a>
   </nav>
   <div class="top-actions">
     <span id="updatedChip" class="chip">載入中…</span>
@@ -89,7 +89,7 @@
     </article>
     <article class="card">
       <h2><span class="sq bull-bg"></span>台股熱門榜</h2>
-      <p class="hint" id="twHotNote">近3天新聞提及、多空強度與成交值綜合排名。點公司可搜尋相關事件。</p>
+      <p class="hint" id="twHotNote">近3天熱議利多個股與ETF：提及熱度、利多強度與成交值綜合排名。</p>
       <div id="companies"></div>
     </article>
   </section>
@@ -145,19 +145,6 @@
     <button id="moreBtn" class="btn" type="button" hidden>顯示更多事件</button>
   </section>
 
-  <section id="watch" class="grid two" aria-label="題材與觀察">
-    <article class="card">
-      <h2><span class="sq bull-bg"></span>個股、基金與 ETF 傾向</h2>
-      <p class="hint">依近 5 天事件挑選的題材判讀，不是投資建議。</p>
-      <div id="sectors"></div>
-    </article>
-    <article class="card">
-      <h2><span class="sq bear-bg"></span>後續觀察重點</h2>
-      <ul id="watchlist" class="watchlist"></ul>
-      <h3 class="subhead">風險溫度計</h3>
-      <div id="riskMeter"></div>
-    </article>
-  </section>
 
   <footer class="footer">
     <p><strong>評分方式：</strong>每件事件依影響方向與強度給 −5 至 +5 分，整體與分類分數為事件平均。部分事件來源為媒體整理或尚未經官方證實，已在事件中標示；點「來源」可看原文，點事件可展開完整判讀。</p>
@@ -165,6 +152,6 @@
     <p>本頁為公開新聞整理與分析，僅供參考，不構成投資建議。投資前請自行評估風險。</p>
   </footer>
 </main>
-<script src="app.js?v=20261217d"></script>
+<script src="app.js?v=20261217f"></script>
 </body>
 </html>
