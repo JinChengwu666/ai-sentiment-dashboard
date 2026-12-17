@@ -581,10 +581,10 @@ function renderMorning(d){
       series:[{type:"bar",barWidth:17,...ecTrack,emphasis:ecBarEmph,
         data:idxRows.map(r=>{const c=r.value>0.05?COLORS.bull:r.value<-0.05?COLORS.bear:COLORS.neutral;
           return {value:r.value,
-          label:{color:r.value>0?"#b4552d":r.value<0?"#47603c":INK},
+          label:{position:r.value>=0?"right":"left",distance:8,color:r.value>0?"#b4552d":r.value<0?"#47603c":INK},
           itemStyle:{color:ecGrad(c,r.value>=0?"h":"hr"),
             borderRadius:r.value>=0?[3,9,9,3]:[9,3,3,9]}};}),
-        label:{show:true,position:p=>p.value>=0?"right":"left",distance:8,
+        label:{show:true,position:"right",distance:8,
           formatter:p=>idxRows[p.dataIndex].text,
           fontWeight:800,fontSize:13,color:INK},
         markLine:{silent:true,symbol:"none",label:{show:false},
