@@ -53,7 +53,7 @@ function render(){
   $("#headline").textContent = d.headline || "";
   renderMorning(d); renderRotation(d);
   renderGauge(events); renderDonut(events); renderCategories(events);
-  renderTrend(events); renderTwHot(d); renderStance(d); renderMarkets(d);
+  renderTrend(events); renderTwTurnover(d); renderStance(d); renderMarkets(d);
   renderCategoryFilters(); renderEvents(); renderSectors(d); renderWatch(d);
 }
 
@@ -181,85 +181,49 @@ function renderTrend(events){
   $("#trendChart").innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="每日平均影響分折線圖">${grid}
     <path d="${area}" fill="#5f7a52" opacity=".12"/><path d="${line}" fill="none" stroke="#5f7a52" stroke-width="3.5" stroke-linejoin="round"/>${dots}</svg>`;
 }
-// 台股熱門榜：只列台灣上市/上櫃公司（與 update_data.py TW_STOCKS 同步維護）
-const TW_NAMES = new Set([
-  "台積電","鴻海","聯發科","廣達","緯創","台達電","日月光","聯電","華碩","宏碁",
-  "技嘉","微星","研華","智邦","奇鋐","雙鴻","健策","世芯","創意","力積電",
-  "南亞科","華邦電","群聯","威剛","光寶科","仁寶","英業達","緯穎","和碩","台光電",
-  "欣興","南電","景碩","聯詠","瑞昱","矽力","祥碩","信驊","譜瑞","愛普",
-  "力旺","M31","晶心科","長榮","陽明","萬海","台塑","南亞","台化","中鋼",
-  "富邦金","國泰金","中信金","玉山金","兆豐金","第一金","合庫金","華南金","元大金","凱基金",
-  "台新新光金","永豐金","統一","統一超","中華電","台灣大","遠傳","台泥","亞泥","國巨",
-  "華新科","信昌電","臻鼎","台郡","嘉聯益","由田","漢唐","帆宣","家登","弘塑",
-  "辛耘","均華","萬潤","鈦昇","雷虎","漢翔","中光電","群創","友達","彩晶",
-  "元太","TPK","GIS","玉晶光","大立光","亞光","今國光","聯亞","光環","華星光",
-  "波若威","眾達","啟碁","中磊","智易","明泰","正文","合勤控","神準","訊舟",
-  "元大台灣50","元大高股息","國泰永續高股息","群益台灣精選高息","復華台灣科技優息",
-  "元大台灣價值高息","富邦台50","元大台灣高息低波","凱基優選高股息30","大華優利高填息30",
-  "國泰台灣5G+","野村臺灣新科技50","中信上游半導體","台新臺灣IC設計","凱基台灣AI50","主動野村臺灣優選"
-]);
-const TW_ALIASES = {"日月光投控":"日月光","世芯-KY":"世芯","矽力*-KY":"矽力","矽力-KY":"矽力",
-  "譜瑞-KY":"譜瑞","臻鼎-KY":"臻鼎","眾達-KY":"眾達","眾達-ky":"眾達","愛普*":"愛普","國巨*":"國巨",
-  "中光電投控":"中光電","TPK-KY":"TPK","宸鴻":"TPK","GIS-KY":"GIS","業成":"GIS",
-  "台新金":"台新新光金","新光金":"台新新光金",
-  "0050":"元大台灣50","0056":"元大高股息","00878":"國泰永續高股息","00919":"群益台灣精選高息",
-  "00929":"復華台灣科技優息","00940":"元大台灣價值高息","006208":"富邦台50","00713":"元大台灣高息低波",
-  "00915":"凱基優選高股息30","00918":"大華優利高填息30","00881":"國泰台灣5G+","00935":"野村臺灣新科技50",
-  "00941":"中信上游半導體","00947":"台新臺灣IC設計","00952":"凱基台灣AI50","00980A":"主動野村臺灣優選"};
-const canonicalTw = n => TW_NAMES.has(n) ? n : (TW_ALIASES[n] || null);
-function twHotFallback(d){
-  // data.json 尚無 tw_hot 時，先以近3天提及熱度與利多強度排名（只列利多，不足補中性）
-  const end=(d.range?.end||"").replaceAll("/","-");
-  const startDate=new Date(end+"T00:00:00Z"); startDate.setUTCDate(startDate.getUTCDate()-2);
-  const start=startDate.toISOString().slice(0,10);
-  const map=new Map();
-  (d.events||[]).filter(e=>e.date>=start).forEach(e=>{
-    const pending=isPending(e);
-    const text=`${e.title||""} ${e.summary||""}`;
-    const found=new Set((e.companies||[]).map(canonicalTw).filter(Boolean));
-    TW_NAMES.forEach(n=>{ if(text.includes(n)) found.add(n); });
-    Object.keys(TW_ALIASES).forEach(a=>{ if(text.includes(a)) found.add(TW_ALIASES[a]); });
-    found.forEach(name=>{
-      const cur=map.get(name)||{name,n:0,judged:0,sum:0,bull:0,bear:0,bullN:0,bearN:0};
-      cur.n++; if(!pending){cur.judged++;cur.sum+=e.score;
-        if(e.score>0.3){cur.bull+=e.score;cur.bullN++;}
-        else if(e.score<-0.3){cur.bear+=e.score;cur.bearN++;}}
-      map.set(name,cur);
-    });
+// 台股成交金額前10大（證交所/櫃買中心盤後資料，update_data.py 每小時更新）
+let turnoverSort = {key:"value_yi", dir:-1};  // 預設成交金額降序
+function renderTwTurnover(d){
+  const card=$("#twTurnoverCard"), items=d.tw_turnover_top10?.items||[];
+  if(!items.length){ card.hidden=true; return; }
+  card.hidden=false;
+  $("#twTurnoverNote").textContent=d.tw_turnover_top10.source_label||"";
+  document.querySelectorAll("#twTurnoverSort button").forEach(b=>{
+    const active=b.dataset.sort===turnoverSort.key;
+    b.classList.toggle("active",active);
+    b.textContent=b.dataset.label+(active?(turnoverSort.dir<0?" ↓":" ↑"):"");
+    b.onclick=()=>{
+      if(turnoverSort.key===b.dataset.sort) turnoverSort.dir*=-1;
+      else turnoverSort={key:b.dataset.sort, dir:b.dataset.sort==="industry"?1:-1};
+      renderTwTurnover(d);
+    };
   });
-  const rows=[...map.values()].map(r=>{
-    const avg=r.judged?r.sum/r.judged:null;
-    return {...r,avg,bullRaw:Math.max(0,r.bull+0.5*r.bear),
-      bullish:avg!==null&&(avg>0.3||(r.bullN>r.bearN&&avg>0)),
-      bearish:avg!==null&&avg<-0.3&&r.bearN>=r.bullN};
-  }).filter(r=>!r.bearish);
-  const maxN=Math.max(1,...rows.map(r=>r.n)), maxBull=Math.max(0.01,...rows.map(r=>r.bullRaw));
-  const scored=rows.map(r=>({name:r.name,code:"",n:r.n,
-      avg_score:r.avg===null?null:Math.round(r.avg*100)/100,
-      label:r.bullish?"利多":"中性",value_yi:null,
-      hot:100*(0.6*r.n/maxN+0.4*r.bullRaw/maxBull)}));
-  const byHot=(a,b)=>b.hot-a.hot||b.n-a.n;
-  return [...scored.filter(r=>r.label==="利多").sort(byHot),
-          ...scored.filter(r=>r.label!=="利多").sort(byHot)].slice(0,10);
-}
-function renderTwHot(d){
-  const items=(d.tw_hot?.items?.length?d.tw_hot.items:twHotFallback(d));
-  $("#twHotNote").textContent=d.tw_hot?.source_label
-    || "近3天熱議利多個股與ETF：提及熱度與利多強度排名；成交量更新後自動納入。";
-  const box=$("#companies");
-  if(!items.length){ box.innerHTML=`<p class="hint">近3天尚無熱議利多個股或ETF。</p>`; return; }
-  const max=Math.max(1,...items.map(x=>x.hot||0));
+  const {key,dir}=turnoverSort;
+  const sorted=[...items].sort((a,b)=>{
+    if(key==="industry"){
+      const c=String(a.industry||"其他").localeCompare(String(b.industry||"其他"),"zh-Hant");
+      return c!==0 ? c*dir : b.value_yi-a.value_yi;  // 同產業內依成交金額降序
+    }
+    const av=a[key], bv=b[key];
+    if(av==null&&bv==null) return b.value_yi-a.value_yi;
+    if(av==null) return 1; if(bv==null) return -1;
+    return (av-bv)*dir || b.value_yi-a.value_yi;
+  });
+  const max=Math.max(1,...items.map(x=>x.value_yi||0));
   const palette=["#5f7a52","#b5563c","#a98a4b","#7d6a4f","#8a9a5b","#4f766e","#c07a4a","#6b7f59","#96613f","#7a5c58"];
-  box.innerHTML=items.map((c,i)=>{
-    const col=palette[i%palette.length];
-    const label=c.label||"中性";
-    const meta=c.value_yi!=null?`${c.n} 件・成交 ${c.value_yi}億`:`${c.n} 件`;
-    return `<div class="company"
-        title="熱門分 ${(c.hot||0).toFixed(1)}${c.avg_score!=null?`・近3天平均分 ${fmt(c.avg_score)}`:""}">
+  const volTxt=v=>v==null?"量 —":v>=10000?`量 ${(v/10000).toFixed(1)}萬張`:`量 ${v.toLocaleString()}張`;
+  $("#companies").innerHTML=sorted.map((c,i)=>{
+    const col=palette[items.indexOf(c)%palette.length];
+    const chg=c.chg_pct, chgCol=chg>0?COLORS.bull:chg<0?COLORS.bear:COLORS.neutral;
+    const chgTxt=chg==null?"—":`${fmt(chg)}%`;
+    const sub=[c.industry||"—", volTxt(c.volume_lots),
+               c.close!=null?`收盤 ${c.close}`:""].filter(Boolean).join("・");
+    return `<div class="company" title="${esc(c.name)}（${esc(c.code)}）成交 ${c.value_yi}億・${esc(sub)}">
       <span class="rank" style="background:${col}">${i+1}</span>
-      <strong>${esc(c.name)}${c.code?`<small class="co-code">${esc(c.code)}</small>`:""}</strong>
-      <span class="track"><i style="width:${(c.hot||0)/max*100}%;background:${col};opacity:.8"></i></span>
-      <span class="n"><span class="hot-label ${stanceClass(label)}">${esc(label)}</span>${meta}</span></div>`;
+      <div class="co-main"><strong>${esc(c.name)}<small class="co-code">${esc(c.code)}</small></strong>
+        <small class="co-sub">${esc(sub)}</small>
+        <span class="track"><i style="width:${(c.value_yi||0)/max*100}%;background:${col};opacity:.8"></i></span></div>
+      <span class="n">${c.value_yi}億<br><span style="color:${chgCol};font-weight:900">${chgTxt}</span></span></div>`;
   }).join("");
 }
 function stanceClass(label){ return /(偏多|利多)/.test(label)&&!/偏空|利空/.test(label)?"bull":/(偏空|利空)/.test(label)?"bear":"neutral"; }
