@@ -249,3 +249,77 @@ body{overflow-x:hidden}
   .rot-row{grid-template-columns:76px 1fr 66px;gap:8px;font-size:.9rem}
   .rot-meta{display:none}
 }
+
+/* ===== 2026-12-17 整體設計美化（大地森林系精緻化＋版面平衡） ===== */
+:root{--radius:22px;--shadow:0 10px 34px rgba(84,66,38,.10),0 2px 8px rgba(84,66,38,.06)}
+body{background:
+  radial-gradient(1100px 480px at 85% -120px,rgba(169,138,75,.16),transparent 60%),
+  radial-gradient(900px 520px at -10% 240px,rgba(95,122,82,.13),transparent 60%),
+  linear-gradient(180deg,#f8f3e9 0%,#f4eee0 55%,#f1ead9 100%)}
+.topbar{background:rgba(250,246,238,.88);backdrop-filter:blur(12px) saturate(1.1);box-shadow:0 6px 24px rgba(84,66,38,.08);border-bottom:1px solid #e3d7bd}
+.brand-mark{background:linear-gradient(135deg,#55684c,#3c4a36);border-radius:11px;padding:4px 10px;box-shadow:0 4px 12px rgba(67,81,60,.35)}
+.topnav a{padding:5px 11px;border-radius:999px;transition:.18s}
+.topnav a:hover{background:#ece2cb;color:var(--dark)}
+.chip{box-shadow:inset 0 0 0 1px rgba(95,122,82,.25)}
+.btn{transition:.18s;box-shadow:0 5px 16px rgba(67,81,60,.22)}
+.btn:hover{transform:translateY(-1px);filter:brightness(1.08)}
+.btn.ghost{box-shadow:none;background:rgba(255,253,248,.7)}
+.btn.ghost:hover{background:#fff;border-color:#d8c9a6}
+.hero{padding:30px 0 14px}
+.eyebrow{background:linear-gradient(90deg,#ece1c8,#e2d3ae);box-shadow:inset 0 0 0 1px #d9c89e;letter-spacing:.06em}
+.hero h1{background:linear-gradient(92deg,#3c4a36 10%,#7a5c2e 55%,#b4552d 105%);-webkit-background-clip:text;background-clip:text;color:transparent;letter-spacing:.04em}
+.lede{font-size:1.02rem;line-height:1.85}
+.legend{margin-top:12px}
+.legend .dot{box-shadow:0 2px 6px rgba(84,66,38,.25)}
+.card{background:linear-gradient(180deg,#fffefb,#fdf9f0);border:1px solid #e6dabf;box-shadow:var(--shadow);padding:24px 26px}
+.card h2{font-size:1.22rem;letter-spacing:.03em;color:#37422f}
+.card h2::after{border-top:1px dashed #dccfae}
+.sq{width:12px;height:12px;border-radius:4px;box-shadow:0 2px 6px rgba(84,66,38,.28)}
+.grid{align-items:stretch}
+.grid .card{display:flex;flex-direction:column}
+.gauge{flex:1;display:flex;flex-direction:column;justify-content:center}
+.gauge svg{margin:0 auto}
+.headline{font-size:1.02rem;line-height:1.8;background:#f8f2e2;border-radius:14px;padding:12px 16px;border-left:4px solid var(--neutral)}
+.donut{flex:1;align-items:center}
+.donut svg{width:min(300px,86%)}
+.ratio-rows{background:linear-gradient(180deg,#faf4e6,#f4ecd9);border:1px solid #e9dec4}
+.cat{border-radius:14px;padding:13px 12px;transition:.15s}
+.cat:hover{background:#faf3e3;transform:translateX(2px)}
+.bar{height:13px;background:#ece1c9;box-shadow:inset 0 1px 3px rgba(84,66,38,.15)}
+.chart{flex:1;display:flex;align-items:center}
+.chart svg{width:100%}
+.company{padding:9px 8px;border-radius:12px;transition:.15s}
+.company:hover{background:#faf3e3}
+.company .track{background:#ece1c9}
+.rank{box-shadow:0 3px 8px rgba(84,66,38,.3)}
+.stance-grid>div{background:linear-gradient(180deg,#faf4e6,#f5eedb);border:1px solid #e9dec4;border-radius:16px;padding:16px 20px}
+.stance-grid h3{margin:0 0 8px}
+.stance-grid p{margin:0;line-height:1.85}
+.stance{box-shadow:inset 0 0 0 1px rgba(84,66,38,.12)}
+.market-value{letter-spacing:.01em;color:#37422f}
+.segmented button{transition:.15s;box-shadow:0 2px 8px rgba(84,66,38,.07)}
+.segmented button:hover{border-color:#cdbb90;transform:translateY(-1px)}
+.segmented button.active{box-shadow:0 6px 16px rgba(74,63,49,.28)}
+.search input,.sort select{box-shadow:inset 0 2px 6px rgba(84,66,38,.06);transition:.15s}
+.search input:focus,.sort select:focus{outline:2px solid #cdbb90;border-color:#cdbb90}
+.table-head{background:linear-gradient(90deg,#46543d,#37422f);border-radius:14px;box-shadow:0 6px 18px rgba(55,66,47,.25)}
+.event{border-radius:14px;transition:.15s}
+.event:hover{background:#fbf6ea}
+.score-badge{box-shadow:inset 0 0 0 1px rgba(84,66,38,.1);padding:4px 0}
+.event-detail{background:linear-gradient(180deg,#faf4e6,#f5eedb);border:1px solid #e9dec4;border-radius:14px;line-height:1.85}
+.tags button{transition:.15s}
+.tags button:hover{filter:brightness(.96);transform:translateY(-1px)}
+.new-badge{box-shadow:0 3px 8px rgba(180,85,45,.4)}
+.morning-card{border-top:0;box-shadow:var(--shadow),inset 0 5px 0 var(--neutral)}
+.morning-chart-box{background:linear-gradient(180deg,#faf4e6,#f4ecd9);border-color:#e6dabf;box-shadow:inset 0 1px 0 #fff}
+.rotation-verdict{background:linear-gradient(90deg,#f6efdb,#faf4e6)}
+#rotationChart svg{background:linear-gradient(180deg,#fbf7ec,#f6efdb);border:1px solid #eadfc6;border-radius:16px;padding:8px 4px 0}
+.footer{background:rgba(255,253,248,.55);border:1px solid #e6dabf;border-radius:18px;padding:20px 24px;line-height:1.85}
+@media (max-width:760px){
+  .card{padding:18px 16px;border-radius:18px}
+  .hero{padding:18px 0 8px}
+  .stance-grid{gap:14px}
+  .stance-grid>div{padding:14px 16px}
+  .donut svg{width:min(250px,80%)}
+  .footer{padding:16px}
+}
