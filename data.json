@@ -15,51 +15,21 @@
   },
   "events": [
     {
-      "id": "rss-83de10df8b26",
-      "date": "2026-12-17",
-      "time": "16:57",
-      "added_at": "2026-12-17 20:15",
-      "title": "央行升息恐引發第二輪通膨效應",
-      "summary": "〈央行理監事會〉2年半來首度升息半碼 憂心「恐有第二輪通膨效應」",
-      "rationale": "升息增加企業成本，不利AI產業投資與擴產，屬利空",
-      "category": "各國金融體系",
-      "score": -0.5,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9mYU1OODdDSlIzWTRHRlR3N044ajh4RC1zdWd0ZDY1VGpNeUdtdERzR0ZiWFUxdGx3U3Bmek5nTkUyWGhuTkhmUzBDQTRJMG8?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-1fc31a68acc7",
-      "date": "2026-12-17",
-      "time": "12:49",
-      "added_at": "2026-12-17 20:15",
-      "title": "國安基金被質疑護盤護票",
-      "summary": "國安基金公聽會》遭質疑「護盤兼護票」 阮清華反駁、揭進場5大考量",
-      "rationale": "質疑基金介入市場，引發市場信任危機，屬利空",
-      "category": "各國金融體系",
-      "score": -0.5,
-      "companies": [],
-      "source": "Newtalk新聞",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FcnpuSjM1elFqcTRmVnVfMWYyVW1melA3cFY5bGNiQ2l1UWFJN0IwWXFsZWxQRHREUjNKd18yWWtPaG4tZXJvazRjcjkwMS1HMXZKWE1TM0l0VkE?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-d53eb3839c87",
       "date": "2026-12-17",
       "time": "20:10",
       "added_at": "2026-12-17 20:15",
       "title": "甲骨文財報揭明年AI交易會三大關鍵變數",
       "summary": "明年的AI交易會是什麼樣？甲骨文財報揭示三大關鍵變數與產業線索",
-      "rationale": "財報揭示產業線索，反映AI交易會發展趨勢，具利多意義",
+      "rationale": "中性略偏多：甲骨文財報揭露明年AI交易關鍵變數，屬產業線索，未顯示財報超預期或訂單新增，支撐有限。",
       "category": "財報與資金流",
-      "score": 0.8,
+      "score": 0.1,
       "companies": [
         "甲骨文"
       ],
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1XMVNaNHQtWEUzNEEtazFDSzBKR3h1NGlzODh1MGV3WnZoeURxcTZVUlFudTdKZGhId1hnQnctMVZkLXloWWZKNUV1NzVtMGM?oc=5",
-      "judged_by": "model"
+      "judged_by": "muse"
     },
     {
       "id": "rss-772165994669",
@@ -198,23 +168,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-877a740a7704",
-      "date": "2026-12-17",
-      "time": "19:28",
-      "added_at": "2026-12-17 19:39",
-      "title": "台產97%高價值晶片 輝達產品銷陸受限",
-      "summary": "美財長稱台生產全球97%高價值晶片 曝輝達這款產品是銷陸上限",
-      "rationale": "台產高價值晶片曝光，顯示供應鏈優勢，利多AI產業與相關股",
-      "category": "重大政治人物與政策",
-      "score": 0.8,
-      "companies": [
-        "輝達"
-      ],
-      "source": "知新聞",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CbEpDSUZTTlo2czJ4SmlKS3M3TVN2QWR4c2x1cTgwcHg0amMzTTVmb3JqRXRTTjR2cXJ6OU84UzJpOE82dzAyaXNINzVrak9MLXozS1JYVEVteXFVLVMyRmRERmdqQ29Ea1QteDlUbw?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ff375d175bae",
       "date": "2026-12-17",
       "time": "14:36",
@@ -257,21 +210,6 @@
       "companies": [],
       "source": "自由財經",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LczgxTHVDMGtHVTg4b3U3VE9ZMWlmYW1fX2xEV0lQMHBMWGlTb2NHcVUzOXZsdTRfcDNPWkJhQUxHZXBPNVNPbzdDa1piR1RacTI5VEt6cUdVd1lrdmdz0gFkQVVfeXFMTS1BcGVRMk1ZNjY1d05QVjdzOGNSbGEzbWljY1BfSHZyX1hYN1kyV2FZVEszTnVsMFpVLW92dVg4Wk0yRE1ScTZSRjcxQUxVUDVVUUpFZUVEdkNUcG1nWEFFMV93Vw?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-61bf585dd489",
-      "date": "2026-12-17",
-      "time": "15:21",
-      "added_at": "2026-12-17 19:00",
-      "title": "伊朗轟商船推高油價",
-      "summary": "伊朗狂轟荷莫茲海峽商船企圖推高油價連載運活羊帆船也不放過| 上報",
-      "rationale": "油價波動與AI產業無直接關聯，屬中性事件",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZE9LRjJWN0poejAxOXRMTzBKVGFEU2U1a1YzcVQybFdRRm14X2psRTllR0VDNEM2cE91QnJ2WUhucnlkSzhnOTVKSWUtc2VJOXFzUkUwTGJKQ1cxbVBXR0lxSTFQR1dvWmFBQWstR0ZuWnNOd21hblVUOGFWa0ZZSlVB?oc=5",
       "judged_by": "model"
     },
     {
@@ -943,13 +881,13 @@
       "added_at": "2026-12-17 20:15",
       "title": "國安基金護盤台股卻跌9%",
       "summary": "國安基金踢鐵板？進場護盤滿月台股卻跌9% 財長這樣回應",
-      "rationale": "台股跌9%反映市場對政策護盤效果不信任，顯示資金流動性風險，未經證實",
+      "rationale": "偏空：國安基金進場護盤滿月台股仍跌9%，市場質疑護盤成效，壓抑信心。",
       "category": "各國金融體系",
       "score": -1.1,
       "companies": [],
       "source": "Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNeWVHd2xxWFJ4Vi1ackhfdmtXSkpPR1h5QzhwNEJKeW93ODI4QnRFbmdDQXZvT2R5Z1U5UGlvVEVtLVJXM1RyYV9LblN5UnhKZWZURE9hZUphNzVHQnhDMnVybXBzY3N4dkd2TjVrVFFGX0hIaGZsejBJdFFZM2RINTQtOE9qWHJoZzg4QXVscVhVcS1nYWo3Vmt5djVNa1phQ1BWTE5JaVA2NU9Pb3pVb3N6T0FCemFmY2Y4ckRrZVJKUGdub29SQU10YUl5UU02M05GVkdLMXBSYnQ1ZkY2X3FXTVNfZHRQYUxOTklfSTg5dGhWX193NURkNnVOLWVMbGQtX2hCV3JQY09mT3lRVnp5YWdha0dzS2dYZk52UmpoZEtMc3dwVmtJeVEtRm1aLVF2a3AxZC1DdlFaa1lUajVfUzJuSG42S2g0aUR3WWRUdnpxR0NqWk9nUUpzS3FBdnRpQ0pKLWxmbFU5ektfOE55RQ?oc=5",
-      "judged_by": "model"
+      "judged_by": "muse"
     },
     {
       "id": "rss-2488554659d5",
@@ -958,7 +896,7 @@
       "added_at": "2026-12-17 20:15",
       "title": "高盛上調台積電獲利預測",
       "summary": "標題 [新聞] 台積電遭錯殺？高盛逆勢上調獲利預測 目3",
-      "rationale": "台積電為AI芯片關鍵供應商，獲利上調反映產業成長動能，未經證實",
+      "rationale": "偏多：高盛上調台積電獲利預測，顯示AI晶片需求與供應鏈獲利動能仍受法人肯定。",
       "category": "財報與資金流",
       "score": 0.8,
       "companies": [
@@ -966,7 +904,7 @@
       ],
       "source": "ptt.cc",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XN2VWY2c2Wmp1ZWhBWlk0Q0NjSVByaXJLWjhJSXgwTFl0VWxiUEl1WTF1QUU5bVpfU1U4cHotTHd5eXh2YUkxa3ZUTHo5LXd3ekFuQ0JubnpVYUx2QWU2SWxn?oc=5",
-      "judged_by": "model"
+      "judged_by": "muse"
     },
     {
       "id": "rss-f8f25b223180",
@@ -1100,71 +1038,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-2a7d83c47e00",
-      "date": "2026-12-16",
-      "time": "13:49",
-      "added_at": "2026-12-17 19:39",
-      "title": "川習晚宴達成晶片合作共識",
-      "summary": "川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國",
-      "rationale": "晶片貿易共識可能引發出口管制升級，未經證實",
-      "category": "重大政治人物與政策",
-      "score": -1.0,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CSVIyMmF6Z2NaVWdVem9GMXZFVFpNSVJaQ2RwVHkwUGpuUjlINGN0Z1E5RGp1U3kzQnBLdXhIcmF4TGV0RW1hUUlQVV9sYlE?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-00adf5b94f46",
-      "date": "2026-12-16",
-      "time": "05:25",
-      "added_at": "2026-12-17 19:00",
-      "title": "道瓊跌近800點輝達創年內新低甲骨文飆升",
-      "summary": "道瓊跌近800點，輝達續創年內新低，甲骨文逆勢飆升逾10%",
-      "rationale": "股價重挫反映市場對AI產業信心受挫，屬重大利空",
-      "category": "財報與資金流",
-      "score": -1.0,
-      "companies": [
-        "輝達",
-        "甲骨文"
-      ],
-      "source": "TradingKey",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQak12WllzaTBNQ1RaSXk1T1gyME5MZ3p5XzhzRHBQQ2o0SnRUMUdYZXlJZGxFN19sZTR2VmRhNW1LbXNZWXJ3eFBWdW90bnVqa2hiU2Y0RmItSmFGc1l0U0w4Z0pWTHZfa1BiMUJVcVN1MzB4MENOUWhLSmw0TnlPLWhjTFZjelFyY0o3RDhZUDZ6ZVowWGhNYlNHSzhfeUlnNzUwSWpJbkdrZXhPUUpLNjdkdVJudVJlbmM0Rm9hWXJwSXlyMV9DOXFCSjl4TXlCbmMwTWR6b1JIU1hZdFU4?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ae98ffe4bf74",
-      "date": "2026-12-16",
-      "time": "10:02",
-      "added_at": "2026-12-17 19:00",
-      "title": "輝達推出364天先買後付帳期",
-      "summary": "賣鏟之王竟幫巨頭墊錢買鏟？輝達祭「先買後付」364天帳期，揭開AI信用擴張大考",
-      "rationale": "AI信用擴張風險上升，客戶資金吃緊，屬利空",
-      "category": "財報與資金流",
-      "score": -0.8,
-      "companies": [
-        "輝達"
-      ],
-      "source": "台灣好新聞",
-      "url": "https://news.google.com/rss/articles/CBMirARBVV95cUxQZ01yT25wMkQ5RldmMzM0ck11NEZDd3FyMXAxTi1LVEVkcmFBVDVTcldWTC1UNl9aVVM1VHJFYkg2b01OUUp3MU5zVEhabTBqdTFCcjQxRnFJalR3Yi1MZjRXUzFKQlRZRHZFVXpud1NTZWktd0hKOG5ZaTVfMmhvamFtUjhpN1NBZjZiVVBSZ0xudEZiTEVtcFQyRjI4V09rdk5HaXRHNmw1UkMyRkJXSVVSOEVreHc5ZDBwbExxVmIwZjdNSEo1eWxEbk1Bc1Q3X24zcUVoaFE3Y0x4ajhzMmt4eFE0cTBFTjNhNl9FMFhyeUQ2UEI4emw3VGJmckZNa3daY0tsczhqQW9tU2tXZFVoLVZVMS1DV25TakcyekNiN2tINEFSSEpVWDdheTZUcTNDNEl3V0RSLXc1QlVxRGMtckxSTnhiTE0yV1ctUXJKSEFDaXRBaGc2a3QwSU5KVldydmhWMmxXNEVNcGNrRVZOZmRhNUJjYmg2dGc1ZUdPaWhtWFFCOGdoeTZIS1MzUDlaSnZCVnM4RmwzUmdYVTY5UkFRR29IYUgxQXVFZEl1RHpVek9Zd3l5QmpsUnFtRXVZUGVZMF9xbkZyNld5d1NtVjRSZFVEYXNtU2J4VTZxNllRNzJtS1dHbDRsX3hUMWtHZHFuWjlMV1pZN2k3QVRMNlpoOEJQbVdGeF9ma3ducDI2dlBWMzUyOC1zaTZWMWQwNm01VGh5Y25U?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-611de398588e",
-      "date": "2026-12-16",
-      "time": "00:00",
-      "added_at": "2026-12-17 19:00",
-      "title": "11月生產者價格錄5月首跌因汽油價格下滑",
-      "summary": "11月生產者價格錄5個月來首次下跌因汽油價格下滑財經新聞Financial News",
-      "rationale": "價格下跌與AI產業無直接關聯，屬中性",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "AAstocks",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNX2lqYllnTGRKd2tra0QyTFV3Z21RTk11QnNCVmtzU25NWWM4d0dhblp4eUFzRE9aUERBdGFLakQyb1VVeE9jd1pJSEFwZ2NoZHdoQkRRemw0QW9BSmpYUUhDeVNiMHJyMUVZeDRVeW42R3ZaMFRfM1lnQWhiSWJVM1R0cjFMUQ?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-2c1ae47709f0",
       "date": "2026-12-16",
       "time": "12:54",
@@ -1252,21 +1125,6 @@
       "companies": [],
       "source": "旺得富理財網",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lZ3NYVnI3R0lNRFFLd2xtQUI5ZXpJVlB5R2EtZVhVelFEaVBSd1BDeTR1UkhzMkJ5RldackVBcW16VzVRdWtkbVV1M3d5dEJEUlVoZnlYMl91R3hzd0U3NkNnVmE4Z3cwVXc?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-8a98f655fecd",
-      "date": "2026-12-16",
-      "time": "12:42",
-      "added_at": "2026-12-17 09:04",
-      "title": "美國通膨超預期影響利率路徑",
-      "summary": "美國核心PPI超預期，11月通膨升溫，美聯儲利率路徑面臨什麼變化?",
-      "rationale": "通膨升溫可能延後AI企業融資與投資，未經證實",
-      "category": "統計數據",
-      "score": -0.8,
-      "companies": [],
-      "source": "EBC Financial Group",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SdFd0aXdyQkZ3TVJyZ2xnU2FSRjlKbU9lci0xR2NqTGZVdUJOWC1acEVicTV2ZzJ1YmlmQzdlV01leGxwMVB3WGdBUTlYMFl5RGZRVQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -1447,21 +1305,6 @@
       "companies": [],
       "source": "www.tmgm.com",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUjRBaldEQ3hZeFRiWEdaOHEyVHk0dGhnYlQ5Z1VzdTdVX09oVUZIeTNVMERoMnNfQ0d6T2Y3ZElyVkd1NTktX1hQc3lhLTRJa0s3d0FLUms1bFBfZmVMQ2EyUjM0bTNNOU1YT19LNVl0Sl9UTm1QSW1FNVpuNmRyN1RwZGNnTFo1c2hVZF9pVzI1eU4tRHdoSWlvVnZLUi1BdVlZdm9ldTB1WUd0bVVyYXQzUW1yWklQYmpfa1JGYm1LVHR1SFRGNkE1anRCcGVkRVhHSkVwU1g?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-8084ff983056",
-      "date": "2026-12-16",
-      "time": "14:39",
-      "added_at": "2026-12-17 00:53",
-      "title": "台股暴跌國安基金護盤危機未解",
-      "summary": "台股盤中暴跌又急拉，國安基金護盤成功？專家提醒真正危機還沒解除 | 林彥呈 | 財經",
-      "rationale": "台股急跌反映市場危機，顯示資金緊張與信心受創",
-      "category": "財報與資金流",
-      "score": -0.7,
-      "companies": [],
-      "source": "風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDUG51WHcyM0ZTdW44MDVYYkhBNHZhclM4dFJUMFpaYVhSU3dmVzJybzUxOVBlTVV5US01ZFpFQkdURVpXTTVzSTdYbFltQQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -2000,20 +1843,6 @@
       "companies": [],
       "source": "LINE TODAY",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ydXBhYkZjc1Y5NzRXc2I4akJlengwSkUxTk94dm5US3pPZWMxRjM0aG1pZ0VDcmg0UnlrNUV0cUVFU0Z3M1hWOVhONHF6SXYtTjBRLVh3?oc=5"
-    },
-    {
-      "id": "rss-25db8cc0b8f8",
-      "date": "2026-12-16",
-      "time": "14:58",
-      "added_at": "2026-12-16 15:27",
-      "title": "川習四會釋晶片合作訊號，休戰待延長",
-      "summary": "川習四會釋出晶片合作訊號，美中貿易休戰待延長。",
-      "rationale": "利多：晶片合作訊號有助緩和管制與關稅不確定性，但休戰延長仍待確認，支撐有限。",
-      "category": "重大政治人物與政策",
-      "score": 0.9,
-      "companies": [],
-      "source": "Taiwan News",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zdDNUUFFTbFZuWmx6bzMzcnk0WjRyanduRGotdzljRmxpS196RUF4V0lWWlh5ZGdQTVd6U0Nud2dqNFkyZmZiVW0wTzc4TDVIWm5JTHFsakc?oc=5"
     },
     {
       "id": "rss-033445aa204c",
