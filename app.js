@@ -160,12 +160,19 @@ function renderTrend(events){
     ? `每日事件的平均影響分。最弱在 ${worst.day.slice(5).replace("-","/")}（${fmt(worst.score)}），相對最強在 ${best.day.slice(5).replace("-","/")}（${fmt(best.score)}）。`
     : "";
   const W=620,H=300,P={l:44,r:42,t:34,b:52};
-  const min=-4.5,max=1.5;
+  const vals=all.map(p=>p.score??0);
+  let lo=Math.min(0,...vals), hi=Math.max(0,...vals);
+  const pad=Math.max(0.35,(hi-lo)*0.28); lo-=pad; hi+=pad;
+  if(hi-lo<1.4){ const c=(hi+lo)/2; lo=c-0.7; hi=c+0.7; }
+  const min=lo,max=hi;
+  const step=(max-min)>4?2:(max-min)>2?1:0.5;
+  const ticks=[]; for(let v=Math.ceil(min/step)*step; v<=max+1e-9; v+=step) ticks.push(+v.toFixed(2));
+  if(!ticks.includes(0)) ticks.push(0);
   const X=i=>P.l+(W-P.l-P.r)*(i/(all.length-1));
   const xi = p=>all.indexOf(p);
   const Y=v=>P.t+(H-P.t-P.b)*(max-v)/(max-min);
-  const grid=[0,-1,-2,-3,-4].map(v=>`<line x1="${P.l}" x2="${W-P.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="${v===0?"#b9ac8f":"#eee3cd"}"/>
-    <text x="${P.l-8}" y="${Y(v)+5}" text-anchor="end" fill="#7a7264" font-size="14">${v}</text>`).join("");
+  const grid=ticks.map(v=>`<line x1="${P.l}" x2="${W-P.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="${v===0?"#b9ac8f":"#eee3cd"}"/>
+    <text x="${P.l-8}" y="${Y(v)+5}" text-anchor="end" fill="#7a7264" font-size="14">${v>0?"+":""}${v}</text>`).join("");
   const line=all.map((p,i)=>`${i?"L":"M"}${X(i).toFixed(1)},${Y(p.score??0).toFixed(1)}`).join(" ");
   const area=`${line} L${X(all.length-1).toFixed(1)},${Y(0)} L${X(0).toFixed(1)},${Y(0)} Z`;
   const dots=all.map((p,i)=>`<circle cx="${X(i)}" cy="${Y(p.score??0)}" r="6" fill="#a98a4b" stroke="#fffdf8" stroke-width="2"/>
