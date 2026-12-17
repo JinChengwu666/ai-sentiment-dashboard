@@ -358,13 +358,13 @@ body{background:
   border-radius:50%;background:#f7f2e9;color:var(--dark);font-size:.72rem;vertical-align:-4px}
 /* Hero：左對齊襯線大標＋字距 eyebrow */
 .wrap{max-width:1240px;padding:34px 18px 70px}
-.hero{text-align:left;padding:38px 6px 20px}
+.hero{text-align:center;padding:38px 6px 20px}
 .eyebrow{background:none;box-shadow:none;padding:0;border-radius:0;color:var(--bronze);
   font-size:.8rem;font-weight:800;letter-spacing:.34em;text-transform:uppercase}
 .hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(2.6rem,6.4vw,4.6rem);line-height:1.12;
   letter-spacing:.03em;margin:16px 0 14px;background:none;-webkit-background-clip:initial;color:var(--ink)}
-.lede{margin:0;max-width:720px;color:#6d6151;font-size:1.02rem}
-.legend{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px;font-size:.9rem}
+.lede{margin:0 auto;max-width:720px;color:#6d6151;font-size:1.02rem}
+.legend{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:20px;font-size:.9rem}
 .legend .dot{border-radius:50%;width:10px;height:10px;box-shadow:none}
 .alert{margin:16px 0;border-radius:20px}
 /* 大圓角卡片 */
