@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-18 11:54",
+  "updated_at": "2026-12-18 12:48",
   "range": {
     "start": "2026/12/14",
     "end": "2026/12/18"
   },
-  "headline": "AI需求強勁帶動半導體與科技股上漲，台股反彈創新高",
+  "headline": "AI晶片需求強勁，台積電與輝達受惠，機器人與資料中心相關產業表現亮眼",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -15,33 +15,19 @@
   },
   "events": [
     {
-      "id": "rss-5e4549d478d9",
+      "id": "rss-ptt-6de494b4f8e4",
       "date": "2026-12-18",
-      "time": "11:42",
-      "added_at": "2026-12-18 11:54",
-      "title": "Fed升息影響AI股布局機會2027Q1",
-      "summary": "Fed升息陰影 專家喊別急著跑：2027年Q1股債布局機會來了",
-      "rationale": "升息環境影響資金配置，但未直接觸及AI產業基本面",
+      "time": "12:16",
+      "added_at": "2026-12-18 12:48",
+      "title": "日本央行升息三度利率達1.5%",
+      "summary": "日本銀行（央行）周五宣布升息1碼（0.25個百分點），今年第三度升息，在多年力求拉高通膨之後，如今著重於將通膨穩定在目標水準附近。. 日圓兌美元在升息消息公布後漲幅收斂，周五小升0.1%至161.34日圓。. 日本央行周五結束為期兩天的決策會議，決議將政策利率調高至1.5%，為1",
+      "rationale": "高利率增加企業融資成本，不利AI產業投資與擴產，未經證實",
       "category": "各國金融體系",
-      "score": 0.1,
+      "score": -0.6,
       "companies": [],
-      "source": "Newtalk新聞",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12ZzRJR05MbHRoaHVuN2gtQ2RlSXBLNS1lYVpMU3lMRE45ZW8zcGZnZHBVdlo2SXRyRnZTbnFkZ0RHc0hmZ0tST0VpeElGMzRwZnQ2Uk94QkdrUHc?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-bf93bef60406",
-      "date": "2026-12-18",
-      "time": "10:48",
-      "added_at": "2026-12-18 11:54",
-      "title": "央行升息機器人概念股仍被看好",
-      "summary": "央行升息營建股仍大漲機器人概念股續看好| NOWNEWS今日新聞",
-      "rationale": "機器人概念受市場看好，反映投資者信心，非直接產業動能",
-      "category": "各國金融體系",
-      "score": 0.3,
-      "companies": [],
-      "source": "LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTREMtamtYRjY5dzFhMHVBV2g2M093bDNDeG9SLW9NSk1Cd2Q1QldYSUQyeVB6bFRDUV8wY1V2OEktbVpGNkh5Y2VMdktERERHTGZKUGpoSzh1U2xfdUhPNjBpemdWYkpJd0dWckxBODdWanNq?oc=5",
+      "source": "聯合新聞網",
+      "url": "https://udn.com/news/story/6811/9948002",
+      "ptt_push": "30",
       "judged_by": "model"
     },
     {
@@ -75,6 +61,36 @@
       "source": "PTT股票板",
       "url": "https://www.pttweb.cc/bbs/Stock/M.1797564186.A.31D",
       "ptt_push": "6",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-5e4549d478d9",
+      "date": "2026-12-18",
+      "time": "11:42",
+      "added_at": "2026-12-18 11:54",
+      "title": "Fed升息影響AI股布局機會2027Q1",
+      "summary": "Fed升息陰影 專家喊別急著跑：2027年Q1股債布局機會來了",
+      "rationale": "升息環境影響資金配置，但未直接觸及AI產業基本面",
+      "category": "各國金融體系",
+      "score": 0.1,
+      "companies": [],
+      "source": "Newtalk新聞",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12ZzRJR05MbHRoaHVuN2gtQ2RlSXBLNS1lYVpMU3lMRE45ZW8zcGZnZHBVdlo2SXRyRnZTbnFkZ0RHc0hmZ0tST0VpeElGMzRwZnQ2Uk94QkdrUHc?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-bf93bef60406",
+      "date": "2026-12-18",
+      "time": "10:48",
+      "added_at": "2026-12-18 11:54",
+      "title": "央行升息機器人概念股仍被看好",
+      "summary": "央行升息營建股仍大漲機器人概念股續看好| NOWNEWS今日新聞",
+      "rationale": "機器人概念受市場看好，反映投資者信心，非直接產業動能",
+      "category": "各國金融體系",
+      "score": 0.3,
+      "companies": [],
+      "source": "LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTREMtamtYRjY5dzFhMHVBV2g2M093bDNDeG9SLW9NSk1Cd2Q1QldYSUQyeVB6bFRDUV8wY1V2OEktbVpGNkh5Y2VMdktERERHTGZKUGpoSzh1U2xfdUhPNjBpemdWYkpJd0dWckxBODdWanNq?oc=5",
       "judged_by": "model"
     },
     {
@@ -620,21 +636,6 @@
       "companies": [],
       "source": "TechNews 科技新報",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQelZLRHdSVTJzVXpnbU5YTmVTMW5ISl96aUxST0lmVWZYTWt5WkkxN2VHNWNIQ05jMmpfX1VDTXNxcGdYWHI4b0x1ZjZyaElYdVJ3OEVPZ3BYVnlWUDFZdW9sekxpZ2FjOWZxWUVYRTdiRGxoTVlCZ2M2cUtLTHpkdl9FZw?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-4369051381cd",
-      "date": "2026-12-17",
-      "time": "07:43",
-      "added_at": "2026-12-18 11:54",
-      "title": "川普增加對中晶片出口",
-      "summary": "[新聞] 川普：增加對中晶片出口- 看板 Stock",
-      "rationale": "增加晶片出口可能觸發出口管制升級，屬利空",
-      "category": "重大政治人物與政策",
-      "score": -0.9,
-      "companies": [],
-      "source": "ptt.cc",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RcEk4QkdfZThkNVk5X0lmTDVMdzZ5d1MwR2Qtc1FEeko5TXFJRi03WGY4Q3dtOU9FSHBnRjJYVVU5RHIzc2wxYnZZRmx5ZXpTeW9WQmdGcXhDYnRnSU9jNjRR?oc=5",
       "judged_by": "model"
     },
     {
@@ -3235,94 +3236,94 @@
   "stance": {
     "tw": {
       "label": "利多",
-      "text": "台積電財報與AI紅利持續，台股反彈至3萬6千點，資金回流科技股，顯示市場對台灣半導體優勢信心強化。"
+      "text": "台股反彈至4萬點，台積電漲幅顯著，資金回流AI科技股，反映市場對半導體與AI應用的持續信心"
     },
     "us": {
       "label": "利多",
-      "text": "美推晶片產能移台、限制對華高階技術轉移，強化AI晶片供應鏈，帶動輝達與半導體類股上漲。"
+      "text": "輝達晶片需求超預期，AI資料中心營收優於預期，美國半導體類股漲幅顯著，顯示AI產業動能強勁"
     }
   },
   "market": {
     "gold": {
-      "value": 3698.0,
+      "value": 3692.0,
       "unit": "美元／盎司",
-      "change7d": 0.23,
+      "change7d": 0.07,
       "series": [
         3689.6,
         3738.1,
         3638.8,
         3734.6,
-        3698.0
+        3692.0
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-18 11:06（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-18 12:48（台北時間）。"
     },
     "fx": {
-      "value": 33.078,
+      "value": 33.136,
       "unit": "新台幣／美元",
-      "change7d": 0.1,
+      "change7d": 0.28,
       "series": [
         33.044,
         33.055,
         33.104,
         33.067,
-        33.078
+        33.136
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-18 11:06（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-18 12:48（台北時間）。"
     }
   },
   "sectors": [
     {
       "name": "輝達",
       "stance": "偏多",
-      "text": "H200銷量增長、美政策支持，輝達晶片需求強勁，且美國限制對華技術轉移助利多。"
+      "text": "H200晶片流入台灣，美國限制對華技術轉移，市場看好其AI晶片需求"
     },
     {
       "name": "台積電",
       "stance": "偏多",
-      "text": "AI紅利延至2029年，台積電ADR上漲，財報與市場表現強勁，資金持續流入。"
+      "text": "AI紅利延至2029年，台股大幅上漲，資金持續流入，顯示長期成長動能"
     },
     {
       "name": "聯發科／博通",
-      "stance": "中性",
-      "text": "無直接事件提及，未見財報或政策支持，資訊不足。"
+      "stance": "中性偏多",
+      "text": "無直接事件支持，但AI需求上升間接利多，尚未有明確財報或政策推動"
     },
     {
       "name": "甲骨文／CoreWeave",
-      "stance": "中性偏多",
-      "text": "AI資料中心營收優於預期，但無直接供應鏈或政策支持，影響有限。"
+      "stance": "中性",
+      "text": "無直接相關事件，AI研發進度雖被提及，但未見明確營收或政策支持"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "投資者回流AI賽道，台積電與輝達財報強勁，科技股整體需求上升。"
+      "text": "機器人概念股漲停，資金回流AI賽道，反映市場對未來需求的積極評價"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性",
-      "text": "無相關事件提及，資金流向未明確顯示，資訊有限。"
+      "text": "無直接事件，雖有資金回流，但未見具體中小型企業表現或訂單支持"
     },
     {
       "name": "資安基金／ETF",
       "stance": "中性",
-      "text": "無直接事件觸發，未見資安或ETF相關政策或財報動能。"
+      "text": "無相關事件，未見資安或晶片安全政策變動或資金流動數據"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性偏空",
-      "text": "市場聚焦成長股，高股息基金未見資金流入，缺乏積極動能。"
+      "text": "升息環境影響利率環境，高股息標的受壓，但無明確資金流出數據"
     }
   ],
   "watchlist": [
-    "輝達H200在台市場排名上升，反映台灣成為AI晶片重要據點。",
-    "台積電AI紅利延至2029年，顯示長期需求穩定，利多持續。",
-    "美對華晶片技術限制加嚴，強化台灣在半導體供應鏈中的角色。",
-    "AI資料中心營收優於預期，顯示AI應用擴張帶動相關產業成長。",
-    "輝達季報變調與內部爭議，需觀察後續財報與治理穩定性。"
+    "輝達H200晶片在台市場擴張，反映AI晶片供應鏈佈局趨勢",
+    "台積電AI紅利延至2029年，顯示長期技術優勢持續被市場認可",
+    "機器人概念股漲停反映2027年需求，資金持續流入相關產業",
+    "輝達季報遲交與內部危機引發關注，需觀察其財務穩定性",
+    "美國對華晶片技術限制加嚴，可能影響台灣半導體出口結構"
   ],
-  "market_updated_at": "2026-12-18 11:06",
-  "overview_updated_at": "2026-12-18 11:14",
+  "market_updated_at": "2026-12-18 12:48",
+  "overview_updated_at": "2026-12-18 12:52",
   "morning_report": {
     "date": "2026-12-18",
     "updated_at": "2026-12-18 07:44",
@@ -3418,7 +3419,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-18 11:06",
+    "updated_at": "2026-12-18 12:48",
     "date": "2026-12-17",
     "prev_days": 5,
     "history": [
@@ -3906,9 +3907,9 @@
     "verdict": "資金由玻璃陶瓷、其他電子、塑膠流出，轉向半導體、電腦週邊、電子通路；半導體成交占比升至 38.15%，較前5日平均增加 1.52 個百分點。",
     "source_label": "證交所類股成交量值（12/17 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-18 11:06",
+  "sector_rotation_updated_at": "2026-12-18 12:48",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-18 11:06",
+    "updated_at": "2026-12-18 12:48",
     "source_label": "12/17 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4033,5 +4034,5 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-18 11:06"
+  "tw_turnover_updated_at": "2026-12-18 12:48"
 }
