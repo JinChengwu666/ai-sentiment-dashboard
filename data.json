@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 17:58",
+  "updated_at": "2026-12-18 18:41",
   "range": {
     "start": "2026/12/14",
     "end": "2026/12/18"
@@ -14,6 +14,119 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-7360dcb82c37",
+      "date": "2026-12-18",
+      "time": "18:14",
+      "added_at": "2026-12-18 18:41",
+      "title": "日央行升息致日元走強",
+      "summary": "日元不再那麼甜了？日央行升息至1.5% 貝萊德解析弱日元3大關鍵",
+      "rationale": "日元走強影響外資進出，但AI產業受影響有限，未經證實",
+      "category": "各國金融體系",
+      "score": 0.1,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BTzRXTmcxdUdVdXhzLTRXY0RIWFBiellsRHVBYWN3UmJybWNaTzZHTmRBRzBfRG5RVDhZdXdPam9tLVc0ZnhmVGNiOFE2QWM?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-2f628c0a004c",
+      "date": "2026-12-18",
+      "time": "18:20",
+      "added_at": "2026-12-18 18:41",
+      "title": "美光財報超強股價崩跌陸行之警告",
+      "summary": "記憶體沒救了？美光繳「超強財報」股價仍崩 陸行之點未來地雷：現在不可能布局 | 張大任 | 新聞",
+      "rationale": "財報超強卻股價崩跌，反映市場對記憶體需求不穩，未經證實未來地雷風險，利空AI產業供應鏈信心",
+      "category": "財報與資金流",
+      "score": -1.5,
+      "companies": [
+        "美光"
+      ],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE82UXRUdk5TWHZad3FFTktTdFhESktnRks1ZnF0WlFWMW5oT0ExT3dwR013Qk5NckI5TDFjdHZtSHNkY1htbHdZR1pqRHVMUQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-82e120600a59",
+      "date": "2026-12-18",
+      "time": "10:01",
+      "added_at": "2026-12-18 18:41",
+      "title": "油價上漲因AI熱潮帶動納指",
+      "summary": "【即時新聞】波灣油輪遇襲推升油價大漲4%，AI熱潮帶動那斯達克(IXIC)撐能源需求-川爺講美股",
+      "rationale": "AI熱潮帶動納指反映市場對科技需求樂觀，未經證實",
+      "category": "重大政治人物與政策",
+      "score": 0.5,
+      "companies": [],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOXUtZnpLVUY5VTlldjN1eHNqMVVTU1Nqa2Q5LWNlZ0owTm1yTEFfUUdEbjRMSmd6aWFDZWRRczFWQnNPSUQzSnVuRkRkVDA5OWVRUGdTR3NOTExOOEVKZFgzSTROb1dfbTZEY3lnTTh4NmlRZDR3NlJaUGdtaG5CRnpEUQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-f58ced5e0dfe",
+      "date": "2026-12-18",
+      "time": "18:02",
+      "added_at": "2026-12-18 18:41",
+      "title": "科技股強彈反映利率影響緩和",
+      "summary": "【美股盤前】Fed升息訴消化完畢？科技股強彈，市場逆轉訊號出現（2026.12.18）",
+      "rationale": "科技股強彈顯示資金回流，AI相關產業獲利環境改善，未經證實",
+      "category": "各國金融體系",
+      "score": 0.8,
+      "companies": [],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSlQzRl90NzhCTk01MVhzcGtoeFNtcmsyaWRXaG15amJqTGdJRkJ3UmNKc3QtRkIxRTBvWmFKZ0pHZHFwaXh6c05SQ08xYTZiaTB6MGJmSU16WktaSG43U2w0c0NNMHR2Q2JYRkZMVHhlTXFxc01BaXVzeVRoQS1Xd3VVeXJNMFlfQXJlSkdB?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-fad6be51ca82",
+      "date": "2026-12-18",
+      "time": "17:35",
+      "added_at": "2026-12-18 18:41",
+      "title": "台積電股價大跌三分之一",
+      "summary": "台積電從高點跌掉三分之一 美媒：可望翻倍",
+      "rationale": "股價重挫顯示市場信心受損，未經證實可望翻倍之說",
+      "category": "財報與資金流",
+      "score": -1.5,
+      "companies": [
+        "台積電"
+      ],
+      "source": "Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNY0k4UXdONllmWHdHOThYT3ItYnR5SWRBemdpVVhBU05FUXdvZ3NMbkhpVVZnVFp5aFRiMWVJaE55eVBsb2pvTlNNTE9vc2NTMHE3TUpCalhoeTR6UFFxYUNocmx4TWVFNDBMNndoVWs0ZG1JUFdLQVUwelg5eHpWcHc1c2VoQzhWZHRPek1WWEdWT3VzZ0F5b2ZWODhoc21sT0Q4Zlo2SU01ZnNSSjNDNlZDejVVMW5fV2dHSUdqQXBmSDBnUTZGWnJqdTNWU0lpUDh5cXNMOHZxMUFtYWhINElnb1N3QTcwVHZTXzhvOTg4RFBDYmUzcUZsQlFIWjB1QTRBTTFUbVRVeGlXTWRmSnFDUUVOYmhTY2VkMWNrWjdYZw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-687d3e599aa9",
+      "date": "2026-12-18",
+      "time": "14:49",
+      "added_at": "2026-12-18 18:41",
+      "title": "輝達轉型AI包租公 每小時抽5%",
+      "summary": "標題 [新聞] 輝達變身AI包租公！GPU租金每小時先抽5",
+      "rationale": "輝達提供GPU租賃服務，擴大AI產業資金可及性，利多AI發展與相關股價",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [
+        "輝達"
+      ],
+      "source": "ptt.cc",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9TTlV0R1VLZllWa3V6NHMzU1NEc25qMjYzSHBaU3p0TTFaN0pZNmZrNWhsS2xhRlpJd2pvRE1qR3NWMDM5R2JCWElSTVpHN1YzdHg2QmNpaEtJZm4xM0Y0OEx3?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-247ccc5be509",
+      "date": "2026-12-18",
+      "time": "12:08",
+      "added_at": "2026-12-18 18:41",
+      "title": "緯創資金與AI發展落差進入整頓期",
+      "summary": "緯創林憲銘：資金取得與AI發展速度有落差 NeoCloud未來1至2年進入整頓期",
+      "rationale": "資金與AI發展落差導致業務整頓，反映產業資金壓力，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -0.8,
+      "companies": [
+        "緯創"
+      ],
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44STdMcVlDNFlWSDlnRWY5OW5reUUxcUdsSjl0TXhBcm5uSk5fZGZYZFI3T3pvTmhkbElYcWhoWkNDMEF2RWtISU05RWx5eV9zcTR2Z0hqTG9mNlVneU1iVThIc2s?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-b9c136d72bd1",
       "date": "2026-12-18",
@@ -34,23 +147,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-457fb05b24b6",
-      "date": "2026-12-18",
-      "time": "11:28",
-      "added_at": "2026-12-18 17:57",
-      "title": "美光警告出口管制需求疲弱 市場承壓",
-      "summary": "美光示警出口管制和中國需求疲弱 記憶體晶片市場承壓 | 路透社",
-      "rationale": "出口管制升級與需求疲弱，利空記憶體供應鏈與AI算力",
-      "category": "重大政治人物與政策",
-      "score": -0.9,
-      "companies": [
-        "美光"
-      ],
-      "source": "LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81QzhRQTJMUFlJQUNxaGR2TGR1UkNwRVZhM0xNd1FwaHN0czVZMExrVk1aLWhTWHZ1WWJRYnFiQ2dVQUpzbUdiQlFpZlNWMEVhWnh6YWFR?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-4c190e2c930f",
       "date": "2026-12-18",
       "time": "10:35",
@@ -66,6 +162,23 @@
       ],
       "source": "放言Fount Media",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZUUZlT3poSjVhNV95QkoycmQ4ek9TTTR2SHgwQWdYX05mMVYzWU1Zdi1sSEtyTy1Qd1czTGxiSVN0MGNtakpkN004TF9DdGRpSVE?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-457fb05b24b6",
+      "date": "2026-12-18",
+      "time": "11:28",
+      "added_at": "2026-12-18 17:57",
+      "title": "美光警告出口管制需求疲弱 市場承壓",
+      "summary": "美光示警出口管制和中國需求疲弱 記憶體晶片市場承壓 | 路透社",
+      "rationale": "出口管制升級與需求疲弱，利空記憶體供應鏈與AI算力",
+      "category": "重大政治人物與政策",
+      "score": -0.9,
+      "companies": [
+        "美光"
+      ],
+      "source": "LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81QzhRQTJMUFlJQUNxaGR2TGR1UkNwRVZhM0xNd1FwaHN0czVZMExrVk1aLWhTWHZ1WWJRYnFiQ2dVQUpzbUdiQlFpZlNWMEVhWnh6YWFR?oc=5",
       "judged_by": "model"
     },
     {
@@ -943,6 +1056,21 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-8597e04dccf2",
+      "date": "2026-12-17",
+      "time": "15:28",
+      "added_at": "2026-12-18 18:41",
+      "title": "阮清華護盤台股無人跟進",
+      "summary": "阮清華首曝此次護盤心聲 進場點火台股卻「沒人跟」",
+      "rationale": "台股缺乏資金跟進反映市場信心不足，屬利空",
+      "category": "各國金融體系",
+      "score": -0.6,
+      "companies": [],
+      "source": "Rti 中央廣播電臺",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0cUxIbThlWEVELXVGWHAxQklkdklxVFR4Zy1Edk9TRTlzajBYc2c1cTFieUpELS1DbjVUQk5VRm9PS0xWOFZ5THVucmRBeEdnbE9mVk1zalM?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-5a272cbe3580",
       "date": "2026-12-17",
       "time": "08:25",
@@ -1081,21 +1209,6 @@
       "companies": [],
       "source": "CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORkVsbzNHY0ZReU1nMWw2NjZzQ1pYR2JtTkpCYlpFc2dPcFZCNUViVGRVNmFBZ2ZSaXlfbVpCMWJMRGRMSTN4LXhQcnM2R245cjQ5UUhuTkFLVVRPbFQ0NnR3V2RwSmdtU0ZaRW1PM0hKa2FHS2xMc1VVZ2tHZV85eEJ2UQ?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-c730022b78a6",
-      "date": "2026-12-17",
-      "time": "21:28",
-      "added_at": "2026-12-18 06:06",
-      "title": "歐洲央行升息對通膨影響",
-      "summary": "對抗通膨衝擊 歐洲央行宣布今年第三度升息1碼",
-      "rationale": "外資成本上升，影響全球AI設備訂單需求",
-      "category": "各國金融體系",
-      "score": -0.2,
-      "companies": [],
-      "source": "民視財經網",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KZDk2V0E3MU12MWExbHZWU2FVY3ZLY28wcU9yRnV0X0U4LWNCVU15SjBhUFN2OE5kRzdROVlCUUR5WlpRTndfcjZYZXJLd1JycjR4SFM3N2UyVFZYdjJjTHhYS19zdw?oc=5",
       "judged_by": "model"
     },
     {
@@ -1567,23 +1680,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-b398f79ea727",
-      "date": "2026-12-17",
-      "time": "20:46",
-      "added_at": "2026-12-18 00:27",
-      "title": "科技股反彈帶動股指期貨上升",
-      "summary": "科技股反彈帶動股指期貨上升 市場關注美光業績",
-      "rationale": "市場關注美光業績，但未提及AI相關具體動向",
-      "category": "重大政治人物與政策",
-      "score": 0.1,
-      "companies": [
-        "美光"
-      ],
-      "source": "AAstocks",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyTUZFM2gtZjk1a3o5VXFIc2JWQ0ctT01UWjhWTy0yVy1JclZIalphcG5obmhaMF9tVkN3LTFWTTNBVDctcTBHUENOODBlRVlOQ0o0YjBENG1FLTE3enpKSE1qU1l6aTRVTUY5cHJFOHk?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ptt-911841e23d21",
       "date": "2026-12-17",
       "time": "15:34",
@@ -1878,21 +1974,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-48ec298ec55a",
-      "date": "2026-12-17",
-      "time": "16:05",
-      "added_at": "2026-12-17 16:31",
-      "title": "AI投資放緩利多債市",
-      "summary": "LPL金融：AI投資放緩或利多債市，中期美債有望受益",
-      "rationale": "AI投資放緩反映資金流出，不利AI產業成長，未經證實",
-      "category": "財報與資金流",
-      "score": -0.1,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvZUZRUlRYVnhPcmFZb1EtSjhCNWNQVndIYjQ2akZGOS1tSnhfYUJZVkQza0VsY1UtMkxSTFRmSVQwX3JaUUplS2gteTlJMVk?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-a004257278bb",
       "date": "2026-12-17",
       "time": "00:00",
@@ -2035,23 +2116,6 @@
       ],
       "source": "VOCO News",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13NVY0ZTNUUzlQWW1MNk5VQVdLR0tVT3ZxaTNDdmpKbW5ocncxenF4ZzhfbEpOb2Q1aWlYSVppaDBKVWNaeVVNTHZkekh0Qy1xandsMHdqVFJ4N1ctbnpEMWlodEdpeG1yOHRBcUhsUjFKV3YydW1r?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-6a1cc4ad4e64",
-      "date": "2026-12-17",
-      "time": "09:42",
-      "added_at": "2026-12-17 10:44",
-      "title": "輝達風波盧特尼克迎戰國會",
-      "summary": "輝達風波下！CNN：盧特尼克恐孤身迎戰國會 | NOWNEWS今日新聞",
-      "rationale": "未經證實，盧特尼克國會對峙影響尚未明確",
-      "category": "重大政治人物與政策",
-      "score": 0.1,
-      "companies": [
-        "輝達"
-      ],
-      "source": "LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1meW5jbG5lajE0cUszMWtweTExeGJKTEVqV3B0QThwc2JFaDJ2ODhsOWNzNVRiZHExOGxVa3JDNXRicGthTEJ3bmNvVWlhSnBQR3FKTXVB?oc=5",
       "judged_by": "model"
     },
     {
@@ -2557,21 +2621,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-634997004f39",
-      "date": "2026-12-16",
-      "time": "08:40",
-      "added_at": "2026-12-16 20:07",
-      "title": "G20川習會談中美關稅與台灣供應鏈",
-      "summary": "G20 川習會談了什麼？2027 美中關稅、晶片管制與台灣供應鏈全解析｜股市話題｜豐雲學堂2026 年 12 月",
-      "rationale": "晶片管制升級可能加劇供應鏈風險，引發出口管制壓力",
-      "category": "重大政治人物與政策",
-      "score": -0.8,
-      "companies": [],
-      "source": "永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxPVVljemt2Y3NBdFN6SnhTb1kxZG04UHo2Y1FWZ2JsNGtJcXBpWVNDQlVUY1piNXk0YUkyNF81MDdudzRQZm9nVmtnV21aQTgwS1dFVi1QNDdZTXVrX2NUQW9zel9GR1FYdExGdmUxdXFlUTZnX2plNXpGdm5LbVRDd21EZ3d6YnJlY01Sc2I0LUpzNHFrbmVGNVFlY3k1Vzlfb2N5aVh4N3NMVHNwUU5zY1BoM2dzczZZcURJUm1XenR4TjBROXNFd0NxZmdSRWVJNGNOY0tBc1Q3dkJ6d2RuYWRBSFJsM1U1YlppQjluejhjYUxfTHp1eGY2XzJjMVg3aHZmcXhObTZXSGR1bXF0Z1Q0S3l3N05MX19BbVRfT2lRVGI4RDVCYUZsUHlOYUw1d0szZi1JQjVpclpZcXppb2dQN0VBV09HUjhXMGNaa0VpTVJ6bE5xU2xKQ1lDRUVrQkNibG8tUHJfQkwyeDBTc2l1WUtOcmFET1pDc1pudUZ3WkRfejRlcVNsRkRud0FxcE1jYzJPRmd5WHVtQ3plQk5BTE1yQnNmUWdSVDZwY1RFYTFleVpWUUg3ZENUSWJoTldoZEREdmtiaVJDbjZCMUNFNUxGc3hhOUhhUw?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-b223c3af9594",
       "date": "2026-12-16",
       "time": "17:59",
@@ -2600,22 +2649,6 @@
       ],
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE42MDY3N1ozRjdTY2FLaW1YMlo5aVJ4bEJYYVQxTlpMd2hqRDVmLWhzcjRkcy1jWVpvSW5CU0NlQjluM2RLMGpZUVlHcVBRUkE?oc=5"
-    },
-    {
-      "id": "rss-c32addc0ba31",
-      "date": "2026-12-16",
-      "time": "18:50",
-      "added_at": "2026-12-16 19:21",
-      "title": "三星凍結DX高階主管明年薪資",
-      "summary": "三星半導體大賺但手機家電虧損，下令凍結 DX 部門高階主管明年薪資。",
-      "rationale": "偏空。消費電子業務虧損拖累集團，凍薪顯示成本壓力，惟半導體獲利提供部分支撐。",
-      "category": "財報與資金流",
-      "score": -0.6,
-      "companies": [
-        "三星"
-      ],
-      "source": "風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1heEpIbUpxTmtMbHU4OUUzNzZGT3dmT1IyRHdSWXNHU0FTbXpkT2poZjVEaEhJTzA2eUJFSGtHMlpmSk9jSVJocnlhQTExUQ?oc=5"
     },
     {
       "id": "rss-9f0ef42f3878",
@@ -2651,22 +2684,6 @@
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQy1kMGhhb01DSmR6OUxXd1YzYVZHWS1Rbzk0TTBIWHBfZzZnalRLaFl3LVNmT3o3RGUtS1lGckFPLXJkR2JrVnNtZVFzMkJ4ZWdxSW5yOGR2LVV5SllsVm9KdFR0Tm9TTTdrbURLd0JwUklISVdMTHh4bUNKRTB1V1NSRmhaOV92MEpaS2thMmJIYkdZWXBxTnJCYw?oc=5"
     },
     {
-      "id": "rss-49157791bc85",
-      "date": "2026-12-16",
-      "time": "15:32",
-      "added_at": "2026-12-16 16:27",
-      "title": "中國軍方對輝達晶片需求不止",
-      "summary": "報導指中國軍方對輝達晶片的渴求不止。",
-      "rationale": "利空為主：軍用需求曝光易升高美國出口管制與政治壓力，輝達中國業務不確定性增加。",
-      "category": "財報與資金流",
-      "score": -0.6,
-      "companies": [
-        "輝達"
-      ],
-      "source": "华尔街日报中文网",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbDdTLTJjdXBVR0lkWWNMNmlXSHRmQUxMak8yQ3dXRmN0T0JJbTl4UFVPOVY1c3ltei1CdEZJcGlRYl9qV2J0bTNkM1VUSDV4aFlfQ3U2X0p3WDZpZEZJRm4zbHZGdHlIanR6QngxdzVJYXVHVVdMeTVqellkam9vdWNIWEFGOFhpN1dodTcyNzZTM1pvWUVpeFJlV04yMnpicDIxYW1zVzRSMDRjaW9lR0NjUXNfLXhJNUkxazFnSkU3OXVmX3FWVm8tdllOVXZkODRKNHpnMXhPMEpPNXRwRXlJZjNuTkowZ1E?oc=5"
-    },
-    {
       "id": "rss-150f2dc74bf5",
       "date": "2026-12-16",
       "time": "14:46",
@@ -2695,20 +2712,6 @@
       ],
       "source": "Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPX1FCVUxzNjVzdEM4VEI2bUtTeUpPN2RqelRyUzdFdzlCbXc2VU1yT01kLUc5NTk1STU4d0NNODFvYUJTN1dQOFQxaHBfeDZtTFV1cUxfQm4xSVBLa1RYZU5hU1BXYlV2eE93UjdXVTJwZTdOX2FRZFdac0hHcDQ3Snd1LUVDTjVpNmZUTVVrOUpGLTlYOXg5czMtTktrXzNXNlF4NXFTZVphMUo5UGNaTlVmaHBXR3d4S2RURzhmczczMzhVLW9Ca05rYzhETEtHaGFfWmFxc0dSWGROOW5RSWFtbW9fdkVSMjJTVzc5VEtzdkpJZXptUlNMYjNtZWs1MkZRNndWUDJyQklwekFDNWhyYks0amlRZnpWMklidkVLYjJoMzU4bldDUzJHU1R6cjhId00wRDN4RWxpeE1ENkprR1ZZei1Yc0JuMkFndTlzdWtNcXpvb1BSSzM?oc=5"
-    },
-    {
-      "id": "rss-c97ffca9b999",
-      "date": "2026-12-16",
-      "time": "13:30",
-      "added_at": "2026-12-16 14:14",
-      "title": "富達：歐日英央行預期都將升息",
-      "summary": "富達國際預期歐洲、日本與英國央行都將升息，建議維持風險偏好並適度增加優質債券。",
-      "rationale": "利空：多國央行同步升息推高融資成本，對資料中心舉債與AI股估值不利。",
-      "category": "各國金融體系",
-      "score": -0.8,
-      "companies": [],
-      "source": "udn",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SOWZEcElESlF0bWdReG1QdzVwZHljbEd0NUQxTWJGSDdaV1hrcldfVUZKYXN4YzVoaW1mbWkwYmpUa19tSVRMLWNubUJ0QnY4aGfSAVdBVV95cUxOc0NTNWZNYVBUQnh2MTduNW9MS2IzSDFTaWRpWUM5ajZidjNCakFVM2JKeEQ2aWFMNllkdDF4SzhBY0J5UFBvSlp6VVNrZ3JGNnk5VEVGak0?oc=5"
     },
     {
       "id": "rss-bc3af78ffb26",
