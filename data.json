@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 07:50",
+  "updated_at": "2026-12-18 08:22",
   "range": {
     "start": "2026/12/14",
     "end": "2026/12/18"
@@ -14,23 +14,6 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
-    {
-      "id": "rss-b3c6dff8f086",
-      "date": "2026-12-18",
-      "time": "06:23",
-      "added_at": "2026-12-18 07:50",
-      "title": "美光Q1營收超預期",
-      "summary": "〈財報〉美光Q1超預期 營收年增逾4倍 盤後卻跌逾5%",
-      "rationale": "DRAM需求強勁反映AI伺服器與數據中心擴張，利多",
-      "category": "財報與資金流",
-      "score": 0.8,
-      "companies": [
-        "美光"
-      ],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IaDhlbmVSUXhCU2thT3ZjcXkxNUJ0Y05BQTJ0c0t3WTE4TzVKb1E2TDEzdlBocWM0VElBMFAzUVRsQmhfUWtrelFjc0ZVcTg?oc=5",
-      "judged_by": "model"
-    },
     {
       "id": "rss-72bbec8fde7b",
       "date": "2026-12-18",
@@ -349,6 +332,36 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-4369051381cd",
+      "date": "2026-12-17",
+      "time": "07:43",
+      "added_at": "2026-12-18 08:22",
+      "title": "川普宣布增加對中晶片出口",
+      "summary": "[新聞] 川普：增加對中晶片出口- 看板 Stock",
+      "rationale": "出口管制升級將增加AI供應鏈風險，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -1.5,
+      "companies": [],
+      "source": "ptt.cc",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RcEk4QkdfZThkNVk5X0lmTDVMdzZ5d1MwR2Qtc1FEeko5TXFJRi03WGY4Q3dtOU9FSHBnRjJYVVU5RHIzc2wxYnZZRmx5ZXpTeW9WQmdGcXhDYnRnSU9jNjRR?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-fd8f21df7d69",
+      "date": "2026-12-17",
+      "time": "10:16",
+      "added_at": "2026-12-18 08:22",
+      "title": "2026央行記者會聚焦利率與房市",
+      "summary": "2026 央行理監事會直播：12/17 記者會時間、YouTube 線上看連結、利率與房市 4 焦點整理",
+      "rationale": "與AI產業無直接關聯，未經證實影響",
+      "category": "各國金融體系",
+      "score": 0.0,
+      "companies": [],
+      "source": "果仁家",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6M2dEMENYTWVkaVRzRGtWOGhtSkdxMTdsN0tYb3NsNTU3X3RZVGtja3EzREV2d0xfZGVnVUJ3dUhjVGx4c0JMNGUwMnoxQ2gtT2NN?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-f0936113c00c",
       "date": "2026-12-17",
       "time": "16:55",
@@ -364,36 +377,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-1990c22b37b1",
-      "date": "2026-12-17",
-      "time": "18:22",
-      "added_at": "2026-12-18 07:50",
-      "title": "台股注意股標準放寬",
-      "summary": "台股注意股標準18日再放寬 金管會估權值股落入次數減9成",
-      "rationale": "市場風險警示放寬，反映信用擴張風險，客戶資金吃緊，利空",
-      "category": "各國金融體系",
-      "score": -0.3,
-      "companies": [],
-      "source": "經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdGJPSy1OZ2EyNDltY1NraG9DaXJiMDcydzluUUdxT1loX3lBazR2d2hkR3NSQVV3eklzWTlNRXZwRmVtRmFMdzQwc0k0UUlRVlhvN1hXME5VOV9QUFMwZ2VURTZxNW44XzBxU0NJTGlxRWxFUzNvU3cxRE1SWjEzd1RnLVhUcGhudWQtc3prQzXSAV9BVV95cUxPSnM0c1ppTEFKSmc2MUZ2LUhoVEJ4djNoUGtLQXlLbnk1V1NKaGRLRHNONEtZejRVaTdWY0N5dUdIU3Z0UnBPUjNHbnN5RXhFOGVGOFNOQVNEel9oVW5vUQ?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-c9826e381281",
-      "date": "2026-12-17",
-      "time": "15:59",
-      "added_at": "2026-12-18 07:50",
-      "title": "台股爆漲外資賣超後市緊盯4指標",
-      "summary": "台股爆漲1400點 外資竟賣超 法人：後市緊盯4指標",
-      "rationale": "股價異動反映市場情緒，但外資賣超顯示資金分歧，未經證實",
-      "category": "財報與資金流",
-      "score": 0.1,
-      "companies": [],
-      "source": "東森電視",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GbHRYcXJGdmcxb0g3NXp5OUt3NUZESVRnaEkxaW9FcTJNUERuSVZjYTJDUDdvYnNLRUtIWlY5QlRwTGE4RVN3dElTWkZWVkJIeGNBcnBB?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-6e4dc82a77bc",
       "date": "2026-12-17",
       "time": "17:05",
@@ -406,6 +389,21 @@
       "companies": [],
       "source": "AAstocks",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQV2JXTnpjc0dZT3YyOU80aHl4aVY5MW1lQUprc3pNMy1WNW03UTdKd0NlMnRNR0lRRG9zb3ZsUm1sMlpBcVBpZWZ4bDAzVWdxX0ZvYUlERDNaQUQwNk54aHR5eHpPa0pNSXdrcWNwSFJ3dVo4SnJDUEQ5Ukw4MEFtTVpHcEpXWXEzMkN2ZExzZ0R4ZE5qdmc?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-1990c22b37b1",
+      "date": "2026-12-17",
+      "time": "18:22",
+      "added_at": "2026-12-18 07:50",
+      "title": "台股注意股標準放寬",
+      "summary": "台股注意股標準18日再放寬 金管會估權值股落入次數減9成",
+      "rationale": "市場風險警示放寬，反映信用擴張風險，客戶資金吃緊，利空",
+      "category": "各國金融體系",
+      "score": -0.3,
+      "companies": [],
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdGJPSy1OZ2EyNDltY1NraG9DaXJiMDcydzluUUdxT1loX3lBazR2d2hkR3NSQVV3eklzWTlNRXZwRmVtRmFMdzQwc0k0UUlRVlhvN1hXME5VOV9QUFMwZ2VURTZxNW44XzBxU0NJTGlxRWxFUzNvU3cxRE1SWjEzd1RnLVhUcGhudWQtc3prQzXSAV9BVV95cUxPSnM0c1ppTEFKSmc2MUZ2LUhoVEJ4djNoUGtLQXlLbnk1V1NKaGRLRHNONEtZejRVaTdWY0N5dUdIU3Z0UnBPUjNHbnN5RXhFOGVGOFNOQVNEel9oVW5vUQ?oc=5",
       "judged_by": "model"
     },
     {
