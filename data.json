@@ -15,87 +15,6 @@
   },
   "events": [
     {
-      "id": "rss-4b5196510729",
-      "date": "2026-12-18",
-      "time": "06:41",
-      "added_at": "2026-12-18 22:29",
-      "title": "參院調查輝達晶片走私 董事長被要求作證",
-      "summary": "火燒到董事會！參院要輝達董事長作證 晶片走私調查升級",
-      "rationale": "調查升級涉晶片走私，引發地緣政治與法規風險，未經證實",
-      "category": "重大政治人物與政策",
-      "score": -1.0,
-      "companies": [
-        "輝達"
-      ],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5YQjJMQXdPaTNCYU8xWEJDRG1fbV9wdkFiby0yQWZxMjNOZVpZR2hhX1NiellQYmUzLWEtakxXb2FibHVoYjdJMjFINjUtUTA?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-7360dcb82c37",
-      "date": "2026-12-18",
-      "time": "18:14",
-      "added_at": "2026-12-18 22:29",
-      "title": "日央行升息至1.5%弱日元成關鍵",
-      "summary": "日元不再甜了？日央行升息至1.5% 貝萊德解析弱日元3大關鍵",
-      "rationale": "匯率變化影響國際資金流動，間接影響AI供應鏈成本",
-      "category": "各國金融體系",
-      "score": 0.2,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BTzRXTmcxdUdVdXhzLTRXY0RIWFBiellsRHVBYWN3UmJybWNaTzZHTmRBRzBfRG5RVDhZdXdPam9tLVc0ZnhmVGNiOFE2QWM?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-f50c1669a0ee",
-      "date": "2026-12-18",
-      "time": "15:32",
-      "added_at": "2026-12-18 22:29",
-      "title": "NVIDIA臨時CEO領軍創紀錄營收股利回補",
-      "summary": "【財報電話會議】● NVIDIA臨時CEO掌舵、Vera Rubin狂飆：單季創紀錄營收與股利回補，國安監控與供應競賽齊震撼：",
-      "rationale": "營收創紀錄且股利回補，顯示AI產業需求強勁，重大利多",
-      "category": "財報與資金流",
-      "score": 1.5,
-      "companies": [],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNnVmYjhHRktVTEZoTnFicFhzdXg5dnJFaDBXN251ZExLRE5rcDBCZnVxTEVJemdfamZMbE1oOHBzLVhQclRJM00zbFJCRW1SdnhNdGI2clYyZmVCOFhRNHVZR3FkcjFMaXNDeDZ5TU9ySjNRcVU4LXVKeDNfdS02SDY2T0k3b0thSEJXenRB?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ptt-1f4e1a6426c4",
-      "date": "2026-12-18",
-      "time": "18:15",
-      "added_at": "2026-12-18 22:29",
-      "title": "台股3天拉漲逾4500點預期年底破4萬2",
-      "summary": "台股3天狂拉逾4,500點！郭哲榮：34,847恐成一年低點 年底看4萬2起跳",
-      "rationale": "台股大幅上揚反映市場信心強化，利多產業整體氛圍",
-      "category": "財報與資金流",
-      "score": 0.5,
-      "companies": [],
-      "source": "聯合新聞網",
-      "url": "https://udn.com/news/story/12806/9948514",
-      "ptt_push": "64",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-8fc9e023a9df",
-      "date": "2026-12-18",
-      "time": "06:29",
-      "added_at": "2026-12-18 22:29",
-      "title": "台股翻身戰3／台積電竟不是首選！連乾文更看好聯發科 背後原因曝",
-      "summary": "台股翻身戰3／台積電竟不是首選！連乾文更看好聯發科 背後原因曝",
-      "rationale": "市場看好聯發科，反映產業評估轉向，具利多意義",
-      "category": "財報與資金流",
-      "score": 0.2,
-      "companies": [
-        "台積電",
-        "聯發科"
-      ],
-      "source": "鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DeGozZm9wTWdyeFV2LUcyb3FHcDBNV2o2UTFMQ1dTcHRmSHNiaEl4Q0tuakZST3hZTDZ0V25aR0R6LTV3RlQ5aXFya3ZuZ3ZVdjFhajhwYnFkSXhDaDFoUDJtRThmUQ?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ec578cf70ed1",
       "date": "2026-12-18",
       "time": "21:56",
@@ -113,21 +32,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-d61d83016859",
-      "date": "2026-12-18",
-      "time": "13:20",
-      "added_at": "2026-12-18 22:29",
-      "title": "雲科大推動AI創新 高效能運算實驗室揭牌",
-      "summary": "雲科大產學合作推動AI創新 高效能運算實驗室揭牌展研發實力",
-      "rationale": "產學合作推動AI研發，強化技術實力，具利多潛力",
-      "category": "其他",
-      "score": 0.4,
-      "companies": [],
-      "source": "PChome Online 新聞",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOWdZSHNOZkRnRjIzckEwUV8zbkRmaHRJRkJMYmFYTDFXMWdWbEJnUVRscmtxRk1XczFZSnhNN1N1Y0Y0YjROYk03RWR4Rmo2c2NBWThQQmRGNGlNZlRjSHJEWUotaTVhWVNYSmRlcVVBZXgxSHhQUDIwQUpsNlM1VlBNbjJQbnlpUDh4VmxsWGs?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ptt-d82161915dbf",
       "date": "2026-12-18",
       "time": "21:32",
@@ -141,21 +45,6 @@
       "source": "聯合新聞網",
       "url": "https://money.udn.com/money/story/5612/9948947",
       "ptt_push": "16",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-8b035e4a7c45",
-      "date": "2026-12-18",
-      "time": "20:25",
-      "added_at": "2026-12-18 22:29",
-      "title": "AI被指替核電背書遭批反智投機",
-      "summary": "賴清德刪除「非核家園」 蔡英文辦公室主任開火：拿AI替核電背書是反智、投機 | 劉庭宇 | 新聞",
-      "rationale": "文化交流與政策表態無實質產業影響",
-      "category": "AI 資料中心建設",
-      "score": 0.0,
-      "companies": [],
-      "source": "風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1jT25TU01XT1ZhWkwydFdFUlh0Rzk4dF9xNDd3Yzk1c0o2Xy1sN3lTekdUczBFMHlaUkRhVjVTSlNoZ1NDeWJZWGtrdWcydw?oc=5",
       "judged_by": "model"
     },
     {
@@ -1122,36 +1011,6 @@
       ],
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1kcVltbElBbHkzUlZxeHQzMmEtOFg0V3IyVUF3NTRJZmU5SjAyajExMmcyN2FqcW4ySC01OFpzcF85N2h3WGc1VExkYm9mckE?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-53213f1ffaf5",
-      "date": "2026-12-17",
-      "time": "16:53",
-      "added_at": "2026-12-18 22:29",
-      "title": "央行睽違十季升息 升半碼",
-      "summary": "睽違十季再次升息！央行第4季理監事會後記者會宣布升半碼| 金融要聞| 產經",
-      "rationale": "利率上揚增加企業融資成本，不利AI產業擴張",
-      "category": "各國金融體系",
-      "score": -0.8,
-      "companies": [],
-      "source": "UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBxNHZDaVRSRXB5QWNaS3dQd3EyQ1N2cDQ2LUhQbFlWV1VYenRJTVJCV2xFZHFfeGwzR3ROa0tnNU5JRlEtWi1xRjJ2OFNsLUhD?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-8adab5c654a3",
-      "date": "2026-12-17",
-      "time": "10:54",
-      "added_at": "2026-12-18 22:29",
-      "title": "國安基金銀彈捉襟見肘 護盤壓力大",
-      "summary": "5000億銀彈「捉襟見肘」！國安基金操盤手阮清華吐心聲：誰來護盤都會非常辛苦",
-      "rationale": "資金壓力反映市場穩定性風險，影響產業投資信心",
-      "category": "各國金融體系",
-      "score": -0.5,
-      "companies": [],
-      "source": "Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxOYWJmR0ZaREYtVTFjQ3BNNmNRUUZYUFhFdFJxV1R0NFlXRTJlaDh6emJ5cXg0VUpvakh5d0xUS1JUUENoQ2JvUS1IMnJiMGdwSmhBdFRzdVhJQ0xfQVc2ZUNRSGRwcWlFT3dRWFJXaFlUTUVaTFFPMTRZc2VRQUN0aHNzUF9ZQ1hQak5yU3E2U3Y1OXNMUHg0TGpiT2tvN081ZWt0UHZwTklzczRZOUI0LVQzQXJyX0VvY3R6OGxLOXJtelBBd0NmT2JlMTBWeEZNenJQaGVCZWtsaldVb0lJYUpUMWlEeWhDb0diUDhvMEp1UUEydUlGMm1vbDd4UkRuQ0s5UlRvbW9yRVJYWnVxcnRLbEJiMUt6emFnc2tUYUxSUGR2NkxNTmlfMkJUU2JUUzlxM05GQUR6NkU1SzM0VmJ6QTFJOS1UODFuMUR6QmQ3emFsZUVGUWlvMHpxc3VYY2hKMG00TFJvQURFZXRMS3BSdW5uTldFVTAzUXVzRmNMenNZOFhHWFQ1RHpGZHRLUG9LemhndUxPVk1jdEcybDhxQ3FWZ0pFX0didXI4UEEzOVduSVItVTFrTkVjR0lEbkxoTk1uSnJRaDJkY3VCX3BlNVFLMnhjdHc4YUVwcjVtLVE0LVNuaWFOc1ZyV2hrRWpuOWtEaEs?oc=5",
       "judged_by": "model"
     },
     {
