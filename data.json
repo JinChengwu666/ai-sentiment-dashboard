@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-18 10:21",
+  "updated_at": "2026-12-18 11:06",
   "range": {
     "start": "2026/12/14",
     "end": "2026/12/18"
   },
-  "headline": "台積電與AI晶片需求強勁，科技股回溫，外資流出反映市場過熱",
+  "headline": "AI需求強勁帶動半導體與科技股上漲，台股反彈創新高",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,85 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-82e120600a59",
+      "date": "2026-12-18",
+      "time": "10:01",
+      "added_at": "2026-12-18 11:06",
+      "title": "油價上漲助AI需求成長",
+      "summary": "【即時新聞】波灣油輪遇襲推升油價大漲4%，AI熱潮帶動那斯達克(IXIC)撐能源需求-川爺講美股",
+      "rationale": "油價上漲提升能源成本，間接增加AI運算需求，利多AI產業與相關股票",
+      "category": "重大政治人物與政策",
+      "score": 0.6,
+      "companies": [],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOXUtZnpLVUY5VTlldjN1eHNqMVVTU1Nqa2Q5LWNlZ0owTm1yTEFfUUdEbjRMSmd6aWFDZWRRczFWQnNPSUQzSnVuRkRkVDA5OWVRUGdTR3NOTExOOEVKZFgzSTROb1dfbTZEY3lnTTh4NmlRZDR3NlJaUGdtaG5CRnpEUQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-6636163b7bed",
+      "date": "2026-12-18",
+      "time": "08:39",
+      "added_at": "2026-12-18 11:06",
+      "title": "台股反彈挑戰4萬點 輝遜費半回萬",
+      "summary": "12月18日盤前／輝達回神、費半重回萬點 台股反彈伺機挑戰4萬",
+      "rationale": "台股反彈反映市場信心回升，AI相關股受惠於整體情緒改善",
+      "category": "重大政治人物與政策",
+      "score": 0.8,
+      "companies": [
+        "輝達"
+      ],
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LMTJSemxCSGxvcDY0dTR0QkxhMTlwdVR5QmJ2MXFGQWdWZnFpdDVSSDZzZTlsVktnaVV2cjBRTTlLVDJoS2dETVBmeFg3V3B1N3lEbkxBVzRpQdIBX0FVX3lxTFAwVHpWRXN3ZU8zWGJ1dlpoS2xBMEpEYzhLN1dJN0puUzJVdS0ya2FZMVpOT0ZpaER2YzJiQlZwRmNiMC16VVBhTU9zN3J4ckM1cVlHaGpadzJSSHVZdFJj?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-0528180fed58",
+      "date": "2026-12-18",
+      "time": "11:00",
+      "added_at": "2026-12-18 11:06",
+      "title": "美推晶片產能移台50%目標",
+      "summary": "美財長再喊台灣晶片產能搬美國！川普目標一次曝光 最高要移走50%",
+      "rationale": "美推動台灣晶片產能移往美國，強化供應鏈安全，利多AI產業相關投資與產能擴張",
+      "category": "重大政治人物與政策",
+      "score": 0.8,
+      "companies": [],
+      "source": "Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNVnMzMHlKd21YQU1Rd1ktYTJmcDdnZ0U2dWhWeHJlZ01vTVNpUlFpelpFc0kzX1FxWHJoczQwaG9KczhtYWdWZjJPVm5GdTJiNGNHdURNc0NaLWNfb2xhb2dBa243elN2MUI2QkJlamVSZ0k4OHp5R0F0djV3TlRoRHgyamdzM1Z1MVRtYTBZRkVwdnJPZjA3VW15NzNHQ2xRVnltRkFRbV9XMGFJWGVrb1Q0NmViRzZkc1hrbWFYU2lnN0paQVlIUXdFd216cHRMZlI0NVdhSk5VNzJUQ25IMnUyTnN0OGhrd2lSLWExVlhBRXlzaHFCYmdoNjUwa2xEblZJeTVmSFpIdXZ4aEptNElhdmlvX0NCazdIOXZtYU43V3BIQWlZaXV0Yl9TNkl1YzRvU19MNEdnRzJxSnlVVzlxSC1mTGNrT2FkbHR4WHlaV1dlV21IMFhWcmZ1b01QN2p4OG5wTjIxNnM2cElybmh3ZUVONEc2UHY1UkwyT3lpdVVXUGFrRWJ1X1B0LVRSMU9oSGxibGhnZw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-08a22a0b12ac",
+      "date": "2026-12-18",
+      "time": "09:18",
+      "added_at": "2026-12-18 11:05",
+      "title": "日圓走強受黏性通膨數據影響",
+      "summary": "日本央行預計升息前，日圓因黏性通膨數據走強",
+      "rationale": "日圓強勢可能影響外資成本，但AI產業受影響有限，未經證實",
+      "category": "統計數據",
+      "score": 0.1,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYnFVUXdzS0xvcmpuSTY3dUt5YUZDQnNBYlN4XzZYdm9RcmtiNVY5QTYtU1J3OXRCNTNRd3NUOFU0Tk9JWHZBaXpENHJSUUNVSG1rOElxVDRHZ1pZVnduS0V0SFFuTkRCSmFBYTZCRlhXQXRTcDktWmFQcFNWZXJ2Q0taaEFwM2VKRHM0ZUh5TEdLaUlhZlF0NEk3NWVHVENHeGdxRXVXcGYtMTRmRFFFSHo4V2Z1XzJvMlBwVWNnaVUwWVJ6UlNIZ0FscmRiT1BEMFFlT2g4UjdWTDQwS0VBcTln?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-09f92a15df68",
+      "date": "2026-12-18",
+      "time": "09:38",
+      "added_at": "2026-12-18 11:05",
+      "title": "台積電AI紅利持續至2029年",
+      "summary": "台積電AI紅利還能吃多久？外媒：2029股價恐上演「冰火兩重天」",
+      "rationale": "外媒預測台積電AI紅利延續至2029年，顯示長期成長潛力，屬利多。",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [
+        "台積電"
+      ],
+      "source": "TVBS新聞",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44UmVpcy02UG9UOTZMbS00eWc5OTZWYlpFRHdPMVNsQmUtbDdDVEhfbElWdzhTTk1DT1ZaNXdOZ2xDX20wNDNKQ3RtdzBkWTA?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-ptt-16785a6b8b57",
       "date": "2026-12-18",
@@ -460,6 +539,21 @@
       ],
       "source": "鉅亨號",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE43MEd1djJjbFltVWZFSmZoZlp4ZnVScWJIZVJGeU0xWGJWVHktbExmSlpkWldjdEFNblJPUzRtbEdwSHlQaFc4Uw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-1990c22b37b1",
+      "date": "2026-12-17",
+      "time": "18:22",
+      "added_at": "2026-12-18 11:06",
+      "title": "台股注意股標準放寬減9成",
+      "summary": "台股注意股標準18日再放寬 金管會估權值股落入次數減9成",
+      "rationale": "放寬注意股標準降低個股風險警示，有助市場流動性，對AI相關股具微利多",
+      "category": "各國金融體系",
+      "score": 0.1,
+      "companies": [],
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdGJPSy1OZ2EyNDltY1NraG9DaXJiMDcydzluUUdxT1loX3lBazR2d2hkR3NSQVV3eklzWTlNRXZwRmVtRmFMdzQwc0k0UUlRVlhvN1hXME5VOV9QUFMwZ2VURTZxNW44XzBxU0NJTGlxRWxFUzNvU3cxRE1SWjEzd1RnLVhUcGhudWQtc3prQzXSAV9BVV95cUxPSnM0c1ppTEFKSmc2MUZ2LUhoVEJ4djNoUGtLQXlLbnk1V1NKaGRLRHNONEtZejRVaTdWY0N5dUdIU3Z0UnBPUjNHbnN5RXhFOGVGOFNOQVNEel9oVW5vUQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -1185,21 +1279,6 @@
       ],
       "source": "AAstocks",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyTUZFM2gtZjk1a3o5VXFIc2JWQ0ctT01UWjhWTy0yVy1JclZIalphcG5obmhaMF9tVkN3LTFWTTNBVDctcTBHUENOODBlRVlOQ0o0YjBENG1FLTE3enpKSE1qU1l6aTRVTUY5cHJFOHk?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-3850ec0b912b",
-      "date": "2026-12-17",
-      "time": "12:19",
-      "added_at": "2026-12-18 00:27",
-      "title": "英國警示矽谷依賴 預告本土AI發展最後機會",
-      "summary": "英國AI部長示警依賴矽谷風險 直言本土發展迎最後機會",
-      "rationale": "本土AI發展受重視，可能刺激政策與投資，利多本土產業",
-      "category": "其他",
-      "score": 0.5,
-      "companies": [],
-      "source": "蕃新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTeEk5Q2VNS1BaR055MEExbzQyM0sybW94QTVEU2VTT05hVnQwT1g4dDNDUFJma2Q4VVU4c2ZzaWdBNDVXWDd0YVJHOW14NkVIVnc?oc=5",
       "judged_by": "model"
     },
     {
@@ -2053,21 +2132,6 @@
       "judged_by": "muse"
     },
     {
-      "id": "rss-baa8df5fb3a6",
-      "date": "2026-12-16",
-      "time": "15:10",
-      "added_at": "2026-12-17 03:37",
-      "title": "AI泡沫憂慮 股票卻越買越多",
-      "summary": "擔心AI泡沫，股票卻越買越多！最新調查揭操盤手矛盾心態，現金水位降至罕見低點| 林彥呈| 財經",
-      "rationale": "市場買盤強勁卻存泡沫疑慮，反映資金擴張風險，屬利空",
-      "category": "財報與資金流",
-      "score": -1.0,
-      "companies": [],
-      "source": "風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1pTm1MYXhIbkRLYXdJQm1WQVA3SkpHZ1NlSWtXUU1xdWhRUE9ZLTJnT05KWDM1Vzk0dHFEWnZ2WmVsV1F6eXowczBGaVZEQQ?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-24b692d7470a",
       "date": "2026-12-16",
       "time": "08:10",
@@ -2080,36 +2144,6 @@
       "companies": [],
       "source": "風傳媒",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5zN3gwbGJsZ3FtMWVmSjlYNVRsSDNnanVObVJqQTgzLXdmMGZOU3B6bWJDOU9BSTd1ZmNmYW4yYXptWmVXdVhpVHpfVHhMUQ?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-dee2e2b3dbe6",
-      "date": "2026-12-16",
-      "time": "14:33",
-      "added_at": "2026-12-17 02:10",
-      "title": "全球經濟趨緩AI泡沫風險上升",
-      "summary": "全球2027年經濟恐趨緩 外媒點名AI泡沫破裂與台海衝突等八大風險",
-      "rationale": "AI泡沫破裂風險升高，將壓縮投資與訂單需求，屬重大利空",
-      "category": "重大政治人物與政策",
-      "score": -1.0,
-      "companies": [],
-      "source": "Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxQdjFTX1BmR1VTeS1Xb1BhRlpmd2dNdUtkXzY4T2tSRWdoQ2NFSHBUckxrTlNibWlsNEtpUmVEeTNsVTR3ZjNDSndsTnZUUXd1VDk1MmZ1a0U4MmF3c0c0NHdOU2NUTUZ0S1haSmpCZ2xJRzcxLUZYeUkycWRTQ1g1UXcza3NWVFVybE9ld195ZnM2eHRfY0d2WUVoSmRRU0d4QW1WS0JsQlRISkdZaTZ4b3V2ejNzOHFJbzFqbFpXZDhMTHdzSXRBYW8tSnpnWEpmYXdXZnVRaVVCZTBJa0lLSmJfamthNHJLWlpYMGNOVlZJcU5SRkVfaGc4eVpwNVBoeUloVlVReU1RU0xxMGs5ejRod2w4QktGLTZ1cmdMTlZGTTFPWkRscFBCanY0aHYyd1A2Vk44Tlp1R25rcks4YXJ4R01zc1FURDVQVHZXX2YyQVNVZXZFdU1NeFNpN05TdGV6OGE2ZjhkY0g5ZWRELUxkd1BSaFczRENub2VacUpJVldMOXlLRWpRUVZDQVJVNFZLd25DLS1QbW9u?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-15053bc87fc4",
-      "date": "2026-12-16",
-      "time": "19:27",
-      "added_at": "2026-12-17 01:32",
-      "title": "美航太國防AI職缺年增五成",
-      "summary": "美航太國防科技職缺年增逾五成 AI技能需求占比逼近八成 商傳媒",
-      "rationale": "航太國防AI需求大增顯示軍用AI應用擴張與訂單成長，未經證實。",
-      "category": "其他",
-      "score": 1.0,
-      "companies": [],
-      "source": "SUN MEDIA",
-      "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxNQjBNRWJ4eDFBZ3RsQS14bHFDOXBHMUtQYkJiZWMybGRnR3I3OHpTVkRnTVE0XzFVeHJ0eUcxNEdiRXh2SEpHckxQSTdTM2Eya3NrNDcwUkNHSFA4eTNLWVAyWEM1V2tBZWVwbVNfMVJwenNyQ1BPTUlOQ2puQW1UM1dJTkpaS2tmdTdJbVgyNEJQYU9YZElDVkdPUkItYzJ2U3hBNGJEM01TaEp6bGxnd2pTdzZabWJiUFZWN2NlaWpiRUZkalZrZkl1SEJzMDduWkd1eW5UclFiSDFRSG9yTGZ0U3hDc2VHcWVITGREQ2hCUWNydEF5aGVnMFpQTnNnXzZmODV4aFFxaVdIcVlUTUw5dGZDRFJaMmhkeWZlUEZYUU9DS0h6d1VqNW5NeURqdllUa2J4M3lEUU40M3BOV2xYamo0bzVnb2NpeG4zV2o5QlRpR01xSDU1X1pNNzZkVGwtUWdsU0w5RXU3WXNhajRSdXpZMjNhTWx4YTB5aGE2ZmFlU0FKRkR3?oc=5",
       "judged_by": "model"
     },
     {
@@ -2223,21 +2257,6 @@
       ],
       "source": "新唐人亞太電視台",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xRVg4SzM0TUdOSGtXLS0zc1I2LThiblVrUmpnM3hEcnVHV3VKQlpJOWJ4dnhucF9OV045Y3ZEVUdURzdkNmJYLUFiMHVZSVB5VkhZZGJaX3g2c01rNEdUc3c0UFQ?oc=5",
-      "judged_by": "muse"
-    },
-    {
-      "id": "rss-4e9d60118379",
-      "date": "2026-12-16",
-      "time": "06:12",
-      "added_at": "2026-12-16 22:49",
-      "title": "美提案對AI資料中心課10年4410億重稅",
-      "summary": "AI資料中心重稅來了？美民主黨提案10年徵4410億美元",
-      "rationale": "利空：資料中心重稅提案若通過將壓縮AI產業營運空間；目前僅為提案，未經證實會立法。",
-      "category": "AI 資料中心建設",
-      "score": -1.0,
-      "companies": [],
-      "source": "AAstocks",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVWS1RdEl0b2RxSVpySU1CcFMyLUlMWGg0WFBJRTBHdnBkdTV3WTMtWFVDa2J6a3NhcUNwRnA5SEc0dExXRkUtTlF6WlNqeFdiNkktellhd2ZFRFJoWFIzU3N6N0QyRDlGZ1JJX2p3?oc=5",
       "judged_by": "muse"
     },
     {
@@ -2525,20 +2544,6 @@
       ],
       "source": "NOWnews今日新聞",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Qak1TQzFaZ1pSN1FoTk9HNDAtWUNQUVdMZ2FLakJhSTJfcjBQZkkzb184UU1vX1lCN2FCUWd5MVFyRGJNVEpBcDBjdnTSAVJBVV95cUxOdFdmWTVOaUZfa19JZUtFMFROMk14T3hHX3BrdXNVTVFrMmxNZFItaXFWRDJpRmE5TnN2VFVuVDhTOGpnUEljQkdKTVBEM2VPWVh3?oc=5"
-    },
-    {
-      "id": "rss-a3cf894a7641",
-      "date": "2026-12-16",
-      "time": "13:25",
-      "added_at": "2026-12-16 13:29",
-      "title": "川習四會難有突破，關稅科技未解",
-      "summary": "報導指川習四會難有突破，台灣國安局分析關稅與科技議題未解。",
-      "rationale": "利空：關稅與科技管制未解，晶片供應鏈與出口不確定性延續。",
-      "category": "重大政治人物與政策",
-      "score": -0.4,
-      "companies": [],
-      "source": "新唐人亞太電視台",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LUk5GbTgzVnZuZFo2alJUZ2U2b0stRzEzMzVEam9GeGwzWFNnQVRtd2x2ZjZUOEZWMnlWMXR1RUJwZ3FKNVFYV2k3RFFsOC1yamhUWDQzc0pkTnVkNWJ4QlhvODE?oc=5"
     },
     {
       "id": "rss-55307eed350d",
@@ -3225,94 +3230,94 @@
   "stance": {
     "tw": {
       "label": "利多",
-      "text": "台積電股價上漲、AI產業需求旺，資金回流科技股，顯示本土半導體優勢受肯定"
+      "text": "台積電財報與AI紅利持續，台股反彈至3萬6千點，資金回流科技股，顯示市場對台灣半導體優勢信心強化。"
     },
     "us": {
       "label": "利多",
-      "text": "輝達晶片需求強勁，美國限制對華技術轉移，AI資料中心營收優於預期，科技股受動力支持"
+      "text": "美推晶片產能移台、限制對華高階技術轉移，強化AI晶片供應鏈，帶動輝達與半導體類股上漲。"
     }
   },
   "market": {
     "gold": {
-      "value": 3723.8,
+      "value": 3698.0,
       "unit": "美元／盎司",
-      "change7d": -0.53,
+      "change7d": 0.23,
       "series": [
-        3743.7,
         3689.6,
         3738.1,
         3638.8,
-        3723.8
+        3734.6,
+        3698.0
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-18 09:30（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-18 11:06（台北時間）。"
     },
     "fx": {
-      "value": 33.057,
+      "value": 33.078,
       "unit": "新台幣／美元",
-      "change7d": 0.04,
+      "change7d": 0.1,
       "series": [
         33.044,
         33.055,
         33.104,
         33.067,
-        33.057
+        33.078
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-18 09:30（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-18 11:06（台北時間）。"
     }
   },
   "sectors": [
     {
       "name": "輝達",
       "stance": "偏多",
-      "text": "H200銷售擴張、美對華晶片限制強化需求，市場認可其技術優勢"
+      "text": "H200銷量增長、美政策支持，輝達晶片需求強勁，且美國限制對華技術轉移助利多。"
     },
     {
       "name": "台積電",
       "stance": "偏多",
-      "text": "台股開盤漲幅顯著，ADR勁揚，反映資金對台灣製程信心強"
+      "text": "AI紅利延至2029年，台積電ADR上漲，財報與市場表現強勁，資金持續流入。"
     },
     {
       "name": "聯發科／博通",
       "stance": "中性",
-      "text": "無直接事件提及，未見財報或政策支持，資訊不足"
+      "text": "無直接事件提及，未見財報或政策支持，資訊不足。"
     },
     {
       "name": "甲骨文／CoreWeave",
-      "stance": "偏多",
-      "text": "甲骨文財報點出AI交易關鍵變數，顯示AI應用持續擴張"
+      "stance": "中性偏多",
+      "text": "AI資料中心營收優於預期，但無直接供應鏈或政策支持，影響有限。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "AI資料中心營收優於預期，資金回流科技股，產業需求強"
+      "text": "投資者回流AI賽道，台積電與輝達財報強勁，科技股整體需求上升。"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性",
-      "text": "無相關事件，資金流動未見明顯變化"
+      "text": "無相關事件提及，資金流向未明確顯示，資訊有限。"
     },
     {
       "name": "資安基金／ETF",
       "stance": "中性",
-      "text": "無直接事件，未見資安或ETF資金動向明確資訊"
+      "text": "無直接事件觸發，未見資安或ETF相關政策或財報動能。"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性偏空",
-      "text": "市場資金流向高成長科技股，高股息類別未見資金流入"
+      "text": "市場聚焦成長股，高股息基金未見資金流入，缺乏積極動能。"
     }
   ],
   "watchlist": [
-    "台積電ADR持續上漲，反映國際對台灣半導體產能信心強化",
-    "輝達H200銷售擴張至台灣，顯示AI晶片國際需求穩定",
-    "美國對華晶片限制加嚴，可能推動台灣高價值晶片產能轉移",
-    "AI電源供不應求，禾伸堂受惠，顯示產業鏈需求擴張",
-    "台股過熱引發外資匯出，需觀察資金流向與政策鬆綁動向"
+    "輝達H200在台市場排名上升，反映台灣成為AI晶片重要據點。",
+    "台積電AI紅利延至2029年，顯示長期需求穩定，利多持續。",
+    "美對華晶片技術限制加嚴，強化台灣在半導體供應鏈中的角色。",
+    "AI資料中心營收優於預期，顯示AI應用擴張帶動相關產業成長。",
+    "輝達季報變調與內部爭議，需觀察後續財報與治理穩定性。"
   ],
-  "market_updated_at": "2026-12-18 09:30",
-  "overview_updated_at": "2026-12-18 09:36",
+  "market_updated_at": "2026-12-18 11:06",
+  "overview_updated_at": "2026-12-18 11:14",
   "morning_report": {
     "date": "2026-12-18",
     "updated_at": "2026-12-18 07:44",
@@ -3408,7 +3413,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-18 09:30",
+    "updated_at": "2026-12-18 11:06",
     "date": "2026-12-17",
     "prev_days": 5,
     "history": [
@@ -3896,10 +3901,10 @@
     "verdict": "資金由玻璃陶瓷、其他電子、塑膠流出，轉向半導體、電腦週邊、電子通路；半導體成交占比升至 38.15%，較前5日平均增加 1.52 個百分點。",
     "source_label": "證交所類股成交量值（12/17 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-18 09:30",
+  "sector_rotation_updated_at": "2026-12-18 11:06",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-18 09:30",
-    "source_label": "12/17 盤後成交金額排名（上市，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
+    "updated_at": "2026-12-18 11:06",
+    "source_label": "12/17 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
         "code": "2330",
@@ -4023,5 +4028,5 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-18 09:30"
+  "tw_turnover_updated_at": "2026-12-18 11:06"
 }
