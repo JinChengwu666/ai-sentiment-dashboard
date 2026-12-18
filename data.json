@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19 05:55",
+  "updated_at": "2026-12-19 06:32",
   "range": {
     "start": "2026/12/15",
     "end": "2026/12/19"
   },
-  "headline": "AI基礎建設進展與晶片供應議題影響市場，部分財報與政策帶來短期波動",
+  "headline": "AI產業資金回流，資料中心合作增溫，但晶片供應與政策風險仍存",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,21 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-580cee6658e7",
+      "date": "2026-12-19",
+      "time": "06:14",
+      "added_at": "2026-12-19 06:32",
+      "title": "美股AI信心回穩連3紅台指期漲842點",
+      "summary": "美股強勢反彈！AI信心回穩連3紅 台指期夜盤漲842點",
+      "rationale": "AI市場信心回穩帶動台股期貨上漲，反映產業資金積極望好",
+      "category": "財報與資金流",
+      "score": 1.5,
+      "companies": [],
+      "source": "ETtoday新聞雲",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oWGRmZk1ZSFVDNHhzWkhoNGJpanlqSUd1bU1TakFCaURaQkY2S0dRRUJyOHNSVWREN2dSYUhhdjVqa1RyYXJncjlTeGJJM2JuREpLTmhZMFZFUnBrMUHSAUtBVV95cUxQZTBGbHMwUVlzZ3Y1YlhlakJFdllZdE9VcWhWdlpDTHltRWpYQW4wMldMaXQ3UFp6Z2dqVVlMZ2ZONG9sS2lpNk13SG8?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-fa28778f30bd",
       "date": "2026-12-19",
@@ -44,21 +59,6 @@
       "companies": [],
       "source": "ptt.cc",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtbkctdkVQUWItSHltLTM2T0J6SmxjSzZPSnBPWFNMX3RYTS1wVDRaX3RkVVZLQ2FpSHN4V3VDOTB4Y1MxUEhYekdqMGdpNkRNZThtQWhIdTNsV0RmRTRvaFBR?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-f846df6c3f53",
-      "date": "2026-12-18",
-      "time": "20:00",
-      "added_at": "2026-12-19 02:28",
-      "title": "台股連三漲投資人盯緊兩大指標",
-      "summary": "台股本周連三漲！林昌興剖析年終前「反彈格局」：投資人可盯緊2大指標 | 徐莉雯 | 新聞",
-      "rationale": "台股反彈反映市場情緒，但無直接AI產業數據支持",
-      "category": "財報與資金流",
-      "score": 0.1,
-      "companies": [],
-      "source": "風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9TN3EtZjA5ek1qSGRzMV9rYUQyNFBGQUMtQllGVHRSQ0pSTkc1RVJ1NVVaUmtoRHRUMkVKcnhMNmV3TlNDZXhrS24zMzUyQQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -3294,94 +3294,94 @@
   "stance": {
     "tw": {
       "label": "中性偏多",
-      "text": "台股連漲反映資金流入，部分產業如機器人概念獲支持，但財報與政策風險仍存。"
+      "text": "台股資金流入明顯，但部分財報與政策風險如美光需求降溫、輝達進陸引發關注，影響整體情緒。"
     },
     "us": {
-      "label": "中性偏空",
-      "text": "輝達出貨卡關與晶片管制風險影響供應鏈，美光需求降溫拖累AI相關股價。"
+      "label": "利多",
+      "text": "AI晶片合作擴張與政策支持強化市場信心，如Meta與Blue Owl合作、輝達出貨回穩，反映產業動能持續。"
     }
   },
   "market": {
     "gold": {
-      "value": 3669.9,
+      "value": 3675.1,
       "unit": "美元／盎司",
-      "change7d": -0.53,
+      "change7d": -0.39,
       "series": [
         3689.6,
         3738.1,
         3638.8,
         3734.6,
-        3669.9
+        3675.1
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-19 05:14（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-19 06:32（台北時間）。"
     },
     "fx": {
-      "value": 33.1,
+      "value": 33.071,
       "unit": "新台幣／美元",
-      "change7d": 0.17,
+      "change7d": 0.08,
       "series": [
         33.044,
         33.055,
         33.104,
         33.067,
-        33.1
+        33.071
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-19 05:14（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-19 06:32（台北時間）。"
     }
   },
   "sectors": [
     {
       "name": "輝達",
-      "stance": "分化",
-      "text": "出貨卡關與走私案衝擊，但時租模式與政策支持帶來部分利多。"
+      "stance": "相對偏多",
+      "text": "輝達出貨回穩、時租模式推廣，且政策支持強化其AI核心地位。"
     },
     {
       "name": "台積電",
       "stance": "偏多",
-      "text": "財報表現穩健，晶片產能與AI需求持續受市場看好。"
+      "text": "台積電股價回升，受AI晶片需求與資金流入支撐。"
     },
     {
       "name": "聯發科／博通",
       "stance": "中性",
-      "text": "無直接事件，未見財報或政策明確影響。"
+      "text": "無直接事件支持或衝擊，資訊不足，未見明顯動向。"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "中性偏多",
-      "text": "AI資料中心建設與RWA應用受政策推動，但需求尚未顯著擴張。"
+      "text": "AI雲端需求持續，但無具體合作或財報事件支撐。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "多項AI建設與財報正面消息，如無人載具與Nebius營收成長。"
+      "text": "多項財報與合作事件強化AI產業信心，資金流入明顯。"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性",
-      "text": "無直接事件，資金流動與產業動能未見明顯變化。"
+      "text": "機器人概念股漲停，但缺乏資金流向與基本面支撐，資訊有限。"
     },
     {
       "name": "資安基金／ETF",
       "stance": "中性",
-      "text": "AI防詐政策引發關注，但無具體資金或需求數據支撐。"
+      "text": "無直接資安事件或政策動向，未見明顯影響。"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性偏空",
-      "text": "科技股強彈反映資金轉移，高股息基金受壓於利率環境轉向。"
+      "text": "科技股強彈下，高股息基金受資金流出影響，缺乏成長支撐。"
     }
   ],
   "watchlist": [
-    "輝達晶片出貨卡關與經銷商採購延長影響供應鏈穩定性",
-    "美光需求降溫與出口管制警示對AI半導體需求的持續壓力",
-    "AI無人載具聯盟成軍顯示非紅供應鏈發展趨勢",
-    "台灣科技基金資金流入與機器人概念股漲停反映2027需求預期",
-    "Fed升息與央行升息對AI股布局機會的長期影響"
+    "輝達晶片進陸引發的變磚機制與出口管制風險持續觀察",
+    "美光需求降溫與財報惡化對AI供應鏈的長期影響",
+    "台積電與輝達出貨動能是否能持續支撐台灣半導體產業",
+    "AI無人載具聯盟成軍反映非紅供應鏈發展趨勢",
+    "中國國企使用輝達晶片引發的技術與政策對應變化"
   ],
-  "market_updated_at": "2026-12-19 05:14",
-  "overview_updated_at": "2026-12-19 05:16",
+  "market_updated_at": "2026-12-19 06:32",
+  "overview_updated_at": "2026-12-19 06:36",
   "morning_report": {
     "date": "2026-12-18",
     "updated_at": "2026-12-18 07:44",
@@ -3477,7 +3477,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-19 05:14",
+    "updated_at": "2026-12-19 06:32",
     "date": "2026-12-17",
     "prev_days": 5,
     "history": [
@@ -3965,9 +3965,9 @@
     "verdict": "資金由玻璃陶瓷、其他電子、塑膠流出，轉向半導體、電腦週邊、電子通路；半導體成交占比升至 38.15%，較前5日平均增加 1.52 個百分點。",
     "source_label": "證交所類股成交量值（12/17 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-19 05:14",
+  "sector_rotation_updated_at": "2026-12-19 06:32",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-19 05:14",
+    "updated_at": "2026-12-19 06:32",
     "source_label": "12/18 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4092,12 +4092,18 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-19 05:14",
+  "tw_turnover_updated_at": "2026-12-19 06:32",
   "seen_events": [
     {
       "id": "rss-fa28778f30bd",
       "k": "BlueOwl與Meta合作興建資料中心",
       "t": "Blue Owl 與 Meta 合作興建資料中心",
+      "d": "2026-12-19"
+    },
+    {
+      "id": "rss-580cee6658e7",
+      "k": "美股強勢反彈AI信心回穩連3紅台指期夜盤漲842",
+      "t": "美股強勢反彈！AI信心回穩連3紅　台指期夜盤漲842點",
       "d": "2026-12-19"
     },
     {
