@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19 01:52",
+  "updated_at": "2026-12-19 02:29",
   "range": {
     "start": "2026/12/15",
     "end": "2026/12/19"
   },
-  "headline": "AI資料中心與晶片政策推動，但供應鏈與出貨風險制約市場表現",
+  "headline": "AI資料中心建設與晶片政策推動，但供應鏈卡關與需求降溫帶來市場壓力",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -29,6 +29,38 @@
       ],
       "source": "BigGo 財經",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBGX3MyS2ZfbFd5WVhpZVpKYkRuUHhqazhMaVdpUVkwemZMc185a2VJOFgxRV9OVEphc05selo5RndscE94N254RGpiYmlhNDhUQWVaYXZmNDNJdnFuVkxSUzEycw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-053cf35de4b3",
+      "date": "2026-12-18",
+      "time": "23:42",
+      "added_at": "2026-12-19 02:28",
+      "title": "美光警示記憶體需求降溫",
+      "summary": "[新聞] 開盤跳水10％！美光示警記憶體需求降溫- 看板 Stock",
+      "rationale": "記憶體需求降溫影響AI伺服器供應，未經證實",
+      "category": "財報與資金流",
+      "score": -1.0,
+      "companies": [
+        "美光"
+      ],
+      "source": "ptt.cc",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0ybkN4dHJXVU5WQ3pENEpXUUtMamVoQzFpdTVzaWdwMkkxSGNvT2pPWmh0Tm5XVndNaDRJNGNTbmpKalgxMW9PNW5nQW5IaEREVlNLSXMxWjloTlFtR2xKQkFB?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-f846df6c3f53",
+      "date": "2026-12-18",
+      "time": "20:00",
+      "added_at": "2026-12-19 02:28",
+      "title": "台股連三漲投資人盯緊兩大指標",
+      "summary": "台股本周連三漲！林昌興剖析年終前「反彈格局」：投資人可盯緊2大指標 | 徐莉雯 | 新聞",
+      "rationale": "台股反彈反映市場情緒，但無直接AI產業數據支持",
+      "category": "財報與資金流",
+      "score": 0.1,
+      "companies": [],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9TN3EtZjA5ek1qSGRzMV9rYUQyNFBGQUMtQllGVHRSQ0pSTkc1RVJ1NVVaUmtoRHRUMkVKcnhMNmV3TlNDZXhrS24zMzUyQQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -2089,21 +2121,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-5c21c6ae761d",
-      "date": "2026-12-17",
-      "time": "18:02",
-      "added_at": "2026-12-17 19:00",
-      "title": "AI半導體領漲美股反彈",
-      "summary": "【美股盤前】AI半導體領漲美股，感恩節以來最強反彈誰受惠？（2026.12.17）",
-      "rationale": "AI半導體領漲且為強反彈，反映市場信心，利多產業與股價",
-      "category": "財報與資金流",
-      "score": 0.9,
-      "companies": [],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU09kR1ZKV1BNeGcwRVZxXzBmbkxjR1pZQ3p1ZjZVYmUtWnp1dGJXTjNyQmZ3NUtHZHBnTTNJdzY2Smp2dEJXUkR0TDZ6UmJGdjJPWkh2djFfM0w5VXFrRndKbURzaDY1SXBPT1dYbW9PNFhkMWU3UU1waXFlZng2cHRoZDE1Q3N5YXgyMmFB?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ff95668913c8",
       "date": "2026-12-17",
       "time": "01:33",
@@ -2631,21 +2648,6 @@
       ],
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWXJmOWNzWHpZOE9uMXYyaC1tT3pvcENGUWZ6R1pnRXhBVkI3azFUVUFMYmN6aGZlUjZ5eXBxU3lEX09ZWktqd0NDUF8yT0I1eWs4bnFId1VldjE1Q1hjWWwtRTlCNzNsa1FpN0NhWllocFdKTndMM0NiOTVpN2ZodXVZajBJcDc2QTdGNTBNWVpuN1loQmhFSQ?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-8cecf1d23007",
-      "date": "2026-12-16",
-      "time": "02:13",
-      "added_at": "2026-12-16 23:28",
-      "title": "AI焊接新創砸1.5億美元擴產，五年創750職缺",
-      "summary": "AI焊接新創砸1.5億美元擴產 Path Robotics五年內在美創750職缺",
-      "rationale": "AI應用擴產，顯示產業投資擴張，利多AI相關股",
-      "category": "財報與資金流",
-      "score": 0.8,
-      "companies": [],
-      "source": "品傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9SSkpRR2RfZmE0R05SWXRISHVCZkdVMlVCXy1Oc2NxVS1saGF0ekI3NTJOYVJUcFFCRzMtanJoOG9aODR6dVp5RlR3NjMzc1U?oc=5",
       "judged_by": "model"
     },
     {
@@ -3294,94 +3296,94 @@
   "stance": {
     "tw": {
       "label": "中性偏多",
-      "text": "AI政策與應用落地增強，但財報與出貨風險分散，整體趨勢中性偏多"
+      "text": "台灣科技業受政策支持與AI應用推動，但部分財報與出貨問題影響整體表現"
     },
     "us": {
-      "label": "利多",
-      "text": "輝達出貨與政策支持強化，晶片產能調整與AI應用擴張帶動市場積極反應"
+      "label": "中性偏空",
+      "text": "美國晶片規制加嚴、出貨卡關與需求疲弱導致產業鏈承壓，雖有政策支持但實質影響明顯"
     }
   },
   "market": {
     "gold": {
-      "value": 3667.2,
+      "value": 3675.9,
       "unit": "美元／盎司",
-      "change7d": -0.61,
+      "change7d": -0.37,
       "series": [
         3689.6,
         3738.1,
         3638.8,
         3734.6,
-        3667.2
+        3675.9
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-19 01:16（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-19 02:29（台北時間）。"
     },
     "fx": {
-      "value": 33.075,
+      "value": 33.08,
       "unit": "新台幣／美元",
-      "change7d": 0.09,
+      "change7d": 0.11,
       "series": [
         33.044,
         33.055,
         33.104,
         33.067,
-        33.075
+        33.08
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-19 01:16（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-19 02:29（台北時間）。"
     }
   },
   "sectors": [
     {
       "name": "輝達",
-      "stance": "偏多",
-      "text": "出貨政策與時租模式推動需求，美國政府支持強化利多"
+      "stance": "分化",
+      "text": "出貨卡關與走私案衝擊，但時租模式與政策支持提供部分利多"
     },
     {
       "name": "台積電",
-      "stance": "偏空",
-      "text": "股價受美規制與出貨卡關影響，市場對產能壓力憂慮上升"
+      "stance": "偏多",
+      "text": "財報穩健且獲利擴張，AI晶片需求持續支撐表現"
     },
     {
       "name": "聯發科／博通",
       "stance": "中性",
-      "text": "無直接事件，未見出貨或政策明確影響"
+      "text": "無直接事件影響，未見重大財報或政策變化"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "中性偏多",
-      "text": "AI應用擴張帶動雲端需求，但無具體財報或政策支撐"
+      "text": "AI應用擴張帶動雲端需求，但無具體財報或政策強力支撐"
     },
     {
       "name": "AI／半導體、台灣科技基金",
-      "stance": "相對偏多",
-      "text": "資料中心建設與晶片政策推動，資金流入顯著"
+      "stance": "偏多",
+      "text": "資料中心建設與AI應用擴張帶動資金流入，政策與財報正面因素明顯"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性",
-      "text": "無明確事件，資金流動與產業動能未見明顯變化"
+      "text": "缺乏具體事件支持，資金流動與產業動能未見明顯變化"
     },
     {
       "name": "資安基金／ETF",
       "stance": "中性",
-      "text": "無直接相關事件，未見防詐或資安政策明確推動"
+      "text": "無直接相關事件，未見政策或財報影響"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性偏空",
-      "text": "科技股強彈反映利率影響緩和，高股息受壓"
+      "text": "科技股漲幅受供應鏈與需求因素影響，股息表現未見明顯支撐"
     }
   ],
   "watchlist": [
-    "輝達晶片出貨卡關與經銷商採購延長影響供應鏈穩定性",
-    "美光需求降溫與出口管制警示對AI半導體需求的持續壓力",
-    "中國國企使用輝達晶片引發的技術與政策風險擴張",
-    "台積電產能與美國規制變動對台灣半導體產業的實際影響",
-    "AI時租模式擴張反映市場對晶片使用彈性與成本的重視"
+    "輝達晶片出貨卡關與走私案持續影響市場信心",
+    "美光記憶體需求降溫對AI供應鏈的長期影響",
+    "台灣AI無人載具聯盟推動非紅供應鏈的實際成效",
+    "中國國企使用輝達晶片引發的技術與規制風險",
+    "外資資金流動與台股漲勢是否反映真實需求成長"
   ],
-  "market_updated_at": "2026-12-19 01:16",
-  "overview_updated_at": "2026-12-19 01:21",
+  "market_updated_at": "2026-12-19 02:29",
+  "overview_updated_at": "2026-12-19 02:31",
   "morning_report": {
     "date": "2026-12-18",
     "updated_at": "2026-12-18 07:44",
@@ -3477,7 +3479,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-19 01:16",
+    "updated_at": "2026-12-19 02:29",
     "date": "2026-12-17",
     "prev_days": 5,
     "history": [
@@ -3965,9 +3967,9 @@
     "verdict": "資金由玻璃陶瓷、其他電子、塑膠流出，轉向半導體、電腦週邊、電子通路；半導體成交占比升至 38.15%，較前5日平均增加 1.52 個百分點。",
     "source_label": "證交所類股成交量值（12/17 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-19 01:16",
+  "sector_rotation_updated_at": "2026-12-19 02:29",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-19 01:16",
+    "updated_at": "2026-12-19 02:29",
     "source_label": "12/18 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4092,7 +4094,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-19 01:16",
+  "tw_turnover_updated_at": "2026-12-19 02:29",
   "seen_events": [
     {
       "id": "rss-fa28778f30bd",
@@ -4644,6 +4646,18 @@
       "id": "rss-ptt-7b14217a2672",
       "k": "大肚山AI無人載具聯盟成軍打造非紅供應鏈",
       "t": "大肚山AI無人載具聯盟成軍打造非紅供應鏈",
+      "d": "2026-12-18"
+    },
+    {
+      "id": "rss-053cf35de4b3",
+      "k": "新聞開盤跳水10美光示警記憶體需求降溫看板Sto",
+      "t": "[新聞] 開盤跳水10％！美光示警記憶體需求降溫- 看板 Stock",
+      "d": "2026-12-18"
+    },
+    {
+      "id": "rss-f846df6c3f53",
+      "k": "台股本周連三漲林昌興剖析年終前反彈格局投資人可盯",
+      "t": "台股本周連三漲！林昌興剖析年終前「反彈格局」：投資人可盯緊2大指標 | 徐莉雯 | 新聞",
       "d": "2026-12-18"
     },
     {
