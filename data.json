@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-18 13:27",
+  "updated_at": "2026-12-18 14:13",
   "range": {
     "start": "2026/12/14",
     "end": "2026/12/18"
   },
-  "headline": "AI晶片需求強勁，台積電與輝達受惠，機器人與資料中心相關產業表現亮眼",
+  "headline": "台積電與AI概念股強勢走高，美政策與財報催化科技股反彈",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,70 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-c5a72dd7b591",
+      "date": "2026-12-18",
+      "time": "13:48",
+      "added_at": "2026-12-18 14:12",
+      "title": "台積電收漲至2125元",
+      "summary": "台股漲幅收斂 台積電收漲35元至2125元",
+      "rationale": "台積電作為AI核心供應商，股價上漲反映市場對AI需求信心",
+      "category": "財報與資金流",
+      "score": 1.0,
+      "companies": [
+        "台積電"
+      ],
+      "source": "Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOdTcyQjA4XzdrQjczVGFtT1dXMkhuVnhmUFNDX2VBRUl3U2FDaEpld25pX2dsLVBNSmhoN2dhc0lIZWExLXAzamZJN3IwaEtaVmxUMExDSldDVWthWFg2Nkx0TWZJdWFKSkVydmJxbmFuZTVacHNQZXJPOVZ6ZkREdVEtRHR0YXRUQmY5clNDYWVRX0RzaVVnYV93amN5LVg0OUVtTTV5RnZCS1prNDcyYVY5QXh0Q2ZFWmp0c21XdXZIcmdpQTdtaWVueFU5SEJWZlpydHBBMVJXbmwxOGh3aE9DOTJMMXc4dDVISUtkSGJFUFdySWZjMUdCZ2RHa1pOeFVmOA?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-938409a37407",
+      "date": "2026-12-18",
+      "time": "12:42",
+      "added_at": "2026-12-18 14:12",
+      "title": "鴻海晶片失竊案影響有限",
+      "summary": "鴻佰爆晶片失竊案 法人評估鴻海營運影響有限、長線仍看好",
+      "rationale": "晶片失竊屬個案，法人評估營運影響有限，未經證實",
+      "category": "財報與資金流",
+      "score": 0.1,
+      "companies": [
+        "鴻海"
+      ],
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54VHNPdlEya2g0YnRPdUpKRHlnZXA3S3NXV2RtcWtFcHVyOVV6N0xiS09IdmZNeXIxSGFrazJPbHNXcVd3Z043NVNCbDhIelF1UTQzSTBIbnRIZ9IBX0FVX3lxTFBMTmhkbi1pbEF5UzJ6VVBaeFpudHkzUFFNdHhZdGdOMjkwMk9oTWJPWFpQa0lmM25PeGVQZ2ZpWThhSXZNeEVnWXJ2cERiM3R2NUgzYXRfMkhsMEtfb1JR?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-102d903518d8",
+      "date": "2026-12-18",
+      "time": "09:42",
+      "added_at": "2026-12-18 14:12",
+      "title": "權值股走升大盤漲千點",
+      "summary": "〈台股開盤〉權值股走升+營建股雀躍吸人氣 大盤一度譜千點漲點",
+      "rationale": "權值股上漲帶動市場氣氛，反映整體資金流向積極",
+      "category": "重大政治人物與政策",
+      "score": 0.5,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1hTjFiOWx3Y3pmY2licXhuSnhCUjVjV2NfV3g0ZHBUUGJNcDdCZDdrSGl6N0FrenJwdWhQQkdWT2I2TnMweUdZRUk2WmZxMFltTTNJ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-7b20b7533a2e",
+      "date": "2026-12-18",
+      "time": "11:48",
+      "added_at": "2026-12-18 14:12",
+      "title": "AI泡沫破滅引發市場憂慮",
+      "summary": "AI泡沫破滅之日3／AI若讓經濟衰退、市場暴跌 各國央行能再出面救火嗎？",
+      "rationale": "AI導致經濟衰退風險上升，引發市場恐慌與利空情緒",
+      "category": "各國金融體系",
+      "score": -1.5,
+      "companies": [],
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpUWVvblUwemo5ako0UzlXNzlWZGFxLTZSQkJHN1YyRHBBRlhMM2dwMG1EM3FQRE53cVlGUTIyaUNmeFZpMmhqblJrcFpXOW53Nm4wMXFDZUIycFJSYUk4T2d30gFiQVVfeXFMUGlRZW9uVTB6ajlqSjRTOVc3OVZkYXEtNlJCQkc3VjJEcEFGWEwzZ3AwbUQzcVBETndxWUZRMjJpQ2Z4VmkyaGpuUmtwWlc5bnc2bjAxcUNlQjJwUlJhSThPZ3c?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-fe74079c2dc7",
       "date": "2026-12-18",
@@ -53,18 +117,20 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-8f52a8e36dc3",
+      "id": "rss-6ec587153ac9",
       "date": "2026-12-18",
-      "time": "12:12",
+      "time": "12:08",
       "added_at": "2026-12-18 13:27",
-      "title": "高盛警告通膨抑制降息延後",
-      "summary": "「聯準會看跌選擇權」不靈了！高盛警告：通膨未明顯降溫前 Fed難降息撐美股",
-      "rationale": "通膨延緩降息影響AI企業資金成本，未經證實",
-      "category": "各國金融體系",
-      "score": 0.1,
-      "companies": [],
-      "source": "Yahoo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxOakpXSmNObFdhQ0phR2ctdC1aMzV5RXRBVjhJbHFTTVdSMjBCejNHWHl5eUt2ZEY2RFR1QlJfNmMyZjJTcXYwTHRZREJnc21HYmRGNVl1bFVFb0otN3ljWE83Y2xFRS00SklvRlhIRUg3S1FXZ1NmdU5ibktISTdzRFpXU1V1cVVIS2d1OURzMmR5Y0xVdkwxbEl0Vmw2TkdNT29laUxOOVhuOFRzWEFmcHpMbWxEeWt6NDV5ZHBhMFRyQ2R4SGRiSlk5QzNlRHVxU01jMXVMQTQ4aHNTdEVwbjBlaTBXUlExanBvTm5LNEkzbHRuTW5vZHZVY3ZROWpaZTQ2dVFmLXlZcHF4Uy1YMzNiUjlIOFR4UzltNW1aREl2RFFTTXI5S3EwdTR6eGkwbzM1WUExRThaTnZkUjJBcUNNQ09zbWM2UmlqYjFzbU1odFhjbUUxS0k3NERVZVhhMjFEdVFEbWNuSlhlanJhbE12WE55OHJjczA3eXh4MHVfSk94NHJ6ekVVRmk5SllOdkhDT3lzZXRNRVVhd1lqV19CcnRzeVEwM2tCYi1CamhQV3lpSzAySENrUEcyNlMzSVYw?oc=5",
+      "title": "輝達晶片走私案衝突國家利益",
+      "summary": "季凡觀點：輝達晶片走私案，當企業利益與國家利益產生衝突 | 季凡 | 財經",
+      "rationale": "企業走私晶片觸發出口管制升級，未經證實，政治壓力升高，利空AI產業與相關股票",
+      "category": "重大政治人物與政策",
+      "score": -1.5,
+      "companies": [
+        "輝達"
+      ],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE02WEM1dXoxdXlQc0kyVFkyWFdXbHBCWkV3QUhUcDZ4NXhsalIxR3dxOHpMbFh5QWJuQ3loeEJpU0hqSTBVaU5JX2Y5aU1yZw?oc=5",
       "judged_by": "model"
     },
     {
@@ -83,38 +149,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-82e120600a59",
-      "date": "2026-12-18",
-      "time": "10:01",
-      "added_at": "2026-12-18 13:27",
-      "title": "油價上漲助AI產業能源需求",
-      "summary": "【即時新聞】波灣油輪遇襲推升油價大漲4%，AI熱潮帶動那斯達克(IXIC)撐能源需求-川爺講美股",
-      "rationale": "油價上漲提升運輸與運算成本，間接支持AI產業能源需求，未經證實",
-      "category": "重大政治人物與政策",
-      "score": 0.6,
-      "companies": [],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOXUtZnpLVUY5VTlldjN1eHNqMVVTU1Nqa2Q5LWNlZ0owTm1yTEFfUUdEbjRMSmd6aWFDZWRRczFWQnNPSUQzSnVuRkRkVDA5OWVRUGdTR3NOTExOOEVKZFgzSTROb1dfbTZEY3lnTTh4NmlRZDR3NlJaUGdtaG5CRnpEUQ?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-6ec587153ac9",
-      "date": "2026-12-18",
-      "time": "12:08",
-      "added_at": "2026-12-18 13:27",
-      "title": "輝達晶片走私案衝突國家利益",
-      "summary": "季凡觀點：輝達晶片走私案，當企業利益與國家利益產生衝突 | 季凡 | 財經",
-      "rationale": "企業走私晶片觸發出口管制升級，未經證實，政治壓力升高，利空AI產業與相關股票",
-      "category": "重大政治人物與政策",
-      "score": -1.5,
-      "companies": [
-        "輝達"
-      ],
-      "source": "風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE02WEM1dXoxdXlQc0kyVFkyWFdXbHBCWkV3QUhUcDZ4NXhsalIxR3dxOHpMbFh5QWJuQ3loeEJpU0hqSTBVaU5JX2Y5aU1yZw?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-821eade76faf",
       "date": "2026-12-18",
       "time": "06:40",
@@ -127,6 +161,21 @@
       "companies": [],
       "source": "富途牛牛",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRnBGZnNuNUZUOVhhZDA3VFhtTXhyVm10MFdRTnYwOHdpZXE2ZFJKdFB1bGlEVnVLZUd2V3JEZkp4alpNYV94REtxazJZOXZyRzJkTDJ0OXpNd09TdWx1LTFSM2VpbWN6QVhwMGljVmhDZGhudTRHOE0wQXE4ZXBnQ3BvUmdPandKclpLZWlXcG9EdGhlN0lwZzJwaG9JeUZtTTB4WS1CLThTSV90VDVHdWhaZDlfZw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-8f52a8e36dc3",
+      "date": "2026-12-18",
+      "time": "12:12",
+      "added_at": "2026-12-18 13:27",
+      "title": "高盛警告通膨抑制降息延後",
+      "summary": "「聯準會看跌選擇權」不靈了！高盛警告：通膨未明顯降溫前 Fed難降息撐美股",
+      "rationale": "通膨延緩降息影響AI企業資金成本，未經證實",
+      "category": "各國金融體系",
+      "score": 0.1,
+      "companies": [],
+      "source": "Yahoo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxOakpXSmNObFdhQ0phR2ctdC1aMzV5RXRBVjhJbHFTTVdSMjBCejNHWHl5eUt2ZEY2RFR1QlJfNmMyZjJTcXYwTHRZREJnc21HYmRGNVl1bFVFb0otN3ljWE83Y2xFRS00SklvRlhIRUg3S1FXZ1NmdU5ibktISTdzRFpXU1V1cVVIS2d1OURzMmR5Y0xVdkwxbEl0Vmw2TkdNT29laUxOOVhuOFRzWEFmcHpMbWxEeWt6NDV5ZHBhMFRyQ2R4SGRiSlk5QzNlRHVxU01jMXVMQTQ4aHNTdEVwbjBlaTBXUlExanBvTm5LNEkzbHRuTW5vZHZVY3ZROWpaZTQ2dVFmLXlZcHF4Uy1YMzNiUjlIOFR4UzltNW1aREl2RFFTTXI5S3EwdTR6eGkwbzM1WUExRThaTnZkUjJBcUNNQ09zbWM2UmlqYjFzbU1odFhjbUUxS0k3NERVZVhhMjFEdVFEbWNuSlhlanJhbE12WE55OHJjczA3eXh4MHVfSk94NHJ6ekVVRmk5SllOdkhDT3lzZXRNRVVhd1lqV19CcnRzeVEwM2tCYi1CamhQV3lpSzAySENrUEcyNlMzSVYw?oc=5",
       "judged_by": "model"
     },
     {
@@ -688,21 +737,6 @@
       ],
       "source": "鉅亨號",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE43MEd1djJjbFltVWZFSmZoZlp4ZnVScWJIZVJGeU0xWGJWVHktbExmSlpkWldjdEFNblJPUzRtbEdwSHlQaFc4Uw?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-1990c22b37b1",
-      "date": "2026-12-17",
-      "time": "18:22",
-      "added_at": "2026-12-18 13:27",
-      "title": "台股注意股標準放寬",
-      "summary": "台股注意股標準18日再放寬 金管會估權值股落入次數減9成",
-      "rationale": "放寬注意股標準可能導致資金流動性擴張，反映信用風險上升",
-      "category": "各國金融體系",
-      "score": -0.5,
-      "companies": [],
-      "source": "經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdGJPSy1OZ2EyNDltY1NraG9DaXJiMDcydzluUUdxT1loX3lBazR2d2hkR3NSQVV3eklzWTlNRXZwRmVtRmFMdzQwc0k0UUlRVlhvN1hXME5VOV9QUFMwZ2VURTZxNW44XzBxU0NJTGlxRWxFUzNvU3cxRE1SWjEzd1RnLVhUcGhudWQtc3prQzXSAV9BVV95cUxPSnM0c1ppTEFKSmc2MUZ2LUhoVEJ4djNoUGtLQXlLbnk1V1NKaGRLRHNONEtZejRVaTdWY0N5dUdIU3Z0UnBPUjNHbnN5RXhFOGVGOFNOQVNEel9oVW5vUQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -2316,21 +2350,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-93d4f9b91d07",
-      "date": "2026-12-16",
-      "time": "14:23",
-      "added_at": "2026-12-16 23:28",
-      "title": "G20討論AI監管與對華態度",
-      "summary": "G20峰會落幕：俄烏戰爭、黃仁勳、高市早苗對華表態與AI監管等六大看點",
-      "rationale": "略偏空：G20討論AI監管增加政策不確定性，對華態度分歧亦壓抑供應鏈信心。",
-      "category": "重大政治人物與政策",
-      "score": -0.2,
-      "companies": [],
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2VXpjUmcwSW9hbnk4S1JFZGZhaHpHRExIODloYVlERlFuemdGNkZKRzVpSzNLSWdScEtWTmtuT0pmd1ltX3lwYUQyVWx1RHRvTnkwaDJDS3RkN0dsVnRRVVk4N1VxWVXSAWxBVV95cUxQdXduMHZSbGtpQVlMaDNPcTU5ekhGUzBjdERENjhCU01sUkVJNWdRUEVONTBDcFZYN3o3bVhMTjY1c05JNHFtUk5GdW5vSkpnQWlZX0c5clJEMFF1bDlUMjZUaGVkZXRSMGYza3U?oc=5",
-      "judged_by": "muse"
-    },
-    {
       "id": "rss-b663c976a47b",
       "date": "2026-12-16",
       "time": "19:18",
@@ -2589,20 +2608,6 @@
       "companies": [],
       "source": "LINE TODAY",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OZjhKNVE5U01QWDJDSmZhSUo4aHZIeW1SZFJ1Nm1uNEVWUjBhdXR0QkhRbHBQNW9LSng0TVFFa1lJMlE5ckZ3VGRQYS13UmRKS0RyRENR?oc=5"
-    },
-    {
-      "id": "rss-901ee3931f07",
-      "date": "2026-12-16",
-      "time": "01:52",
-      "added_at": "2026-12-16 15:27",
-      "title": "AI驅動半導體連六季創高，2026衝1.9兆美元",
-      "summary": "研調指AI驅動全球半導體連六季創高，2026年總營收衝1.9兆美元。",
-      "rationale": "利多：產業營收連續創高顯示AI需求基本面仍強，支撐晶片與供應鏈中長期展望。",
-      "category": "財報與資金流",
-      "score": 1.2,
-      "companies": [],
-      "source": "LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ydXBhYkZjc1Y5NzRXc2I4akJlengwSkUxTk94dm5US3pPZWMxRjM0aG1pZ0VDcmg0UnlrNUV0cUVFU0Z3M1hWOVhONHF6SXYtTjBRLVh3?oc=5"
     },
     {
       "id": "rss-2eae5f75a9f6",
@@ -3243,94 +3248,94 @@
   "stance": {
     "tw": {
       "label": "利多",
-      "text": "台股反彈至4萬點，台積電漲幅顯著，資金回流AI科技股，反映市場對半導體與AI應用的持續信心"
+      "text": "台積電財報亮眼、AI概念股需求旺盛，外資雖拋售但市場信心強，台股反彈至4萬點，資金回流科技業。"
     },
     "us": {
       "label": "利多",
-      "text": "輝達晶片需求超預期，AI資料中心營收優於預期，美國半導體類股漲幅顯著，顯示AI產業動能強勁"
+      "text": "美推晶片產能移台、AI資料中心營收優於預期，半導體類股漲幅顯著，高階晶片技術轉移限制強化產業布局。"
     }
   },
   "market": {
     "gold": {
-      "value": 3692.0,
+      "value": 3690.5,
       "unit": "美元／盎司",
-      "change7d": 0.07,
+      "change7d": 0.02,
       "series": [
         3689.6,
         3738.1,
         3638.8,
         3734.6,
-        3692.0
+        3690.5
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-18 12:48（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-18 14:13（台北時間）。"
     },
     "fx": {
-      "value": 33.136,
+      "value": 33.117,
       "unit": "新台幣／美元",
-      "change7d": 0.28,
+      "change7d": 0.22,
       "series": [
         33.044,
         33.055,
         33.104,
         33.067,
-        33.136
+        33.117
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-18 12:48（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-18 14:13（台北時間）。"
     }
   },
   "sectors": [
     {
       "name": "輝達",
       "stance": "偏多",
-      "text": "H200晶片流入台灣，美國限制對華技術轉移，市場看好其AI晶片需求"
+      "text": "美對華晶片管制加嚴，H200流入台灣，且AI需求強勁，雖有危機訊息，整體仍被看好。"
     },
     {
       "name": "台積電",
       "stance": "偏多",
-      "text": "AI紅利延至2029年，台股大幅上漲，資金持續流入，顯示長期成長動能"
+      "text": "財報顯示AI紅利延至2029年，台股漲勢強勁，ADR與股價同步上揚，資金持續流入。"
     },
     {
       "name": "聯發科／博通",
       "stance": "中性偏多",
-      "text": "無直接事件支持，但AI需求上升間接利多，尚未有明確財報或政策推動"
+      "text": "AI供應鏈洗牌中，南亞科與鴻海廣達受重視，聯發科未直接提及，影響有限。"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "中性",
-      "text": "無直接相關事件，AI研發進度雖被提及，但未見明確營收或政策支持"
+      "text": "無直接財報或政策支持，AI雲端需求雖存在，但未見具體動能。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "機器人概念股漲停，資金回流AI賽道，反映市場對未來需求的積極評價"
+      "text": "機器人與AI概念股多檔漲停，資金回流，供應鏈獲利洗牌關鍵在南亞科與鴻海廣達。"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性",
-      "text": "無直接事件，雖有資金回流，但未見具體中小型企業表現或訂單支持"
+      "text": "無明確事件支持，資金流向大廠，中小型基金未見明顯動能。"
     },
     {
       "name": "資安基金／ETF",
       "stance": "中性",
-      "text": "無相關事件，未見資安或晶片安全政策變動或資金流動數據"
+      "text": "無相關事件觸發，資安議題未被提及，市場關注點集中於AI與半導體。"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性偏空",
-      "text": "升息環境影響利率環境，高股息標的受壓，但無明確資金流出數據"
+      "text": "市場資金轉向成長股，高股息基金受壓，缺乏政策或財報支持。"
     }
   ],
   "watchlist": [
-    "輝達H200晶片在台市場擴張，反映AI晶片供應鏈佈局趨勢",
-    "台積電AI紅利延至2029年，顯示長期技術優勢持續被市場認可",
-    "機器人概念股漲停反映2027年需求，資金持續流入相關產業",
-    "輝達季報遲交與內部危機引發關注，需觀察其財務穩定性",
-    "美國對華晶片技術限制加嚴，可能影響台灣半導體出口結構"
+    "輝達晶片外流事件持續受關注，美對華技術管制加嚴，影響台灣晶片供應鏈安全。",
+    "台積電AI紅利延至2029年，顯示長期技術優勢，將持續吸引資金。",
+    "AI供應鏈獲利洗牌，南亞科與鴻海廣達成關鍵，需觀察其營收與訂單動態。",
+    "美推晶片產能移台50%，台灣半導體產業國際布局進一步強化。",
+    "輝達季報變調與內部危機，需留意其供應鏈穩定性與客戶訂單變化。"
   ],
-  "market_updated_at": "2026-12-18 12:48",
-  "overview_updated_at": "2026-12-18 12:52",
+  "market_updated_at": "2026-12-18 14:13",
+  "overview_updated_at": "2026-12-18 14:17",
   "morning_report": {
     "date": "2026-12-18",
     "updated_at": "2026-12-18 07:44",
@@ -3426,7 +3431,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-18 12:48",
+    "updated_at": "2026-12-18 14:13",
     "date": "2026-12-17",
     "prev_days": 5,
     "history": [
@@ -3914,21 +3919,21 @@
     "verdict": "資金由玻璃陶瓷、其他電子、塑膠流出，轉向半導體、電腦週邊、電子通路；半導體成交占比升至 38.15%，較前5日平均增加 1.52 個百分點。",
     "source_label": "證交所類股成交量值（12/17 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-18 12:48",
+  "sector_rotation_updated_at": "2026-12-18 14:13",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-18 12:48",
-    "source_label": "12/17 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
+    "updated_at": "2026-12-18 14:13",
+    "source_label": "12/18 盤後成交金額排名（上市，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
         "code": "2330",
         "name": "台積電",
         "market": "上市",
         "is_etf": false,
-        "value_yi": 710.1,
-        "close": 2090.0,
-        "change": 70.0,
-        "chg_pct": 3.47,
-        "volume_lots": 34042,
+        "value_yi": 1040.5,
+        "close": 2125.0,
+        "change": 35.0,
+        "chg_pct": 1.67,
+        "volume_lots": 48878,
         "industry": "半導體"
       },
       {
@@ -3936,95 +3941,23 @@
         "name": "聯發科",
         "market": "上市",
         "is_etf": false,
-        "value_yi": 379.3,
-        "close": 3610.0,
-        "change": 100.0,
-        "chg_pct": 2.85,
-        "volume_lots": 10494,
+        "value_yi": 352.0,
+        "close": 3630.0,
+        "change": 20.0,
+        "chg_pct": 0.55,
+        "volume_lots": 9635,
         "industry": "半導體"
-      },
-      {
-        "code": "3661",
-        "name": "世芯-KY",
-        "market": "上市",
-        "is_etf": false,
-        "value_yi": 343.9,
-        "close": 4480.0,
-        "change": -15.0,
-        "chg_pct": -0.33,
-        "volume_lots": 7382,
-        "industry": "半導體"
-      },
-      {
-        "code": "3443",
-        "name": "創意",
-        "market": "上市",
-        "is_etf": false,
-        "value_yi": 232.2,
-        "close": 6895.0,
-        "change": 290.0,
-        "chg_pct": 4.39,
-        "volume_lots": 3319,
-        "industry": "半導體"
-      },
-      {
-        "code": "2313",
-        "name": "華通",
-        "market": "上市",
-        "is_etf": false,
-        "value_yi": 200.7,
-        "close": 186.0,
-        "change": 12.0,
-        "chg_pct": 6.9,
-        "volume_lots": 110969,
-        "industry": "電子零組件"
       },
       {
         "code": "3037",
         "name": "欣興",
         "market": "上市",
         "is_etf": false,
-        "value_yi": 185.0,
-        "close": 656.0,
-        "change": 59.0,
-        "chg_pct": 9.88,
-        "volume_lots": 28436,
-        "industry": "電子零組件"
-      },
-      {
-        "code": "2383",
-        "name": "台光電",
-        "market": "上市",
-        "is_etf": false,
-        "value_yi": 170.6,
-        "close": 4010.0,
-        "change": 235.0,
-        "chg_pct": 6.23,
-        "volume_lots": 4236,
-        "industry": "電子零組件"
-      },
-      {
-        "code": "2408",
-        "name": "南亞科",
-        "market": "上市",
-        "is_etf": false,
-        "value_yi": 168.5,
-        "close": 317.5,
-        "change": 17.5,
-        "chg_pct": 5.83,
-        "volume_lots": 53618,
-        "industry": "半導體"
-      },
-      {
-        "code": "2327",
-        "name": "國巨*",
-        "market": "上市",
-        "is_etf": false,
-        "value_yi": 160.7,
-        "close": 351.0,
-        "change": 14.5,
-        "chg_pct": 4.31,
-        "volume_lots": 46375,
+        "value_yi": 306.4,
+        "close": 633.0,
+        "change": -23.0,
+        "chg_pct": -3.51,
+        "volume_lots": 47273,
         "industry": "電子零組件"
       },
       {
@@ -4032,14 +3965,86 @@
         "name": "南亞",
         "market": "上市",
         "is_etf": false,
-        "value_yi": 153.8,
-        "close": 215.5,
-        "change": 19.5,
-        "chg_pct": 9.95,
-        "volume_lots": 73187,
+        "value_yi": 246.2,
+        "close": 197.0,
+        "change": -18.5,
+        "chg_pct": -8.58,
+        "volume_lots": 119789,
         "industry": "塑膠"
+      },
+      {
+        "code": "2408",
+        "name": "南亞科",
+        "market": "上市",
+        "is_etf": false,
+        "value_yi": 228.3,
+        "close": 289.0,
+        "change": -28.5,
+        "chg_pct": -8.98,
+        "volume_lots": 76150,
+        "industry": "半導體"
+      },
+      {
+        "code": "3661",
+        "name": "世芯-KY",
+        "market": "上市",
+        "is_etf": false,
+        "value_yi": 215.4,
+        "close": 4585.0,
+        "change": 105.0,
+        "chg_pct": 2.34,
+        "volume_lots": 4643,
+        "industry": "半導體"
+      },
+      {
+        "code": "6213",
+        "name": "聯茂",
+        "market": "上市",
+        "is_etf": false,
+        "value_yi": 192.0,
+        "close": 471.0,
+        "change": -46.0,
+        "chg_pct": -8.9,
+        "volume_lots": 38796,
+        "industry": "電子零組件"
+      },
+      {
+        "code": "2891",
+        "name": "中信金",
+        "market": "上市",
+        "is_etf": false,
+        "value_yi": 186.2,
+        "close": 52.8,
+        "change": -1.8,
+        "chg_pct": -3.3,
+        "volume_lots": 347697,
+        "industry": "金融保險"
+      },
+      {
+        "code": "3443",
+        "name": "創意",
+        "market": "上市",
+        "is_etf": false,
+        "value_yi": 184.9,
+        "close": 6760.0,
+        "change": -135.0,
+        "chg_pct": -1.96,
+        "volume_lots": 2698,
+        "industry": "半導體"
+      },
+      {
+        "code": "6669",
+        "name": "緯穎",
+        "market": "上市",
+        "is_etf": false,
+        "value_yi": 181.6,
+        "close": 1600.0,
+        "change": 35.0,
+        "chg_pct": 2.24,
+        "volume_lots": 11231,
+        "industry": "電腦及週邊設備"
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-18 12:48"
+  "tw_turnover_updated_at": "2026-12-18 14:13"
 }
