@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 20:51",
+  "updated_at": "2026-12-18 21:41",
   "range": {
     "start": "2026/12/14",
     "end": "2026/12/18"
@@ -14,6 +14,119 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-8fc9e023a9df",
+      "date": "2026-12-18",
+      "time": "06:29",
+      "added_at": "2026-12-18 21:41",
+      "title": "台積電非首選聯發科受看好",
+      "summary": "台股翻身戰3／台積電竟不是首選！連乾文更看好聯發科 背後原因曝",
+      "rationale": "聯發科獲看好反映市場對本土AI芯片替代的期待，屬微幅利多",
+      "category": "財報與資金流",
+      "score": 0.1,
+      "companies": [
+        "台積電",
+        "聯發科"
+      ],
+      "source": "鏡週刊Mirror Media",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DeGozZm9wTWdyeFV2LUcyb3FHcDBNV2o2UTFMQ1dTcHRmSHNiaEl4Q0tuakZST3hZTDZ0V25aR0R6LTV3RlQ5aXFya3ZuZ3ZVdjFhajhwYnFkSXhDaDFoUDJtRThmUQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-2488002ee159",
+      "date": "2026-12-18",
+      "time": "21:23",
+      "added_at": "2026-12-18 21:41",
+      "title": "盧特尼克聽證後輝達飆12% 黃仁勳過關",
+      "summary": "盧特尼克聽證後輝達飆近12% 黃仁勳過關了嗎？",
+      "rationale": "黃仁勳過關顯示AI供應鏈受政策認可，利多產業信心",
+      "category": "重大政治人物與政策",
+      "score": 1.5,
+      "companies": [
+        "輝達"
+      ],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84VEZXYjNhZnJlcVFoUW9uUDYtSmNWVkc5cTF1dV95TmVvWmd4YkNobloyVFBHc1N6V3hETlFwMnlPSmFRYTF1eURNWGF3Sm8?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-68436c2b45ea",
+      "date": "2026-12-18",
+      "time": "06:51",
+      "added_at": "2026-12-18 21:41",
+      "title": "美光財測不達預期AI行情後失望",
+      "summary": "AI 行情推升後，美光財測令投資人失望｜Bloomberg Businessweek",
+      "rationale": "AI需求推升下財測落空，顯示供應鏈擴張風險，利空產業信心",
+      "category": "財報與資金流",
+      "score": -0.5,
+      "companies": [
+        "美光"
+      ],
+      "source": "BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfVmZqRDV3ODJyUzNWc0l0WU1JWFZ5TDg5VG9QV0p3WXNtRTNDUFRiNTNDUTRXUHllaVQxc1NEWUJCMjJSaWJRYmRhQUFSck9YcTZoOF9hbDhhM1gybDJIaGQ3NA?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-1f4e1a6426c4",
+      "date": "2026-12-18",
+      "time": "18:15",
+      "added_at": "2026-12-18 21:41",
+      "title": "台股3天拉逾4500點年底看4萬2",
+      "summary": "台股3天狂拉逾4,500點！郭哲榮：34,847恐成一年低點 年底看4萬2起跳",
+      "rationale": "台股大幅上揚反映市場對AI相關科技股的資金流入，利多產業整體氛圍",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [],
+      "source": "聯合新聞網",
+      "url": "https://udn.com/news/story/12806/9948514",
+      "ptt_push": "57",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-5eaf6f10cf52",
+      "date": "2026-12-18",
+      "time": "03:22",
+      "added_at": "2026-12-18 21:41",
+      "title": "美國劃定AI晶片出口紅線限轉移",
+      "summary": "美國財長劃定對華AI晶片出口紅線 限制高階技術轉移",
+      "rationale": "限制高階技術轉移將衝擊華人AI產業供應鏈，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -1.5,
+      "companies": [],
+      "source": "Singtaousa",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaHotc2w5NGRaNFZfTFB5d21CU1ZEcVJ4cV9CN1Nab0RYM2ZwU2ZhTnR4LUltYlFhaUY5NnBpQ0RtZ0d0eFVDcXNKSnpyQjl1NF9sNHd5Q0s0aEVXclVTb1M5TTdLazMwVTFhWHUybHVJZGl4UzU4WF84cm4tMzZ3bU5CNA?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-8b035e4a7c45",
+      "date": "2026-12-18",
+      "time": "20:25",
+      "added_at": "2026-12-18 21:41",
+      "title": "AI替核電背書被指反智投機",
+      "summary": "賴清德刪除「非核家園」 蔡英文辦公室主任開火：拿AI替核電背書是反智、投機 | 劉庭宇 | 新聞",
+      "rationale": "AI被用於政治背書引發反智質疑，可能增加出口管制壓力，未經證實",
+      "category": "AI 資料中心建設",
+      "score": -0.5,
+      "companies": [],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1jT25TU01XT1ZhWkwydFdFUlh0Rzk4dF9xNDd3Yzk1c0o2Xy1sN3lTekdUczBFMHlaUkRhVjVTSlNoZ1NDeWJZWGtrdWcydw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-29231cba6f1d",
+      "date": "2026-12-18",
+      "time": "09:37",
+      "added_at": "2026-12-18 21:41",
+      "title": "外媒盤點AI翻車5大事件黃仁勳入列",
+      "summary": "2026回顧／外媒盤點AI翻車5大事件黃仁勳也入列| 新趨勢",
+      "rationale": "黃仁勳被列為AI翻車事件，反映技術風險，未經證實",
+      "category": "其他",
+      "score": -0.8,
+      "companies": [],
+      "source": "newsworld.com.tw",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WYm41bE9mNHREMmdiekYwQUNDb0xtdWVqRERxYTd3QzBGTlJHRnVwMnYwNUo5U3pSb050N1VIaU1BWm1kTURBTVVTeHRObUM0OG5FYTR3OHhLdw?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-ptt-b2ef44421dd1",
       "date": "2026-12-18",
@@ -51,18 +164,20 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-7360dcb82c37",
+      "id": "rss-6058871b38bd",
       "date": "2026-12-18",
-      "time": "18:14",
+      "time": "17:17",
       "added_at": "2026-12-18 20:50",
-      "title": "日央行升息影響外資資金流向",
-      "summary": "日元不再那麼甜了？日央行升息至1.5% 貝萊德解析弱日元3大關鍵",
-      "rationale": "日元升息可能增加海外資金成本，不利AI企業外資進場",
-      "category": "各國金融體系",
-      "score": -0.1,
-      "companies": [],
+      "title": "華碩強調合規並擴張AI機器人商機",
+      "summary": "華碩胡書賓重申遵守BIS合法合規 領軍逾300家台廠搶攻實體AI機器人商機",
+      "rationale": "台廠搶攻實體AI機器人市場，顯示產業擴產與需求成長",
+      "category": "重大政治人物與政策",
+      "score": 0.8,
+      "companies": [
+        "華碩"
+      ],
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BTzRXTmcxdUdVdXhzLTRXY0RIWFBiellsRHVBYWN3UmJybWNaTzZHTmRBRzBfRG5RVDhZdXdPam9tLVc0ZnhmVGNiOFE2QWM?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9McXhyNS1oakJxOHJNbXZpNk40aUVtUEpKVWVpODBlV083d2hibGdRNnZQa3MyczlBVUFtME43cEZWODF3TDl0TGQxOGdsZE0?oc=5",
       "judged_by": "model"
     },
     {
@@ -81,20 +196,18 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-6058871b38bd",
+      "id": "rss-7360dcb82c37",
       "date": "2026-12-18",
-      "time": "17:17",
+      "time": "18:14",
       "added_at": "2026-12-18 20:50",
-      "title": "華碩強調合規並擴張AI機器人商機",
-      "summary": "華碩胡書賓重申遵守BIS合法合規 領軍逾300家台廠搶攻實體AI機器人商機",
-      "rationale": "台廠搶攻實體AI機器人市場，顯示產業擴產與需求成長",
-      "category": "重大政治人物與政策",
-      "score": 0.8,
-      "companies": [
-        "華碩"
-      ],
+      "title": "日央行升息影響外資資金流向",
+      "summary": "日元不再那麼甜了？日央行升息至1.5% 貝萊德解析弱日元3大關鍵",
+      "rationale": "日元升息可能增加海外資金成本，不利AI企業外資進場",
+      "category": "各國金融體系",
+      "score": -0.1,
+      "companies": [],
       "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9McXhyNS1oakJxOHJNbXZpNk40aUVtUEpKVWVpODBlV083d2hibGdRNnZQa3MyczlBVUFtME43cEZWODF3TDl0TGQxOGdsZE0?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BTzRXTmcxdUdVdXhzLTRXY0RIWFBiellsRHVBYWN3UmJybWNaTzZHTmRBRzBfRG5RVDhZdXdPam9tLVc0ZnhmVGNiOFE2QWM?oc=5",
       "judged_by": "model"
     },
     {
@@ -110,21 +223,6 @@
       "companies": [],
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Jb0JUWm1KWE9EU3dHS1o4RUszOEo0TGM4eEtSQ28yYjdTUnZtLWhGcDhYOWdDWFRvYmdUQ2VsSjJhaWlKSTBqVFVybWt1cFU?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-82e120600a59",
-      "date": "2026-12-18",
-      "time": "10:01",
-      "added_at": "2026-12-18 20:50",
-      "title": "油價上漲帶動納指AI能源需求上升",
-      "summary": "【即時新聞】波灣油輪遇襲推升油價大漲4%，AI熱潮帶動那斯達克(IXIC)撐能源需求-川爺講美股",
-      "rationale": "AI熱潮提升能源需求，間接利多科技股表現",
-      "category": "重大政治人物與政策",
-      "score": 0.2,
-      "companies": [],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOXUtZnpLVUY5VTlldjN1eHNqMVVTU1Nqa2Q5LWNlZ0owTm1yTEFfUUdEbjRMSmd6aWFDZWRRczFWQnNPSUQzSnVuRkRkVDA5OWVRUGdTR3NOTExOOEVKZFgzSTROb1dfbTZEY3lnTTh4NmlRZDR3NlJaUGdtaG5CRnpEUQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -1057,33 +1155,65 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-8adab5c654a3",
+      "id": "rss-b1a26f691d94",
       "date": "2026-12-17",
-      "time": "10:54",
-      "added_at": "2026-12-18 20:50",
-      "title": "5000億銀彈捉襟見肘護盤困難",
-      "summary": "5000億銀彈「捉襟見肘」！國安基金操盤手阮清華吐心聲：誰來護盤都會非常辛苦",
-      "rationale": "資金短缺導致護盤困難，反映市場信用與資金壓力",
+      "time": "15:04",
+      "added_at": "2026-12-18 21:41",
+      "title": "國安基金修法護盤意涵不明",
+      "summary": "【張其祿專欄】國安基金修法，不應只是增加護盤銀彈",
+      "rationale": "修法目的未明確，且無直接影響AI產業，屬中性",
       "category": "各國金融體系",
-      "score": -0.8,
+      "score": 0.0,
       "companies": [],
       "source": "Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxOYWJmR0ZaREYtVTFjQ3BNNmNRUUZYUFhFdFJxV1R0NFlXRTJlaDh6emJ5cXg0VUpvakh5d0xUS1JUUENoQ2JvUS1IMnJiMGdwSmhBdFRzdVhJQ0xfQVc2ZUNRSGRwcWlFT3dRWFJXaFlUTUVaTFFPMTRZc2VRQUN0aHNzUF9ZQ1hQak5yU3E2U3Y1OXNMUHg0TGpiT2tvN081ZWt0UHZwTklzczRZOUI0LVQzQXJyX0VvY3R6OGxLOXJtelBBd0NmT2JlMTBWeEZNenJQaGVCZWtsaldVb0lJYUpUMWlEeWhDb0diUDhvMEp1UUEydUlGMm1vbDd4UkRuQ0s5UlRvbW9yRVJYWnVxcnRLbEJiMUt6emFnc2tUYUxSUGR2NkxNTmlfMkJUU2JUUzlxM05GQUR6NkU1SzM0VmJ6QTFJOS1UODFuMUR6QmQ3emFsZUVGUWlvMHpxc3VYY2hKMG00TFJvQURFZXRMS3BSdW5uTldFVTAzUXVzRmNMenNZOFhHWFQ1RHpGZHRLUG9LemhndUxPVk1jdEcybDhxQ3FWZ0pFX0didXI4UEEzOVduSVItVTFrTkVjR0lEbkxoTk1uSnJRaDJkY3VCX3BlNVFLMnhjdHc4YUVwcjVtLVE0LVNuaWFOc1ZyV2hrRWpuOWtEaEs?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOTzk3SVhBNzV5dFNQeTBuMjVLd2YtUDgwRUdUTTNDaEdFZTd4RTZqSWNrb1dCczVQM0pMNnlZQ3BXWXJjU1AyeEZNZjQyUkZ3VnRNNVpfLXlleU44S3Y0bDVvVDVOR1BiRlpLeDUzUWxncjB2Qms3TjVXOGtpRzBaaDVVSEhfLXF3U2tQSkljbURqaWpNMEpfNUtPTUJMWDJCdXBpal9MaFFsRm9OREM1elpJTEF1bGNYNlJYZUgyU3Y2eE9SeG43VTFVeUtpMko5SExwTXhraVcxOVVTMEdmYkxpTzdxTHRNVmxDdmlUWkh1V0ZDcHluNWV1ejZoc1hEdWt3U3pPM253MVNpaFhGOHNPRU1PT1daUEcwdmt2UWgzV3BlYnpsM2kyUWV0TjJwUlNrQ3IyZ3EwS1I2cl90MVZhTVk5S0VfM2ZsQjlvS3EzQ2FvUnZXbWtR?oc=5",
       "judged_by": "model"
     },
     {
-      "id": "rss-931e9ab1be34",
+      "id": "rss-23690a6b22fc",
       "date": "2026-12-17",
-      "time": "11:23",
-      "added_at": "2026-12-18 20:50",
-      "title": "國安基金護盤壓力劇增血壓飆高",
-      "summary": "護盤護到血壓飆到130！國安基金操盤手阮清華吐苦水：這次點火沒人跟",
-      "rationale": "市場護盤失能反映資金緊張，顯示投資信心受挫",
+      "time": "11:18",
+      "added_at": "2026-12-18 21:41",
+      "title": "市場信心不足護盤失敗",
+      "summary": "市場信心不足 國安基金執行秘書：點火卻沒人跟 是這次護盤一大問題",
+      "rationale": "市場信心不足導致護盤失敗，反映資金動能缺乏，屬信用擴張風險，未經證實",
       "category": "各國金融體系",
-      "score": -0.8,
+      "score": -1.1,
       "companies": [],
-      "source": "Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxOMUZILTFfTlVHTVVMZHEyTlVQX1BJb3hiUkQxOUYwZGFjeUpZSU8tczhPOVVOT2ItaE0ycExuY2hLVW5ibWJxWUxESkNrSUtKR0JyNjRrbEdTRm93VENqc1JMUklJR0NNb2ZSdVFOeWpDYjJ4RVZpU0hRWFRLenVLcGNVZ1RGYlVLeTZua2p0azl2VzRyRkotbHVOTG8tRnpQNmtGVkZGYUkwY0tBT21tQ2F1dl9COVdmM1A4QUVfbG5aZk5qaEhtQXJkVXNTUEFKZ08xT1k4WGc4ZG5XS3RfYm9JUU4yRjJGX05XUmcwMzM3RkpLd3dlSDUxMFhiZnNqU1h3VjVhdmZJMzVaMU9DQzBZSUN5MnViUldtUDFZbFhjZ0hCZm5PcFZQMXY1NGtWVWpsTFRscnF4bTNEd0VnZ2x1M2swZVh2eWJZU0toVnhSZWU1WjlhQmhJWVlFU24xZ2VRUFdEQ0hqd1FQOUQxSnZXSzZyRUx2bDktV2MyUGJUajlJUkdIeWduOWV6YzZReUhZZ25GajZWS0h4blQ1bUJlbW96RlFPTHRzYjBBanNaTmRLdE13UXU5MzBjUjBVbko4UnZucw?oc=5",
+      "source": "UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9kOFRCWkQzUWlGUG1mR25VaDVFdlJEOU1LSzZ2M3R6LUdoU3BHakJ3UnpRMWpJUlU1dnExYlMwUVZUZFhzODhFbWd2Qk1DZ3BO0gFWQVVfeXFMTWVGc0FXT1o2dVppRHhxbHVLbTBpZ2FqcFNtSUpJWk4xa0dDUzdkYWFkZWZ5OG5YYlR6MXdTcU5wTnhPTFUzZTVHOWRtdGlpZVYwLUJ2NWc?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-9112275e25da",
+      "date": "2026-12-17",
+      "time": "11:06",
+      "added_at": "2026-12-18 21:41",
+      "title": "國安基金增資銀彈 學者認12兆可行",
+      "summary": "國安基金增銀彈！學者贊成1兆可行、2兆不嫌多 並可檢視這些條件 | 股匯投資 | 財經",
+      "rationale": "國安基金大筆注資提升AI基礎建設資金，顯示政策支持強化，利多產業發展與股價",
+      "category": "各國金融體系",
+      "score": 1.4,
+      "companies": [],
+      "source": "NOWnews今日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5keF9LUUVQaDBjTUpIUjdqS1JCVnNoT28zSzRfeWNyN2wxQ0lIbDVYa3ZYcW1yLVdzbWxydDJPbG1sbVNjVlpidFlIMXQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-18d8e4852edf",
+      "date": "2026-12-17",
+      "time": "20:00",
+      "added_at": "2026-12-18 21:41",
+      "title": "美參院擬召輝達董事作證",
+      "summary": "黃仁勳之後輪到董事會？美參院擬請輝達董事長及3名董事作證",
+      "rationale": "政治調查涉企業治理，引發出口管制與法規壓力，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -0.8,
+      "companies": [
+        "輝達"
+      ],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Lc3IzMlFxU0lWVm41Z3VlUU1lU2F0cGMtSG1VVUNtZW9Lc2NKWFZDYmZtV2swWWJGMmlIcVRENTF3Um1yTHFKRVdsd1pHLUE?oc=5",
       "judged_by": "model"
     },
     {
@@ -1099,21 +1229,6 @@
       "companies": [],
       "source": "經濟日報",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iX2w5U1V4akI0NHZIS2d5QWZNOFgzcVNQOUpWRkdXWFFTMEVUV3FmYlRpM21lRHRGVk5hSWlJZXA3enU5blJmQWJEU3VvQXRJdERsWVdLOHlHd9IBX0FVX3lxTFB0UXp3Z05KWTFYNGI5UmNsNUJTVlB4QWpQYk9ON0R6WDdERC1LZ3RtbjFUU3Fxb0pnWUp1MDBDYjd1VVFOV0xXRmQ2ZXQ3SDdhMy12ZzhkQXA1Q1dJZEJB?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-4f3cc5416fec",
-      "date": "2026-12-17",
-      "time": "23:26",
-      "added_at": "2026-12-18 20:50",
-      "title": "AI進入白領工作溫和起飛期",
-      "summary": "AI 進入白領工作的溫和起飛期｜Doug O’Laughlin｜MTS",
-      "rationale": "AI應用擴展至白領領域，具潛在市場影響但未具體量化",
-      "category": "AI 資料中心建設",
-      "score": 0.1,
-      "companies": [],
-      "source": "BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wUHM0WUszMVZMVFVEanFSLVVhMDFURXRDenFjX1E2MmJEWldpUGRkYVZ3bUNZX0Y5ekxVUlRmVkZOS2tweHhBRDVXQUlrYWc5LUNpb0NzNkZUbFgtY1FCLXhLYw?oc=5",
       "judged_by": "model"
     },
     {
