@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 19:20",
+  "updated_at": "2026-12-18 20:00",
   "range": {
     "start": "2026/12/14",
     "end": "2026/12/18"
@@ -15,35 +15,18 @@
   },
   "events": [
     {
-      "id": "rss-634e92fdff8b",
+      "id": "rss-6e751f275101",
       "date": "2026-12-18",
-      "time": "07:20",
-      "added_at": "2026-12-18 19:20",
-      "title": "英歐央行利率政策分歧引通膨壓力",
-      "summary": "英國央行意外5比4按兵不動！歐洲央行卻升息1碼至2.75%，伊朗戰爭能源通膨讓兩大央行不同調| 財經中心| 財經",
-      "rationale": "高利率環境增加企業負債成本，不利AI投資與擴產，屬利空",
+      "time": "03:07",
+      "added_at": "2026-12-18 19:59",
+      "title": "歐洲加息因能源衝擊升通脹預期",
+      "summary": "受伊朗戰爭能源衝擊拖累，歐洲央行上調明年通脹預期並實施年內第三次加息",
+      "rationale": "高利率增加企業成本，不利AI設備投資與擴產",
       "category": "重大政治人物與政策",
-      "score": -0.4,
+      "score": -0.8,
       "companies": [],
-      "source": "風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ERHJoWG5la1JxOVFkOXJQMm9iNTM5c0V3eC1EYVVXMGt5QWJLa29iVFlBT0I0SURaa0Z4RFlWZE9vZlZZREZHa2tReWxaZw?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-5083ca64455c",
-      "date": "2026-12-18",
-      "time": "19:11",
-      "added_at": "2026-12-18 19:20",
-      "title": "華為拚明年AI晶片出貨破200萬顆搶輝達市占",
-      "summary": "記憶體缺到請客戶自備！華為明年AI晶片出貨拚破200萬顆 搶輝達中國市占",
-      "rationale": "華為擴產AI晶片出貨目標明確，顯示市場競爭加熱，利多產業發展",
-      "category": "重大政治人物與政策",
-      "score": 0.8,
-      "companies": [
-        "輝達"
-      ],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBlVmJRbkR2TXNVUnl5U2RFeFp6anlzaU1uR0tDT2c4N19QRG9QX3lZYzJaSzljbEQtcFRMaHZoTGlzcnFoUmRVV2VMY1hCdG8?oc=5",
+      "source": "Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYMnZhOFJabGt3OHlUSzFwckdWZzV5dXRIelltLVotQVoxOGkxTkNpcmk2WG82UFVlMWtmV3lMVFZ5VWtnZEJlMnlzekFPUUs3anRmZEh6RVdjck1k?oc=5",
       "judged_by": "model"
     },
     {
@@ -65,6 +48,23 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-5083ca64455c",
+      "date": "2026-12-18",
+      "time": "19:11",
+      "added_at": "2026-12-18 19:20",
+      "title": "華為拚明年AI晶片出貨破200萬顆搶輝達市占",
+      "summary": "記憶體缺到請客戶自備！華為明年AI晶片出貨拚破200萬顆 搶輝達中國市占",
+      "rationale": "華為擴產AI晶片出貨目標明確，顯示市場競爭加熱，利多產業發展",
+      "category": "重大政治人物與政策",
+      "score": 0.8,
+      "companies": [
+        "輝達"
+      ],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBlVmJRbkR2TXNVUnl5U2RFeFp6anlzaU1uR0tDT2c4N19QRG9QX3lZYzJaSzljbEQtcFRMaHZoTGlzcnFoUmRVV2VMY1hCdG8?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-e978ed9ce78d",
       "date": "2026-12-18",
       "time": "18:58",
@@ -77,6 +77,21 @@
       "companies": [],
       "source": "CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbVZDMFNNZE4xM05neUhXMDE4dGFhOV9mSUpEZTg4ejRZLUlXbXRYSzJ1b3RpbDJBNnlueGJpX3gwQXFKbkFxeU9GeUxCWWQ0NEZ1bWpuTDVnUjcxLTFkbTkxVDFDNkI1Z0thZnUxd01EWlZGLTNNLU1fZkVwU2NMOTlHZVIySzBTQ3FHX2wtMFE?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-634e92fdff8b",
+      "date": "2026-12-18",
+      "time": "07:20",
+      "added_at": "2026-12-18 19:20",
+      "title": "英歐央行利率政策分歧引通膨壓力",
+      "summary": "英國央行意外5比4按兵不動！歐洲央行卻升息1碼至2.75%，伊朗戰爭能源通膨讓兩大央行不同調| 財經中心| 財經",
+      "rationale": "高利率環境增加企業負債成本，不利AI投資與擴產，屬利空",
+      "category": "重大政治人物與政策",
+      "score": -0.4,
+      "companies": [],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ERHJoWG5la1JxOVFkOXJQMm9iNTM5c0V3eC1EYVVXMGt5QWJLa29iVFlBT0I0SURaa0Z4RFlWZE9vZlZZREZHa2tReWxaZw?oc=5",
       "judged_by": "model"
     },
     {
@@ -109,21 +124,6 @@
       "companies": [],
       "source": "CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSlQzRl90NzhCTk01MVhzcGtoeFNtcmsyaWRXaG15amJqTGdJRkJ3UmNKc3QtRkIxRTBvWmFKZ0pHZHFwaXh6c05SQ08xYTZiaTB6MGJmSU16WktaSG43U2w0c0NNMHR2Q2JYRkZMVHhlTXFxc01BaXVzeVRoQS1Xd3VVeXJNMFlfQXJlSkdB?oc=5",
-      "judged_by": "muse"
-    },
-    {
-      "id": "rss-82e120600a59",
-      "date": "2026-12-18",
-      "time": "10:01",
-      "added_at": "2026-12-18 18:41",
-      "title": "油價上漲助AI需求成長",
-      "summary": "【即時新聞】波灣油輪遇襲推升油價大漲4%，AI熱潮帶動那斯達克(IXIC)撐能源需求-川爺講美股",
-      "rationale": "偏空：波灣油輪遇襲推升油價大漲，能源與運輸成本上升、避險情緒升溫，不利AI股估值與資料中心營運成本。",
-      "category": "重大政治人物與政策",
-      "score": -0.8,
-      "companies": [],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOXUtZnpLVUY5VTlldjN1eHNqMVVTU1Nqa2Q5LWNlZ0owTm1yTEFfUUdEbjRMSmd6aWFDZWRRczFWQnNPSUQzSnVuRkRkVDA5OWVRUGdTR3NOTExOOEVKZFgzSTROb1dfbTZEY3lnTTh4NmlRZDR3NlJaUGdtaG5CRnpEUQ?oc=5",
       "judged_by": "muse"
     },
     {
@@ -929,20 +929,20 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-86cecb8662c3",
+      "id": "rss-073969b2874c",
       "date": "2026-12-17",
-      "time": "19:28",
-      "added_at": "2026-12-18 19:20",
-      "title": "央行升息對台股金融股影響",
-      "summary": "央行宣布升息半碼、房市管制鬆綁！升息對於台股、金融股影響一次看，一表回顧台灣近10年升降息歷史｜股市話題",
-      "rationale": "升息壓縮企業利潤，金融股受壓，不利AI相關投資",
-      "category": "各國金融體系",
-      "score": -0.4,
+      "time": "18:50",
+      "added_at": "2026-12-18 19:59",
+      "title": "國會五度調查輝達出口管制風波升級",
+      "summary": "國會2週內五度調查輝達！晶片出口管制風波還在升級 盧特尼克今晚出席參議院聽證會",
+      "rationale": "出口管制升級，增加晶片供應不確定性，利空AI產業",
+      "category": "重大政治人物與政策",
+      "score": -1.5,
       "companies": [
-        "永豐金"
+        "輝達"
       ],
-      "source": "永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMiogVBVV95cUxPaUtHODhZa0I0ZHhGOE5wdUJaVU9vNUhiejhwel9rS3ZhcmdZamppVVZjYjRuRjVlbl94MFpwOXhaNDF4bEdtYVQwU0cyUmpDQzBOV2p5b3N6S25qRmxlWXZpekszV2RXQzZhd2stTHNsaVN5MDhyX2hxY2pXWVJyM0lIZzZKSWJkX1ZfVkE4WmczU3NybUdqeXVPRmVwWnZtUm9ldFZ3eWdHbTdWX2J1WFpXX2VhSTU4czd1WTVJc1R5WGlueFA4TWM0MGQ3ZmlXbVpNdmFmNVZra3NxUHlvcnZsdDlNZjRTdWNWODlkbUNXRGZLdEhRdE5nT210d0ZkYmtQczM3NWZLQ19wNTdFVXBPUjdvMG5tQjY4bExOX05GbllObnZCZkRWZnF2eURDQUVQakgwS3htLTdTNDV2MG1GWWhQWEJjaFBycER2cExUa3lVNFBJdXBWODlOS0pWM1ptMV9WSDJnT1F4Ylpxb2l1dURjT1o0RXg5RWJZRnZzdTFFak9kZWVUTHpRcUsyS2pVS1pCYWRIUXlIUTNyMXBtNi1XeFBBUzg4NlgyZkl4UXMtZ2JHYlRiM2Jybmo0cVJnLUNwcFhtMWlWbXA1YUNpTDVXajY4cjRUYjJIQ05jc2lnN3U4TzJpVEx2YmRkN2JjemFQalh0VW1KMDBGQ2NHaEdvNFl3Umc2eWFLd3F6Zl9XeWdNZVRrUk9aV2xRVERjUkx0eXFidjVHc29hTmF0T3phYU9GUlBTeGFmdHF2cThoQmlCeExocUdmdUEyWTNacW5yWFNtUTRsSTF5bFY0NWNiRFdNbXlMV1hyUG1aR3FTZGRZbTJaTENkZjhLUXhrRzVHdXBKNHZKbUdTbTEtV2VCRzNJVDRnQzVEZEdPQQ?oc=5",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5neHlFb3FlMmJQbnYwS1V5eXc1MEpSWVFXTzVRa2tRWFFlSEJXZ2VPMy1FZWYtUjV0Qkp4Y1Eta2lTYmdUVWFmWk80OGdqdVk?oc=5",
       "judged_by": "model"
     },
     {
@@ -973,6 +973,23 @@
       "companies": [],
       "source": "三立新聞",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ZSHpodHhQU2dMTkNGcVV4RklhMVdVbGVoUHFMbzBEanA1c3R2MmdnSElzTlhFQjUxWnRKYnBDTzdUNWhBLTN4YlpCbw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-86cecb8662c3",
+      "date": "2026-12-17",
+      "time": "19:28",
+      "added_at": "2026-12-18 19:20",
+      "title": "央行升息對台股金融股影響",
+      "summary": "央行宣布升息半碼、房市管制鬆綁！升息對於台股、金融股影響一次看，一表回顧台灣近10年升降息歷史｜股市話題",
+      "rationale": "升息壓縮企業利潤，金融股受壓，不利AI相關投資",
+      "category": "各國金融體系",
+      "score": -0.4,
+      "companies": [
+        "永豐金"
+      ],
+      "source": "永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMiogVBVV95cUxPaUtHODhZa0I0ZHhGOE5wdUJaVU9vNUhiejhwel9rS3ZhcmdZamppVVZjYjRuRjVlbl94MFpwOXhaNDF4bEdtYVQwU0cyUmpDQzBOV2p5b3N6S25qRmxlWXZpekszV2RXQzZhd2stTHNsaVN5MDhyX2hxY2pXWVJyM0lIZzZKSWJkX1ZfVkE4WmczU3NybUdqeXVPRmVwWnZtUm9ldFZ3eWdHbTdWX2J1WFpXX2VhSTU4czd1WTVJc1R5WGlueFA4TWM0MGQ3ZmlXbVpNdmFmNVZra3NxUHlvcnZsdDlNZjRTdWNWODlkbUNXRGZLdEhRdE5nT210d0ZkYmtQczM3NWZLQ19wNTdFVXBPUjdvMG5tQjY4bExOX05GbllObnZCZkRWZnF2eURDQUVQakgwS3htLTdTNDV2MG1GWWhQWEJjaFBycER2cExUa3lVNFBJdXBWODlOS0pWM1ptMV9WSDJnT1F4Ylpxb2l1dURjT1o0RXg5RWJZRnZzdTFFak9kZWVUTHpRcUsyS2pVS1pCYWRIUXlIUTNyMXBtNi1XeFBBUzg4NlgyZkl4UXMtZ2JHYlRiM2Jybmo0cVJnLUNwcFhtMWlWbXA1YUNpTDVXajY4cjRUYjJIQ05jc2lnN3U4TzJpVEx2YmRkN2JjemFQalh0VW1KMDBGQ2NHaEdvNFl3Umc2eWFLd3F6Zl9XeWdNZVRrUk9aV2xRVERjUkx0eXFidjVHc29hTmF0T3phYU9GUlBTeGFmdHF2cThoQmlCeExocUdmdUEyWTNacW5yWFNtUTRsSTF5bFY0NWNiRFdNbXlMV1hyUG1aR3FTZGRZbTJaTENkZjhLUXhrRzVHdXBKNHZKbUdTbTEtV2VCRzNJVDRnQzVEZEdPQQ?oc=5",
       "judged_by": "model"
     },
     {
