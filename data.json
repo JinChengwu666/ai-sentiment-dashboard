@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 02:29",
+  "updated_at": "2026-12-19 03:21",
   "range": {
     "start": "2026/12/15",
     "end": "2026/12/19"
@@ -32,20 +32,18 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-053cf35de4b3",
+      "id": "rss-57b940cc7e99",
       "date": "2026-12-18",
-      "time": "23:42",
-      "added_at": "2026-12-19 02:28",
-      "title": "美光警示記憶體需求降溫",
-      "summary": "[新聞] 開盤跳水10％！美光示警記憶體需求降溫- 看板 Stock",
-      "rationale": "記憶體需求降溫影響AI伺服器供應，未經證實",
+      "time": "15:54",
+      "added_at": "2026-12-19 03:21",
+      "title": "台股兩日狂彈專家示警空頭",
+      "summary": "標題 [新聞] 台股2天狂彈今幾乎吐光！專家示警：空頭",
+      "rationale": "台股短暫暴漲後急跌，反映市場恐慌，未經證實",
       "category": "財報與資金流",
       "score": -1.0,
-      "companies": [
-        "美光"
-      ],
+      "companies": [],
       "source": "ptt.cc",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0ybkN4dHJXVU5WQ3pENEpXUUtMamVoQzFpdTVzaWdwMkkxSGNvT2pPWmh0Tm5XVndNaDRJNGNTbmpKalgxMW9PNW5nQW5IaEREVlNLSXMxWjloTlFtR2xKQkFB?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtbkctdkVQUWItSHltLTM2T0J6SmxjSzZPSnBPWFNMX3RYTS1wVDRaX3RkVVZLQ2FpSHN4V3VDOTB4Y1MxUEhYekdqMGdpNkRNZThtQWhIdTNsV0RmRTRvaFBR?oc=5",
       "judged_by": "model"
     },
     {
@@ -4656,8 +4654,14 @@
     },
     {
       "id": "rss-f846df6c3f53",
-      "k": "台股本周連三漲林昌興剖析年終前反彈格局投資人可盯",
-      "t": "台股本周連三漲！林昌興剖析年終前「反彈格局」：投資人可盯緊2大指標 | 徐莉雯 | 新聞",
+      "k": "台股連三漲投資人盯緊兩大指標",
+      "t": "台股連三漲投資人盯緊兩大指標",
+      "d": "2026-12-18"
+    },
+    {
+      "id": "rss-57b940cc7e99",
+      "k": "標題新聞台股2天狂彈今幾乎吐光專家示警空頭",
+      "t": "標題 [新聞] 台股2天狂彈今幾乎吐光！專家示警：空頭",
       "d": "2026-12-18"
     },
     {
