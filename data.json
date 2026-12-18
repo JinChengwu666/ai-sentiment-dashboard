@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 22:29",
+  "updated_at": "2026-12-18 23:17",
   "range": {
     "start": "2026/12/14",
     "end": "2026/12/18"
@@ -14,6 +14,141 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-0683101bed18",
+      "date": "2026-12-18",
+      "time": "22:54",
+      "added_at": "2026-12-18 23:17",
+      "title": "美光暴跌台積電輝達走低",
+      "summary": "美股開盤美光暴跌8％！台積電、輝達走低",
+      "rationale": "美光股價暴跌反映儲存需求不穩，影響AI供應鏈，未經證實",
+      "category": "財報與資金流",
+      "score": -0.8,
+      "companies": [
+        "輝達",
+        "美光",
+        "台積電"
+      ],
+      "source": "Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPaHRCQ19CY0k1c3BoVEFZZllhWTdzaDZQem5qbzF2MFRXTVlNeUpTbFVhV19pZjlCWDh6NjZhS2F4WXRVSHBwbDg2cDVXZGxra01DVHN5RjJWZFFNcGJPUUxuclNRQ0w1Vi1qbWV4cjNiRHJyR0hJSHQxOUFqT01uNjE4dVl2c3JWQ0dRMkVjR1pzbmZZUDJKNmZjbV9nVHhJYVM1ZmVERm13VGlEWVpnQTRVaXpxMnRHbDNnZUtNVXAxS1VEMmdzQmZnNVdHOGNoT3lxamtBUE5YY1E0RFA5WVIzRk91ZDhZX1hNSUZvM18teXA1c2ZVSVdVMFRSWEVzZ1BadDZmUlJFaVk?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-2488002ee159",
+      "date": "2026-12-18",
+      "time": "21:23",
+      "added_at": "2026-12-18 23:17",
+      "title": "盧特尼克聽證後輝達飆12%",
+      "summary": "盧特尼克聽證後輝達飆近12% 黃仁勳過關了嗎？",
+      "rationale": "聽證後股價飆升，顯示政策風險緩和，利多AI產業發展與相關股價",
+      "category": "重大政治人物與政策",
+      "score": 0.8,
+      "companies": [
+        "輝達"
+      ],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84VEZXYjNhZnJlcVFoUW9uUDYtSmNWVkc5cTF1dV95TmVvWmd4YkNobloyVFBHc1N6V3hETlFwMnlPSmFRYTF1eURNWGF3Sm8?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-caa8d131c2ca",
+      "date": "2026-12-18",
+      "time": "22:39",
+      "added_at": "2026-12-18 23:17",
+      "title": "美光財測降溫影響AI行情",
+      "summary": "〈美股早盤〉美光財測降溫AI行情 那指開低、周線仍有望收紅",
+      "rationale": "美光財測降溫反映AI需求疲弱，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -0.6,
+      "companies": [
+        "美光"
+      ],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9feFBXek80RnlZSW5jZ084b1FPVzE0a3VtclhUZnl3SnM4Y1d4enVwX3MzMmVUdFFqdWZ0M25vRmZOX1g5NWRBdEhKLVB1c1E?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-68436c2b45ea",
+      "date": "2026-12-18",
+      "time": "06:51",
+      "added_at": "2026-12-18 23:17",
+      "title": "美光財測不及預期打擊AI投資人信心",
+      "summary": "AI 行情推升後，美光財測令投資人失望｜Bloomberg Businessweek",
+      "rationale": "財測不及預期反映AI相關需求疲弱，投資人信心受挫",
+      "category": "財報與資金流",
+      "score": -0.8,
+      "companies": [
+        "美光"
+      ],
+      "source": "BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfVmZqRDV3ODJyUzNWc0l0WU1JWFZ5TDg5VG9QV0p3WXNtRTNDUFRiNTNDUTRXUHllaVQxc1NEWUJCMjJSaWJRYmRhQUFSck9YcTZoOF9hbDhhM1gybDJIaGQ3NA?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-b2ef44421dd1",
+      "date": "2026-12-18",
+      "time": "14:49",
+      "added_at": "2026-12-18 23:17",
+      "title": "輝達推GPU時租每小時5美元",
+      "summary": "輝達變身AI包租公！GPU租金每小時先抽5美元 黃仁勳要把AI算力變長期金庫",
+      "rationale": "提供長期算力租賃模式，擴大AI算力可及性，刺激產業需求",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [
+        "輝達"
+      ],
+      "source": "PTT股票板",
+      "url": "https://www.pttweb.cc/bbs/Stock/M.1797576557.A.597",
+      "ptt_push": "28",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-6764e8e7f14a",
+      "date": "2026-12-18",
+      "time": "19:48",
+      "added_at": "2026-12-18 23:17",
+      "title": "地緣政治影響AI相關資產",
+      "summary": "石油、黃金與銅：地緣政治與 AI 的影響｜Goldman Sachs: The Markets",
+      "rationale": "地緣政治波動間接影響供應鏈，未經證實",
+      "category": "AI 資料中心建設",
+      "score": 0.1,
+      "companies": [],
+      "source": "BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RWWlwXzdoZUFwXy1nMGZOb05VemxmTVlPemNwbGdIT2RoRlp6LTVKVGc4U1Y1bUlQb0p6TVRTNmdWUGUwVXJzbDM0aXRpaGJiZUZ2bWtfOF9VMUpfUmd5aGdtaw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-426e91452d2e",
+      "date": "2026-12-18",
+      "time": "18:54",
+      "added_at": "2026-12-18 23:17",
+      "title": "台南舉辦AI數位轉型研討會",
+      "summary": "臺南市高科技廠房智慧營運研討會 促進AI與數位轉型",
+      "rationale": "推動AI與數位轉型，具潛力利多，但屬地方性活動，影響有限",
+      "category": "其他",
+      "score": 0.1,
+      "companies": [],
+      "source": "蕃新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wdXpXOUZ0SkNkYW9wYmotRmhseU9VajFqUk1xVzlWN2RhVXZoWnM5WDA5cmZ2aEtVaDU4eUN3SWxPeFdPRTY4b3VUU0l6cm1XMnc?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-8138a8ee7bbf",
+      "date": "2026-12-18",
+      "time": "11:35",
+      "added_at": "2026-12-18 23:17",
+      "title": "健策營收暴增104%創高，散熱概念股買盤卡位",
+      "summary": "【即時新聞】健策(3653)營收暴增104%創高，這「3檔散熱概念股」買盤逆勢卡位！",
+      "rationale": "營收暴增104%顯示強勁需求，散熱概念股受利多推動",
+      "category": "AI 資料中心建設",
+      "score": 1.0,
+      "companies": [
+        "健策"
+      ],
+      "source": "CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiZU1wVTk2ZWhXci1QRjhaTkw5aEdrMWJudE1PX3pxS3JFQjRBV2xTN0dXZF9ya0ZlX0pncHNwUHBONFdweU1aWm1XYU5EODY2ZjI1ZkNfRTM?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-ec578cf70ed1",
       "date": "2026-12-18",
@@ -994,6 +1129,68 @@
       ],
       "source": "鉅亨號",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE43MEd1djJjbFltVWZFSmZoZlp4ZnVScWJIZVJGeU0xWGJWVHktbExmSlpkWldjdEFNblJPUzRtbEdwSHlQaFc4Uw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-36fa00bbe93b",
+      "date": "2026-12-17",
+      "time": "17:30",
+      "added_at": "2026-12-18 23:17",
+      "title": "強勢美元與晶片出口限制壓抑東南亞股市",
+      "summary": "強勢美元與晶片出口限制夾擊 東南亞股市陷入熊市危機",
+      "rationale": "出口限制與強勢美元增加產業成本與供應風險，屬利空",
+      "category": "重大政治人物與政策",
+      "score": -1.0,
+      "companies": [
+        "南亞"
+      ],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAybUNRclJ5ZjV3VmNzaHZTQ0J2TGJ5QWdSN2FmeHpQTWlRX2FqUkp2ZDBuZnZGZklPOXdTV2s5ei1sSWtjaGQ2OXNCWkVuakk?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-931e9ab1be34",
+      "date": "2026-12-17",
+      "time": "11:23",
+      "added_at": "2026-12-18 23:17",
+      "title": "國安基金護盤引發操盤手苦水，點火無人跟",
+      "summary": "護盤護到血壓飆到130！國安基金操盤手阮清華吐苦水：這次點火沒人跟",
+      "rationale": "護盤無效反映市場信心不足，資金參與動能缺乏",
+      "category": "各國金融體系",
+      "score": -0.5,
+      "companies": [],
+      "source": "Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxOMUZILTFfTlVHTVVMZHEyTlVQX1BJb3hiUkQxOUYwZGFjeUpZSU8tczhPOVVOT2ItaE0ycExuY2hLVW5ibWJxWUxESkNrSUtKR0JyNjRrbEdTRm93VENqc1JMUklJR0NNb2ZSdVFOeWpDYjJ4RVZpU0hRWFRLenVLcGNVZ1RGYlVLeTZua2p0azl2VzRyRkotbHVOTG8tRnpQNmtGVkZGYUkwY0tBT21tQ2F1dl9COVdmM1A4QUVfbG5aZk5qaEhtQXJkVXNTUEFKZ08xT1k4WGc4ZG5XS3RfYm9JUU4yRjJGX05XUmcwMzM3RkpLd3dlSDUxMFhiZnNqU1h3VjVhdmZJMzVaMU9DQzBZSUN5MnViUldtUDFZbFhjZ0hCZm5PcFZQMXY1NGtWVWpsTFRscnF4bTNEd0VnZ2x1M2swZVh2eWJZU0toVnhSZWU1WjlhQmhJWVlFU24xZ2VRUFdEQ0hqd1FQOUQxSnZXSzZyRUx2bDktV2MyUGJUajlJUkdIeWduOWV6YzZReUhZZ25GajZWS0h4blQ1bUJlbW96RlFPTHRzYjBBanNaTmRLdE13UXU5MzBjUjBVbko4UnZucw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-b1a26f691d94",
+      "date": "2026-12-17",
+      "time": "15:04",
+      "added_at": "2026-12-18 23:17",
+      "title": "國安基金修法被指僅為護盤銀彈",
+      "summary": "【張其祿專欄】國安基金修法，不應只是增加護盤銀彈",
+      "rationale": "專欄評論修法動機，無實質產業政策支持，影響微弱",
+      "category": "各國金融體系",
+      "score": 0.0,
+      "companies": [],
+      "source": "Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOTzk3SVhBNzV5dFNQeTBuMjVLd2YtUDgwRUdUTTNDaEdFZTd4RTZqSWNrb1dCczVQM0pMNnlZQ3BXWXJjU1AyeEZNZjQyUkZ3VnRNNVpfLXlleU44S3Y0bDVvVDVOR1BiRlpLeDUzUWxncjB2Qms3TjVXOGtpRzBaaDVVSEhfLXF3U2tQSkljbURqaWpNMEpfNUtPTUJMWDJCdXBpal9MaFFsRm9OREM1elpJTEF1bGNYNlJYZUgyU3Y2eE9SeG43VTFVeUtpMko5SExwTXhraVcxOVVTMEdmYkxpTzdxTHRNVmxDdmlUWkh1V0ZDcHluNWV1ejZoc1hEdWt3U3pPM253MVNpaFhGOHNPRU1PT1daUEcwdmt2UWgzV3BlYnpsM2kyUWV0TjJwUlNrQ3IyZ3EwS1I2cl90MVZhTVk5S0VfM2ZsQjlvS3EzQ2FvUnZXbWtR?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-23690a6b22fc",
+      "date": "2026-12-17",
+      "time": "11:18",
+      "added_at": "2026-12-18 23:17",
+      "title": "市場信心不足導致國安基金護盤失敗",
+      "summary": "市場信心不足 國安基金執行秘書：點火卻沒人跟 是這次護盤一大問題",
+      "rationale": "市場信心不足顯示產業資金動能萎縮，屬信用擴張風險",
+      "category": "各國金融體系",
+      "score": -0.5,
+      "companies": [],
+      "source": "UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9kOFRCWkQzUWlGUG1mR25VaDVFdlJEOU1LSzZ2M3R6LUdoU3BHakJ3UnpRMWpJUlU1dnExYlMwUVZUZFhzODhFbWd2Qk1DZ3BO0gFWQVVfeXFMTWVGc0FXT1o2dVppRHhxbHVLbTBpZ2FqcFNtSUpJWk4xa0dDUzdkYWFkZWZ5OG5YYlR6MXdTcU5wTnhPTFUzZTVHOWRtdGlpZVYwLUJ2NWc?oc=5",
       "judged_by": "model"
     },
     {
@@ -3887,8 +4084,8 @@
     },
     {
       "id": "rss-ec578cf70ed1",
-      "k": "輝達晶片出貨恐卡關美國新規上路經銷商小批機櫃採購",
-      "t": "輝達晶片出貨恐卡關！美國新規上路 經銷商：小批機櫃採購期拉長5成",
+      "k": "輝達出貨卡關經銷商報小批採購延長5成",
+      "t": "輝達出貨卡關經銷商報小批採購延長5成",
       "d": "2026-12-18"
     },
     {
@@ -3899,8 +4096,8 @@
     },
     {
       "id": "rss-ptt-d82161915dbf",
-      "k": "央行美資料中心建置趨緩但不致停擺AI",
-      "t": "央行：美資料中心建置趨緩但不致停擺 AI",
+      "k": "央行指出美資料中心建置趨緩但AI不致停擺",
+      "t": "央行指出美資料中心建置趨緩但AI不致停擺",
       "d": "2026-12-18"
     },
     {
@@ -4252,9 +4449,57 @@
       "d": "2026-12-18"
     },
     {
+      "id": "rss-0683101bed18",
+      "k": "美股開盤美光暴跌8台積電輝達走低",
+      "t": "美股開盤美光暴跌8％！台積電、輝達走低",
+      "d": "2026-12-18"
+    },
+    {
+      "id": "rss-2488002ee159",
+      "k": "盧特尼克聽證後輝達飆近12黃仁勳過關了嗎",
+      "t": "盧特尼克聽證後輝達飆近12% 黃仁勳過關了嗎？",
+      "d": "2026-12-18"
+    },
+    {
+      "id": "rss-caa8d131c2ca",
+      "k": "美股早盤美光財測降溫AI行情那指開低周線仍有望收",
+      "t": "〈美股早盤〉美光財測降溫AI行情 那指開低、周線仍有望收紅",
+      "d": "2026-12-18"
+    },
+    {
+      "id": "rss-68436c2b45ea",
+      "k": "AI行情推升後美光財測令投資人失望Bloombe",
+      "t": "AI 行情推升後，美光財測令投資人失望｜Bloomberg Businessweek",
+      "d": "2026-12-18"
+    },
+    {
+      "id": "rss-ptt-b2ef44421dd1",
+      "k": "輝達變身AI包租公GPU租金每小時先抽5美元黃仁",
+      "t": "輝達變身AI包租公！GPU租金每小時先抽5美元 黃仁勳要把AI算力變長期金庫",
+      "d": "2026-12-18"
+    },
+    {
+      "id": "rss-6764e8e7f14a",
+      "k": "石油黃金與銅地緣政治與AI的影響GoldmanS",
+      "t": "石油、黃金與銅：地緣政治與 AI 的影響｜Goldman Sachs: The Markets",
+      "d": "2026-12-18"
+    },
+    {
+      "id": "rss-426e91452d2e",
+      "k": "臺南市高科技廠房智慧營運研討會促進AI與數位轉型",
+      "t": "臺南市高科技廠房智慧營運研討會 促進AI與數位轉型",
+      "d": "2026-12-18"
+    },
+    {
+      "id": "rss-8138a8ee7bbf",
+      "k": "即時新聞健策3653營收暴增104創高這3檔散熱",
+      "t": "【即時新聞】健策(3653)營收暴增104%創高，這「3檔散熱概念股」買盤逆勢卡位！",
+      "d": "2026-12-18"
+    },
+    {
       "id": "rss-2eeea390a56a",
-      "k": "台灣捲入美查輝達晶片出口名單經部急發3點聲明滅火",
-      "t": "台灣捲入美查輝達晶片出口名單！經部急發3點聲明滅火：研議加嚴出口規範",
+      "k": "台灣捲入美查輝達出口名單加嚴出口規範",
+      "t": "台灣捲入美查輝達出口名單 加嚴出口規範",
       "d": "2026-12-17"
     },
     {
@@ -4657,6 +4902,30 @@
       "id": "rss-0b9caae6f1d6",
       "k": "AI股反彈漲幅收斂升息疑慮未散",
       "t": "AI股反彈漲幅收斂升息疑慮未散",
+      "d": "2026-12-17"
+    },
+    {
+      "id": "rss-36fa00bbe93b",
+      "k": "強勢美元與晶片出口限制夾擊東南亞股市陷入熊市危機",
+      "t": "強勢美元與晶片出口限制夾擊 東南亞股市陷入熊市危機",
+      "d": "2026-12-17"
+    },
+    {
+      "id": "rss-931e9ab1be34",
+      "k": "護盤護到血壓飆到130國安基金操盤手阮清華吐苦水",
+      "t": "護盤護到血壓飆到130！國安基金操盤手阮清華吐苦水：這次點火沒人跟",
+      "d": "2026-12-17"
+    },
+    {
+      "id": "rss-b1a26f691d94",
+      "k": "張其祿專欄國安基金修法不應只是增加護盤銀彈",
+      "t": "【張其祿專欄】國安基金修法，不應只是增加護盤銀彈",
+      "d": "2026-12-17"
+    },
+    {
+      "id": "rss-23690a6b22fc",
+      "k": "市場信心不足國安基金執行秘書點火卻沒人跟是這次護",
+      "t": "市場信心不足 國安基金執行秘書：點火卻沒人跟 是這次護盤一大問題",
       "d": "2026-12-17"
     },
     {
