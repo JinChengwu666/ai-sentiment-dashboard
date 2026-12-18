@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 12:48",
+  "updated_at": "2026-12-18 13:27",
   "range": {
     "start": "2026/12/14",
     "end": "2026/12/18"
@@ -14,6 +14,121 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-fe74079c2dc7",
+      "date": "2026-12-18",
+      "time": "08:40",
+      "added_at": "2026-12-18 13:27",
+      "title": "AI供應鏈獲利洗牌關鍵在於南亞科鴻海廣達",
+      "summary": "【股市焦點】AI供應鏈獲利大洗牌！新光證券：南亞科、鴻海、廣達明年獲利關鍵看這件事",
+      "rationale": "新光證券點出三大關鍵廠商獲利關鍵，顯示產業結構調整與未來成長潛力，屬利多。",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [
+        "南亞科",
+        "鴻海",
+        "廣達"
+      ],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5ZnhkRFkzR0kxekUwT1VlRlMycjNXWE1ER213Ri1fV0kxNkN2dkQ3YUlsZm9IRHhLalgxYkhpRklPUXgyZjNoQlVCam9mTzA?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-643a98051920",
+      "date": "2026-12-18",
+      "time": "12:10",
+      "added_at": "2026-12-18 13:27",
+      "title": "緯創Q3利潤超越鴻海廣達 AI雲端業者將消失",
+      "summary": "緯創 Q3 獲利甩開鴻海、廣達！董座：部分 AI 雲端業者將消失",
+      "rationale": "緯創獲利超鴻海廣達，反映AI雲端需求強勁，顯示產業成長動能",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [
+        "鴻海",
+        "廣達",
+        "緯創"
+      ],
+      "source": "鏈新聞 ABMedia",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4xU2cxQ1dIUWc5c2tGWkk1M3dCVXhSU1Q1Z2dwekJlaGd1Y3d5cmJidE1mNnYzMG5jZEp3VEd2TFRpYU8ybnFraEpPR0ozMGlydUpYZXptQQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-8f52a8e36dc3",
+      "date": "2026-12-18",
+      "time": "12:12",
+      "added_at": "2026-12-18 13:27",
+      "title": "高盛警告通膨抑制降息延後",
+      "summary": "「聯準會看跌選擇權」不靈了！高盛警告：通膨未明顯降溫前 Fed難降息撐美股",
+      "rationale": "通膨延緩降息影響AI企業資金成本，未經證實",
+      "category": "各國金融體系",
+      "score": 0.1,
+      "companies": [],
+      "source": "Yahoo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxOakpXSmNObFdhQ0phR2ctdC1aMzV5RXRBVjhJbHFTTVdSMjBCejNHWHl5eUt2ZEY2RFR1QlJfNmMyZjJTcXYwTHRZREJnc21HYmRGNVl1bFVFb0otN3ljWE83Y2xFRS00SklvRlhIRUg3S1FXZ1NmdU5ibktISTdzRFpXU1V1cVVIS2d1OURzMmR5Y0xVdkwxbEl0Vmw2TkdNT29laUxOOVhuOFRzWEFmcHpMbWxEeWt6NDV5ZHBhMFRyQ2R4SGRiSlk5QzNlRHVxU01jMXVMQTQ4aHNTdEVwbjBlaTBXUlExanBvTm5LNEkzbHRuTW5vZHZVY3ZROWpaZTQ2dVFmLXlZcHF4Uy1YMzNiUjlIOFR4UzltNW1aREl2RFFTTXI5S3EwdTR6eGkwbzM1WUExRThaTnZkUjJBcUNNQ09zbWM2UmlqYjFzbU1odFhjbUUxS0k3NERVZVhhMjFEdVFEbWNuSlhlanJhbE12WE55OHJjczA3eXh4MHVfSk94NHJ6ekVVRmk5SllOdkhDT3lzZXRNRVVhd1lqV19CcnRzeVEwM2tCYi1CamhQV3lpSzAySENrUEcyNlMzSVYw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-8eea15cf79bc",
+      "date": "2026-12-18",
+      "time": "11:55",
+      "added_at": "2026-12-18 13:27",
+      "title": "台股兩日暴漲外資拋售",
+      "summary": "台股2天狂彈2165點！外資反手賣超96億、空單再破10萬口 葉育碩揭籌碼警訊",
+      "rationale": "外資大舉賣超且空單爆增，顯示市場資金拋壓嚴重，未經證實",
+      "category": "財報與資金流",
+      "score": -1.2,
+      "companies": [],
+      "source": "FTNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zMzBPN0V2SmRYQ1ltSGJJT3BaVWJaWWY4NmdSYmFjM1U2a2RFOEd5YkZoQ01KT1VjWHJNNFZWYzlVdU5pa3RDMHcyWQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-82e120600a59",
+      "date": "2026-12-18",
+      "time": "10:01",
+      "added_at": "2026-12-18 13:27",
+      "title": "油價上漲助AI產業能源需求",
+      "summary": "【即時新聞】波灣油輪遇襲推升油價大漲4%，AI熱潮帶動那斯達克(IXIC)撐能源需求-川爺講美股",
+      "rationale": "油價上漲提升運輸與運算成本，間接支持AI產業能源需求，未經證實",
+      "category": "重大政治人物與政策",
+      "score": 0.6,
+      "companies": [],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOXUtZnpLVUY5VTlldjN1eHNqMVVTU1Nqa2Q5LWNlZ0owTm1yTEFfUUdEbjRMSmd6aWFDZWRRczFWQnNPSUQzSnVuRkRkVDA5OWVRUGdTR3NOTExOOEVKZFgzSTROb1dfbTZEY3lnTTh4NmlRZDR3NlJaUGdtaG5CRnpEUQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-6ec587153ac9",
+      "date": "2026-12-18",
+      "time": "12:08",
+      "added_at": "2026-12-18 13:27",
+      "title": "輝達晶片走私案衝突國家利益",
+      "summary": "季凡觀點：輝達晶片走私案，當企業利益與國家利益產生衝突 | 季凡 | 財經",
+      "rationale": "企業走私晶片觸發出口管制升級，未經證實，政治壓力升高，利空AI產業與相關股票",
+      "category": "重大政治人物與政策",
+      "score": -1.5,
+      "companies": [
+        "輝達"
+      ],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE02WEM1dXoxdXlQc0kyVFkyWFdXbHBCWkV3QUhUcDZ4NXhsalIxR3dxOHpMbFh5QWJuQ3loeEJpU0hqSTBVaU5JX2Y5aU1yZw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-821eade76faf",
+      "date": "2026-12-18",
+      "time": "06:40",
+      "added_at": "2026-12-18 13:27",
+      "title": "科技股反彈半導體暴漲15%",
+      "summary": "12月18日財經早餐：科技股反彈，半導體兩日暴漲15%，美元跳水、黃金重返3700附近，油價因中東警報飆升",
+      "rationale": "半導體股兩日暴漲反映市場對AI相關技術需求看多",
+      "category": "重大政治人物與政策",
+      "score": 1.5,
+      "companies": [],
+      "source": "富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRnBGZnNuNUZUOVhhZDA3VFhtTXhyVm10MFdRTnYwOHdpZXE2ZFJKdFB1bGlEVnVLZUd2V3JEZkp4alpNYV94REtxazJZOXZyRzJkTDJ0OXpNd09TdWx1LTFSM2VpbWN6QVhwMGljVmhDZGhudTRHOE0wQXE4ZXBnQ3BvUmdPandKclpLZWlXcG9EdGhlN0lwZzJwaG9JeUZtTTB4WS1CLThTSV90VDVHdWhaZDlfZw?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-ptt-6de494b4f8e4",
       "date": "2026-12-18",
@@ -143,21 +258,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-08a22a0b12ac",
-      "date": "2026-12-18",
-      "time": "09:18",
-      "added_at": "2026-12-18 11:05",
-      "title": "日圓走強受黏性通膨數據影響",
-      "summary": "日本央行預計升息前，日圓因黏性通膨數據走強",
-      "rationale": "日圓強勢可能影響外資成本，但AI產業受影響有限，未經證實",
-      "category": "統計數據",
-      "score": 0.1,
-      "companies": [],
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYnFVUXdzS0xvcmpuSTY3dUt5YUZDQnNBYlN4XzZYdm9RcmtiNVY5QTYtU1J3OXRCNTNRd3NUOFU0Tk9JWHZBaXpENHJSUUNVSG1rOElxVDRHZ1pZVnduS0V0SFFuTkRCSmFBYTZCRlhXQXRTcDktWmFQcFNWZXJ2Q0taaEFwM2VKRHM0ZUh5TEdLaUlhZlF0NEk3NWVHVENHeGdxRXVXcGYtMTRmRFFFSHo4V2Z1XzJvMlBwVWNnaVUwWVJ6UlNIZ0FscmRiT1BEMFFlT2g4UjdWTDQwS0VBcTln?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ptt-16785a6b8b57",
       "date": "2026-12-18",
       "time": "09:24",
@@ -271,21 +371,6 @@
       "source": "TVBS新聞網",
       "url": "https://news.tvbs.com.tw/money/4066807",
       "ptt_push": "7",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-9b892836cee3",
-      "date": "2026-12-18",
-      "time": "08:32",
-      "added_at": "2026-12-18 09:30",
-      "title": "台股盤前早報法說最速報",
-      "summary": "📊 2026-12-18 台股盤前早報｜理柴知道:法說最速報! - 方格子",
-      "rationale": "僅為法說速報，內容未明確，影響程度有限且未經證實",
-      "category": "重大政治人物與政策",
-      "score": 0.1,
-      "companies": [],
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1OellqdEJmMy00b052X0tocERjOTh6eGZ2RGZlZlk5QlFQX0JWbktnWWdFSXpDYXAtSDFyZUhOMWduMzlvNFJCX3p4cmM5dzRlWnpObkw3OUpDTndGYXfSAWNBVV95cUxQOFZEeV9YVEJ3UkVkOTdhQXFvamdBRUYxalI4MWN3cDVQMWJELTdqZEhOenVLLWhXUWtFTmtjVHg1MWlYRmdRWXcwcWVQejJfYndtaGxBdVFIVWQyTXlUakd0Nk0?oc=5",
       "judged_by": "model"
     },
     {
@@ -606,6 +691,21 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-1990c22b37b1",
+      "date": "2026-12-17",
+      "time": "18:22",
+      "added_at": "2026-12-18 13:27",
+      "title": "台股注意股標準放寬",
+      "summary": "台股注意股標準18日再放寬 金管會估權值股落入次數減9成",
+      "rationale": "放寬注意股標準可能導致資金流動性擴張，反映信用風險上升",
+      "category": "各國金融體系",
+      "score": -0.5,
+      "companies": [],
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdGJPSy1OZ2EyNDltY1NraG9DaXJiMDcydzluUUdxT1loX3lBazR2d2hkR3NSQVV3eklzWTlNRXZwRmVtRmFMdzQwc0k0UUlRVlhvN1hXME5VOV9QUFMwZ2VURTZxNW44XzBxU0NJTGlxRWxFUzNvU3cxRE1SWjEzd1RnLVhUcGhudWQtc3prQzXSAV9BVV95cUxPSnM0c1ppTEFKSmc2MUZ2LUhoVEJ4djNoUGtLQXlLbnk1V1NKaGRLRHNONEtZejRVaTdWY0N5dUdIU3Z0UnBPUjNHbnN5RXhFOGVGOFNOQVNEel9oVW5vUQ?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-856854a8942e",
       "date": "2026-12-17",
       "time": "17:28",
@@ -639,21 +739,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-fd8f21df7d69",
-      "date": "2026-12-17",
-      "time": "10:16",
-      "added_at": "2026-12-18 11:54",
-      "title": "2026央行記者會聚焦利率房市",
-      "summary": "2026 央行理監事會直播：12/17 記者會時間、YouTube 線上看連結、利率與房市 4 焦點整理",
-      "rationale": "僅為政策時程公告，無實際產業影響，未經證實",
-      "category": "各國金融體系",
-      "score": 0.0,
-      "companies": [],
-      "source": "果仁家",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6M2dEMENYTWVkaVRzRGtWOGhtSkdxMTdsN0tYb3NsNTU3X3RZVGtja3EzREV2d0xfZGVnVUJ3dUhjVGx4c0JMNGUwMnoxQ2gtT2NN?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-f0936113c00c",
       "date": "2026-12-17",
       "time": "16:55",
@@ -666,21 +751,6 @@
       "companies": [],
       "source": "TVBS新聞",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE43UnY2Zk8xMXRKZU5nbWhGbW5KZENuVXhYWjhQWFlYV1lyUmxaTm1oVWNqVHAySjJzUTJzdXp0cllDNW5wV2pqTlh6OExEUU0?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-6e4dc82a77bc",
-      "date": "2026-12-17",
-      "time": "17:05",
-      "added_at": "2026-12-18 07:50",
-      "title": "台灣上調指標利率符預期",
-      "summary": "台灣上調指標利率12.5點子符預期財經新聞Financial News",
-      "rationale": "利率上升增加企業負債成本，不利AI相關投資與擴產，利空",
-      "category": "重大政治人物與政策",
-      "score": -0.6,
-      "companies": [],
-      "source": "AAstocks",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQV2JXTnpjc0dZT3YyOU80aHl4aVY5MW1lQUprc3pNMy1WNW03UTdKd0NlMnRNR0lRRG9zb3ZsUm1sMlpBcVBpZWZ4bDAzVWdxX0ZvYUlERDNaQUQwNk54aHR5eHpPa0pNSXdrcWNwSFJ3dVo4SnJDUEQ5Ukw4MEFtTVpHcEpXWXEzMkN2ZExzZ0R4ZE5qdmc?oc=5",
       "judged_by": "model"
     },
     {
@@ -2295,23 +2365,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-7e3b4d2986ea",
-      "date": "2026-12-16",
-      "time": "19:49",
-      "added_at": "2026-12-16 22:49",
-      "title": "川普公開力挺黃仁勳與輝達",
-      "summary": "晶片是現代機關槍！川普再挺黃仁勳重掌輝達",
-      "rationale": "略偏多：川普公開力挺黃仁勳，顯示政策面支持輝達；無領導層變動消息，未經證實部分不採計。",
-      "category": "重大政治人物與政策",
-      "score": 0.4,
-      "companies": [
-        "輝達"
-      ],
-      "source": "新唐人亞太電視台",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xRVg4SzM0TUdOSGtXLS0zc1I2LThiblVrUmpnM3hEcnVHV3VKQlpJOWJ4dnhucF9OV045Y3ZEVUdURzdkNmJYLUFiMHVZSVB5VkhZZGJaX3g2c01rNEdUc3c0UFQ?oc=5",
-      "judged_by": "muse"
-    },
-    {
       "id": "rss-dd5c348c86e6",
       "date": "2026-12-16",
       "time": "21:31",
@@ -2612,22 +2665,6 @@
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBMcVN4T21idVJrVVYtVUo3aHBWdUZtZVgwcjJ1SlRiZWM0T2VEdFJYaVdoUGhwejQ3a0tPSG1hZXZKSDVQRUNN?oc=5"
     },
     {
-      "id": "rss-9869df70865e",
-      "date": "2026-12-16",
-      "time": "12:20",
-      "added_at": "2026-12-16 12:52",
-      "title": "輝達設備只租不賣，台廠豁免待爭取",
-      "summary": "輝達設備傳「只租不賣」，台廠能否豁免由經濟部爭取中。",
-      "rationale": "利空：租賃模式改變採購與融資結構，台廠豁免未定使供應鏈訂單能見度下降。",
-      "category": "財報與資金流",
-      "score": -0.3,
-      "companies": [
-        "輝達"
-      ],
-      "source": "LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41SFFkZGZFRDVFQ1p5cmpyUF9ZR2RLZHl0RDBlaG1sUU91b1ZrOG5WVFlNaU4xOFUtU0I4X1EtY1B4T1FLVlZ3cDEtc0dPeFRjWl9uclpB?oc=5"
-    },
-    {
       "id": "rss-de6395a881d4",
       "date": "2026-12-16",
       "time": "11:37",
@@ -2690,20 +2727,6 @@
       ],
       "source": "PChome Online 新聞",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRWtIOFhjOTNBMFRyMHhQVUNXUFV2ZzU1d29fYnYyX1VYSEI4aWVZR1hyQVVTVF9JdmJtbmdxTlUwc0FIcS04bFZJc2l0TmxaNUVFLUxWdjRRQ1locWRoUjM4amZ1MjdhRVU5RUhqUXByYnlKcHB2VTQ1bGlBdEJWSEgySGZ4RDA1cDlv?oc=5"
-    },
-    {
-      "id": "rss-34f0af567adb",
-      "date": "2026-12-16",
-      "time": "08:27",
-      "added_at": "2026-12-16 11:17",
-      "title": "台灣央行12/17升息？影響房貸台股房市",
-      "summary": "市場關注台灣央行12月17日是否升息半碼，及其對房貸、台股與房市的影響。",
-      "rationale": "利空：升息預期推高資金成本並壓抑台股估值，決議前不確定性升高。",
-      "category": "各國金融體系",
-      "score": -0.6,
-      "companies": [],
-      "source": "商業周刊",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mNjl0N2Vwb2RUWE95aHI4WWtOcGhXNTVJNkxsSFVUOTNRVmQ3UjAzYmV6V0syZm5ueENGZ0hHc0JqTDhhd2FDbFc5MTdKVWZxVkt4ZUFXdFRpbm5jckR2d0M4RkJIdw?oc=5"
     },
     {
       "id": "rss-b05318d088cf",
@@ -2802,22 +2825,6 @@
       ],
       "source": "BigGo 財經",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE01QXc5aG9GZTJscFdIN0RBeVp6TEZ5MVhvZU16YjRfRHZfcjVQTTVGYkhWanRTMG44RVhDVzFPVU9QZENQb1JJbENvaUwtTEhIbkJ0TU96VjdhNXdKTEtSSEhCRQ?oc=5"
-    },
-    {
-      "id": "rss-fdd3cf74a476",
-      "date": "2026-12-15",
-      "time": "16:00",
-      "added_at": "2026-12-16 09:51",
-      "title": "GPT-6.3做出3D遊戲，OpenAI仍難翻盤",
-      "summary": "GPT-6.3做出3D遊戲引發關注，但報導質疑OpenAI仍難翻盤。",
-      "rationale": "中性偏多：模型能力進展支撐應用想像，但競爭與商業化壓力未解。",
-      "category": "財報與資金流",
-      "score": 0.2,
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "鉅亨號",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBGQk5rSGEwR2J6WFRsUG1DMmZrMHFmM2hCQkZkbFpiS3hpazZXeWU1czVySzNrUEhoeHhaSUxOT1pzcnZwR0tzdw?oc=5"
     },
     {
       "id": "rss-d22883bc0ca6",
