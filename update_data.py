@@ -271,12 +271,38 @@ def similar(a: dict, b: dict) -> bool:
         t = re.sub(r"\W+", "", t or "")
         return {t[i:i+2] for i in range(len(t) - 1)}
     ga, gb = grams(a.get("title")), grams(b.get("title"))
+    na, nb = norm_title(a.get("title")), norm_title(b.get("title"))
+    if len(na) >= 8 and len(nb) >= 8 and (na in nb or nb in na):
+        return True  # 簡化標題被原始標題包含，視為同一則
     if ga and gb and len(ga & gb) / min(len(ga), len(gb)) >= 0.45:
         return True
     shared_co = set(a.get("companies", [])) & set(b.get("companies", []))
     shared_kw = [k for k in KEY_EVENTS if k in a.get("title", "") and k in b.get("title", "")]
     return bool(shared_co and shared_kw and a.get("date") == b.get("date"))
 
+
+
+def norm_title(t: str) -> str:
+    return re.sub(r"\W+", "", t or "")
+
+
+def title_key(t: str) -> str:
+    return norm_title(t)[:24]
+
+
+def similar_removed(e: dict, removed_titles: list) -> bool:
+    """與已被清理移除的標題高度相似（門檻較高，避免擋掉新角度）視為同批重複。"""
+    def grams(t):
+        t = norm_title(t)
+        return {t[i:i+2] for i in range(len(t) - 1)}
+    ge = grams(e.get("title"))
+    if not ge:
+        return False
+    for t in removed_titles:
+        gt = grams(t)
+        if gt and len(ge & gt) / min(len(ge), len(gt)) >= 0.6:
+            return True
+    return False
 
 
 def fetch_market(symbol: str):
@@ -868,6 +894,14 @@ def main() -> int:
     existing = {e["id"] for e in data.get("events", [])}
     today = datetime.now(TAIPEI).date()
     cutoff = today - timedelta(days=4)
+    # 排除記憶：曾進榜但已被清理移除的事件（id/標題），不再抓回，避免清理循環。
+    # seen_events 隨 data.json 走，Actions 每輪讀寫；保留 6 天（抓取只收近 2 天）。
+    seen = [x for x in data.get("seen_events", [])
+            if x.get("d", "") >= (today - timedelta(days=6)).isoformat()]
+    removed = [x for x in seen if x.get("id") not in existing]
+    removed_ids = {x["id"] for x in removed}
+    removed_title_keys = {x.get("k", "") for x in removed} - {""}
+    removed_titles = [x.get("t", "") for x in removed if x.get("t")]
     added = 0
     candidates = []
     titles = {re.sub(r"\W+", "", e["title"])[:24] for e in data.get("events", [])}
@@ -892,8 +926,8 @@ def main() -> int:
                 continue  # 只收最近兩天的新聞，避免舊聞灌爆看板
             title, source = clean_title(title_raw)
             eid = "rss-" + hashlib.sha1(link.encode()).hexdigest()[:12]
-            if eid in existing or re.sub(r"\W+", "", title)[:24] in titles:
-                continue
+            if eid in existing or eid in removed_ids or title_key(title) in titles or title_key(title) in removed_title_keys:
+                continue  # 已在榜或曾被清理移除，不再抓回
             text = title + " " + re.sub("<[^>]+>", "", item.findtext("description") or "")
             candidates.append({
                 "id": eid,
@@ -911,7 +945,7 @@ def main() -> int:
             })
             existing.add(eid)
             titles.add(re.sub(r"\W+", "", title)[:24])
-    candidates.extend(fetch_ptt_stock(existing, titles, today))
+    candidates.extend(fetch_ptt_stock(existing | removed_ids, titles | removed_title_keys, today))
     # 依重要性挑選：每輪最多 12 件、每分類最多 3 件、PTT 來源最多 3 件，重要的先留
     candidates.sort(key=lambda e: importance(e, today), reverse=True)
     per_cat = {}
@@ -923,6 +957,8 @@ def main() -> int:
             continue
         if any(similar(e, x) for x in data["events"]):
             continue  # 與既有新聞相似性高，剔除，留重要性高者
+        if similar_removed(e, removed_titles):
+            continue  # 與已被清理的同批新聞高度相似，不再抓回
         data["events"].append(e)
         per_cat[e["category"]] = per_cat.get(e["category"], 0) + 1
         if e["id"].startswith("rss-ptt-"):
@@ -960,6 +996,12 @@ def main() -> int:
     for e in data["events"]:
         if e.get("summary"):
             e["summary"] = clean_summary(e["summary"], e.get("source", ""))
+    # 更新排除記憶：保留未過期 seen，併入目前在榜事件（標題以最新版為準）
+    seen_map = {x["id"]: x for x in seen}
+    for e in data["events"]:
+        seen_map[e["id"]] = {"id": e["id"], "k": title_key(e["title"]),
+                             "t": e["title"], "d": e["date"]}
+    data["seen_events"] = sorted(seen_map.values(), key=lambda x: x["d"], reverse=True)[:800]
     DATA.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"added {added}, total {len(data['events'])}")
     return 0
