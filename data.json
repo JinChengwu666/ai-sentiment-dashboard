@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 01:16",
+  "updated_at": "2026-12-19 01:52",
   "range": {
     "start": "2026/12/15",
     "end": "2026/12/19"
@@ -49,6 +49,22 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-ptt-7b14217a2672",
+      "date": "2026-12-18",
+      "time": "22:29",
+      "added_at": "2026-12-19 01:16",
+      "title": "大肚山AI無人載具聯盟成軍打造非紅供應鏈",
+      "summary": "由和大集團主導的「大肚山AI無人載具聯盟」18日正式成軍，整合集團包括精密機械、複合材料、電池與AI系統廠商共八家公司，建立跨領域合作平台，訴求百分之百非紅供應鏈，目標建置年產20萬架無人機的產能，隨著國防部逾321億元無人機採購案啟動，將搶攻包括國防、商用及國際無人載具市場。.",
+      "rationale": "建立非紅供應鏈且目標年產20萬架，顯示強勁產能擴張與軍用需求，利多AI與無人載具產業",
+      "category": "財報與資金流",
+      "score": 1.0,
+      "companies": [],
+      "source": "工商時報",
+      "url": "https://www.ctee.com.tw/news/20261218701963-430503",
+      "ptt_push": "2",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-006b7b8f0dc0",
       "date": "2026-12-18",
       "time": "02:07",
@@ -63,22 +79,6 @@
       ],
       "source": "Yahoo新聞",
       "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOMENmSnVDQ3hjUXdweGhPaXd1WTZnVEVuYmdIZzJMVzM3RXNoYTNJLTRBM09CRVMwWlgxZEtNeWxqRnJ3d1lGY3JEUjhsczFCTjE4SU5FYWZiRXpZMWpycmZ3LTZqaFdyNHV6R3hHbkNqN0VOTW9SbTlOcTdGOUd2WlVxd0xJSmF6N0sxd0ZJTEt5alotOHFWbndQeGdjWnE1WWxNWUNIYktiVjdoU05MUWZfcmZ0dkJ2ZHVYbnFHd0dRVnpZdnFWYy0tbVNKY1d2Y1djcnpFRlc1WUhpX0F5NTRjcS1Bbno3bTRKYXJrNThoWnVCeGNxVFUwZnF2VTRISFF2SWxUeEJwN2VJQmcycnZMQ0tiQUNVQ256THRTOThxSE9RWlZHRWlzbw?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ptt-7b14217a2672",
-      "date": "2026-12-18",
-      "time": "22:29",
-      "added_at": "2026-12-19 01:16",
-      "title": "大肚山AI無人載具聯盟成軍打造非紅供應鏈",
-      "summary": "由和大集團主導的「大肚山AI無人載具聯盟」18日正式成軍，整合集團包括精密機械、複合材料、電池與AI系統廠商共八家公司，建立跨領域合作平台，訴求百分之百非紅供應鏈，目標建置年產20萬架無人機的產能，隨著國防部逾321億元無人機採購案啟動，將搶攻包括國防、商用及國際無人載具市場。.",
-      "rationale": "建立非紅供應鏈且目標年產20萬架，顯示強勁產能擴張與軍用需求，利多AI與無人載具產業",
-      "category": "財報與資金流",
-      "score": 1.0,
-      "companies": [],
-      "source": "工商時報",
-      "url": "https://www.ctee.com.tw/news/20261218701963-430503",
-      "ptt_push": "2",
       "judged_by": "model"
     },
     {
@@ -4096,8 +4096,8 @@
   "seen_events": [
     {
       "id": "rss-fa28778f30bd",
-      "k": "BlueOwl如何從放貸走向與Meta合作興建資",
-      "t": "Blue Owl 如何從放貸走向與 Meta 合作興建資料中心｜a16z",
+      "k": "BlueOwl與Meta合作興建資料中心",
+      "t": "Blue Owl 與 Meta 合作興建資料中心",
       "d": "2026-12-19"
     },
     {
@@ -4576,8 +4576,8 @@
     },
     {
       "id": "rss-ptt-1ad1d16711c2",
-      "k": "誰在現買現套股王信驊帳面賺最大",
-      "t": "誰在「現買現套」？股王信驊帳面賺最大",
+      "k": "信驊庫藏股買回金額最高",
+      "t": "信驊庫藏股買回金額最高",
       "d": "2026-12-18"
     },
     {
@@ -4630,20 +4630,20 @@
     },
     {
       "id": "rss-687d3e599aa9",
-      "k": "標題新聞輝達變身AI包租公GPU租金每小時先抽5",
-      "t": "標題 [新聞] 輝達變身AI包租公！GPU租金每小時先抽5",
+      "k": "輝達變身AI包租公每小時抽5元租金",
+      "t": "輝達變身AI包租公每小時抽5元租金",
       "d": "2026-12-18"
     },
     {
       "id": "rss-006b7b8f0dc0",
-      "k": "不是0050台股人氣榜洗牌前10名這3檔增幅突出",
-      "t": "不是0050！台股人氣榜洗牌 前10名這3檔增幅突出",
+      "k": "台股人氣榜前三檔增幅突出",
+      "t": "台股人氣榜前三檔增幅突出",
       "d": "2026-12-18"
     },
     {
       "id": "rss-ptt-7b14217a2672",
-      "k": "大肚山AI無人載具聯盟成軍搶非紅供應鏈沈國榮打造",
-      "t": "「大肚山AI無人載具聯盟」成軍！搶非紅供應鏈 沈國榮：打造台灣下一座護國群山",
+      "k": "大肚山AI無人載具聯盟成軍打造非紅供應鏈",
+      "t": "大肚山AI無人載具聯盟成軍打造非紅供應鏈",
       "d": "2026-12-18"
     },
     {
