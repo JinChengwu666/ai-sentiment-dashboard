@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 09:30",
+  "updated_at": "2026-12-18 10:21",
   "range": {
     "start": "2026/12/14",
     "end": "2026/12/18"
@@ -14,6 +14,24 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-ptt-16785a6b8b57",
+      "date": "2026-12-18",
+      "time": "09:24",
+      "added_at": "2026-12-18 10:21",
+      "title": "輝達只租不賣拆帳方案曝光",
+      "summary": "輝達「只租不賣」拆帳方案曝光 每小時先",
+      "rationale": "企業採用租賃模式降低門檻，擴大AI設備應用，利多產業擴張",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [
+        "輝達"
+      ],
+      "source": "聯合新聞網",
+      "url": "https://money.udn.com/money/story/5599/9947636",
+      "ptt_push": "29",
+      "judged_by": "model"
+    },
     {
       "id": "rss-ptt-041ea9d06d2e",
       "date": "2026-12-18",
@@ -30,39 +48,6 @@
       "source": "中央社",
       "url": "https://www.cna.com.tw/news/aopl/202612180014.aspx",
       "ptt_push": "43",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ptt-7d188576c84d",
-      "date": "2026-12-18",
-      "time": "08:27",
-      "added_at": "2026-12-18 09:30",
-      "title": "外資匯出因台股太強",
-      "summary": "升息半碼仍難擋台幣續貶！外資狂匯出 原因竟是「台股太強」",
-      "rationale": "台股過熱引發外資匯出，反映資金外流與市場信用擴張風險",
-      "category": "各國金融體系",
-      "score": -0.5,
-      "companies": [],
-      "source": "TVBS新聞網",
-      "url": "https://news.tvbs.com.tw/money/4066807",
-      "ptt_push": "7",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-b49af01722ca",
-      "date": "2026-12-18",
-      "time": "09:24",
-      "added_at": "2026-12-18 09:30",
-      "title": "台股開盤漲台積電開2155元",
-      "summary": "台股開盤漲逾763點 台積電開2155元",
-      "rationale": "台積電作為AI半導體關鍵玩家，股價上漲反映市場對AI產業信心強化",
-      "category": "財報與資金流",
-      "score": 1.0,
-      "companies": [
-        "台積電"
-      ],
-      "source": "Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYVJlcWs5N3hWRmV4d3AxQTFDamhKQ3luN2V2c3JoZHpfbkxGWlF4ZlZPbkZWanZXV2FHaWJXVmFhcmVTZEhhRk9ZS21pZG5LbU85ZE84bzl6bU5iTGN2cEhxR3FNdXlDRndXMnMwM29SLUZoSUR3UEJ3d3dzR1Q0WFhLS2lHTTJ0OXhHOUsxRXRxelNQSzEwWkJoWlNlMHhiMDZQNmd0UXRZcDVCeUc4TkhfTEpLWTU1bFBETUxHTExTQjJHemJYbjdfRlY0cDN1Rm5GZU0tVTVVVGRvZEpKaFZxdDFXQXhQd0oxR3NB?oc=5",
       "judged_by": "model"
     },
     {
@@ -83,6 +68,23 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-b49af01722ca",
+      "date": "2026-12-18",
+      "time": "09:24",
+      "added_at": "2026-12-18 09:30",
+      "title": "台股開盤漲台積電開2155元",
+      "summary": "台股開盤漲逾763點 台積電開2155元",
+      "rationale": "台積電作為AI半導體關鍵玩家，股價上漲反映市場對AI產業信心強化",
+      "category": "財報與資金流",
+      "score": 1.0,
+      "companies": [
+        "台積電"
+      ],
+      "source": "Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYVJlcWs5N3hWRmV4d3AxQTFDamhKQ3luN2V2c3JoZHpfbkxGWlF4ZlZPbkZWanZXV2FHaWJXVmFhcmVTZEhhRk9ZS21pZG5LbU85ZE84bzl6bU5iTGN2cEhxR3FNdXlDRndXMnMwM29SLUZoSUR3UEJ3d3dzR1Q0WFhLS2lHTTJ0OXhHOUsxRXRxelNQSzEwWkJoWlNlMHhiMDZQNmd0UXRZcDVCeUc4TkhfTEpLWTU1bFBETUxHTExTQjJHemJYbjdfRlY0cDN1Rm5GZU0tVTVVVGRvZEpKaFZxdDFXQXhQd0oxR3NB?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-d695fdf526f5",
       "date": "2026-12-18",
       "time": "08:57",
@@ -98,21 +100,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-9b892836cee3",
-      "date": "2026-12-18",
-      "time": "08:32",
-      "added_at": "2026-12-18 09:30",
-      "title": "台股盤前早報法說最速報",
-      "summary": "📊 2026-12-18 台股盤前早報｜理柴知道:法說最速報! - 方格子",
-      "rationale": "僅為法說速報，內容未明確，影響程度有限且未經證實",
-      "category": "重大政治人物與政策",
-      "score": 0.1,
-      "companies": [],
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1OellqdEJmMy00b052X0tocERjOTh6eGZ2RGZlZlk5QlFQX0JWbktnWWdFSXpDYXAtSDFyZUhOMWduMzlvNFJCX3p4cmM5dzRlWnpObkw3OUpDTndGYXfSAWNBVV95cUxQOFZEeV9YVEJ3UkVkOTdhQXFvamdBRUYxalI4MWN3cDVQMWJELTdqZEhOenVLLWhXUWtFTmtjVHg1MWlYRmdRWXcwcWVQejJfYndtaGxBdVFIVWQyTXlUakd0Nk0?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-dfc1873471ac",
       "date": "2026-12-18",
       "time": "03:24",
@@ -125,6 +112,37 @@
       "companies": [],
       "source": "經濟日報",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3MGZibWFnZF9CN1B4Z2tQdVhxQndkYnE5enBlQkx6MVBpRWI5VlpyX2VoSl9yeGRTVW5XX0poRk45QWp2UWIzbkM0ZnJsakNYNV9iY2JBNlI2d9IBX0FVX3lxTE83VjVTSWdoUk5QM21ubEJ2U3JzVnd0MTBQSFRKMW9vRGVrODQtblZ1UDRSNHpneDYtdURqOUpJZ3Y1SWowc3ZiTFRCb1RtWnh6U3VaajhBU2MtUDhQbm5Z?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-7d188576c84d",
+      "date": "2026-12-18",
+      "time": "08:27",
+      "added_at": "2026-12-18 09:30",
+      "title": "外資匯出因台股太強",
+      "summary": "升息半碼仍難擋台幣續貶！外資狂匯出 原因竟是「台股太強」",
+      "rationale": "台股過熱引發外資匯出，反映資金外流與市場信用擴張風險",
+      "category": "各國金融體系",
+      "score": -0.5,
+      "companies": [],
+      "source": "TVBS新聞網",
+      "url": "https://news.tvbs.com.tw/money/4066807",
+      "ptt_push": "7",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-9b892836cee3",
+      "date": "2026-12-18",
+      "time": "08:32",
+      "added_at": "2026-12-18 09:30",
+      "title": "台股盤前早報法說最速報",
+      "summary": "📊 2026-12-18 台股盤前早報｜理柴知道:法說最速報! - 方格子",
+      "rationale": "僅為法說速報，內容未明確，影響程度有限且未經證實",
+      "category": "重大政治人物與政策",
+      "score": 0.1,
+      "companies": [],
+      "source": "vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1OellqdEJmMy00b052X0tocERjOTh6eGZ2RGZlZlk5QlFQX0JWbktnWWdFSXpDYXAtSDFyZUhOMWduMzlvNFJCX3p4cmM5dzRlWnpObkw3OUpDTndGYXfSAWNBVV95cUxQOFZEeV9YVEJ3UkVkOTdhQXFvamdBRUYxalI4MWN3cDVQMWJELTdqZEhOenVLLWhXUWtFTmtjVHg1MWlYRmdRWXcwcWVQejJfYndtaGxBdVFIVWQyTXlUakd0Nk0?oc=5",
       "judged_by": "model"
     },
     {
@@ -2645,22 +2663,6 @@
       ],
       "source": "CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5rV0llTmpuQ2w2MjdBZW10WGJBcmZ1bFMtVDlPWnl5bk8wdzNQWHBIdEwzNmRSYmd1NnBYUFhobVZ3YU03bnhTTXRFRU5NLVBtUmV0Vkk5WGtsTjFJUDNWRkNiLWJpT09jTzRCbVBpVkNDa2JyOEVCeFVuOA?oc=5"
-    },
-    {
-      "id": "rss-0eab6ce604b5",
-      "date": "2026-12-16",
-      "time": "10:03",
-      "added_at": "2026-12-16 10:31",
-      "title": "甲骨文AI基建資金排至2030年",
-      "summary": "甲骨文AI基建資金已排至2030年，惟延付安排仍待現金流驗證。",
-      "rationale": "中性偏多：長期資金安排支撐建設計畫，但延付與現金流驗證未過關使融資疑慮未消。",
-      "category": "AI 資料中心建設",
-      "score": 0.2,
-      "companies": [
-        "甲骨文"
-      ],
-      "source": "台視全球資訊網",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY2hpT0tBX3k0UHZKcjNMOVFMVnRSbDVXZXVQQm14WnlPeV9vZktYZFZyOUhzbEJjYXpTSVZiQnFtbzVHZGF2LXZkQzFCcWFVX2s0Z2k3c3FOMWNzSWV5YkFmRGNBREdNSWxLRU5MS1hjNjhIcjF5d3c4aHFSZ1UydHZVSXYzYlBwbXZHMGhRdkhpZw?oc=5"
     },
     {
       "id": "rss-c42783d31268",
