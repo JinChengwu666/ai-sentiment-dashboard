@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 16:21",
+  "updated_at": "2026-12-18 17:11",
   "range": {
     "start": "2026/12/14",
     "end": "2026/12/18"
@@ -15,18 +15,84 @@
   },
   "events": [
     {
-      "id": "rss-6e1a83ea2627",
+      "id": "rss-3371cc2cef07",
       "date": "2026-12-18",
-      "time": "15:55",
-      "added_at": "2026-12-18 16:21",
-      "title": "升息下台股現金股利預期達4.8兆",
-      "summary": "升息半碼台股免驚？劉宗聖看後市「審慎樂觀」 2027年現金股利上看4.8兆元",
-      "rationale": "現金股利預期提升，但未直接關聯AI產業，影響有限",
-      "category": "各國金融體系",
-      "score": 0.1,
+      "time": "09:39",
+      "added_at": "2026-12-18 17:11",
+      "title": "美光狂賺股價重挫藏三大隱憂",
+      "summary": "美光狂賺472億美元股價卻重挫 兩季法說少了一個字、財報藏三大隱憂",
+      "rationale": "財報藏三大隱憂，反映潛在供應風險與市場信心受挫，屬利空",
+      "category": "財報與資金流",
+      "score": -1.1,
+      "companies": [
+        "美光"
+      ],
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WaDlMM0pFN0dXY3lHUGZ2QU9ZMlhoS2lGU1gyT1NIeGstUmljc1dOZVZPa2VKaXBDNnRSVWUxbW1NUWRhQ2JWdVhMQ0Y4dHRYUFplczh4WmF5RjlK0gFiQVVfeXFMTWRtTlhyR2hsTkY0dUhTOWJlcFladGxqdFc0Y1NEZjVWcG03SEgwLUp4d1BXc1JhRlRES3dxSi1jRkRQY0JzeFFUbEFLenJQX0xzZDF2T2ZTRFdqZDJORks3TVE?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-f50c1669a0ee",
+      "date": "2026-12-18",
+      "time": "15:32",
+      "added_at": "2026-12-18 17:11",
+      "title": "NVIDIA臨時CEO掌舵創紀錄營收股利回補",
+      "summary": "【財報電話會議】● NVIDIA臨時CEO掌舵、Vera Rubin狂飆：單季創紀錄營收與股利回補，國安監控與供應競賽齊震撼：",
+      "rationale": "單季創紀錄營收與股利回補，顯示AI需求強勁且供應競賽激烈，利多產業與相關股",
+      "category": "財報與資金流",
+      "score": 2.2,
       "companies": [],
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yb3c0RDRfQ0Z2QmItTHFBdVh4dXhKTzU1WU9PWDc3a0QwNXNOTEtmdlFHWlBrY0VzYVFocmg1ajBnSDg5RGVyakhUNjZfRUVrN3FKRTVVbmlTQlhyUlNqczBnUzM?oc=5",
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNnVmYjhHRktVTEZoTnFicFhzdXg5dnJFaDBXN251ZExLRE5rcDBCZnVxTEVJemdfamZMbE1oOHBzLVhQclRJM00zbFJCRW1SdnhNdGI2clYyZmVCOFhRNHVZR3FkcjFMaXNDeDZ5TU9ySjNRcVU4LXVKeDNfdS02SDY2T0k3b0thSEJXenRB?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-82e120600a59",
+      "date": "2026-12-18",
+      "time": "10:01",
+      "added_at": "2026-12-18 17:11",
+      "title": "油價上漲AI熱潮撐那斯達克能源需求",
+      "summary": "【即時新聞】波灣油輪遇襲推升油價大漲4%，AI熱潮帶動那斯達克(IXIC)撐能源需求-川爺講美股",
+      "rationale": "AI熱潮帶動能源需求，間接支持科技股表現，屬輕度利多",
+      "category": "重大政治人物與政策",
+      "score": 0.5,
+      "companies": [],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOXUtZnpLVUY5VTlldjN1eHNqMVVTU1Nqa2Q5LWNlZ0owTm1yTEFfUUdEbjRMSmd6aWFDZWRRczFWQnNPSUQzSnVuRkRkVDA5OWVRUGdTR3NOTExOOEVKZFgzSTROb1dfbTZEY3lnTTh4NmlRZDR3NlJaUGdtaG5CRnpEUQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-d2cc199572e7",
+      "date": "2026-12-18",
+      "time": "08:30",
+      "added_at": "2026-12-18 17:11",
+      "title": "AI擠壓消費市場顯卡價格漲6成",
+      "summary": "AI狂潮擠壓消費市場！資策會估2027年PC衰退8.8%、手機衰退11.3%，為何輝達Blackwell顯卡價格漲6成？ | 劉煥彥 | 新聞",
+      "rationale": "消費市場衰退與顯卡價格上漲反映需求結構轉移，顯示供應商資金壓力，屬利空",
+      "category": "財報與資金流",
+      "score": -0.6,
+      "companies": [
+        "輝達"
+      ],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBuOHUyNE12U2JYSHBVYktBUy1vUHZwS2cxNlNwWDFSTXk0eHFTTkJyWXlFOWJmQVdUbklVcTlTZ3FsSDlJdEJVOFYyNmxGZw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-7fe3a7b08e98",
+      "date": "2026-12-18",
+      "time": "15:15",
+      "added_at": "2026-12-18 16:21",
+      "title": "外資轉買超207億台股劇震1278點",
+      "summary": "外資轉買超207億！台股爆1.02兆元大量、劇震1,278點 台積電獨撐收高",
+      "rationale": "外資大幅買入，顯示市場信心強化，利好AI相關科技股",
+      "category": "財報與資金流",
+      "score": 1.1,
+      "companies": [
+        "台積電"
+      ],
+      "source": "udn",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wYmQ1b19BZm9jRHNfMnppTk9OdUFEemtXT2VLcGxzUS1jekxvNmlYWV9fUzd2dnNhVXNWX1FxOVNFd0ZoTEZXOEdiYzkzdkw10gFWQVVfeXFMTUJJN19CUVNsdzFRN0Nrajhwa19JTjJxQkoyVUk5VU5JWWhfVk1PeWRoOGlyR0FyLWUwUy1VZG1RcWgzVUs4VGNudVpOZjdtUWV2allteFE?oc=5",
       "judged_by": "model"
     },
     {
@@ -48,20 +114,18 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-7fe3a7b08e98",
+      "id": "rss-6e1a83ea2627",
       "date": "2026-12-18",
-      "time": "15:15",
+      "time": "15:55",
       "added_at": "2026-12-18 16:21",
-      "title": "外資轉買超207億台股劇震1278點",
-      "summary": "外資轉買超207億！台股爆1.02兆元大量、劇震1,278點 台積電獨撐收高",
-      "rationale": "外資大幅買入，顯示市場信心強化，利好AI相關科技股",
-      "category": "財報與資金流",
-      "score": 1.1,
-      "companies": [
-        "台積電"
-      ],
-      "source": "udn",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wYmQ1b19BZm9jRHNfMnppTk9OdUFEemtXT2VLcGxzUS1jekxvNmlYWV9fUzd2dnNhVXNWX1FxOVNFd0ZoTEZXOEdiYzkzdkw10gFWQVVfeXFMTUJJN19CUVNsdzFRN0Nrajhwa19JTjJxQkoyVUk5VU5JWWhfVk1PeWRoOGlyR0FyLWUwUy1VZG1RcWgzVUs4VGNudVpOZjdtUWV2allteFE?oc=5",
+      "title": "升息下台股現金股利預期達4.8兆",
+      "summary": "升息半碼台股免驚？劉宗聖看後市「審慎樂觀」 2027年現金股利上看4.8兆元",
+      "rationale": "現金股利預期提升，但未直接關聯AI產業，影響有限",
+      "category": "各國金融體系",
+      "score": 0.1,
+      "companies": [],
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yb3c0RDRfQ0Z2QmItTHFBdVh4dXhKTzU1WU9PWDc3a0QwNXNOTEtmdlFHWlBrY0VzYVFocmg1ajBnSDg5RGVyakhUNjZfRUVrN3FKRTVVbmlTQlhyUlNqczBnUzM?oc=5",
       "judged_by": "model"
     },
     {
@@ -825,18 +889,52 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-5a272cbe3580",
+      "date": "2026-12-17",
+      "time": "08:25",
+      "added_at": "2026-12-18 17:11",
+      "title": "白宮擴大智慧協議 允許亞馬遜微軟簽署",
+      "summary": "白宮超級智慧協議擴大！川普宣布亞馬遜、微軟獲准簽署",
+      "rationale": "美國政府擴大智慧協議，顯示政策支持AI發展，利多產業與相關股",
+      "category": "重大政治人物與政策",
+      "score": 1.5,
+      "companies": [
+        "微軟",
+        "亞馬遜"
+      ],
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xa2g5dl9SXzVIalhUcnBVM0NsY2R4Sktjd2NkeFZQU1JVa0lLdU5Gb2pHckhiTkhqQ0ZpSVIwX0V4ZlgwSVNibEc3azhFQlphWnd0OUJMTXM0MmthQlRR0gFfQVVfeXFMTjFraDl2X1JfNUhqWFRycFUzQ2xjZHhKS2N3Y2R4VlBTUlVrSUt1TkZvakdySGJOSGpDRmlJUjBfRXhmWDBJU2JsRzdrOEVCWmFad3Q5QkxNczQya2FCVFE?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-38ea0e897fb1",
+      "date": "2026-12-17",
+      "time": "18:22",
+      "added_at": "2026-12-18 17:11",
+      "title": "台股注意股標準放寬權值股減少",
+      "summary": "台股注意股標準18日再放寬 金管會估權值股落入次數減9成",
+      "rationale": "股標準放寬可能提升資本市場流動性，對相關產業具微幅正面影響",
+      "category": "各國金融體系",
+      "score": 0.1,
+      "companies": [],
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41Qm03STM1SHcwWWhOMFo3S1NMUmJycll2ZHlGb1VTUWNDa2RCQXFLQm1kdVpUUzl3QVJMZHk5cjZZNjVIOGZicHE4amZ3cTdaV1hndWgxZkJjQdIBX0FVX3lxTE9KczRzWmlMQUpKZzYxRnYtSGhUQnh2M2hQa0tBeUtueTVXU0poZEtEc040S1l6NFVpN1ZjQ3l1R0hTdnRScE9SM0duc3lFeEU4ZUY4U05BU0R6X2hVbm9R?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-bd918abe5e0f",
       "date": "2026-12-17",
       "time": "17:24",
       "added_at": "2026-12-18 16:21",
-      "title": "央行升息半碼打破連10凍！台股強彈1400點重回3萬8 股王連飆兩根漲停、記憶體揪光通訊閃紅燈｜Yahoo財經掃描",
+      "title": "央行升息台股強彈記憶體閃紅燈",
       "summary": "央行升息半碼打破連10凍！台股強彈1400點重回3萬8 股王連飆兩根漲停、記憶體揪光通訊閃紅燈｜Yahoo財經掃描",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "rationale": "升息增加企業負債成本，記憶體股受壓，反映資金成本上升之利空",
       "category": "各國金融體系",
-      "score": -0.7,
+      "score": -0.9,
       "companies": [],
       "source": "Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi8gRBVV95cUxPdWZPcldqT1lsQ3ZsNU1tQm84Q2ZTai1QZEZ4M0dnVm53NEstVXJiOHRTQ21nanpyUGx3SGZkbVo4d05BRGpvdFQ1YzZScXlpdUF3MGNXZEhsVmRBQ1B6aF81VGZNQ19ELV91cjRNYUVYMlhtR0hnajJYVlRhN21Sck1kY0lXcVY2LUMyRWk0TjUyQ0xfak4zVy1uaVRWRUNTOXBzZU5wbXNRcU9jdGFjai01clhMRDBjMTVyc0tPc0w0TkhULUxpZWgwZ212c3RtVlY5Z21XelhLSldrYXlKeW1SSjZEbG1xRzdWZXY2cTB2ZlFRRTFtRnkxQzctdWw5WUlqNm5oVENFbTRHcG9kQWRPd1NyNWVIdUh4OHcyMzZCSzd0ai15YkpDUTh4QlFaVm14UWNlWmxvSVJ3YnJlcHVVQWhLM2lyeU5UNnllRGtXMWJZMWpxdzdPNVdBMlRBRWF6RW5IdEhuVmFTa1pfV0J0N0djc2VNbU5qcW5JNUttRm51OGNud3ZEbE1femVGdlVxYzBYOW1Hckp2RXJqcmhsTVZZZWhxOTVGZ2ZpM054SnZDeDNFeGR3S043Wi05dTZZT2xYT3VqcGllZ21BUnVOUVY2bXh2VldNZ2prb09zcEsyVnF3cXV3cW51WFBBdkl2Y0JEbTJGT0dVdjAxaGQwWkItWklEM3dWTEtPT3E4UVoxSEt2dU44b2U2TFM3UmI5MnJBcjV1M0JEdnJmYkE2aWVwS0xtNVpuQllEYjBCOW52RzVRamV4eUtYNXJhbVVvSUNtYmI3aU9oU0RhMmtGR082NFVtSm1hc2IzTUFQQQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi8gRBVV95cUxPdWZPcldqT1lsQ3ZsNU1tQm84Q2ZTai1QZEZ4M0dnVm53NEstVXJiOHRTQ21nanpyUGx3SGZkbVo4d05BRGpvdFQ1YzZScXlpdUF3MGNXZEhsVmRBQ1B6aF81VGZNQ19ELV91cjRNYUVYMlhtR0hnajJYVlRhN21Sck1kY0lXcVY2LUMyRWk0TjUyQ0xfak4zVy1uaVRWRUNTOXBzZU5wbXNRcU9jdGFjai01clhMRDBjMTVyc0tPc0w0TkhULUxpZWgwZ212c3RtVlY5Z21XelhLSldrYXlKeW1SSjZEbG1xRzdWZXY2cTB2ZlFRRTFtRnkxQzctdWw5WUlqNm5oVENFbTRHcG9kQWRPd1NyNWVIdUh4OHcyMzZCSzd0ai15YkpDUTh4QlFaVm14UWNlWmxvSVJ3YnJlcHVVQWhLM2lyeU5UNnllRGtXMWJZMWpxdzdPNVdBMlRBRWF6RW5IdEhuVmFTa1pfV0J0N0djc2VNbU5qcW5JNUttRm51OGNud3ZEbE1femVGdlVxYzBYOW1Hckp2RXJqcmhsTVZZZWhxOTVGZ2ZpM054SnZDeDNFeGR3S043Wi05dTZZT2xYT3VqcGllZ21BUnVOUVY2bXh2VldNZ2prb09zcEsyVnF3cXV3cW51WFBBdkl2Y0JEbTJGT0dVdjAxaGQwWkItWklEM3dWTEtPT3E4UVoxSEt2dU44b2U2TFM3UmI5MnJBcjV1M0JEdnJmYkE2aWVwS0xtNVpuQllEYjBCOW52RzVRamV4eUtYNXJhbVVvSUNtYmI3aU9oU0RhMmtGR082NFVtSm1hc2IzTUFQQQ?oc=5",
+      "judged_by": "model"
     },
     {
       "id": "rss-856854a8942e",
@@ -1117,21 +1215,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-9dfc9e3fd4b0",
-      "date": "2026-12-17",
-      "time": "13:18",
-      "added_at": "2026-12-18 04:03",
-      "title": "台股反彈盯緊AI代理與金融股",
-      "summary": "台股千點強力反彈！法人看2027為何盯緊AI代理與金融股？",
-      "rationale": "法人關注AI代理股，反映市場利多期待",
-      "category": "重大政治人物與政策",
-      "score": 0.8,
-      "companies": [],
-      "source": "中時新聞網",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zRGRaMmR2MUJkVGZFeEh5dWpJbFJYYTVMWDVnM0ZoMEpSaGM0WXJ0aHdFRlZucHQyeV94Z3AyQUNNM18zU3h5MEhEOFRubFZuTjlQbGtQZ1ItWm1USG5IQ0NTUGJsaF9YRjFmV1hR?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-2cf51df2749e",
       "date": "2026-12-17",
       "time": "16:13",
@@ -1337,36 +1420,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-525cceb8bd60",
-      "date": "2026-12-17",
-      "time": "21:25",
-      "added_at": "2026-12-18 01:55",
-      "title": "貝森特設定中晶片H200紅線",
-      "summary": "貝森特劃下對中晶片紅線：H200為上限，隨新世代處理器問世將再上調",
-      "rationale": "設定晶片性能上限可能限制技術進步，未經證實",
-      "category": "重大政治人物與政策",
-      "score": 0.8,
-      "companies": [],
-      "source": "BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9LMUlNNkRic2xJanZyNGRzTE5GQy1tem5ScHBsaVExcElQQkxMc0cwVmswYnhEUGFuNGdkTXFqUDFKbjFKT2RfZVFjWnFQaEplOFBrZzJFa1Jicy1XNk1hY0tyeXk4Y2U0b3pIa180anRUS0RySVlqQlZn?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-802445d4ff3f",
-      "date": "2026-12-17",
-      "time": "05:56",
-      "added_at": "2026-12-18 01:55",
-      "title": "G20美中AI貿易對峙升溫",
-      "summary": "G20峰會美中貿易與AI攻防｜新聞事件整理與重點摘要",
-      "rationale": "美中AI領域貿易對峙升溫，增加技術出口管制風險，不利AI產業發展",
-      "category": "重大政治人物與政策",
-      "score": 0.8,
-      "companies": [],
-      "source": "Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wVENaRzZTUktTZm4yZkhEOHpuVHpKSXZkaEU0QTNQdFJtU0xjNnd3QnpCeURuRVlTQWhhTVVwcDlqMGtsYzlBVXdPSWRLRHRYbWhDeFl6RHZPRzJ6c0RsS2ZOaHNnTmVYS1IxQ1FrVkNNUmVwbFFja09xSVJIOHc?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ptt-0a6881d286a8",
       "date": "2026-12-17",
       "time": "23:06",
@@ -1550,21 +1603,6 @@
       "companies": [],
       "source": "LINE TODAY",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtLVJIODVKeXI1VHF2YWVjVHRiU19Wdmt0WEJXOVd2RVNrOHJFUWR2MWFCd2pjZkZTWVh3MUx3Zl9Mbkd0SUpXcXAwQmU4X2JoTEIxbzVFTUEtNW5tQWxqdnRMVkx1eEZUMEplbTFrOE51TnVp?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-cae92f14205a",
-      "date": "2026-12-17",
-      "time": "08:18",
-      "added_at": "2026-12-17 23:49",
-      "title": "美國建130座燃氣電廠應對AI電力荒",
-      "summary": "因應AI資料中心用電荒 美國擬建130座燃氣電廠增191GW電力 商傳媒",
-      "rationale": "AI資料中心電力需求上升，電力擴建利多產業供應，未經證實。",
-      "category": "AI 資料中心建設",
-      "score": 0.8,
-      "companies": [],
-      "source": "SUN MEDIA",
-      "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOd25EM0Rnd2NyYWxLWDhtbm84RVdRUTRLNkFBWXdoeHhZR2lpRExqMUNXYXhCLVF5SF9lem04X0FNNHpfdm1YeDlPMzJwU2lDeVNvSmZkMHE1TmRRV2dUQWVZZjYtbHBlcmlkN3pPRkl5cUVBcTBNaXdnc2Y4QjdRTTU3NE1SREJYdVREWkxzWGxjNFJoZGk3REx1VzRQNVlZV2ttWEI2bkxNZ0dkY3VSQXBpRWU5M0trZXpabWw1N0N2VlFsWW41T0VlVkVyYzBUM3dXWThBZlBiR3R5dTB5UjZfUHljVmhxSVMyUkhyQjRsQ1gxaFVheTRFWnFBNE5FWUlvaHU2UkpZWnl3Tm9zdHpGLWJUUmtKcGFidkFMN29ZZHhFdVB5d0stXzZmZ0tXMFdPU3pYSnhfZkpQdy1SZ09DWGd0Y3gyZ003S3dLeGliOXR2NVBLUk5CQjJZZWdnd2EtYjIxQkdWTHVoUzk3VmstdDA2ZFNuWTE0eDNB?oc=5",
       "judged_by": "model"
     },
     {
@@ -1929,21 +1967,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-b506e2098f47",
-      "date": "2026-12-17",
-      "time": "12:09",
-      "added_at": "2026-12-17 12:17",
-      "title": "威納科技通過AI技術服務認證",
-      "summary": "威納科技通過數發部產業發展署「AI人工智慧技術服務認證」",
-      "rationale": "獲認證代表技術能力獲官方認可，具利多效果",
-      "category": "其他",
-      "score": 0.8,
-      "companies": [],
-      "source": "引新聞",
-      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNWDBzWEdNQk9UVXF5WDN2RV81d2JYS0tMQXNhTlhGNkp1MWpWSHVyeUlreHNxbkpuRlpTMGpRdDlhVWcwdmtHY1ZETFl2MDJ4LXJCTmhRb09QZzZNU0xnSzNnYmdqZ09hVHEwWE10YlZieEdRTm83SENjWGY4aGRZSWphZW9hVjM1VVhPTmNxa19xYkhFYk1hVVNHeXRmQ3VYSFkwNUNoUjRfdjlJdWgzbEVrNkJDNDBMMDlSZU5rSWZhR0hYelA3ODhCd1ZRWTNJZG5lTlZWbTR2OTN6NTVqMjI4amx3Q0dRTGVBanpMb0QtTGRvdjZLM0RFbnh6ZFNsXzlKVV80eFpwLXFKN2RZMG9majA2Y0hGdUJsNDFfMmYweTl0LXRjMTJCNm9qNVdXRi1mdVZtLUNRZDMyQ05VYXo4MnROdw?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-38302a4dd61e",
       "date": "2026-12-17",
       "time": "09:15",
@@ -2091,21 +2114,6 @@
       "source": "民視新聞網",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ncHE5SXkwRkdXbnBjQ2NpYkhpT1NSMmxCVHh3QnFVeDI4NXRHaHpDQWpXcjlhLUZsMFlrMno0aTFmR2pmZTZBelVoWHA3LURfWUlKekRoMmQzeFVYNFRLZA?oc=5",
       "judged_by": "muse"
-    },
-    {
-      "id": "rss-169e6074a12f",
-      "date": "2026-12-17",
-      "time": "08:15",
-      "added_at": "2026-12-17 09:04",
-      "title": "阿波羅電力獲玉山銀62億授信布局AI資料中心",
-      "summary": "阿波羅電力獲玉山銀逾62億元授信 布局儲能與AI資料中心供電",
-      "rationale": "獲授信支持AI資料中心擴建，具實質資金挹注",
-      "category": "AI 資料中心建設",
-      "score": 0.8,
-      "companies": [],
-      "source": "LIFE 生活網",
-      "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxOanhPQkkySy1RMVhKSVQxcGhXemRsc0FoV1BGWllLeUZ3d2RYNzYweVY3OUlzQ3U3NGFSWXU2STZzVWpCVmlUODJRQW45OWpuVnpYOGRveWlDbmNobjRIRzBxczR6aG5KMzc3a1VjM0g5WmROb1c2OFdxY2xGRm84SU1QU1ppOERyZ3hLUElRa1JfVXVqQlN2bkNTMmNEYzZub2Z6RzN2dWVodDZfb1NxS21kVGNDVlN5Tm9wTmVUOWNHVW1ULVVHcTMySXJMUkRTNy1hdDdtcHdJOHlWSUJEYmN6UjBCVUNwSjZmSEZ2Z1BmaHIzU2RVZkIyX3BiOVFfWGFVaVRCWUtXZTloOW5YX18wLURzajlmNnFuUEoyc29FSG55N0stYWVtcGNRZ2ViX0JvTC1xOUd3ZXdNTS0wTWh3MTZ1QTM2NVVoSkJtNHVXUDA2UFZLb2w4RTBhUjhSYWpzWUZpV3RpMmlUb1I2NzNrNWFUWU5ibmc?oc=5",
-      "judged_by": "model"
     },
     {
       "id": "rss-ffe558427488",
