@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 06:32",
+  "updated_at": "2026-12-19 07:07",
   "range": {
     "start": "2026/12/15",
     "end": "2026/12/19"
@@ -14,6 +14,21 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-fb15d875cdab",
+      "date": "2026-12-19",
+      "time": "04:43",
+      "added_at": "2026-12-19 07:06",
+      "title": "AI主導金融科技展 金控展現實力",
+      "summary": "金融科技展由AI做主 金控大秀FinTech實力",
+      "rationale": "AI應用於FinTech展示，反映技術整合趨勢，具利多潛力",
+      "category": "其他",
+      "score": 0.5,
+      "companies": [],
+      "source": "PChome Online 新聞",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdHZHWjE4Yng2ZjlSRWduc3QyaURxQV9Vel9RUjJsNWczLTNwaVhUbTg5SmlaS2Q3SHNTcmJzZzNzNjlpM2d6STZoMldTc0U3TFJJU1Y2WFJCUTJuUUd5V1VKRmVJcVVET0JGdDJKRkpfa0hTWDA0U0p6OFlYVk94LTF1UERVaGFP?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-580cee6658e7",
       "date": "2026-12-19",
@@ -1549,21 +1564,6 @@
       "companies": [],
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5aLS14b1l1LUo0WDdWX3dnY1BiR0hDakdxMFFhN1hsdXZ2N2FJeUNlMjBiM3JxN2xGbnM5ZWRhdmR3elFqTWVfaEdnYmI0TmM?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-169e6074a12f",
-      "date": "2026-12-17",
-      "time": "08:15",
-      "added_at": "2026-12-18 19:20",
-      "title": "阿波羅電力獲授信布局AI資料中心",
-      "summary": "阿波羅電力獲玉山銀逾62億元授信 布局儲能與AI資料中心供電",
-      "rationale": "獲重大授信擴張AI資料中心供電，顯示產業擴產動能",
-      "category": "AI 資料中心建設",
-      "score": 0.9,
-      "companies": [],
-      "source": "LIFE 生活網",
-      "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxOanhPQkkySy1RMVhKSVQxcGhXemRsc0FoV1BGWllLeUZ3d2RYNzYweVY3OUlzQ3U3NGFSWXU2STZzVWpCVmlUODJRQW45OWpuVnpYOGRveWlDbmNobjRIRzBxczR6aG5KMzc3a1VjM0g5WmROb1c2OFdxY2xGRm84SU1QU1ppOERyZ3hLUElRa1JfVXVqQlN2bkNTMmNEYzZub2Z6RzN2dWVodDZfb1NxS21kVGNDVlN5Tm9wTmVUOWNHVW1ULVVHcTMySXJMUkRTNy1hdDdtcHdJOHlWSUJEYmN6UjBCVUNwSjZmSEZ2Z1BmaHIzU2RVZkIyX3BiOVFfWGFVaVRCWUtXZTloOW5YX18wLURzajlmNnFuUEoyc29FSG55N0stYWVtcGNRZ2ViX0JvTC1xOUd3ZXdNTS0wTWh3MTZ1QTM2NVVoSkJtNHVXUDA2UFZLb2w4RTBhUjhSYWpzWUZpV3RpMmlUb1I2NzNrNWFUWU5ibmc?oc=5",
       "judged_by": "model"
     },
     {
@@ -4102,8 +4102,14 @@
     },
     {
       "id": "rss-580cee6658e7",
-      "k": "美股強勢反彈AI信心回穩連3紅台指期夜盤漲842",
-      "t": "美股強勢反彈！AI信心回穩連3紅　台指期夜盤漲842點",
+      "k": "美股AI信心回穩連3紅台指期漲842點",
+      "t": "美股AI信心回穩連3紅台指期漲842點",
+      "d": "2026-12-19"
+    },
+    {
+      "id": "rss-fb15d875cdab",
+      "k": "金融科技展由AI做主金控大秀FinTech實力",
+      "t": "金融科技展由AI做主 金控大秀FinTech實力",
       "d": "2026-12-19"
     },
     {
