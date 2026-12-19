@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 09:14",
+  "updated_at": "2026-12-19 09:59",
   "range": {
     "start": "2026/12/15",
     "end": "2026/12/19"
@@ -14,6 +14,52 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-ptt-4b879c3baac3",
+      "date": "2026-12-19",
+      "time": "09:03",
+      "added_at": "2026-12-19 09:59",
+      "title": "美國新增出口管制台灣12筆",
+      "summary": "美國商務部工業與安全局 (BIS) 周五 (18 日) 將 47 個實體列入出口管制「實體清單」，其中台灣名下新增 10 家企業及 2 名個人，包括上櫃公司德晉科技 (3466-TW) 與優必達台灣。新加坡資料中心業者 Megaspeed 的印尼子公司也在這次名單上。新規同日生效",
+      "rationale": "台灣企業被列為出口管制對象，未經證實影響範圍重大",
+      "category": "AI 資料中心建設",
+      "score": -2.0,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698898",
+      "ptt_push": "39",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-cc163fec034e",
+      "date": "2026-12-19",
+      "time": "09:26",
+      "added_at": "2026-12-19 09:59",
+      "title": "美股漲勢重燃AI投資樂觀",
+      "summary": "美股延續漲勢，投資者對AI重燃樂觀情緒",
+      "rationale": "投資者對AI樂觀情緒提升，反映市場信心強化",
+      "category": "財報與資金流",
+      "score": 1.5,
+      "companies": [],
+      "source": "华尔街日报中文网",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPRWx0al9aVk9ZTnAtX0pPQzU0NkZPajM5OVBGUzRSaWZqZ19nemh6Ty0yR3dSclpQNGRBQkZacEFWUTk0REhTaXdxV2J2Vmw1Qy1uWEdscDhhdzBCdlgybjdaeEF3UWVVSXRBZ0xPenVBZUJ6N2VGODcta1VFdFBaaFJpUGEzNFVqT19fWW1tX0V6aGxIQ3FkSEM0bS1mM3hJdkE2aDJocVBBTFo4M1U0c2MydmwtOV9la0pYU3R0U2ppNDNYNE45Z2VfclUydFJrVFVVdnBLZWFtMzluZmdvYUJ2TnJ4OFROTGVMbzJCN0w5SmdxVGQyaDZVejM0T191TWtFTHdOanFfWFg0b2VYaXBR?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-2892ff19094e",
+      "date": "2026-12-19",
+      "time": "07:30",
+      "added_at": "2026-12-19 09:59",
+      "title": "美商務部長卸責財長限制晶片輸華",
+      "summary": "美商務部長出席聽證會 限制晶片輸華卸責財長",
+      "rationale": "限制晶片輸華反映貿易政策緊張，增加產業風險",
+      "category": "重大政治人物與政策",
+      "score": -1.0,
+      "companies": [],
+      "source": "東方日報",
+      "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxNMHVjS3JrWDF1c0d2TGN2Y3E1TXBFa1RTdlU2M0NOV05yWHVKTThxMnpkVERqdEJ5bzNsazlrZDVRNzNCaTk2N0s0LV9SZlNvQllxYVlhaFNFODNwWS1JSG1YYjF1YTJWTzYwMU1vVDBRcEJkc1NDQ1NxXzhOWERUeWRIaFdscW90b2pITDR1TlZFcHdMLVlOdXVOZjJaYXpXNW9wYjVpRnVEbGRFMVA1LXJKVC1RTmdZYWFzUFRpaldmY1l6N3R5RHp0c1NmbDlpOGtFRF9PcHp2bF9faVdpcVhKQUQwTFgtc3dxZVN0TXFFTHZVTlNmcUExOEUzb3hMREJsZUh0V2NxdnY0Y1NzMWRfMFhhUmhIR1NlMEpMNlNCWWhNald0NGk5WnJUWE1ZbnR3ZGVUZ1BXTVR0WURCZEU5U2FIX3NaRVFSeVNXUW0yU3pXOGxiN0hVbGRiM1A0My01eHpRUlZ4alJXRThla1hNU1NnYW1YZ2hXNk9FWFpwMjhmNGl0bHhZa25TanNYQXlpRkVn?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-50dfb5fcaee3",
       "date": "2026-12-19",
@@ -143,6 +189,22 @@
       "source": "BigGo 財經",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBGX3MyS2ZfbFd5WVhpZVpKYkRuUHhqazhMaVdpUVkwemZMc185a2VJOFgxRV9OVEphc05selo5RndscE94N254RGpiYmlhNDhUQWVaYXZmNDNJdnFuVkxSUzEycw?oc=5",
       "judged_by": "model"
+    },
+    {
+      "id": "rss-9bc5f597c539",
+      "date": "2026-12-18",
+      "time": "02:47",
+      "added_at": "2026-12-19 09:59",
+      "title": "鴻海集團衝刺業績 多路進擊",
+      "summary": "鴻海集團衝刺業績 多路進擊",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "鴻海"
+      ],
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ER0RSTnBXV3VjNkVFbjU1eTRxdjc4blZwLVdORlNSNjVTb1FrTlFDRWMzWktUUk5nOXBTanlzcjVRQk12dVRrU05TNGFBWnNrc1A4Q09FcmlhZ9IBX0FVX3lxTFBPQ2RxLVhweUhfTVhpd1hvUHlpa2gtdnY0X1RPUUpkUXNvSkJ5b0FKT1hCNW1tSmtVdk5UYU1VX1pJb3JFOEtReV9tVmxvUXF5a1JHTmlvaWtQU3JCaGx3?oc=5"
     },
     {
       "id": "rss-2c7b1dcdb03d",
@@ -1766,23 +1828,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-62d5dfad9ce1",
-      "date": "2026-12-17",
-      "time": "16:00",
-      "added_at": "2026-12-18 04:03",
-      "title": "Anthropic獲170億美元融資，英偉達股價飆升",
-      "summary": "DrJaguar8 | 突發新聞：人工智能捲土重來：英偉達股價飆升，因Anthropic獲170億美元芯片融資，同時利率風險加劇 121726",
-      "rationale": "偏多但未經證實：傳Anthropic獲170億美元晶片融資並帶動輝達上漲，屬社群消息未經公司證實，支撐打折。",
-      "category": "財報與資金流",
-      "score": 0.8,
-      "companies": [
-        "Anthropic"
-      ],
-      "source": "Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSF9oOUpTYUZpVmRhWXdzWDlIeGRUazZvXy16YTVGYl8ybnB2cUlaVUpCYkRVNThpMF80blpYSnFZVDUtand3b2I3d2ZpN0VER2w4Rlh0RXhXRmdfZEgydUJIZVpkdlhOTTI5b2w5QjZub1JrZnNOaXNmcXhYbkRhdGZTN0NuYWgyTWFYcHR4MTdaOXVYYnh3UmRXOW45VWp5aGsxdWVBdGU5a25iVW5rQ0FhLUVvRDZUNGtiTFFqSUFjRDQ?oc=5",
-      "judged_by": "muse"
-    },
-    {
       "id": "rss-2cf51df2749e",
       "date": "2026-12-17",
       "time": "16:13",
@@ -2806,23 +2851,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-001073873cdf",
-      "date": "2026-12-16",
-      "time": "09:14",
-      "added_at": "2026-12-16 20:07",
-      "title": "AI大廠加速海外建設租用澳洲資料中心",
-      "summary": "美國 AI 大廠加速海外建設，Anthropic 再租澳洲資料中心 TechNews",
-      "rationale": "顯示AI產業擴張與國際佈局，反映長期需求成長與利多",
-      "category": "AI 資料中心建設",
-      "score": 0.8,
-      "companies": [
-        "Anthropic"
-      ],
-      "source": "TechNews 科技新報",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc0dLMjRlaTZ4cUhadUFyTHFrcG9SbF9IZEIwN2NRNlRDRXRvc3FnZ0E4WWxUXzhISlRyUXpwSkpaVS1XNGNubGo4cXY2NEo3MEpQOUt0WXJhc3BsSXFpNTBVQnYxU3pVbm5sNmY1YjBuWk5XdE9peHFka2oxempnQ1RXX25aa2xfdVhMZkhwQk15U05uT2oxdWN4S1o?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-b223c3af9594",
       "date": "2026-12-16",
       "time": "17:59",
@@ -2884,22 +2912,6 @@
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OZjhKNVE5U01QWDJDSmZhSUo4aHZIeW1SZFJ1Nm1uNEVWUjBhdXR0QkhRbHBQNW9LSng0TVFFa1lJMlE5ckZ3VGRQYS13UmRKS0RyRENR?oc=5"
     },
     {
-      "id": "rss-bc3af78ffb26",
-      "date": "2026-12-16",
-      "time": "12:57",
-      "added_at": "2026-12-16 13:29",
-      "title": "台塑布局AI新能源，董事會通過百億發債",
-      "summary": "台塑布局AI與新能源，董事會通過百億發債，四寶額度合計達400億。",
-      "rationale": "中性偏多：傳統產業加碼AI與新能源顯示需求擴散，但發債規模也使資金成本受關注。",
-      "category": "財報與資金流",
-      "score": 0.3,
-      "companies": [
-        "台塑"
-      ],
-      "source": "NOWnews今日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Qak1TQzFaZ1pSN1FoTk9HNDAtWUNQUVdMZ2FLakJhSTJfcjBQZkkzb184UU1vX1lCN2FCUWd5MVFyRGJNVEpBcDBjdnTSAVJBVV95cUxOdFdmWTVOaUZfa19JZUtFMFROMk14T3hHX3BrdXNVTVFrMmxNZFItaXFWRDJpRmE5TnN2VFVuVDhTOGpnUEljQkdKTVBEM2VPWVh3?oc=5"
-    },
-    {
       "id": "rss-55307eed350d",
       "date": "2026-12-16",
       "time": "11:16",
@@ -2946,20 +2958,6 @@
       ],
       "source": "口袋證券",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrRVAzQVl1akRfanpFUXNhaEFzajlJMmQzajU0Rm5EdjRJcTVBSWJmOW5NWlZhMlp0SkJhSFpWNmNmWl9NZFM4NUtkU09DamRHWndRd3VPaXZiZk9DZ0Qxa1p4S2R0QQ?oc=5"
-    },
-    {
-      "id": "rss-fb3a5ed4358c",
-      "date": "2026-12-16",
-      "time": "10:20",
-      "added_at": "2026-12-16 12:03",
-      "title": "827億晶片走私疑雲，黃仁勳遭逼問",
-      "summary": "報導以吹風機為827億晶片走私工具，華爾街日報記者逼問黃仁勳是否參與。",
-      "rationale": "利空：走私疑雲升高出口管制與公司合規壓力，輝達聲譽與監管風險增加。",
-      "category": "財報與資金流",
-      "score": -0.8,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53YzNSMlRDaVFvcW9TWXlramE0R19NZk82UkVqX1dIOHNITFlkM1RhdEVQUWVQeUtnN2lzMGg3b3BUb3dMN2M3eXRNMEx3TDQ?oc=5"
     },
     {
       "id": "rss-b05318d088cf",
@@ -4138,20 +4136,38 @@
     },
     {
       "id": "rss-50dfb5fcaee3",
-      "k": "川普談晶片出口管制才說台灣製造下一句又說是中國製",
-      "t": "川普談晶片出口管制 才說「台灣製造」下一句又說是「中國製造」",
+      "k": "川普出口管制提及中台製造",
+      "t": "川普出口管制提及中台製造",
       "d": "2026-12-19"
     },
     {
       "id": "rss-cabd88abcc1f",
-      "k": "標題新聞Anthropic將納入那指100股價飆",
-      "t": "標題 [新聞] Anthropic將納入那指100！股價飆近13%創",
+      "k": "Anthropic入那指100股價飆13",
+      "t": "Anthropic入那指100股價飆13%",
       "d": "2026-12-19"
     },
     {
       "id": "rss-dcb6aacfce74",
-      "k": "希拉蕊示警台海10級火警比喻輝達風波NOWNEW",
-      "t": "希拉蕊示警台海！「10級火警」比喻輝達風波| NOWNEWS今日新聞",
+      "k": "希拉蕊比擬台海風波達10級",
+      "t": "希拉蕊比擬台海風波達10級",
+      "d": "2026-12-19"
+    },
+    {
+      "id": "rss-ptt-4b879c3baac3",
+      "k": "美國出口黑名單新增47個實體台灣占12筆上櫃德晉",
+      "t": "美國出口黑名單新增47個實體 台灣占12筆！上櫃德晉、優必達台灣入列",
+      "d": "2026-12-19"
+    },
+    {
+      "id": "rss-cc163fec034e",
+      "k": "美股延續漲勢投資者對AI重燃樂觀情緒",
+      "t": "美股延續漲勢，投資者對AI重燃樂觀情緒",
+      "d": "2026-12-19"
+    },
+    {
+      "id": "rss-2892ff19094e",
+      "k": "美商務部長出席聽證會限制晶片輸華卸責財長",
+      "t": "美商務部長出席聽證會 限制晶片輸華卸責財長",
       "d": "2026-12-19"
     },
     {
@@ -4732,14 +4748,20 @@
     },
     {
       "id": "rss-2c7b1dcdb03d",
-      "k": "輝達股價大漲119台指期夜盤上漲1538點CMo",
-      "t": "輝達股價大漲11.9%，台指期夜盤上漲1,538點-CMoney研究員發文",
+      "k": "輝達股價漲119帶動台指上漲",
+      "t": "輝達股價漲11.9%帶動台指上漲",
       "d": "2026-12-18"
     },
     {
       "id": "rss-3aa123c7cff5",
-      "k": "更新輝達帶動科技股造好美股中段上升財經新聞Fin",
-      "t": "更新：輝達帶動科技股造好美股中段上升- 財經新聞Financial News",
+      "k": "輝達帶動科技股上升",
+      "t": "輝達帶動科技股上升",
+      "d": "2026-12-18"
+    },
+    {
+      "id": "rss-9bc5f597c539",
+      "k": "鴻海集團衝刺業績多路進擊",
+      "t": "鴻海集團衝刺業績 多路進擊",
       "d": "2026-12-18"
     },
     {
