@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20 01:04",
+  "updated_at": "2026-12-20 01:37",
   "range": {
     "start": "2026/12/16",
     "end": "2026/12/20"
   },
-  "headline": "AI政策與資金流動雙重影響，市場偏多但供應鏈風險受關注",
+  "headline": "AI算力需求擴張，資金流動偏多，地緣與管制風險局部升溫",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -60,6 +60,38 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-bf7138bf500e",
+      "date": "2026-12-19",
+      "time": "17:26",
+      "added_at": "2026-12-20 01:37",
+      "title": "台灣半導體AI產業鏈2027-2032價值重組",
+      "summary": "【陳榮祥專欄】2027–2032 台灣半導體與AI 產業鏈深度分析報告：從「矽島製造核心」邁向「系統級全棧賦能」的價值鏈重組",
+      "rationale": "預測產業鏈升級與系統級賦能，具長期利多潛力",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [],
+      "source": "Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPV3JrNWw0UmQ0aVR4VFJmaVVNR1p0eWN3VVBEbnpxVC15UHoxOXZZM3NEMUl1VEw0R0h3QzlQQkh3Yk1rR2RDN1FnYThVZm9xNDU2T0szR3diNnBMZG1kYTY2c0RHVXp4WmFZdEJaLXdJOTRfb3VIcXFZcFdaZk5TSmlsQWFqRnBZQ2N1bnVBSGtPcVE1VDQ1em5IdkZ3czRoLWoxV1pTZFBzeGVTQkFHWjFXa1FvMHgyX3dVXzYzWjVLd3Y0QzNndVVRQ296Y1pSbmNWcmJvTjV4cU8tVURkMUxoZlExU0VJWVE?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-de94eae8d369",
+      "date": "2026-12-19",
+      "time": "18:53",
+      "added_at": "2026-12-20 01:37",
+      "title": "智邦澄清遭美出口管制未經證實",
+      "summary": "[情報] 2345 智邦澄清美國出口管制實體清單相關- 看板 Stock",
+      "rationale": "美國出口管制曝光引政治壓力與供應鏈風險，未經證實但影響產業信心",
+      "category": "重大政治人物與政策",
+      "score": -0.8,
+      "companies": [
+        "智邦"
+      ],
+      "source": "ptt.cc",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GSmo2VWs1TThTaXdEU004c3pjRjJ6Tm0zMU5TZVFyQTFSQ3p6blA3d09VcXBXQmdVN2stYmNibmNxcE4yNXpLamJMakhqWTdzRVhjN0pUOV9wdzY0LU52NmhR?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-2b4523cb729c",
       "date": "2026-12-19",
       "time": "21:57",
@@ -72,37 +104,6 @@
       "companies": [],
       "source": "自由時報",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PLXNzczNsQzNqUFpFMVAyaEsxTXlfNS1FNUZxazZOWlFTbnZqRDVpVUktOVZ4N1MxWkEwMlFIcTVjSUdJbEhwdk1QQkVJV2lFcmZ5U0RzNG8?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-26d80f6fb092",
-      "date": "2026-12-19",
-      "time": "04:50",
-      "added_at": "2026-12-20 01:04",
-      "title": "伊朗封鎖霍爾木茲海峽油價飆升",
-      "summary": "伊朗：封鎖霍爾木茲海峽，讓油價飆升至 200 美元",
-      "rationale": "油價升幅屬能源議題，未直接影響AI產業或相關股票",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "Radio-Canada",
-      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQQnI2dURQODgzQlV6VTlfcm9rUjhVLTlWWENadDRPSnA4Z2hoV2tZZXd0eUxWWXJwQUd1Q3ZRWk5JUnR5dmZoZGJ0Rm10Y1NjcGV5SENRbVhIVU90dTV5WTVtQ3F5TjdfaHVxT1dqS3dBRDV2RXhXTnh0aUNlNjdMc3VkUmRjQnAyeE10amJxOW5Vd2I2cEd6VE8tdGVpVHl4d2djUEoxQmZ1WUI1QjlXNGo0cVFld2RaOWp5b3Q2Zk9BaTFzZ3JCTjdWbS1uRWZZYXotblo0cHp4N0dfOWRMYUswd3dhMHNYNUEyaS13TWV4Z2tMaVFqcnVSTXljaHczMTBHeVdHbE5EaHZTbC1rYzlVTElsM2lLTlR4TDY1Z2VRWV9ZdHN3cDcyZVB2TldMOURQMTNsYjJCUS1SbkRLZVEtUHk0ek1RQVlDODFXMmhYeE5hWHNv?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ptt-da6a6c2865da",
-      "date": "2026-12-19",
-      "time": "10:36",
-      "added_at": "2026-12-20 01:04",
-      "title": "華為尊界V800煞車問題設計缺陷",
-      "summary": "中國華為與江淮汽車聯合推出的豪華電動休旅車尊界V800，今年10月由汽車平台「懂車帝」測試時，連續3輛都出現煞車踏板支架斷裂的離譜現象，若是一般人開車上路遇到如此情況恐面臨生命危險。對此，中國工業和信息化部、中央網信辦、市場監管總局聯合調查小組，今（19日）證實煞車踏板支架設計有",
-      "rationale": "車輛安全設計問題反映品質風險，可能影響品牌信任，未經證實對AI產業直接影響，但存在潛在供應鏈與技術可信度憂慮。",
-      "category": "重大政治人物與政策",
-      "score": -0.8,
-      "companies": [],
-      "source": "自由財經",
-      "url": "https://news.ltn.com.tw/news/world/breakingnews/5677577",
-      "ptt_push": "56",
       "judged_by": "model"
     },
     {
@@ -123,6 +124,22 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-ptt-da6a6c2865da",
+      "date": "2026-12-19",
+      "time": "10:36",
+      "added_at": "2026-12-20 01:04",
+      "title": "華為尊界V800煞車問題設計缺陷",
+      "summary": "中國華為與江淮汽車聯合推出的豪華電動休旅車尊界V800，今年10月由汽車平台「懂車帝」測試時，連續3輛都出現煞車踏板支架斷裂的離譜現象，若是一般人開車上路遇到如此情況恐面臨生命危險。對此，中國工業和信息化部、中央網信辦、市場監管總局聯合調查小組，今（19日）證實煞車踏板支架設計有",
+      "rationale": "車輛安全設計問題反映品質風險，可能影響品牌信任，未經證實對AI產業直接影響，但存在潛在供應鏈與技術可信度憂慮。",
+      "category": "重大政治人物與政策",
+      "score": -0.8,
+      "companies": [],
+      "source": "自由財經",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5677577",
+      "ptt_push": "56",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-d3584a9fa65b",
       "date": "2026-12-19",
       "time": "08:00",
@@ -135,6 +152,21 @@
       "companies": [],
       "source": "FTNN 新聞網",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1renBCVlJ1aWJiQ2tSWnJ0cUZuRzNfVUxJdFJBZTY1S3p3UmxKVVdnWV84V1N4cURiYXVRY2hLZ1hXeTRINWZtTWVqaw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-26d80f6fb092",
+      "date": "2026-12-19",
+      "time": "04:50",
+      "added_at": "2026-12-20 01:04",
+      "title": "伊朗封鎖霍爾木茲海峽油價飆升",
+      "summary": "伊朗：封鎖霍爾木茲海峽，讓油價飆升至 200 美元",
+      "rationale": "油價升幅屬能源議題，未直接影響AI產業或相關股票",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "Radio-Canada",
+      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQQnI2dURQODgzQlV6VTlfcm9rUjhVLTlWWENadDRPSnA4Z2hoV2tZZXd0eUxWWXJwQUd1Q3ZRWk5JUnR5dmZoZGJ0Rm10Y1NjcGV5SENRbVhIVU90dTV5WTVtQ3F5TjdfaHVxT1dqS3dBRDV2RXhXTnh0aUNlNjdMc3VkUmRjQnAyeE10amJxOW5Vd2I2cEd6VE8tdGVpVHl4d2djUEoxQmZ1WUI1QjlXNGo0cVFld2RaOWp5b3Q2Zk9BaTFzZ3JCTjdWbS1uRWZZYXotblo0cHp4N0dfOWRMYUswd3dhMHNYNUEyaS13TWV4Z2tMaVFqcnVSTXljaHczMTBHeVdHbE5EaHZTbC1rYzlVTElsM2lLTlR4TDY1Z2VRWV9ZdHN3cDcyZVB2TldMOURQMTNsYjJCUS1SbkRLZVEtUHk0ek1RQVlDODFXMmhYeE5hWHNv?oc=5",
       "judged_by": "model"
     },
     {
@@ -240,37 +272,6 @@
       "companies": [],
       "source": "FinanceFeeds",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTWdvV1FDbVBCbmFRMk13eG01RU54RGUtTjB2eXg3RzRYQ1lYY0EyRXN0T09XV1p3VVBpYUVwd0lNOUhNU3dHRjFhYnZpcnl0VDBZbUt6R2x2NUxBNWZ1cGptZmRnRW5EMDJya05pclN5cTJ3Vld2OG5rZVAyeEdvd1FwU3ItNklpRnQ5d1RoSFh2bW1VM3ZzeWwzYw?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ptt-0b9ab18c6617",
-      "date": "2026-12-19",
-      "time": "09:02",
-      "added_at": "2026-12-20 00:25",
-      "title": "台灣央行估再升息兩次",
-      "summary": "專家：台灣央行還有升息空間 估再調高利率兩次",
-      "rationale": "升息增加企業負債成本，不利AI產業投資與擴張",
-      "category": "各國金融體系",
-      "score": -0.5,
-      "companies": [],
-      "source": "聯合新聞網",
-      "url": "https://money.udn.com/money/story/5613/9949523?from=edn_newestlist_cate_side",
-      "ptt_push": "33",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-b4526f5262f2",
-      "date": "2026-12-19",
-      "time": "10:27",
-      "added_at": "2026-12-20 00:25",
-      "title": "費城Fed總裁稱通膨需降溫才降息",
-      "summary": "費城Fed總裁保爾森：通膨需持續降溫 才會降息",
-      "rationale": "通膨降溫利多後續降息，間接利好AI產業資金",
-      "category": "各國金融體系",
-      "score": 0.1,
-      "companies": [],
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFByaFpIYzRNYnNYSW9aTXNROHliQWdqU2JOellvV3dneVBsWC1ZU0d2dUpYeVI3b0lXenBndzM5MU1oa21yaXdzeXVuUkQ1bUNqbWNGOGtqQ2owU3BuM2w4YWw0Nno?oc=5",
       "judged_by": "model"
     },
     {
@@ -3307,11 +3308,11 @@
   "stance": {
     "tw": {
       "label": "中性偏多",
-      "text": "外資買超金融股、AI需求增強，但晶片走私與政策爭議帶出供應鏈風險，整體訊號偏多但具不確定性"
+      "text": "台灣半導體鏈獲資本注入，晶片需求因AI應用增長，但走私與出口管制風險仍存，證據有限。"
     },
     "us": {
       "label": "中性偏多",
-      "text": "美股AI樂觀情緒持續，資金流入AI相關股，雖有出口管制與泡沫警覺，但基本面強勁支持多頭"
+      "text": "美電廠擴容應對AI用電，財報與市場樂觀情緒強，雖有管制與地緣衝突，但整體資金流向仍偏多。"
     }
   },
   "market": {
@@ -3348,53 +3349,53 @@
     {
       "name": "輝達",
       "stance": "偏多",
-      "text": "獲利創新高、租賃模式受歡迎，AI需求強勁，短期利多顯著"
+      "text": "獲資本融資與租賃模式擴張，利潤穩健，AI算力需求持續推升。"
     },
     {
       "name": "台積電",
       "stance": "中性",
-      "text": "無直接事件，AI與晶片需求間接支持，但政策風險未明確反映"
+      "text": "無直接事件，但AI晶片需求上升，產業鏈受動，未見明確利多或利空。"
     },
     {
       "name": "聯發科／博通",
       "stance": "偏多",
-      "text": "AI代理人推升晶片需求，供應鏈擴產動能顯著"
+      "text": "AI外勤巡檢與代理人應用擴張，供應鏈擴產需求增加。"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "偏多",
-      "text": "AI資料中心擴建帶動雲端需求，伺服器與運算服務受惠"
+      "text": "AI資料中心建設推升雲端需求，伺服器與運算服務持續成長。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "AI投資推升經濟動能，資金流入相關基金，需求持續成長"
+      "text": "多項財報與產業鏈動能強，台灣科技鏈獲資金重組與投資支持。"
     },
     {
       "name": "台灣中小型基金",
-      "stance": "中性偏多",
-      "text": "新創融資與AI應用擴張，部分基金獲利改善，但規模有限"
+      "stance": "分化",
+      "text": "部分獲融資，但市場對AI熱潮風險警覺，投資決策仍待觀察。"
     },
     {
       "name": "資安基金／ETF",
       "stance": "偏多",
-      "text": "後量子密碼商機受關注，資安供應鏈需求上升，投資熱度增加"
+      "text": "後量子密碼商機受關注，資安供應鏈需求上升，投資動能顯著。"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "無直接利多，市場資金轉向成長股，股息配置未顯著變化"
+      "text": "市場資金流動偏向成長股，高股息配置未見明顯動能。"
     }
   ],
   "watchlist": [
-    "輝達晶片走私爭議持續，台廠受影響需觀察實際供應鏈衝擊",
-    "AI資料中心擴建帶動散熱與冷卻需求，技術合作進展需追蹤",
-    "美國出口管制擴大影響台灣晶片輸出，需評估產業適應力",
-    "AI投資推升經濟動能，GDP上調至2.6%反映實際經濟成長",
-    "後量子密碼商機引發資安供應鏈關注，台廠參與度與技術進度"
+    "輝達晶片走私爭議持續，台廠受影響需關注實際供應鏈衝擊。",
+    "AI算力需求帶動散熱技術發展，節能人才培育成新重點。",
+    "美國出口管制擴大，台灣半導體產業面臨新限制，需評估應變。",
+    "後量子密碼商機引發資安供應鏈投資，台廠參與度提升。",
+    "AI代理人應用擴張，台廠晶片需求上升，供應鏈擴產動能強。"
   ],
   "market_updated_at": "2026-12-20 01:04",
-  "overview_updated_at": "2026-12-20 00:31",
+  "overview_updated_at": "2026-12-20 01:42",
   "morning_report": {
     "date": "2026-12-19",
     "updated_at": "2026-12-19 07:45",
@@ -4115,14 +4116,14 @@
     },
     {
       "id": "rss-02251e147f23",
-      "k": "WSJ美大型銀行內部評估AI網攻疑來自中國等國家",
-      "t": "WSJ：美大型銀行內部評估，AI 網攻疑來自中國等國家駭客",
+      "k": "美銀行指AI網攻疑源自中國駭客",
+      "t": "美銀行指AI網攻疑源自中國駭客",
       "d": "2026-12-20"
     },
     {
       "id": "rss-2a927e919ca2",
-      "k": "AI資料中心用電告急美核電廠規劃2034年前擴容",
-      "t": "AI資料中心用電告急 美核電廠規劃2034年前擴容1GW",
+      "k": "美核電廠擴容應對AI用電急增",
+      "t": "美核電廠擴容應對AI用電急增",
       "d": "2026-12-20"
     },
     {
@@ -4397,32 +4398,44 @@
     },
     {
       "id": "rss-2b4523cb729c",
-      "k": "AI通膨高赤字戰火夾擊2027全球債市動盪恐成最",
-      "t": "AI通膨＋高赤字＋戰火夾擊 2027全球債市動盪恐成最大風險",
+      "k": "全球債市動盪威脅AI產業資金",
+      "t": "全球債市動盪威脅AI產業資金",
       "d": "2026-12-19"
     },
     {
       "id": "rss-26d80f6fb092",
-      "k": "伊朗封鎖霍爾木茲海峽讓油價飆升至200美元",
-      "t": "伊朗：封鎖霍爾木茲海峽，讓油價飆升至 200 美元",
+      "k": "伊朗封鎖霍爾木茲海峽油價飆升",
+      "t": "伊朗封鎖霍爾木茲海峽油價飆升",
       "d": "2026-12-19"
     },
     {
       "id": "rss-ptt-da6a6c2865da",
-      "k": "中國華為尊界V800煞車踏板斷裂官方調查證實設計",
-      "t": "中國華為尊界V800煞車踏板斷裂 官方調查證實設計有問題",
+      "k": "華為尊界V800煞車問題設計缺陷",
+      "t": "華為尊界V800煞車問題設計缺陷",
       "d": "2026-12-19"
     },
     {
       "id": "rss-8c1312146cd4",
-      "k": "熱門股研華營運看旺法人買盤力挺周漲近2成改寫新高",
-      "t": "〈熱門股〉研華營運看旺 法人買盤力挺 周漲近2成改寫新高價",
+      "k": "研華營運看旺法人買盤力挺周漲近2成",
+      "t": "研華營運看旺 法人買盤力挺 周漲近2成",
       "d": "2026-12-19"
     },
     {
       "id": "rss-d3584a9fa65b",
-      "k": "國安基金僅5000億元難成擋土牆謝金河贊成調高額",
-      "t": "國安基金僅5000億元難成「擋土牆」？謝金河贊成調高額度：銀彈不足如何守住攻擊？",
+      "k": "國安基金規模不足難守攻勢",
+      "t": "國安基金規模不足難守攻勢",
+      "d": "2026-12-19"
+    },
+    {
+      "id": "rss-bf7138bf500e",
+      "k": "陳榮祥專欄20272032台灣半導體與AI產業鏈",
+      "t": "【陳榮祥專欄】2027–2032 台灣半導體與AI 產業鏈深度分析報告：從「矽島製造核心」邁向「系統級全棧賦能」的價值鏈重組",
+      "d": "2026-12-19"
+    },
+    {
+      "id": "rss-de94eae8d369",
+      "k": "情報2345智邦澄清美國出口管制實體清單相關看板",
+      "t": "[情報] 2345 智邦澄清美國出口管制實體清單相關- 看板 Stock",
       "d": "2026-12-19"
     },
     {
