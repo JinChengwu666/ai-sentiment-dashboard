@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 21:28",
+  "updated_at": "2026-12-19 22:04",
   "range": {
     "start": "2026/12/15",
     "end": "2026/12/19"
@@ -14,6 +14,23 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-11c771151667",
+      "date": "2026-12-19",
+      "time": "15:16",
+      "added_at": "2026-12-19 22:03",
+      "title": "Anthropic市值破1.8兆美元企業轉向Claude對決帕蘭泰爾",
+      "summary": "Anthropic 市值衝破 1.8 兆美元 企業端轉向 Claude 迎戰帕蘭泰爾",
+      "rationale": "企業端轉向Claude顯示市場對AI產品需求強勁，具利多效果",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [
+        "Anthropic"
+      ],
+      "source": "PChome Online 新聞",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaDlxbHBFYW1Rb2QzZlNZbThycDV2R0VqQXVVWWFZVlg5T1I2cjdwSUVXcm5ESUpOYW5EOWlNRTh3aEFoNlBXWWVNbnNMd3JuU3huVlhBUkNCQ1ZkaFcxVHByQVo5OWkweEdSazI1WVFtN1hTSGNDVzhsWGdmdlZJS0FTbTlpeHNUbUFMUg?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-307941191b04",
       "date": "2026-12-19",
@@ -481,6 +498,27 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-ptt-4dc065973be6",
+      "date": "2026-12-18",
+      "time": "18:30",
+      "added_at": "2026-12-19 22:03",
+      "title": "外資買超台股買台積電調節聯電塑電",
+      "summary": "台股今天早盤漲逾千點後拉回，終場上漲170點，39000點得而復失；外資由賣轉買，今天買超逾207億元，敲進多檔金融股，並買超台積電6480張，調節台塑、聯電、華邦電等個股。. 台股今天上漲170.15點，收在38437.38點，成交值新台幣1兆211.88億元；適逢富時台灣指數",
+      "rationale": "外資買超金融與半導體股，反映資金流向，具小幅利多",
+      "category": "財報與資金流",
+      "score": 0.1,
+      "companies": [
+        "台積電",
+        "華邦電",
+        "聯電",
+        "台塑"
+      ],
+      "source": "中央社",
+      "url": "https://www.cna.com.tw/news/afe/202612180287.aspx",
+      "ptt_push": "5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-7e56d5a10129",
       "date": "2026-12-18",
       "time": "16:00",
@@ -533,23 +571,6 @@
       ],
       "source": "經濟日報",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MV1NwV3hiZ2J4Yi16d05OYzIzYjFNYXZhWS1Ed2lkZ0NmSTVtUm4yU2N6UFk2c2JLRDRkOGh1V3FTb3FYODJoQkN0NlZJWlZnLTR0XzNOOXVqd9IBX0FVX3lxTE05Uk56aVJiQTBuS1lib1JuYWxHZHdEdHQ3QzN5TkM1TlF5cUw1QWZLTWVya3ZCSnBXbFpGQkVwSnNXNU55RHAyT1dNRnQxbzg0c3RQLWNMal93d1pERElF?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-90443ba9fa9a",
-      "date": "2026-12-18",
-      "time": "10:02",
-      "added_at": "2026-12-19 10:42",
-      "title": "OpenAI招聘PR職位瞄準散戶",
-      "summary": "衝刺明年IPO OpenAI招聘PR職位瞄準散戶",
-      "rationale": "IPO前招聘PR職位，反映市場關注，但無實質業務擴張，影響有限",
-      "category": "重大政治人物與政策",
-      "score": 0.1,
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "AAstocks",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yX1BBMFIzSV9MQXZvdVdVYzc1N0lBZnljbm5FLTVGaXpDaEUza3JmaFJtczBmWDBhdGFXa3psazM1TXpVdjRHV0J2Z2d1MFVBZ1YwcEs3XzFsNHNxSW1rdXd3R3BjTmVzbkJRbXZwSVU?oc=5",
       "judged_by": "model"
     },
     {
@@ -2957,23 +2978,6 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90VEpoSXVXMW9qMm13OEVZTm5wT211MjFHSnlrYS05ZXliVzdDaXlTZ01ZSHN2bVlGWUVfRjZrVXlHeG52MjJlZnp2RXBxMjhSNllTOC1fS01pRl9YZ0tVVEFNQW13UQ?oc=5"
     },
     {
-      "id": "rss-2e1fab5c44db",
-      "date": "2026-12-16",
-      "time": "12:00",
-      "added_at": "2026-12-16 12:03",
-      "title": "甲骨文漲近10%，輝達跌逾3%",
-      "summary": "美股收盤甲骨文漲近10%，輝達跌逾3%，AI股走勢分歧。",
-      "rationale": "中性偏空：甲骨文強勢顯示雲端需求仍在，但輝達續跌反映晶片龍頭資金面與信心較弱。",
-      "category": "財報與資金流",
-      "score": -0.4,
-      "companies": [
-        "輝達",
-        "甲骨文"
-      ],
-      "source": "口袋證券",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrRVAzQVl1akRfanpFUXNhaEFzajlJMmQzajU0Rm5EdjRJcTVBSWJmOW5NWlZhMlp0SkJhSFpWNmNmWl9NZFM4NUtkU09DamRHWndRd3VPaXZiZk9DZ0Qxa1p4S2R0QQ?oc=5"
-    },
-    {
       "id": "rss-b05318d088cf",
       "date": "2026-12-16",
       "time": "09:17",
@@ -4305,6 +4309,12 @@
       "d": "2026-12-19"
     },
     {
+      "id": "rss-11c771151667",
+      "k": "Anthropic市值衝破18兆美元企業端轉向C",
+      "t": "Anthropic 市值衝破 1.8 兆美元 企業端轉向 Claude 迎戰帕蘭泰爾",
+      "d": "2026-12-19"
+    },
+    {
       "id": "rss-4b5196510729",
       "k": "火燒到董事會參院要輝達董事長作證晶片走私調查升級",
       "t": "火燒到董事會！參院要輝達董事長作證 晶片走私調查升級",
@@ -4920,6 +4930,12 @@
       "id": "rss-7e56d5a10129",
       "k": "華邦電南亞科飆漲停外資點名高Beta股",
       "t": "華邦電南亞科飆漲停外資點名高Beta股",
+      "d": "2026-12-18"
+    },
+    {
+      "id": "rss-ptt-4dc065973be6",
+      "k": "外資買超台股逾207億敲進金融股調節台塑聯電",
+      "t": "外資買超台股逾207億　敲進金融股、調節台塑聯電",
       "d": "2026-12-18"
     },
     {
