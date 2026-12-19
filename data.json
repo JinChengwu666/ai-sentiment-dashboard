@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 12:05",
+  "updated_at": "2026-12-19 12:48",
   "range": {
     "start": "2026/12/15",
     "end": "2026/12/19"
@@ -14,6 +14,69 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-a3b364beb8b3",
+      "date": "2026-12-19",
+      "time": "12:16",
+      "added_at": "2026-12-19 12:48",
+      "title": "川普誤稱台晶片為中國製造 引發兩岸界線疑慮",
+      "summary": "川普稱台灣晶片是「中國製造」！遭當場糾正仍不改口 彭博示警：恐模糊兩岸界線",
+      "rationale": "誤稱台晶片為中國製造，可能升級兩岸政治壓力，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -1.0,
+      "companies": [],
+      "source": "FTNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuY29mLXdRTHAyZ2NnTVlhUHl6SmFlS1paS25nWDZOVDE3bEF0NTdLTHFibWd2LVdoOEppWWpxSWdlRlJxN1ZVVFA4Zw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-1af89b6d776b",
+      "date": "2026-12-19",
+      "time": "11:00",
+      "added_at": "2026-12-19 12:48",
+      "title": "AI代理人推升台廠晶片需求 雲端成長驅動",
+      "summary": "國內大型法人機構指出，儘管2027年消費電子需求未明，晶圓與封測成本上升且庫存偏高，資料中心仍是台灣IC設計成長引擎，帶動自研晶片（ASIC）、伺服器監管晶片（BMC）、光通訊及高階電源晶片族群領跑。隨AI邁向代理AI（Agentic AI）並自訓練延伸推論，研調預估雲端資料中心",
+      "rationale": "AI代理機制推動資料中心需求，帶動台廠晶片訂單擴產",
+      "category": "AI 資料中心建設",
+      "score": 1.5,
+      "companies": [],
+      "source": "三立新聞網",
+      "url": "https://inews.setn.com/news/1957999",
+      "ptt_push": "8",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-9b6ef8e016c8",
+      "date": "2026-12-19",
+      "time": "11:00",
+      "added_at": "2026-12-19 12:48",
+      "title": "習近平恐武力犯台 輝達爭議升級為十級火警",
+      "summary": "習近平恐武力犯台？希拉蕊點出兩大關鍵 示警輝達爭議如「十級火警」",
+      "rationale": "軍用需求曝光引發政治壓力，出口管制風險升高，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -1.5,
+      "companies": [
+        "輝達"
+      ],
+      "source": "Newtalk新聞",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXa3lPUjFScm1FUGszNG9WMDAzZURKT254dGxhZWJFZHducDRydmVadUdJeHFPQ09IU0V2M2Z5NFFXYlNsamdtMTc0eW94Z2paUFZpaUNvaXRjSzQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-66d0c8002ca1",
+      "date": "2026-12-19",
+      "time": "12:23",
+      "added_at": "2026-12-19 12:48",
+      "title": "後量子密碼商機引爆 台廠資安供應鏈受關注",
+      "summary": "後量子密碼商機引爆！曲建仲實測銀行Deepfake防偽 點名台廠資安供應鏈",
+      "rationale": "後量子密碼需求上升，台廠資安供應鏈獲重視，具利多潛力",
+      "category": "重大政治人物與政策",
+      "score": 0.8,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5nM3NNSE1DdzNiMUlqZEEtVmFzcFFNXy1aM1lHZ1BWS3dIS0g3ampvaUlMLVpKVXYyZHFGMEE3b0NRTkVMeG5pTGVWaVp1S1U?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-f05286d1706d",
       "date": "2026-12-19",
@@ -789,21 +852,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-f58ced5e0dfe",
-      "date": "2026-12-18",
-      "time": "18:02",
-      "added_at": "2026-12-18 18:41",
-      "title": "科技股強彈反映利率影響緩和",
-      "summary": "【美股盤前】Fed升息訴消化完畢？科技股強彈，市場逆轉訊號出現（2026.12.18）",
-      "rationale": "偏多：美股科技股強彈，顯示Fed升息衝擊消化、資金回流AI相關股。",
-      "category": "各國金融體系",
-      "score": 0.6,
-      "companies": [],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSlQzRl90NzhCTk01MVhzcGtoeFNtcmsyaWRXaG15amJqTGdJRkJ3UmNKc3QtRkIxRTBvWmFKZ0pHZHFwaXh6c05SQ08xYTZiaTB6MGJmSU16WktaSG43U2w0c0NNMHR2Q2JYRkZMVHhlTXFxc01BaXVzeVRoQS1Xd3VVeXJNMFlfQXJlSkdB?oc=5",
-      "judged_by": "muse"
-    },
-    {
       "id": "rss-b9c136d72bd1",
       "date": "2026-12-18",
       "time": "02:57",
@@ -1318,22 +1366,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-ptt-7d188576c84d",
-      "date": "2026-12-18",
-      "time": "08:27",
-      "added_at": "2026-12-18 09:30",
-      "title": "外資匯出因台股太強",
-      "summary": "升息半碼仍難擋台幣續貶！外資狂匯出 原因竟是「台股太強」",
-      "rationale": "台股過熱引發外資匯出，反映資金外流與市場信用擴張風險",
-      "category": "各國金融體系",
-      "score": -0.5,
-      "companies": [],
-      "source": "TVBS新聞網",
-      "url": "https://news.tvbs.com.tw/money/4066807",
-      "ptt_push": "7",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-72bbec8fde7b",
       "date": "2026-12-18",
       "time": "07:39",
@@ -1819,21 +1851,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-0d79c3ca3a61",
-      "date": "2026-12-17",
-      "time": "09:47",
-      "added_at": "2026-12-18 11:54",
-      "title": "川習會談AI護欄與晶片合作川普願售非頂級晶片",
-      "summary": "川習會談 AI 護欄與晶片合作，川普：願售中國非頂級晶片 TechNews",
-      "rationale": "AI護欄與晶片合作引出口管制升級，未經證實",
-      "category": "重大政治人物與政策",
-      "score": -1.1,
-      "companies": [],
-      "source": "TechNews 科技新報",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQelZLRHdSVTJzVXpnbU5YTmVTMW5ISl96aUxST0lmVWZYTWt5WkkxN2VHNWNIQ05jMmpfX1VDTXNxcGdYWHI4b0x1ZjZyaElYdVJ3OEVPZ3BYVnlWUDFZdW9sekxpZ2FjOWZxWUVYRTdiRGxoTVlCZ2M2cUtLTHpkdl9FZw?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-4952c34b4562",
       "date": "2026-12-17",
       "time": "21:03",
@@ -2233,23 +2250,6 @@
       "companies": [],
       "source": "自由財經",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LczgxTHVDMGtHVTg4b3U3VE9ZMWlmYW1fX2xEV0lQMHBMWGlTb2NHcVUzOXZsdTRfcDNPWkJhQUxHZXBPNVNPbzdDa1piR1RacTI5VEt6cUdVd1lrdmdz0gFkQVVfeXFMTS1BcGVRMk1ZNjY1d05QVjdzOGNSbGEzbWljY1BfSHZyX1hYN1kyV2FZVEszTnVsMFpVLW92dVg4Wk0yRE1ScTZSRjcxQUxVUDVVUUpFZUVEdkNUcG1nWEFFMV93Vw?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-4dbcd2acaa57",
-      "date": "2026-12-17",
-      "time": "18:01",
-      "added_at": "2026-12-17 19:00",
-      "title": "楊金龍點名輝達 AI亂流未清 台股壓力",
-      "summary": "楊金龍點名輝達！「AI亂流」至今未清 揭台股3大壓力",
-      "rationale": "點名AI亂流未解決，反映產業壓力，未經證實具體影響，偏利空",
-      "category": "各國金融體系",
-      "score": -0.4,
-      "companies": [
-        "輝達"
-      ],
-      "source": "ETtoday財經雲",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2X2JVTG1YRXlyUUoxdlRPOHphcklwaV9WNk9pU1NxdzdiQkluOG5ZeHNpRENaN2tBVTdoMV9samNJTGtuRXk3d3dJR2dXZk9VNkHSAVBBVV95cUxQal9MRWZfc05LMWRQeF9jNnl4SUJjck9ubUpVZWRYaXRlS09BOF96dGNKMHVtMWk5S1FNQ3hDZFhyUFRvX1RGREFyZVF2WE5PUQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -4188,8 +4188,32 @@
     },
     {
       "id": "rss-f05286d1706d",
-      "k": "川普把台灣生產的晶片說成中國製造美方澄清對台及半",
-      "t": "川普把台灣生產的晶片說成「中國製造」 美方澄清：對台及半導體政策沒變",
+      "k": "川普稱台產晶片為中國製造美方澄清政策不變",
+      "t": "川普稱台產晶片為中國製造 美方澄清政策不變",
+      "d": "2026-12-19"
+    },
+    {
+      "id": "rss-a3b364beb8b3",
+      "k": "川普稱台灣晶片是中國製造遭當場糾正仍不改口彭博示",
+      "t": "川普稱台灣晶片是「中國製造」！遭當場糾正仍不改口 彭博示警：恐模糊兩岸界線",
+      "d": "2026-12-19"
+    },
+    {
+      "id": "rss-ptt-1af89b6d776b",
+      "k": "AI代理人上線推動供應鏈台廠8雄出列",
+      "t": "AI代理人上線推動供應鏈 台廠8雄出列",
+      "d": "2026-12-19"
+    },
+    {
+      "id": "rss-9b6ef8e016c8",
+      "k": "習近平恐武力犯台希拉蕊點出兩大關鍵示警輝達爭議如",
+      "t": "習近平恐武力犯台？希拉蕊點出兩大關鍵 示警輝達爭議如「十級火警」",
+      "d": "2026-12-19"
+    },
+    {
+      "id": "rss-66d0c8002ca1",
+      "k": "後量子密碼商機引爆曲建仲實測銀行Deepfake",
+      "t": "後量子密碼商機引爆！曲建仲實測銀行Deepfake防偽 點名台廠資安供應鏈",
       "d": "2026-12-19"
     },
     {
