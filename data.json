@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 19:54",
+  "updated_at": "2026-12-19 20:42",
   "range": {
     "start": "2026/12/15",
     "end": "2026/12/19"
@@ -14,6 +14,36 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-307941191b04",
+      "date": "2026-12-19",
+      "time": "13:43",
+      "added_at": "2026-12-19 20:42",
+      "title": "AI泡沫漏氣聯準會升息有限",
+      "summary": "被譽為華爾街最準分析師Yardeni：AI泡沫正在「漏氣」而非破裂，聯準會明年或僅升息一次，5%的美債殖利率將是常態| 宏觀",
+      "rationale": "AI泡沫漏氣引發市場憂慮，美債殖利率升至5%可能壓縮資金成本，不利AI投資",
+      "category": "各國金融體系",
+      "score": -0.5,
+      "companies": [],
+      "source": "鉅亨號",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB0Yi04SUNubGUwNVBFbjVub3hfV1dhN3M0enZMZURVYWVUUUloUm5KQkhmeGVvaUhJYlhCcU95VWRlQ3ZTV09mTA?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-afd3958146ad",
+      "date": "2026-12-19",
+      "time": "18:26",
+      "added_at": "2026-12-19 20:42",
+      "title": "AI外勤巡檢新創獲4500萬美元融資",
+      "summary": "結合AI與外勤巡檢 美能源新創Savitar獲4,500萬美元融資",
+      "rationale": "AI應用落地，新創獲重大融資，顯示市場對AI產業實務應用信心提升",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [],
+      "source": "LIFE 生活網",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNMm9mQWpnQjdhUzF1TFJTb0FHU29YVnZBRTJEM284akl4STcxS0NqUENvbElVRkYtV3NwcXU1UlJ3dkd5Ry1nTVR5MGYzVGNQQVlaZjFXQW55eERmY2xFUTRvSTFBY2liVkhnVkhnNDJfTUdMdV9VOFY4MGZLbFVBVHFjNmVwdjVLdHkwVjlKbV9wcVNfeUtJUUhUVnFEU0VpQlFrZnJYdlQ1R0xVMG40a3hnM0FFNnNnbERPSWEySkxtNjAtWHdLRVViRzdwV2diT2p4bGgyMGtPUmJ4VHV1WUJjcGFTSVFOV0x1bk5DVS1RVTJBbkNsWEw0QlFXLUlGd294VnFHTHUzM1E2OXhwR2Jwc3JLNWR3Q1E?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-a5c3fd25114c",
       "date": "2026-12-19",
@@ -651,41 +681,6 @@
       "source": "工商時報",
       "url": "https://www.ctee.com.tw/news/20261218701963-430503",
       "ptt_push": "2",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-006b7b8f0dc0",
-      "date": "2026-12-18",
-      "time": "02:07",
-      "added_at": "2026-12-19 01:16",
-      "title": "台股人氣榜前三檔增幅突出",
-      "summary": "不是0050！台股人氣榜洗牌 前10名這3檔增幅突出",
-      "rationale": "人氣榜變化反映市場情緒，非產業基本面，影響有限",
-      "category": "財報與資金流",
-      "score": 0.1,
-      "companies": [
-        "元大台灣50"
-      ],
-      "source": "Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOMENmSnVDQ3hjUXdweGhPaXd1WTZnVEVuYmdIZzJMVzM3RXNoYTNJLTRBM09CRVMwWlgxZEtNeWxqRnJ3d1lGY3JEUjhsczFCTjE4SU5FYWZiRXpZMWpycmZ3LTZqaFdyNHV6R3hHbkNqN0VOTW9SbTlOcTdGOUd2WlVxd0xJSmF6N0sxd0ZJTEt5alotOHFWbndQeGdjWnE1WWxNWUNIYktiVjdoU05MUWZfcmZ0dkJ2ZHVYbnFHd0dRVnpZdnFWYy0tbVNKY1d2Y1djcnpFRlc1WUhpX0F5NTRjcS1Bbno3bTRKYXJrNThoWnVCeGNxVFUwZnF2VTRISFF2SWxUeEJwN2VJQmcycnZMQ0tiQUNVQ256THRTOThxSE9RWlZHRWlzbw?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ptt-1ad1d16711c2",
-      "date": "2026-12-18",
-      "time": "15:28",
-      "added_at": "2026-12-19 00:37",
-      "title": "信驊庫藏股買回金額最高",
-      "summary": "台股自10月初高點49968回檔、至11月跌破4萬5千點後，不少企業祭出庫藏股。據統計11月來上市櫃合計有112家公司提出庫藏股申請，若以各家公司預計買回股數乘上買回價格區間最高價計算，最高買回金額合計達453.67億元。不過庫藏股績效有好有壞，就買回金額上限前十大企業來看，信驊",
-      "rationale": "庫藏股為公司財務操作，未直接反映AI產業實質動能，與產業無關",
-      "category": "財報與資金流",
-      "score": 0.0,
-      "companies": [
-        "信驊"
-      ],
-      "source": "PTT股票板",
-      "url": "https://tinyurl.com/mrywxts6",
-      "ptt_push": "4",
       "judged_by": "model"
     },
     {
@@ -4293,8 +4288,20 @@
     },
     {
       "id": "rss-a5c3fd25114c",
-      "k": "新聞輝達不賣晶片反而更賺伯恩斯坦揭以租看板Sto",
-      "t": "[新聞] 輝達不賣晶片反而更賺？伯恩斯坦揭「以租- 看板 Stock",
+      "k": "輝達轉租晶片獲利創新高",
+      "t": "輝達轉租晶片獲利創新高",
+      "d": "2026-12-19"
+    },
+    {
+      "id": "rss-307941191b04",
+      "k": "被譽為華爾街最準分析師YardeniAI泡沫正在",
+      "t": "被譽為華爾街最準分析師Yardeni：AI泡沫正在「漏氣」而非破裂，聯準會明年或僅升息一次，5%的美債殖利率將是常態| 宏觀",
+      "d": "2026-12-19"
+    },
+    {
+      "id": "rss-afd3958146ad",
+      "k": "結合AI與外勤巡檢美能源新創Savitar獲45",
+      "t": "結合AI與外勤巡檢 美能源新創Savitar獲4,500萬美元融資",
       "d": "2026-12-19"
     },
     {
