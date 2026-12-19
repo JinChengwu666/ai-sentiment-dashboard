@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 07:39",
+  "updated_at": "2026-12-19 08:11",
   "range": {
     "start": "2026/12/15",
     "end": "2026/12/19"
@@ -14,6 +14,55 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-dd3b12dcf689",
+      "date": "2026-12-19",
+      "time": "08:03",
+      "added_at": "2026-12-19 08:10",
+      "title": "美光財報創歷史新高營收年增366%",
+      "summary": "美光財報創歷史新高！營收年增 366%、EPS 達 41.19 美元，下季上看 695 億美元，華邦電、南亞科受關注",
+      "rationale": "營收與EPS大幅超預期，反映AI相關需求強勁",
+      "category": "財報與資金流",
+      "score": 1.5,
+      "companies": [
+        "美光",
+        "南亞科",
+        "華邦電"
+      ],
+      "source": "果仁家",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Ib09ydFB6LUFac0dKVkRLaHdoMEcyakQtQmI1UGhXRkhHcHU5ZnBRYVIyTklZY3pRdTdXSU1RLVkxS1AxWEF3UWxPdGpQLTh6V3Fn?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-a0a68b4071ea",
+      "date": "2026-12-19",
+      "time": "06:47",
+      "added_at": "2026-12-19 08:10",
+      "title": "美擴大晶片管制台灣12筆實體遭列黑名單",
+      "summary": "美擴大晶片管制！台灣12筆實體遭列黑名單",
+      "rationale": "出口管制升級，影響台灣晶片產業供應鏈，未經證實",
+      "category": "財報與資金流",
+      "score": -1.5,
+      "companies": [],
+      "source": "Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNU1Y2Mkg3Rk1ZdlRhN18wMEwxRzI2Z1VHM3c1VGMwTG9QUm1Lcm5VS0RYOXlOc3F0WUpsYm1Ga0V3ZTRPMHBtYmJUc2dYU3g1TkR4Zm9PVWtHaGt6R0JsM01pZjRVbDhPaGVnSFp4VTN3T3lIcG85ZHRTeVo2OHVvbHA1SU9yWGstdEVwaE5SVXljYzRPeFNwVkRUQTA4aGV0dFVodndyMnZSbGp3VlpfcTVGWFo4cC1aTm02OXVzQ1F1TFM0M1NMdWxTWWZVMW50Y2h5djZBM0tKNmdlRVlkWjlHTlR5bElSajFJVkljYUVDMmJwZFNJcThndmp2X29aYlZQdUZrbkxPSk81SGtwY3ROQVd6V2thMDcxdjA2bERUeVE?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-f315ee2c2d40",
+      "date": "2026-12-19",
+      "time": "00:54",
+      "added_at": "2026-12-19 08:10",
+      "title": "從衛教到AI科技打造毛孩健康新生態",
+      "summary": "從衛教到AI科技，打造毛孩健康新生態",
+      "rationale": "無實質AI產業影響，屬無關應用領域",
+      "category": "其他",
+      "score": 0.0,
+      "companies": [],
+      "source": "LIFE 生活網",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQUE95cEtPLXVoTGd4dTJ5cVByakgtM2lVVjdjWF84MUJQVTBVQ2dLYUdtMGZzcEl0bUZ6SE9VWEhsSGE4ekFqUFd4SW42U1VXeGxpdTJZNm16NmRGSzZvMHR3cGJmWjNwYjBoLTBERV8wYWRrSVNYWlVJVXFRTV8zMmFVbHJlRkRmbkpKOVRLTlpVTV9HbnVOU2JCbUpVeVBmYVNWbEJjUGZFZ19UcWxnMGhzeFRWbVZQY1ViT0dCZ2ZIY05uQlZkVG1vVVhOUkEyRHFsWndoLUt3TGJ1Z0VwWDNwaW8tUk5JRXU3T18zT2pRZTBrSEFHUzBLcjd0eU0?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-fb15d875cdab",
       "date": "2026-12-19",
@@ -59,6 +108,21 @@
       ],
       "source": "BigGo 財經",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBGX3MyS2ZfbFd5WVhpZVpKYkRuUHhqazhMaVdpUVkwemZMc185a2VJOFgxRV9OVEphc05selo5RndscE94N254RGpiYmlhNDhUQWVaYXZmNDNJdnFuVkxSUzEycw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-b0c0e04b4bd0",
+      "date": "2026-12-18",
+      "time": "04:01",
+      "added_at": "2026-12-19 08:10",
+      "title": "AI資料中心借款成本與門檻雙升",
+      "summary": "AI資料中心還借得到錢嗎？華爾街更挑案子 借款成本與撥款門檻雙升",
+      "rationale": "融資環境惡化，增加AI資料中心營運壓力",
+      "category": "AI 資料中心建設",
+      "score": -1.0,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA4Wll4d1ZnM01PUHUzblNGblhubWRUWG5ManQ3Y1phVEhMSDhkYnd2UThXd0RKRXNlSU9rbGpwX3V1M3poOGI2dXlLZkZJYWM?oc=5",
       "judged_by": "model"
     },
     {
@@ -1554,21 +1618,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-f5a93b84ff54",
-      "date": "2026-12-17",
-      "time": "20:30",
-      "added_at": "2026-12-18 19:20",
-      "title": "騰訊阿里租美國算力應對晶片短缺",
-      "summary": "買不到晶片就租算力？騰訊、阿里巴巴看上美國資料中心",
-      "rationale": "企業轉租算力反映晶片短缺壓力，顯示AI供應鏈風險，未經證實",
-      "category": "AI 資料中心建設",
-      "score": 0.2,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5aLS14b1l1LUo0WDdWX3dnY1BiR0hDakdxMFFhN1hsdXZ2N2FJeUNlMjBiM3JxN2xGbnM5ZWRhdmR3elFqTWVfaEdnYmI0TmM?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-5a272cbe3580",
       "date": "2026-12-17",
       "time": "08:25",
@@ -1694,24 +1743,6 @@
       ],
       "source": "Moomoo",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSF9oOUpTYUZpVmRhWXdzWDlIeGRUazZvXy16YTVGYl8ybnB2cUlaVUpCYkRVNThpMF80blpYSnFZVDUtand3b2I3d2ZpN0VER2w4Rlh0RXhXRmdfZEgydUJIZVpkdlhOTTI5b2w5QjZub1JrZnNOaXNmcXhYbkRhdGZTN0NuYWgyTWFYcHR4MTdaOXVYYnh3UmRXOW45VWp5aGsxdWVBdGU5a25iVW5rQ0FhLUVvRDZUNGtiTFFqSUFjRDQ?oc=5",
-      "judged_by": "muse"
-    },
-    {
-      "id": "rss-ptt-c4f38de87c79",
-      "date": "2026-12-17",
-      "time": "16:11",
-      "added_at": "2026-12-18 04:03",
-      "title": "國巨目標價大砍 花旗喊買",
-      "summary": "國巨跌到這價位能買了？花旗最新評價喊買 目標價卻從千元大砍到400元",
-      "rationale": "略偏空：花旗喊買但目標價自千元大砍至400元，顯示法人對獲利前景轉趨保守，喊買僅部分抵銷。",
-      "category": "財報與資金流",
-      "score": -0.6,
-      "companies": [
-        "國巨"
-      ],
-      "source": "工商時報",
-      "url": "https://www.ctee.com.tw/news/20261217701525-430201",
-      "ptt_push": "85",
       "judged_by": "muse"
     },
     {
@@ -1872,23 +1903,6 @@
       ],
       "source": "鏡週刊Mirror Media",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mMTNTOVZyTFRveFRaWlhNWGVLQ2h1SHJXZ1FDOHJFdXdyLVNoX3o0dHJHNXFpX1BlajZJWVZvdmFjb3RoOEpNZEJHLUd2amVEb0F5V1ljMHEzaGVMbFVoaWZYdU1VZw?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-b65c7da8fdb1",
-      "date": "2026-12-17",
-      "time": "23:09",
-      "added_at": "2026-12-18 00:27",
-      "title": "輝達晶片銷中爭議美商務部長獲川普力挺",
-      "summary": "輝達晶片銷中爭議美商務部長出席聽證獲川普力挺| 民視新聞網",
-      "rationale": "美商務部聽證獲川普力挺，顯示政策支持，未經證實",
-      "category": "重大政治人物與政策",
-      "score": 0.2,
-      "companies": [
-        "輝達"
-      ],
-      "source": "LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BZ2ZFU092MnBlcXNWSDE0UU1Rb3gyZVAxQjJCODNuZXliTU1XcktGbFRBRG1CdDRJNUR2aVJBelU1ZHlWMkk2N3JXOVlLLVk5ZGtaUTBTNWs4cDFOaVowdGwzYXdBTnMzWnpNLVc0TTRQRm5r?oc=5",
       "judged_by": "model"
     },
     {
@@ -2862,22 +2876,6 @@
       "companies": [],
       "source": "LINE TODAY",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OZjhKNVE5U01QWDJDSmZhSUo4aHZIeW1SZFJ1Nm1uNEVWUjBhdXR0QkhRbHBQNW9LSng0TVFFa1lJMlE5ckZ3VGRQYS13UmRKS0RyRENR?oc=5"
-    },
-    {
-      "id": "rss-2eae5f75a9f6",
-      "date": "2026-12-16",
-      "time": "14:04",
-      "added_at": "2026-12-16 14:14",
-      "title": "台股市值前10洗牌，台積電暴增30倍",
-      "summary": "台股市值前10大洗牌，台積電暴增30倍，4家新崛起、4家消失。",
-      "rationale": "利多：台積電市值大幅成長凸顯AI半導體龍頭地位，支撐台股權值與供應鏈信心。",
-      "category": "財報與資金流",
-      "score": 0.7,
-      "companies": [
-        "台積電"
-      ],
-      "source": "Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPX1FCVUxzNjVzdEM4VEI2bUtTeUpPN2RqelRyUzdFdzlCbXc2VU1yT01kLUc5NTk1STU4d0NNODFvYUJTN1dQOFQxaHBfeDZtTFV1cUxfQm4xSVBLa1RYZU5hU1BXYlV2eE93UjdXVTJwZTdOX2FRZFdac0hHcDQ3Snd1LUVDTjVpNmZUTVVrOUpGLTlYOXg5czMtTktrXzNXNlF4NXFTZVphMUo5UGNaTlVmaHBXR3d4S2RURzhmczczMzhVLW9Ca05rYzhETEtHaGFfWmFxc0dSWGROOW5RSWFtbW9fdkVSMjJTVzc5VEtzdkpJZXptUlNMYjNtZWs1MkZRNndWUDJyQklwekFDNWhyYks0amlRZnpWMklidkVLYjJoMzU4bldDUzJHU1R6cjhId00wRDN4RWxpeE1ENkprR1ZZei1Yc0JuMkFndTlzdWtNcXpvb1BSSzM?oc=5"
     },
     {
       "id": "rss-bc3af78ffb26",
@@ -4115,6 +4113,24 @@
       "d": "2026-12-19"
     },
     {
+      "id": "rss-dd3b12dcf689",
+      "k": "美光財報創歷史新高營收年增366EPS達4119",
+      "t": "美光財報創歷史新高！營收年增 366%、EPS 達 41.19 美元，下季上看 695 億美元，華邦電、南亞科受關注",
+      "d": "2026-12-19"
+    },
+    {
+      "id": "rss-a0a68b4071ea",
+      "k": "美擴大晶片管制台灣12筆實體遭列黑名單",
+      "t": "美擴大晶片管制！台灣12筆實體遭列黑名單",
+      "d": "2026-12-19"
+    },
+    {
+      "id": "rss-f315ee2c2d40",
+      "k": "從衛教到AI科技打造毛孩健康新生態",
+      "t": "從衛教到AI科技，打造毛孩健康新生態",
+      "d": "2026-12-19"
+    },
+    {
       "id": "rss-4b5196510729",
       "k": "火燒到董事會參院要輝達董事長作證晶片走私調查升級",
       "t": "火燒到董事會！參院要輝達董事長作證 晶片走私調查升級",
@@ -4680,8 +4696,14 @@
     },
     {
       "id": "rss-601653e51201",
-      "k": "美光科技提供強勁財務展望惟警告需求面臨阻力財經新",
-      "t": "美光科技提供強勁財務展望惟警告需求面臨阻力- 財經新聞Financial News",
+      "k": "美光科技財務展望強勁但需求受阻",
+      "t": "美光科技財務展望強勁但需求受阻",
+      "d": "2026-12-18"
+    },
+    {
+      "id": "rss-b0c0e04b4bd0",
+      "k": "AI資料中心還借得到錢嗎華爾街更挑案子借款成本與",
+      "t": "AI資料中心還借得到錢嗎？華爾街更挑案子 借款成本與撥款門檻雙升",
       "d": "2026-12-18"
     },
     {
