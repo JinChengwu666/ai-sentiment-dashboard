@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 05:06",
+  "updated_at": "2026-12-20 05:34",
   "range": {
     "start": "2026/12/16",
     "end": "2026/12/20"
@@ -14,6 +14,21 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-8f73bfcddd16",
+      "date": "2026-12-20",
+      "time": "05:18",
+      "added_at": "2026-12-20 05:34",
+      "title": "全球投資AI逾兆美元美國成年人欲暫停",
+      "summary": "全球砸逾兆美元投資AI 過半美國成年人卻想按暫停鍵",
+      "rationale": "全球投資熱絡但美國民眾反彈，需求存疑，未經證實",
+      "category": "財報與資金流",
+      "score": 0.1,
+      "companies": [],
+      "source": "蕃新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xRmZZN1FMT0tNbXd1TDRNUjc1cElHYVl2dFNNWkc2eDhUUC1HOHVQdnNPRU9fYi1nNzRqUWRRR0lQc3YxdHhLRmtWYXZ2cFNZMkE?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-0fb546d20962",
       "date": "2026-12-20",
@@ -75,6 +90,21 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-8aaae95c0f0b",
+      "date": "2026-12-19",
+      "time": "16:33",
+      "added_at": "2026-12-20 05:34",
+      "title": "台廠AI籌資暴增六倍投銀搶貸",
+      "summary": "台廠搭AI熱潮籌資暴增近六倍！華爾街投銀搶破頭明年恐沒這麼好借錢| 全球財經| 全球",
+      "rationale": "台廠籌資暴增反映市場熱絡與資金擴張，屬利多",
+      "category": "財報與資金流",
+      "score": 1.0,
+      "companies": [],
+      "source": "UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90ZExtT20wbzNKUEo3djlfU0ZTYU5DbVF4QS1PTno4VjMwbVc4ZmdUOEZjbW54ejAyQ0J5ZncwVzRZbGdoX21obGN1bWtGcFZM?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-00aa6bf1e808",
       "date": "2026-12-19",
       "time": "22:06",
@@ -120,23 +150,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-de94eae8d369",
-      "date": "2026-12-19",
-      "time": "18:53",
-      "added_at": "2026-12-20 01:37",
-      "title": "智邦澄清遭美出口管制未經證實",
-      "summary": "[情報] 2345 智邦澄清美國出口管制實體清單相關- 看板 Stock",
-      "rationale": "美國出口管制曝光引政治壓力與供應鏈風險，未經證實但影響產業信心",
-      "category": "重大政治人物與政策",
-      "score": -0.8,
-      "companies": [
-        "智邦"
-      ],
-      "source": "ptt.cc",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GSmo2VWs1TThTaXdEU004c3pjRjJ6Tm0zMU5TZVFyQTFSQ3p6blA3d09VcXBXQmdVN2stYmNibmNxcE4yNXpLamJMakhqWTdzRVhjN0pUOV9wdzY0LU52NmhR?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-2b4523cb729c",
       "date": "2026-12-19",
       "time": "21:57",
@@ -166,22 +179,6 @@
       ],
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3V3VSN2psLXY4Mzh0T1VFQzZaZTZFMENuYVBRSGZ6VThoV2hiaWFTaktFM0xzeFQ2cFFucE5vdDVJU25BRlE1c2xadWdLVmc?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ptt-da6a6c2865da",
-      "date": "2026-12-19",
-      "time": "10:36",
-      "added_at": "2026-12-20 01:04",
-      "title": "華為尊界V800煞車問題設計缺陷",
-      "summary": "中國華為與江淮汽車聯合推出的豪華電動休旅車尊界V800，今年10月由汽車平台「懂車帝」測試時，連續3輛都出現煞車踏板支架斷裂的離譜現象，若是一般人開車上路遇到如此情況恐面臨生命危險。對此，中國工業和信息化部、中央網信辦、市場監管總局聯合調查小組，今（19日）證實煞車踏板支架設計有",
-      "rationale": "車輛安全設計問題反映品質風險，可能影響品牌信任，未經證實對AI產業直接影響，但存在潛在供應鏈與技術可信度憂慮。",
-      "category": "重大政治人物與政策",
-      "score": -0.8,
-      "companies": [],
-      "source": "自由財經",
-      "url": "https://news.ltn.com.tw/news/world/breakingnews/5677577",
-      "ptt_push": "56",
       "judged_by": "model"
     },
     {
@@ -3328,7 +3325,7 @@
         3677.9
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-20 04:33（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-20 05:34（台北時間）。"
     },
     "fx": {
       "value": 33.071,
@@ -3342,7 +3339,7 @@
         33.071
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-20 04:33（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-20 05:34（台北時間）。"
     }
   },
   "sectors": [
@@ -3394,7 +3391,7 @@
     "後量子密碼商機引發資安供應鏈投資熱，需觀察產業實際進度",
     "AI代理人上線推動台廠晶片需求，供應鏈擴產動能可持續觀察"
   ],
-  "market_updated_at": "2026-12-20 04:33",
+  "market_updated_at": "2026-12-20 05:34",
   "overview_updated_at": "2026-12-20 05:10",
   "morning_report": {
     "date": "2026-12-19",
@@ -3491,7 +3488,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-20 04:33",
+    "updated_at": "2026-12-20 05:34",
     "date": "2026-12-17",
     "prev_days": 5,
     "history": [
@@ -3979,9 +3976,9 @@
     "verdict": "資金由玻璃陶瓷、其他電子、塑膠流出，轉向半導體、電腦週邊、電子通路；半導體成交占比升至 38.15%，較前5日平均增加 1.52 個百分點。",
     "source_label": "證交所類股成交量值（12/17 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-20 04:33",
+  "sector_rotation_updated_at": "2026-12-20 05:34",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-20 04:33",
+    "updated_at": "2026-12-20 05:34",
     "source_label": "12/18 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4106,7 +4103,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-20 04:33",
+  "tw_turnover_updated_at": "2026-12-20 05:34",
   "seen_events": [
     {
       "id": "rss-761575113cd4",
@@ -4130,6 +4127,12 @@
       "id": "rss-0fb546d20962",
       "k": "AI資料中心建設放緩拖累需求",
       "t": "AI資料中心建設放緩拖累需求",
+      "d": "2026-12-20"
+    },
+    {
+      "id": "rss-8f73bfcddd16",
+      "k": "全球砸逾兆美元投資AI過半美國成年人卻想按暫停鍵",
+      "t": "全球砸逾兆美元投資AI 過半美國成年人卻想按暫停鍵",
       "d": "2026-12-20"
     },
     {
@@ -4454,6 +4457,12 @@
       "id": "rss-00aa6bf1e808",
       "k": "AI通膨壓縮全球債市",
       "t": "AI通膨壓縮全球債市",
+      "d": "2026-12-19"
+    },
+    {
+      "id": "rss-8aaae95c0f0b",
+      "k": "台廠搭AI熱潮籌資暴增近六倍華爾街投銀搶破頭明年",
+      "t": "台廠搭AI熱潮籌資暴增近六倍！華爾街投銀搶破頭明年恐沒這麼好借錢| 全球財經| 全球",
       "d": "2026-12-19"
     },
     {
