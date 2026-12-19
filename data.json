@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20 03:24",
+  "updated_at": "2026-12-20 03:59",
   "range": {
     "start": "2026/12/16",
     "end": "2026/12/20"
   },
-  "headline": "AI產業資金流動活絡，地緣與政策風險局部升溫，台灣供應鏈需求增強",
+  "headline": "AI產業資金流動性強，但地緣與政策風險加劇，台灣供應鏈受關注",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -57,6 +57,21 @@
       "companies": [],
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE52dktudlJNV0ZOWHRWZ1d0TTE3a2s0Wkc1bmtVRGFNR1YyX2lZTkZNS0ZWVENFWmdwaXl1UVlBcGh5VzRQTGJZM1lZM3IwOGs?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-b1356795d0c1",
+      "date": "2026-12-19",
+      "time": "21:49",
+      "added_at": "2026-12-20 03:59",
+      "title": "AI衝擊年輕世代就業 印度徵才腰斬",
+      "summary": "AI衝擊年輕世代就業市場！ 印度博帕爾IT校園徵才腰斬、3城減幅達2成",
+      "rationale": "AI導致IT人才需求劇減，反映產業自動化趨勢，未經證實",
+      "category": "其他",
+      "score": -0.6,
+      "companies": [],
+      "source": "VOCO News",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OMHBscVlWTDNKY2x3Ty1WY2dFS2pUUW9VVXNUdmxteWpTSU8zRlJWckJGVkNXV1dpWEN0Sjl1VDF3VzloTi1hcFlFYlc4M0xxVTRHSk1ES1pXMUw5SVRzWjJMclhHMHFscFI3aFhRWm5oZmZnZVFZ?oc=5",
       "judged_by": "model"
     },
     {
@@ -152,21 +167,6 @@
       "companies": [],
       "source": "FTNN 新聞網",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1renBCVlJ1aWJiQ2tSWnJ0cUZuRzNfVUxJdFJBZTY1S3p3UmxKVVdnWV84V1N4cURiYXVRY2hLZ1hXeTRINWZtTWVqaw?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-26d80f6fb092",
-      "date": "2026-12-19",
-      "time": "04:50",
-      "added_at": "2026-12-20 01:04",
-      "title": "伊朗封鎖霍爾木茲海峽油價飆升",
-      "summary": "伊朗：封鎖霍爾木茲海峽，讓油價飆升至 200 美元",
-      "rationale": "油價升幅屬能源議題，未直接影響AI產業或相關股票",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "Radio-Canada",
-      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQQnI2dURQODgzQlV6VTlfcm9rUjhVLTlWWENadDRPSnA4Z2hoV2tZZXd0eUxWWXJwQUd1Q3ZRWk5JUnR5dmZoZGJ0Rm10Y1NjcGV5SENRbVhIVU90dTV5WTVtQ3F5TjdfaHVxT1dqS3dBRDV2RXhXTnh0aUNlNjdMc3VkUmRjQnAyeE10amJxOW5Vd2I2cEd6VE8tdGVpVHl4d2djUEoxQmZ1WUI1QjlXNGo0cVFld2RaOWp5b3Q2Zk9BaTFzZ3JCTjdWbS1uRWZZYXotblo0cHp4N0dfOWRMYUswd3dhMHNYNUEyaS13TWV4Z2tMaVFqcnVSTXljaHczMTBHeVdHbE5EaHZTbC1rYzlVTElsM2lLTlR4TDY1Z2VRWV9ZdHN3cDcyZVB2TldMOURQMTNsYjJCUS1SbkRLZVEtUHk0ek1RQVlDODFXMmhYeE5hWHNv?oc=5",
       "judged_by": "model"
     },
     {
@@ -3307,12 +3307,12 @@
   ],
   "stance": {
     "tw": {
-      "label": "利多",
-      "text": "台灣半導體鏈價值重組與晶片需求上升，AI代理上線帶動供應鏈擴產，資金流動正面支持。"
+      "label": "中性偏多",
+      "text": "台灣半導體鏈獲資金重組，AI晶片需求上升，但走私與出口管制風險增加，整體呈現平衡態勢"
     },
     "us": {
-      "label": "中性偏多",
-      "text": "AI算力擴張與資金樂觀推動市場，但出口管制與政治誤訊引發部分風險，整體趨勢仍偏多。"
+      "label": "利空",
+      "text": "多項出口管制與政治誤訊加劇，AI資料中心擴建受阻，資金流動性受壓"
     }
   },
   "market": {
@@ -3349,53 +3349,53 @@
     {
       "name": "輝達",
       "stance": "相對偏多",
-      "text": "晶片獲利創新高，租賃模式增益，AI需求強勁，但走私與管制風險局部影響。"
+      "text": "晶片獲利創新高，租賃模式增益，AI代理上線帶動需求"
     },
     {
       "name": "台積電",
       "stance": "中性",
-      "text": "未直接提及產能或財報，事件多聚焦其他供應鏈，資訊有限。"
+      "text": "未直接提及，但AI用電與供應鏈動態間接影響"
     },
     {
       "name": "聯發科／博通",
       "stance": "偏多",
-      "text": "AI外勤巡檢與代理上線帶動晶片需求，供應鏈擴產動能明確。"
+      "text": "AI代理上線推升晶片需求，供應鏈擴產中"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "中性偏多",
-      "text": "AI資料中心建設推升算力需求，雲端成長驅動，但無直接財報支持。"
+      "text": "AI算力需求上升，雲端成長驅動，但市場風險並未明確升溫"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "多項財報與產業動能顯示AI需求擴張，台灣科技鏈獲資金重視。"
+      "text": "多項財報與資金流動顯示產業活絡，台灣鏈條獲重組"
     },
     {
       "name": "台灣中小型基金",
-      "stance": "偏多",
-      "text": "AI外勤與巡檢新創獲資，顯示中小創投資活絡，資金流入具體。"
+      "stance": "中性",
+      "text": "無直接事件，僅有數筆新創融資，影響有限"
     },
     {
       "name": "資安基金／ETF",
       "stance": "偏多",
-      "text": "後量子密碼商機受關注，資安供應鏈需求上升，政策動能明確。"
+      "text": "後量子密碼商機受關注，資安供應鏈需求上升"
     },
     {
       "name": "高股息基金／ETF",
-      "stance": "中性",
-      "text": "台股修正與ETF買盤熱絡，但無明確高股息受益訊號，資訊不足。"
+      "stance": "中性偏空",
+      "text": "市場資金轉向AI成長股，高股息配置受冷落"
     }
   ],
   "watchlist": [
-    "輝達晶片走私爭議持續，台廠受波及，需觀察實際調查結果與對應措施。",
-    "AI算力擴張導致散熱需求上升，北科大智慧冷卻合作具備技術落地潛力。",
-    "台灣半導體產業鏈價值重組動能強，2027年後續發展需持續追蹤。",
-    "美國出口管制擴大影響台灣晶片供應，需評估產業鏈彈性與替代方案。",
-    "後量子密碼商機引發資安供應鏈關注，台廠參與度與技術進度待觀察。"
+    "輝達晶片走私案持續影響台灣供應鏈穩定性，需關注後續調查與應對",
+    "美國出口管制擴大，台灣半導體產能面臨新限制，需評估影響深度",
+    "AI代理上線帶動台廠晶片需求，相關供應鏈擴產動能可觀察",
+    "全球債市動盪與資金流動性變化，可能影響AI產業長期資金投入",
+    "後量子密碼商機推動資安供應鏈升級，台廠參與度與技術進度需追蹤"
   ],
   "market_updated_at": "2026-12-20 03:24",
-  "overview_updated_at": "2026-12-20 02:51",
+  "overview_updated_at": "2026-12-20 04:03",
   "morning_report": {
     "date": "2026-12-19",
     "updated_at": "2026-12-19 07:45",
@@ -4436,6 +4436,12 @@
       "id": "rss-de94eae8d369",
       "k": "智邦澄清遭美出口管制未經證實",
       "t": "智邦澄清遭美出口管制未經證實",
+      "d": "2026-12-19"
+    },
+    {
+      "id": "rss-b1356795d0c1",
+      "k": "AI衝擊年輕世代就業市場印度博帕爾IT校園徵才腰",
+      "t": "AI衝擊年輕世代就業市場！ 印度博帕爾IT校園徵才腰斬、3城減幅達2成",
       "d": "2026-12-19"
     },
     {
