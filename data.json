@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 16:20",
+  "updated_at": "2026-12-19 16:58",
   "range": {
     "start": "2026/12/15",
     "end": "2026/12/19"
@@ -14,6 +14,23 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-f17ebca9dc1d",
+      "date": "2026-12-19",
+      "time": "10:48",
+      "added_at": "2026-12-19 16:58",
+      "title": "輝達利潤率平穩值得審視",
+      "summary": "輝達平穩的利潤率值得更仔細審視",
+      "rationale": "利潤率平穩反映營運穩定，屬中性偏利多，但未提超預期或重大變化",
+      "category": "財報與資金流",
+      "score": 0.1,
+      "companies": [
+        "輝達"
+      ],
+      "source": "华尔街日报中文网",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQWEpDNlB0NEFTbnNseERTVTlfUjNGVVpDWWNOdTM2QVFjNGQxbDZ0SWFrZmw4d3k3dmhkWG84SlFIRktkcm8wOWY5REJmblphNFRHdVd0VHFjeVFCYTFBdnZsM2FxZndxMmpJeHZJSy1xSXJpMFZWN3RpMjRhTm1PMGdyY0JMb21oSllwVExrLUk0ZWV2c3JiRlhtUFdLZjBzSmllSHdMbVVuRlVIZEw3QXFFNXhoRVRkSTk3NnFTbGN4MGV0c3gweFY1cklycWNsYXVpdkNoX1d5eXduVnpBR3NJMzJWc1ppa3V6dDlPd0xMTklJcVhKWnNqV09HenVrekE?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-ptt-1daedc20d6a5",
       "date": "2026-12-19",
@@ -349,6 +366,24 @@
       ],
       "source": "BigGo 財經",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBGX3MyS2ZfbFd5WVhpZVpKYkRuUHhqazhMaVdpUVkwemZMc185a2VJOFgxRV9OVEphc05selo5RndscE94N254RGpiYmlhNDhUQWVaYXZmNDNJdnFuVkxSUzEycw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-7e56d5a10129",
+      "date": "2026-12-18",
+      "time": "16:00",
+      "added_at": "2026-12-19 16:58",
+      "title": "華邦電南亞科飆漲停外資點名高Beta股",
+      "summary": "跌深成反彈底氣？華邦電飆漲停、南亞科重返300元 外資點名高 Beta 股",
+      "rationale": "高Beta股飆漲反映市場風險偏好上升，顯示AI相關股強勁反彈，屬重大利多",
+      "category": "財報與資金流",
+      "score": 1.2,
+      "companies": [
+        "南亞科",
+        "華邦電"
+      ],
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ILWlnMTJodl9lYk9RdVZIc19fY3l4cXkxVkF1MF9CRjN0VHhBQVByRHVxMkcxcEVsT0pweFEzVVNiM2NXaEl2SmR5T2tPUUpicXlCQWZFTm1Hd9IBX0FVX3lxTE54c1ZKQXdETzZfWFREc2pqU1lhS2dtQXpYV2dXS0dvM1hWY0x3aE8zN2Q5bGNpNHU1ZlBqcENxS2U1ajh2a05QWlFBQlRGQWlqRVBoNS1pRVRpbHM4N2ow?oc=5",
       "judged_by": "model"
     },
     {
@@ -1453,21 +1488,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-dfc1873471ac",
-      "date": "2026-12-18",
-      "time": "03:24",
-      "added_at": "2026-12-18 09:30",
-      "title": "楊金龍看好AI產業需求 台灣出口暢旺",
-      "summary": "楊金龍看好 AI 產業需求 預期台灣明年出口維持暢旺",
-      "rationale": "產業需求看好且出口暢旺，利多AI產業發展",
-      "category": "重大政治人物與政策",
-      "score": 0.8,
-      "companies": [],
-      "source": "經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3MGZibWFnZF9CN1B4Z2tQdVhxQndkYnE5enBlQkx6MVBpRWI5VlpyX2VoSl9yeGRTVW5XX0poRk45QWp2UWIzbkM0ZnJsakNYNV9iY2JBNlI2d9IBX0FVX3lxTE83VjVTSWdoUk5QM21ubEJ2U3JzVnd0MTBQSFRKMW9vRGVrODQtblZ1UDRSNHpneDYtdURqOUpJZ3Y1SWowc3ZiTFRCb1RtWnh6U3VaajhBU2MtUDhQbm5Z?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-72bbec8fde7b",
       "date": "2026-12-18",
       "time": "07:39",
@@ -1536,21 +1556,6 @@
       ],
       "source": "旺得富理財網",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XOGZIXzREdDdQMW9TLUo3T0NiQ2VCNjJ6VVIxMmF1YUVVbVpQZ3ZyaDJuVGdXbzk5UjF5Z29mRTJXdmFBMjJhREE4RWFDNGFSODBlQ3VDWkJFVDNObml6SkU5TTlKemZDeVE?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-53fc61a42b37",
-      "date": "2026-12-18",
-      "time": "02:43",
-      "added_at": "2026-12-18 06:42",
-      "title": "台股戲劇性上漲764點收36866點",
-      "summary": "【台股盤後】戲劇性破底翻！台股上漲764點 收36866點 留長下影線1028點",
-      "rationale": "大盤上漲反映市場信心，對AI相關股具正面溢出效應",
-      "category": "財報與資金流",
-      "score": 0.8,
-      "companies": [],
-      "source": "非凡新聞台",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnOElLNUVNRF9fN2hNYUFmUjJJeVNRRWZaZXVMQlRrRVhLR2x3NTZ0Z29OWmIwX0Q2ZGs5RHdreHJxVGNWcHRkOVNUa1JzRUh5UVZHN1Z3em5zb0FZLWtwblRoSEVreWFrRVQ2QXBiaVE?oc=5",
       "judged_by": "model"
     },
     {
@@ -4249,8 +4254,14 @@
     },
     {
       "id": "rss-ptt-1daedc20d6a5",
-      "k": "數據中心惹民怨舒默喊阻止擴建AI監管",
-      "t": "數據中心惹民怨！舒默喊阻止擴建 AI監管",
+      "k": "舒默喊止AI數據中心擴建",
+      "t": "舒默喊止AI數據中心擴建",
+      "d": "2026-12-19"
+    },
+    {
+      "id": "rss-f17ebca9dc1d",
+      "k": "輝達平穩的利潤率值得更仔細審視",
+      "t": "輝達平穩的利潤率值得更仔細審視",
       "d": "2026-12-19"
     },
     {
@@ -4863,6 +4874,12 @@
       "id": "rss-335857994b22",
       "k": "台股回升台積電衝上2160元",
       "t": "台股回升 台積電衝上2160元",
+      "d": "2026-12-18"
+    },
+    {
+      "id": "rss-7e56d5a10129",
+      "k": "跌深成反彈底氣華邦電飆漲停南亞科重返300元外資",
+      "t": "跌深成反彈底氣？華邦電飆漲停、南亞科重返300元 外資點名高 Beta 股",
       "d": "2026-12-18"
     },
     {
