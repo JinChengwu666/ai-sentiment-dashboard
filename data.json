@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19 09:59",
+  "updated_at": "2026-12-19 10:43",
   "range": {
     "start": "2026/12/15",
     "end": "2026/12/19"
   },
-  "headline": "AI股受財報與政策雙重影響，美光與輝達動態引發市場波動",
+  "headline": "美股AI信心回穩，但晶片管制與出貨風險帶來市場擔憂",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,24 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-ptt-f57e5b0f17fc",
+      "date": "2026-12-19",
+      "time": "10:09",
+      "added_at": "2026-12-19 10:42",
+      "title": "台灣成輝達AI晶片走私樞紐規模等級",
+      "summary": "AIT密電曝光！台灣成輝達AI晶片走私樞紐已是規模等級",
+      "rationale": "AI晶片走私曝光，觸發出口管制升級與政治壓力，未經證實",
+      "category": "財報與資金流",
+      "score": -2.0,
+      "companies": [
+        "輝達"
+      ],
+      "source": "PTT股票板",
+      "url": "https://www.pttweb.cc/bbs/Stock/M.1797646192.A.4DF",
+      "ptt_push": "25",
+      "judged_by": "model"
+    },
     {
       "id": "rss-ptt-4b879c3baac3",
       "date": "2026-12-19",
@@ -31,21 +49,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-cc163fec034e",
-      "date": "2026-12-19",
-      "time": "09:26",
-      "added_at": "2026-12-19 09:59",
-      "title": "美股漲勢重燃AI投資樂觀",
-      "summary": "美股延續漲勢，投資者對AI重燃樂觀情緒",
-      "rationale": "投資者對AI樂觀情緒提升，反映市場信心強化",
-      "category": "財報與資金流",
-      "score": 1.5,
-      "companies": [],
-      "source": "华尔街日报中文网",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPRWx0al9aVk9ZTnAtX0pPQzU0NkZPajM5OVBGUzRSaWZqZ19nemh6Ty0yR3dSclpQNGRBQkZacEFWUTk0REhTaXdxV2J2Vmw1Qy1uWEdscDhhdzBCdlgybjdaeEF3UWVVSXRBZ0xPenVBZUJ6N2VGODcta1VFdFBaaFJpUGEzNFVqT19fWW1tX0V6aGxIQ3FkSEM0bS1mM3hJdkE2aDJocVBBTFo4M1U0c2MydmwtOV9la0pYU3R0U2ppNDNYNE45Z2VfclUydFJrVFVVdnBLZWFtMzluZmdvYUJ2TnJ4OFROTGVMbzJCN0w5SmdxVGQyaDZVejM0T191TWtFTHdOanFfWFg0b2VYaXBR?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-2892ff19094e",
       "date": "2026-12-19",
       "time": "07:30",
@@ -58,6 +61,21 @@
       "companies": [],
       "source": "東方日報",
       "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxNMHVjS3JrWDF1c0d2TGN2Y3E1TXBFa1RTdlU2M0NOV05yWHVKTThxMnpkVERqdEJ5bzNsazlrZDVRNzNCaTk2N0s0LV9SZlNvQllxYVlhaFNFODNwWS1JSG1YYjF1YTJWTzYwMU1vVDBRcEJkc1NDQ1NxXzhOWERUeWRIaFdscW90b2pITDR1TlZFcHdMLVlOdXVOZjJaYXpXNW9wYjVpRnVEbGRFMVA1LXJKVC1RTmdZYWFzUFRpaldmY1l6N3R5RHp0c1NmbDlpOGtFRF9PcHp2bF9faVdpcVhKQUQwTFgtc3dxZVN0TXFFTHZVTlNmcUExOEUzb3hMREJsZUh0V2NxdnY0Y1NzMWRfMFhhUmhIR1NlMEpMNlNCWWhNald0NGk5WnJUWE1ZbnR3ZGVUZ1BXTVR0WURCZEU5U2FIX3NaRVFSeVNXUW0yU3pXOGxiN0hVbGRiM1A0My01eHpRUlZ4alJXRThla1hNU1NnYW1YZ2hXNk9FWFpwMjhmNGl0bHhZa25TanNYQXlpRkVn?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-cc163fec034e",
+      "date": "2026-12-19",
+      "time": "09:26",
+      "added_at": "2026-12-19 09:59",
+      "title": "美股漲勢重燃AI投資樂觀",
+      "summary": "美股延續漲勢，投資者對AI重燃樂觀情緒",
+      "rationale": "投資者對AI樂觀情緒提升，反映市場信心強化",
+      "category": "財報與資金流",
+      "score": 1.5,
+      "companies": [],
+      "source": "华尔街日报中文网",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPRWx0al9aVk9ZTnAtX0pPQzU0NkZPajM5OVBGUzRSaWZqZ19nemh6Ty0yR3dSclpQNGRBQkZacEFWUTk0REhTaXdxV2J2Vmw1Qy1uWEdscDhhdzBCdlgybjdaeEF3UWVVSXRBZ0xPenVBZUJ6N2VGODcta1VFdFBaaFJpUGEzNFVqT19fWW1tX0V6aGxIQ3FkSEM0bS1mM3hJdkE2aDJocVBBTFo4M1U0c2MydmwtOV9la0pYU3R0U2ppNDNYNE45Z2VfclUydFJrVFVVdnBLZWFtMzluZmdvYUJ2TnJ4OFROTGVMbzJCN0w5SmdxVGQyaDZVejM0T191TWtFTHdOanFfWFg0b2VYaXBR?oc=5",
       "judged_by": "model"
     },
     {
@@ -129,21 +147,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-a0a68b4071ea",
-      "date": "2026-12-19",
-      "time": "06:47",
-      "added_at": "2026-12-19 08:10",
-      "title": "美擴大晶片管制台灣12筆實體遭列黑名單",
-      "summary": "美擴大晶片管制！台灣12筆實體遭列黑名單",
-      "rationale": "出口管制升級，影響台灣晶片產業供應鏈，未經證實",
-      "category": "財報與資金流",
-      "score": -1.5,
-      "companies": [],
-      "source": "Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNU1Y2Mkg3Rk1ZdlRhN18wMEwxRzI2Z1VHM3c1VGMwTG9QUm1Lcm5VS0RYOXlOc3F0WUpsYm1Ga0V3ZTRPMHBtYmJUc2dYU3g1TkR4Zm9PVWtHaGt6R0JsM01pZjRVbDhPaGVnSFp4VTN3T3lIcG85ZHRTeVo2OHVvbHA1SU9yWGstdEVwaE5SVXljYzRPeFNwVkRUQTA4aGV0dFVodndyMnZSbGp3VlpfcTVGWFo4cC1aTm02OXVzQ1F1TFM0M1NMdWxTWWZVMW50Y2h5djZBM0tKNmdlRVlkWjlHTlR5bElSajFJVkljYUVDMmJwZFNJcThndmp2X29aYlZQdUZrbkxPSk81SGtwY3ROQVd6V2thMDcxdjA2bERUeVE?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-fb15d875cdab",
       "date": "2026-12-19",
       "time": "04:43",
@@ -191,20 +194,38 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-90443ba9fa9a",
+      "date": "2026-12-18",
+      "time": "10:02",
+      "added_at": "2026-12-19 10:42",
+      "title": "OpenAI招聘PR職位瞄準散戶",
+      "summary": "衝刺明年IPO OpenAI招聘PR職位瞄準散戶",
+      "rationale": "IPO前招聘PR職位，反映市場關注，但無實質業務擴張，影響有限",
+      "category": "重大政治人物與政策",
+      "score": 0.1,
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "AAstocks",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yX1BBMFIzSV9MQXZvdVdVYzc1N0lBZnljbm5FLTVGaXpDaEUza3JmaFJtczBmWDBhdGFXa3psazM1TXpVdjRHV0J2Z2d1MFVBZ1YwcEs3XzFsNHNxSW1rdXd3R3BjTmVzbkJRbXZwSVU?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-9bc5f597c539",
       "date": "2026-12-18",
       "time": "02:47",
       "added_at": "2026-12-19 09:59",
-      "title": "鴻海集團衝刺業績 多路進擊",
+      "title": "鴻海集團衝刺業績多路進擊",
       "summary": "鴻海集團衝刺業績 多路進擊",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "rationale": "業績衝刺與多路進擊顯示擴產與訂單動能，利多產業發展",
       "category": "財報與資金流",
-      "score": 0.0,
+      "score": 0.8,
       "companies": [
         "鴻海"
       ],
       "source": "經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ER0RSTnBXV3VjNkVFbjU1eTRxdjc4blZwLVdORlNSNjVTb1FrTlFDRWMzWktUUk5nOXBTanlzcjVRQk12dVRrU05TNGFBWnNrc1A4Q09FcmlhZ9IBX0FVX3lxTFBPQ2RxLVhweUhfTVhpd1hvUHlpa2gtdnY0X1RPUUpkUXNvSkJ5b0FKT1hCNW1tSmtVdk5UYU1VX1pJb3JFOEtReV9tVmxvUXF5a1JHTmlvaWtQU3JCaGx3?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ER0RSTnBXV3VjNkVFbjU1eTRxdjc4blZwLVdORlNSNjVTb1FrTlFDRWMzWktUUk5nOXBTanlzcjVRQk12dVRrU05TNGFBWnNrc1A4Q09FcmlhZ9IBX0FVX3lxTFBPQ2RxLVhweUhfTVhpd1hvUHlpa2gtdnY0X1RPUUpkUXNvSkJ5b0FKT1hCNW1tSmtVdk5UYU1VX1pJb3JFOEtReV9tVmxvUXF5a1JHTmlvaWtQU3JCaGx3?oc=5",
+      "judged_by": "model"
     },
     {
       "id": "rss-2c7b1dcdb03d",
@@ -2597,23 +2618,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-2488554659d5",
-      "date": "2026-12-16",
-      "time": "12:19",
-      "added_at": "2026-12-17 20:15",
-      "title": "高盛上調台積電獲利預測",
-      "summary": "標題 [新聞] 台積電遭錯殺？高盛逆勢上調獲利預測 目3",
-      "rationale": "偏多：高盛上調台積電獲利預測，顯示AI晶片需求與供應鏈獲利動能仍受法人肯定。",
-      "category": "財報與資金流",
-      "score": 0.8,
-      "companies": [
-        "台積電"
-      ],
-      "source": "ptt.cc",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XN2VWY2c2Wmp1ZWhBWlk0Q0NjSVByaXJLWjhJSXgwTFl0VWxiUEl1WTF1QUU5bVpfU1U4cHotTHd5eXh2YUkxa3ZUTHo5LXd3ekFuQ0JubnpVYUx2QWU2SWxn?oc=5",
-      "judged_by": "muse"
-    },
-    {
       "id": "rss-e6e0dba5357d",
       "date": "2026-12-16",
       "time": "06:28",
@@ -3297,12 +3301,12 @@
   ],
   "stance": {
     "tw": {
-      "label": "中性偏多",
-      "text": "台股短期因外資買盤與AI相關財報提振，但部分利空如台積電下跌與市場過熱引發警覺，整體呈現平衡態勢。"
+      "label": "中性偏空",
+      "text": "台股兩日暴漲後外資拋售，輝達走私與晶片管制事件引發利空，資金流動不穩，短期技術性波動明顯。"
     },
     "us": {
-      "label": "中性偏多",
-      "text": "輝達財報與政策支持強勁，AI應用與時租模式推動需求，美光雖有負面訊息，但整體AI信心仍穩健。"
+      "label": "利多",
+      "text": "美股AI投資樂觀，美光與Anthropic財報強勁，輝達出貨與時租模式受市場認可，顯示AI需求持續強勁。"
     }
   },
   "market": {
@@ -3318,7 +3322,7 @@
         3675.1
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-19 09:14（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-19 10:43（台北時間）。"
     },
     "fx": {
       "value": 33.071,
@@ -3332,60 +3336,60 @@
         33.071
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-19 09:14（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-19 10:43（台北時間）。"
     }
   },
   "sectors": [
     {
       "name": "輝達",
-      "stance": "偏多",
-      "text": "財報與政策支持強，時租模式擴張需求，短期利多顯著。"
+      "stance": "分化",
+      "text": "出貨卡關與走私案引利空，但時租模式與聽證後漲幅顯示需求穩健。"
     },
     {
       "name": "台積電",
-      "stance": "分化",
-      "text": "財報與市場動能強，但受美規制與外資賣壓影響，表現波動。"
+      "stance": "偏多",
+      "text": "財報與股價回穩，AI晶片供應鏈需求持續，受全球訂單支撐。"
     },
     {
       "name": "聯發科／博通",
       "stance": "中性",
-      "text": "無直接財報或政策事件，未見明確動能或風險。"
+      "text": "無直接事件，未見出貨或政策影響，資訊不足。"
     },
     {
       "name": "甲骨文／CoreWeave",
-      "stance": "中性偏多",
-      "text": "AI應用擴張，但未見具體財報或政策推動，影響有限。"
+      "stance": "偏多",
+      "text": "AI雲端需求強勁，相關財報與合作案顯示市場擴張中。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "多項財報與合作案強化產業信心，資金流入明顯。"
+      "text": "多項財報與合作案強化AI產業信心，資金流入明顯。"
     },
     {
       "name": "台灣中小型基金",
-      "stance": "中性",
-      "text": "無直接事件支持或風險，缺乏具體動向。"
+      "stance": "中性偏空",
+      "text": "台股暴漲後外資拋售，反映資金風險偏好轉移，缺乏明確成長支撐。"
     },
     {
       "name": "資安基金／ETF",
       "stance": "中性",
-      "text": "未見相關事件，與AI或半導體動能無直接關聯。"
+      "text": "無直接事件，未見資安政策或市場動能變化。"
     },
     {
       "name": "高股息基金／ETF",
-      "stance": "中性偏空",
-      "text": "科技股強勢下，高股息基金受資金流出影響，缺乏動能。"
+      "stance": "中性",
+      "text": "科技股強彈反映利率影響緩和，但無直接高股息資金流入訊號。"
     }
   ],
   "watchlist": [
-    "輝達時租模式擴張對AI需求的實際影響仍待觀察。",
-    "美光財報與出口管制政策對NAND需求的長期影響評估。",
-    "台積電股價波動與美規制擴張間的供需關係變化。",
-    "外資買盤與台股暴漲後的資金流向與持續性疑慮。",
-    "輝達晶片進陸與變磚機制對台灣供應鏈的實際衝擊程度。"
+    "輝達晶片出貨卡關與走私案持續影響台灣供應鏈穩定性。",
+    "美光財報降溫與NAND需求下滑可能影響AI相關股價。",
+    "台股兩日暴漲後外資拋售，反映市場風險偏好轉變。",
+    "Blue Owl與Meta合作興建資料中心，可能擴大台灣AI基礎建設。",
+    "華為拚AI晶片出貨，可能對輝達市占構成短期壓力。"
   ],
-  "market_updated_at": "2026-12-19 09:14",
-  "overview_updated_at": "2026-12-19 09:21",
+  "market_updated_at": "2026-12-19 10:43",
+  "overview_updated_at": "2026-12-19 10:45",
   "morning_report": {
     "date": "2026-12-19",
     "updated_at": "2026-12-19 07:45",
@@ -3481,7 +3485,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-19 09:14",
+    "updated_at": "2026-12-19 10:43",
     "date": "2026-12-17",
     "prev_days": 5,
     "history": [
@@ -3969,9 +3973,9 @@
     "verdict": "資金由玻璃陶瓷、其他電子、塑膠流出，轉向半導體、電腦週邊、電子通路；半導體成交占比升至 38.15%，較前5日平均增加 1.52 個百分點。",
     "source_label": "證交所類股成交量值（12/17 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-19 09:14",
+  "sector_rotation_updated_at": "2026-12-19 10:43",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-19 09:14",
+    "updated_at": "2026-12-19 10:43",
     "source_label": "12/18 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4096,7 +4100,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-19 09:14",
+  "tw_turnover_updated_at": "2026-12-19 10:43",
   "seen_events": [
     {
       "id": "rss-fa28778f30bd",
@@ -4154,20 +4158,26 @@
     },
     {
       "id": "rss-ptt-4b879c3baac3",
-      "k": "美國出口黑名單新增47個實體台灣占12筆上櫃德晉",
-      "t": "美國出口黑名單新增47個實體 台灣占12筆！上櫃德晉、優必達台灣入列",
+      "k": "美國新增出口管制台灣12筆",
+      "t": "美國新增出口管制台灣12筆",
       "d": "2026-12-19"
     },
     {
       "id": "rss-cc163fec034e",
-      "k": "美股延續漲勢投資者對AI重燃樂觀情緒",
-      "t": "美股延續漲勢，投資者對AI重燃樂觀情緒",
+      "k": "美股漲勢重燃AI投資樂觀",
+      "t": "美股漲勢重燃AI投資樂觀",
       "d": "2026-12-19"
     },
     {
       "id": "rss-2892ff19094e",
-      "k": "美商務部長出席聽證會限制晶片輸華卸責財長",
-      "t": "美商務部長出席聽證會 限制晶片輸華卸責財長",
+      "k": "美商務部長卸責財長限制晶片輸華",
+      "t": "美商務部長卸責財長限制晶片輸華",
+      "d": "2026-12-19"
+    },
+    {
+      "id": "rss-ptt-f57e5b0f17fc",
+      "k": "AIT密電曝光台灣成輝達AI晶片走私樞紐已是規模",
+      "t": "AIT密電曝光！台灣成輝達AI晶片走私樞紐已是規模等級",
       "d": "2026-12-19"
     },
     {
@@ -4762,6 +4772,12 @@
       "id": "rss-9bc5f597c539",
       "k": "鴻海集團衝刺業績多路進擊",
       "t": "鴻海集團衝刺業績 多路進擊",
+      "d": "2026-12-18"
+    },
+    {
+      "id": "rss-90443ba9fa9a",
+      "k": "衝刺明年IPOOpenAI招聘PR職位瞄準散戶",
+      "t": "衝刺明年IPO OpenAI招聘PR職位瞄準散戶",
       "d": "2026-12-18"
     },
     {
