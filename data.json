@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 17:36",
+  "updated_at": "2026-12-19 18:13",
   "range": {
     "start": "2026/12/15",
     "end": "2026/12/19"
@@ -14,6 +14,41 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-ptt-13b65ee5c1f1",
+      "date": "2026-12-19",
+      "time": "17:19",
+      "added_at": "2026-12-19 18:13",
+      "title": "輝達推以租代售模式五年現值增2.17倍",
+      "summary": "輝達 (NVDA-US) 執行長黃仁勳為防堵人工智慧 (AI) 晶片遭違規轉運，提出保留設備所有權的新商業模式。華爾街投行伯恩斯坦 (Bernstein) 最新試算顯示，若輝達改採出租. GPU 的方式與雲端業者分潤，五年自由現金流現值可達直接出售硬體稅後貢獻利潤的. 2.17",
+      "rationale": "以租代售擴大收入與回報，提升長期利潤潛力，未經證實",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [
+        "輝達"
+      ],
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6698443",
+      "ptt_push": "55",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-0350134f9a1e",
+      "date": "2026-12-19",
+      "time": "07:15",
+      "added_at": "2026-12-19 18:13",
+      "title": "盧特尼克技壓全場輝達AI警報解除",
+      "summary": "風評：盧特尼克「技壓全場」，輝達與AI警報解除？ | 主筆室 | 評論",
+      "rationale": "僅為評論性內容，無實質產業影響，未經證實",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "輝達"
+      ],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5SzItNkNrTzBlS0tzdEc2Sm8yZDJrR0NLSDVpWGdrQnRfS1Y2aTh5SmZ6TWJEYldUWUFCa0tITWk5dXdyNVpfTVZlbzZ0Zw?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-eed8a1af17b1",
       "date": "2026-12-19",
@@ -904,21 +939,6 @@
       ],
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9McXhyNS1oakJxOHJNbXZpNk40aUVtUEpKVWVpODBlV083d2hibGdRNnZQa3MyczlBVUFtME43cEZWODF3TDl0TGQxOGdsZE0?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-6e751f275101",
-      "date": "2026-12-18",
-      "time": "03:07",
-      "added_at": "2026-12-18 19:59",
-      "title": "歐洲加息因能源衝擊升通脹預期",
-      "summary": "受伊朗戰爭能源衝擊拖累，歐洲央行上調明年通脹預期並實施年內第三次加息",
-      "rationale": "高利率增加企業成本，不利AI設備投資與擴產",
-      "category": "重大政治人物與政策",
-      "score": -0.8,
-      "companies": [],
-      "source": "Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYMnZhOFJabGt3OHlUSzFwckdWZzV5dXRIelltLVotQVoxOGkxTkNpcmk2WG82UFVlMWtmV3lMVFZ5VWtnZEJlMnlzekFPUUs3anRmZEh6RVdjck1k?oc=5",
       "judged_by": "model"
     },
     {
@@ -2813,23 +2833,6 @@
       "judged_by": "muse"
     },
     {
-      "id": "rss-8ff03a367e0a",
-      "date": "2026-12-16",
-      "time": "03:33",
-      "added_at": "2026-12-16 21:52",
-      "title": "AI大廠財報亮麗輝達出口生變牽動台廠",
-      "summary": "TWA00 加權指數- AI大廠財報亮麗，輝達出口生變牽動台廠- 股市爆料同學會",
-      "rationale": "大廠財報亮麗顯示需求強勁，輝達出口變動影響台廠，屬利多，未經證實。",
-      "category": "財報與資金流",
-      "score": 0.5,
-      "companies": [
-        "輝達"
-      ],
-      "source": "CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xZmUwemp0RWFuWG5LLXdaNlVJcUYyOFpYWWdlUWsydktGMFlxU0hUUEZueUJyVktpa3VOYUhwRmVra3RlRTJjOTNYRVBwV1U2enVzTTRSWXo?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-2527d0514746",
       "date": "2026-12-16",
       "time": "19:31",
@@ -4266,8 +4269,20 @@
     },
     {
       "id": "rss-eed8a1af17b1",
-      "k": "AI算力帶動散熱需求北科大與產業共探智慧冷卻生活",
-      "t": "AI算力帶動散熱需求北科大與產業共探智慧冷卻| 生活",
+      "k": "AI算力帶動散熱需求北科大共探智慧冷卻",
+      "t": "AI算力帶動散熱需求北科大共探智慧冷卻",
+      "d": "2026-12-19"
+    },
+    {
+      "id": "rss-ptt-13b65ee5c1f1",
+      "k": "輝達不賣晶片反而更賺伯恩斯坦揭以租代售暴利潛力",
+      "t": "輝達不賣晶片反而更賺？伯恩斯坦揭「以租代售」暴利潛力",
+      "d": "2026-12-19"
+    },
+    {
+      "id": "rss-0350134f9a1e",
+      "k": "風評盧特尼克技壓全場輝達與AI警報解除主筆室評論",
+      "t": "風評：盧特尼克「技壓全場」，輝達與AI警報解除？ | 主筆室 | 評論",
       "d": "2026-12-19"
     },
     {
