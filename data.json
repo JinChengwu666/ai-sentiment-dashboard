@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 14:47",
+  "updated_at": "2026-12-19 15:36",
   "range": {
     "start": "2026/12/15",
     "end": "2026/12/19"
@@ -14,6 +14,21 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-9cbaa2b4cfc9",
+      "date": "2026-12-19",
+      "time": "14:46",
+      "added_at": "2026-12-19 15:36",
+      "title": "伊朗戰爭威脅海灣 美收緊石油制裁",
+      "summary": "伊朗戰爭威脅海灣復甦，美國收緊石油制裁 作者 Investing.com Investing.com 香港",
+      "rationale": "無直接影響AI產業，未經證實",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "股市報價& 財經新聞",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LOGxsQVN2RUU2Y2dwVDdzczA0NE1NSzlxUGNhbmJtTkxPbEVGMjNBRDFUcTFSZ3VIc0s2TU9yeXEtMDFBQ2RNcHYzcXczQVFZYzd5eV9lYmotYlVzSlBHTGlzbHVaYXJLV2c?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-ptt-526531e2daab",
       "date": "2026-12-19",
@@ -1868,21 +1883,6 @@
       ],
       "source": "永豐金證券",
       "url": "https://news.google.com/rss/articles/CBMiogVBVV95cUxPaUtHODhZa0I0ZHhGOE5wdUJaVU9vNUhiejhwel9rS3ZhcmdZamppVVZjYjRuRjVlbl94MFpwOXhaNDF4bEdtYVQwU0cyUmpDQzBOV2p5b3N6S25qRmxlWXZpekszV2RXQzZhd2stTHNsaVN5MDhyX2hxY2pXWVJyM0lIZzZKSWJkX1ZfVkE4WmczU3NybUdqeXVPRmVwWnZtUm9ldFZ3eWdHbTdWX2J1WFpXX2VhSTU4czd1WTVJc1R5WGlueFA4TWM0MGQ3ZmlXbVpNdmFmNVZra3NxUHlvcnZsdDlNZjRTdWNWODlkbUNXRGZLdEhRdE5nT210d0ZkYmtQczM3NWZLQ19wNTdFVXBPUjdvMG5tQjY4bExOX05GbllObnZCZkRWZnF2eURDQUVQakgwS3htLTdTNDV2MG1GWWhQWEJjaFBycER2cExUa3lVNFBJdXBWODlOS0pWM1ptMV9WSDJnT1F4Ylpxb2l1dURjT1o0RXg5RWJZRnZzdTFFak9kZWVUTHpRcUsyS2pVS1pCYWRIUXlIUTNyMXBtNi1XeFBBUzg4NlgyZkl4UXMtZ2JHYlRiM2Jybmo0cVJnLUNwcFhtMWlWbXA1YUNpTDVXajY4cjRUYjJIQ05jc2lnN3U4TzJpVEx2YmRkN2JjemFQalh0VW1KMDBGQ2NHaEdvNFl3Umc2eWFLd3F6Zl9XeWdNZVRrUk9aV2xRVERjUkx0eXFidjVHc29hTmF0T3phYU9GUlBTeGFmdHF2cThoQmlCeExocUdmdUEyWTNacW5yWFNtUTRsSTF5bFY0NWNiRFdNbXlMV1hyUG1aR3FTZGRZbTJaTENkZjhLUXhrRzVHdXBKNHZKbUdTbTEtV2VCRzNJVDRnQzVEZEdPQQ?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-48ec298ec55a",
-      "date": "2026-12-17",
-      "time": "16:05",
-      "added_at": "2026-12-18 19:20",
-      "title": "AI投資放緩利多債市",
-      "summary": "LPL金融：AI投資放緩或利多債市，中期美債有望受益",
-      "rationale": "AI投資減緩反映市場資金流出，利空AI產業與相關股",
-      "category": "財報與資金流",
-      "score": -0.5,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvZUZRUlRYVnhPcmFZb1EtSjhCNWNQVndIYjQ2akZGOS1tSnhfYUJZVkQza0VsY1UtMkxSTFRmSVQwX3JaUUplS2gteTlJMVk?oc=5",
       "judged_by": "model"
     },
     {
@@ -4236,8 +4236,14 @@
     },
     {
       "id": "rss-ptt-526531e2daab",
-      "k": "散戶財富高度綁定AI股摩根大通示警一旦熱潮消退美",
-      "t": "散戶財富高度綁定AI股？摩根大通示警：一旦熱潮消退，美國整體經濟恐受衝擊",
+      "k": "散戶財富綁定AI股摩根示警熱潮風險",
+      "t": "散戶財富綁定AI股摩根示警熱潮風險",
+      "d": "2026-12-19"
+    },
+    {
+      "id": "rss-9cbaa2b4cfc9",
+      "k": "伊朗戰爭威脅海灣復甦美國收緊石油制裁作者Inve",
+      "t": "伊朗戰爭威脅海灣復甦，美國收緊石油制裁 作者 Investing.com - Investing.com 香港",
       "d": "2026-12-19"
     },
     {
