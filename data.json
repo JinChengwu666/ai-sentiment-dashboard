@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19 11:22",
+  "updated_at": "2026-12-19 12:05",
   "range": {
     "start": "2026/12/15",
     "end": "2026/12/19"
   },
-  "headline": "美股AI信心回穩，但晶片管制與出貨風險帶來市場擔憂",
+  "headline": "美對台晶片政策微調與AI財報強勁，市場呈偏多格局",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,21 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-f05286d1706d",
+      "date": "2026-12-19",
+      "time": "11:40",
+      "added_at": "2026-12-19 12:05",
+      "title": "川普稱台產晶片為中國製造 美方澄清政策不變",
+      "summary": "川普把台灣生產的晶片說成「中國製造」 美方澄清：對台及半導體政策沒變",
+      "rationale": "美方強調政策不變，但言論可能引發出口管制疑慮，屬輕度利空",
+      "category": "重大政治人物與政策",
+      "score": 0.1,
+      "companies": [],
+      "source": "Newtalk新聞",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oOTduRDV6Q2UyQkhJc0pIX3NHTWJqZFRJZFdaSGtUWUZxdEZpNjhnUEt5aW8zZl83Zzk4cE1fVUhNc3Nid3Y4a3JGRXA4S18tUWdtYTZiTmpCT00?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-57f36ab1604e",
       "date": "2026-12-19",
@@ -2238,21 +2253,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-dbbfff5947d8",
-      "date": "2026-12-17",
-      "time": "18:17",
-      "added_at": "2026-12-17 19:00",
-      "title": "美國禁令經部爭取便捷",
-      "summary": "美國量子、半導體禁令 經部向美方爭取便捷",
-      "rationale": "半導體禁令升級，影響供應鏈，未經證實爭取成效，利空產業",
-      "category": "重大政治人物與政策",
-      "score": -0.5,
-      "companies": [],
-      "source": "Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNUFVSbFZaY3lCYVN4V211dUdvQ2N0SXBYM1I0R3VlU0VUaVktMU9XSnBaMnF4OU80ajZMWkVna0k5UUl6c0RVbXFMcTNuc3dWYnhXdFFVOWlKUTNoTkMyUXhvek5WM2tnRUtic3hzbTlEbEE2RnFXM3ZUZ25RelVsWHc4R1U5elV5Zi1jZ3ZHN01nd2pDR3c4ejZ6V2dmTTNjS0RrNXlGdkVOcUNrX1FQd2l0QnVoa2tUWTMzTjVxOTRQY1lLZWJUeEhoTmlvUUJZZmZYUWhqUEpra3ZLV2pteWMyTTdnd1ZQRTE2SDQ0dkFxQmpRSXozaUdOUV9HOTRPYURWTHZnaHZ6LW43eUtuS2JTcjJZSTlpbWdENWlVOXBmLTdCeGx6MnZHM0FYZw?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ff95668913c8",
       "date": "2026-12-17",
       "time": "01:33",
@@ -3301,12 +3301,12 @@
   ],
   "stance": {
     "tw": {
-      "label": "中性偏空",
-      "text": "台股兩日暴漲後外資拋售，輝達走私與晶片管制事件引發利空，資金流動不穩，短期技術性波動明顯。"
+      "label": "利多",
+      "text": "台積電與AI相關財報表現強勁，台股資金回流，顯示市場對台灣科技產業信心穩健。"
     },
     "us": {
-      "label": "利多",
-      "text": "美股AI投資樂觀，美光與Anthropic財報強勁，輝達出貨與時租模式受市場認可，顯示AI需求持續強勁。"
+      "label": "中性偏多",
+      "text": "美國出口管制與財報數據互有衝突，但AI投資樂觀情緒持續，整體偏多但有風險因素。"
     }
   },
   "market": {
@@ -3322,7 +3322,7 @@
         3675.1
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-19 10:43（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-19 12:05（台北時間）。"
     },
     "fx": {
       "value": 33.071,
@@ -3336,60 +3336,60 @@
         33.071
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-19 10:43（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-19 12:05（台北時間）。"
     }
   },
   "sectors": [
     {
       "name": "輝達",
-      "stance": "分化",
-      "text": "出貨卡關與走私案引利空，但時租模式與聽證後漲幅顯示需求穩健。"
+      "stance": "相對偏多",
+      "text": "輝達財報與出貨數據強勁，時租模式推動需求，市場信心回穩。"
     },
     {
       "name": "台積電",
       "stance": "偏多",
-      "text": "財報與股價回穩，AI晶片供應鏈需求持續，受全球訂單支撐。"
+      "text": "台積電財報與股價上揚，AI晶片需求持續，反映供應鏈穩健。"
     },
     {
       "name": "聯發科／博通",
       "stance": "中性",
-      "text": "無直接事件，未見出貨或政策影響，資訊不足。"
+      "text": "無直接財報或政策影響，資訊有限，未顯著動向。"
     },
     {
       "name": "甲骨文／CoreWeave",
-      "stance": "偏多",
-      "text": "AI雲端需求強勁，相關財報與合作案顯示市場擴張中。"
+      "stance": "中性偏多",
+      "text": "AI雲端需求成長，但無具體財報或政策支持，影響有限。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "多項財報與合作案強化AI產業信心，資金流入明顯。"
+      "text": "多項AI財報與資金流入，反映產業整體成長動能強。"
     },
     {
       "name": "台灣中小型基金",
-      "stance": "中性偏空",
-      "text": "台股暴漲後外資拋售，反映資金風險偏好轉移，缺乏明確成長支撐。"
+      "stance": "中性",
+      "text": "資金流動偏於外資，無明顯中小基金參與跡象。"
     },
     {
       "name": "資安基金／ETF",
       "stance": "中性",
-      "text": "無直接事件，未見資安政策或市場動能變化。"
+      "text": "無相關事件觸發，資安議題未被提及。"
     },
     {
       "name": "高股息基金／ETF",
-      "stance": "中性",
-      "text": "科技股強彈反映利率影響緩和，但無直接高股息資金流入訊號。"
+      "stance": "中性偏空",
+      "text": "科技股強勢導致高股息基金受壓，資金轉向成長型。"
     }
   ],
   "watchlist": [
-    "輝達晶片出貨卡關與走私案持續影響台灣供應鏈穩定性。",
-    "美光財報降溫與NAND需求下滑可能影響AI相關股價。",
-    "台股兩日暴漲後外資拋售，反映市場風險偏好轉變。",
-    "Blue Owl與Meta合作興建資料中心，可能擴大台灣AI基礎建設。",
-    "華為拚AI晶片出貨，可能對輝達市占構成短期壓力。"
+    "輝達出貨卡關與新規影響持續觀察，經銷商採購延長反映需求不穩。",
+    "美光財報與需求降溫引發市場擔憂，NAND需求變化需進一步確認。",
+    "台積電股價上漲與AI晶片訂單增加，顯示供應鏈景氣仍強。",
+    "台灣中小型基金資金流向不明，需關注外資買盤動向。",
+    "美國出口管制擴張可能影響台灣晶片供應，但尚未有實質執行。"
   ],
-  "market_updated_at": "2026-12-19 10:43",
-  "overview_updated_at": "2026-12-19 10:45",
+  "market_updated_at": "2026-12-19 12:05",
+  "overview_updated_at": "2026-12-19 12:09",
   "morning_report": {
     "date": "2026-12-19",
     "updated_at": "2026-12-19 07:45",
@@ -3485,7 +3485,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-19 10:43",
+    "updated_at": "2026-12-19 12:05",
     "date": "2026-12-17",
     "prev_days": 5,
     "history": [
@@ -3973,9 +3973,9 @@
     "verdict": "資金由玻璃陶瓷、其他電子、塑膠流出，轉向半導體、電腦週邊、電子通路；半導體成交占比升至 38.15%，較前5日平均增加 1.52 個百分點。",
     "source_label": "證交所類股成交量值（12/17 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-19 10:43",
+  "sector_rotation_updated_at": "2026-12-19 12:05",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-19 10:43",
+    "updated_at": "2026-12-19 12:05",
     "source_label": "12/18 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4100,7 +4100,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-19 10:43",
+  "tw_turnover_updated_at": "2026-12-19 12:05",
   "seen_events": [
     {
       "id": "rss-fa28778f30bd",
@@ -4182,8 +4182,14 @@
     },
     {
       "id": "rss-57f36ab1604e",
-      "k": "川普政府同意擴大關稅退款小型進口商終於入列可望追",
-      "t": "川普政府同意擴大關稅退款！小型進口商終於入列 可望追回最高300億美元",
+      "k": "川普擴大關稅退款小型進口商追回300億",
+      "t": "川普擴大關稅退款 小型進口商追回300億",
+      "d": "2026-12-19"
+    },
+    {
+      "id": "rss-f05286d1706d",
+      "k": "川普把台灣生產的晶片說成中國製造美方澄清對台及半",
+      "t": "川普把台灣生產的晶片說成「中國製造」 美方澄清：對台及半導體政策沒變",
       "d": "2026-12-19"
     },
     {
