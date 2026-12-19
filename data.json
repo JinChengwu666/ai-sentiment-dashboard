@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 23:14",
+  "updated_at": "2026-12-19 23:53",
   "range": {
     "start": "2026/12/15",
     "end": "2026/12/19"
@@ -513,18 +513,20 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-6e1a83ea2627",
+      "id": "rss-b8f75e60d0b0",
       "date": "2026-12-18",
-      "time": "15:55",
-      "added_at": "2026-12-19 23:13",
-      "title": "台股現金股利預期達4.8兆元",
-      "summary": "升息半碼台股免驚？劉宗聖看後市「審慎樂觀」 2027年現金股利上看4.8兆元",
-      "rationale": "現金股利預期提升反映市場信心，利多相關股票",
-      "category": "各國金融體系",
-      "score": 0.2,
-      "companies": [],
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yb3c0RDRfQ0Z2QmItTHFBdVh4dXhKTzU1WU9PWDc3a0QwNXNOTEtmdlFHWlBrY0VzYVFocmg1ajBnSDg5RGVyakhUNjZfRUVrN3FKRTVVbmlTQlhyUlNqczBnUzM?oc=5",
+      "time": "16:00",
+      "added_at": "2026-12-19 23:53",
+      "title": "外資買超台積電撐大盤",
+      "summary": "外資連賣7天終回頭！台積電買超2,186張 成交值奪冠、撐起大盤325點",
+      "rationale": "外資買超台積電買超2186張，帶動大盤上漲325點，反映資金回流與市場信心恢復",
+      "category": "財報與資金流",
+      "score": 1.1,
+      "companies": [
+        "台積電"
+      ],
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrS2Jvbjlma3pyS3NFZDZYT3czZnFFbXlwZ29rVGZVclQ0Rm85MjFrOWs0bWxGdWVoNXVEUHM4RnhHZVNTRUpBT2sxT0ZSbmZPNE00dVdqRHlJUdIBX0FVX3lxTFAzM2RaUy1kY2pYS0tZNXdhZVlTZUNHck93TE5YZXY2Q3RWUjdxLVJTdHNJVTItWm0xYVktZ3BsQmlmWDlQZkxOTUZvWHdMY3hSZWxlODRhUkJJM1JXV09R?oc=5",
       "judged_by": "model"
     },
     {
@@ -3337,7 +3339,7 @@
         3677.9
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-19 22:41（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-19 23:53（台北時間）。"
     },
     "fx": {
       "value": 33.071,
@@ -3351,7 +3353,7 @@
         33.071
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-19 22:41（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-19 23:53（台北時間）。"
     }
   },
   "sectors": [
@@ -3403,7 +3405,7 @@
     "後量子密碼政策受關注，資安供應鏈將成台灣科技投資新方向。",
     "Anthropic與Claude競爭加劇，顯示AI大模型市場競爭持續加熱。"
   ],
-  "market_updated_at": "2026-12-19 22:41",
+  "market_updated_at": "2026-12-19 23:53",
   "overview_updated_at": "2026-12-19 23:18",
   "morning_report": {
     "date": "2026-12-19",
@@ -3500,7 +3502,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-19 22:41",
+    "updated_at": "2026-12-19 23:53",
     "date": "2026-12-17",
     "prev_days": 5,
     "history": [
@@ -3988,9 +3990,9 @@
     "verdict": "資金由玻璃陶瓷、其他電子、塑膠流出，轉向半導體、電腦週邊、電子通路；半導體成交占比升至 38.15%，較前5日平均增加 1.52 個百分點。",
     "source_label": "證交所類股成交量值（12/17 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-19 22:41",
+  "sector_rotation_updated_at": "2026-12-19 23:53",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-19 22:41",
+    "updated_at": "2026-12-19 23:53",
     "source_label": "12/18 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4115,7 +4117,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-19 22:41",
+  "tw_turnover_updated_at": "2026-12-19 23:53",
   "seen_events": [
     {
       "id": "rss-fa28778f30bd",
@@ -4317,8 +4319,8 @@
     },
     {
       "id": "rss-b54ded221716",
-      "k": "AI紅利才寫到第1章前達拉斯Fed總裁聯準會得先",
-      "t": "AI紅利才寫到第1章！前達拉斯Fed總裁：聯準會得先打通膨",
+      "k": "前達拉斯Fed總裁稱聯準會需打通AI紅利膨脹",
+      "t": "前達拉斯Fed總裁稱聯準會需打通AI紅利膨脹",
       "d": "2026-12-19"
     },
     {
@@ -4949,6 +4951,12 @@
       "id": "rss-6e1a83ea2627",
       "k": "升息半碼台股免驚劉宗聖看後市審慎樂觀2027年現",
       "t": "升息半碼台股免驚？劉宗聖看後市「審慎樂觀」 2027年現金股利上看4.8兆元",
+      "d": "2026-12-18"
+    },
+    {
+      "id": "rss-b8f75e60d0b0",
+      "k": "外資連賣7天終回頭台積電買超2186張成交值奪冠",
+      "t": "外資連賣7天終回頭！台積電買超2,186張 成交值奪冠、撐起大盤325點",
       "d": "2026-12-18"
     },
     {
