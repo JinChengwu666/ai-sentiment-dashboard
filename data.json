@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19 22:41",
+  "updated_at": "2026-12-19 23:14",
   "range": {
     "start": "2026/12/15",
     "end": "2026/12/19"
   },
-  "headline": "AI財報與政策議題交織，資金流動偏多但地緣與規制風險顯現",
+  "headline": "AI算力需求強勁，資金流入新創與晶片供應鏈，但政策與出貨風險局部壓制市場。",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,21 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-b54ded221716",
+      "date": "2026-12-19",
+      "time": "02:52",
+      "added_at": "2026-12-19 23:13",
+      "title": "前達拉斯Fed總裁稱聯準會需打通AI紅利膨脹",
+      "summary": "AI紅利才寫到第1章！前達拉斯Fed總裁：聯準會得先打通膨",
+      "rationale": "AI紅利擴張需聯準會政策配合，未經證實",
+      "category": "各國金融體系",
+      "score": 0.1,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFcWMwZzk5R3VhR2JtbG9haGdmbWs3VDNjNE1fWWNqZWlvS3p1enhGVDV6TU43Rmp1T3plRDQwSjI3T3JfVk5sbFBhTzRqZUU?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-11c771151667",
       "date": "2026-12-19",
@@ -495,6 +510,21 @@
       ],
       "source": "BigGo 財經",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBGX3MyS2ZfbFd5WVhpZVpKYkRuUHhqazhMaVdpUVkwemZMc185a2VJOFgxRV9OVEphc05selo5RndscE94N254RGpiYmlhNDhUQWVaYXZmNDNJdnFuVkxSUzEycw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-6e1a83ea2627",
+      "date": "2026-12-18",
+      "time": "15:55",
+      "added_at": "2026-12-19 23:13",
+      "title": "台股現金股利預期達4.8兆元",
+      "summary": "升息半碼台股免驚？劉宗聖看後市「審慎樂觀」 2027年現金股利上看4.8兆元",
+      "rationale": "現金股利預期提升反映市場信心，利多相關股票",
+      "category": "各國金融體系",
+      "score": 0.2,
+      "companies": [],
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yb3c0RDRfQ0Z2QmItTHFBdVh4dXhKTzU1WU9PWDc3a0QwNXNOTEtmdlFHWlBrY0VzYVFocmg1ajBnSDg5RGVyakhUNjZfRUVrN3FKRTVVbmlTQlhyUlNqczBnUzM?oc=5",
       "judged_by": "model"
     },
     {
@@ -2336,21 +2366,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-2b777381ceec",
-      "date": "2026-12-17",
-      "time": "18:50",
-      "added_at": "2026-12-17 19:00",
-      "title": "全球AI伺服器兩年成長逾15％ 電力融資成關鍵",
-      "summary": "全球AI伺服器預估連2年成長逾15％ 專家揭：電力與融資成關鍵變數",
-      "rationale": "AI伺服器成長預估明確，電力與融資為關鍵變數，利多產業擴張",
-      "category": "AI 資料中心建設",
-      "score": 0.8,
-      "companies": [],
-      "source": "自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LczgxTHVDMGtHVTg4b3U3VE9ZMWlmYW1fX2xEV0lQMHBMWGlTb2NHcVUzOXZsdTRfcDNPWkJhQUxHZXBPNVNPbzdDa1piR1RacTI5VEt6cUdVd1lrdmdz0gFkQVVfeXFMTS1BcGVRMk1ZNjY1d05QVjdzOGNSbGEzbWljY1BfSHZyX1hYN1kyV2FZVEszTnVsMFpVLW92dVg4Wk0yRE1ScTZSRjcxQUxVUDVVUUpFZUVEdkNUcG1nWEFFMV93Vw?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ff95668913c8",
       "date": "2026-12-17",
       "time": "01:33",
@@ -2902,20 +2917,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-b223c3af9594",
-      "date": "2026-12-16",
-      "time": "17:59",
-      "added_at": "2026-12-16 19:21",
-      "title": "G20、川習會與Fed升息牽動全球市場",
-      "summary": "富蘭克林指出，G20、川習會與 Fed 升息動向牽動全球市場，投資進入「新平衡」。",
-      "rationale": "偏空。Fed 升息壓力與川習會不確定性同時存在，壓抑風險資產評價，AI 股對利率尤其敏感。",
-      "category": "各國金融體系",
-      "score": -0.7,
-      "companies": [],
-      "source": "民視財經網",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Wcm1aaWdEbGc3emFtMXNTTFdwR1Jtb2o2MkhTZnFJNFFIdHdBN24zdDZJVEdGUm5Xc1hRRzRaaS1DSjVfUExXa0NLWnVpcVJVbmZSenVrbGJTTnVJemZtMHdsemJpZw?oc=5"
-    },
-    {
       "id": "rss-9f0ef42f3878",
       "date": "2026-12-16",
       "time": "11:16",
@@ -3316,11 +3317,11 @@
   "stance": {
     "tw": {
       "label": "中性偏多",
-      "text": "台廠晶片需求因AI算力增長，但走私與管制風險影響供應鏈穩定，政策與財報雙重因素呈現平衡。"
+      "text": "台廠晶片需求因AI代理推升，但走私與出貨管制風險增加，整體影響有限。"
     },
     "us": {
       "label": "中性偏多",
-      "text": "美股AI股價回穩，輝達財報與資金流顯示利潤穩健，雖有出口管制與規制風險，整體市場信心仍強。"
+      "text": "AI投資與財報表現強勁，聯準會政策未大幅緊縮，市場信心回穩。"
     }
   },
   "market": {
@@ -3357,53 +3358,53 @@
     {
       "name": "輝達",
       "stance": "偏多",
-      "text": "財報亮眼且資金持續流入，租代售模式與出貨穩定帶動市場樂觀。"
+      "text": "財報與租賃模式表現佳，出貨受阻風險局部出現，但整體需求穩健。"
     },
     {
       "name": "台積電",
       "stance": "中性",
-      "text": "未見直接財報或需求數據，僅間接受AI算力與晶片需求影響，無明確動向。"
+      "text": "無直接財報或政策衝擊，依賴輝達與AI需求，但供應鏈風險未明確。"
     },
     {
       "name": "聯發科／博通",
       "stance": "中性偏多",
-      "text": "AI代理與雲端需求推升晶片需求，但無具體財報或訂單支持。"
+      "text": "AI代理推升晶片需求，但無具體訂單或財報支持，影響有限。"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "偏多",
-      "text": "AI算力擴張帶動雲端服務需求，相關財報與合作案顯示成長動能。"
+      "text": "AI資料中心建設擴張，雲端需求持續成長，服務與算力需求上升。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "多項財報與建設案顯示AI需求強勁，資金持續流入相關基金。"
+      "text": "AI投資推升經濟動能，多項新創與晶片需求具體出現，資金流入明顯。"
     },
     {
       "name": "台灣中小型基金",
       "stance": "分化",
-      "text": "部分資金投入AI新創，但散戶熱潮與財務風險導致投資方向不一。"
+      "text": "部分資金投入AI新創，但散戶熱潮與財務風險引發審慎態度。"
     },
     {
       "name": "資安基金／ETF",
       "stance": "偏多",
-      "text": "後量子密碼商機引發供應鏈關注，資安需求逐步上升。"
+      "text": "後量子密碼商機受政策關注，資安供應鏈需求逐漸顯現。"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "無直接利多或利空事件，股價波動與AI主軸無明顯關聯。"
+      "text": "無直接利多或利空事件，市場關注點偏移至成長型科技。"
     }
   ],
   "watchlist": [
-    "輝達晶片出貨卡關與美國新規影響供應鏈穩定性，需持續觀察經銷商採購動態。",
-    "AI算力需求持續推升，北科大智慧冷卻合作顯示技術應用深化。",
-    "美光財報需求降溫與股價跳水，可能影響後續AI晶片供應鏈動能。",
-    "後量子密碼商機引發資安供應鏈關注，台廠參與度與技術進度待觀察。",
-    "台灣成輝達晶片走私樞紐引發政策風險，需留意美方對台晶片管制動向。"
+    "輝達晶片出貨卡關與新規影響，經銷商採購延長，需觀察實際出貨狀況。",
+    "AI資料中心建設加速，台廠晶片需求與智慧冷卻技術合作進展。",
+    "美光NAND需求降溫與財報下滑，可能影響AI供應鏈整體景氣。",
+    "後量子密碼政策受關注，資安供應鏈將成台灣科技投資新方向。",
+    "Anthropic與Claude競爭加劇，顯示AI大模型市場競爭持續加熱。"
   ],
   "market_updated_at": "2026-12-19 22:41",
-  "overview_updated_at": "2026-12-19 21:31",
+  "overview_updated_at": "2026-12-19 23:18",
   "morning_report": {
     "date": "2026-12-19",
     "updated_at": "2026-12-19 07:45",
@@ -4315,6 +4316,12 @@
       "d": "2026-12-19"
     },
     {
+      "id": "rss-b54ded221716",
+      "k": "AI紅利才寫到第1章前達拉斯Fed總裁聯準會得先",
+      "t": "AI紅利才寫到第1章！前達拉斯Fed總裁：聯準會得先打通膨",
+      "d": "2026-12-19"
+    },
+    {
       "id": "rss-4b5196510729",
       "k": "火燒到董事會參院要輝達董事長作證晶片走私調查升級",
       "t": "火燒到董事會！參院要輝達董事長作證 晶片走私調查升級",
@@ -4936,6 +4943,12 @@
       "id": "rss-ptt-4dc065973be6",
       "k": "外資買超台股買台積電調節聯電塑電",
       "t": "外資買超台股買台積電調節聯電塑電",
+      "d": "2026-12-18"
+    },
+    {
+      "id": "rss-6e1a83ea2627",
+      "k": "升息半碼台股免驚劉宗聖看後市審慎樂觀2027年現",
+      "t": "升息半碼台股免驚？劉宗聖看後市「審慎樂觀」 2027年現金股利上看4.8兆元",
       "d": "2026-12-18"
     },
     {
