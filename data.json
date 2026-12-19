@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 10:43",
+  "updated_at": "2026-12-19 11:22",
   "range": {
     "start": "2026/12/15",
     "end": "2026/12/19"
@@ -14,6 +14,21 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-57f36ab1604e",
+      "date": "2026-12-19",
+      "time": "08:00",
+      "added_at": "2026-12-19 11:21",
+      "title": "川普擴大關稅退款 小型進口商追回300億",
+      "summary": "川普政府同意擴大關稅退款！小型進口商終於入列 可望追回最高300億美元",
+      "rationale": "進口商獲退款可能降低全球供應鏈成本，但未明確涉及AI產業，且關稅退款屬一般性政策，對AI產業影響有限，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -0.8,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51dm1HN25nVkxIVC1ETWZjVDkyS3FNZjdCalluUENFM0oxY0xsLUk5WDZWeHEwbFhUZ3JEOVhnTFFZY3QzaXJfaENnTldnVlE?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-ptt-f57e5b0f17fc",
       "date": "2026-12-19",
@@ -2704,21 +2719,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-ff895913468a",
-      "date": "2026-12-16",
-      "time": "19:56",
-      "added_at": "2026-12-17 00:53",
-      "title": "全球升息預期升溫加劇AI前景疑慮",
-      "summary": "全球升息預期升溫加劇AI前景疑慮 歐亞股市多數走跌",
-      "rationale": "升息預期升溫壓縮企業投資，不利AI產業發展",
-      "category": "各國金融體系",
-      "score": -1.0,
-      "companies": [],
-      "source": "民視新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUTXBiZktzYXpEdG9Jd0hSQ3ZJaGhWQ0FvbmY1WkFrSjljRFZiSndELTNfemZGbTZwVy1qQ3hjNWVPTllKWDNFdDc1aExPQXlsalJVY2xSN0xod1dobGh4Tg?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-5b8976ed7f68",
       "date": "2026-12-16",
       "time": "02:22",
@@ -4176,8 +4176,14 @@
     },
     {
       "id": "rss-ptt-f57e5b0f17fc",
-      "k": "AIT密電曝光台灣成輝達AI晶片走私樞紐已是規模",
-      "t": "AIT密電曝光！台灣成輝達AI晶片走私樞紐已是規模等級",
+      "k": "台灣成輝達AI晶片走私樞紐規模等級",
+      "t": "台灣成輝達AI晶片走私樞紐規模等級",
+      "d": "2026-12-19"
+    },
+    {
+      "id": "rss-57f36ab1604e",
+      "k": "川普政府同意擴大關稅退款小型進口商終於入列可望追",
+      "t": "川普政府同意擴大關稅退款！小型進口商終於入列 可望追回最高300億美元",
       "d": "2026-12-19"
     },
     {
@@ -4771,13 +4777,13 @@
     {
       "id": "rss-9bc5f597c539",
       "k": "鴻海集團衝刺業績多路進擊",
-      "t": "鴻海集團衝刺業績 多路進擊",
+      "t": "鴻海集團衝刺業績多路進擊",
       "d": "2026-12-18"
     },
     {
       "id": "rss-90443ba9fa9a",
-      "k": "衝刺明年IPOOpenAI招聘PR職位瞄準散戶",
-      "t": "衝刺明年IPO OpenAI招聘PR職位瞄準散戶",
+      "k": "OpenAI招聘PR職位瞄準散戶",
+      "t": "OpenAI招聘PR職位瞄準散戶",
       "d": "2026-12-18"
     },
     {
