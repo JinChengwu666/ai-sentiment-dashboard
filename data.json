@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19 19:21",
+  "updated_at": "2026-12-19 19:54",
   "range": {
     "start": "2026/12/15",
     "end": "2026/12/19"
   },
-  "headline": "AI算力需求增強，但政策與供應鏈風險凸顯，市場呈現偏多與偏空並存",
+  "headline": "AI算力需求強勁，但政策與供應鏈風險仍存，市場信心局部受壓",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,23 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-a5c3fd25114c",
+      "date": "2026-12-19",
+      "time": "17:19",
+      "added_at": "2026-12-19 19:54",
+      "title": "輝達轉租晶片獲利創新高",
+      "summary": "[新聞] 輝達不賣晶片反而更賺？伯恩斯坦揭「以租- 看板 Stock",
+      "rationale": "轉租模式提升營收與利潤，反映AI晶片需求強勁",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [
+        "輝達"
+      ],
+      "source": "ptt.cc",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80LWRiTWJULVVHTFZmbFZxa2p6VVdkY2E1UjlYdHdyejcwMG0wUEVBUy1pcTN0TTlFQ1hkSC1FQllqX2ZkNW9HYS1EODBKZUZNZGk2YjZvVkVVeWhCWlc2RDFB?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-4b929015238f",
       "date": "2026-12-19",
@@ -1205,23 +1222,6 @@
       "companies": [],
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1hTjFiOWx3Y3pmY2licXhuSnhCUjVjV2NfV3g0ZHBUUGJNcDdCZDdrSGl6N0FrenJwdWhQQkdWT2I2TnMweUdZRUk2WmZxMFltTTNJ?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-938409a37407",
-      "date": "2026-12-18",
-      "time": "12:42",
-      "added_at": "2026-12-18 14:12",
-      "title": "鴻海晶片失竊案影響有限",
-      "summary": "鴻佰爆晶片失竊案 法人評估鴻海營運影響有限、長線仍看好",
-      "rationale": "晶片失竊屬個案，法人評估營運影響有限，未經證實",
-      "category": "財報與資金流",
-      "score": 0.1,
-      "companies": [
-        "鴻海"
-      ],
-      "source": "經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54VHNPdlEya2g0YnRPdUpKRHlnZXA3S3NXV2RtcWtFcHVyOVV6N0xiS09IdmZNeXIxSGFrazJPbHNXcVd3Z043NVNCbDhIelF1UTQzSTBIbnRIZ9IBX0FVX3lxTFBMTmhkbi1pbEF5UzJ6VVBaeFpudHkzUFFNdHhZdGdOMjkwMk9oTWJPWFpQa0lmM25PeGVQZ2ZpWThhSXZNeEVnWXJ2cERiM3R2NUgzYXRfMkhsMEtfb1JR?oc=5",
       "judged_by": "model"
     },
     {
@@ -3317,11 +3317,11 @@
   "stance": {
     "tw": {
       "label": "中性偏多",
-      "text": "AI投資推升經濟動能，台廠獲關注，但晶片走私與政策爭議持續，影響尚未完全明朗"
+      "text": "AI投資推升經濟動能，台廠獲關注，但走私與管制風險影響供應鏈穩定性"
     },
     "us": {
       "label": "中性偏多",
-      "text": "美股AI信心回穩，算力需求與財報表現強勁，雖有出口管制，整體市場仍顯樂觀"
+      "text": "美股AI信心回穩，美光財報亮眼，但出口管制與財政政策帶來短期波動"
     }
   },
   "market": {
@@ -3337,7 +3337,7 @@
         3677.9
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-19 18:53（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-19 19:54（台北時間）。"
     },
     "fx": {
       "value": 33.071,
@@ -3351,60 +3351,60 @@
         33.071
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-19 18:53（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-19 19:54（台北時間）。"
     }
   },
   "sectors": [
     {
       "name": "輝達",
       "stance": "分化",
-      "text": "AI需求強勁，但出貨卡關與走私爭議影響利多評價"
+      "text": "財報利潤穩健，但出貨卡關與走私爭議拖累市場情緒"
     },
     {
       "name": "台積電",
       "stance": "偏空",
-      "text": "財報與市場表現疲弱，受美光與輝達動能影響"
+      "text": "受美光財報與晶片管制影響，股價走低，需求面受壓"
     },
     {
       "name": "聯發科／博通",
       "stance": "中性",
-      "text": "無直接事件，未見明顯利多或利空支持"
+      "text": "無直接事件，AI需求增長但未見具體訂單或政策支持"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "偏多",
-      "text": "AI代理與雲端需求推動，相關服務需求上升"
+      "text": "AI代理與雲端需求推升，相關服務與算力需求持續成長"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "AI算力需求與財報強勁，推動基金配置趨熱"
+      "text": "AI算力需求強勁，多項合作與技術探討持續推動產業發展"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性偏多",
-      "text": "資金流入AI股，但散戶熱潮受警示，風險仍存"
+      "text": "資金流動與AI熱潮相關，但缺乏具體資金流入數據支持"
     },
     {
       "name": "資安基金／ETF",
       "stance": "偏多",
-      "text": "後量子密碼商機受政策關注，資安供應鏈需求上升"
+      "text": "後量子密碼商機受政策關注，資安供應鏈需求逐漸顯現"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "無直接相關事件，未見明顯資金流動或政策支持"
+      "text": "無直接事件，市場資金流向AI股，股息型資產受邊緣化"
     }
   ],
   "watchlist": [
-    "輝達出貨卡關與美國新規持續影響其供應鏈穩定性",
-    "美光需求降溫與財報崩跌反映AI下游需求疲弱",
-    "台廠晶片走私爭議與美方管制加嚴引發供應鏈疑慮",
-    "華為擴張AI晶片市佔可能對輝達構成競爭壓力",
-    "後量子密碼政策推動資安供應鏈投資機遇"
+    "輝達出貨卡關與走私爭議持續影響台廠供應鏈穩定性",
+    "美光財報降溫與NAND需求減緩對AI晶片需求形成壓力",
+    "AI資料中心建設加速，台廠晶片需求與冷卻技術合作深化",
+    "後量子密碼政策推動資安供應鏈升級，台廠獲關注",
+    "美國新增出口管制與晶片輸華限制影響台灣半導體出口"
   ],
-  "market_updated_at": "2026-12-19 18:53",
-  "overview_updated_at": "2026-12-19 18:57",
+  "market_updated_at": "2026-12-19 19:54",
+  "overview_updated_at": "2026-12-19 19:59",
   "morning_report": {
     "date": "2026-12-19",
     "updated_at": "2026-12-19 07:45",
@@ -3500,7 +3500,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-19 18:53",
+    "updated_at": "2026-12-19 19:54",
     "date": "2026-12-17",
     "prev_days": 5,
     "history": [
@@ -3988,9 +3988,9 @@
     "verdict": "資金由玻璃陶瓷、其他電子、塑膠流出，轉向半導體、電腦週邊、電子通路；半導體成交占比升至 38.15%，較前5日平均增加 1.52 個百分點。",
     "source_label": "證交所類股成交量值（12/17 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-19 18:53",
+  "sector_rotation_updated_at": "2026-12-19 19:54",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-19 18:53",
+    "updated_at": "2026-12-19 19:54",
     "source_label": "12/18 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4115,7 +4115,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-19 18:53",
+  "tw_turnover_updated_at": "2026-12-19 19:54",
   "seen_events": [
     {
       "id": "rss-fa28778f30bd",
@@ -4289,6 +4289,12 @@
       "id": "rss-4b929015238f",
       "k": "AI投資推升經濟動能GDP上調至26",
       "t": "AI投資推升經濟動能 GDP上調至2.6%",
+      "d": "2026-12-19"
+    },
+    {
+      "id": "rss-a5c3fd25114c",
+      "k": "新聞輝達不賣晶片反而更賺伯恩斯坦揭以租看板Sto",
+      "t": "[新聞] 輝達不賣晶片反而更賺？伯恩斯坦揭「以租- 看板 Stock",
       "d": "2026-12-19"
     },
     {
