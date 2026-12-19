@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19 16:58",
+  "updated_at": "2026-12-19 17:36",
   "range": {
     "start": "2026/12/15",
     "end": "2026/12/19"
   },
-  "headline": "AI資料中心需求增強，但晶片供應與政策風險持續影響市場情緒",
+  "headline": "AI算力需求強勁，但政策與供應鏈風險持續影響半導體產業表現",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,21 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-eed8a1af17b1",
+      "date": "2026-12-19",
+      "time": "15:50",
+      "added_at": "2026-12-19 17:36",
+      "title": "AI算力帶動散熱需求北科大共探智慧冷卻",
+      "summary": "AI算力帶動散熱需求北科大與產業共探智慧冷卻| 生活",
+      "rationale": "AI算力成長帶動散熱需求，產業共探智慧冷卻技術，具實際應用潛力",
+      "category": "AI 資料中心建設",
+      "score": 0.6,
+      "companies": [],
+      "source": "中央社 CNA",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04a3gzYmpmLVYxQ3FRWThoR0VJT3dSVUlyR3pyaEhFNmZXREp2UzNuZ2thR3BmdlJiNWVkYWZHQVJPaXdsSWZCczF1Z3dRekV6SGNTNk9zb1p4blBnT2xV?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-f17ebca9dc1d",
       "date": "2026-12-19",
@@ -1369,21 +1384,6 @@
       "source": "經濟日報",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LMTJSemxCSGxvcDY0dTR0QkxhMTlwdVR5QmJ2MXFGQWdWZnFpdDVSSDZzZTlsVktnaVV2cjBRTTlLVDJoS2dETVBmeFg3V3B1N3lEbkxBVzRpQdIBX0FVX3lxTFAwVHpWRXN3ZU8zWGJ1dlpoS2xBMEpEYzhLN1dJN0puUzJVdS0ya2FZMVpOT0ZpaER2YzJiQlZwRmNiMC16VVBhTU9zN3J4ckM1cVlHaGpadzJSSHVZdFJj?oc=5",
       "judged_by": "model"
-    },
-    {
-      "id": "rss-0528180fed58",
-      "date": "2026-12-18",
-      "time": "11:00",
-      "added_at": "2026-12-18 11:06",
-      "title": "美推晶片產能移台50%目標",
-      "summary": "美財長再喊台灣晶片產能搬美國！川普目標一次曝光 最高要移走50%",
-      "rationale": "偏空：美財長再喊台灣晶片產能搬往美國、目標最高移走50%，升高台廠資本支出與供應鏈外移壓力。",
-      "category": "重大政治人物與政策",
-      "score": -0.8,
-      "companies": [],
-      "source": "Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNVnMzMHlKd21YQU1Rd1ktYTJmcDdnZ0U2dWhWeHJlZ01vTVNpUlFpelpFc0kzX1FxWHJoczQwaG9KczhtYWdWZjJPVm5GdTJiNGNHdURNc0NaLWNfb2xhb2dBa243elN2MUI2QkJlamVSZ0k4OHp5R0F0djV3TlRoRHgyamdzM1Z1MVRtYTBZRkVwdnJPZjA3VW15NzNHQ2xRVnltRkFRbV9XMGFJWGVrb1Q0NmViRzZkc1hrbWFYU2lnN0paQVlIUXdFd216cHRMZlI0NVdhSk5VNzJUQ25IMnUyTnN0OGhrd2lSLWExVlhBRXlzaHFCYmdoNjUwa2xEblZJeTVmSFpIdXZ4aEptNElhdmlvX0NCazdIOXZtYU43V3BIQWlZaXV0Yl9TNkl1YzRvU19MNEdnRzJxSnlVVzlxSC1mTGNrT2FkbHR4WHlaV1dlV21IMFhWcmZ1b01QN2p4OG5wTjIxNnM2cElybmh3ZUVONEc2UHY1UkwyT3lpdVVXUGFrRWJ1X1B0LVRSMU9oSGxibGhnZw?oc=5",
-      "judged_by": "muse"
     },
     {
       "id": "rss-09f92a15df68",
@@ -3314,11 +3314,11 @@
   "stance": {
     "tw": {
       "label": "中性偏空",
-      "text": "台灣晶片走私與出口管制議題頻傳，且台廠出貨受阻，雖有AI需求成長，但政策與供應鏈風險仍為主要負面因素"
+      "text": "台廠面臨輝達走私與出貨卡關，政策爭議與財報風險增加，雖有晶片需求成長，但供應鏈受制於外部管制。"
     },
     "us": {
       "label": "中性偏多",
-      "text": "美股AI股價回穩，美光與輝達財報表現強勁，但出口管制與出貨卡關風險仍存，整體偏多但具備變數"
+      "text": "美國新增出口管制與財報表現強勁，顯示AI投資信心回穩，雖有管制風險，但整體市場仍看好AI發展。"
     }
   },
   "market": {
@@ -3334,7 +3334,7 @@
         3677.9
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-19 16:20（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-19 17:36（台北時間）。"
     },
     "fx": {
       "value": 33.071,
@@ -3348,60 +3348,60 @@
         33.071
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-19 16:20（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-19 17:36（台北時間）。"
     }
   },
   "sectors": [
     {
       "name": "輝達",
-      "stance": "分化",
-      "text": "AI需求推升股價，但出貨卡關與管制風險導致市場擔憂"
+      "stance": "偏空",
+      "text": "出貨卡關與經銷商採購延長，反映供應鏈壓力，財報與政策風險上升。"
     },
     {
       "name": "台積電",
-      "stance": "偏空",
-      "text": "受輝達出貨受阻與美規限制影響，股價下挫"
+      "stance": "中性偏空",
+      "text": "台積電股價下跌，受美規制與輝達出貨問題影響，市場信心受壓。"
     },
     {
       "name": "聯發科／博通",
       "stance": "中性",
-      "text": "無直接事件，未見明確利多或利空，影響有限"
+      "text": "無直接事件，未見利多或利空，市場關注度有限。"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "偏多",
-      "text": "AI資料中心需求成長，雲端與AI應用持續擴張"
+      "text": "AI代理與雲端需求推升，相關服務與資料中心建設持續擴張。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
-      "stance": "偏多",
-      "text": "AI資料中心建設與晶片需求強勁，帶動相關基金表現"
+      "stance": "相對偏多",
+      "text": "AI算力需求強勁，資料中心合作與晶片需求增加，帶動基金投資意願。"
     },
     {
       "name": "台灣中小型基金",
-      "stance": "中性偏空",
-      "text": "市場整體走弱，資金流動偏空，中小型基金受壓"
+      "stance": "中性",
+      "text": "無明確事件支持，資金流動與市場情緒未顯著變化。"
     },
     {
       "name": "資安基金／ETF",
       "stance": "偏多",
-      "text": "後量子密碼商機受關注，資安供應鏈需求上升"
+      "text": "後量子密碼商機受關注，資安供應鏈需求提升，引發投資興趣。"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "無直接事件支持，市場情緒偏空，股息類別未顯著受動"
+      "text": "無直接財報或政策支持，市場未見明顯資金流入或流出。"
     }
   ],
   "watchlist": [
-    "輝達晶片出貨卡關與經銷商採購延長持續影響供應鏈穩定性",
-    "美光財報需求降溫與股價跳水反映AI市場成長動能減緩",
-    "台灣晶片走私與出口管制議題仍為政策風險主軸",
-    "AI資料中心建設與雲端合作案推動台廠晶片需求成長",
-    "後量子密碼商機引發資安供應鏈投資熱潮"
+    "輝達出貨卡關事件持續影響台廠供應鏈，經銷商採購延長反映實際交付風險。",
+    "美國新增出口管制影響台灣晶片輸出，需觀察對台積電與聯發科的實際影響。",
+    "美光財報降溫與NAND需求下滑，可能壓縮AI相關半導體需求與股價。",
+    "後量子密碼商機受重視，資安供應鏈投資將成為資安基金重點觀察項目。",
+    "AI資料中心合作案如Blue Owl與Meta推動，可能帶動台灣科技企業參與機制。"
   ],
-  "market_updated_at": "2026-12-19 16:20",
-  "overview_updated_at": "2026-12-19 16:22",
+  "market_updated_at": "2026-12-19 17:36",
+  "overview_updated_at": "2026-12-19 17:41",
   "morning_report": {
     "date": "2026-12-19",
     "updated_at": "2026-12-19 07:45",
@@ -3497,7 +3497,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-19 16:20",
+    "updated_at": "2026-12-19 17:36",
     "date": "2026-12-17",
     "prev_days": 5,
     "history": [
@@ -3985,9 +3985,9 @@
     "verdict": "資金由玻璃陶瓷、其他電子、塑膠流出，轉向半導體、電腦週邊、電子通路；半導體成交占比升至 38.15%，較前5日平均增加 1.52 個百分點。",
     "source_label": "證交所類股成交量值（12/17 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-19 16:20",
+  "sector_rotation_updated_at": "2026-12-19 17:36",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-19 16:20",
+    "updated_at": "2026-12-19 17:36",
     "source_label": "12/18 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4112,7 +4112,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-19 16:20",
+  "tw_turnover_updated_at": "2026-12-19 17:36",
   "seen_events": [
     {
       "id": "rss-fa28778f30bd",
@@ -4260,8 +4260,14 @@
     },
     {
       "id": "rss-f17ebca9dc1d",
-      "k": "輝達平穩的利潤率值得更仔細審視",
-      "t": "輝達平穩的利潤率值得更仔細審視",
+      "k": "輝達利潤率平穩值得審視",
+      "t": "輝達利潤率平穩值得審視",
+      "d": "2026-12-19"
+    },
+    {
+      "id": "rss-eed8a1af17b1",
+      "k": "AI算力帶動散熱需求北科大與產業共探智慧冷卻生活",
+      "t": "AI算力帶動散熱需求北科大與產業共探智慧冷卻| 生活",
       "d": "2026-12-19"
     },
     {
@@ -4878,8 +4884,8 @@
     },
     {
       "id": "rss-7e56d5a10129",
-      "k": "跌深成反彈底氣華邦電飆漲停南亞科重返300元外資",
-      "t": "跌深成反彈底氣？華邦電飆漲停、南亞科重返300元 外資點名高 Beta 股",
+      "k": "華邦電南亞科飆漲停外資點名高Beta股",
+      "t": "華邦電南亞科飆漲停外資點名高Beta股",
       "d": "2026-12-18"
     },
     {
