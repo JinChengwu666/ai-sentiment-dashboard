@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 03:59",
+  "updated_at": "2026-12-20 04:33",
   "range": {
     "start": "2026/12/16",
     "end": "2026/12/20"
@@ -14,6 +14,21 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-0fb546d20962",
+      "date": "2026-12-20",
+      "time": "04:24",
+      "added_at": "2026-12-20 04:32",
+      "title": "AI資料中心建設放緩拖累需求",
+      "summary": "AI資料中心建設放緩拖累需求 銅價跌至近三年新低 商傳媒",
+      "rationale": "資料中心建設放緩導致AI需求減緩，未經證實",
+      "category": "AI 資料中心建設",
+      "score": -0.8,
+      "companies": [],
+      "source": "SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOekZ1SjEwOFkyREp1TUR5aVJnNVFyd0d0WFk0OHFmbUZ4NjFnNUFHYTNrMFZaSHZDdk9NUUdhaHlNS3lHbmpvaTcyWDREY2JvTm5IeTNvT2FxdmlxS0ZlcGRPN0xzOEFPYWhGbmNDZWZCcnhyVnNMcGFIaFVocEpGZTdRUndtWWRyZmVKaU00cUhwbWZsa0MxMGZCMkxDYnBGMzFjRFVtclE1cm1FM1NEMmtMaXYyclk4U1FDS0lIYm1iVm1kOXJYb0p2dGZvVXhZaHE4Y2NIN0poX3ZxbE1JSVM0UXVXQ1pKWjJBUzhLOHNYWThZTEVaRjJ4TV9qejVUWm5nYUJOTTRDM1NvWkRBZ1VaRUdLUmNVQ3NDQmlLZFc2MFRIRDQ3THhiRjBEZlg1a2N3ekoxV1ZBUmQtQUZwY3laUXZqN2FEUnRGODdJai1lemlhVF90ZEpFc193OUtoMEE?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-02251e147f23",
       "date": "2026-12-20",
@@ -57,6 +72,21 @@
       "companies": [],
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE52dktudlJNV0ZOWHRWZ1d0TTE3a2s0Wkc1bmtVRGFNR1YyX2lZTkZNS0ZWVENFWmdwaXl1UVlBcGh5VzRQTGJZM1lZM3IwOGs?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-00aa6bf1e808",
+      "date": "2026-12-19",
+      "time": "22:06",
+      "added_at": "2026-12-20 04:32",
+      "title": "AI通膨壓縮全球債市",
+      "summary": "AI通膨與美債占GDP破100%夾擊 全球債市2027年恐成最大風險",
+      "rationale": "AI通膨加劇財政壓力，引發債市風險，未經證實",
+      "category": "統計數據",
+      "score": -1.0,
+      "companies": [],
+      "source": "VOCO News",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54Z1BwWGFyOXhybmg2UlVLMTJDVFl4bkJYb0wtTDh0dGdfUlNXZ1F0ZFN3UmhkSTRJbm5iRzdSeDFRbTZYRC02YmNuSXJQYW5GblJfX1BYSHdFbFAwcXhvRHlVYWlIVWVNTjNCWVE5WS1wczBqU0l3?oc=5",
       "judged_by": "model"
     },
     {
@@ -155,21 +185,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-d3584a9fa65b",
-      "date": "2026-12-19",
-      "time": "08:00",
-      "added_at": "2026-12-20 01:04",
-      "title": "國安基金規模不足難守攻勢",
-      "summary": "國安基金僅5000億元難成「擋土牆」？謝金河贊成調高額度：銀彈不足如何守住攻擊？",
-      "rationale": "國安基金規模被指不足，恐影響AI產業安全投資，未經證實",
-      "category": "各國金融體系",
-      "score": -0.8,
-      "companies": [],
-      "source": "FTNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1renBCVlJ1aWJiQ2tSWnJ0cUZuRzNfVUxJdFJBZTY1S3p3UmxKVVdnWV84V1N4cURiYXVRY2hLZ1hXeTRINWZtTWVqaw?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-f36998946bf6",
       "date": "2026-12-19",
       "time": "12:07",
@@ -257,21 +272,6 @@
       "companies": [],
       "source": "Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPMU9IWmRUQUpWeHRLLTA5by1JakJ6b2JYd3VDNEhGQmdBaGVoUjhkM2ExRWMzeWxtLVFHbVR6YktVUzYwNERBUldLWXNhZWdGeHoxTlJQbmhJbnFZajJwM1VBdHE4YkpUZnZ4Q1laamdWYnM5d1JQNXY1Tm5QQ0JkemRONHRabk1uZ1Ntc2xvb0VvZ1hQUDlnQUtzaW56Rnc1WUc3cnpKM29hZVROUXZLbkl4Y3k2b193alVkcUlwY2NJdGxWel94ZTFXdjNwUElTUXBjSmxUZ3pON3FwVmw1bVVHSnJldDJMbk56VHRFWkZwNWlYU1hmMGZOakl3N1A2UmVEUTkzN0x2UVRFUDJTUTBLeU53OUpERl93N0U5bV95ajdxU2pFbFhsYWIzeXZCaUMwZFo5ck82VUpRcmJfaHZ4THlmWkxSVG5NaUlkQ19GczN6ZzRBU2xZUWZ0VnJfeVYxT0lCekc1NkJTanB6U3laMkJiZHpDRGdaQXBSZERsaGRQMFZpYVItZVBNd21VdHpTVFd6TzZZWUk?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-b323e7b0915a",
-      "date": "2026-12-19",
-      "time": "19:35",
-      "added_at": "2026-12-20 00:25",
-      "title": "幣安封鎖庫幣交易歐盟制裁加密平台",
-      "summary": "幣安封鎖庫幣交易 歐盟制裁影響加密平台",
-      "rationale": "加密平台受制裁影響產業生態，未經證實直接關聯AI",
-      "category": "重大政治人物與政策",
-      "score": -0.6,
-      "companies": [],
-      "source": "FinanceFeeds",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTWdvV1FDbVBCbmFRMk13eG01RU54RGUtTjB2eXg3RzRYQ1lYY0EyRXN0T09XV1p3VVBpYUVwd0lNOUhNU3dHRjFhYnZpcnl0VDBZbUt6R2x2NUxBNWZ1cGptZmRnRW5EMDJya05pclN5cTJ3Vld2OG5rZVAyeEdvd1FwU3ItNklpRnQ5d1RoSFh2bW1VM3ZzeWwzYw?oc=5",
       "judged_by": "model"
     },
     {
@@ -3328,7 +3328,7 @@
         3677.9
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-20 03:24（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-20 04:33（台北時間）。"
     },
     "fx": {
       "value": 33.071,
@@ -3342,7 +3342,7 @@
         33.071
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-20 03:24（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-20 04:33（台北時間）。"
     }
   },
   "sectors": [
@@ -3394,7 +3394,7 @@
     "全球債市動盪與資金流動性變化，可能影響AI產業長期資金投入",
     "後量子密碼商機推動資安供應鏈升級，台廠參與度與技術進度需追蹤"
   ],
-  "market_updated_at": "2026-12-20 03:24",
+  "market_updated_at": "2026-12-20 04:33",
   "overview_updated_at": "2026-12-20 04:03",
   "morning_report": {
     "date": "2026-12-19",
@@ -3491,7 +3491,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-20 03:24",
+    "updated_at": "2026-12-20 04:33",
     "date": "2026-12-17",
     "prev_days": 5,
     "history": [
@@ -3979,9 +3979,9 @@
     "verdict": "資金由玻璃陶瓷、其他電子、塑膠流出，轉向半導體、電腦週邊、電子通路；半導體成交占比升至 38.15%，較前5日平均增加 1.52 個百分點。",
     "source_label": "證交所類股成交量值（12/17 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-20 03:24",
+  "sector_rotation_updated_at": "2026-12-20 04:33",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-20 03:24",
+    "updated_at": "2026-12-20 04:33",
     "source_label": "12/18 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4106,7 +4106,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-20 03:24",
+  "tw_turnover_updated_at": "2026-12-20 04:33",
   "seen_events": [
     {
       "id": "rss-761575113cd4",
@@ -4124,6 +4124,12 @@
       "id": "rss-2a927e919ca2",
       "k": "美核電廠擴容應對AI用電急增",
       "t": "美核電廠擴容應對AI用電急增",
+      "d": "2026-12-20"
+    },
+    {
+      "id": "rss-0fb546d20962",
+      "k": "AI資料中心建設放緩拖累需求銅價跌至近三年新低商",
+      "t": "AI資料中心建設放緩拖累需求 銅價跌至近三年新低 - 商傳媒",
       "d": "2026-12-20"
     },
     {
@@ -4440,8 +4446,14 @@
     },
     {
       "id": "rss-b1356795d0c1",
-      "k": "AI衝擊年輕世代就業市場印度博帕爾IT校園徵才腰",
-      "t": "AI衝擊年輕世代就業市場！ 印度博帕爾IT校園徵才腰斬、3城減幅達2成",
+      "k": "AI衝擊年輕世代就業印度徵才腰斬",
+      "t": "AI衝擊年輕世代就業 印度徵才腰斬",
+      "d": "2026-12-19"
+    },
+    {
+      "id": "rss-00aa6bf1e808",
+      "k": "AI通膨與美債占GDP破100夾擊全球債市202",
+      "t": "AI通膨與美債占GDP破100%夾擊 全球債市2027年恐成最大風險",
       "d": "2026-12-19"
     },
     {
