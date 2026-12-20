@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-21 06:18",
+  "updated_at": "2026-12-21 07:02",
   "range": {
     "start": "2026/12/17",
     "end": "2026/12/21"
   },
-  "headline": "美國出口管制加劇影響台積電與AI供應鏈，外資轉向台股供應鏈獲利望提升",
+  "headline": "AI投資風向轉向台股供應鏈，美出口管制加劇，台積電受重視",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,21 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-3dc44bae360b",
+      "date": "2026-12-21",
+      "time": "06:36",
+      "added_at": "2026-12-21 07:01",
+      "title": "美GDP與PCE通膨出爐 油價反彈升息預期",
+      "summary": "美GDP與PCE通膨本週出爐 油價反彈牽動全球升息預期",
+      "rationale": "未經證實，且與AI產業無直接關聯",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPNUowWkhzNExfU29iUzY3OFlvb1lpWnNabE1fZEhOdU5BQ1FUYmMzZVk3dUM3eTZRWEVidmFGWC1oX3RPendHNkg1SEtOb0UtbVF2VWlSUi1tUDNFM0JWbnY3ai0wUEw1U3ZjOVdPeUY4SHgtZ1c5ajllbEZGUUR5cnlWRE1HYThqQlIyb1hES0lWMGd6TGIzOHpRNU11NDdjbEJBTVVvTlc2dUxYZEVtSnpOamhSNnVtdTJqTlY5STRVWFdIZjJHWWdtSlNYWVpDaEFKdkdYdDc0Ni1ESXI1RHZZZGx0dW5WR19Zc0h5S3pIelYtVV9lWUFRVjdEN205R3VVUThjTC1VUWs0U3Qya0hubmFuamhvTlBoVzhPUzh6b2c4cWlld1g2dTdqOFQxLXpoajhVM29jV0JSbzFHLXNaeXhqT2dsb01pWllIZEZZcnIt?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-192b1e9667e6",
       "date": "2026-12-21",
@@ -120,21 +135,6 @@
       "companies": [],
       "source": "鉅亨號",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5Sdk1SRVdkMTdESmNKMmlSbjBxcWIwVTVmeUNxUFFiNURvU2JnOXo0WHFnUjdKenB2VTJaOFVmMmpLLUkxYm4zaA?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-600d32948f19",
-      "date": "2026-12-20",
-      "time": "07:01",
-      "added_at": "2026-12-21 04:50",
-      "title": "AI泡沫漏氣專家預測2027標普上看9000點",
-      "summary": "AI泡沫正在「漏氣」而非破裂？「華爾街最準分析師」：2027標普500或上看9000點",
-      "rationale": "AI泡沫漏氣暗示市場過熱退潮，未經證實但具負面情緒影響",
-      "category": "各國金融體系",
-      "score": -0.8,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8zNVpMdVJsVEZIUFRkQmJPbTZidHlYaTJIeUF6Z1ZrT3pSNk5mTHN2ZW05aWFyM01hUEFJSE83ajNhd0FraGxUaWJCVjBUNDg?oc=5",
       "judged_by": "model"
     },
     {
@@ -3302,12 +3302,12 @@
   ],
   "stance": {
     "tw": {
-      "label": "中性偏多",
-      "text": "外資重押台積電與AI巨頭，且台股短線反彈與AI伺服器訂單洗牌顯示資金流入，反映市場對台灣供應鏈信心強化。"
+      "label": "利多",
+      "text": "外資重押台積電與AI巨頭，台股短線反彈，AI伺服器訂單洗牌顯示需求活絡"
     },
     "us": {
       "label": "利空",
-      "text": "美國加強出口管制與晶片走私調查，波及輝達與台灣供應鏈，導致AI投資環境緊繃，風險上升。"
+      "text": "出口管制加劇、晶片走私風暴與AI算力管制引發供應鏈壓力，升息預期持續"
     }
   },
   "market": {
@@ -3343,54 +3343,54 @@
   "sectors": [
     {
       "name": "輝達",
-      "stance": "中性偏空",
-      "text": "受美國出口管制與晶片走私調查影響，供應鏈受壓，但AI投資仍部分依賴其技術。"
+      "stance": "偏空",
+      "text": "受出口管制與走私風暴影響，晶片流往中國受阻"
     },
     {
       "name": "台積電",
       "stance": "偏多",
-      "text": "外資重視其AI製程優勢，且被外媒列為2028年AI投資首選，資金動能強。"
+      "text": "被外媒視為AI投資首選，外資持續重視與買盤支撐"
     },
     {
       "name": "聯發科／博通",
-      "stance": "中性",
-      "text": "無直接政策或財報影響，市場關注度未顯著提升或下降。"
+      "stance": "中性偏多",
+      "text": "AI伺服器訂單洗牌，市場關注台灣供應鏈競爭格局"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "中性偏空",
-      "text": "美國AI管制擴大，影響其算力供應，全球合作受制於地緣限制。"
+      "text": "美對AI算力管制擴大，影響全球雲端與算力供應"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "資金轉向台灣供應鏈，AI伺服器訂單洗牌與台股反彈顯示投資方向轉移。"
+      "text": "AI投資風向轉向台灣，資金流入科技基金與半導體相關標的"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性",
-      "text": "無具體事件支持，資金流動未明顯反映於中小型基金表現。"
+      "text": "事件未明確指向中小型基金，資金流動未顯著變化"
     },
     {
       "name": "資安基金／ETF",
-      "stance": "中性偏多",
-      "text": "中國AI駭客工具引發攻擊，資安議題受重視，相關投資獲關注。"
+      "stance": "中性偏空",
+      "text": "中國AI駭客工具引發全球攻擊，資安風險受關注但無明確資金流入"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "無直接事件影響，市場未顯示對高股息類型資金流動變化。"
+      "text": "無直接事件影響，股息策略未受明顯動能支撐"
     }
   ],
   "watchlist": [
-    "美國出口管制持續加碼，對台灣半導體供應鏈的實際影響程度與應對策略。",
-    "外資持續買入台積電與AI相關股，反映市場對台灣技術優勢的認可。",
-    "AI伺服器訂單洗牌顯示7家台廠競爭加劇，可能引發產業結構調整。",
-    "中國AI駭客工具擴散，全球銀行遭攻擊，資安投資需求是否上升。",
-    "美國或降息與日元貶值帶動AI相關企業獲利，台灣企業獲利潛力受關注。"
+    "美出口管制加劇，台積電與台灣供應鏈受考驗，需觀察實際訂單變化",
+    "外資持續重視台積電，AI伺服器訂單洗牌反映市場需求動能",
+    "輝達晶片走私風暴與管制加嚴，影響全球AI供應鏈穩定性",
+    "中國AI駭客工具擴大攻擊，資安投資需評估風險與應對措施",
+    "AI投資風向轉向台灣，台灣科技基金與半導體標的獲資金關注"
   ],
   "market_updated_at": "2026-12-21 06:18",
-  "overview_updated_at": "2026-12-21 05:34",
+  "overview_updated_at": "2026-12-21 07:05",
   "morning_report": {
     "date": "2026-12-20",
     "updated_at": "2026-12-20 07:41",
@@ -4135,14 +4135,20 @@
     },
     {
       "id": "rss-192b1e9667e6",
-      "k": "高盛示警美股年末反彈恐是假突破4大利多1月消退F",
-      "t": "高盛示警美股年末反彈恐是假突破！「4大利多」1月消退、Fed升息壓力升高",
+      "k": "高盛警示美股反彈為假突破升息壓力升",
+      "t": "高盛警示美股反彈為假突破升息壓力升",
       "d": "2026-12-21"
     },
     {
       "id": "rss-ec25f422c87b",
-      "k": "財經週報財經焦點AI浪潮席捲2026金融科技展國",
-      "t": "〈財經週報-財經焦點〉AI浪潮席捲2026金融科技展 國泰「金融生活便利店」開張",
+      "k": "AI浪潮推動金融便利店開張",
+      "t": "AI浪潮推動金融便利店開張",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-3dc44bae360b",
+      "k": "美GDP與PCE通膨本週出爐油價反彈牽動全球升息",
+      "t": "美GDP與PCE通膨本週出爐 油價反彈牽動全球升息預期",
       "d": "2026-12-21"
     },
     {
