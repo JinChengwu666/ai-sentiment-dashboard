@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 03:54",
+  "updated_at": "2026-12-21 04:50",
   "range": {
     "start": "2026/12/17",
     "end": "2026/12/21"
@@ -78,6 +78,36 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-600d32948f19",
+      "date": "2026-12-20",
+      "time": "07:01",
+      "added_at": "2026-12-21 04:50",
+      "title": "AI泡沫漏氣專家預測2027標普上看9000點",
+      "summary": "AI泡沫正在「漏氣」而非破裂？「華爾街最準分析師」：2027標普500或上看9000點",
+      "rationale": "AI泡沫漏氣暗示市場過熱退潮，未經證實但具負面情緒影響",
+      "category": "各國金融體系",
+      "score": -0.8,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8zNVpMdVJsVEZIUFRkQmJPbTZidHlYaTJIeUF6Z1ZrT3pSNk5mTHN2ZW05aWFyM01hUEFJSE83ajNhd0FraGxUaWJCVjBUNDg?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-3aff422b9fca",
+      "date": "2026-12-20",
+      "time": "16:36",
+      "added_at": "2026-12-21 04:50",
+      "title": "經濟部統計11月外銷訂單、美PCE與日銀紀錄",
+      "summary": "12／20本周國內外財經焦點｜經濟部11月外銷訂單金額統計、美11月PCE、日銀會議紀錄、環球晶股東會",
+      "rationale": "外銷訂單與宏觀數據提供產業景氣參考，但未明確指向AI相關需求",
+      "category": "統計數據",
+      "score": 0.1,
+      "companies": [],
+      "source": "工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOMW9zWlRRa05BQncxbzUwLS0zMDh5aHlpMzFDQTNXYnBacHV0enp5M1labjNtS2xrTkVLVTBnZ2ZoUjNNUVJsaDJkN2dLUGdIOVViUDF3by13dmRyR0Zn?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-447504deb05d",
       "date": "2026-12-20",
       "time": "21:46",
@@ -105,21 +135,6 @@
       "companies": [],
       "source": "風傳媒",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5BbHJoM0VPMHBmam1sb0Z1c2JTeTZmaWpBUldUeWNhUFd5OTJWb1lQS3BCWVdlcG01WmpOeGRxU2Q4dTE5cGlYUmlSbjhMdw?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-d03135c03d02",
-      "date": "2026-12-20",
-      "time": "11:16",
-      "added_at": "2026-12-21 03:54",
-      "title": "股市費半兩日飆15% 財訊指籌碼未沉澱",
-      "summary": "股市迎F3時代！費半2日飆15% 專家：籌碼未沉澱不宜認定築底反彈 | 股匯投資 | 財經",
-      "rationale": "股市短期飆升但籌碼未沉澱，反映市場情緒，對AI股影響有限，屬中性偏利多",
-      "category": "財報與資金流",
-      "score": 0.5,
-      "companies": [],
-      "source": "NOWnews今日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5XT1U0YW9NZnFzVDFqc2REQmktclNnc3l5Y0E1SnpsNUs0Skh2TjZVbGdWbE9CSFBKN3NJc1ZoLVN0Y2Z3VjJtSk1tUUY?oc=5",
       "judged_by": "model"
     },
     {
@@ -170,22 +185,6 @@
       "companies": [],
       "source": "自由時報",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00Q0I0Sm52NDdJd29PTmtzUWY4RFY1NFJoeW8yanBBSVItWnlleXZpbGw0aXQ5amZOU3didS1sOWlRT2RoMWRqU0dZcXY4V0RnZG1rZUtuVUw?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ptt-0b94ba7c3cb8",
-      "date": "2026-12-20",
-      "time": "09:06",
-      "added_at": "2026-12-21 03:20",
-      "title": "中信資本擬售麥當勞中國股權償債",
-      "summary": "市傳中信資本正考慮出售麥當勞中國業務股權，以動用從出售所得中動用約5,000萬美元（約3.9億港元）償還債務。. 據《彭博》引述消息人士指，中信資本有一筆55億元的分期貸款，將於本月底到",
-      "rationale": "與AI產業無直接關聯，未經證實",
-      "category": "財報與資金流",
-      "score": 0.0,
-      "companies": [],
-      "source": "PTT股票板",
-      "url": "https://www.pttweb.cc/bbs/Stock/M.1797728770.A.8DD",
-      "ptt_push": "29",
       "judged_by": "model"
     },
     {
@@ -3326,7 +3325,7 @@
         3677.9
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-21 03:54（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-21 04:50（台北時間）。"
     },
     "fx": {
       "value": 33.103,
@@ -3340,7 +3339,7 @@
         33.103
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-21 03:54（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-21 04:50（台北時間）。"
     }
   },
   "sectors": [
@@ -3392,7 +3391,7 @@
     "中國AI駭客工具引發全球銀行攻擊，資安議題受市場重視",
     "美國與東協台廠布局調整，顯示全球供應鏈重新配置"
   ],
-  "market_updated_at": "2026-12-21 03:54",
+  "market_updated_at": "2026-12-21 04:50",
   "overview_updated_at": "2026-12-21 03:59",
   "morning_report": {
     "date": "2026-12-20",
@@ -3489,7 +3488,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-21 03:54",
+    "updated_at": "2026-12-21 04:50",
     "date": "2026-12-17",
     "prev_days": 5,
     "history": [
@@ -3977,9 +3976,9 @@
     "verdict": "資金由玻璃陶瓷、其他電子、塑膠流出，轉向半導體、電腦週邊、電子通路；半導體成交占比升至 38.15%，較前5日平均增加 1.52 個百分點。",
     "source_label": "證交所類股成交量值（12/17 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-21 03:54",
+  "sector_rotation_updated_at": "2026-12-21 04:50",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-21 03:54",
+    "updated_at": "2026-12-21 04:50",
     "source_label": "12/18 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4104,7 +4103,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-21 03:54",
+  "tw_turnover_updated_at": "2026-12-21 04:50",
   "seen_events": [
     {
       "id": "rss-d12b835129ae",
@@ -4474,20 +4473,32 @@
     },
     {
       "id": "rss-447504deb05d",
-      "k": "美國管制AI算力恐波及台灣郭正亮揭供應鏈隱憂中國",
-      "t": "美國管制AI算力恐波及台灣！郭正亮揭供應鏈隱憂：中國恐加速硬脫鉤 | 林子靖 | 新聞",
+      "k": "美國管制AI算力波及台灣供應鏈",
+      "t": "美國管制AI算力波及台灣供應鏈",
       "d": "2026-12-20"
     },
     {
       "id": "rss-e7c51c940f8f",
-      "k": "首次贊助台灣Pride賽富時談AI時代平等實踐日",
-      "t": "首次贊助台灣Pride！賽富時談AI時代「平等」實踐 日企LGBTQ+支援不到3成 | 黃信維 | 新聞",
+      "k": "賽富時首次贊助台灣Pride談AI時代平等",
+      "t": "賽富時首次贊助台灣Pride談AI時代平等",
       "d": "2026-12-20"
     },
     {
       "id": "rss-d03135c03d02",
       "k": "股市迎F3時代費半2日飆15專家籌碼未沉澱不宜認",
       "t": "股市迎F3時代！費半2日飆15% 專家：籌碼未沉澱不宜認定築底反彈 | 股匯投資 | 財經",
+      "d": "2026-12-20"
+    },
+    {
+      "id": "rss-600d32948f19",
+      "k": "AI泡沫正在漏氣而非破裂華爾街最準分析師2027",
+      "t": "AI泡沫正在「漏氣」而非破裂？「華爾街最準分析師」：2027標普500或上看9000點",
+      "d": "2026-12-20"
+    },
+    {
+      "id": "rss-3aff422b9fca",
+      "k": "1220本周國內外財經焦點經濟部11月外銷訂單金",
+      "t": "12／20本周國內外財經焦點｜經濟部11月外銷訂單金額統計、美11月PCE、日銀會議紀錄、環球晶股東會",
       "d": "2026-12-20"
     },
     {
