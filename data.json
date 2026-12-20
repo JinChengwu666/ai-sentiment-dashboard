@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 07:02",
+  "updated_at": "2026-12-21 07:42",
   "range": {
     "start": "2026/12/17",
     "end": "2026/12/21"
@@ -15,18 +15,48 @@
   },
   "events": [
     {
-      "id": "rss-3dc44bae360b",
+      "id": "rss-27df0fecf9e2",
       "date": "2026-12-21",
-      "time": "06:36",
-      "added_at": "2026-12-21 07:01",
-      "title": "美GDP與PCE通膨出爐 油價反彈升息預期",
-      "summary": "美GDP與PCE通膨本週出爐 油價反彈牽動全球升息預期",
-      "rationale": "未經證實，且與AI產業無直接關聯",
-      "category": "統計數據",
-      "score": 0.0,
+      "time": "07:28",
+      "added_at": "2026-12-21 07:42",
+      "title": "川普和平構想引歐盟不安 警示AI投資風險",
+      "summary": "今晨國際頭條一次看／AI投資熱現警訊 川普和平構想令歐洲盟友不安",
+      "rationale": "川普政策引歐盟不穩，可能影響AI投資信心，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -0.8,
       "companies": [],
-      "source": "Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPNUowWkhzNExfU29iUzY3OFlvb1lpWnNabE1fZEhOdU5BQ1FUYmMzZVk3dUM3eTZRWEVidmFGWC1oX3RPendHNkg1SEtOb0UtbVF2VWlSUi1tUDNFM0JWbnY3ai0wUEw1U3ZjOVdPeUY4SHgtZ1c5ajllbEZGUUR5cnlWRE1HYThqQlIyb1hES0lWMGd6TGIzOHpRNU11NDdjbEJBTVVvTlc2dUxYZEVtSnpOamhSNnVtdTJqTlY5STRVWFdIZjJHWWdtSlNYWVpDaEFKdkdYdDc0Ni1ESXI1RHZZZGx0dW5WR19Zc0h5S3pIelYtVV9lWUFRVjdEN205R3VVUThjTC1VUWs0U3Qya0hubmFuamhvTlBoVzhPUzh6b2c4cWlld1g2dTdqOFQxLXpoajhVM29jV0JSbzFHLXNaeXhqT2dsb01pWllIZEZZcnIt?oc=5",
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HQjhEU1dnMUNZYUZtbEJHVXVFTEZsQ2MxckdRNFo4b3hVeWZMeE03SmtqanRWMjdFNEE2Q20yaUVHb2o5dWV5S01zY0tHcjNyZ0JOZkh4T2hxd9IBX0FVX3lxTFBMQ2RqQmI4RU1leFc5NmZENkxqUnp5UFctOC1zRVBOMTVPbVlPZDR1VkZoZmFkaVdpakRYcWJxS0I5MjJhaGhIczE5RHhvY3FvSnNvRW9SOHhiNURIZnVF?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-0029e75dc138",
+      "date": "2026-12-21",
+      "time": "07:00",
+      "added_at": "2026-12-21 07:42",
+      "title": "LTN經濟通》AI軍備競賽過頭 泡沫隱隱若現？",
+      "summary": "LTN經濟通》AI軍備競賽過頭 泡沫隱隱若現？",
+      "rationale": "軍用AI過度投入導致市場泡沫，屬利空",
+      "category": "財報與資金流",
+      "score": -0.8,
+      "companies": [],
+      "source": "自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWY1l0NGNYbmtDS3hCaDNaMVdZQjhXeU0xdUJIOHhkLXVUZnhhUE01MllJenVBT2NTMDVtZGp2X1JOZkFMUE5td0Vncjd3VWhDVGM1eWo4Z1Y?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-7d2f338b337a",
+      "date": "2026-12-21",
+      "time": "07:10",
+      "added_at": "2026-12-21 07:42",
+      "title": "川普擬搬移台灣AI供應鏈 被誤讀為外交政績",
+      "summary": "風評：川普要搬走台灣整條AI供應鏈，賴清德卻當成外交政績？ | 主筆室 | 評論",
+      "rationale": "AI供應鏈外移風險升高，引發產業不安，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -1.0,
+      "companies": [],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5pVU4yLVJsSzJra0d2Ql9IMXFYaW41ZHRPYUNyUVFhZTVtSS1SWXVjNVpROXZJMjVKMHVqQW00c0RISzlpTENaU1NnR3VzQQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -123,6 +153,36 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-5945b9387649",
+      "date": "2026-12-20",
+      "time": "03:06",
+      "added_at": "2026-12-21 07:42",
+      "title": "美國選舉後AI監管加碼 市場震盪",
+      "summary": "美國期中選舉民主黨橫掃參眾兩院，市場在伊朗戰爭、AI監管與40兆美元債務間震盪",
+      "rationale": "AI監管加嚴增加企業成本與投資不確定性",
+      "category": "重大政治人物與政策",
+      "score": -0.8,
+      "companies": [],
+      "source": "BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYNi0yYVpNdWQ3dEQzYjZsSkN5b1g5bEZpR0hVeTBHUW44ZWdkZy1Rc09VTk53M0xOX2k3b1ViTjZTRl9wWmg4TnphYmxHRE9VUkpXMVJMRHZDZXBNbjMyLURXSDM1S04wRkROajl2VU9rM0M3LURtLUlR?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-4fdc2469522e",
+      "date": "2026-12-20",
+      "time": "21:34",
+      "added_at": "2026-12-21 07:42",
+      "title": "央行升息難阻外資出逃 台幣貶值風險",
+      "summary": "央行升息半碼難阻外資匯出？郭正亮揭台幣貶值危險訊號：人還沒移民錢先跑了 | 林子靖 | 新聞",
+      "rationale": "外資流出影響資金成本，反映市場資金緊張",
+      "category": "各國金融體系",
+      "score": -0.5,
+      "companies": [],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9RZUZfVFV1Mk5GVmRhRjMtTkJudjM3V3BJUEozVGF5VUhMN2hrQVVHWjhpbDVpeFR3Y2kxWDZBVGhadDhTTXlxVjFVRDRpdw?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-a672679977ca",
       "date": "2026-12-20",
       "time": "23:34",
@@ -200,37 +260,6 @@
       ],
       "source": "經濟日報",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9nUkVUdlpIWjRwVDVmNmp0TzRQSXZhZzZoSHRCMFVVeTFoNy1vdS05ZjB1dG9NYU9QVmlQdEo0Z3VlTER4dkdYanhDU0ZtVzhQR2FTTC12aFppQdIBX0FVX3lxTE5IcnptU0hFeGhYSTJUQWNmU282VHM3dW1CZjhaWFJtY3VSZ2t4NnktWVR6M3R4eVYxYUctamtrVHBkRjdHQXQ2NDVTUjlMUU5RcUg5LXVONkFpMjVzVWRz?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-62c25fc837b9",
-      "date": "2026-12-20",
-      "time": "00:05",
-      "added_at": "2026-12-21 03:20",
-      "title": "巨漢在手訂單逾百億年漲5成",
-      "summary": "飆股幕後》在手訂單逾百億 巨漢今年大漲5成",
-      "rationale": "訂單規模擴大反映市場需求旺盛，利多AI相關產業",
-      "category": "財報與資金流",
-      "score": 1.0,
-      "companies": [],
-      "source": "自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00Q0I0Sm52NDdJd29PTmtzUWY4RFY1NFJoeW8yanBBSVItWnlleXZpbGw0aXQ5amZOU3didS1sOWlRT2RoMWRqU0dZcXY4V0RnZG1rZUtuVUw?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ptt-027e02f66542",
-      "date": "2026-12-20",
-      "time": "19:46",
-      "added_at": "2026-12-21 02:32",
-      "title": "美銀警告美股真正底部未至",
-      "summary": "全球股市反彈可抄底？美銀Hartnett警告：真正底部還沒到、1月四關定美股生死",
-      "rationale": "市場尚未見底，反映投資者憂慮，利空AI相關股",
-      "category": "財報與資金流",
-      "score": -0.8,
-      "companies": [],
-      "source": "工商時報",
-      "url": "https://www.ctee.com.tw/news/20261220700517-430702",
-      "ptt_push": "14",
       "judged_by": "model"
     },
     {
@@ -342,39 +371,6 @@
       "companies": [],
       "source": "加密城市CryptoCity",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGNnk0V0NWODc1dGZ5b1M2TkVJam9BeU9kOG9LZ2JSR3VRT21tLVpzMjUwbWtvQnJoYnlXbnNPLVh0TTFDc19IeUU2enZ0SnRIaldlMm1QbjU3aDRLTXo3RmJyZHMzVG02SjhPWlpTMDBfYjJnNDF1Mw?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-36bd92b41bcf",
-      "date": "2026-12-20",
-      "time": "18:45",
-      "added_at": "2026-12-21 00:53",
-      "title": "投信連買威剛股票",
-      "summary": "熱門股》00919新同學 投信連買威剛",
-      "rationale": "資金流入記憶體廠商，反映市場對AI硬體需求看漲",
-      "category": "財報與資金流",
-      "score": 0.3,
-      "companies": [
-        "群益台灣精選高息",
-        "威剛"
-      ],
-      "source": "自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxYnNPUzRTMXBIQzQ3TGJkbktYZ3VSZF9lR3N4TVNtTVI1TXBNMFUtY0FFT2VZR0x5ZW1TYm1yeTJiMDZmbDhjTGRnTFVVYkY1Qkd1WDk4NmI?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-5c81d8189f16",
-      "date": "2026-12-20",
-      "time": "12:38",
-      "added_at": "2026-12-21 00:53",
-      "title": "美或降息刺激股債投資",
-      "summary": "展望2027年！展新投顧估美下半年有望降息 股債迎來投資新契機 | 股匯投資 | 財經",
-      "rationale": "利率下降降低融资成本，利多AI產業資金投入與擴產",
-      "category": "各國金融體系",
-      "score": 0.5,
-      "companies": [],
-      "source": "NOWnews今日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBTRDE3bjVrZFdtbTJ6Qmp1WC1IYVdrRUFNRzNWUzdYZVhSdnhOdXd3WW1QczZ1U0pnbHFoQV9nZmlaS1RvU3BQWHJYSDY?oc=5",
       "judged_by": "model"
     },
     {
@@ -3312,32 +3308,32 @@
   },
   "market": {
     "gold": {
-      "value": 3677.9,
+      "value": 3685.1,
       "unit": "美元／盎司",
-      "change7d": -0.32,
+      "change7d": -1.42,
       "series": [
-        3689.6,
         3738.1,
         3638.8,
         3734.6,
-        3677.9
+        3677.9,
+        3685.1
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-21 06:18（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-21 07:42（台北時間）。"
     },
     "fx": {
-      "value": 33.103,
+      "value": 33.085,
       "unit": "新台幣／美元",
-      "change7d": 0.15,
+      "change7d": 0.09,
       "series": [
         33.055,
         33.104,
         33.067,
         33.099,
-        33.103
+        33.085
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-21 06:18（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-21 07:42（台北時間）。"
     }
   },
   "sectors": [
@@ -3389,7 +3385,7 @@
     "中國AI駭客工具擴大攻擊，資安投資需評估風險與應對措施",
     "AI投資風向轉向台灣，台灣科技基金與半導體標的獲資金關注"
   ],
-  "market_updated_at": "2026-12-21 06:18",
+  "market_updated_at": "2026-12-21 07:42",
   "overview_updated_at": "2026-12-21 07:05",
   "morning_report": {
     "date": "2026-12-20",
@@ -3486,7 +3482,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-21 06:18",
+    "updated_at": "2026-12-21 07:42",
     "date": "2026-12-17",
     "prev_days": 5,
     "history": [
@@ -3974,9 +3970,9 @@
     "verdict": "資金由玻璃陶瓷、其他電子、塑膠流出，轉向半導體、電腦週邊、電子通路；半導體成交占比升至 38.15%，較前5日平均增加 1.52 個百分點。",
     "source_label": "證交所類股成交量值（12/17 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-21 06:18",
+  "sector_rotation_updated_at": "2026-12-21 07:42",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-21 06:18",
+    "updated_at": "2026-12-21 07:42",
     "source_label": "12/18 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4101,7 +4097,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-21 06:18",
+  "tw_turnover_updated_at": "2026-12-21 07:42",
   "seen_events": [
     {
       "id": "rss-d12b835129ae",
@@ -4149,6 +4145,24 @@
       "id": "rss-3dc44bae360b",
       "k": "美GDP與PCE通膨本週出爐油價反彈牽動全球升息",
       "t": "美GDP與PCE通膨本週出爐 油價反彈牽動全球升息預期",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-27df0fecf9e2",
+      "k": "今晨國際頭條一次看AI投資熱現警訊川普和平構想令",
+      "t": "今晨國際頭條一次看／AI投資熱現警訊 川普和平構想令歐洲盟友不安",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-0029e75dc138",
+      "k": "LTN經濟通AI軍備競賽過頭泡沫隱隱若現",
+      "t": "LTN經濟通》AI軍備競賽過頭 泡沫隱隱若現？",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-7d2f338b337a",
+      "k": "風評川普要搬走台灣整條AI供應鏈賴清德卻當成外交",
+      "t": "風評：川普要搬走台灣整條AI供應鏈，賴清德卻當成外交政績？ | 主筆室 | 評論",
       "d": "2026-12-21"
     },
     {
@@ -4521,6 +4535,18 @@
       "id": "rss-a672679977ca",
       "k": "外資連續三買廣積股價將轉正",
       "t": "外資連續三買廣積股價將轉正",
+      "d": "2026-12-20"
+    },
+    {
+      "id": "rss-5945b9387649",
+      "k": "美國期中選舉民主黨橫掃參眾兩院市場在伊朗戰爭AI",
+      "t": "美國期中選舉民主黨橫掃參眾兩院，市場在伊朗戰爭、AI監管與40兆美元債務間震盪",
+      "d": "2026-12-20"
+    },
+    {
+      "id": "rss-4fdc2469522e",
+      "k": "央行升息半碼難阻外資匯出郭正亮揭台幣貶值危險訊號",
+      "t": "央行升息半碼難阻外資匯出？郭正亮揭台幣貶值危險訊號：人還沒移民錢先跑了 | 林子靖 | 新聞",
       "d": "2026-12-20"
     },
     {
