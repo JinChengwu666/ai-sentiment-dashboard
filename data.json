@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20 09:45",
+  "updated_at": "2026-12-20 10:29",
   "range": {
     "start": "2026/12/16",
     "end": "2026/12/20"
   },
-  "headline": "AI產業資金流動活絡，資料中心建設受制於用電與散熱，政策與地緣議題短期擾動市場。",
+  "headline": "AI產業資金流動活絡，台灣半導體鏈獲重視，但地緣與供應鏈風險仍存",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -15,18 +15,21 @@
   },
   "events": [
     {
-      "id": "rss-d68e5c2247e6",
+      "id": "rss-bbdbd2961bcd",
       "date": "2026-12-20",
-      "time": "09:33",
-      "added_at": "2026-12-20 09:45",
-      "title": "台股震盪千點專家看短線反彈",
-      "summary": "台股震盪千點！專家看短線不排除反彈 但能否持續3指標成關鍵 | 股匯投資 | 財經",
-      "rationale": "台股震盪反映市場情緒，未明確指向AI產業，影響有限",
+      "time": "10:10",
+      "added_at": "2026-12-20 10:23",
+      "title": "買輝達不如買台積電外媒揭優勢",
+      "summary": "買輝達不如買台積電？外媒揭背後優勢",
+      "rationale": "台積電在AI芯片製造具優勢，但未證實影響產業整體需求，屬中性偏利多",
       "category": "財報與資金流",
       "score": 0.1,
-      "companies": [],
-      "source": "NOWnews今日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5vbFhlbXk3S0lzam9ZeE9PM28tbHViR3hyM0JzbXMtZnhSeF9ucG8zWTVtWjNkWE5hRTNabGJlQ3JoSUxud2t4dFMtZlc?oc=5",
+      "companies": [
+        "輝達",
+        "台積電"
+      ],
+      "source": "Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOQkJ0Q3lFNEw2WVlBdWx0RTRmLWk0THRuQmdYTHVXNFNydFNOU05OLWRrQVpwZUYyTWV1S2YwaWNzcGVXS3l0UXd6ek5FcUZVNWhyb2hNemJpMDB5NDJncVN3QjZrQllVSUNYaU1xbFJZWVlxQVREV01RNUhrWXVjd1dvNkd0X2xFYW9nU1FacFhTVV8xRG5KSWpBcWNOc3Nua2Z6Y09kQ1RjTW5yeEZuWUFiaEpFTVIxLTVrRWhhN2FtRVhobkVONjdlSXZVdnhYcTF5LUxyY0QtSlR6d25JOTEtTFhZN3pzeENHX281aXFyNml1TVJYY2tXbmZoY3Q1R1BuLUVBZjJYRlJyejJVWjZxRlQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -42,6 +45,21 @@
       "companies": [],
       "source": "FTNN 新聞網",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA2d2JmSzdHVElEX1N0NFd2TXdjN2ZlbnBiNjB1Vk1veXZlM0Q5UzdiYnBxR3FmNDJTNWNRM0hqSGZwU0xfYmp4MkRMSQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-d68e5c2247e6",
+      "date": "2026-12-20",
+      "time": "09:33",
+      "added_at": "2026-12-20 09:45",
+      "title": "台股震盪千點專家看短線反彈",
+      "summary": "台股震盪千點！專家看短線不排除反彈 但能否持續3指標成關鍵 | 股匯投資 | 財經",
+      "rationale": "台股震盪反映市場情緒，未明確指向AI產業，影響有限",
+      "category": "財報與資金流",
+      "score": 0.1,
+      "companies": [],
+      "source": "NOWnews今日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5vbFhlbXk3S0lzam9ZeE9PM28tbHViR3hyM0JzbXMtZnhSeF9ucG8zWTVtWjNkWE5hRTNabGJlQ3JoSUxud2t4dFMtZlc?oc=5",
       "judged_by": "model"
     },
     {
@@ -2342,21 +2360,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-cbb455500335",
-      "date": "2026-12-17",
-      "time": "11:00",
-      "added_at": "2026-12-18 02:41",
-      "title": "AI熱潮舉債驚動聯準會 警告股市波及",
-      "summary": "AI熱潮舉債多少連聯準會都難估算！監管副主席警告：恐掀股市拋售、波及房地產與小企業投資| 中央社 | 財經",
-      "rationale": "AI企業舉債過度引發監管警告，恐導致股市拋售及房地產小企業投資受波及，未經證實",
-      "category": "重大政治人物與政策",
-      "score": -1.5,
-      "companies": [],
-      "source": "風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB2c0dxSy01V240aVg0ZlpGOUpuOFZhRWFTSm04VmJBUFdqSTQ1RndkT0k1dmFuNVp4ai15MlhLNnRmWmpUV1JwM0dndExwUQ?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ptt-e10f3353f653",
       "date": "2026-12-17",
       "time": "19:03",
@@ -3304,12 +3307,12 @@
   ],
   "stance": {
     "tw": {
-      "label": "中性偏多",
-      "text": "台廠獲多筆AI相關融資與訂單，晶片需求上升，但走私與政策風險仍存，整體呈平衡態勢。"
+      "label": "利多",
+      "text": "台廠AI籌資暴增、晶片需求上升，且數位轉型與資安供應鏈受關注，顯示產業活絡。"
     },
     "us": {
-      "label": "中性偏多",
-      "text": "美股AI股走強，輝達等企業獲利與融資表現亮眼，市場對AI投資仍保持樂觀。"
+      "label": "中性偏空",
+      "text": "美對台出口管制加嚴，且AI資料中心建設受監管與泡沫風險影響，政策環境偏壓。"
     }
   },
   "market": {
@@ -3325,7 +3328,7 @@
         3677.9
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-20 08:54（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-20 10:29（台北時間）。"
     },
     "fx": {
       "value": 33.071,
@@ -3339,60 +3342,60 @@
         33.071
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-20 08:54（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-20 10:29（台北時間）。"
     }
   },
   "sectors": [
     {
       "name": "輝達",
       "stance": "偏多",
-      "text": "獲利創新高，租賃模式獲利擴張，AI代理上線帶動晶片需求。"
+      "text": "輝達轉租模式獲利創新高，且AI代理上線帶動需求，資金持續流入。"
     },
     {
       "name": "台積電",
-      "stance": "中性",
-      "text": "未見直接財報或需求動能，僅間接受AI用電與供應鏈影響。"
+      "stance": "中性偏多",
+      "text": "台積電未直接提及，但AI晶片需求與台灣半導體鏈重組受關注。"
     },
     {
       "name": "聯發科／博通",
-      "stance": "偏多",
-      "text": "AI代理上線推升晶片需求，供應鏈擴產動能明顯。"
+      "stance": "中性",
+      "text": "無直接事件，僅有台廠AI供應鏈擴產，資訊不足。"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "中性偏多",
-      "text": "AI算力需求成長，雲端服務與資料中心建設持續擴張。"
+      "text": "AI伺服器與雲端需求上升，但無直接財報或資金流動支持。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "多項財報與融資顯示產業資金活絡，台灣科技鏈獲重視。"
+      "text": "台灣半導體鏈籌資暴增，AI代理與伺服器商機推動投資熱潮。"
     },
     {
       "name": "台灣中小型基金",
       "stance": "偏多",
-      "text": "台廠籌資暴增，資金流入顯示市場對本地AI鏈條信心提升。"
+      "text": "台廠AI籌資暴增，中小基金參與積極，資金流動顯著。"
     },
     {
       "name": "資安基金／ETF",
       "stance": "偏多",
-      "text": "後量子密碼商機引發供應鏈關注，資安投資趨熱。"
+      "text": "後量子密碼商機受關注，資安供應鏈需求上升。"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "AI通膨壓縮債市，資金流向高成長領域，股息型基金受壓。"
+      "text": "AI投資推升經濟動能，但高股息基金未見直接資金流入。"
     }
   ],
   "watchlist": [
-    "輝達晶片走私爭議持續，台廠受影響程度與出口管制變化需觀察。",
-    "AI資料中心擴建受用電與散熱限制，節能技術發展成關鍵。",
-    "台灣AI產業鏈籌資熱絡，資金流向與供應鏈穩定性需持續追蹤。",
-    "後量子密碼商機引發資安供應鏈關注，台廠參與度與技術進度觀察。",
-    "美股AI樂觀情緒延續，需留意政策與地緣議題對資金流動的反彈。"
+    "輝達晶片走私爭議持續，台廠受波及，需關注實際供應鏈影響。",
+    "美國新增出口管制12筆，可能限制台灣半導體技術外溢。",
+    "AI代理上線帶動台廠晶片需求，雲端成長為關鍵驅動力。",
+    "後量子密碼商機引發資安供應鏈投資，台廠受重視。",
+    "全球AI投資推升經濟動能，但泡沫風險與監管政策存疑。"
   ],
-  "market_updated_at": "2026-12-20 08:54",
-  "overview_updated_at": "2026-12-20 08:57",
+  "market_updated_at": "2026-12-20 10:29",
+  "overview_updated_at": "2026-12-20 10:31",
   "morning_report": {
     "date": "2026-12-20",
     "updated_at": "2026-12-20 07:41",
@@ -3488,7 +3491,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-20 08:54",
+    "updated_at": "2026-12-20 10:29",
     "date": "2026-12-17",
     "prev_days": 5,
     "history": [
@@ -3976,9 +3979,9 @@
     "verdict": "資金由玻璃陶瓷、其他電子、塑膠流出，轉向半導體、電腦週邊、電子通路；半導體成交占比升至 38.15%，較前5日平均增加 1.52 個百分點。",
     "source_label": "證交所類股成交量值（12/17 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-20 08:54",
+  "sector_rotation_updated_at": "2026-12-20 10:29",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-20 08:54",
+    "updated_at": "2026-12-20 10:29",
     "source_label": "12/18 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4103,7 +4106,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-20 08:54",
+  "tw_turnover_updated_at": "2026-12-20 10:29",
   "seen_events": [
     {
       "id": "rss-761575113cd4",
@@ -4137,14 +4140,20 @@
     },
     {
       "id": "rss-d68e5c2247e6",
-      "k": "台股震盪千點專家看短線不排除反彈但能否持續3指標",
-      "t": "台股震盪千點！專家看短線不排除反彈 但能否持續3指標成關鍵 | 股匯投資 | 財經",
+      "k": "台股震盪千點專家看短線反彈",
+      "t": "台股震盪千點專家看短線反彈",
       "d": "2026-12-20"
     },
     {
       "id": "rss-d5276b2193cf",
-      "k": "CES明年1月登場AI伺服器低軌衛星機器人3大商",
-      "t": "CES明年1月登場！AI伺服器、低軌衛星、機器人3大商機曝光 49檔概念股、5檔ETF一次看",
+      "k": "CES曝光AI伺服器機器人商機",
+      "t": "CES曝光AI伺服器機器人商機",
+      "d": "2026-12-20"
+    },
+    {
+      "id": "rss-bbdbd2961bcd",
+      "k": "買輝達不如買台積電外媒揭背後優勢",
+      "t": "買輝達不如買台積電？外媒揭背後優勢",
       "d": "2026-12-20"
     },
     {
@@ -4479,8 +4488,8 @@
     },
     {
       "id": "rss-f934d3a02662",
-      "k": "民主黨掌國會頭100小時優先廢川普關稅終結伊朗戰",
-      "t": "民主黨掌國會頭100小時：優先廢川普關稅、終結伊朗戰爭",
+      "k": "民主黨廢川普關稅終結伊朗戰爭",
+      "t": "民主黨廢川普關稅終結伊朗戰爭",
       "d": "2026-12-19"
     },
     {
