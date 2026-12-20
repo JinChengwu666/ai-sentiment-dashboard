@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 11:11",
+  "updated_at": "2026-12-20 11:54",
   "range": {
     "start": "2026/12/16",
     "end": "2026/12/20"
@@ -14,6 +14,25 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-ptt-a4f4b5ffa7be",
+      "date": "2026-12-20",
+      "time": "11:18",
+      "added_at": "2026-12-20 11:54",
+      "title": "輝達遭控為亞馬遜提供融資存信用風險",
+      "summary": "做空機構Culper Research指出，輝達(NVDA-US)可能正在為亞馬遜(AMZN-US)採購GPU提供融資。這項潛在安排可能使股東面臨遠超市場預期的信用風險。. Culper Research週五(18日)在社群平台X上重申對輝達的放空立場，稱輝達可能正在為亞馬遜價值",
+      "rationale": "未經證實的循環融資指控，引發信用風險擔憂",
+      "category": "財報與資金流",
+      "score": -0.8,
+      "companies": [
+        "輝達",
+        "亞馬遜"
+      ],
+      "source": "PTT股票板",
+      "url": "https://reurl.cc/Qm959q",
+      "ptt_push": "11",
+      "judged_by": "model"
+    },
     {
       "id": "rss-bbdbd2961bcd",
       "date": "2026-12-20",
@@ -135,6 +154,21 @@
       "companies": [],
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE52dktudlJNV0ZOWHRWZ1d0TTE3a2s0Wkc1bmtVRGFNR1YyX2lZTkZNS0ZWVENFWmdwaXl1UVlBcGh5VzRQTGJZM1lZM3IwOGs?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-e2acc5b9f1a8",
+      "date": "2026-12-19",
+      "time": "14:26",
+      "added_at": "2026-12-20 11:53",
+      "title": "AI投資轉向獲利驗證法人觀察",
+      "summary": "AI 投資從成長走向獲利驗證法人解析後市觀察指標| 經濟日報",
+      "rationale": "產業從成長轉向獲利驗證，反映市場信心提升",
+      "category": "財報與資金流",
+      "score": 0.5,
+      "companies": [],
+      "source": "LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50M2I2VV9YaGFYRlBmZTFXZjdjcW1JakFJX1BjZG1hSWw4RTc1dDlkQUJWcENtbUpoUEN1Nzg5SXJYcXZXRzRXRzNfdmhkUmZYV1EzRGtn?oc=5",
       "judged_by": "model"
     },
     {
@@ -2299,21 +2333,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-71e85e5c8823",
-      "date": "2026-12-17",
-      "time": "18:56",
-      "added_at": "2026-12-18 06:42",
-      "title": "AI熱潮帶動意法半導體大漲逾6%",
-      "summary": "【即時新聞】AI熱潮帶動意法半導體(STM)大漲逾6%，市場聚焦歐央升息動向-川爺講美股",
-      "rationale": "AI熱潮直接帶動半導體股，反映產業需求擴張",
-      "category": "各國金融體系",
-      "score": 1.5,
-      "companies": [],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORkVsbzNHY0ZReU1nMWw2NjZzQ1pYR2JtTkpCYlpFc2dPcFZCNUViVGRVNmFBZ2ZSaXlfbVpCMWJMRGRMSTN4LXhQcnM2R245cjQ5UUhuTkFLVVRPbFQ0NnR3V2RwSmdtU0ZaRW1PM0hKa2FHS2xMc1VVZ2tHZV85eEJ2UQ?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-2cf51df2749e",
       "date": "2026-12-17",
       "time": "16:13",
@@ -2326,21 +2345,6 @@
       "companies": [],
       "source": "鏡新聞",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tWTQ2RldGeWJvREFfdktZY2dFamtzM05CUHotTHRfeU44ZFFfZWotLW5Lc0xCUUdQWl8xZUp1cXJXWDRoTjlDeUU4bHkxUnFHak9WLXE5M2o?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-008890681696",
-      "date": "2026-12-17",
-      "time": "23:00",
-      "added_at": "2026-12-18 03:27",
-      "title": "禾伸堂受惠AI電源供不應求",
-      "summary": "【即時新聞】禾伸堂受惠AI電源升級供不應求，股價爆量直奔368.5元漲停板",
-      "rationale": "AI電源需求暴增，供不應求，顯示產業擴產與訂單成長，利多",
-      "category": "財報與資金流",
-      "score": 1.5,
-      "companies": [],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUzlJSFpsU01FMUNYbjRpdkRURjQycnpRdkg5WW1FLWVpSmZPOUx5RnF5dXVyWUkxNl9DMEJxZWduNjgzYlpCWThmX0cwV3ExbFR3QTd5YkxmUVJwNWZPQ3JLRlUtcEh5WF9Fei10SE9lWklKcEM3MjhMSnFra29YbWNXTXV3dXFpM1lQM0JTdkg?oc=5",
       "judged_by": "model"
     },
     {
@@ -3328,7 +3332,7 @@
         3677.9
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-20 10:29（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-20 11:54（台北時間）。"
     },
     "fx": {
       "value": 33.071,
@@ -3342,7 +3346,7 @@
         33.071
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-20 10:29（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-20 11:54（台北時間）。"
     }
   },
   "sectors": [
@@ -3394,7 +3398,7 @@
     "後量子密碼商機引發資安供應鏈投資，台廠受重視。",
     "全球AI投資推升經濟動能，但泡沫風險與監管政策存疑。"
   ],
-  "market_updated_at": "2026-12-20 10:29",
+  "market_updated_at": "2026-12-20 11:54",
   "overview_updated_at": "2026-12-20 10:31",
   "morning_report": {
     "date": "2026-12-20",
@@ -3491,7 +3495,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-20 10:29",
+    "updated_at": "2026-12-20 11:54",
     "date": "2026-12-17",
     "prev_days": 5,
     "history": [
@@ -3979,9 +3983,9 @@
     "verdict": "資金由玻璃陶瓷、其他電子、塑膠流出，轉向半導體、電腦週邊、電子通路；半導體成交占比升至 38.15%，較前5日平均增加 1.52 個百分點。",
     "source_label": "證交所類股成交量值（12/17 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-20 10:29",
+  "sector_rotation_updated_at": "2026-12-20 11:54",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-20 10:29",
+    "updated_at": "2026-12-20 11:54",
     "source_label": "12/18 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4106,7 +4110,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-20 10:29",
+  "tw_turnover_updated_at": "2026-12-20 11:54",
   "seen_events": [
     {
       "id": "rss-761575113cd4",
@@ -4154,6 +4158,12 @@
       "id": "rss-bbdbd2961bcd",
       "k": "買輝達不如買台積電外媒揭優勢",
       "t": "買輝達不如買台積電外媒揭優勢",
+      "d": "2026-12-20"
+    },
+    {
+      "id": "rss-ptt-a4f4b5ffa7be",
+      "k": "輝達遭控為亞馬遜800億美元GPU採購提供融資做",
+      "t": "輝達遭控為亞馬遜800億美元GPU採購提供融資 做空機構質疑「循環融資」",
       "d": "2026-12-20"
     },
     {
@@ -4490,6 +4500,12 @@
       "id": "rss-f934d3a02662",
       "k": "民主黨廢川普關稅終結伊朗戰爭",
       "t": "民主黨廢川普關稅終結伊朗戰爭",
+      "d": "2026-12-19"
+    },
+    {
+      "id": "rss-e2acc5b9f1a8",
+      "k": "AI投資從成長走向獲利驗證法人解析後市觀察指標經",
+      "t": "AI 投資從成長走向獲利驗證法人解析後市觀察指標| 經濟日報",
       "d": "2026-12-19"
     },
     {
