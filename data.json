@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 18:53",
+  "updated_at": "2026-12-20 19:21",
   "range": {
     "start": "2026/12/16",
     "end": "2026/12/20"
@@ -14,6 +14,21 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-0bd223e8c317",
+      "date": "2026-12-20",
+      "time": "19:04",
+      "added_at": "2026-12-20 19:21",
+      "title": "中國AI駭客工具引發全球銀行網路攻擊激增",
+      "summary": "中國AI駭客工具引發全球銀行網路攻擊激增——《華爾街日報》 作者 Investing.com Investing.com 香港",
+      "rationale": "AI駭客工具導致銀行網路攻擊升溫，增加產業安全風險，未經證實",
+      "category": "財報與資金流",
+      "score": -1.5,
+      "companies": [],
+      "source": "股市報價& 財經新聞",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aWEV0aDRhUERER3dIdDFrc25qYTg5RTdmQllBOG56c2NNaTJacWFKTXJadkpvRzZwcDFBamV5aWx6QV9PUk1PYldUQ2R4S2NMMElkNXBZV0dfRWt3ZG9WalMxT1NKNnhzX001QlVKVWk?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-831efc8f13d7",
       "date": "2026-12-20",
@@ -572,23 +587,6 @@
       "companies": [],
       "source": "LIFE 生活網",
       "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNMm9mQWpnQjdhUzF1TFJTb0FHU29YVnZBRTJEM284akl4STcxS0NqUENvbElVRkYtV3NwcXU1UlJ3dkd5Ry1nTVR5MGYzVGNQQVlaZjFXQW55eERmY2xFUTRvSTFBY2liVkhnVkhnNDJfTUdMdV9VOFY4MGZLbFVBVHFjNmVwdjVLdHkwVjlKbV9wcVNfeUtJUUhUVnFEU0VpQlFrZnJYdlQ1R0xVMG40a3hnM0FFNnNnbERPSWEySkxtNjAtWHdLRVViRzdwV2diT2p4bGgyMGtPUmJ4VHV1WUJjcGFTSVFOV0x1bk5DVS1RVTJBbkNsWEw0QlFXLUlGd294VnFHTHUzM1E2OXhwR2Jwc3JLNWR3Q1E?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-a5c3fd25114c",
-      "date": "2026-12-19",
-      "time": "17:19",
-      "added_at": "2026-12-19 19:54",
-      "title": "輝達轉租晶片獲利創新高",
-      "summary": "[新聞] 輝達不賣晶片反而更賺？伯恩斯坦揭「以租- 看板 Stock",
-      "rationale": "轉租模式提升營收與利潤，反映AI晶片需求強勁",
-      "category": "財報與資金流",
-      "score": 0.8,
-      "companies": [
-        "輝達"
-      ],
-      "source": "ptt.cc",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80LWRiTWJULVVHTFZmbFZxa2p6VVdkY2E1UjlYdHdyejcwMG0wUEVBUy1pcTN0TTlFQ1hkSC1FQllqX2ZkNW9HYS1EODBKZUZNZGk2YjZvVkVVeWhCWlc2RDFB?oc=5",
       "judged_by": "model"
     },
     {
@@ -3332,7 +3330,7 @@
         3677.9
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-20 18:14（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-20 19:21（台北時間）。"
     },
     "fx": {
       "value": 33.071,
@@ -3346,7 +3344,7 @@
         33.071
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-20 18:14（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-20 19:21（台北時間）。"
     }
   },
   "sectors": [
@@ -3398,7 +3396,7 @@
     "台廠AI籌資暴增，反映資金積極布局，但風險需觀察。",
     "後量子密碼商機受重視，資安供應鏈將成新成長點。"
   ],
-  "market_updated_at": "2026-12-20 18:14",
+  "market_updated_at": "2026-12-20 19:21",
   "overview_updated_at": "2026-12-20 18:58",
   "morning_report": {
     "date": "2026-12-20",
@@ -3495,7 +3493,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-20 18:14",
+    "updated_at": "2026-12-20 19:21",
     "date": "2026-12-17",
     "prev_days": 5,
     "history": [
@@ -3983,9 +3981,9 @@
     "verdict": "資金由玻璃陶瓷、其他電子、塑膠流出，轉向半導體、電腦週邊、電子通路；半導體成交占比升至 38.15%，較前5日平均增加 1.52 個百分點。",
     "source_label": "證交所類股成交量值（12/17 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-20 18:14",
+  "sector_rotation_updated_at": "2026-12-20 19:21",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-20 18:14",
+    "updated_at": "2026-12-20 19:21",
     "source_label": "12/18 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4110,7 +4108,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-20 18:14",
+  "tw_turnover_updated_at": "2026-12-20 19:21",
   "seen_events": [
     {
       "id": "rss-761575113cd4",
@@ -4228,14 +4226,20 @@
     },
     {
       "id": "rss-831efc8f13d7",
-      "k": "美國出口管制加劇中國AI股先飆漲後暴跌泡沫瀕臨破",
-      "t": "美國出口管制加劇！中國AI股先飆漲後暴跌 泡沫瀕臨破裂",
+      "k": "美國出口管制加劇中國AI股暴跌",
+      "t": "美國出口管制加劇 中國AI股暴跌",
       "d": "2026-12-20"
     },
     {
       "id": "rss-0c02fed45b34",
-      "k": "Re新聞輝達不賣晶片反而更賺伯恩斯坦揭以租看板S",
-      "t": "Re: [新聞] 輝達不賣晶片反而更賺？伯恩斯坦揭「以租- 看板 Stock",
+      "k": "輝達轉租晶片模式獲利大增",
+      "t": "輝達轉租晶片模式獲利大增",
+      "d": "2026-12-20"
+    },
+    {
+      "id": "rss-0bd223e8c317",
+      "k": "中國AI駭客工具引發全球銀行網路攻擊激增華爾街日",
+      "t": "中國AI駭客工具引發全球銀行網路攻擊激增——《華爾街日報》 作者 Investing.com - Investing.com 香港",
       "d": "2026-12-20"
     },
     {
