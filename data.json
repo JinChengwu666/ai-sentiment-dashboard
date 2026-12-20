@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 21:35",
+  "updated_at": "2026-12-20 22:31",
   "range": {
     "start": "2026/12/16",
     "end": "2026/12/20"
@@ -15,18 +15,18 @@
   },
   "events": [
     {
-      "id": "rss-7c4d77481f34",
+      "id": "rss-e1b8830295a0",
       "date": "2026-12-20",
-      "time": "17:02",
-      "added_at": "2026-12-20 21:34",
-      "title": "台股休市外銷訂單牽動聖誕週",
-      "summary": "台股前瞻／台美股市週五同休 外銷訂單、PCE牽動聖誕短週",
-      "rationale": "外銷訂單影響台股表現，但屬短期市場因素，未經證實",
+      "time": "21:30",
+      "added_at": "2026-12-20 22:30",
+      "title": "全球股市12月跌逾2% 通膨數據牽動央行決策",
+      "summary": "本週操盤筆記：聖誕行情還會來嗎？全球股市12月跌逾2% 美日通膨數據牽動央行決策",
+      "rationale": "全球股市下跌反映投資情緒轉弱，可能壓低AI相關股價，未經證實",
       "category": "統計數據",
-      "score": 0.1,
+      "score": -0.6,
       "companies": [],
-      "source": "優分析 UAnalyze",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94bUV4NHlHMnY0VlJRNnVRTjJmNVplMGtSVlVuQk42aFFCQzl6dXdFWjBUZVF6WWtRcjdaVnB4bllVd0IwMU9vanlEdkJfVml0QTlVcXVn?oc=5",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4wWTlXeHF3M1hXbEx2T3Q0ZlFlWFNSelBacl9DOFRuemwxQTFCa1UwSmVqblo5bm5MZ0p3VWNkYzVUdlJ3a3EyZVJNTUlNSWs?oc=5",
       "judged_by": "model"
     },
     {
@@ -43,6 +43,21 @@
       "source": "工商時報",
       "url": "https://www.ctee.com.tw/news/20261220700613-430701",
       "ptt_push": "8",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-7c4d77481f34",
+      "date": "2026-12-20",
+      "time": "17:02",
+      "added_at": "2026-12-20 21:34",
+      "title": "台股休市外銷訂單牽動聖誕週",
+      "summary": "台股前瞻／台美股市週五同休 外銷訂單、PCE牽動聖誕短週",
+      "rationale": "外銷訂單影響台股表現，但屬短期市場因素，未經證實",
+      "category": "統計數據",
+      "score": 0.1,
+      "companies": [],
+      "source": "優分析 UAnalyze",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94bUV4NHlHMnY0VlJRNnVRTjJmNVplMGtSVlVuQk42aFFCQzl6dXdFWjBUZVF6WWtRcjdaVnB4bllVd0IwMU9vanlEdkJfVml0QTlVcXVn?oc=5",
       "judged_by": "model"
     },
     {
@@ -394,6 +409,25 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-ptt-4f790fdbebca",
+      "date": "2026-12-19",
+      "time": "17:47",
+      "added_at": "2026-12-20 22:31",
+      "title": "鴻佰員工涉走私輝達晶片 被收押數量超百片",
+      "summary": "鴻海子公司\"鴻佰科技\"爆內鬼，有員工涉嫌走私、將輝達AI晶片轉賣到中國，數量將近百片、價值超過6000萬，11人被收押，\"反紫光奇遊團\"成員許美華說，偷賣半年才發現，顯示內控問題非常嚴重，呼籲其他有類似狀況的廠商，趕快斷尾求生，台灣應該要趁這次，一次痛清除供應鏈蟑螂，專家也說，中",
+      "rationale": "AI晶片走私曝光導致供應鏈安全受疑，內控嚴重失敗，屬重大利空，未經證實",
+      "category": "財報與資金流",
+      "score": -1.5,
+      "companies": [
+        "輝達",
+        "鴻海"
+      ],
+      "source": "民視財經網",
+      "url": "https://www.ftvnews.com.tw/news/detail/2026C19F04M1",
+      "ptt_push": "7",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-4c195a24f15d",
       "date": "2026-12-19",
       "time": "14:00",
@@ -484,21 +518,6 @@
       "companies": [],
       "source": "VOCO News",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54Z1BwWGFyOXhybmg2UlVLMTJDVFl4bkJYb0wtTDh0dGdfUlNXZ1F0ZFN3UmhkSTRJbm5iRzdSeDFRbTZYRC02YmNuSXJQYW5GblJfX1BYSHdFbFAwcXhvRHlVYWlIVWVNTjNCWVE5WS1wczBqU0l3?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-b1356795d0c1",
-      "date": "2026-12-19",
-      "time": "21:49",
-      "added_at": "2026-12-20 03:59",
-      "title": "AI衝擊年輕世代就業 印度徵才腰斬",
-      "summary": "AI衝擊年輕世代就業市場！ 印度博帕爾IT校園徵才腰斬、3城減幅達2成",
-      "rationale": "AI導致IT人才需求劇減，反映產業自動化趨勢，未經證實",
-      "category": "其他",
-      "score": -0.6,
-      "companies": [],
-      "source": "VOCO News",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OMHBscVlWTDNKY2x3Ty1WY2dFS2pUUW9VVXNUdmxteWpTSU8zRlJWckJGVkNXV1dpWEN0Sjl1VDF3VzloTi1hcFlFYlc4M0xxVTRHSk1ES1pXMUw5SVRzWjJMclhHMHFscFI3aFhRWm5oZmZnZVFZ?oc=5",
       "judged_by": "model"
     },
     {
@@ -1506,21 +1525,6 @@
       ],
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBlVmJRbkR2TXNVUnl5U2RFeFp6anlzaU1uR0tDT2c4N19QRG9QX3lZYzJaSzljbEQtcFRMaHZoTGlzcnFoUmRVV2VMY1hCdG8?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-e978ed9ce78d",
-      "date": "2026-12-18",
-      "time": "18:58",
-      "added_at": "2026-12-18 19:20",
-      "title": "Nebius營收翻倍受華爾街看好",
-      "summary": "【即時新聞】AI基建逆風！Nebius(NBIS)下半年暴跌63%，華爾街卻看好這2檔營收翻倍",
-      "rationale": "營收翻倍反映業務成長，顯示AI基建潛力被認可，利多產業表現",
-      "category": "財報與資金流",
-      "score": 0.5,
-      "companies": [],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbVZDMFNNZE4xM05neUhXMDE4dGFhOV9mSUpEZTg4ejRZLUlXbXRYSzJ1b3RpbDJBNnlueGJpX3gwQXFKbkFxeU9GeUxCWWQ0NEZ1bWpuTDVnUjcxLTFkbTkxVDFDNkI1Z0thZnUxd01EWlZGLTNNLU1fZkVwU2NMOTlHZVIySzBTQ3FHX2wtMFE?oc=5",
       "judged_by": "model"
     },
     {
@@ -3333,7 +3337,7 @@
         3677.9
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-20 20:46（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-20 22:31（台北時間）。"
     },
     "fx": {
       "value": 33.071,
@@ -3347,7 +3351,7 @@
         33.071
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-20 20:46（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-20 22:31（台北時間）。"
     }
   },
   "sectors": [
@@ -3399,7 +3403,7 @@
     "AI資料中心建設放緩，可能壓縮短期算力需求與投資動能。",
     "甲骨文財報表現強勁，AI鏈鬆口氣，反映市場對產業景氣信心回穩。"
   ],
-  "market_updated_at": "2026-12-20 20:46",
+  "market_updated_at": "2026-12-20 22:31",
   "overview_updated_at": "2026-12-20 21:38",
   "morning_report": {
     "date": "2026-12-20",
@@ -3496,7 +3500,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-20 20:46",
+    "updated_at": "2026-12-20 22:31",
     "date": "2026-12-17",
     "prev_days": 5,
     "history": [
@@ -3984,9 +3988,9 @@
     "verdict": "資金由玻璃陶瓷、其他電子、塑膠流出，轉向半導體、電腦週邊、電子通路；半導體成交占比升至 38.15%，較前5日平均增加 1.52 個百分點。",
     "source_label": "證交所類股成交量值（12/17 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-20 20:46",
+  "sector_rotation_updated_at": "2026-12-20 22:31",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-20 20:46",
+    "updated_at": "2026-12-20 22:31",
     "source_label": "12/18 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4111,7 +4115,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-20 20:46",
+  "tw_turnover_updated_at": "2026-12-20 22:31",
   "seen_events": [
     {
       "id": "rss-761575113cd4",
@@ -4253,14 +4257,20 @@
     },
     {
       "id": "rss-7c4d77481f34",
-      "k": "台股前瞻台美股市週五同休外銷訂單PCE牽動聖誕短",
-      "t": "台股前瞻／台美股市週五同休 外銷訂單、PCE牽動聖誕短週",
+      "k": "台股休市外銷訂單牽動聖誕週",
+      "t": "台股休市外銷訂單牽動聖誕週",
       "d": "2026-12-20"
     },
     {
       "id": "rss-ptt-d61be9d7ee40",
-      "k": "黃仁勳力挺開源AI對限制AI研究感到困惑",
-      "t": "黃仁勳力挺開源AI 對限制AI研究感到困惑",
+      "k": "黃仁勳力挺開源AI研究",
+      "t": "黃仁勳力挺開源AI研究",
+      "d": "2026-12-20"
+    },
+    {
+      "id": "rss-e1b8830295a0",
+      "k": "本週操盤筆記聖誕行情還會來嗎全球股市12月跌逾2",
+      "t": "本週操盤筆記：聖誕行情還會來嗎？全球股市12月跌逾2% 美日通膨數據牽動央行決策",
       "d": "2026-12-20"
     },
     {
@@ -4627,6 +4637,12 @@
       "id": "rss-4c195a24f15d",
       "k": "晶片兩日暴漲15似泡沫反彈",
       "t": "晶片兩日暴漲15%似泡沫反彈",
+      "d": "2026-12-19"
+    },
+    {
+      "id": "rss-ptt-4f790fdbebca",
+      "k": "半年才報案鴻佰員工涉走私輝達晶片專",
+      "t": "半年才報案? 鴻佰員工涉走私輝達晶片 專:",
       "d": "2026-12-19"
     },
     {
