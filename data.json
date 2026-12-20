@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 05:30",
+  "updated_at": "2026-12-21 06:18",
   "range": {
     "start": "2026/12/17",
     "end": "2026/12/21"
@@ -14,6 +14,36 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-192b1e9667e6",
+      "date": "2026-12-21",
+      "time": "06:09",
+      "added_at": "2026-12-21 06:18",
+      "title": "高盛警示美股反彈為假突破升息壓力升",
+      "summary": "高盛示警美股年末反彈恐是假突破！「4大利多」1月消退、Fed升息壓力升高",
+      "rationale": "Fed升息壓力升高不利AI股投資環境，未經證實",
+      "category": "各國金融體系",
+      "score": -0.8,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xcXJVUU5jWDRQU2xERjdHM0FyN3cybGstd251cDNmbnY5WmQwN1Y2c3FlMXpkS2ZxZVVhT2t2X2hHT2FnQk9EZmN0Y3VCYk0?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ec25f422c87b",
+      "date": "2026-12-21",
+      "time": "05:30",
+      "added_at": "2026-12-21 06:18",
+      "title": "AI浪潮推動金融便利店開張",
+      "summary": "〈財經週報-財經焦點〉AI浪潮席捲2026金融科技展 國泰「金融生活便利店」開張",
+      "rationale": "AI應用落地於金融服務，顯示產業擴張與需求成長",
+      "category": "重大政治人物與政策",
+      "score": 0.6,
+      "companies": [],
+      "source": "自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wTDc2NjdBdVE5ZkRKQ3hSdnlzcXJrVEt0ejF0czRMelBGQVNlYTU5UnVjNC1TdTVSZHZLV3ZiaWZvS3NSTkxmMjBoM0pDU2M3aVppMUxR0gFbQVVfeXFMT0VVVU85aVNjSXRtUWczLVE1VTlnX3NGSEdKTTlyU1JWeU9pUXVqSTBCeTBNRllpOEVkUmcwU0FYRk0wQXl4bEx0YXdHS2MyU0pLMU50dUUxWWJWcw?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-8fa7140e5a41",
       "date": "2026-12-21",
@@ -204,23 +234,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-eacb017cdd7a",
-      "date": "2026-12-20",
-      "time": "23:04",
-      "added_at": "2026-12-21 02:32",
-      "title": "華碩尾牙活動引發內部歡呼",
-      "summary": "加抽4台車還不夠 施崇棠多喊這兩句 華碩尾牙全場嗨到地震",
-      "rationale": "內部活動無實質產業或財務影響，屬中性",
-      "category": "財報與資金流",
-      "score": 0.0,
-      "companies": [
-        "華碩"
-      ],
-      "source": "鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hZ2xrUnFYZlpGZ0M0cWtoTWNDNGFPYVBxVHRSM20xaktFY05fZUNkN0Q1Y0xZMDVkVWhWNExyWXVLVlF1T2p0Xy01aGJ4UFpPWUVNa0xJRVNUak1rYTQxVGN3Q2E?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-1ba4947ddd2c",
       "date": "2026-12-20",
       "time": "19:06",
@@ -362,21 +375,6 @@
       "companies": [],
       "source": "NOWnews今日新聞",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBTRDE3bjVrZFdtbTJ6Qmp1WC1IYVdrRUFNRzNWUzdYZVhSdnhOdXd3WW1QczZ1U0pnbHFoQV9nZmlaS1RvU3BQWHJYSDY?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-960e302019ee",
-      "date": "2026-12-20",
-      "time": "20:05",
-      "added_at": "2026-12-21 00:53",
-      "title": "中東衝突推升油價能源股上漲",
-      "summary": "【即時新聞】中東衝突推升國際油價全週大漲逾5%，能源類股ETF(XLE)單週上漲2.1%-川爺講美股",
-      "rationale": "能源價格上漲影響AI供應鏈成本，屬利空",
-      "category": "重大政治人物與政策",
-      "score": -0.2,
-      "companies": [],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTzBoMlZhQjhIcmtoMng1UVl1VmVmZFh5QzNkbWZZX3ZYb2x0UUtrVE01bVFMNlluWEhsc2Q1ejFLTmZ3UmNYaEtaV3lmVm5hTF9vWURqMTE0UHdjSHV2eEg3dzljWnU1YnN6VVRsRW9WOXlvWmx0SHBuWWI5Rmd1dGhLSQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -3325,7 +3323,7 @@
         3677.9
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-21 04:50（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-21 06:18（台北時間）。"
     },
     "fx": {
       "value": 33.103,
@@ -3339,7 +3337,7 @@
         33.103
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-21 04:50（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-21 06:18（台北時間）。"
     }
   },
   "sectors": [
@@ -3391,7 +3389,7 @@
     "中國AI駭客工具擴散，全球銀行遭攻擊，資安投資需求是否上升。",
     "美國或降息與日元貶值帶動AI相關企業獲利，台灣企業獲利潛力受關注。"
   ],
-  "market_updated_at": "2026-12-21 04:50",
+  "market_updated_at": "2026-12-21 06:18",
   "overview_updated_at": "2026-12-21 05:34",
   "morning_report": {
     "date": "2026-12-20",
@@ -3488,7 +3486,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-21 04:50",
+    "updated_at": "2026-12-21 06:18",
     "date": "2026-12-17",
     "prev_days": 5,
     "history": [
@@ -3976,9 +3974,9 @@
     "verdict": "資金由玻璃陶瓷、其他電子、塑膠流出，轉向半導體、電腦週邊、電子通路；半導體成交占比升至 38.15%，較前5日平均增加 1.52 個百分點。",
     "source_label": "證交所類股成交量值（12/17 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-21 04:50",
+  "sector_rotation_updated_at": "2026-12-21 06:18",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-21 04:50",
+    "updated_at": "2026-12-21 06:18",
     "source_label": "12/18 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4103,7 +4101,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-21 04:50",
+  "tw_turnover_updated_at": "2026-12-21 06:18",
   "seen_events": [
     {
       "id": "rss-d12b835129ae",
@@ -4133,6 +4131,18 @@
       "id": "rss-32bfd34be4b9",
       "k": "華爾街預期明年AI市場信心將好轉",
       "t": "華爾街預期明年AI市場信心將好轉",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-192b1e9667e6",
+      "k": "高盛示警美股年末反彈恐是假突破4大利多1月消退F",
+      "t": "高盛示警美股年末反彈恐是假突破！「4大利多」1月消退、Fed升息壓力升高",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-ec25f422c87b",
+      "k": "財經週報財經焦點AI浪潮席捲2026金融科技展國",
+      "t": "〈財經週報-財經焦點〉AI浪潮席捲2026金融科技展 國泰「金融生活便利店」開張",
       "d": "2026-12-21"
     },
     {
@@ -4503,8 +4513,8 @@
     },
     {
       "id": "rss-a672679977ca",
-      "k": "8050廣積外資連3買周線MACD即將轉正股市公",
-      "t": "8050 廣積，外資連 3買，周線 MACD 即將轉正 | 股市公務員 March Chiu的貼文",
+      "k": "外資連續三買廣積股價將轉正",
+      "t": "外資連續三買廣積股價將轉正",
       "d": "2026-12-20"
     },
     {
