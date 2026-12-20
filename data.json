@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20 13:46",
+  "updated_at": "2026-12-20 14:21",
   "range": {
     "start": "2026/12/16",
     "end": "2026/12/20"
   },
-  "headline": "輝達走私與政策爭議衝擊台廠，AI投資仍顯熱潮，產業鏈資金需求穩健",
+  "headline": "AI產業資金轉向獲利驗證，台廠需求上升但地緣與政策風險顯現",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,36 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-e5a8f978608d",
+      "date": "2026-12-20",
+      "time": "10:17",
+      "added_at": "2026-12-20 14:21",
+      "title": "中國主導全球AI合作組織運行",
+      "summary": "中國主導世界AI合作組織在上海實體化運行 陳杰任首任秘書長",
+      "rationale": "中國主導全球AI組織可能加劇出口管制與政治壓力，屬利空",
+      "category": "其他",
+      "score": -0.8,
+      "companies": [],
+      "source": "VOCO News",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81ZFpHWURGbFhaUnFBU2hKQ0g4VEo1dFVxbUxSdFYyMHhBZGNPWHRMQmw2TWRXVGg2N1U3TDB0ZXpuMmpMTWJqM2RnZ0oxb3Zzb0tuNWhlUDYtTVRzeGd1TEtSSXI1bWswQTlCZVBvaTBPWktSZXhr?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-62992d057413",
+      "date": "2026-12-20",
+      "time": "14:08",
+      "added_at": "2026-12-20 14:21",
+      "title": "國安基金不擴增恐守不住",
+      "summary": "國安基金「若不擴增」遇1攻擊慘了？ 謝金河：根本守不住",
+      "rationale": "國安基金若不擴增將難以應對攻擊，顯示安全威脅升級，未經證實",
+      "category": "各國金融體系",
+      "score": -1.0,
+      "companies": [],
+      "source": "Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOMFNoUF9NQlJqZUV3LVpzNG5mWldvYkU0MGJKNFJfaGpET1JmN19Oc05QX21Wdlk1N3ZfRUg1ZUE5amx4Y3EyYzJUVllOVFA3WnJUNzdaRkZiRUtHUkpwNjEyWFVZWUtGS3hGazhkSDNZM1BKTUdRNzVxdXI3Rm5UeVNMWXh0ZVZGdDAzdlhLYWIwc3NFb24wdjJGa09BZ2NVOEhuLVF6N2llcVpaNWljbUVfUXQ3NXNYVlpTTGxvZUdZQ1ZHdFNQR05jZC1qaTlFMk1ibVpGNV9sWHNTQVRMN2pKSVVXT000clFiOV9KOFdiakk5YnJ4UExydjgxRE4tXzJZUW4zeWl3bUVvdV9uZG5BQV93UGZ1dTI5TlhLN0plVGc3SFVpNm85YzVpTmlYWS13Um5KelA2ZlE5NjV0aDFGZUxNMDlVYmpId2t5YXVJTlRxbDUtanp1VXc5QQ?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-5e2baf6b09b8",
       "date": "2026-12-20",
@@ -1140,21 +1170,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-29231cba6f1d",
-      "date": "2026-12-18",
-      "time": "09:37",
-      "added_at": "2026-12-19 00:36",
-      "title": "外媒盤點AI翻車5大事件黃仁勳入列",
-      "summary": "2026回顧／外媒盤點AI翻車5大事件黃仁勳也入列| 新趨勢",
-      "rationale": "AI技術失敗事件曝光，引發市場對產業發展信心受挫，黃仁勳入列顯示風險升級，未經證實",
-      "category": "其他",
-      "score": -1.0,
-      "companies": [],
-      "source": "newsworld.com.tw",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WYm41bE9mNHREMmdiekYwQUNDb0xtdWVqRERxYTd3QzBGTlJHRnVwMnYwNUo5U3pSb050N1VIaU1BWm1kTURBTVVTeHRObUM0OG5FYTR3OHhLdw?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ptt-73a9eec32bbf",
       "date": "2026-12-18",
       "time": "23:18",
@@ -1408,21 +1423,6 @@
       "companies": [],
       "source": "CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbVZDMFNNZE4xM05neUhXMDE4dGFhOV9mSUpEZTg4ejRZLUlXbXRYSzJ1b3RpbDJBNnlueGJpX3gwQXFKbkFxeU9GeUxCWWQ0NEZ1bWpuTDVnUjcxLTFkbTkxVDFDNkI1Z0thZnUxd01EWlZGLTNNLU1fZkVwU2NMOTlHZVIySzBTQ3FHX2wtMFE?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-634e92fdff8b",
-      "date": "2026-12-18",
-      "time": "07:20",
-      "added_at": "2026-12-18 19:20",
-      "title": "英歐央行利率政策分歧引通膨壓力",
-      "summary": "英國央行意外5比4按兵不動！歐洲央行卻升息1碼至2.75%，伊朗戰爭能源通膨讓兩大央行不同調| 財經中心| 財經",
-      "rationale": "高利率環境增加企業負債成本，不利AI投資與擴產，屬利空",
-      "category": "重大政治人物與政策",
-      "score": -0.4,
-      "companies": [],
-      "source": "風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ERHJoWG5la1JxOVFkOXJQMm9iNTM5c0V3eC1EYVVXMGt5QWJLa29iVFlBT0I0SURaa0Z4RFlWZE9vZlZZREZHa2tReWxaZw?oc=5",
       "judged_by": "model"
     },
     {
@@ -3310,12 +3310,12 @@
   ],
   "stance": {
     "tw": {
-      "label": "中性偏空",
-      "text": "輝達走私與台廠被指涉引發政策爭議，台積電與半導體鏈受影響，但AI投資與資本需求仍具動能，證據有限。"
+      "label": "中性偏多",
+      "text": "台廠AI需求因代理人應用上升，籌資熱絡，但兩岸誤會與晶片歸屬爭議帶來政策風險，整體偏多但具備變數。"
     },
     "us": {
-      "label": "中性偏多",
-      "text": "AI投資持續擴張，美股漲勢反映樂觀，美電廠擴容與資安供應鏈受關注，顯示長期需求支撐。"
+      "label": "利空",
+      "text": "美對台企晶片走私點名、AI數據中心擴建受制、監管趨嚴，資金流動受壓，整體環境偏負向。"
     }
   },
   "market": {
@@ -3331,7 +3331,7 @@
         3677.9
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-20 13:11（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-20 14:21（台北時間）。"
     },
     "fx": {
       "value": 33.071,
@@ -3345,60 +3345,60 @@
         33.071
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-20 13:11（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-20 14:21（台北時間）。"
     }
   },
   "sectors": [
     {
       "name": "輝達",
-      "stance": "偏空",
-      "text": "走私爭議與政策誤訊引發負面關注，利潤穩但信任受損。"
+      "stance": "偏多",
+      "text": "晶片租賃模式獲利創新高，需求穩定，雖有走私爭議，但整體營運表現強勁。"
     },
     {
       "name": "台積電",
       "stance": "中性",
-      "text": "未直接受影響，但晶片供應鏈受外部事件波及，需求未顯著變動。"
+      "text": "未直接提及需求變化，AI產業鏈重組中，但缺乏明確利多或利空支撐。"
     },
     {
       "name": "聯發科／博通",
-      "stance": "中性",
-      "text": "AI伺服器需求推升，但無直接政策或財報支持，影響有限。"
+      "stance": "偏多",
+      "text": "AI代理人應用推升晶片需求，台廠供應鏈擴產，需求面積極。"
     },
     {
       "name": "甲骨文／CoreWeave",
-      "stance": "偏多",
-      "text": "AI伺服器與雲端需求成長，資金流入持續，利多支撐。"
+      "stance": "中性偏空",
+      "text": "AI伺服器與雲端需求成長，但全球投資趨於保守，企業轉向獲利驗證。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "台灣半導體鏈籌資暴增，AI應用與供應鏈擴產具實質動能。"
+      "text": "台廠籌資暴增，AI應用落地，產業鏈價值重組，資金持續流入。"
     },
     {
       "name": "台灣中小型基金",
-      "stance": "分化",
-      "text": "部分新創獲資，但資金集中於大型AI項目，中小企業參與有限。"
+      "stance": "相對偏多",
+      "text": "台廠AI籌資熱絡，資金積極投入，中小型創投獲利驗證強。"
     },
     {
       "name": "資安基金／ETF",
       "stance": "偏多",
-      "text": "後量子密碼商機受關注，資安供應鏈需求上升，投資動能強。"
+      "text": "後量子密碼商機受關注，資安供應鏈需求上升，投資動能顯著。"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "AI投資熱潮未直接影響股息表現，市場資金偏重成長型。"
+      "text": "AI投資熱潮中，高股息基金受散戶財富綁定影響，資金流動性受控。"
     }
   ],
   "watchlist": [
-    "輝達走私爭議持續影響台廠聲譽與政策環境，需觀察美方澄清與調查進度。",
-    "AI資料中心建設需求與散熱技術合作，反映產業鏈技術升級動能。",
-    "台灣半導體產業鏈籌資暴增，顯示資金對AI應用鏈路信心強化。",
-    "後量子密碼與資安供應鏈受政策重視，台廠獲利潛能受關注。",
-    "AI代理人上線帶動晶片需求，雲端與台廠擴產動能具可觀察性。"
+    "輝達晶片走私爭議持續，台廠受波及，需觀察美方澄清與實際供應鏈影響。",
+    "AI代理人應用推升台廠晶片需求，雲端成長驅動供應鏈擴產。",
+    "全球AI投資趨於獲利驗證，資金從擴張轉向穩定性，影響產業資金流向。",
+    "後量子密碼商機引發資安供應鏈關注，台廠資安鏈條擴張潛力受重視。",
+    "美對台企晶片歸屬指稱加劇兩岸疑慮，需持續追蹤政策與實際行動。"
   ],
-  "market_updated_at": "2026-12-20 13:11",
-  "overview_updated_at": "2026-12-20 13:15",
+  "market_updated_at": "2026-12-20 14:21",
+  "overview_updated_at": "2026-12-20 14:26",
   "morning_report": {
     "date": "2026-12-20",
     "updated_at": "2026-12-20 07:41",
@@ -3494,7 +3494,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-20 13:11",
+    "updated_at": "2026-12-20 14:21",
     "date": "2026-12-17",
     "prev_days": 5,
     "history": [
@@ -3982,9 +3982,9 @@
     "verdict": "資金由玻璃陶瓷、其他電子、塑膠流出，轉向半導體、電腦週邊、電子通路；半導體成交占比升至 38.15%，較前5日平均增加 1.52 個百分點。",
     "source_label": "證交所類股成交量值（12/17 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-20 13:11",
+  "sector_rotation_updated_at": "2026-12-20 14:21",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-20 13:11",
+    "updated_at": "2026-12-20 14:21",
     "source_label": "12/18 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4109,7 +4109,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-20 13:11",
+  "tw_turnover_updated_at": "2026-12-20 14:21",
   "seen_events": [
     {
       "id": "rss-761575113cd4",
@@ -4173,8 +4173,20 @@
     },
     {
       "id": "rss-5e2baf6b09b8",
-      "k": "AI掀起臺灣獨立藥局數位轉型浪潮智慧採購與合作聯",
-      "t": "AI掀起臺灣獨立藥局數位轉型浪潮！智慧採購與合作聯盟開創新商機兼顧經營效率與藥師專業自主權—全國聯合行銷股分有限公司執行長分享!",
+      "k": "AI推動獨立藥局數位轉型創商機",
+      "t": "AI推動獨立藥局數位轉型創商機",
+      "d": "2026-12-20"
+    },
+    {
+      "id": "rss-e5a8f978608d",
+      "k": "中國主導世界AI合作組織在上海實體化運行陳杰任首",
+      "t": "中國主導世界AI合作組織在上海實體化運行 陳杰任首任秘書長",
+      "d": "2026-12-20"
+    },
+    {
+      "id": "rss-62992d057413",
+      "k": "國安基金若不擴增遇1攻擊慘了謝金河根本守不住",
+      "t": "國安基金「若不擴增」遇1攻擊慘了？ 謝金河：根本守不住",
       "d": "2026-12-20"
     },
     {
