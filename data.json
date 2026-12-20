@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20 14:21",
+  "updated_at": "2026-12-20 15:25",
   "range": {
     "start": "2026/12/16",
     "end": "2026/12/20"
   },
-  "headline": "AI產業資金轉向獲利驗證，台廠需求上升但地緣與政策風險顯現",
+  "headline": "AI產業政策與資金流向多元，台廠獲利與需求受肯定，但地緣與供應鏈風險仍存",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -27,21 +27,6 @@
       "companies": [],
       "source": "VOCO News",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81ZFpHWURGbFhaUnFBU2hKQ0g4VEo1dFVxbUxSdFYyMHhBZGNPWHRMQmw2TWRXVGg2N1U3TDB0ZXpuMmpMTWJqM2RnZ0oxb3Zzb0tuNWhlUDYtTVRzeGd1TEtSSXI1bWswQTlCZVBvaTBPWktSZXhr?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-62992d057413",
-      "date": "2026-12-20",
-      "time": "14:08",
-      "added_at": "2026-12-20 14:21",
-      "title": "國安基金不擴增恐守不住",
-      "summary": "國安基金「若不擴增」遇1攻擊慘了？ 謝金河：根本守不住",
-      "rationale": "國安基金若不擴增將難以應對攻擊，顯示安全威脅升級，未經證實",
-      "category": "各國金融體系",
-      "score": -1.0,
-      "companies": [],
-      "source": "Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOMFNoUF9NQlJqZUV3LVpzNG5mWldvYkU0MGJKNFJfaGpET1JmN19Oc05QX21Wdlk1N3ZfRUg1ZUE5amx4Y3EyYzJUVllOVFA3WnJUNzdaRkZiRUtHUkpwNjEyWFVZWUtGS3hGazhkSDNZM1BKTUdRNzVxdXI3Rm5UeVNMWXh0ZVZGdDAzdlhLYWIwc3NFb24wdjJGa09BZ2NVOEhuLVF6N2llcVpaNWljbUVfUXQ3NXNYVlpTTGxvZUdZQ1ZHdFNQR05jZC1qaTlFMk1ibVpGNV9sWHNTQVRMN2pKSVVXT000clFiOV9KOFdiakk5YnJ4UExydjgxRE4tXzJZUW4zeWl3bUVvdV9uZG5BQV93UGZ1dTI5TlhLN0plVGc3SFVpNm85YzVpTmlYWS13Um5KelA2ZlE5NjV0aDFGZUxNMDlVYmpId2t5YXVJTlRxbDUtanp1VXc5QQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -216,6 +201,21 @@
       "companies": [],
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE52dktudlJNV0ZOWHRWZ1d0TTE3a2s0Wkc1bmtVRGFNR1YyX2lZTkZNS0ZWVENFWmdwaXl1UVlBcGh5VzRQTGJZM1lZM3IwOGs?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-8ca2a64053b4",
+      "date": "2026-12-19",
+      "time": "10:41",
+      "added_at": "2026-12-20 15:25",
+      "title": "國安基金修法擴大規模",
+      "summary": "國安基金擴大規模修法｜新聞事件整理與重點摘要",
+      "rationale": "修法可能影響投資方向，但未明確內容，屬未經證實",
+      "category": "各國金融體系",
+      "score": 0.1,
+      "companies": [],
+      "source": "Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHS1JTaVBxVGNFSlFUcWRMLVRxNHVOU01RS0ZSRUI0TjgwZEFocGhOSnFqb3d5bkw4MFpQa3ppUmg3b0d3QVJkaTZNbldOdVJyWGxfWFdaWGlLNnlCYU1PWmdNNVBQTDB0d2RIRVNjakwzeVo2V3dxcmdOb01DOTA?oc=5",
       "judged_by": "model"
     },
     {
@@ -3311,11 +3311,11 @@
   "stance": {
     "tw": {
       "label": "中性偏多",
-      "text": "台廠AI需求因代理人應用上升，籌資熱絡，但兩岸誤會與晶片歸屬爭議帶來政策風險，整體偏多但具備變數。"
+      "text": "台灣半導體鏈獲利與需求強化，數位轉型與資安供應鏈受關注，但兩岸誤會與晶片走私爭議仍帶負面影響。"
     },
     "us": {
       "label": "利空",
-      "text": "美對台企晶片走私點名、AI數據中心擴建受制、監管趨嚴，資金流動受壓，整體環境偏負向。"
+      "text": "美對台企晶片走私點名、AI數據中心擴建受制、金融體系升息與監管壓力增加，投資風險上升。"
     }
   },
   "market": {
@@ -3331,7 +3331,7 @@
         3677.9
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-20 14:21（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-20 15:25（台北時間）。"
     },
     "fx": {
       "value": 33.071,
@@ -3345,60 +3345,60 @@
         33.071
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-20 14:21（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-20 15:25（台北時間）。"
     }
   },
   "sectors": [
     {
       "name": "輝達",
-      "stance": "偏多",
-      "text": "晶片租賃模式獲利創新高，需求穩定，雖有走私爭議，但整體營運表現強勁。"
+      "stance": "相對偏多",
+      "text": "晶片租賃與獲利模式受肯定，雖有走私爭議，但整體營運與需求仍強。"
     },
     {
       "name": "台積電",
       "stance": "中性",
-      "text": "未直接提及需求變化，AI產業鏈重組中，但缺乏明確利多或利空支撐。"
+      "text": "未直接提及，但AI產業鏈需求與資金流顯示潛在支持，無明確利多或利空。"
     },
     {
       "name": "聯發科／博通",
-      "stance": "偏多",
-      "text": "AI代理人應用推升晶片需求，台廠供應鏈擴產，需求面積極。"
+      "stance": "中性偏多",
+      "text": "AI外勤與代理人應用推動需求，台廠籌資增加反映市場信心。"
     },
     {
       "name": "甲骨文／CoreWeave",
-      "stance": "中性偏空",
-      "text": "AI伺服器與雲端需求成長，但全球投資趨於保守，企業轉向獲利驗證。"
+      "stance": "中性",
+      "text": "全球AI投資與伺服器應用增加，但無明確利多或利空事件。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "台廠籌資暴增，AI應用落地，產業鏈價值重組，資金持續流入。"
+      "text": "台灣半導體價值重組與多項新創獲資，顯示產業鏈活絡與資金流入。"
     },
     {
       "name": "台灣中小型基金",
-      "stance": "相對偏多",
-      "text": "台廠AI籌資熱絡，資金積極投入，中小型創投獲利驗證強。"
+      "stance": "偏多",
+      "text": "台廠AI籌資暴增，顯示中小型基金積極參與產業投資。"
     },
     {
       "name": "資安基金／ETF",
       "stance": "偏多",
-      "text": "後量子密碼商機受關注，資安供應鏈需求上升，投資動能顯著。"
+      "text": "後量子密碼商機受關注，資安供應鏈需求上升。"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "AI投資熱潮中，高股息基金受散戶財富綁定影響，資金流動性受控。"
+      "text": "AI投資推升經濟動能，但高股息基金未受直接影響。"
     }
   ],
   "watchlist": [
-    "輝達晶片走私爭議持續，台廠受波及，需觀察美方澄清與實際供應鏈影響。",
-    "AI代理人應用推升台廠晶片需求，雲端成長驅動供應鏈擴產。",
-    "全球AI投資趨於獲利驗證，資金從擴張轉向穩定性，影響產業資金流向。",
-    "後量子密碼商機引發資安供應鏈關注，台廠資安鏈條擴張潛力受重視。",
-    "美對台企晶片歸屬指稱加劇兩岸疑慮，需持續追蹤政策與實際行動。"
+    "輝達晶片走私爭議持續影響台廠供應鏈，需觀察美方澄清與實際調查結果。",
+    "AI數據中心建設放緩與算力需求變化，可能影響後續半導體訂單。",
+    "台灣半導體產業鏈2027-2032價值重組，需關注產業鏈整合與資金動向。",
+    "AI代理人應用擴張帶動晶片需求，台廠供應鏈擴產動能受肯定。",
+    "後量子密碼商機引發資安供應鏈關注，台廠資安投資與技術佈局受重視。"
   ],
-  "market_updated_at": "2026-12-20 14:21",
-  "overview_updated_at": "2026-12-20 14:26",
+  "market_updated_at": "2026-12-20 15:25",
+  "overview_updated_at": "2026-12-20 15:29",
   "morning_report": {
     "date": "2026-12-20",
     "updated_at": "2026-12-20 07:41",
@@ -3494,7 +3494,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-20 14:21",
+    "updated_at": "2026-12-20 15:25",
     "date": "2026-12-17",
     "prev_days": 5,
     "history": [
@@ -3982,9 +3982,9 @@
     "verdict": "資金由玻璃陶瓷、其他電子、塑膠流出，轉向半導體、電腦週邊、電子通路；半導體成交占比升至 38.15%，較前5日平均增加 1.52 個百分點。",
     "source_label": "證交所類股成交量值（12/17 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-20 14:21",
+  "sector_rotation_updated_at": "2026-12-20 15:25",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-20 14:21",
+    "updated_at": "2026-12-20 15:25",
     "source_label": "12/18 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4109,7 +4109,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-20 14:21",
+  "tw_turnover_updated_at": "2026-12-20 15:25",
   "seen_events": [
     {
       "id": "rss-761575113cd4",
@@ -4179,8 +4179,8 @@
     },
     {
       "id": "rss-e5a8f978608d",
-      "k": "中國主導世界AI合作組織在上海實體化運行陳杰任首",
-      "t": "中國主導世界AI合作組織在上海實體化運行 陳杰任首任秘書長",
+      "k": "中國主導全球AI合作組織運行",
+      "t": "中國主導全球AI合作組織運行",
       "d": "2026-12-20"
     },
     {
@@ -4529,6 +4529,12 @@
       "id": "rss-e2acc5b9f1a8",
       "k": "AI投資轉向獲利驗證法人觀察",
       "t": "AI投資轉向獲利驗證法人觀察",
+      "d": "2026-12-19"
+    },
+    {
+      "id": "rss-8ca2a64053b4",
+      "k": "國安基金擴大規模修法新聞事件整理與重點摘要",
+      "t": "國安基金擴大規模修法｜新聞事件整理與重點摘要",
       "d": "2026-12-19"
     },
     {
