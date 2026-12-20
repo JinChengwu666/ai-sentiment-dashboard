@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 16:55",
+  "updated_at": "2026-12-20 17:34",
   "range": {
     "start": "2026/12/16",
     "end": "2026/12/20"
@@ -14,6 +14,39 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-ptt-df0b79f42394",
+      "date": "2026-12-20",
+      "time": "17:01",
+      "added_at": "2026-12-20 17:34",
+      "title": "川普警告黃仁勳恐投奔中國 被指涉間諜",
+      "summary": "輝達執行長黃仁勳近期因疑似與中國間諜發展婚外情、使先進晶片流入中國，遭到美國國會跨黨派議員猛烈砲轟。對此，美國總統川普警告，「如果把黃仁勳逼得太狠，他可能有權去為中國工作」，並擔憂北京會砸下數十億美元助他研發新一代AI晶片。. 事實上，川普的擔憂並非空穴來",
+      "rationale": "美國總統警告黃仁勳涉間諜行為，未經證實，恐引發出口管制升級與政治壓力",
+      "category": "重大政治人物與政策",
+      "score": -1.4,
+      "companies": [
+        "輝達"
+      ],
+      "source": "ETtoday財經雲",
+      "url": "https://www.ettoday.net/news/20261220/3291883.htm",
+      "ptt_push": "22",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-cc58f2053200",
+      "date": "2026-12-20",
+      "time": "12:32",
+      "added_at": "2026-12-20 17:34",
+      "title": "日元貶值升息 日本企業獲利爆發 AI 接棒",
+      "summary": "日元貶、升息雙引擎！日本企業獲利大爆發 富達點名4大產業接棒AI",
+      "rationale": "日元貶值與升息提升企業獲利，富達點名AI相關產業，具利多信號",
+      "category": "各國金融體系",
+      "score": 0.9,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZamY5TVhwRHNZWkhKNGN6WGU2N0JsenA0dXlUckszbFd2bkw5US1xUDVkZ0UtaTZoZkJ6S0lRLXlSNWl3b3VJMEE2RC1HX3M?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-d1352bf0c3e9",
       "date": "2026-12-20",
@@ -216,6 +249,24 @@
       "companies": [],
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE52dktudlJNV0ZOWHRWZ1d0TTE3a2s0Wkc1bmtVRGFNR1YyX2lZTkZNS0ZWVENFWmdwaXl1UVlBcGh5VzRQTGJZM1lZM3IwOGs?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-937333e1eca4",
+      "date": "2026-12-19",
+      "time": "16:00",
+      "added_at": "2026-12-20 17:34",
+      "title": "甲骨文財報亮麗 AI 鏈鬆口氣 激勵多頭",
+      "summary": "甲骨文財報亮麗 AI 鏈鬆口氣 有利重燃多頭信心 台積、廣達等打強心針",
+      "rationale": "財報優於預期，AI生態鏈信心重燃，強化相關股表現",
+      "category": "財報與資金流",
+      "score": 1.5,
+      "companies": [
+        "甲骨文",
+        "廣達"
+      ],
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qN1V5QlA0d0lBb1FHM3Jwd1lDRGh5VEoydE1IcUllREFGLWE0VVRnUGNzSEQ1S0MwdFh3NzlJYXhDaVBGMHQ5MlBwRTlwMlBtWVF3OVNRN0EzQdIBX0FVX3lxTE0wcHRmN1lQM2lBRTV4dGhHd1doc21hck5IN216V2VTYXVWaUtNSXd6NW1DVW53M0ZqUzdiY3NFZnhaMi1lN2xtQks1bFdyMEhLdWE4ZjZoRTFyZHFRT0l3?oc=5",
       "judged_by": "model"
     },
     {
@@ -867,21 +918,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-fb15d875cdab",
-      "date": "2026-12-19",
-      "time": "04:43",
-      "added_at": "2026-12-19 07:06",
-      "title": "AI主導金融科技展 金控展現實力",
-      "summary": "金融科技展由AI做主 金控大秀FinTech實力",
-      "rationale": "AI應用於FinTech展示，反映技術整合趨勢，具利多潛力",
-      "category": "其他",
-      "score": 0.5,
-      "companies": [],
-      "source": "PChome Online 新聞",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdHZHWjE4Yng2ZjlSRWduc3QyaURxQV9Vel9RUjJsNWczLTNwaVhUbTg5SmlaS2Q3SHNTcmJzZzNzNjlpM2d6STZoMldTc0U3TFJJU1Y2WFJCUTJuUUd5V1VKRmVJcVVET0JGdDJKRkpfa0hTWDA0U0p6OFlYVk94LTF1UERVaGFP?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-580cee6658e7",
       "date": "2026-12-19",
       "time": "06:14",
@@ -1073,21 +1109,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-57b940cc7e99",
-      "date": "2026-12-18",
-      "time": "15:54",
-      "added_at": "2026-12-19 03:21",
-      "title": "台股兩日狂彈專家示警空頭",
-      "summary": "標題 [新聞] 台股2天狂彈今幾乎吐光！專家示警：空頭",
-      "rationale": "台股短暫暴漲後急跌，反映市場恐慌，未經證實",
-      "category": "財報與資金流",
-      "score": -1.0,
-      "companies": [],
-      "source": "ptt.cc",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtbkctdkVQUWItSHltLTM2T0J6SmxjSzZPSnBPWFNMX3RYTS1wVDRaX3RkVVZLQ2FpSHN4V3VDOTB4Y1MxUEhYekdqMGdpNkRNZThtQWhIdTNsV0RmRTRvaFBR?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-687d3e599aa9",
       "date": "2026-12-18",
       "time": "14:49",
@@ -1152,21 +1173,6 @@
       ],
       "source": "Yahoo新聞",
       "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNY0k4UXdONllmWHdHOThYT3ItYnR5SWRBemdpVVhBU05FUXdvZ3NMbkhpVVZnVFp5aFRiMWVJaE55eVBsb2pvTlNNTE9vc2NTMHE3TUpCalhoeTR6UFFxYUNocmx4TWVFNDBMNndoVWs0ZG1JUFdLQVUwelg5eHpWcHc1c2VoQzhWZHRPek1WWEdWT3VzZ0F5b2ZWODhoc21sT0Q4Zlo2SU01ZnNSSjNDNlZDejVVMW5fV2dHSUdqQXBmSDBnUTZGWnJqdTNWU0lpUDh5cXNMOHZxMUFtYWhINElnb1N3QTcwVHZTXzhvOTg4RFBDYmUzcUZsQlFIWjB1QTRBTTFUbVRVeGlXTWRmSnFDUUVOYmhTY2VkMWNrWjdYZw?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ee8760a238c6",
-      "date": "2026-12-18",
-      "time": "17:59",
-      "added_at": "2026-12-19 00:36",
-      "title": "國安基金添銀彈券商看好自營佈局",
-      "summary": "台股開高走低漲170點！券商看好國安基金添銀彈是利多 曝自營佈局",
-      "rationale": "國安基金增資顯示政策支持，有助穩定市場信心，屬利多",
-      "category": "各國金融體系",
-      "score": 0.4,
-      "companies": [],
-      "source": "蕃新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Mc21LQnNXa2doQ0Zscmp6b2swcUpBaS12ejZnbHliTXB4Nk1VYTRlUktqNnBrSjFwRXdsRDF2d0s5ZkNvNWUwWUdobXk5Tnp6enc?oc=5",
       "judged_by": "model"
     },
     {
@@ -4196,6 +4202,18 @@
       "d": "2026-12-20"
     },
     {
+      "id": "rss-ptt-df0b79f42394",
+      "k": "川普把黃仁勳逼太緊他恐投奔中國彭博揭70年前慘痛",
+      "t": "川普：「把黃仁勳逼太緊」他恐投奔中國！彭博揭70年前慘痛教訓",
+      "d": "2026-12-20"
+    },
+    {
+      "id": "rss-cc58f2053200",
+      "k": "日元貶升息雙引擎日本企業獲利大爆發富達點名4大產",
+      "t": "日元貶、升息雙引擎！日本企業獲利大爆發 富達點名4大產業接棒AI",
+      "d": "2026-12-20"
+    },
+    {
       "id": "rss-fa28778f30bd",
       "k": "BlueOwl與Meta合作興建資料中心",
       "t": "Blue Owl 與 Meta 合作興建資料中心",
@@ -4547,6 +4565,12 @@
       "id": "rss-c5175b6f1d52",
       "k": "美加關稅談判接近達成協議",
       "t": "美加關稅談判接近達成協議",
+      "d": "2026-12-19"
+    },
+    {
+      "id": "rss-937333e1eca4",
+      "k": "甲骨文財報亮麗AI鏈鬆口氣有利重燃多頭信心台積廣",
+      "t": "甲骨文財報亮麗 AI 鏈鬆口氣 有利重燃多頭信心 台積、廣達等打強心針",
       "d": "2026-12-19"
     },
     {
