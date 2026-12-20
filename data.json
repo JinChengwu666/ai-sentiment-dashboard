@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20 20:46",
+  "updated_at": "2026-12-20 21:35",
   "range": {
     "start": "2026/12/16",
     "end": "2026/12/20"
   },
-  "headline": "全球AI政策與資金流動引發市場分化，台廠布局受考驗，部分領域出現資金轉向",
+  "headline": "AI政策管制加劇，資金流動轉向台廠與高股息，伺服器訂單競爭顯著",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,37 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-7c4d77481f34",
+      "date": "2026-12-20",
+      "time": "17:02",
+      "added_at": "2026-12-20 21:34",
+      "title": "台股休市外銷訂單牽動聖誕週",
+      "summary": "台股前瞻／台美股市週五同休 外銷訂單、PCE牽動聖誕短週",
+      "rationale": "外銷訂單影響台股表現，但屬短期市場因素，未經證實",
+      "category": "統計數據",
+      "score": 0.1,
+      "companies": [],
+      "source": "優分析 UAnalyze",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94bUV4NHlHMnY0VlJRNnVRTjJmNVplMGtSVlVuQk42aFFCQzl6dXdFWjBUZVF6WWtRcjdaVnB4bllVd0IwMU9vanlEdkJfVml0QTlVcXVn?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-d61be9d7ee40",
+      "date": "2026-12-20",
+      "time": "20:59",
+      "added_at": "2026-12-20 21:34",
+      "title": "黃仁勳力挺開源AI研究",
+      "summary": "黃仁勳力挺開源AI 對限制AI研究感到困惑",
+      "rationale": "開源AI推動技術發展，有利產業創新與應用擴展",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [],
+      "source": "工商時報",
+      "url": "https://www.ctee.com.tw/news/20261220700613-430701",
+      "ptt_push": "8",
+      "judged_by": "model"
+    },
     {
       "id": "rss-643b7f96d69c",
       "date": "2026-12-20",
@@ -1764,21 +1795,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-8f52a8e36dc3",
-      "date": "2026-12-18",
-      "time": "12:12",
-      "added_at": "2026-12-18 13:27",
-      "title": "高盛警告通膨抑制降息延後",
-      "summary": "「聯準會看跌選擇權」不靈了！高盛警告：通膨未明顯降溫前 Fed難降息撐美股",
-      "rationale": "略偏空：高盛警告通膨未明顯降溫前Fed難降息，AI企業資金成本維持高檔。",
-      "category": "各國金融體系",
-      "score": -0.5,
-      "companies": [],
-      "source": "Yahoo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxOakpXSmNObFdhQ0phR2ctdC1aMzV5RXRBVjhJbHFTTVdSMjBCejNHWHl5eUt2ZEY2RFR1QlJfNmMyZjJTcXYwTHRZREJnc21HYmRGNVl1bFVFb0otN3ljWE83Y2xFRS00SklvRlhIRUg3S1FXZ1NmdU5ibktISTdzRFpXU1V1cVVIS2d1OURzMmR5Y0xVdkwxbEl0Vmw2TkdNT29laUxOOVhuOFRzWEFmcHpMbWxEeWt6NDV5ZHBhMFRyQ2R4SGRiSlk5QzNlRHVxU01jMXVMQTQ4aHNTdEVwbjBlaTBXUlExanBvTm5LNEkzbHRuTW5vZHZVY3ZROWpaZTQ2dVFmLXlZcHF4Uy1YMzNiUjlIOFR4UzltNW1aREl2RFFTTXI5S3EwdTR6eGkwbzM1WUExRThaTnZkUjJBcUNNQ09zbWM2UmlqYjFzbU1odFhjbUUxS0k3NERVZVhhMjFEdVFEbWNuSlhlanJhbE12WE55OHJjczA3eXh4MHVfSk94NHJ6ekVVRmk5SllOdkhDT3lzZXRNRVVhd1lqV19CcnRzeVEwM2tCYi1CamhQV3lpSzAySENrUEcyNlMzSVYw?oc=5",
-      "judged_by": "muse"
-    },
-    {
       "id": "rss-ptt-6de494b4f8e4",
       "date": "2026-12-18",
       "time": "12:16",
@@ -2050,21 +2066,6 @@
       ],
       "source": "旺得富理財網",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pTDJRblJOT0VydG9zVklwbTNvWDVEYTB4d2FLd3ltNUYxNVRsOXpaYWNnWUxYeXZ6ZnNmNFo4LU9STU1fM3pxd2J0VjBGRVRxSjlMM2cwS0xUUDNlMjNIWFJ0UHRWRWRuWkE?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-6c3106b4f98b",
-      "date": "2026-12-18",
-      "time": "04:10",
-      "added_at": "2026-12-18 06:06",
-      "title": "升息潮影響台股利率環境",
-      "summary": "升息潮來了 台灣跟進》談Fed利率政策 鮑曼唱「鴿」、貝森特憂「升」過頭",
-      "rationale": "升息增加企業負債成本，利空AI產業資金環境",
-      "category": "重大政治人物與政策",
-      "score": -0.5,
-      "companies": [],
-      "source": "中時新聞網",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CbzBTQ2EyT0RJdlFaV1ZpVVFJNnNLRHY4ZXVwd2l1OUotc3pDV0RvbTNBRjBDSVhDN1FGdDc4QXdvX3VJWGZpNDFMX1dzNkdwekk2ZTBvNjg5T3c2TG9Jb01obU9ldkhtRVZJ?oc=5",
       "judged_by": "model"
     },
     {
@@ -3311,12 +3312,12 @@
   ],
   "stance": {
     "tw": {
-      "label": "中性偏多",
-      "text": "台廠AI籌資暴增、產業鏈重組與數位轉型獲支持，但出口管制與晶片走私風險仍存。"
+      "label": "利多",
+      "text": "台廠AI籌資暴增、台積電受力強化，資金布局轉向本土產業鏈，且數位轉型政策推動具實質支持。"
     },
     "us": {
       "label": "利空",
-      "text": "美出口管制加劇、AI監管加碼、網攻指控與晶片走私事件頻發，投資信心受壓。"
+      "text": "美國出口管制加劇、晶片走私風暴與AI管制法案推動，導致台企布局受考驗，投資環境趨緊張。"
     }
   },
   "market": {
@@ -3352,54 +3353,54 @@
   "sectors": [
     {
       "name": "輝達",
-      "stance": "偏空",
-      "text": "遭控走私與融資風險，晶片管制與租賃模式轉變影響短期表現。"
+      "stance": "分化",
+      "text": "晶片走私風暴與管制加劇利空，但租代售模式獲利增長提供部分支撐。"
     },
     {
       "name": "台積電",
       "stance": "偏多",
-      "text": "AI產業鏈需求穩健，半導體供應持續受全球資金看好。"
+      "text": "AI伺服器訂單與資金流動強化，半導體需求持續支撐。"
     },
     {
       "name": "聯發科／博通",
-      "stance": "中性",
-      "text": "AI伺服器訂單洗牌，競爭加劇，未見明確資金或需求轉向。"
+      "stance": "中性偏多",
+      "text": "AI伺服器訂單洗牌，競爭加劇，但未見明確優勢或劣勢。"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "偏多",
-      "text": "財報亮麗，AI鏈路鬆口氣，市場多頭受鼓舞。"
+      "text": "財報亮麗，AI鏈鬆口氣，市場信心回穩，資金流入具體。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
-      "stance": "相對偏多",
-      "text": "台廠籌資暴增、產業鏈重組與新創融資推動資金流入。"
+      "stance": "偏多",
+      "text": "台廠籌資暴增、伺服器訂單競爭，產業鏈價值重組趨明朗。"
     },
     {
       "name": "台灣中小型基金",
-      "stance": "偏多",
-      "text": "AI外勤巡檢等新創獲資，顯示中小創投資活躍。"
+      "stance": "中性偏多",
+      "text": "台廠AI籌資擴張，資金需求增加，但未見系統性投資潮。"
     },
     {
       "name": "資安基金／ETF",
       "stance": "偏多",
-      "text": "中國AI駭客攻擊事件引發資安關注，相關投資需求上升。"
+      "text": "中國駭客工具引發全球攻擊，資安需求上升，投資動能顯著。"
     },
     {
       "name": "高股息基金／ETF",
-      "stance": "中性",
-      "text": "Virtus基金宣布特別股息，但整體市場資金流動未明顯轉向。"
+      "stance": "偏多",
+      "text": "Virtus基金宣布特別股息，高股息吸引力提升，資金流入具體。"
     }
   ],
   "watchlist": [
-    "美國出口管制加劇對台廠AI供應鏈的實際影響與應對策略。",
-    "輝達晶片走私與融資風險對台廠訂單穩定性的進一步影響。",
-    "AI資料中心建設放緩與算力需求的實際供需落差。",
-    "台灣半導體產業鏈2027-2032價值重組的具體執行進度與資金動向。",
-    "全球AI投資熱潮下，高股息與資安基金的資金流入趨勢變化。"
+    "輝達晶片走私風暴持續影響台廠供應鏈穩定性，需觀察是否引發進一步制裁。",
+    "AI伺服器訂單洗牌中，7家台廠競爭格局將影響後續訂單分配。",
+    "美國出口管制加劇，台廠布局受考驗，需評估替代供應鏈可行性。",
+    "AI資料中心建設放緩，可能壓縮短期算力需求與投資動能。",
+    "甲骨文財報表現強勁，AI鏈鬆口氣，反映市場對產業景氣信心回穩。"
   ],
   "market_updated_at": "2026-12-20 20:46",
-  "overview_updated_at": "2026-12-20 19:56",
+  "overview_updated_at": "2026-12-20 21:38",
   "morning_report": {
     "date": "2026-12-20",
     "updated_at": "2026-12-20 07:41",
@@ -4246,8 +4247,20 @@
     },
     {
       "id": "rss-643b7f96d69c",
-      "k": "即時新聞輝達NVDA捲入晶片走私風暴美國AI管制",
-      "t": "【即時新聞】輝達(NVDA)捲入晶片走私風暴，美國AI管制法案闖關與美光財報曝隱憂",
+      "k": "輝達捲入晶片走私風暴美國AI管制法案闖關",
+      "t": "輝達捲入晶片走私風暴 美國AI管制法案闖關",
+      "d": "2026-12-20"
+    },
+    {
+      "id": "rss-7c4d77481f34",
+      "k": "台股前瞻台美股市週五同休外銷訂單PCE牽動聖誕短",
+      "t": "台股前瞻／台美股市週五同休 外銷訂單、PCE牽動聖誕短週",
+      "d": "2026-12-20"
+    },
+    {
+      "id": "rss-ptt-d61be9d7ee40",
+      "k": "黃仁勳力挺開源AI對限制AI研究感到困惑",
+      "t": "黃仁勳力挺開源AI 對限制AI研究感到困惑",
       "d": "2026-12-20"
     },
     {
