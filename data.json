@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 17:34",
+  "updated_at": "2026-12-20 18:14",
   "range": {
     "start": "2026/12/16",
     "end": "2026/12/20"
@@ -14,6 +14,52 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-ptt-5b1344e07f20",
+      "date": "2026-12-20",
+      "time": "13:09",
+      "added_at": "2026-12-20 18:13",
+      "title": "國泰世華銀遭外部攻擊啟動應變",
+      "summary": "國泰世華銀行今日上午驚傳資安事件，多名存戶反映莫名收到驗證簡訊，甚至出現境外IP嘗試登入帳戶。國泰世華銀行證實，透過資安監控機制，偵測到網路銀行及智能助理阿發服務出現外部異常嘗試行為，導致部分客戶網銀用戶代號或密碼遭系統鎖定，目前已緊急關閉部分身分驗證功能。. 國",
+      "rationale": "銀行資安事件暴露客戶資料風險，反映數位服務信用擴張風險，屬利空，未經證實。",
+      "category": "財報與資金流",
+      "score": -0.5,
+      "companies": [],
+      "source": "聯合新聞網",
+      "url": "https://udn.com/news/AMP/story/7239/9951305",
+      "ptt_push": "爆",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-09781fdbe12b",
+      "date": "2026-12-20",
+      "time": "17:00",
+      "added_at": "2026-12-20 18:13",
+      "title": "美AI管制引東協洗牌台廠布局受考驗",
+      "summary": "美AI管制引爆東協大洗牌！專家看好越菲紅利 台廠布局迎新考驗 | 股匯投資 | 財經",
+      "rationale": "美AI管制升級導致東協市場重組，台廠出口受壓，屬利空",
+      "category": "財報與資金流",
+      "score": -1.1,
+      "companies": [],
+      "source": "NOWnews今日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5XRk9VaG5WcWoyZXc3cGtQSW1WcklzaEUtRmFmcFBoWjZ0elBfMkIzZUFoOUlHOGQ1UF9UYzRBQ0lXRXJ4Yk9EMzhDbXU?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-9da5a040c754",
+      "date": "2026-12-20",
+      "time": "17:34",
+      "added_at": "2026-12-20 18:13",
+      "title": "Virtus AI基金宣布1.51美元特別股息",
+      "summary": "【即時新聞】Virtus人工智慧與科技機會基金(AIO)宣布配發1.51美元特別股息，搶攻AI收益商機-川爺講美股",
+      "rationale": "AI基金派發股息反映收益機遇，但屬基金操作，對產業影響有限",
+      "category": "財報與資金流",
+      "score": 0.1,
+      "companies": [],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN3dBVDFfdjYyNktOd3NmNlNoMHZFQ3NSamM2TTBDVWtkcXA5dXBPZ05Lb0ZFVXI5N0lDclZwcnBpZ3I2TlRQYUV5VXM3R3BweWFRZ016YTJrN1RwdW8wZVk2OEt6T0JxeEJaU1N2ZDJQc21STlhPV3hnaUlURHI4dURDcw?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-ptt-df0b79f42394",
       "date": "2026-12-20",
@@ -285,21 +331,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-e2acc5b9f1a8",
-      "date": "2026-12-19",
-      "time": "14:26",
-      "added_at": "2026-12-20 11:53",
-      "title": "AI投資轉向獲利驗證法人觀察",
-      "summary": "AI 投資從成長走向獲利驗證法人解析後市觀察指標",
-      "rationale": "產業從成長轉向獲利驗證，反映市場信心提升",
-      "category": "財報與資金流",
-      "score": 0.5,
-      "companies": [],
-      "source": "LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50M2I2VV9YaGFYRlBmZTFXZjdjcW1JakFJX1BjZG1hSWw4RTc1dDlkQUJWcENtbUpoUEN1Nzg5SXJYcXZXRzRXRzNfdmhkUmZYV1EzRGtn?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-f934d3a02662",
       "date": "2026-12-19",
       "time": "23:09",
@@ -387,23 +418,6 @@
       "companies": [],
       "source": "自由時報",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PLXNzczNsQzNqUFpFMVAyaEsxTXlfNS1FNUZxazZOWlFTbnZqRDVpVUktOVZ4N1MxWkEwMlFIcTVjSUdJbEhwdk1QQkVJV2lFcmZ5U0RzNG8?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-8c1312146cd4",
-      "date": "2026-12-19",
-      "time": "14:56",
-      "added_at": "2026-12-20 01:04",
-      "title": "研華營運看旺 法人買盤力挺 周漲近2成",
-      "summary": "〈熱門股〉研華營運看旺 法人買盤力挺 周漲近2成改寫新高價",
-      "rationale": "研華營運佳且獲法人買盤力挺，反映AI相關需求強勁，利多產業發展與股價表現。",
-      "category": "財報與資金流",
-      "score": 1.5,
-      "companies": [
-        "研華"
-      ],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3V3VSN2psLXY4Mzh0T1VFQzZaZTZFMENuYVBRSGZ6VThoV2hiaWFTaktFM0xzeFQ2cFFucE5vdDVJU25BRlE1c2xadWdLVmc?oc=5",
       "judged_by": "model"
     },
     {
@@ -2637,23 +2651,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-a004257278bb",
-      "date": "2026-12-17",
-      "time": "00:00",
-      "added_at": "2026-12-17 14:32",
-      "title": "川普晶片鬆綁推動AI股反轉",
-      "summary": "費半狂噴近6%、輝達卻只漲3.4%！川普「晶片鬆綁」三箭齊發，是真反轉還是掩蓋AI信用黑洞？ 商傳媒",
-      "rationale": "晶片鬆綁政策利多AI供應鏈，但信用黑洞疑慮未消，仍存疑。",
-      "category": "重大政治人物與政策",
-      "score": 0.8,
-      "companies": [
-        "輝達"
-      ],
-      "source": "SUN MEDIA",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOX1ZrTmNJOEpXY2dXbC1YNUVwS3hYb1Zrc1BVR3pCMFpjbEdaWDREQXZiU0l3UGhsdERjOTdpR0RCbTJTSGdvYVhJYVR1Q1BxaDlPa2lsZW9OV0RWX1EyMEo3OFYxN1YyT1FheUFyMVM3NTNxMGgzdjVsOGFzQlpqMWwwbVZ6NWQ3M05WOGxzdDhtUWdFY0d1WnZZQzIxSUgtbUhOZnJVanVCa3RtbDBUYXJHZTVfVnZKRjZ0dWhQeHNpbVdOZFZpd1JtT1JCbHFndEE0Tzk5TE1kdw?oc=5",
-      "judged_by": "muse"
-    },
-    {
       "id": "rss-dda75e8a2263",
       "date": "2026-12-17",
       "time": "06:36",
@@ -3337,7 +3334,7 @@
         3677.9
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-20 16:55（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-20 18:14（台北時間）。"
     },
     "fx": {
       "value": 33.071,
@@ -3351,7 +3348,7 @@
         33.071
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-20 16:55（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-20 18:14（台北時間）。"
     }
   },
   "sectors": [
@@ -3403,7 +3400,7 @@
     "AI代理人上線帶動台廠晶片需求，供應鏈擴產動能強。",
     "後量子密碼商機推動資安供應鏈，台廠參與機會增加。"
   ],
-  "market_updated_at": "2026-12-20 16:55",
+  "market_updated_at": "2026-12-20 18:14",
   "overview_updated_at": "2026-12-20 16:58",
   "morning_report": {
     "date": "2026-12-20",
@@ -3500,7 +3497,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-20 16:55",
+    "updated_at": "2026-12-20 18:14",
     "date": "2026-12-17",
     "prev_days": 5,
     "history": [
@@ -3988,9 +3985,9 @@
     "verdict": "資金由玻璃陶瓷、其他電子、塑膠流出，轉向半導體、電腦週邊、電子通路；半導體成交占比升至 38.15%，較前5日平均增加 1.52 個百分點。",
     "source_label": "證交所類股成交量值（12/17 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-20 16:55",
+  "sector_rotation_updated_at": "2026-12-20 18:14",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-20 16:55",
+    "updated_at": "2026-12-20 18:14",
     "source_label": "12/18 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4115,7 +4112,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-20 16:55",
+  "tw_turnover_updated_at": "2026-12-20 18:14",
   "seen_events": [
     {
       "id": "rss-761575113cd4",
@@ -4203,14 +4200,32 @@
     },
     {
       "id": "rss-ptt-df0b79f42394",
-      "k": "川普把黃仁勳逼太緊他恐投奔中國彭博揭70年前慘痛",
-      "t": "川普：「把黃仁勳逼太緊」他恐投奔中國！彭博揭70年前慘痛教訓",
+      "k": "川普警告黃仁勳恐投奔中國被指涉間諜",
+      "t": "川普警告黃仁勳恐投奔中國 被指涉間諜",
       "d": "2026-12-20"
     },
     {
       "id": "rss-cc58f2053200",
-      "k": "日元貶升息雙引擎日本企業獲利大爆發富達點名4大產",
-      "t": "日元貶、升息雙引擎！日本企業獲利大爆發 富達點名4大產業接棒AI",
+      "k": "日元貶值升息日本企業獲利爆發AI接棒",
+      "t": "日元貶值升息 日本企業獲利爆發 AI 接棒",
+      "d": "2026-12-20"
+    },
+    {
+      "id": "rss-ptt-5b1344e07f20",
+      "k": "國泰世華銀遭外部攻擊宣布啟動安全應變機制",
+      "t": "國泰世華銀遭外部攻擊 宣布啟動安全應變機制",
+      "d": "2026-12-20"
+    },
+    {
+      "id": "rss-09781fdbe12b",
+      "k": "美AI管制引爆東協大洗牌專家看好越菲紅利台廠布局",
+      "t": "美AI管制引爆東協大洗牌！專家看好越菲紅利 台廠布局迎新考驗 | 股匯投資 | 財經",
+      "d": "2026-12-20"
+    },
+    {
+      "id": "rss-9da5a040c754",
+      "k": "即時新聞Virtus人工智慧與科技機會基金AIO",
+      "t": "【即時新聞】Virtus人工智慧與科技機會基金(AIO)宣布配發1.51美元特別股息，搶攻AI收益商機-川爺講美股",
       "d": "2026-12-20"
     },
     {
@@ -4569,8 +4584,8 @@
     },
     {
       "id": "rss-937333e1eca4",
-      "k": "甲骨文財報亮麗AI鏈鬆口氣有利重燃多頭信心台積廣",
-      "t": "甲骨文財報亮麗 AI 鏈鬆口氣 有利重燃多頭信心 台積、廣達等打強心針",
+      "k": "甲骨文財報亮麗AI鏈鬆口氣激勵多頭",
+      "t": "甲骨文財報亮麗 AI 鏈鬆口氣 激勵多頭",
       "d": "2026-12-19"
     },
     {
