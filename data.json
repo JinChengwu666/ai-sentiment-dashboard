@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 08:54",
+  "updated_at": "2026-12-20 09:45",
   "range": {
     "start": "2026/12/16",
     "end": "2026/12/20"
@@ -14,6 +14,36 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-d68e5c2247e6",
+      "date": "2026-12-20",
+      "time": "09:33",
+      "added_at": "2026-12-20 09:45",
+      "title": "台股震盪千點專家看短線反彈",
+      "summary": "台股震盪千點！專家看短線不排除反彈 但能否持續3指標成關鍵 | 股匯投資 | 財經",
+      "rationale": "台股震盪反映市場情緒，未明確指向AI產業，影響有限",
+      "category": "財報與資金流",
+      "score": 0.1,
+      "companies": [],
+      "source": "NOWnews今日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5vbFhlbXk3S0lzam9ZeE9PM28tbHViR3hyM0JzbXMtZnhSeF9ucG8zWTVtWjNkWE5hRTNabGJlQ3JoSUxud2t4dFMtZlc?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-d5276b2193cf",
+      "date": "2026-12-20",
+      "time": "09:20",
+      "added_at": "2026-12-20 09:45",
+      "title": "CES曝光AI伺服器機器人商機",
+      "summary": "CES明年1月登場！AI伺服器、低軌衛星、機器人3大商機曝光 49檔概念股、5檔ETF一次看",
+      "rationale": "AI伺服器與機器人為關鍵產業，CES曝光具實質商機，利多AI產業",
+      "category": "財報與資金流",
+      "score": 1.1,
+      "companies": [],
+      "source": "FTNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA2d2JmSzdHVElEX1N0NFd2TXdjN2ZlbnBiNjB1Vk1veXZlM0Q5UzdiYnBxR3FmNDJTNWNRM0hqSGZwU0xfYmp4MkRMSQ?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-8f73bfcddd16",
       "date": "2026-12-20",
@@ -87,6 +117,21 @@
       "companies": [],
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE52dktudlJNV0ZOWHRWZ1d0TTE3a2s0Wkc1bmtVRGFNR1YyX2lZTkZNS0ZWVENFWmdwaXl1UVlBcGh5VzRQTGJZM1lZM3IwOGs?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-f934d3a02662",
+      "date": "2026-12-19",
+      "time": "23:09",
+      "added_at": "2026-12-20 09:45",
+      "title": "民主黨廢川普關稅終結伊朗戰爭",
+      "summary": "民主黨掌國會頭100小時：優先廢川普關稅、終結伊朗戰爭",
+      "rationale": "關稅與戰爭政策變動可能影響國際貿易，但未明確指向AI產業，屬未經證實",
+      "category": "重大政治人物與政策",
+      "score": -0.6,
+      "companies": [],
+      "source": "世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBacWRxTkVVUVVreXl3QmdfcDM0YWVpTXNyVzUwSzJqb0VjUmNZZkVjeXNuZ3hLYmpGbnQ5NTVWZE1EbHZNNXNTMDEzQkpyeGxna1hQMkNjWjJ1MHR2TjNLeV930gFnQVVfeXFMTXhZU1h6LUtmNC0zWGFpcWpNWUtQNzJReWQzdTRSckNTOGRrc05pYmdOYXNzZENIWm1qcVYtWXRfb2pTdHdqTUNybTZZd3dvZnpNT3lpdUdWc0EycVdBTjF4Z0lLTHBtQQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -239,36 +284,6 @@
       "companies": [],
       "source": "蕃新聞",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sVC1ISHNydVV3UHZET1F2amp1ZDFSYzRHOXlwSy03enQ0Unp3d0VvUW1PM3lCYmpqLWg2RXlxbGh1MFRoemtzd3h3ZktjTzNmNnc?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-9d6da1549d96",
-      "date": "2026-12-19",
-      "time": "16:35",
-      "added_at": "2026-12-20 00:25",
-      "title": "AI算力散熱挑戰培育節能人才",
-      "summary": "AI算力背後的散熱挑戰北科大攜產業培育節能永續人才- 生活",
-      "rationale": "解決AI算力關鍵技術問題，具產業實質意義",
-      "category": "AI 資料中心建設",
-      "score": 0.3,
-      "companies": [],
-      "source": "自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mV0dIcjlzM1pqWF85VnN0cWJva0JWUkwzMXZnRFo4bC1JemZJWUphZFpPU1AyVlVfMnU4Q0NyT21YMURsUkYtUlEwRDFoRUpQZEEwYUs4dFc1Zl9Mc1hOZnQtUU4?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-2b5592e4c2a1",
-      "date": "2026-12-19",
-      "time": "14:09",
-      "added_at": "2026-12-20 00:25",
-      "title": "台股修正仍買 主動ETF超夯",
-      "summary": "台股大幅修正仍照買？ 「這三檔」主動式股票ETF超夯！現在入手可以嗎？",
-      "rationale": "討論ETF投資策略，無直接AI產業影響",
-      "category": "財報與資金流",
-      "score": 0.0,
-      "companies": [],
-      "source": "Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPMU9IWmRUQUpWeHRLLTA5by1JakJ6b2JYd3VDNEhGQmdBaGVoUjhkM2ExRWMzeWxtLVFHbVR6YktVUzYwNERBUldLWXNhZWdGeHoxTlJQbmhJbnFZajJwM1VBdHE4YkpUZnZ4Q1laamdWYnM5d1JQNXY1Tm5QQ0JkemRONHRabk1uZ1Ntc2xvb0VvZ1hQUDlnQUtzaW56Rnc1WUc3cnpKM29hZVROUXZLbkl4Y3k2b193alVkcUlwY2NJdGxWel94ZTFXdjNwUElTUXBjSmxUZ3pON3FwVmw1bVVHSnJldDJMbk56VHRFWkZwNWlYU1hmMGZOakl3N1A2UmVEUTkzN0x2UVRFUDJTUTBLeU53OUpERl93N0U5bV95ajdxU2pFbFhsYWIzeXZCaUMwZFo5ck82VUpRcmJfaHZ4THlmWkxSVG5NaUlkQ19GczN6ZzRBU2xZUWZ0VnJfeVYxT0lCekc1NkJTanB6U3laMkJiZHpDRGdaQXBSZERsaGRQMFZpYVItZVBNd21VdHpTVFd6TzZZWUk?oc=5",
       "judged_by": "model"
     },
     {
@@ -1674,21 +1689,6 @@
       "companies": [],
       "source": "Newtalk新聞",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12ZzRJR05MbHRoaHVuN2gtQ2RlSXBLNS1lYVpMU3lMRE45ZW8zcGZnZHBVdlo2SXRyRnZTbnFkZ0RHc0hmZ0tST0VpeElGMzRwZnQ2Uk94QkdrUHc?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-bf93bef60406",
-      "date": "2026-12-18",
-      "time": "10:48",
-      "added_at": "2026-12-18 11:54",
-      "title": "央行升息機器人概念股仍被看好",
-      "summary": "央行升息營建股仍大漲機器人概念股續看好| NOWNEWS今日新聞",
-      "rationale": "機器人概念受市場看好，反映投資者信心，非直接產業動能",
-      "category": "各國金融體系",
-      "score": 0.3,
-      "companies": [],
-      "source": "LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTREMtamtYRjY5dzFhMHVBV2g2M093bDNDeG9SLW9NSk1Cd2Q1QldYSUQyeVB6bFRDUV8wY1V2OEktbVpGNkh5Y2VMdktERERHTGZKUGpoSzh1U2xfdUhPNjBpemdWYkpJd0dWckxBODdWanNq?oc=5",
       "judged_by": "model"
     },
     {
@@ -4136,6 +4136,18 @@
       "d": "2026-12-20"
     },
     {
+      "id": "rss-d68e5c2247e6",
+      "k": "台股震盪千點專家看短線不排除反彈但能否持續3指標",
+      "t": "台股震盪千點！專家看短線不排除反彈 但能否持續3指標成關鍵 | 股匯投資 | 財經",
+      "d": "2026-12-20"
+    },
+    {
+      "id": "rss-d5276b2193cf",
+      "k": "CES明年1月登場AI伺服器低軌衛星機器人3大商",
+      "t": "CES明年1月登場！AI伺服器、低軌衛星、機器人3大商機曝光 49檔概念股、5檔ETF一次看",
+      "d": "2026-12-20"
+    },
+    {
       "id": "rss-fa28778f30bd",
       "k": "BlueOwl與Meta合作興建資料中心",
       "t": "Blue Owl 與 Meta 合作興建資料中心",
@@ -4463,6 +4475,12 @@
       "id": "rss-8aaae95c0f0b",
       "k": "台廠AI籌資暴增六倍投銀搶貸",
       "t": "台廠AI籌資暴增六倍投銀搶貸",
+      "d": "2026-12-19"
+    },
+    {
+      "id": "rss-f934d3a02662",
+      "k": "民主黨掌國會頭100小時優先廢川普關稅終結伊朗戰",
+      "t": "民主黨掌國會頭100小時：優先廢川普關稅、終結伊朗戰爭",
       "d": "2026-12-19"
     },
     {
