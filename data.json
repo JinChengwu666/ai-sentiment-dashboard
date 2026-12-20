@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 13:11",
+  "updated_at": "2026-12-20 13:46",
   "range": {
     "start": "2026/12/16",
     "end": "2026/12/20"
@@ -14,6 +14,21 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-5e2baf6b09b8",
+      "date": "2026-12-20",
+      "time": "13:29",
+      "added_at": "2026-12-20 13:46",
+      "title": "AI推動獨立藥局數位轉型創商機",
+      "summary": "AI掀起臺灣獨立藥局數位轉型浪潮！智慧採購與合作聯盟開創新商機兼顧經營效率與藥師專業自主權—全國聯合行銷股分有限公司執行長分享!",
+      "rationale": "AI應用於藥局轉型，屬垂直領域應用，未直接觸及AI核心產業或股票，影響有限。",
+      "category": "重大政治人物與政策",
+      "score": 0.1,
+      "companies": [],
+      "source": "台灣新聞雲",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9xV2t1XzhZYXdpTlJBUmVfZ3h2TmNudDlkNmxoMHhRVXZVR0FZRl9raTR6RWFmQlV4eVpLcUExd0xOcVV5Q2s4?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-fc4a8dba025f",
       "date": "2026-12-20",
@@ -2302,21 +2317,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-bd918abe5e0f",
-      "date": "2026-12-17",
-      "time": "17:24",
-      "added_at": "2026-12-18 16:21",
-      "title": "央行升息台股強彈記憶體閃紅燈",
-      "summary": "央行升息半碼打破連10凍！台股強彈1400點重回3萬8 股王連飆兩根漲停、記憶體揪光通訊閃紅燈｜Yahoo財經掃描",
-      "rationale": "升息增加企業負債成本，記憶體股受壓，反映資金成本上升之利空",
-      "category": "各國金融體系",
-      "score": -0.9,
-      "companies": [],
-      "source": "Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi8gRBVV95cUxPdWZPcldqT1lsQ3ZsNU1tQm84Q2ZTai1QZEZ4M0dnVm53NEstVXJiOHRTQ21nanpyUGx3SGZkbVo4d05BRGpvdFQ1YzZScXlpdUF3MGNXZEhsVmRBQ1B6aF81VGZNQ19ELV91cjRNYUVYMlhtR0hnajJYVlRhN21Sck1kY0lXcVY2LUMyRWk0TjUyQ0xfak4zVy1uaVRWRUNTOXBzZU5wbXNRcU9jdGFjai01clhMRDBjMTVyc0tPc0w0TkhULUxpZWgwZ212c3RtVlY5Z21XelhLSldrYXlKeW1SSjZEbG1xRzdWZXY2cTB2ZlFRRTFtRnkxQzctdWw5WUlqNm5oVENFbTRHcG9kQWRPd1NyNWVIdUh4OHcyMzZCSzd0ai15YkpDUTh4QlFaVm14UWNlWmxvSVJ3YnJlcHVVQWhLM2lyeU5UNnllRGtXMWJZMWpxdzdPNVdBMlRBRWF6RW5IdEhuVmFTa1pfV0J0N0djc2VNbU5qcW5JNUttRm51OGNud3ZEbE1femVGdlVxYzBYOW1Hckp2RXJqcmhsTVZZZWhxOTVGZ2ZpM054SnZDeDNFeGR3S043Wi05dTZZT2xYT3VqcGllZ21BUnVOUVY2bXh2VldNZ2prb09zcEsyVnF3cXV3cW51WFBBdkl2Y0JEbTJGT0dVdjAxaGQwWkItWklEM3dWTEtPT3E4UVoxSEt2dU44b2U2TFM3UmI5MnJBcjV1M0JEdnJmYkE2aWVwS0xtNVpuQllEYjBCOW52RzVRamV4eUtYNXJhbVVvSUNtYmI3aU9oU0RhMmtGR082NFVtSm1hc2IzTUFQQQ?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-19ac5f11a898",
       "date": "2026-12-17",
       "time": "14:51",
@@ -4167,8 +4167,14 @@
     },
     {
       "id": "rss-fc4a8dba025f",
-      "k": "路透美司法部曾試圖約談商務部高官AIT點名這家台",
-      "t": "路透：美司法部曾試圖約談商務部高官 AIT點名這家台灣公司走私上億輝達晶片",
+      "k": "美試約談商務部AIT點名台企走私輝達晶片",
+      "t": "美試約談商務部AIT點名台企走私輝達晶片",
+      "d": "2026-12-20"
+    },
+    {
+      "id": "rss-5e2baf6b09b8",
+      "k": "AI掀起臺灣獨立藥局數位轉型浪潮智慧採購與合作聯",
+      "t": "AI掀起臺灣獨立藥局數位轉型浪潮！智慧採購與合作聯盟開創新商機兼顧經營效率與藥師專業自主權—全國聯合行銷股分有限公司執行長分享!",
       "d": "2026-12-20"
     },
     {
