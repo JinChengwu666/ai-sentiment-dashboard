@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 23:15",
+  "updated_at": "2026-12-20 23:56",
   "range": {
     "start": "2026/12/16",
     "end": "2026/12/20"
@@ -14,6 +14,39 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-ptt-c7b0bc313bd3",
+      "date": "2026-12-20",
+      "time": "23:02",
+      "added_at": "2026-12-20 23:56",
+      "title": "OpenAI融資條件收緊要求晶片抵3",
+      "summary": "OpenAI融資條件收緊 貸款機構要求晶片抵3",
+      "rationale": "融資條件收緊且需晶片抵貸，顯示資金壓力，未經證實",
+      "category": "財報與資金流",
+      "score": -1.0,
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "PTT股票板",
+      "url": "https://www.pttweb.cc/bbs/Stock/M.1797778974.A.84C",
+      "ptt_push": "16",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-6b64f628c3b9",
+      "date": "2026-12-20",
+      "time": "16:19",
+      "added_at": "2026-12-20 23:56",
+      "title": "民主黨勝選AI投資轉向台股供應鏈受考驗",
+      "summary": "民主黨大勝後AI投資會轉向？台股供應鏈面臨兩道考驗",
+      "rationale": "政治變動引發投資方向不確定，供應鏈面臨考驗，未經證實",
+      "category": "財報與資金流",
+      "score": -0.5,
+      "companies": [],
+      "source": "maygoddejia.com.tw",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9LaUZOWGZqeUt5U1dZUFpzRnEwMHplQ1JpanktUi1RcXk5bnZQd2tXYVRBaENBVmdMUFNpbkhhSDdVeDVWNEJkbzVXYw?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-a992a2a593c1",
       "date": "2026-12-20",
@@ -175,21 +208,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-9da5a040c754",
-      "date": "2026-12-20",
-      "time": "17:34",
-      "added_at": "2026-12-20 18:13",
-      "title": "Virtus AI基金宣布1.51美元特別股息",
-      "summary": "【即時新聞】Virtus人工智慧與科技機會基金(AIO)宣布配發1.51美元特別股息，搶攻AI收益商機-川爺講美股",
-      "rationale": "AI基金派發股息反映收益機遇，但屬基金操作，對產業影響有限",
-      "category": "財報與資金流",
-      "score": 0.1,
-      "companies": [],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN3dBVDFfdjYyNktOd3NmNlNoMHZFQ3NSamM2TTBDVWtkcXA5dXBPZ05Lb0ZFVXI5N0lDclZwcnBpZ3I2TlRQYUV5VXM3R3BweWFRZ016YTJrN1RwdW8wZVk2OEt6T0JxeEJaU1N2ZDJQc21STlhPV3hnaUlURHI4dURDcw?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ptt-df0b79f42394",
       "date": "2026-12-20",
       "time": "17:01",
@@ -250,21 +268,6 @@
       "companies": [],
       "source": "VOCO News",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81ZFpHWURGbFhaUnFBU2hKQ0g4VEo1dFVxbUxSdFYyMHhBZGNPWHRMQmw2TWRXVGg2N1U3TDB0ZXpuMmpMTWJqM2RnZ0oxb3Zzb0tuNWhlUDYtTVRzeGd1TEtSSXI1bWswQTlCZVBvaTBPWktSZXhr?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-5e2baf6b09b8",
-      "date": "2026-12-20",
-      "time": "13:29",
-      "added_at": "2026-12-20 13:46",
-      "title": "AI推動獨立藥局數位轉型創商機",
-      "summary": "AI掀起臺灣獨立藥局數位轉型浪潮！智慧採購與合作聯盟開創新商機兼顧經營效率與藥師專業自主權—全國聯合行銷股分有限公司執行長分享!",
-      "rationale": "AI應用於藥局轉型，屬垂直領域應用，未直接觸及AI核心產業或股票，影響有限。",
-      "category": "重大政治人物與政策",
-      "score": 0.1,
-      "companies": [],
-      "source": "台灣新聞雲",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9xV2t1XzhZYXdpTlJBUmVfZ3h2TmNudDlkNmxoMHhRVXZVR0FZRl9raTR6RWFmQlV4eVpLcUExd0xOcVV5Q2s4?oc=5",
       "judged_by": "model"
     },
     {
@@ -3340,7 +3343,7 @@
         3677.9
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-20 22:31（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-20 23:56（台北時間）。"
     },
     "fx": {
       "value": 33.071,
@@ -3354,7 +3357,7 @@
         33.071
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-20 22:31（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-20 23:56（台北時間）。"
     }
   },
   "sectors": [
@@ -3406,7 +3409,7 @@
     "全球資安攻防升溫，銀行與企業遭攻擊事件頻傳，資安投資需求上升。",
     "AI資料中心建設放緩，但散熱與電力需求仍持續成長。"
   ],
-  "market_updated_at": "2026-12-20 22:31",
+  "market_updated_at": "2026-12-20 23:56",
   "overview_updated_at": "2026-12-20 23:19",
   "morning_report": {
     "date": "2026-12-20",
@@ -3503,7 +3506,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-20 22:31",
+    "updated_at": "2026-12-20 23:56",
     "date": "2026-12-17",
     "prev_days": 5,
     "history": [
@@ -3991,9 +3994,9 @@
     "verdict": "資金由玻璃陶瓷、其他電子、塑膠流出，轉向半導體、電腦週邊、電子通路；半導體成交占比升至 38.15%，較前5日平均增加 1.52 個百分點。",
     "source_label": "證交所類股成交量值（12/17 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-20 22:31",
+  "sector_rotation_updated_at": "2026-12-20 23:56",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-20 22:31",
+    "updated_at": "2026-12-20 23:56",
     "source_label": "12/18 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4118,7 +4121,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-20 22:31",
+  "tw_turnover_updated_at": "2026-12-20 23:56",
   "seen_events": [
     {
       "id": "rss-761575113cd4",
@@ -4278,8 +4281,20 @@
     },
     {
       "id": "rss-a992a2a593c1",
-      "k": "輝達風波未歇台積電獲利成長強勁美媒點名AI股投資",
-      "t": "輝達風波未歇！台積電獲利成長強勁 美媒點名AI股投資首選",
+      "k": "台積電獲利成長強勁美媒點名AI股投資首選",
+      "t": "台積電獲利成長強勁 美媒點名AI股投資首選",
+      "d": "2026-12-20"
+    },
+    {
+      "id": "rss-ptt-c7b0bc313bd3",
+      "k": "OpenAI融資條件收緊貸款機構要求晶片抵3",
+      "t": "OpenAI融資條件收緊 貸款機構要求晶片抵3",
+      "d": "2026-12-20"
+    },
+    {
+      "id": "rss-6b64f628c3b9",
+      "k": "民主黨大勝後AI投資會轉向台股供應鏈面臨兩道考驗",
+      "t": "民主黨大勝後AI投資會轉向？台股供應鏈面臨兩道考驗",
       "d": "2026-12-20"
     },
     {
