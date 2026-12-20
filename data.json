@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 02:32",
+  "updated_at": "2026-12-21 03:20",
   "range": {
     "start": "2026/12/17",
     "end": "2026/12/21"
@@ -30,21 +30,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-a97e9ddbf9b8",
-      "date": "2026-12-21",
-      "time": "01:00",
-      "added_at": "2026-12-21 02:32",
-      "title": "台股單週震盪逾4000點關注4萬點關卡",
-      "summary": "台股單週震盪逾4000點！投顧揭本週攻防 留意4萬點關卡壓力",
-      "rationale": "僅反映股市波動，無直接AI產業實質影響",
-      "category": "AI 資料中心建設",
-      "score": 0.0,
-      "companies": [],
-      "source": "壹蘋新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVEF6V3pjUEFzTWs1RThvV005WDVmckVhYVpSOUhma01mWC0tbmVGaFNMZk1NVXFGVVJRY1FqNkhhcUtXTGhpSDVuTnpRZEdqeUNocEgzNU5wZGx0UlBNVS00Q0VrUGk5NGh5b0c1RDR4LVU2WDUtZ0lUWktkRzJZbkFR?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-32bfd34be4b9",
       "date": "2026-12-21",
       "time": "01:30",
@@ -57,6 +42,21 @@
       "companies": [],
       "source": "經濟日報",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IaDNTWUhWUzZDeFRYMkswNmNqTl9fTW5NTTJKSk5vcWxla1Z0ZUIyYUJrWm5qVFBRQ244bVFQWFpWMmFJcURiYVZpb0RJYjdTdWtZcUhteE5WaVVH0gFiQVVfeXFMTU1nZkNQVHNNUUpIemJiNks5alZYQzMya2J4MEhEYlN4V1NqM0NsUWwtV1FFSTR0ODBoUUxZYnlhelFjdk9QSUtyMTdkWktfYk82LTg4OWhmTEQ5bnRZOUF2amc?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-a97e9ddbf9b8",
+      "date": "2026-12-21",
+      "time": "01:00",
+      "added_at": "2026-12-21 02:32",
+      "title": "台股單週震盪逾4000點關注4萬點關卡",
+      "summary": "台股單週震盪逾4000點！投顧揭本週攻防 留意4萬點關卡壓力",
+      "rationale": "僅反映股市波動，無直接AI產業實質影響",
+      "category": "AI 資料中心建設",
+      "score": 0.0,
+      "companies": [],
+      "source": "壹蘋新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVEF6V3pjUEFzTWs1RThvV005WDVmckVhYVpSOUhma01mWC0tbmVGaFNMZk1NVXFGVVJRY1FqNkhhcUtXTGhpSDVuTnpRZEdqeUNocEgzNU5wZGx0UlBNVS00Q0VrUGk5NGh5b0c1RDR4LVU2WDUtZ0lUWktkRzJZbkFR?oc=5",
       "judged_by": "model"
     },
     {
@@ -75,6 +75,72 @@
       ],
       "source": "壹蘋新聞網",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVEFvTVdMRHpEQUNCYnNvbm9xWmg0eFNhNm9qUlFMN21ST0R1Y2FZUkZjQ0JyUGNfeHgtVmdOQU1yN0E0blh6U0lBM2FfOElnUWpQaHl1bXhvLTFiYndWc2hJVXFxS015OE5xWFNUUGVDRV9kYU5xU3hBXy1iVEF1X1lB?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-1eb0aa73a258",
+      "date": "2026-12-20",
+      "time": "09:45",
+      "added_at": "2026-12-21 03:20",
+      "title": "美媒選台積電為AI投資首選2028價位",
+      "summary": "勝過輝達、超微！美媒AI投資首選台積電原因曝 2028上看這價位",
+      "rationale": "台積電為AI供應鏈關鍵，美媒投資偏好顯示利多",
+      "category": "財報與資金流",
+      "score": 1.5,
+      "companies": [
+        "輝達",
+        "台積電"
+      ],
+      "source": "TVBS新聞",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTalBzRXdEMmY2X1NsTGEwYjNfa29PclIyRVJYSlNSREc1ZVAwVDdzWGNfclVHNG96cE1tM1Y5cldnNU9xYXFWTnJ5akc2N28?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-baea9ab0ee39",
+      "date": "2026-12-20",
+      "time": "01:00",
+      "added_at": "2026-12-21 03:20",
+      "title": "Meta導入Muse AI供應鏈",
+      "summary": "Meta 智慧眼鏡導入 Muse AI 供應鏈歡呼",
+      "rationale": "AI供應鏈訂單擴張，顯示實際採購需求",
+      "category": "其他",
+      "score": 0.8,
+      "companies": [
+        "Meta"
+      ],
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9nUkVUdlpIWjRwVDVmNmp0TzRQSXZhZzZoSHRCMFVVeTFoNy1vdS05ZjB1dG9NYU9QVmlQdEo0Z3VlTER4dkdYanhDU0ZtVzhQR2FTTC12aFppQdIBX0FVX3lxTE5IcnptU0hFeGhYSTJUQWNmU282VHM3dW1CZjhaWFJtY3VSZ2t4NnktWVR6M3R4eVYxYUctamtrVHBkRjdHQXQ2NDVTUjlMUU5RcUg5LXVONkFpMjVzVWRz?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-62c25fc837b9",
+      "date": "2026-12-20",
+      "time": "00:05",
+      "added_at": "2026-12-21 03:20",
+      "title": "巨漢在手訂單逾百億年漲5成",
+      "summary": "飆股幕後》在手訂單逾百億 巨漢今年大漲5成",
+      "rationale": "訂單規模擴大反映市場需求旺盛，利多AI相關產業",
+      "category": "財報與資金流",
+      "score": 1.0,
+      "companies": [],
+      "source": "自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00Q0I0Sm52NDdJd29PTmtzUWY4RFY1NFJoeW8yanBBSVItWnlleXZpbGw0aXQ5amZOU3didS1sOWlRT2RoMWRqU0dZcXY4V0RnZG1rZUtuVUw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-0b94ba7c3cb8",
+      "date": "2026-12-20",
+      "time": "09:06",
+      "added_at": "2026-12-21 03:20",
+      "title": "中信資本擬售麥當勞中國股權償債",
+      "summary": "市傳中信資本正考慮出售麥當勞中國業務股權，以動用從出售所得中動用約5,000萬美元（約3.9億港元）償還債務。. 據《彭博》引述消息人士指，中信資本有一筆55億元的分期貸款，將於本月底到",
+      "rationale": "與AI產業無直接關聯，未經證實",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [],
+      "source": "PTT股票板",
+      "url": "https://www.pttweb.cc/bbs/Stock/M.1797728770.A.8DD",
+      "ptt_push": "29",
       "judged_by": "model"
     },
     {
@@ -189,36 +255,6 @@
       "companies": [],
       "source": "PChome Online 新聞",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZVpHNVZZU1BKRXhHQ0F5eXR1MFFrdllkVDQtYW1zNEhMNDdjdUlDSE5xOE9SdHJEeVdTeE4wdVAwN2lRTlMycm5IT19yZDI2a01LYW1MOU9hV3BUV2xfWlVQYkNqOVUxMk41ZTZFeEQxN0NHa3N1SG1vZkJUZ3lVOTRsb2M3WmtDdnc?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-553ca1f6bfbd",
-      "date": "2026-12-20",
-      "time": "14:05",
-      "added_at": "2026-12-21 01:44",
-      "title": "美國GDP與PCE數據公布",
-      "summary": "一週前瞻：美國第三季GDP終值與11月PCE同日公布，那指100指數調整、聖誕週美股提前收市",
-      "rationale": "經濟數據影響市場情緒，但對AI產業影響有限",
-      "category": "統計數據",
-      "score": 0.1,
-      "companies": [],
-      "source": "TradingKey",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWHN6dm92WXhFTnpaS2N2UnozNXdNTGxudFU2QXhEblVvdDVGTkU1eVVWMmEtRU5samlMZV81c1RSbVkwU29NNFBLTzZpWkZDdzNvX3dhSEVZcXZTdTh6aHlYbnd1dmtMdjVvNWZQdzlqalhPZHZVT1l5am9qZWdLeTFadEtySVFSajZ2Ung0NjlFVTgwQWJSZlJzcGRMYldHV2pkbDQ0X1hVLVdYS1RxTUZ2d2lQNmZ5ejB6THpaQmNFZTMwQkRsVE5HSmE5YmplSlFSREZldFo1SXN6T05UWFp3?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-733da9a9995e",
-      "date": "2026-12-20",
-      "time": "10:20",
-      "added_at": "2026-12-21 01:44",
-      "title": "金價預估2027年上看5500美元",
-      "summary": "金價高低落差近4成 2027年上看5500美元",
-      "rationale": "黃金價格預測屬資產配置議題，與AI產業無直接關聯",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91by1STmh6Y1hOb2ZiQWRsYWhvVkNhWkZkWVlvTmRuUG5iSUVOYXJXMGhOTnJfWXBJT1pOeDI1bU5EN3dJU1BjTmpOeHdRTXVOY0JaUzRlM00?oc=5",
       "judged_by": "model"
     },
     {
@@ -342,36 +378,6 @@
       "companies": [],
       "source": "Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMiygdBVV95cUxNWmpCQmhtdTdhOW5nT2psTmR1TW1RSHdFb0FaUHhwSi1qcjR3QVpjVVRLbEo0ekJUNF9BS3JrRmcya2QzcUozRDFMTTFXc3l1YTdyMENVcDhRZ08zXzFVZmFLR2RoRUpIUzl1OGlTRk4zVjJNQzBlc19XZmNBdGhxMVJWSjZrU2JKbXVuM2lpdHFPYjl3YjYxV3k4YXJ2d0VneDhkTlRNbFQzV2lkS2Zra3E4cG5QV0J0WXN4M2UtdU5vYmNjUmZYWV9CNm1rTmUyNV94TEhtemtrYlJUSXhYTmxWSjRzNTRHMHdScno5RDd4Nzl2X3ZJaGFsRzJjeWIyMkpWejNUYkgyd2xRcXhrN1drWmlxb3BpVUF4ZWtKb0VSNGxPdzV6V0swYlFiLUNmdG0wenBwZjRwbVN6anRRbUNlbU1FTEZXQVJ1djZZT0lvUEZsM2x1dUdtal9yeGNyWXBlQ0FvN2J6Sl92TGgzdjNuVTRfRUpOQTJ2MlhJRGNta0YyMXFMUzhRWUFrVmxNZmZIMG1ia3E5d1QxUVg3MzN4WUtYVUV3dFNucDFSdEs2Tl9scmwxbnZ3RWJfajJhZTZ4RVpqaVdRQlJKSGl2V21ldk5aSUJSbFZ5R0tmcnFReFhtWGp0N19tTm9WQ1U0N3hXR21XN3dYNVJxdFZNLVdyX2JEdnpDNFQ5cDZDdnBFVXdQX1BDdTdhdzdiWFVkd25tanFOV3Y0QkFzNW9ZSm5tQWgwMDZ4ekNIdE5WQmhrY21acGNlQmlWUUZVUHRTOXNVMUN6amdpbjVPMndrei1ZblNaWi12T0dPbUt1cVNVMEN6cVJGUEZNM3d6SzBMUWVHQjk1RFBtQWt2ZzZLbEdyOFhFbHVEczBRMjg2VHFoM0ZEVDVhem1TeXBmR2hMZWVXNmdBUHppNGZpd20yRDBTemxkRlRHQTNVVEYteEY3RFdrZTh2S2gzNlAtZGlDMDRPWHBKWUdSZ05rb3JrZjIwdzlWdGQyRWRMdjNUUjdGZ1BFdllZU3REMTdYWGZyU0I0aGZVdHdhMXdHb2x4eWN0NS1zbnFibzAxcV9wdHg1WWM2bTN4czJPWGcyMW5DOUJ4UmRyaFNxX2FwSWlXRWZPUC1RQkF5RHUtWmQ5d1NtOWNwY3ZsUDZnZHNPdHRiQmhneTFlczN6RmV5N1cwdGQ5dnRGa2swMm1kaHFKZlFXQTZiSTg3ZmNyV0JqR3g4a3FtbjFpXy1abi1qQzdYdlNtdlBjVDJtWG9CZ2J0NnhQUmRIWmRuY3lB?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-1ca96afbf90d",
-      "date": "2026-12-20",
-      "time": "06:59",
-      "added_at": "2026-12-21 00:53",
-      "title": "美通膨降溫難改聯儲加息路徑",
-      "summary": "環球一周展望：美國核心通膨料有所降溫 但難以改變聯儲會加息路徑",
-      "rationale": "利率維持高位利多AI投資資金，但未經證實通膨數據變化",
-      "category": "統計數據",
-      "score": 0.1,
-      "companies": [],
-      "source": "Yahoo 財經",
-      "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxNSXdkNU14YkU0SWdZYk5hX0RfSzh1NzlheUFTN0hTYjJ5Um1JWmZtYXFiSHU1OGtfek9pVkdMZ2RqVzdiSVdlZDYwdF9aeG51SUhIR25HWmx6dC12N1NUSjdPZ2lNcWVLcERxbXBVX1c0WkhncEJ0UlBBdUJTc2JVYnJncVJkc1o5eDNYZXVyUmlUYnotaHhFVnhleFlBS0RRcXFsRWZYbnFUSWhucHVNcldlVE1IM2RIVkxIRXhCRWV4Q2pNVEVEUml1U3ZUZF9sdmRvSjBWNzhGV0NYX1FpMThwVV9HMzdtei1oeUNmc0I0WkpxM1M2c29XVncxZUFsVGFXSzJ4SjNDYlEzc1pzUW51MGRTWnVsRVI0a2NPdUxYMENYY0VNQ1gzNl9UV3FRV3dKTm54NTExWldCbTBRSGRuNnVhaEZ2dkFvd25MZ2VDak1WWEwxOExQRFU0QzZiU2M4c3BOVHdNODQ5ZC1VX2JmdTRiU0dMVEFEMmxFZDlZMHJwc2Q5Wnhab2xILV96OTdBbm1hWDFNV254UV93Tl9qVl9oaUljMG1ESXY0Vzg1QQ?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-c32ac3664ddd",
-      "date": "2026-12-20",
-      "time": "15:27",
-      "added_at": "2026-12-21 00:53",
-      "title": "債券遇股災仍可能下跌",
-      "summary": "股市震盪 買債券一定安全？專家點「這2類債券」遇股災照樣殺",
-      "rationale": "與AI產業無直接關聯，屬中性",
-      "category": "各國金融體系",
-      "score": 0.0,
-      "companies": [],
-      "source": "UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrRlBoU21GM1I3NHQ3dEktRVF6RVJRQ1p2RFQyVjMzalQ3MmlFY1VUTkFYQS0wNVZmTG1XRGMtQzZOUnFLNkZwOVdTU3U0bGRu0gFWQVVfeXFMT2xLVV9IelpuLUpsSDNqMVJydUVqZkphYWVVUHdpWW1HT0NxMWZ2Uk10ZF9xcTFPbkU2RTRQd1BlbkFON2FGQ1VsaERKdkpJbTAweTdnVVE?oc=5",
       "judged_by": "model"
     },
     {
@@ -4114,20 +4120,20 @@
     },
     {
       "id": "rss-8fa7140e5a41",
-      "k": "防Nvidia晶片流中國參院一致通過出口管制法案",
-      "t": "防Nvidia晶片流中國 參院一致通過出口管制法案",
+      "k": "參院通過出口管制法案阻Nvidia晶片流往中國",
+      "t": "參院通過出口管制法案阻 Nvidia 晶片流往中國",
       "d": "2026-12-21"
     },
     {
       "id": "rss-a97e9ddbf9b8",
-      "k": "台股單週震盪逾4000點投顧揭本週攻防留意4萬點",
-      "t": "台股單週震盪逾4000點！投顧揭本週攻防 留意4萬點關卡壓力",
+      "k": "台股單週震盪逾4000點關注4萬點關卡",
+      "t": "台股單週震盪逾4000點關注4萬點關卡",
       "d": "2026-12-21"
     },
     {
       "id": "rss-32bfd34be4b9",
-      "k": "華爾街看明年AI市況預期市場信心將好轉具體取決於",
-      "t": "華爾街看明年 AI 市況 預期市場信心將好轉 具體取決於這四大變數",
+      "k": "華爾街預期明年AI市場信心將好轉",
+      "t": "華爾街預期明年AI市場信心將好轉",
       "d": "2026-12-21"
     },
     {
@@ -4432,14 +4438,38 @@
     },
     {
       "id": "rss-ptt-027e02f66542",
-      "k": "全球股市反彈可抄底美銀Hartnett警告真正底",
-      "t": "全球股市反彈可抄底？美銀Hartnett警告：真正底部還沒到、1月四關定美股生死",
+      "k": "美銀警告美股真正底部未至",
+      "t": "美銀警告美股真正底部未至",
       "d": "2026-12-20"
     },
     {
       "id": "rss-eacb017cdd7a",
-      "k": "加抽4台車還不夠施崇棠多喊這兩句華碩尾牙全場嗨到",
-      "t": "加抽4台車還不夠 施崇棠多喊這兩句 華碩尾牙全場嗨到地震",
+      "k": "華碩尾牙活動引發內部歡呼",
+      "t": "華碩尾牙活動引發內部歡呼",
+      "d": "2026-12-20"
+    },
+    {
+      "id": "rss-1eb0aa73a258",
+      "k": "勝過輝達超微美媒AI投資首選台積電原因曝2028",
+      "t": "勝過輝達、超微！美媒AI投資首選台積電原因曝 2028上看這價位",
+      "d": "2026-12-20"
+    },
+    {
+      "id": "rss-baea9ab0ee39",
+      "k": "Meta智慧眼鏡導入MuseAI供應鏈歡呼",
+      "t": "Meta 智慧眼鏡導入 Muse AI 供應鏈歡呼",
+      "d": "2026-12-20"
+    },
+    {
+      "id": "rss-62c25fc837b9",
+      "k": "飆股幕後在手訂單逾百億巨漢今年大漲5成",
+      "t": "飆股幕後》在手訂單逾百億 巨漢今年大漲5成",
+      "d": "2026-12-20"
+    },
+    {
+      "id": "rss-ptt-0b94ba7c3cb8",
+      "k": "彭博中信資本擬急售麥當勞中國股權還債",
+      "t": "彭博︰中信資本擬急售麥當勞中國股權還債",
       "d": "2026-12-20"
     },
     {
