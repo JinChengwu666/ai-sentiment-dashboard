@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20 18:14",
+  "updated_at": "2026-12-20 18:53",
   "range": {
     "start": "2026/12/16",
     "end": "2026/12/20"
   },
-  "headline": "AI伺服器需求升溫，台廠獲利擴張，但地緣與政策風險仍存",
+  "headline": "美AI管制加劇台廠受壓，輝達獲利升但產業鏈動能分化",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,38 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-831efc8f13d7",
+      "date": "2026-12-20",
+      "time": "17:53",
+      "added_at": "2026-12-20 18:53",
+      "title": "美國出口管制加劇 中國AI股暴跌",
+      "summary": "美國出口管制加劇！中國AI股先飆漲後暴跌 泡沫瀕臨破裂",
+      "rationale": "出口管制升級導致供應鏈受阻，產業面臨重大限制，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -2.0,
+      "companies": [],
+      "source": "自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DcXozRzhjSzBLZVJ3T3FjejF4bkdvOFhBcHNRajhJdkJXV1EyNGFvNlpNWmFNRWxla0E0OXhiRnZVNE5UVDZZTTBVby1tcml3dHJZQjRpWndGd254OUw40gFkQVVfeXFMT1h0S19pVUwwMzhhLU9hU0V4cmtJaUNxNWwwUWMtN0pibF9PN2NUS21mUU9NTTlDRXRmTzNpeFJSczY5V2xwTTIxMmJHMm1XSUtuSmJDV0xQUTBqUnlkTXNUXzZpbA?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-0c02fed45b34",
+      "date": "2026-12-20",
+      "time": "00:55",
+      "added_at": "2026-12-20 18:53",
+      "title": "輝達轉租晶片模式獲利大增",
+      "summary": "Re: [新聞] 輝達不賣晶片反而更賺？伯恩斯坦揭「以租- 看板 Stock",
+      "rationale": "輝達採租賃模式增利，反映AI設備需求強勁，未經證實",
+      "category": "財報與資金流",
+      "score": 1.5,
+      "companies": [
+        "輝達"
+      ],
+      "source": "ptt.cc",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zT0dvQ19HY2hNSFV4R2U5OW9fQkR5QlhVV3VyYVFIdTB0RFNRWkQtZWwwREhUaDBPOExPQy1md3FIdW8zcGc3Yjhlc1BEbFYyZWlsZGVPRy04T0o2ODVTVU53?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-ptt-5b1344e07f20",
       "date": "2026-12-20",
@@ -2532,23 +2564,6 @@
       "judged_by": "muse"
     },
     {
-      "id": "rss-51c5c97a7139",
-      "date": "2026-12-17",
-      "time": "06:05",
-      "added_at": "2026-12-17 22:22",
-      "title": "華邦電漲停帶動記憶體族群強勢",
-      "summary": "【即時新聞】華邦電股價強勢攻上漲停，台股V轉千點帶動記憶體族群強勢表態！",
-      "rationale": "記憶體為AI關鍵元件，股價強勢反映市場對AI供應鏈信心",
-      "category": "財報與資金流",
-      "score": 0.8,
-      "companies": [
-        "華邦電"
-      ],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSm9zQVFqNGtyZk5aNUlzZnhpcUxNYW03S0RtbVE4RkZIOHV2VGtVaTlrQ2h4aW5rNTFTdVFMclBHQy03VjNTNFZRVVpkY2pjRVhYOVNSdEVTQUp1dGx0Y0s5YVFBN3JKYWI2X1pCcmM1QzE0MDVUQXU5a3Q2SkViUXd1TE1xWlBycWlQWVlRcUQ?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-772165994669",
       "date": "2026-12-17",
       "time": "13:57",
@@ -2631,23 +2646,6 @@
       ],
       "source": "UDN",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16YTJzRllySTlERTdnRXZwelV4VlkwUVBVLU5mbFhDSlpIWnYyN3VoY1dHWV9aWjVHbnItX2FwRV9rR2lhbDYtTTZUVjZPczJQ?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ff95668913c8",
-      "date": "2026-12-17",
-      "time": "01:33",
-      "added_at": "2026-12-17 17:23",
-      "title": "亞馬遜AI基礎建設布局擴張開源與資料中心攻防",
-      "summary": "Andy Jassy 談亞馬遜的 AI 基礎建設布局、AWS 衝向 1 兆美元、開源、紐約市與亞馬遜之爭及資料中心攻防",
-      "rationale": "強化AI基礎建設與開源策略，顯示長期技術投入與競爭優勢",
-      "category": "AI 資料中心建設",
-      "score": 0.8,
-      "companies": [
-        "亞馬遜"
-      ],
-      "source": "BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE03Z3J3dkVOcnNIQ3IyZ21fdG5RamFmNzJCaHJHYTlxSnhnV1FTdU1qcWFSdk52S1NINTFvVTVsbjZ6NTZRVmFfQlVqOHNOTmpkeWlwQW9RSnZWdWx1Tm1VTVVDMA?oc=5",
       "judged_by": "model"
     },
     {
@@ -3314,11 +3312,11 @@
   "stance": {
     "tw": {
       "label": "中性偏多",
-      "text": "台廠獲利擴張與AI應用商機強，但兩岸政策爭議與走私指控增加風險，整體趨勢偏多但具備變數。"
+      "text": "台廠獲資本擴張與政策支持，但外資管制與訂單洗牌致部分廠商承壓，整體仍具成長潛力。"
     },
     "us": {
       "label": "利空",
-      "text": "美對台企晶片走私點名、AI數據中心擴建受制、監管趨嚴，反映政策與供應鏈風險上升。"
+      "text": "出口管制與晶片走私指控加劇，影響供應鏈穩定，且AI數據中心擴建受監管限制。"
     }
   },
   "market": {
@@ -3355,53 +3353,53 @@
     {
       "name": "輝達",
       "stance": "偏多",
-      "text": "晶片租賃模式獲利創新高，需求穩定，雖有走私爭議，但業務結構強健。"
+      "text": "轉租晶片模式獲利創新高，顯示商業模式轉型成功。"
     },
     {
       "name": "台積電",
-      "stance": "相對偏多",
-      "text": "AI產業鏈需求強，台積電供應鏈受惠，資金與訂單持續流入。"
+      "stance": "中性",
+      "text": "未見直接利空，但AI伺服器訂單洗牌影響下游需求。"
     },
     {
       "name": "聯發科／博通",
-      "stance": "中性",
-      "text": "AI伺服器訂單洗牌，競爭加劇，但無明確利多或利空事件支撐。"
+      "stance": "分化",
+      "text": "受美規制與訂單變動影響，市場信心不一。"
     },
     {
       "name": "甲骨文／CoreWeave",
-      "stance": "偏空",
-      "text": "全球AI投資動能減弱，雲端需求受壓，甲骨文商機面臨競爭。"
+      "stance": "偏多",
+      "text": "財報亮麗且AI鏈鬆口氣，提振市場多頭情緒。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "AI伺服器與供應鏈擴產，資金流入明顯，產業鏈整體需求強勁。"
+      "text": "台廠籌資暴增，顯示資金持續流入產業鏈。"
     },
     {
       "name": "台灣中小型基金",
-      "stance": "偏多",
-      "text": "台廠AI籌資暴增，資金積極投入，反映市場對台灣科技信心上升。"
+      "stance": "相對偏多",
+      "text": "AI外勤巡檢等新創獲資，反映創投熱度不減。"
     },
     {
       "name": "資安基金／ETF",
       "stance": "偏多",
-      "text": "後量子密碼商機受關注，資安供應鏈需求上升，具備長期成長潛力。"
+      "text": "後量子密碼商機受關注，資安供應鏈需求上升。"
     },
     {
       "name": "高股息基金／ETF",
-      "stance": "中性",
-      "text": "AI投資熱潮推升經濟，但資金流動性風險仍存，股息表現受市場波動影響。"
+      "stance": "中性偏多",
+      "text": "Virtus基金宣布特別股息，反映資金對穩定收益偏好。"
     }
   ],
   "watchlist": [
-    "輝達晶片走私爭議持續，台廠受影響程度需進一步觀察。",
-    "AI資料中心建設放緩，可能影響伺服器與散熱需求。",
-    "美國對台企晶片政策點名，可能引發供應鏈調整。",
-    "AI代理人上線帶動台廠晶片需求，供應鏈擴產動能強。",
-    "後量子密碼商機推動資安供應鏈，台廠參與機會增加。"
+    "美對台企晶片走私指控持續，影響台廠訂單與國際信任。",
+    "輝達轉租模式獲利創新高，可能引發產業鏈重新評估。",
+    "AI資料中心建設放緩，拖累伺服器與散熱需求成長。",
+    "台廠AI籌資暴增，反映資金積極布局，但風險需觀察。",
+    "後量子密碼商機受重視，資安供應鏈將成新成長點。"
   ],
   "market_updated_at": "2026-12-20 18:14",
-  "overview_updated_at": "2026-12-20 16:58",
+  "overview_updated_at": "2026-12-20 18:58",
   "morning_report": {
     "date": "2026-12-20",
     "updated_at": "2026-12-20 07:41",
@@ -4212,20 +4210,32 @@
     },
     {
       "id": "rss-ptt-5b1344e07f20",
-      "k": "國泰世華銀遭外部攻擊宣布啟動安全應變機制",
-      "t": "國泰世華銀遭外部攻擊 宣布啟動安全應變機制",
+      "k": "國泰世華銀遭外部攻擊啟動應變",
+      "t": "國泰世華銀遭外部攻擊啟動應變",
       "d": "2026-12-20"
     },
     {
       "id": "rss-09781fdbe12b",
-      "k": "美AI管制引爆東協大洗牌專家看好越菲紅利台廠布局",
-      "t": "美AI管制引爆東協大洗牌！專家看好越菲紅利 台廠布局迎新考驗 | 股匯投資 | 財經",
+      "k": "美AI管制引東協洗牌台廠布局受考驗",
+      "t": "美AI管制引東協洗牌台廠布局受考驗",
       "d": "2026-12-20"
     },
     {
       "id": "rss-9da5a040c754",
-      "k": "即時新聞Virtus人工智慧與科技機會基金AIO",
-      "t": "【即時新聞】Virtus人工智慧與科技機會基金(AIO)宣布配發1.51美元特別股息，搶攻AI收益商機-川爺講美股",
+      "k": "VirtusAI基金宣布151美元特別股息",
+      "t": "Virtus AI基金宣布1.51美元特別股息",
+      "d": "2026-12-20"
+    },
+    {
+      "id": "rss-831efc8f13d7",
+      "k": "美國出口管制加劇中國AI股先飆漲後暴跌泡沫瀕臨破",
+      "t": "美國出口管制加劇！中國AI股先飆漲後暴跌 泡沫瀕臨破裂",
+      "d": "2026-12-20"
+    },
+    {
+      "id": "rss-0c02fed45b34",
+      "k": "Re新聞輝達不賣晶片反而更賺伯恩斯坦揭以租看板S",
+      "t": "Re: [新聞] 輝達不賣晶片反而更賺？伯恩斯坦揭「以租- 看板 Stock",
       "d": "2026-12-20"
     },
     {
