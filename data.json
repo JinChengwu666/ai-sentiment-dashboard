@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 15:25",
+  "updated_at": "2026-12-20 16:13",
   "range": {
     "start": "2026/12/16",
     "end": "2026/12/20"
@@ -14,6 +14,21 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-d1352bf0c3e9",
+      "date": "2026-12-20",
+      "time": "15:37",
+      "added_at": "2026-12-20 16:12",
+      "title": "AI伺服器訂單洗牌 7台廠競爭",
+      "summary": "黃仁勳收租術2》AI伺服器訂單恐洗牌 7台廠兩樣情",
+      "rationale": "AI伺服器訂單重組反映市場競爭加劇，利多產業整體動能",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [],
+      "source": "Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPYi1xUXRmaVU0emFTTXVOWkpVMWJSZ2lfWEZ1YUpQbFdjVmhUUEl6TG5BVGtDczFwdjFoRy0xaWNKMW5rUUdaSU53SUJkcm9vZm1MSW1oRWowSk81MTBBQUhaUGVJLW1uSndmbTAxY0ppT1Qxdi1Vd3lobzNxMHBMRGxwaTROMEk3M2Y2RmV2UnhPUFdJZWhubE1sbUI1YmxLa3Badnl0bmY2RFZBY1VkOXgzLVpwSEQxWjI4Q2lTaS03VG5iMTVxaV9EUmRhUUYwcWdScWc4TjBVZUNxQkJ1ODU0NTJQTVQ0dEdXVWFEdng1eGpzOU1Fd0ZoODJRWmY0T3lnSHM2T2t4Nk5uTFJnSVZZSmZ1YzBOeG5ubG9CdnBqRV9fb1h6SjBiRHJwdEV1TWNSd3o3Xzc0VExGVGY0?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-e5a8f978608d",
       "date": "2026-12-20",
@@ -204,18 +219,18 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-8ca2a64053b4",
+      "id": "rss-c5175b6f1d52",
       "date": "2026-12-19",
-      "time": "10:41",
-      "added_at": "2026-12-20 15:25",
-      "title": "國安基金修法擴大規模",
-      "summary": "國安基金擴大規模修法｜新聞事件整理與重點摘要",
-      "rationale": "修法可能影響投資方向，但未明確內容，屬未經證實",
-      "category": "各國金融體系",
-      "score": 0.1,
+      "time": "08:56",
+      "added_at": "2026-12-20 16:12",
+      "title": "美加關稅談判接近達成協議",
+      "summary": "加拿大總理卡尼：美加關稅談判接近達成協議",
+      "rationale": "關稅協議可能增加國際供應鏈成本，未經證實影響AI產業",
+      "category": "重大政治人物與政策",
+      "score": -0.5,
       "companies": [],
-      "source": "Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHS1JTaVBxVGNFSlFUcWRMLVRxNHVOU01RS0ZSRUI0TjgwZEFocGhOSnFqb3d5bkw4MFpQa3ppUmg3b0d3QVJkaTZNbldOdVJyWGxfWFdaWGlLNnlCYU1PWmdNNVBQTDB0d2RIRVNjakwzeVo2V3dxcmdOb01DOTA?oc=5",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBQZEp2UXB1ODZJWjFmVVFvRXlsaTZqaGdlUXN4ZFBHdTZPb0xoT242dGlrTUhnRXM4VDJxOU9sUTktVktFSTdUVDVJSXZSMkE?oc=5",
       "judged_by": "model"
     },
     {
@@ -1152,21 +1167,6 @@
       "companies": [],
       "source": "蕃新聞",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Mc21LQnNXa2doQ0Zscmp6b2swcUpBaS12ejZnbHliTXB4Nk1VYTRlUktqNnBrSjFwRXdsRDF2d0s5ZkNvNWUwWUdobXk5Tnp6enc?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-88356e7845e6",
-      "date": "2026-12-18",
-      "time": "19:40",
-      "added_at": "2026-12-19 00:36",
-      "title": "美商長發布晶片追蹤新規黃樂將被起訴",
-      "summary": "美商長：將發布晶片追蹤新規 黃樂很快被起訴",
-      "rationale": "晶片追蹤新規可能引發出口管制升級，未經證實但具政治與技術風險",
-      "category": "重大政治人物與政策",
-      "score": -1.0,
-      "companies": [],
-      "source": "新唐人亞太電視台",
-      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNcnJsZjBraDhGWGpKWEVGX2dNZDZFZXAyNEFhSkg3Q2owRFJheWJ2WkVIaU8xdnZobGVDckJFQ3A3WnFfNEpnQzc0QV80TVVTMnhSZW1heEllX1VyODA3ZWZVVGhlcWg4SHZvRHJyUU5UazFNa2JMNUZXQlI0c1I4NFNlNldscWJac2pKRlh2aGstM0F4QS1Mb2J0V05wZlNHcVpSLWF3Uzd6UXo1Vjh2Ym9pR0lLbGJQeW5TZ0VrM241cUNROGQ1ZExCc1B3blRYNFBycEhqbWFaNUpXZkx6WkNna29pUThvaHh3OUhXUjZYck56ZmpEczY2T1FON1dwUXJoODdCUkZNNnRGUDV0U3RyZTZRempUV2ZQbGpfRzc0LWpVOXRONWFuT01PcWxDdzhYU3R0Y0gxcllRdDBmcVV0WlI1T0Q3aWthSmt4RWNjUjJfSGdNY2V3?oc=5",
       "judged_by": "model"
     },
     {
@@ -4190,6 +4190,12 @@
       "d": "2026-12-20"
     },
     {
+      "id": "rss-d1352bf0c3e9",
+      "k": "黃仁勳收租術2AI伺服器訂單恐洗牌7台廠兩樣情",
+      "t": "黃仁勳收租術2》AI伺服器訂單恐洗牌 7台廠兩樣情",
+      "d": "2026-12-20"
+    },
+    {
       "id": "rss-fa28778f30bd",
       "k": "BlueOwl與Meta合作興建資料中心",
       "t": "Blue Owl 與 Meta 合作興建資料中心",
@@ -4535,6 +4541,12 @@
       "id": "rss-8ca2a64053b4",
       "k": "國安基金擴大規模修法新聞事件整理與重點摘要",
       "t": "國安基金擴大規模修法｜新聞事件整理與重點摘要",
+      "d": "2026-12-19"
+    },
+    {
+      "id": "rss-c5175b6f1d52",
+      "k": "加拿大總理卡尼美加關稅談判接近達成協議",
+      "t": "加拿大總理卡尼：美加關稅談判接近達成協議",
       "d": "2026-12-19"
     },
     {
