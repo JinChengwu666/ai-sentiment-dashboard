@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 22:36",
+  "updated_at": "2026-12-21 23:30",
   "range": {
     "start": "2026/12/17",
     "end": "2026/12/21"
@@ -14,6 +14,143 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-ptt-80e7598edd5f",
+      "date": "2026-12-21",
+      "time": "21:52",
+      "added_at": "2026-12-21 23:30",
+      "title": "陳嘉偉YouTube遭檢舉下架",
+      "summary": "放空被罵爆！陳嘉偉YouTube遭檢舉下架 本人嗆：收掉了台股不會跌嗎？",
+      "rationale": "個人行為與台股基本面無關，未經證實",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [],
+      "source": "三立新聞網",
+      "url": "https://www.setn.com/news/1959443",
+      "ptt_push": "45",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-1f933bb44844",
+      "date": "2026-12-21",
+      "time": "14:05",
+      "added_at": "2026-12-21 23:28",
+      "title": "Nvidia單季營收撐美元強勢",
+      "summary": "Nvidia單季營收1,160億美元撐起美元強勢，華爾街「晶片美元」論戰升溫",
+      "rationale": "Nvidia營收超預期，反映AI晶片需求強勁，利多產業",
+      "category": "財報與資金流",
+      "score": 2.0,
+      "companies": [],
+      "source": "BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4xd3ptcFJHazBUYTNvVlBrT1hkWF9tZjhwdnU0ejFkX25yTl9vZlRRV24tOGNWdkN5TjhNRnNGZGJobENsVFRKVGVpR2FqaV9HZHp1VjNHbW1ReHJjcnVfRHBrc3N2VWpLZjRQT0tCZW1RRWZSQ3FXSURR?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-2e57e09dcbc2",
+      "date": "2026-12-21",
+      "time": "22:58",
+      "added_at": "2026-12-21 23:28",
+      "title": "陳嘉偉放空13檔台股喊不怕",
+      "summary": "陳嘉偉突曬「放空13檔」喊不怕人看！台股",
+      "rationale": "放空13檔台股反映市場擔憂，未經證實但具負面情緒",
+      "category": "財報與資金流",
+      "score": -0.8,
+      "companies": [],
+      "source": "PTT股票板",
+      "url": "https://www.pttweb.cc/bbs/Stock/M.1797865119.A.E4A",
+      "ptt_push": "13",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-f10d50a13335",
+      "date": "2026-12-21",
+      "time": "17:26",
+      "added_at": "2026-12-21 23:28",
+      "title": "不動產以AI重塑未來",
+      "summary": "21世紀不動產佈局智慧時代 以AI重塑下個10年",
+      "rationale": "AI應用於不動產，屬潛在技術擴展，影響有限",
+      "category": "其他",
+      "score": 0.1,
+      "companies": [],
+      "source": "PChome Online 新聞",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOenlXNUtWNXRPaGxNNXI0VWRxWEJ2ZGxtcVZIbVdjLXJsRGpYa2lMNnRWUVg2NTI4eUhZajh4Z05oT2l0OWQ0SjE5ck1YYW9wV09BMm1GRUNOZ1FMemdobWdlMEU4a2cxUzJldm00bm9zWENFM210OWpndDVoZ3JsMlA2RW1tQQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-9b027281bad4",
+      "date": "2026-12-21",
+      "time": "07:40",
+      "added_at": "2026-12-21 23:28",
+      "title": "美債油價飆升重燃升息預期",
+      "summary": "美債殖利率飆升、油價大漲重燃升息預期，亞洲市場恐掀賣壓",
+      "rationale": "升息預期增加將抬高企業融資成本，不利AI產業投資與擴產，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -0.6,
+      "companies": [],
+      "source": "BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1XQ0duV05yV3ZjaWxvOGhIUWw3TFdQZDRWVXZsSDRnU1k2MnN4QVBYOTVpUDlQcXN0enZ2b1VJTHZ5M1VNYkRZcEVRQ2NWXzRSRFBScGlwN0hZblMyVW01c0hYT0pybmc0NzNHc2FRc0hqQWEtSU02MldR?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-35dd6f5ed465",
+      "date": "2026-12-21",
+      "time": "08:00",
+      "added_at": "2026-12-21 23:28",
+      "title": "阿克曼看好2027年美股",
+      "summary": "阿克曼看好2027年美股：若戰爭與通脹降溫，市場將迎來強勁一年",
+      "rationale": "美股市場看好，間接利多AI相關股票",
+      "category": "重大政治人物與政策",
+      "score": 0.5,
+      "companies": [],
+      "source": "富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWWJuWTBtMWNxUFNvVVh0MkpYbXhPallhRWV6bm03NmRKWUxfWE5JWUlXOTRxR0k4dTBXZ0I0Sk90Z0swMlRubk9YdEJVVjhZamJEbU5USTh6VDVGSTN1dXNMX1JMa21vQXNqVlotMXh2WWdrd3VVLURJZXN6TS05WW9uX2lWclJZaWoxVmdpSnFNZ1pFNkwzYkl4dzY?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-72e5ba70e619",
+      "date": "2026-12-21",
+      "time": "00:41",
+      "added_at": "2026-12-21 23:28",
+      "title": "重電四雄搶缺貨紅利",
+      "summary": "重電四雄搶缺貨紅利",
+      "rationale": "缺貨紅利屬上游供應鏈現象，未直接影響AI產業核心技術與應用",
+      "category": "AI 資料中心建設",
+      "score": 0.1,
+      "companies": [],
+      "source": "UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBlUlVmZ1JhaVNMby01RkdIUU5lOXdQMVAybW5ZQlZfYUhCRURDU3lNT3RiZnBOdjNnX09YSzltcFhkNHJPSDNiUVZ1empVRGpL0gFWQVVfeXFMT1lscnlIQ0Z0NU1uMXdnR3ZXZ0l1dkhSNC1Wc2RTMTF3RHpCTm9GdW94UVRZMlZyWXl0VTFRdXVuSWUwX3dxcHVvOTAxMjZZNEt4YVhabGc?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-359eb712910b",
+      "date": "2026-12-21",
+      "time": "06:31",
+      "added_at": "2026-12-21 23:28",
+      "title": "美國PCE出爐牽動降息預期",
+      "summary": "美國核心PCE本週出爐 聖誕假期前夕牽動降息預期 商傳媒",
+      "rationale": "降息預期提升AI企業融資成本與投資需求，利多產業發展，未經證實。",
+      "category": "統計數據",
+      "score": 0.6,
+      "companies": [],
+      "source": "SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOczhTejVETGYzckE1LWVGUEhUUWhkcmZTOW9fU0huaURXYXhScTNkb2NKZ3FRRUtlM0tRSXBQZ1hTWFd5VUJDRFhHSzZzTW9HMGxhMmJFbjFGazJ2Y0xBbHROS25uXzhFYkhrTGs1c1AxN2FMOExBSnluVTFVVU5JMDMtRVdJSVFSamdyc01qYzBwNkRDZ09rZVptNWc3M05GSGhsQlFid2ZabWlwSW8xX3QwUUg3MXZhaFFCNGNabWE1bWVmRFZRSHYzczd1RWhwaDB6cl9yS0NHQl9wYkVuSkVJb0poal84eTlfWUYyc0FrUmU5SU9MTmpfSFVPMXZEenFwM1hENFp6U25uZjZYY3JVeFpNR1RvVnYtRDVPUE5IeFU0QVNnbjRDNmU3MFVIUEMyRUVlNVBLTkRrSU90M2dDMmF5UHY2MGFwclhidlliNjRwWlBR?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-f6f15bcd2c67",
+      "date": "2026-12-21",
+      "time": "19:00",
+      "added_at": "2026-12-21 23:28",
+      "title": "PE股息延遲至2027年",
+      "summary": "Ted Seides on Why PE Distributions Still Lag and What Comes in 2027｜Capital Allocators",
+      "rationale": "聚焦私募股息，與AI產業無直接關聯",
+      "category": "AI 資料中心建設",
+      "score": 0.0,
+      "companies": [],
+      "source": "BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hbjB2TUQ4NGsybW9kQTRFVzNwLXlZSmhXS2Q1MnNuU201N3pGbjM1bE5lZl9DZmpXZS1NWVRJSENCek9WYWstNlhQMV9kNm9PSnNuM2JaLTBWbUFDcTltWHJocw?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-ptt-7791f247aa83",
       "date": "2026-12-21",
@@ -36,21 +173,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-beebc8cddf02",
-      "date": "2026-12-21",
-      "time": "15:11",
-      "added_at": "2026-12-21 22:36",
-      "title": "美伊戰爭升溫油價上漲",
-      "summary": "魯比奧突發重大表態：美伊戰爭距離解決仍遙遠！霍爾木茲海峽接連遇襲 油價走高 作者 FX168 Investing.com 香港",
-      "rationale": "戰事升級引發地緣風險，增加科技產業供應鏈不確定性，未經證實",
-      "category": "重大政治人物與政策",
-      "score": -0.8,
-      "companies": [],
-      "source": "股市報價& 財經新聞",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HUGNDTjg1Q2VfRGxKLTQyQlM3cDJzaTJRR2ZBbUpHQXVEdG83OXlrVFJHRTlNVmlTcGJ3d3B6eG5mTFNGZ1UxYlhNRTdUSkh5b2VSUHl6M0M2WElBT3BGNTRpaFBMbDRvRHJxaTJBVQ?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ptt-2276156b8e27",
       "date": "2026-12-21",
       "time": "22:11",
@@ -64,6 +186,21 @@
       "source": "聯合新聞網",
       "url": "https://udn.com/news/story/6811/9953865",
       "ptt_push": "3",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-beebc8cddf02",
+      "date": "2026-12-21",
+      "time": "15:11",
+      "added_at": "2026-12-21 22:36",
+      "title": "美伊戰爭升溫油價上漲",
+      "summary": "魯比奧突發重大表態：美伊戰爭距離解決仍遙遠！霍爾木茲海峽接連遇襲 油價走高 作者 FX168 Investing.com 香港",
+      "rationale": "戰事升級引發地緣風險，增加科技產業供應鏈不確定性，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -0.8,
+      "companies": [],
+      "source": "股市報價& 財經新聞",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HUGNDTjg1Q2VfRGxKLTQyQlM3cDJzaTJRR2ZBbUpHQXVEdG83OXlrVFJHRTlNVmlTcGJ3d3B6eG5mTFNGZ1UxYlhNRTdUSkh5b2VSUHl6M0M2WElBT3BGNTRpaFBMbDRvRHJxaTJBVQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -825,6 +962,51 @@
       "companies": [],
       "source": "經濟日報",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IaDNTWUhWUzZDeFRYMkswNmNqTl9fTW5NTTJKSk5vcWxla1Z0ZUIyYUJrWm5qVFBRQ244bVFQWFpWMmFJcURiYVZpb0RJYjdTdWtZcUhteE5WaVVH0gFiQVVfeXFMTU1nZkNQVHNNUUpIemJiNks5alZYQzMya2J4MEhEYlN4V1NqM0NsUWwtV1FFSTR0ODBoUUxZYnlhelFjdk9QSUtyMTdkWktfYk82LTg4OWhmTEQ5bnRZOUF2amc?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-e78e066e01af",
+      "date": "2026-12-20",
+      "time": "15:35",
+      "added_at": "2026-12-21 23:28",
+      "title": "魯比奧稱伊朗戰爭難以結束",
+      "summary": "魯比奧:距離結束伊朗戰爭仍有很長的路要走- 股市爆料同學會",
+      "rationale": "戰爭議題與AI產業無直接關聯，未經證實",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Nb0JncTQ1OWRxUVFNWnZ2U01iYURXcnN2N3dZLXF4OThsR1hicm5XdWRjLXlmZTNqd3FHYmp6UTkzdThncE5NM0Q3QzlJOE54NXRWSnVRZ1g?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-db719b8abb4e",
+      "date": "2026-12-20",
+      "time": "01:49",
+      "added_at": "2026-12-21 23:28",
+      "title": "聖誕週市場迎重大事件",
+      "summary": "下週是聖誕周，在聖誕前夕提前收市之前，市場將迎來一連串重大事件。",
+      "rationale": "未提及AI產業具體事件，無實質影響",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "Longbridge",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBrQUZNYkRZdkw5TUJONUc5S0RiMkpmcDlybVktY2lpWjBFa3dQd3E1UzJsZVVsNGhZUnZvdlhxajdlOXYydHJWeUlELTdQXzR6VTI1WEMtWQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-edbbc316865b",
+      "date": "2026-12-20",
+      "time": "20:51",
+      "added_at": "2026-12-21 23:28",
+      "title": "頭條新聞無內容無影響",
+      "summary": "頭條新聞",
+      "rationale": "無具體資訊，無法判讀影響，未經證實",
+      "category": "AI 資料中心建設",
+      "score": 0.0,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwVGFvZmllLUx5clpIdVkxX1dHTzY3OWRkdEdaZkwtNkFUREkxbFhvZlE0QTBSVWppM3BJSEhNV2M5UnZQY1YzcG1wajBocUotV2Jz?oc=5",
       "judged_by": "model"
     },
     {
@@ -2987,32 +3169,32 @@
   },
   "market": {
     "gold": {
-      "value": 3654.0,
+      "value": 3639.4,
       "unit": "美元／盎司",
-      "change7d": -2.25,
+      "change7d": -2.64,
       "series": [
         3738.1,
         3638.8,
         3734.6,
         3677.9,
-        3654.0
+        3639.4
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-21 21:44（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-21 23:30（台北時間）。"
     },
     "fx": {
-      "value": 33.042,
+      "value": 33.03,
       "unit": "新台幣／美元",
-      "change7d": -0.04,
+      "change7d": -0.07,
       "series": [
         33.055,
         33.104,
         33.067,
         33.099,
-        33.042
+        33.03
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-21 21:44（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-21 23:30（台北時間）。"
     }
   },
   "sectors": [
@@ -3064,7 +3246,7 @@
     "美新晶片管制加嚴，影響日設備股，台灣科技業可能獲替代性需求",
     "AI募資熱潮降溫，但台灣科技企業仍獲資金，顯示資金結構轉向穩健成長"
   ],
-  "market_updated_at": "2026-12-21 21:44",
+  "market_updated_at": "2026-12-21 23:30",
   "overview_updated_at": "2026-12-21 21:52",
   "morning_report": {
     "date": "2026-12-21",
@@ -3161,7 +3343,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-21 21:44",
+    "updated_at": "2026-12-21 23:30",
     "date": "2026-12-17",
     "prev_days": 5,
     "history": [
@@ -3649,9 +3831,9 @@
     "verdict": "資金由玻璃陶瓷、其他電子、塑膠流出，轉向半導體、電腦週邊、電子通路；半導體成交占比升至 38.15%，較前5日平均增加 1.52 個百分點。",
     "source_label": "證交所類股成交量值（12/17 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-21 21:44",
+  "sector_rotation_updated_at": "2026-12-21 23:30",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-21 21:44",
+    "updated_at": "2026-12-21 23:30",
     "source_label": "12/21 盤後成交金額排名（上市，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -3776,7 +3958,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-21 21:44",
+  "tw_turnover_updated_at": "2026-12-21 23:30",
   "seen_events": [
     {
       "id": "rss-d12b835129ae",
@@ -4320,8 +4502,8 @@
     },
     {
       "id": "rss-2b068840ff88",
-      "k": "即時新聞NscaleNSCL高達450億美元AI",
-      "t": "【即時新聞】Nscale(NSCL)高達450億美元AI資料中心倒塌，輝達有意出手金援-川爺講美股",
+      "k": "NscaleAI資料中心倒塌輝達擬金援",
+      "t": "Nscale AI資料中心倒塌輝達擬金援",
       "d": "2026-12-21"
     },
     {
@@ -4386,8 +4568,8 @@
     },
     {
       "id": "rss-ptt-7791f247aa83",
-      "k": "Anthropic市值飆破2兆美元超越台積電Me",
-      "t": "Anthropic市值飆破2兆美元！超越台積電、Meta、博通　躍居全球第七大企業",
+      "k": "Anthropic市值突破2兆美元躍居全球第七",
+      "t": "Anthropic市值突破2兆美元躍居全球第七",
       "d": "2026-12-21"
     },
     {
@@ -4410,14 +4592,14 @@
     },
     {
       "id": "rss-beebc8cddf02",
-      "k": "魯比奧突發重大表態美伊戰爭距離解決仍遙遠霍爾木茲",
-      "t": "魯比奧突發重大表態：美伊戰爭距離解決仍遙遠！霍爾木茲海峽接連遇襲 油價走高 作者 FX168 - Investing.com 香港",
+      "k": "美伊戰爭升溫油價上漲",
+      "t": "美伊戰爭升溫油價上漲",
       "d": "2026-12-21"
     },
     {
       "id": "rss-ptt-2276156b8e27",
-      "k": "資料中心空汙有多驚人SpaceX專用電廠排放量達",
-      "t": "資料中心空汙有多驚人？SpaceX專用電廠排放量達預期19倍",
+      "k": "SpaceX電廠排放達預期19倍",
+      "t": "SpaceX電廠排放達預期19倍",
       "d": "2026-12-21"
     },
     {
@@ -4454,6 +4636,60 @@
       "id": "rss-bd13cf06e62f",
       "k": "全球經濟指標",
       "t": "全球經濟指標",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-ptt-80e7598edd5f",
+      "k": "放空被罵爆陳嘉偉YouTube遭檢舉下架本人嗆收",
+      "t": "放空被罵爆！陳嘉偉YouTube遭檢舉下架　本人嗆：收掉了台股不會跌嗎？",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-1f933bb44844",
+      "k": "Nvidia單季營收1160億美元撐起美元強勢華",
+      "t": "Nvidia單季營收1,160億美元撐起美元強勢，華爾街「晶片美元」論戰升溫",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-ptt-2e57e09dcbc2",
+      "k": "陳嘉偉突曬放空13檔喊不怕人看台股",
+      "t": "陳嘉偉突曬「放空13檔」喊不怕人看！台股",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-f10d50a13335",
+      "k": "21世紀不動產佈局智慧時代以AI重塑下個10年",
+      "t": "21世紀不動產佈局智慧時代 以AI重塑下個10年",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-9b027281bad4",
+      "k": "美債殖利率飆升油價大漲重燃升息預期亞洲市場恐掀賣",
+      "t": "美債殖利率飆升、油價大漲重燃升息預期，亞洲市場恐掀賣壓",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-35dd6f5ed465",
+      "k": "阿克曼看好2027年美股若戰爭與通脹降溫市場將迎",
+      "t": "阿克曼看好2027年美股：若戰爭與通脹降溫，市場將迎來強勁一年",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-72e5ba70e619",
+      "k": "重電四雄搶缺貨紅利",
+      "t": "重電四雄搶缺貨紅利",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-359eb712910b",
+      "k": "美國核心PCE本週出爐聖誕假期前夕牽動降息預期商",
+      "t": "美國核心PCE本週出爐 聖誕假期前夕牽動降息預期 - 商傳媒",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-f6f15bcd2c67",
+      "k": "TedSeidesonWhyPEDistribu",
+      "t": "Ted Seides on Why PE Distributions Still Lag and What Comes in 2027｜Capital Allocators",
       "d": "2026-12-21"
     },
     {
@@ -4898,6 +5134,24 @@
       "id": "rss-9d415d0800b1",
       "k": "央行升息鬆綁房貸引學者批評",
       "t": "央行升息鬆綁房貸引學者批評",
+      "d": "2026-12-20"
+    },
+    {
+      "id": "rss-e78e066e01af",
+      "k": "魯比奧距離結束伊朗戰爭仍有很長的路要走股市爆料同",
+      "t": "魯比奧:距離結束伊朗戰爭仍有很長的路要走- 股市爆料同學會",
+      "d": "2026-12-20"
+    },
+    {
+      "id": "rss-db719b8abb4e",
+      "k": "下週是聖誕周在聖誕前夕提前收市之前市場將迎來一連",
+      "t": "下週是聖誕周，在聖誕前夕提前收市之前，市場將迎來一連串重大事件。",
+      "d": "2026-12-20"
+    },
+    {
+      "id": "rss-edbbc316865b",
+      "k": "頭條新聞",
+      "t": "頭條新聞",
       "d": "2026-12-20"
     },
     {
