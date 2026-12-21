@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-21 07:42",
+  "updated_at": "2026-12-21 08:29",
   "range": {
     "start": "2026/12/17",
     "end": "2026/12/21"
   },
-  "headline": "AI投資風向轉向台股供應鏈，美出口管制加劇，台積電受重視",
+  "headline": "AI供應鏈管制加劇，台積電受惠，外資布局增強，市場呈現分化格局",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,36 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-3c4cd747dd8e",
+      "date": "2026-12-21",
+      "time": "07:55",
+      "added_at": "2026-12-21 08:27",
+      "title": "澳洲智庫警告美叢在太平洋退縮",
+      "summary": "台灣連線少75人不是唯一危機！澳洲智庫警告：白宮與民主黨克制派在伊朗戰爭針鋒相對， 卻可能在太平洋合流退縮",
+      "rationale": "美對台海戰略退縮可能影響區域供應鏈穩定，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -0.5,
+      "companies": [],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0wRWZib2RJY2xPRGpuaTMyOHBGd1lCX09kck04TEZHSk9qMFVFSFhFRzVOeGp1b0NwZWlxYTVjX1RXSFNoOXNIbnBOZVhHZw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-7d2f338b337a",
+      "date": "2026-12-21",
+      "time": "07:10",
+      "added_at": "2026-12-21 07:42",
+      "title": "川普擬搬移台灣AI供應鏈 被誤讀為外交政績",
+      "summary": "風評：川普要搬走台灣整條AI供應鏈，賴清德卻當成外交政績？ | 主筆室 | 評論",
+      "rationale": "AI供應鏈外移風險升高，引發產業不安，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -1.0,
+      "companies": [],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5pVU4yLVJsSzJra0d2Ql9IMXFYaW41ZHRPYUNyUVFhZTVtSS1SWXVjNVpROXZJMjVKMHVqQW00c0RISzlpTENaU1NnR3VzQQ?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-27df0fecf9e2",
       "date": "2026-12-21",
@@ -42,21 +72,6 @@
       "companies": [],
       "source": "自由時報",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWY1l0NGNYbmtDS3hCaDNaMVdZQjhXeU0xdUJIOHhkLXVUZnhhUE01MllJenVBT2NTMDVtZGp2X1JOZkFMUE5td0Vncjd3VWhDVGM1eWo4Z1Y?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-7d2f338b337a",
-      "date": "2026-12-21",
-      "time": "07:10",
-      "added_at": "2026-12-21 07:42",
-      "title": "川普擬搬移台灣AI供應鏈 被誤讀為外交政績",
-      "summary": "風評：川普要搬走台灣整條AI供應鏈，賴清德卻當成外交政績？ | 主筆室 | 評論",
-      "rationale": "AI供應鏈外移風險升高，引發產業不安，未經證實",
-      "category": "重大政治人物與政策",
-      "score": -1.0,
-      "companies": [],
-      "source": "風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5pVU4yLVJsSzJra0d2Ql9IMXFYaW41ZHRPYUNyUVFhZTVtSS1SWXVjNVpROXZJMjVKMHVqQW00c0RISzlpTENaU1NnR3VzQQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -135,36 +150,18 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-d12b835129ae",
-      "date": "2026-12-21",
-      "time": "01:03",
-      "added_at": "2026-12-21 01:44",
-      "title": "AI投資風向轉變台股選股方向",
-      "summary": "AI投資風向轉變！美光、甲骨文業績佳失靈 專家揭台股選股方向",
-      "rationale": "美光甲骨文業績佳反映AI需求強，台股選股方向受關注",
-      "category": "財報與資金流",
-      "score": 0.8,
-      "companies": [
-        "甲骨文",
-        "美光"
-      ],
-      "source": "壹蘋新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVEFvTVdMRHpEQUNCYnNvbm9xWmg0eFNhNm9qUlFMN21ST0R1Y2FZUkZjQ0JyUGNfeHgtVmdOQU1yN0E0blh6U0lBM2FfOElnUWpQaHl1bXhvLTFiYndWc2hJVXFxS015OE5xWFNUUGVDRV9kYU5xU3hBXy1iVEF1X1lB?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-5945b9387649",
+      "id": "rss-ffee351adf11",
       "date": "2026-12-20",
-      "time": "03:06",
-      "added_at": "2026-12-21 07:42",
-      "title": "美國選舉後AI監管加碼 市場震盪",
-      "summary": "美國期中選舉民主黨橫掃參眾兩院，市場在伊朗戰爭、AI監管與40兆美元債務間震盪",
-      "rationale": "AI監管加嚴增加企業成本與投資不確定性",
-      "category": "重大政治人物與政策",
+      "time": "20:05",
+      "added_at": "2026-12-21 08:27",
+      "title": "美中AI半導體僵局誰先放手誰就輸",
+      "summary": "川習會談半導體、AI仍無重大突破？明居正揭美中僵局：誰先放手誰就輸了 | 林子靖 | 新聞",
+      "rationale": "美中AI與半導體對峙持續，技術合作受阻，未經證實",
+      "category": "財報與資金流",
       "score": -0.8,
       "companies": [],
-      "source": "BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYNi0yYVpNdWQ3dEQzYjZsSkN5b1g5bEZpR0hVeTBHUW44ZWdkZy1Rc09VTk53M0xOX2k3b1ViTjZTRl9wWmg4TnphYmxHRE9VUkpXMVJMRHZDZXBNbjMyLURXSDM1S04wRkROajl2VU9rM0M3LURtLUlR?oc=5",
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ubFBEbThIeWQzTkpreUVBc1RMZzFCQk9QV2FQc2VOQjMxZUVtMUhnQ3MzWlQyeEpRWmp5OFYxamJZaGpDY09zZjdidVBuZw?oc=5",
       "judged_by": "model"
     },
     {
@@ -180,6 +177,21 @@
       "companies": [],
       "source": "風傳媒",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9RZUZfVFV1Mk5GVmRhRjMtTkJudjM3V3BJUEozVGF5VUhMN2hrQVVHWjhpbDVpeFR3Y2kxWDZBVGhadDhTTXlxVjFVRDRpdw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-5945b9387649",
+      "date": "2026-12-20",
+      "time": "03:06",
+      "added_at": "2026-12-21 07:42",
+      "title": "美國選舉後AI監管加碼 市場震盪",
+      "summary": "美國期中選舉民主黨橫掃參眾兩院，市場在伊朗戰爭、AI監管與40兆美元債務間震盪",
+      "rationale": "AI監管加嚴增加企業成本與投資不確定性",
+      "category": "重大政治人物與政策",
+      "score": -0.8,
+      "companies": [],
+      "source": "BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYNi0yYVpNdWQ3dEQzYjZsSkN5b1g5bEZpR0hVeTBHUW44ZWdkZy1Rc09VTk53M0xOX2k3b1ViTjZTRl9wWmg4TnphYmxHRE9VUkpXMVJMRHZDZXBNbjMyLURXSDM1S04wRkROajl2VU9rM0M3LURtLUlR?oc=5",
       "judged_by": "model"
     },
     {
@@ -356,21 +368,6 @@
       "companies": [],
       "source": "PChome Online 新聞",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTHcyV3BTZklmbnhVa0h3SXE4SmRfbHRRem8xRWpycFVxNHp5TER6eWxOQVJocTdFXzhJUHFMZmF1UWE4Y051Wl94aFNZN0FjVWJLNmtYSlRvTklIaTQ3dG02ZHRuemdSV3E2VzNSUXN1eTlmbjFfZjljRjBDZFJ5MGNYYk8zTUhTZ2Fz?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ac7619e7bdfc",
-      "date": "2026-12-20",
-      "time": "13:07",
-      "added_at": "2026-12-21 00:53",
-      "title": "俄企業經手百億USDT遭制裁",
-      "summary": "被制裁俄羅斯企業A7經手超百億USDT！從香港Hashkey、HTX錢包轉來",
-      "rationale": "涉及加密資產跨境交易與制裁，引發出口管制與金融風險，未經證實",
-      "category": "重大政治人物與政策",
-      "score": -1.5,
-      "companies": [],
-      "source": "加密城市CryptoCity",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGNnk0V0NWODc1dGZ5b1M2TkVJam9BeU9kOG9LZ2JSR3VRT21tLVpzMjUwbWtvQnJoYnlXbnNPLVh0TTFDc19IeUU2enZ0SnRIaldlMm1QbjU3aDRLTXo3RmJyZHMzVG02SjhPWlpTMDBfYjJnNDF1Mw?oc=5",
       "judged_by": "model"
     },
     {
@@ -3298,12 +3295,12 @@
   ],
   "stance": {
     "tw": {
-      "label": "利多",
-      "text": "外資重押台積電與AI巨頭，台股短線反彈，AI伺服器訂單洗牌顯示需求活絡"
+      "label": "中性偏多",
+      "text": "台積電獲外媒肯定為AI投資首選，外資持續買入，供應鏈受管制下利多顯現"
     },
     "us": {
-      "label": "利空",
-      "text": "出口管制加劇、晶片走私風暴與AI算力管制引發供應鏈壓力，升息預期持續"
+      "label": "中性偏空",
+      "text": "美國出口管制加劇，限制Nvidia晶片流向中國，引發全球供應鏈調整與風險"
     }
   },
   "market": {
@@ -3339,54 +3336,54 @@
   "sectors": [
     {
       "name": "輝達",
-      "stance": "偏空",
-      "text": "受出口管制與走私風暴影響，晶片流往中國受阻"
+      "stance": "分化",
+      "text": "受管制與融資收緊影響，訂單洗牌但仍獲AI企業投資"
     },
     {
       "name": "台積電",
       "stance": "偏多",
-      "text": "被外媒視為AI投資首選，外資持續重視與買盤支撐"
+      "text": "被外媒點名為AI投資首選，外資持續買入，供應鏈受管制下獲利穩健"
     },
     {
       "name": "聯發科／博通",
-      "stance": "中性偏多",
-      "text": "AI伺服器訂單洗牌，市場關注台灣供應鏈競爭格局"
+      "stance": "中性",
+      "text": "未見明確政策或財報支持，市場關注度有限"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "中性偏空",
-      "text": "美對AI算力管制擴大，影響全球雲端與算力供應"
+      "text": "受全球AI管制與半導體競爭影響，需求面受壓"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "AI投資風向轉向台灣，資金流入科技基金與半導體相關標的"
+      "text": "台積電受惠，資金流入台灣科技基金，AI供應鏈受重視"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性",
-      "text": "事件未明確指向中小型基金，資金流動未顯著變化"
+      "text": "缺乏具體事件支持，資金流向未明確變化"
     },
     {
       "name": "資安基金／ETF",
-      "stance": "中性偏空",
-      "text": "中國AI駭客工具引發全球攻擊，資安風險受關注但無明確資金流入"
+      "stance": "偏多",
+      "text": "中國AI駭客工具引發攻擊，資安需求上升，投資者關注增加"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "無直接事件影響，股息策略未受明顯動能支撐"
+      "text": "無直接事件支持，市場未見明顯資金流入或流出"
     }
   ],
   "watchlist": [
-    "美出口管制加劇，台積電與台灣供應鏈受考驗，需觀察實際訂單變化",
-    "外資持續重視台積電，AI伺服器訂單洗牌反映市場需求動能",
-    "輝達晶片走私風暴與管制加嚴，影響全球AI供應鏈穩定性",
-    "中國AI駭客工具擴大攻擊，資安投資需評估風險與應對措施",
-    "AI投資風向轉向台灣，台灣科技基金與半導體標的獲資金關注"
+    "美國出口管制加劇，影響Nvidia晶片流向中國，台積電供應鏈受考驗",
+    "外資持續買入台積電，AI投資首選地位強化，短期利多顯著",
+    "輝達融資條件收緊，AI伺服器訂單洗牌，競爭格局變化",
+    "中國AI駭客工具引發全球銀行攻擊，資安需求上升，相關投資受關注",
+    "台股短線反彈與4萬點關卡關注，資金流動性變化需觀察"
   ],
   "market_updated_at": "2026-12-21 07:42",
-  "overview_updated_at": "2026-12-21 07:05",
+  "overview_updated_at": "2026-12-21 08:32",
   "morning_report": {
     "date": "2026-12-21",
     "updated_at": "2026-12-21 07:50",
@@ -4149,8 +4146,8 @@
     },
     {
       "id": "rss-27df0fecf9e2",
-      "k": "今晨國際頭條一次看AI投資熱現警訊川普和平構想令",
-      "t": "今晨國際頭條一次看／AI投資熱現警訊 川普和平構想令歐洲盟友不安",
+      "k": "川普和平構想引歐盟不安警示AI投資風險",
+      "t": "川普和平構想引歐盟不安 警示AI投資風險",
       "d": "2026-12-21"
     },
     {
@@ -4161,8 +4158,14 @@
     },
     {
       "id": "rss-7d2f338b337a",
-      "k": "風評川普要搬走台灣整條AI供應鏈賴清德卻當成外交",
-      "t": "風評：川普要搬走台灣整條AI供應鏈，賴清德卻當成外交政績？ | 主筆室 | 評論",
+      "k": "川普擬搬移台灣AI供應鏈被誤讀為外交政績",
+      "t": "川普擬搬移台灣AI供應鏈 被誤讀為外交政績",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-3c4cd747dd8e",
+      "k": "台灣連線少75人不是唯一危機澳洲智庫警告白宮與民",
+      "t": "台灣連線少75人不是唯一危機！澳洲智庫警告：白宮與民主黨克制派在伊朗戰爭針鋒相對， 卻可能在太平洋合流退縮",
       "d": "2026-12-21"
     },
     {
@@ -4539,14 +4542,20 @@
     },
     {
       "id": "rss-5945b9387649",
-      "k": "美國期中選舉民主黨橫掃參眾兩院市場在伊朗戰爭AI",
-      "t": "美國期中選舉民主黨橫掃參眾兩院，市場在伊朗戰爭、AI監管與40兆美元債務間震盪",
+      "k": "美國選舉後AI監管加碼市場震盪",
+      "t": "美國選舉後AI監管加碼 市場震盪",
       "d": "2026-12-20"
     },
     {
       "id": "rss-4fdc2469522e",
-      "k": "央行升息半碼難阻外資匯出郭正亮揭台幣貶值危險訊號",
-      "t": "央行升息半碼難阻外資匯出？郭正亮揭台幣貶值危險訊號：人還沒移民錢先跑了 | 林子靖 | 新聞",
+      "k": "央行升息難阻外資出逃台幣貶值風險",
+      "t": "央行升息難阻外資出逃 台幣貶值風險",
+      "d": "2026-12-20"
+    },
+    {
+      "id": "rss-ffee351adf11",
+      "k": "川習會談半導體AI仍無重大突破明居正揭美中僵局誰",
+      "t": "川習會談半導體、AI仍無重大突破？明居正揭美中僵局：誰先放手誰就輸了 | 林子靖 | 新聞",
       "d": "2026-12-20"
     },
     {
