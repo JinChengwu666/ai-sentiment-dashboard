@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 03:23",
+  "updated_at": "2026-12-22 04:11",
   "range": {
     "start": "2026/12/18",
     "end": "2026/12/22"
@@ -15,6 +15,41 @@
   },
   "events": [
     {
+      "id": "rss-b2e7c61c1f01",
+      "date": "2026-12-22",
+      "time": "03:50",
+      "added_at": "2026-12-22 04:11",
+      "title": "OpenAI急推上市引投資人憂慮",
+      "summary": "OpenAI趕著上市、投資人卻盼它別急！兆美元IPO面臨哪三大考驗？",
+      "rationale": "未經證實，市場對IPO考驗尚無實質產業影響",
+      "category": "財報與資金流",
+      "score": 0.1,
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxVEx6Y1FBSGFDVEJiaEdVS3AzdGgweEQ0SFVlbGZ2S1pMeUFkTHFscHZkVElRZFVMRHAwS1N1ZV9DaGpCSkU1Q2kzNHlOZjA?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-3a94022d6c7f",
+      "date": "2026-12-22",
+      "time": "00:59",
+      "added_at": "2026-12-22 04:11",
+      "title": "AI資安成本升高恐成永久負擔",
+      "summary": "原文標題： 微軟執行長示警 防駭像永久課稅 原文連結： 發布時間： 2026-12-22 00:00 記者署名： 陳律安 原文內容： 微軟董事長兼執行長納德拉示警， ＡＩ技術日益進步，使網路攻擊手法愈來愈精密、成本 愈來愈低，恐推升全球企業的資安成本，成為永久的「稅負」 。 摩根",
+      "rationale": "AI進步導致資安攻擊成本降低，企業負擔加重，利空產業投資",
+      "category": "財報與資金流",
+      "score": -0.8,
+      "companies": [
+        "微軟"
+      ],
+      "source": "聯合新聞網",
+      "url": "https://udn.com/news/story/6811/9954258",
+      "ptt_push": "17",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-54ad22bff71d",
       "date": "2026-12-22",
       "time": "03:00",
@@ -27,21 +62,6 @@
       "companies": [],
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hdUdId3lRRmtGQVdpYTRvWmpKNjRreGpkNkxPUFNnSUY3cWR1Sy1fcFY2d1NQRWFaRXNZZTV0NDdGMlpRWnktVVlrMVIwSnc?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-8cfc8b6eea94",
-      "date": "2026-12-22",
-      "time": "01:00",
-      "added_at": "2026-12-22 03:23",
-      "title": "顧問回顧從網際網路到AI的投資策略",
-      "summary": "From the Dot-Com Boom to AI: What Consultants Saw Then and See Now | The Real Eisman Playbook Ep 89",
-      "rationale": "反映市場對AI長期潛力重視，但屬分析回顧，未經證實",
-      "category": "AI 資料中心建設",
-      "score": 0.1,
-      "companies": [],
-      "source": "BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QUTJoVE5VTzRDOXUzSFBPOXNGSWpnUTVJZTJKZTl2VUMyMjRDZVEwYjBGdi1mUG5fblNNdDhNbmFGWFdTZmc0X21HTEhSVW9MVFdlejlYMnJudXZHdUdCQ1RfOA?oc=5",
       "judged_by": "model"
     },
     {
@@ -105,6 +125,21 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-8cfc8b6eea94",
+      "date": "2026-12-22",
+      "time": "01:00",
+      "added_at": "2026-12-22 03:23",
+      "title": "顧問回顧從網際網路到AI的投資策略",
+      "summary": "From the Dot-Com Boom to AI: What Consultants Saw Then and See Now | The Real Eisman Playbook Ep 89",
+      "rationale": "反映市場對AI長期潛力重視，但屬分析回顧，未經證實",
+      "category": "AI 資料中心建設",
+      "score": 0.1,
+      "companies": [],
+      "source": "BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QUTJoVE5VTzRDOXUzSFBPOXNGSWpnUTVJZTJKZTl2VUMyMjRDZVEwYjBGdi1mUG5fblNNdDhNbmFGWFdTZmc0X21HTEhSVW9MVFdlejlYMnJudXZHdUdCQ1RfOA?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-ptt-7fe1a62d7315",
       "date": "2026-12-22",
       "time": "00:59",
@@ -135,6 +170,114 @@
       "companies": [],
       "source": "udn",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvS2FpcHk1eEZlbFo2Rzc5OUNzakQxdmVHWUZBRlpFVEg2cHl2Y1d0SDF3LU5fMWN5V1h0SlJoLVdyVVdDeEdxNHFDend3akVT0gFWQVVfeXFMTlhRNTJKU2hfWXAzY0d2bkgwWlZ6VWhVQTdETVlra0FobTY3Y3FQMFVFT2Jib0JCTmZ2dEdXQmtPaGJlLXNzcmI3a2hVOFJSMnF1OFd0aWc?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-8bc9cfef443c",
+      "date": "2026-12-21",
+      "time": "20:42",
+      "added_at": "2026-12-22 04:11",
+      "title": "輝達晶片流入中國案越查越深",
+      "summary": "原文標題： 輝達晶片案越查越深！美議員形容嚴重如「胰臟癌」兩高官恐得赴國會作證 原文連結： 發布時間： 2026.12.21 11:44 記者署名： 李庭宇 原文內容： 輝達（Nvidia）先進晶片流入中國風波持續延燒，商務部長盧特尼克（Howard Lutnick） 日前在參議",
+      "rationale": "美議員強調調查嚴重性，可能引發出口管制升級與業務受阻",
+      "category": "財報與資金流",
+      "score": -1.0,
+      "companies": [
+        "輝達"
+      ],
+      "source": "TVBS新聞網",
+      "url": "https://news.tvbs.com.tw/world/4068264",
+      "ptt_push": "42",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-2b78bb4de129",
+      "date": "2026-12-21",
+      "time": "23:06",
+      "added_at": "2026-12-22 04:11",
+      "title": "美聯準鷹派政策壓制市場情緒",
+      "summary": "歐元小幅走高，但聯準會鷹派政策展望為反彈蒙上陰影，市場聚焦美國PCE數據",
+      "rationale": "利率政策緊縮影響資金流向，間接壓抑AI相關科技股表現",
+      "category": "統計數據",
+      "score": -0.2,
+      "companies": [],
+      "source": "www.tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNazdCbXc1UndXdi1Td2kwd2hEVm1vSnFkQkxCd2lDUUk1WWJXck9xdFdjYTU0TTdnOXFPNlF4VC16ZHRmLWd1Umh4MHpsZWg3OURjTWJPWTlubmNlRWoxUWM2bjFxaWE0RU9GMkE2SnNWMExOaUtSMWVEYzAyRkd1a1JSSmpsMjdDWl9nTHVPd2h2ODIxSUtkZnJ1WngtNG5KZHVSd3BpLWk2TW9zZTFMVlJlb3otM1p2dzFoVFBEcTV5SF9ybE56UmxTZ18tQ2pXMHlKVGpjaHBVLXJxSHc?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-c4a77f60b84f",
+      "date": "2026-12-21",
+      "time": "23:00",
+      "added_at": "2026-12-22 04:11",
+      "title": "AI熱潮引發通膨壓力",
+      "summary": "AI 熱潮也有通膨問題 ft. Claudia Sahm｜全球總體經濟 [第111集]｜Top Traders Unplugged",
+      "rationale": "AI發展推升通膨，增加企業營運成本，不利產業擴張",
+      "category": "重大政治人物與政策",
+      "score": -0.5,
+      "companies": [],
+      "source": "BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByLUNYNWpXSi0yalcwYlhFcFVoQ2IyR1JWU2xISDhvb0hUUHpNYkFnTXlneFNSUW94QUZoazhSY1RFTkN3S0Ftb0pMLUF1SGRDb2RGdXIwQV90b19SV19ha2dqNA?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-85bd61ea5edd",
+      "date": "2026-12-21",
+      "time": "20:26",
+      "added_at": "2026-12-22 04:11",
+      "title": "荷姆茲海峽遇襲重燃供應疑慮，WTI原油守住漲幅、維持在80美元上方",
+      "summary": "荷姆茲海峽遇襲重燃供應疑慮，WTI原油守住漲幅、維持在80美元上方",
+      "rationale": "能源價格上漲與AI產業無直接關聯，屬中性",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "www.tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQd2FOY1picFZFdVQ0MV9OaFE4MGdCZnMwa1NLSm9ITEl1bzcxUFBGNlBsTlNPS0pSdkUxMk9EOEhHblZ3Zjl6X29ySERfNHJWQzAtMTc5TWJIdXhYWlVIMG1jMlR4amNKVmVHS1lMY3daYlhXU2RaTVYyVjVOWVBpcHJRV1NNMGc2SVJQcVI1NzcyNm1mX1FJN1hvY3MxekFxYjNieFRlUzktSmhvMlZzU19wa0FUT1RHcjU2Mi1VaHVYaVg2ZnczVEphTWFaUQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-be11059493ff",
+      "date": "2026-12-21",
+      "time": "08:06",
+      "added_at": "2026-12-22 04:11",
+      "title": "海峽時報指數企穩於4718點",
+      "summary": "新加坡晨間簡報｜海峽時報指數在油價反彈之際企穩於4,718點附近｜長橋證券",
+      "rationale": "市場指數穩定，可能間接反映科技股整體表現",
+      "category": "重大政治人物與政策",
+      "score": 0.1,
+      "companies": [],
+      "source": "Longbridge",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82MmloaTBoRmYwdEtUX3AwMlBLMzB5TWRoMEFJeDBYMVBVMEx4NEJVT1JSSkVTSTJTYXBkbTd0VEtPY2FkR3dNa0d4WWZEMWdUMzZQQ0h3?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-9afecd5536bf",
+      "date": "2026-12-21",
+      "time": "00:00",
+      "added_at": "2026-12-22 04:11",
+      "title": "iKnow無具體內容",
+      "summary": "iKnow",
+      "rationale": "未經證實，且內容不完整，與AI產業無關",
+      "category": "其他",
+      "score": 0.0,
+      "companies": [],
+      "source": "科技產業資訊室",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhbHU3cmt6bldxNURreFpqRW5QMFFPX0hHTlFWNEhla1BiLTBFMWgzTnl2VlYtanhDd2l3LUQ2bUotN3NmOTdVdFU0LXFaUW5PdlhSX04yOWQ2QQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-52682b68eefc",
+      "date": "2026-12-21",
+      "time": "15:47",
+      "added_at": "2026-12-22 04:11",
+      "title": "白銀價格持穩，交易員關注美國PCE",
+      "summary": "白銀價格預測：交易員關注美國PCE，白銀/美元在43.00美元下方持穩",
+      "rationale": "未經證實，且與AI產業無直接關聯",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNGpKUWwyU1M4M2x1N1pqWHdFZkpiYzlIcGtOc0FzcXNwQ3dCZEFLR0pXbENrNjMwUW5MN3V0a2FfTG1Pc05vMm5NREttQWpSX2ExMkRVV0g3dWpXTlAxV2Ezd2tyOFh1VkxCUXpMb0lBRWQ2OUxiTXpCM2xreHF3S0dJYUVXMmhncUtUVGUzcTZKTVJFaEpkbC1IRGZHU1FFcThDT2Fmblg1VGhESWRoelBjVElMM2xDZHVWUGkwZGhuNndFSTBtby1ORDMzWktaM3UtSnYxenF6MnJFcXhmREhnXzY3dWMyZUNDUXNabGJLX3dqdktSTjJLQ1c?oc=5",
       "judged_by": "model"
     },
     {
@@ -185,6 +328,21 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-ee235c59b544",
+      "date": "2026-12-21",
+      "time": "14:40",
+      "added_at": "2026-12-22 03:23",
+      "title": "台灣液冷技術進軍日本AI資料中心",
+      "summary": "臺灣液冷技術搶進日本AI基礎建設市場！金運科技攜手Fantasista 推進仙台200MW資料中心計畫| 鄧亦涵 | 地方新聞",
+      "rationale": "台灣技術搶進日本AI基礎建設，具實質訂單與擴產潛力，重大利多",
+      "category": "AI 資料中心建設",
+      "score": 1.0,
+      "companies": [],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVDZObmlnUHlDRUNNV3NSTVJsYlZSdEg4OVlwMnU1WmR6amdhUFpadEJ5QzFhZy1FdFdoNVZSbnN3Nktud3BwazQ0amFaZw?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-110ce2f52d5d",
       "date": "2026-12-21",
       "time": "11:01",
@@ -212,21 +370,6 @@
       "companies": [],
       "source": "香港01",
       "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNTVVUT1NZQ29iMktKWWtZNTRPSnlRbWNMWjFqcHVEVnJabG9fX0M2SXp5blRzdndDQ2pTNEVVVG1fSGlTN0VPUVRfbHNFdkpONVhhRWtYTTFuWmhqNkd6T2ZRMGJob2Z4SzY4MWZZMDdhTHotekJrejZ6SVZsMHI0aC1xUmM1YUxnY3cwdFB4d1FPRlJoTTFveXc1WXY3V19oc2NjLUZGU0VVNnpTSnJNNTE0RVc3Q09qdjl4TWxPV2pMTVBRNG94aC1Sc21WcHlod0pZX1JGam5YR29MWUFWWDhIM1lIVXhhdHpJLTduQW5KSlVSQVdiMGthSWEwLUp4LVZoUmh6UkhsandxdTdkSVpjMVRLblBrMUtEM1ZCREZqRThFSEw3Slphdy1HTHlIcDFYUDk3MVpQejVKRHNDSmcwZHQzRmxQMUlWblk4N2lEaFZiQjRNNzlLLWlUU0hkVVZObnZ0TQ?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ee235c59b544",
-      "date": "2026-12-21",
-      "time": "14:40",
-      "added_at": "2026-12-22 03:23",
-      "title": "台灣液冷技術進軍日本AI資料中心",
-      "summary": "臺灣液冷技術搶進日本AI基礎建設市場！金運科技攜手Fantasista 推進仙台200MW資料中心計畫| 鄧亦涵 | 地方新聞",
-      "rationale": "台灣技術搶進日本AI基礎建設，具實質訂單與擴產潛力，重大利多",
-      "category": "AI 資料中心建設",
-      "score": 1.0,
-      "companies": [],
-      "source": "風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVDZObmlnUHlDRUNNV3NSTVJsYlZSdEg4OVlwMnU1WmR6amdhUFpadEJ5QzFhZy1FdFdoNVZSbnN3Nktud3BwazQ0amFaZw?oc=5",
       "judged_by": "model"
     },
     {
@@ -3138,18 +3281,18 @@
   },
   "market": {
     "gold": {
-      "value": 3632.9,
+      "value": 3633.9,
       "unit": "美元／盎司",
-      "change7d": -2.81,
+      "change7d": -2.79,
       "series": [
         3738.1,
         3638.8,
         3734.6,
         3677.9,
-        3632.9
+        3633.9
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-22 02:29（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-22 04:11（台北時間）。"
     },
     "fx": {
       "value": 33.022,
@@ -3163,7 +3306,7 @@
         33.022
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-22 02:29（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-22 04:11（台北時間）。"
     }
   },
   "sectors": [
@@ -3215,7 +3358,7 @@
     "聯發科AI ASIC動能強，營收創新高，反映市場需求成長",
     "輝達市值突破2兆美元，顯示全球AI算力需求持續擴張"
   ],
-  "market_updated_at": "2026-12-22 02:29",
+  "market_updated_at": "2026-12-22 04:11",
   "overview_updated_at": "2026-12-22 03:28",
   "morning_report": {
     "date": "2026-12-21",
@@ -3312,7 +3455,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-22 02:29",
+    "updated_at": "2026-12-22 04:11",
     "date": "2026-12-17",
     "prev_days": 5,
     "history": [
@@ -3800,9 +3943,9 @@
     "verdict": "資金由玻璃陶瓷、其他電子、塑膠流出，轉向半導體、電腦週邊、電子通路；半導體成交占比升至 38.15%，較前5日平均增加 1.52 個百分點。",
     "source_label": "證交所類股成交量值（12/17 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-22 02:29",
+  "sector_rotation_updated_at": "2026-12-22 04:11",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-22 02:29",
+    "updated_at": "2026-12-22 04:11",
     "source_label": "12/21 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -3927,7 +4070,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-22 02:29",
+  "tw_turnover_updated_at": "2026-12-22 04:11",
   "seen_events": [
     {
       "id": "rss-f1bffae2da76",
@@ -3943,38 +4086,50 @@
     },
     {
       "id": "rss-54ad22bff71d",
-      "k": "美股明年還有8空間Evercore看標普7900",
-      "t": "美股明年還有8%空間？Evercore看標普7900點 Fed升息恐添震盪",
+      "k": "美股明年有8空間Fed升息恐添震盪",
+      "t": "美股明年有8%空間 Fed升息恐添震盪",
       "d": "2026-12-22"
     },
     {
       "id": "rss-8cfc8b6eea94",
-      "k": "FromtheDotComBoomtoAIWha",
-      "t": "From the Dot-Com Boom to AI: What Consultants Saw Then and See Now | The Real Eisman Playbook Ep 89",
+      "k": "顧問回顧從網際網路到AI的投資策略",
+      "t": "顧問回顧從網際網路到AI的投資策略",
       "d": "2026-12-22"
     },
     {
       "id": "rss-8e8667ab07f0",
-      "k": "AI還沒玩完它成立以來報酬率達218核心持股這7",
-      "t": "AI還沒玩完！它成立以來報酬率達218％ 核心持股這7檔",
+      "k": "AI成立以來報酬率達218核心持股7檔",
+      "t": "AI成立以來報酬率達218％ 核心持股7檔",
       "d": "2026-12-22"
     },
     {
       "id": "rss-845c2738c08d",
-      "k": "台股科技型ETF發威逾85跑贏大盤台新臺灣IC設",
-      "t": "台股科技型 ETF 發威 逾 85% 跑贏大盤 台新臺灣 IC 設計漲 11% 居冠",
+      "k": "台股科技ETF超85跑贏大盤IC設計漲11",
+      "t": "台股科技ETF超85%跑贏大盤 IC設計漲11%",
       "d": "2026-12-22"
     },
     {
       "id": "rss-8b1160b754df",
-      "k": "Fed明年可能升息可望帶來更佳票息收益美債券商品",
-      "t": "Fed明年可能升息 可望帶來更佳票息收益 美債券商品布局時點到",
+      "k": "Fed明年可能升息可望帶來更佳票息收益",
+      "t": "Fed明年可能升息 可望帶來更佳票息收益",
       "d": "2026-12-22"
     },
     {
       "id": "rss-25f661c9b217",
-      "k": "每日油氣高盛原油自10月暴跌30美元油價風險偏向",
-      "t": "【每日油氣】高盛：原油自10月暴跌30美元 油價風險偏向上行",
+      "k": "高盛預測油價風險偏向上行",
+      "t": "高盛預測油價風險偏向上行",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-b2e7c61c1f01",
+      "k": "OpenAI趕著上市投資人卻盼它別急兆美元IPO",
+      "t": "OpenAI趕著上市、投資人卻盼它別急！兆美元IPO面臨哪三大考驗？",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-ptt-3a94022d6c7f",
+      "k": "微軟執行長示警防駭像永久課稅",
+      "t": "微軟執行長示警 防駭像永久課稅",
       "d": "2026-12-22"
     },
     {
@@ -4873,38 +5028,80 @@
     },
     {
       "id": "rss-e7183adbbc87",
-      "k": "即時新聞中磊21日跳空強勢亮燈漲停848元外資連",
-      "t": "【即時新聞】中磊21日跳空強勢亮燈漲停84.8元，外資連買推升股價創波段高！",
+      "k": "中磊股價漲停外資買盤推升",
+      "t": "中磊股價漲停外資買盤推升",
       "d": "2026-12-21"
     },
     {
       "id": "rss-a4c2c96d1a6e",
-      "k": "矽谷掀遠端學霸風潮全職投入AI產業僅期末搭機返校",
-      "t": "矽谷掀「遠端學霸」風潮 全職投入AI產業僅期末搭機返校應考",
+      "k": "矽谷遠端學霸風潮全職投入AI產業",
+      "t": "矽谷遠端學霸風潮全職投入AI產業",
       "d": "2026-12-21"
     },
     {
       "id": "rss-a102d485b319",
-      "k": "地緣政治風險持續發酵供需失衡加劇油價波動幅度恐擴",
-      "t": "地緣政治風險持續發酵 供需失衡加劇 油價波動幅度恐擴大",
+      "k": "地緣政治風險加劇油價波動",
+      "t": "地緣政治風險加劇油價波動",
       "d": "2026-12-21"
     },
     {
       "id": "rss-110ce2f52d5d",
-      "k": "荷姆茲海峽受阻不只推升油價尿素出口卡關全球糧食供",
-      "t": "荷姆茲海峽受阻不只推升油價！尿素出口卡關 全球糧食供應拉警報",
+      "k": "荷姆茲海峽受阻尿素出口卡關",
+      "t": "荷姆茲海峽受阻尿素出口卡關",
       "d": "2026-12-21"
     },
     {
       "id": "rss-876aaef3867e",
-      "k": "美國工人收入佔GDP跌破50重現1929年大蕭條",
-      "t": "美國工人收入佔GDP跌破50% 重現1929年大蕭條前夕怪象",
+      "k": "美國工人收入佔GDP跌破50",
+      "t": "美國工人收入佔GDP跌破50%",
       "d": "2026-12-21"
     },
     {
       "id": "rss-ee235c59b544",
-      "k": "臺灣液冷技術搶進日本AI基礎建設市場金運科技攜手",
-      "t": "臺灣液冷技術搶進日本AI基礎建設市場！金運科技攜手Fantasista 推進仙台200MW資料中心計畫| 鄧亦涵 | 地方新聞",
+      "k": "台灣液冷技術進軍日本AI資料中心",
+      "t": "台灣液冷技術進軍日本AI資料中心",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-ptt-8bc9cfef443c",
+      "k": "輝達晶片案越查越深美議員形容嚴重如",
+      "t": "輝達晶片案越查越深！美議員形容嚴重如",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-2b78bb4de129",
+      "k": "歐元小幅走高但聯準會鷹派政策展望為反彈蒙上陰影市",
+      "t": "歐元小幅走高，但聯準會鷹派政策展望為反彈蒙上陰影，市場聚焦美國PCE數據",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-c4a77f60b84f",
+      "k": "AI熱潮也有通膨問題ftClaudiaSahm全",
+      "t": "AI 熱潮也有通膨問題 ft. Claudia Sahm｜全球總體經濟 [第111集]｜Top Traders Unplugged",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-85bd61ea5edd",
+      "k": "荷姆茲海峽遇襲重燃供應疑慮WTI原油守住漲幅維持",
+      "t": "荷姆茲海峽遇襲重燃供應疑慮，WTI原油守住漲幅、維持在80美元上方",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-be11059493ff",
+      "k": "新加坡晨間簡報海峽時報指數在油價反彈之際企穩於4",
+      "t": "新加坡晨間簡報｜海峽時報指數在油價反彈之際企穩於4,718點附近｜長橋證券",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-9afecd5536bf",
+      "k": "iKnow",
+      "t": "iKnow",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-52682b68eefc",
+      "k": "白銀價格預測交易員關注美國PCE白銀美元在430",
+      "t": "白銀價格預測：交易員關注美國PCE，白銀/美元在43.00美元下方持穩",
       "d": "2026-12-21"
     },
     {
