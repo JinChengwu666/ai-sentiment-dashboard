@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 05:39",
+  "updated_at": "2026-12-22 06:19",
   "range": {
     "start": "2026/12/18",
     "end": "2026/12/22"
@@ -14,6 +14,66 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-b22bd83dea2f",
+      "date": "2026-12-22",
+      "time": "05:41",
+      "added_at": "2026-12-22 06:19",
+      "title": "AI與政府搶資金 債發量2027創新高",
+      "summary": "史上最大發債潮！AI與政府爭搶資金 全球2027年債券發行量恐創新高",
+      "rationale": "AI領域獲資金支持，顯示長期投資信心，未經證實",
+      "category": "重大政治人物與政策",
+      "score": 0.8,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8zLTlnT3Vjdk9ZZmxGeE84MGI2SkRtMVJ0RUVGUmVlNUhJTXh1Ui1pYmZ5UlZWajlKaEk0REVHWTRYQ29CVU0wOVpYSDFqR1k?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-e4a3853b3396",
+      "date": "2026-12-22",
+      "time": "06:00",
+      "added_at": "2026-12-22 06:19",
+      "title": "台股衝4萬點分析師警示套牢區",
+      "summary": "台股衝4萬點可追？分析師：套牢區在前方",
+      "rationale": "台股整體走勢提及套牢區，未明確涉及AI產業，影響有限",
+      "category": "AI 資料中心建設",
+      "score": 0.1,
+      "companies": [],
+      "source": "鏡週刊Mirror Media",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XQWc5b045dnFZQkkxSGpMSGMyTGRJUHQwd3J4Y1NyRTRXeDNVM0E2VnR6WUt3X1I5bnRZclVJWnNkaEF0SF9LbGxFTDJrM0lNa2F2NDY3T1Utc2FU?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-652a1aabb897",
+      "date": "2026-12-22",
+      "time": "03:37",
+      "added_at": "2026-12-22 06:19",
+      "title": "AI代客炒股虧損三分之一",
+      "summary": "AI團隊代她炒股 虧了三分之一",
+      "rationale": "個人投資虧損反映AI投顧實務風險，未經證實且屬個案，影響有限但顯示潛在信用與風險問題。",
+      "category": "財報與資金流",
+      "score": -0.6,
+      "companies": [],
+      "source": "世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0TUZpbGY3TzZkZktwU2dHeUp3RHF6el9mMEdMYzQtSm9CMHFUNDZsR1pGTU1OWmR3MHNnRmZIeUgzcnRhb1Y1cEI1VWdTNm1NbFF0MUxmQVJudUc1LW9DT2YxaU4xTEHSAWdBVV95cUxQdE1GaWxmN082ZGZLcFNnR3lKd0RxenpfZjBHTGM0LUpvQjBxVDQ2bEdaRk1NTlpkdzBzZ0ZmSHlIM3J0YW9WNXBCNVVnUzZtTWxRdDFMZkFSbnVHNS1vQ09mMWlOMUxB?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-4393f65db1f7",
+      "date": "2026-12-22",
+      "time": "05:55",
+      "added_at": "2026-12-22 06:19",
+      "title": "國際油價暴跌影響韓國物價指數",
+      "summary": "國際油價暴跌18%，韓國生產者物價指數4個月來轉跌…年增6.6%",
+      "rationale": "油價下跌降低生產成本，但對AI產業無直接影響，未經證實",
+      "category": "統計數據",
+      "score": -0.1,
+      "companies": [],
+      "source": "BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9MNEVGT2FHRUt1RjNndkhmUGZPSFMwSTQ3TGFCWnJKZFBiZ0ZteDcyd285SFV2WjRzOWJ1aWNzeXVOS0JjV0xESVprbUdZUmVoUkxORlNPTnpCM01WV0FGQnZxNDVJV1QxcGx6ZnBoZUpSYkJqdUZCbDdB?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-8946caea93dc",
       "date": "2026-12-22",
@@ -233,6 +293,53 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-ea2f3fd6955f",
+      "date": "2026-12-21",
+      "time": "17:35",
+      "added_at": "2026-12-22 06:19",
+      "title": "台股攻4萬反攻行情",
+      "summary": "台股攻4萬倒數！反攻行情誰領軍？",
+      "rationale": "整體市場情緒偏多，但未提及AI產業具體動向，影響有限。",
+      "category": "財報與資金流",
+      "score": 0.1,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MLUFmWV9EMTRZeXJRR0E1eE9pb0tsMWh6cUExT1pmUm93ZzJnZTFJdFRCNTVHSTBrcDBETnphYjlncEhxYll4cEpwQmRtQm8?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-1d735c3a75ce",
+      "date": "2026-12-21",
+      "time": "12:13",
+      "added_at": "2026-12-22 06:19",
+      "title": "台積電漲75元 資安機器人14檔漲停",
+      "summary": "台股狂噴1100點！台積電勁揚75元 「資安+機器人」14檔攻漲停",
+      "rationale": "台積電漲幅顯著，資安與機器人需求強勁，反映AI相關產業利多",
+      "category": "財報與資金流",
+      "score": 1.5,
+      "companies": [
+        "台積電"
+      ],
+      "source": "東森電視",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwa3phZHpSdlJ2X21zSjVvZEtmV0ZDOTdGMS1HUGMyaTdNZ1p6bUNjVDhZZG9yYVZOc2JsR0tVbjBQR2ZvWUR0bzZNNXZCSTY0QmVkX1dB?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-d348967bf1c3",
+      "date": "2026-12-21",
+      "time": "23:23",
+      "added_at": "2026-12-22 06:19",
+      "title": "油價上漲因伊朗局勢惡化",
+      "summary": "【伊朗局勢】多艘油輪近日遇襲、油價向上 盧比奧：美國距離解決伊朗戰爭仍遙遠",
+      "rationale": "全球油價上漲增加企業運營成本，未經證實",
+      "category": "重大政治人物與政策",
+      "score": 0.1,
+      "companies": [],
+      "source": "香港經濟日報HKET",
+      "url": "https://news.google.com/rss/articles/CBMijARBVV95cUxOM2hPcHFmREFvbWdpTjFQTzhDMEs3Mm9DbkNzQVdsalA0WVpzcld5NDhhVnFncWtXUi0tM3BpSzRzelRhQ3BCcmhMZUpEd0hMRUlHSmFVN2R1bVhiZHlCM3liOEsySm9rbkl3cklOckQ3UmJ6QnVfaldjejdFcllWZHRtcGNTeVF5ajRKc2FhVXdNZGxJbHB2X2hCZF9PSDZUejdMZ2JVajl2ZDF0ajBOQnVUdjJZdEdiV2k1QURtRXI0VWRpUDRESS00NmRGQmVWbV84THNpWnNHTzdHUl9jX3plTlBza05RMjZRVVhReDJXcEdhTm9OcTU2Vk95RXY5SXlmdER2SUxPVl9YUEhkTGRJR1otc294Zm5OVDFaUFduNUFxSWZDbl9CSldXVXhDNXotZHM1bnBRdnZRQVNqQkJLWW9WMHd3Q0NmTE9CLVZ5UzVXTk9YZ0VmbjBWV096MzZ5RTFvNUNkWjlRbFkyckFlRjk4b1ppdE1ZOHVOOF80bUdISG5SbEZMOXlMNEx3QTY3UTBBMUhKUnROZmVRUTBObENndmM1MmN3NndJZkV3RmFiYmRVT0RpLURVS3ZEeWRndEJKQkJqXzNKZ0d6dl9sOHlINnpzSGdlT3k1XzFBbWg5MHlhX2R6elhWcXg3ZThRQ0R0VnVMSWxOMGZLZXozUDNDSGU0cDFacA?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-49adbf4f0a6e",
       "date": "2026-12-21",
       "time": "20:01",
@@ -283,18 +390,18 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-93b598d939a3",
+      "id": "rss-d32aa7ab3260",
       "date": "2026-12-21",
-      "time": "14:13",
+      "time": "05:30",
       "added_at": "2026-12-22 05:38",
-      "title": "黃仁勳川普交情受國安風暴考驗",
-      "summary": "華郵：從白宮晶圓獻禮到國安風暴，黃仁勳與川普交情受考驗 TechNews",
-      "rationale": "軍用需求曝光升高出口管制與政治壓力，未經證實",
+      "title": "全球債市因通膨承壓",
+      "summary": "〈財經週報-2027財富拼圖〉通膨和財政赤字 明年全球債市持續承壓",
+      "rationale": "全球財政壓力增加，影響AI企業融資環境",
       "category": "重大政治人物與政策",
-      "score": -0.8,
+      "score": -0.5,
       "companies": [],
-      "source": "TechNews 科技新報",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOamphWWl0ODhJV3VDa0ppS1VTdnpMcUxhamFGOVd3c1FFZWl1eHpKU3FaSDhkRkpBMVdsWFd6V2NEVWs3TG0zY1NXMlpZc2QyRUNxNUxmbTc1SVNiZXNVdmJjMS1LM1lrcVRLRy1jbmNxS21VOGUycUFDRVlBeHhzN053eG1RRVZwTEZaOXBxTzJNQkRZaGJubDJ5R3JQQmhJbXVSaw?oc=5",
+      "source": "自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MQlhMVzUyNTJ2Q0sxSGViR2ZSbGVydEg0SnVwWGdOaGNRbnlOZ2dJYllvZG1ocGV3eE5KOHdES1hoNlBBTDZxQWNJNVFLWXBacWN0S2loTjI?oc=5",
       "judged_by": "model"
     },
     {
@@ -310,21 +417,6 @@
       "companies": [],
       "source": "www.tmgm.com",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVzFFbkl6bnJ6eFdVQXREcGk4cmxmOThyVkttRTNiYlNKdjB5QktuVkNMWHpmVjhYckRfSDlhSmVMTklpZUlMNk5zZ3J4Qm1NVGt4T0I0b0k1dzJZLUt0cGszWlFVNWlHQXgzQVU3MDZKRUNSWnhad0o0Q09KYjgwSTJlT3JtTjN1N0dHOC1jbVBnNmk2SnpOb25KMFdPbmh4S2ww?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-d32aa7ab3260",
-      "date": "2026-12-21",
-      "time": "05:30",
-      "added_at": "2026-12-22 05:38",
-      "title": "全球債市因通膨承壓",
-      "summary": "〈財經週報-2027財富拼圖〉通膨和財政赤字 明年全球債市持續承壓",
-      "rationale": "全球財政壓力增加，影響AI企業融資環境",
-      "category": "重大政治人物與政策",
-      "score": -0.5,
-      "companies": [],
-      "source": "自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MQlhMVzUyNTJ2Q0sxSGViR2ZSbGVydEg0SnVwWGdOaGNRbnlOZ2dJYllvZG1ocGV3eE5KOHdES1hoNlBBTDZxQWNJNVFLWXBacWN0S2loTjI?oc=5",
       "judged_by": "model"
     },
     {
@@ -579,22 +671,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-ptt-895937bbb587",
-      "date": "2026-12-21",
-      "time": "12:06",
-      "added_at": "2026-12-22 02:29",
-      "title": "財經大咖切割黃仁勳 兩年前餐敘爆",
-      "summary": "財經大咖切割黃仁勳！兩年前餐敘上就爆",
-      "rationale": "未經證實，對黃仁勳個人評論可能引發市場擔憂",
-      "category": "財報與資金流",
-      "score": -0.6,
-      "companies": [],
-      "source": "PTT股票板",
-      "url": "https://www.pttweb.cc/bbs/Stock/M.1797826004.A.3E9",
-      "ptt_push": "33",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ptt-955efc5aa54a",
       "date": "2026-12-21",
       "time": "20:41",
@@ -751,36 +827,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-39afa220fe43",
-      "date": "2026-12-21",
-      "time": "21:27",
-      "added_at": "2026-12-22 00:20",
-      "title": "藝文活動多發無產業實質影響",
-      "summary": "藝聞摘要：中興國際工藝村開幕、李仲謀接任香港故宮文化博物館館長、2027杜拜藝博發布展會亮點、歐盟對俄制裁延長恐影響2027威尼斯建築雙年展、紐約古根漢美術館再度裁員",
-      "rationale": "文化交流活動無實質產業影響",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "典藏ARTouch.com",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9VUnpDeTBXYkFhMWFRWkJNV0xtYThGUVNQTDdzQUpVVkNyRFoyMWlEaHR0VXB4SXE0MGtudjhSWi1RRmtLVjZTNjFjOEVwVnlPYklhN0lCbWhPVnZo?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-f579c38ed554",
-      "date": "2026-12-21",
-      "time": "08:48",
-      "added_at": "2026-12-22 00:20",
-      "title": "伊朗政府停工節能",
-      "summary": "伊朗政府機構週二停工節能",
-      "rationale": "無直接關聯於AI產業或相關股票",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "澳門廣播電視股份有限公司",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR3FLQnA5ZUs5Z0JYRFIxMzdKbmZTNFVYN0k1Um8weDRPbXdNa3ctcHQwY1dtVElOMTloUmNGdFhwcWphY28wRXlIVTNPRlBYYWVoRlc1b0pVSGpSbTc0TDlTSGNqbnBVOGJ2X2t6NHdVNzZpTGJZUlJSNFU2eXdNLVlhNE8ybWg5WWFwclk2eHM1dEFEOXpDd29R?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-4d5028b491e6",
       "date": "2026-12-21",
       "time": "10:03",
@@ -933,21 +979,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-f6f15bcd2c67",
-      "date": "2026-12-21",
-      "time": "19:00",
-      "added_at": "2026-12-21 23:28",
-      "title": "PE股息延遲至2027年",
-      "summary": "Ted Seides on Why PE Distributions Still Lag and What Comes in 2027｜Capital Allocators",
-      "rationale": "聚焦私募股息，與AI產業無直接關聯",
-      "category": "AI 資料中心建設",
-      "score": 0.0,
-      "companies": [],
-      "source": "BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hbjB2TUQ4NGsybW9kQTRFVzNwLXlZSmhXS2Q1MnNuU201N3pGbjM1bE5lZl9DZmpXZS1NWVRJSENCek9WYWstNlhQMV9kNm9PSnNuM2JaLTBWbUFDcTltWHJocw?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ptt-7791f247aa83",
       "date": "2026-12-21",
       "time": "21:50",
@@ -982,21 +1013,6 @@
       "source": "聯合新聞網",
       "url": "https://udn.com/news/story/6811/9953865",
       "ptt_push": "3",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-beebc8cddf02",
-      "date": "2026-12-21",
-      "time": "15:11",
-      "added_at": "2026-12-21 22:36",
-      "title": "美伊戰爭升溫油價上漲",
-      "summary": "魯比奧突發重大表態：美伊戰爭距離解決仍遙遠！霍爾木茲海峽接連遇襲 油價走高 作者 FX168 Investing.com 香港",
-      "rationale": "戰事升級引發地緣風險，增加科技產業供應鏈不確定性，未經證實",
-      "category": "重大政治人物與政策",
-      "score": -0.8,
-      "companies": [],
-      "source": "股市報價& 財經新聞",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HUGNDTjg1Q2VfRGxKLTQyQlM3cDJzaTJRR2ZBbUpHQXVEdG83OXlrVFJHRTlNVmlTcGJ3d3B6eG5mTFNGZ1UxYlhNRTdUSkh5b2VSUHl6M0M2WElBT3BGNTRpaFBMbDRvRHJxaTJBVQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -1755,21 +1771,6 @@
       "companies": [],
       "source": "CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Nb0JncTQ1OWRxUVFNWnZ2U01iYURXcnN2N3dZLXF4OThsR1hicm5XdWRjLXlmZTNqd3FHYmp6UTkzdThncE5NM0Q3QzlJOE54NXRWSnVRZ1g?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-db719b8abb4e",
-      "date": "2026-12-20",
-      "time": "01:49",
-      "added_at": "2026-12-21 23:28",
-      "title": "聖誕週市場迎重大事件",
-      "summary": "下週是聖誕周，在聖誕前夕提前收市之前，市場將迎來一連串重大事件。",
-      "rationale": "未提及AI產業具體事件，無實質影響",
-      "category": "統計數據",
-      "score": 0.0,
-      "companies": [],
-      "source": "Longbridge",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBrQUZNYkRZdkw5TUJONUc5S0RiMkpmcDlybVktY2lpWjBFa3dQd3E1UzJsZVVsNGhZUnZvdlhxajdlOXYydHJWeUlELTdQXzR6VTI1WEMtWQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -4153,14 +4154,38 @@
     },
     {
       "id": "rss-8946caea93dc",
-      "k": "台股上周V轉44強資金大挪移",
-      "t": "台股上周V轉！「44強」資金大挪移",
+      "k": "台股資金大挪移聚焦44強科技股",
+      "t": "台股資金大挪移聚焦44強科技股",
       "d": "2026-12-22"
     },
     {
       "id": "rss-11d22404ea0d",
-      "k": "美元走弱加幣上漲03關鍵數據公佈前加拿大公債殖利",
-      "t": "美元走弱，加幣上漲0.3%；關鍵數據公佈前，加拿大公債殖利率攀升",
+      "k": "美元走弱影響資本市場資金流動",
+      "t": "美元走弱影響資本市場資金流動",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-b22bd83dea2f",
+      "k": "史上最大發債潮AI與政府爭搶資金全球2027年債",
+      "t": "史上最大發債潮！AI與政府爭搶資金 全球2027年債券發行量恐創新高",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-e4a3853b3396",
+      "k": "台股衝4萬點可追分析師套牢區在前方",
+      "t": "台股衝4萬點可追？分析師：套牢區在前方",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-652a1aabb897",
+      "k": "AI團隊代她炒股虧了三分之一",
+      "t": "AI團隊代她炒股 虧了三分之一",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-4393f65db1f7",
+      "k": "國際油價暴跌18韓國生產者物價指數4個月來轉跌年",
+      "t": "國際油價暴跌18%，韓國生產者物價指數4個月來轉跌…年增6.6%",
       "d": "2026-12-22"
     },
     {
@@ -5167,20 +5192,20 @@
     },
     {
       "id": "rss-49adbf4f0a6e",
-      "k": "KuCoin遭歐盟制裁鏈上錢包也被連坐",
-      "t": "KuCoin 遭歐盟制裁：鏈上錢包也被連坐？",
+      "k": "KuCoin遭歐盟制裁引發加密風險",
+      "t": "KuCoin遭歐盟制裁引發加密風險",
       "d": "2026-12-21"
     },
     {
       "id": "rss-669e88194169",
-      "k": "台股ETF人氣10強00919跌深遇除息成搶手貨",
-      "t": "台股ETF人氣10強》00919跌深遇除息成搶手貨 單周增逾5萬人、超車0050",
+      "k": "00919ETF因除息成搶手貨超車0050",
+      "t": "00919ETF因除息成搶手貨超車0050",
       "d": "2026-12-21"
     },
     {
       "id": "rss-1ae77d64b221",
-      "k": "0050破24兆最新十大ETF規模排行榜出爐專家",
-      "t": "0050破2.4兆！最新十大ETF規模排行榜出爐 專家揭3大趨勢",
+      "k": "0050ETF規模突破24兆反映資金配置",
+      "t": "0050ETF規模突破2.4兆反映資金配置",
       "d": "2026-12-21"
     },
     {
@@ -5191,14 +5216,32 @@
     },
     {
       "id": "rss-2ce7f383f738",
-      "k": "本週前瞻PCE通膨數據能否帶動聖誕行情",
-      "t": "本週前瞻：PCE 通膨數據能否帶動聖誕行情？",
+      "k": "PCE數據影響通膨與投資情緒",
+      "t": "PCE數據影響通膨與投資情緒",
       "d": "2026-12-21"
     },
     {
       "id": "rss-d32aa7ab3260",
-      "k": "財經週報2027財富拼圖通膨和財政赤字明年全球債",
-      "t": "〈財經週報-2027財富拼圖〉通膨和財政赤字 明年全球債市持續承壓",
+      "k": "全球債市因通膨承壓",
+      "t": "全球債市因通膨承壓",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-ea2f3fd6955f",
+      "k": "台股攻4萬倒數反攻行情誰領軍",
+      "t": "台股攻4萬倒數！反攻行情誰領軍？",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-1d735c3a75ce",
+      "k": "台股狂噴1100點台積電勁揚75元資安機器人14",
+      "t": "台股狂噴1100點！台積電勁揚75元 「資安+機器人」14檔攻漲停",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-d348967bf1c3",
+      "k": "伊朗局勢多艘油輪近日遇襲油價向上盧比奧美國距離解",
+      "t": "【伊朗局勢】多艘油輪近日遇襲、油價向上 盧比奧：美國距離解決伊朗戰爭仍遙遠",
       "d": "2026-12-21"
     },
     {
