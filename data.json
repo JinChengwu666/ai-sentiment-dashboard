@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 18:12",
+  "updated_at": "2026-12-21 19:03",
   "range": {
     "start": "2026/12/17",
     "end": "2026/12/21"
@@ -15,20 +15,175 @@
   },
   "events": [
     {
-      "id": "rss-c25e10b959ca",
+      "id": "rss-cee49e1b4aed",
       "date": "2026-12-21",
-      "time": "16:40",
-      "added_at": "2026-12-21 18:12",
-      "title": "比爾蓋茲批中美AI晶片管制可笑",
-      "summary": "比爾蓋茲批美國對中AI晶片管制「可笑」：中國仍能遠端使用大量輝達晶片",
-      "rationale": "軍用需求曝光升高出口管制壓力，屬利空",
-      "category": "重大政治人物與政策",
-      "score": -0.5,
+      "time": "18:35",
+      "added_at": "2026-12-21 19:03",
+      "title": "機器人股連3漲停外資重金進場",
+      "summary": "「這檔」機器人股又爆了！連3根漲停創新高 外資砸重金搶進、近月噴5成",
+      "rationale": "外資重金搶進且連3漲停，顯示市場熱情與資金流入，利多AI相關產業",
+      "category": "財報與資金流",
+      "score": 1.5,
+      "companies": [],
+      "source": "FTNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1oSHp5TmRfdU1YMzJ2UjlMUWhsMk9xenhITHc0VlNwazJ4MDFNNUxrOFYyZm1oempFNzdYLTBMYVVfTzJ3bWo0X010NA?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-f6f3ef517dfa",
+      "date": "2026-12-21",
+      "time": "17:18",
+      "added_at": "2026-12-21 19:03",
+      "title": "輝達擴充中國遠端算力業務遭爆料",
+      "summary": "華爾街日報報導，輝達深陷晶片走私及國安醜聞，但問題遠不止執行長黃仁勳的婚外情。多名知情人士透露，輝達因東南亞本土AI需求不如預期，轉而大力拓展向中國提供遠端算力的業務，並透過寬鬆的合規審查及各種變通手段大賺一筆。輝達前全球銷售主管甚至多次將公司比作槍械製造商，稱無須對產品的用途及",
+      "rationale": "透過變通手段向中國提供算力，涉及晶片走私風險，未經證實但具國安疑慮",
+      "category": "財報與資金流",
+      "score": -0.8,
       "companies": [
         "輝達"
       ],
-      "source": "Yahoo 財經",
-      "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxNV0NheWJaSmdydHVfRXJqM2RlbFh0UmlyWGV3Q09KeUI2T3ROeVVJMGRNYXVuQ25rT1VzRmJfTVBtcXZUWEdVUFZvWS1UdjJseTNNeHhEaXdJaUlGRmE1RTY0cXdvX0VoMlI3c3VpUlZ5eW1uNHlVbnRsNWZmR2pUZjl5LS1zb2FpUENSZ3hEVFFZMHU3XzJDUHdLekdMMjhKODlxLUd6VGg3Ul92NzU3S1dsSkJzSGVhT1kzdjhXT1JLOEhJOEd5Vng0clFUT1ZsSi1zWXY0eFJ0UHdSTWRSQTl1Mlc4UVhlVGxUUXJkVDNRN2RTUjBpZ3RGRVpKNF9pX3NXOWtmX25YRGRXcG15bW9ENUt2SFI1bUs5RTdMQ016eGUwR1phemVxalV4aGpjYWhXQnBzbHBMSkRaX2oxUndOa0hsaXM2ek9TM3FVRlZlNFlRTFVfVS1hNHk2ZkRpbWtJeENyeVI0MC13OUJhdXpLRWFVdDJTNHJxVzZOMDkxa1NneDVwbG9KdlhLWnNvNzVleE5Jb25JSzRrZlBDYV9tdWF6Wm1MemxhTFdOSEJUUVFqRjF1NEZZTjRPQnM?oc=5",
+      "source": "聯合新聞網",
+      "url": "https://money.udn.com/money/amp/story/5599/9952702",
+      "ptt_push": "3",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-daa7a322abce",
+      "date": "2026-12-21",
+      "time": "18:18",
+      "added_at": "2026-12-21 19:03",
+      "title": "台積電被指中國製造走私風險轉向台灣",
+      "summary": "台積電遭川普稱「中國製造」！郭明錤：晶片走私焦點恐轉向台灣",
+      "rationale": "晶片走私指控升級，引發出口管制與政治壓力，利空台灣半導體產業",
+      "category": "重大政治人物與政策",
+      "score": -1.0,
+      "companies": [
+        "台積電"
+      ],
+      "source": "鏈新聞 ABMedia",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KUVpMd2ZueEdNWWNYM2hPQUxLWUFWR1RFS3NHRlVIQnpZbHB3a3V0bXRabzJLT2pfMXQ4RkZYc3lOVXVfM2NoVXRQQUxnclZ0c2RkV0h3?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-b8e3e7980286",
+      "date": "2026-12-21",
+      "time": "11:10",
+      "added_at": "2026-12-21 19:03",
+      "title": "輝達擴查客戶客戶 中國雲算力恐斷線",
+      "summary": "輝達祭新規！連客戶的客戶都要查 中國租雲端算力恐被斷線 | 謝駒蕥 | 新聞",
+      "rationale": "擴大客戶層次審查恐影響中國市場供應鏈，未經證實但具政治與技術風險",
+      "category": "財報與資金流",
+      "score": 1.1,
+      "companies": [
+        "輝達"
+      ],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1oVHpMbkloWV9UMDlETjh1Z1lIMU5aSUVqcy1HTDJuaWtISzFaaHR5OU9sTlhPcTcxV1JUUHRFaEdSRkFuNk95LVZaVjN5dw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-f7a1b16c45b6",
+      "date": "2026-12-21",
+      "time": "10:51",
+      "added_at": "2026-12-21 19:03",
+      "title": "南韓晶片出口暴增83.5％創新高",
+      "summary": "「晶片一枝獨秀」南韓12月前20天出口飆83.5%創新高！半導體占比衝上49.8%",
+      "rationale": "半導體出口大幅成長，強化AI核心元件供應，利多AI產業與相關股",
+      "category": "重大政治人物與政策",
+      "score": 1.5,
+      "companies": [],
+      "source": "VOCO News",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81WkFSMjh1YXl1dDZaSkMwamxYRDV3ZEtjVG5GMmQyODk3aExxWGJPcHY0N1BhQUR5bzhBSG93UV9hanBwQ1Vzc2hPQlFVOVZESG9pRHVLQUJKZjB6UmlGeGVqWG1jUDlnMnp5M0d4VGd5Ty1JY1JZ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-64e2d319f12c",
+      "date": "2026-12-21",
+      "time": "16:09",
+      "added_at": "2026-12-21 19:03",
+      "title": "教育部推動主權AI公費學人計畫",
+      "summary": "教育部啟動官研對話 公費學人助攻主權AI與科技產業",
+      "rationale": "官研對話與公費學人支援主權AI，強化本土技術發展，利多產業",
+      "category": "重大政治人物與政策",
+      "score": 1.0,
+      "companies": [],
+      "source": "自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1adlhISTBYckszdGVqOTFZdzdTVUdZOFVhaU10aHFta0MtaG9YTWJrYjk1WFNIVDJqYTRzTkFHZkVLUWR3cEtia3hOVmVrQ05UakVXSEk3OHg1NW5VQ0syd0UzQkHSAWpBVV95cUxPYUk1SjVWOWVIRG52M3dwRVRrbmRKX3ZFVGEydzZoY0c3Wnlld3JuRTUtbndFOERpeUpYQ0VPeGh3OWgzcVZPcEdDdlhQSlkwUGxselpfTXFXUU13S3pDRkpIZHd4RmlnREpB?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-f27787f370d3",
+      "date": "2026-12-21",
+      "time": "12:07",
+      "added_at": "2026-12-21 19:03",
+      "title": "AI熱潮恐盛極而衰憂拖累美國經濟",
+      "summary": "AI 熱潮恐盛極而衰！華郵點出3大警訊 憂拖累美國經濟",
+      "rationale": "AI熱潮恐衰退，影響美國經濟，反映市場過度擴張風險，屬利空",
+      "category": "其他",
+      "score": -0.8,
+      "companies": [],
+      "source": "聚財網",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBZYUJjOXNFb1FjU1JyMTRpSks4M3Y3ZTNpbmZuZF9wSWVFcUFTMWlwSTVkNmhqWm5oMkhWNWJEOGhsTWVieE1SREJXVmo?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-4b8eb4258c5d",
+      "date": "2026-12-21",
+      "time": "05:31",
+      "added_at": "2026-12-21 19:03",
+      "title": "美庫存釋放銅價下探影響AI供應",
+      "summary": "美庫存釋放+資料中心需求成長有限！小摩預警：2027上半年銅價恐下探1.1萬美元",
+      "rationale": "銅價下跌壓縮AI資料中心電力成本，但供應端庫存釋放導致價格下探，未經證實需求成長有限，利空長期供應鏈穩定性",
+      "category": "AI 資料中心建設",
+      "score": -1.1,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40dVVEVFZZYjN6eU5LRlhDX3dfcW9pemRDT1NoMWd4ZTBBb1BJN01oYS1sRFpscEhUaURDX2hoYWh6S3pUbjhDQy14UmNwMU0?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-a2099cefeb59",
+      "date": "2026-12-21",
+      "time": "11:10",
+      "added_at": "2026-12-21 19:03",
+      "title": "美衰退風險升高影響AI產業資金",
+      "summary": "信用市場恐面臨補跌？小摩示警美國衰退風險：股票市場定價46%、垃圾債僅15%有一邊是錯的",
+      "rationale": "美國衰退風險升高導致資金流出科技股，AI產業受壓，未經證實",
+      "category": "各國金融體系",
+      "score": -0.8,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53N0pPWktzVFd1VnBlREVHVGpzeFZDLXRyQ1JGZGp0YmY4bC1ZQUZseWpaWmM2dTFrUkwyYUN2WjhUamVRZFloYlRWRmhxVTA?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-544ba35a07aa",
+      "date": "2026-12-21",
+      "time": "06:30",
+      "added_at": "2026-12-21 19:03",
+      "title": "舊交易法則失靈影響AI投資策略",
+      "summary": "華爾街舊交易法則集體挫敗？逢低買進、追科技股、黃金、美債避險皆失靈",
+      "rationale": "市場普遍策略失靈，未直接反映AI產業基本面，屬短期情緒波動，未經證實",
+      "category": "各國金融體系",
+      "score": -0.1,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE95LUtOSnlrYnU3UTdscmF5QXNCWVNKUG9CMmVJTU9Tcy14dW1DOVhDQ1g3cEZwUDZyRVU2bU56R2VZZ0JZOE92NzBJZjI5Q28?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-f47be309c563",
+      "date": "2026-12-21",
+      "time": "17:13",
+      "added_at": "2026-12-21 19:03",
+      "title": "金價跌破3650美元美元支撐強",
+      "summary": "金價跌破3,650美元，美聯儲加息押注和伊朗風險在美國PCE數據公布前支撐美元",
+      "rationale": "金價與美元走勢影響投資情緒，但與AI產業直接關聯微弱",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPNElaQ0VIYU5SQzJRSDRINU5sU0EyQ0UxWFd0b3lYZUZjSk4wUlhaUldnUWJ4SzNTNnBQaC11WDZ5cUE1X2VSbGFxYlJaV0RBT2VGa0F2MzNEWVcwLUxtOG5icWFUVEx4VXNKcHhYaGtPX3l3Rms0M2haNmhwV3B2NE5pM2tMM2tVZTcteGZlWFpJaFY2REFpYmJpM0NsVG0zX25SSkVxdDR4a3JrTEsydm9RVFktUlc4bGZYZUZpZnJmRWpHSl9oNUFqdkhKVnM2dktQcnc1ZTJndk16dlMwVXQzLUJ5V2VfX09FVU5qa2VCN2dKVHE5bThoMF9FVTNPX2RYdnlB?oc=5",
       "judged_by": "model"
     },
     {
@@ -47,6 +202,23 @@
       "source": "聯合新聞網",
       "url": "https://money.udn.com/money/story/5612/9953411",
       "ptt_push": "43",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-c25e10b959ca",
+      "date": "2026-12-21",
+      "time": "16:40",
+      "added_at": "2026-12-21 18:12",
+      "title": "比爾蓋茲批中美AI晶片管制可笑",
+      "summary": "比爾蓋茲批美國對中AI晶片管制「可笑」：中國仍能遠端使用大量輝達晶片",
+      "rationale": "軍用需求曝光升高出口管制壓力，屬利空",
+      "category": "重大政治人物與政策",
+      "score": -0.5,
+      "companies": [
+        "輝達"
+      ],
+      "source": "Yahoo 財經",
+      "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxNV0NheWJaSmdydHVfRXJqM2RlbFh0UmlyWGV3Q09KeUI2T3ROeVVJMGRNYXVuQ25rT1VzRmJfTVBtcXZUWEdVUFZvWS1UdjJseTNNeHhEaXdJaUlGRmE1RTY0cXdvX0VoMlI3c3VpUlZ5eW1uNHlVbnRsNWZmR2pUZjl5LS1zb2FpUENSZ3hEVFFZMHU3XzJDUHdLekdMMjhKODlxLUd6VGg3Ul92NzU3S1dsSkJzSGVhT1kzdjhXT1JLOEhJOEd5Vng0clFUT1ZsSi1zWXY0eFJ0UHdSTWRSQTl1Mlc4UVhlVGxUUXJkVDNRN2RTUjBpZ3RGRVpKNF9pX3NXOWtmX25YRGRXcG15bW9ENUt2SFI1bUs5RTdMQ016eGUwR1phemVxalV4aGpjYWhXQnBzbHBMSkRaX2oxUndOa0hsaXM2ek9TM3FVRlZlNFlRTFVfVS1hNHk2ZkRpbWtJeENyeVI0MC13OUJhdXpLRWFVdDJTNHJxVzZOMDkxa1NneDVwbG9KdlhLWnNvNzVleE5Jb25JSzRrZlBDYV9tdWF6Wm1MemxhTFdOSEJUUVFqRjF1NEZZTjRPQnM?oc=5",
       "judged_by": "model"
     },
     {
@@ -494,6 +666,21 @@
       "companies": [],
       "source": "經濟日報",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IaDNTWUhWUzZDeFRYMkswNmNqTl9fTW5NTTJKSk5vcWxla1Z0ZUIyYUJrWm5qVFBRQ244bVFQWFpWMmFJcURiYVZpb0RJYjdTdWtZcUhteE5WaVVH0gFiQVVfeXFMTU1nZkNQVHNNUUpIemJiNks5alZYQzMya2J4MEhEYlN4V1NqM0NsUWwtV1FFSTR0ODBoUUxZYnlhelFjdk9QSUtyMTdkWktfYk82LTg4OWhmTEQ5bnRZOUF2amc?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-9d415d0800b1",
+      "date": "2026-12-20",
+      "time": "10:24",
+      "added_at": "2026-12-21 19:03",
+      "title": "央行升息鬆綁房貸引學者批評",
+      "summary": "央行升息又鬆綁房貸！ 學者轟「放火又救火、莫名其妙」",
+      "rationale": "金融政策變動影響企業資金成本，未經證實對AI產業影響有限",
+      "category": "各國金融體系",
+      "score": -0.1,
+      "companies": [],
+      "source": "ETtoday財經雲",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Sc002Mmd3b01Sd1VsdXRyRzNfV0hYWVBRYnhfU1dualRURlBWRGtfTENlQVFkQkU5TXlaWVJHTVR1WVFxWnctRzAwRkJXeVk5bnfSAVBBVV95cUxQQmxRRFJEakZHd1k0OVpvbVgySmg1cTJpTjZHWGg4bE5ieUozSVN5dl9lV003dVlQdlZsLVM5cEpyd1FfUm10QmxGNm5MS3VCNw?oc=5",
       "judged_by": "model"
     },
     {
@@ -2017,21 +2204,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-9112275e25da",
-      "date": "2026-12-17",
-      "time": "11:06",
-      "added_at": "2026-12-18 23:57",
-      "title": "國安基金增資銀彈 學者認12兆可行",
-      "summary": "國安基金增銀彈！學者贊成1兆可行、2兆不嫌多 並可檢視這些條件 | 股匯投資 | 財經",
-      "rationale": "偏多：學者主張國安基金增資至1兆元以上，提升台股護盤能量、有助權值股信心；屬主張未定案，支撐有限。",
-      "category": "各國金融體系",
-      "score": 0.6,
-      "companies": [],
-      "source": "NOWnews今日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5keF9LUUVQaDBjTUpIUjdqS1JCVnNoT28zSzRfeWNyN2wxQ0lIbDVYa3ZYcW1yLVdzbWxydDJPbG1sbVNjVlpidFlIMXQ?oc=5",
-      "judged_by": "muse"
-    },
-    {
       "id": "rss-0c7e9a296552",
       "date": "2026-12-17",
       "time": "07:02",
@@ -2047,6 +2219,21 @@
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9hSDVXSFdQbU95eTdQbFNZdDZVeDh4dGRSR2k0bnlRcFFuMXRBeXljYmkyVkw1SmpSaWJfWGZpeXFmOHVxQVVRNGxtNzBScWs?oc=5",
       "judged_by": "model"
+    },
+    {
+      "id": "rss-9112275e25da",
+      "date": "2026-12-17",
+      "time": "11:06",
+      "added_at": "2026-12-18 23:57",
+      "title": "國安基金增資銀彈 學者認12兆可行",
+      "summary": "國安基金增銀彈！學者贊成1兆可行、2兆不嫌多 並可檢視這些條件 | 股匯投資 | 財經",
+      "rationale": "偏多：學者主張國安基金增資至1兆元以上，提升台股護盤能量、有助權值股信心；屬主張未定案，支撐有限。",
+      "category": "各國金融體系",
+      "score": 0.6,
+      "companies": [],
+      "source": "NOWnews今日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5keF9LUUVQaDBjTUpIUjdqS1JCVnNoT28zSzRfeWNyN2wxQ0lIbDVYa3ZYcW1yLVdzbWxydDJPbG1sbVNjVlpidFlIMXQ?oc=5",
+      "judged_by": "muse"
     },
     {
       "id": "rss-36fa00bbe93b",
@@ -3743,14 +3930,14 @@
     },
     {
       "id": "rss-c25e10b959ca",
-      "k": "比爾蓋茲批美國對中AI晶片管制可笑中國仍能遠端使",
-      "t": "比爾蓋茲批美國對中AI晶片管制「可笑」：中國仍能遠端使用大量輝達晶片",
+      "k": "比爾蓋茲批中美AI晶片管制可笑",
+      "t": "比爾蓋茲批中美AI晶片管制可笑",
       "d": "2026-12-21"
     },
     {
       "id": "rss-ptt-24e691b56885",
-      "k": "群聯搶攻後量子資安商機揮軍IP授權",
-      "t": "群聯搶攻後量子資安商機 揮軍 IP 授權",
+      "k": "群聯搶攻後量子資安商機",
+      "t": "群聯搶攻後量子資安商機",
       "d": "2026-12-21"
     },
     {
@@ -3761,14 +3948,80 @@
     },
     {
       "id": "rss-ptt-223e82a66c57",
-      "k": "英特爾次世代處理器傳交台積電2奈米製程",
-      "t": "英特爾次世代處理器 傳交台積電2奈米製程",
+      "k": "英特爾交台積電2奈米製程",
+      "t": "英特爾交台積電2奈米製程",
       "d": "2026-12-21"
     },
     {
       "id": "rss-ptt-4323f0cfb8ae",
-      "k": "貿聯HPC未見需求減緩輝達策略轉向反受惠",
-      "t": "貿聯HPC未見需求減緩，輝達策略轉向反受惠",
+      "k": "貿聯HPC需求擴張獲惠輝達策略轉向",
+      "t": "貿聯HPC需求擴張獲惠輝達策略轉向",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-cee49e1b4aed",
+      "k": "這檔機器人股又爆了連3根漲停創新高外資砸重金搶進",
+      "t": "「這檔」機器人股又爆了！連3根漲停創新高 外資砸重金搶進、近月噴5成",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-ptt-f6f3ef517dfa",
+      "k": "美媒爆料輝達出口申請竟抄維基高層稱賣晶片如賣槍無",
+      "t": "美媒爆料：輝達出口申請竟抄維基 高層稱賣晶片如賣槍無需負責",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-daa7a322abce",
+      "k": "台積電遭川普稱中國製造郭明錤晶片走私焦點恐轉向台",
+      "t": "台積電遭川普稱「中國製造」！郭明錤：晶片走私焦點恐轉向台灣",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-b8e3e7980286",
+      "k": "輝達祭新規連客戶的客戶都要查中國租雲端算力恐被斷",
+      "t": "輝達祭新規！連客戶的客戶都要查 中國租雲端算力恐被斷線 | 謝駒蕥 | 新聞",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-f7a1b16c45b6",
+      "k": "晶片一枝獨秀南韓12月前20天出口飆835創新高",
+      "t": "「晶片一枝獨秀」南韓12月前20天出口飆83.5%創新高！半導體占比衝上49.8%",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-64e2d319f12c",
+      "k": "教育部啟動官研對話公費學人助攻主權AI與科技產業",
+      "t": "教育部啟動官研對話 公費學人助攻主權AI與科技產業",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-f27787f370d3",
+      "k": "AI熱潮恐盛極而衰華郵點出3大警訊憂拖累美國經濟",
+      "t": "AI 熱潮恐盛極而衰！華郵點出3大警訊 憂拖累美國經濟",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-4b8eb4258c5d",
+      "k": "美庫存釋放資料中心需求成長有限小摩預警2027上",
+      "t": "美庫存釋放+資料中心需求成長有限！小摩預警：2027上半年銅價恐下探1.1萬美元",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-a2099cefeb59",
+      "k": "信用市場恐面臨補跌小摩示警美國衰退風險股票市場定",
+      "t": "信用市場恐面臨補跌？小摩示警美國衰退風險：股票市場定價46%、垃圾債僅15%有一邊是錯的",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-544ba35a07aa",
+      "k": "華爾街舊交易法則集體挫敗逢低買進追科技股黃金美債",
+      "t": "華爾街舊交易法則集體挫敗？逢低買進、追科技股、黃金、美債避險皆失靈",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-f47be309c563",
+      "k": "金價跌破3650美元美聯儲加息押注和伊朗風險在美",
+      "t": "金價跌破3,650美元，美聯儲加息押注和伊朗風險在美國PCE數據公布前支撐美元",
       "d": "2026-12-21"
     },
     {
@@ -4207,6 +4460,12 @@
       "id": "rss-140df684934a",
       "k": "台積電AI供應鏈僅ASIC獲利",
       "t": "台積電AI供應鏈僅ASIC獲利",
+      "d": "2026-12-20"
+    },
+    {
+      "id": "rss-9d415d0800b1",
+      "k": "央行升息又鬆綁房貸學者轟放火又救火莫名其妙",
+      "t": "央行升息又鬆綁房貸！　學者轟「放火又救火、莫名其妙」",
       "d": "2026-12-20"
     },
     {
