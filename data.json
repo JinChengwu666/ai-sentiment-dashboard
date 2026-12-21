@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 19:50",
+  "updated_at": "2026-12-21 20:37",
   "range": {
     "start": "2026/12/17",
     "end": "2026/12/21"
@@ -15,18 +15,188 @@
   },
   "events": [
     {
-      "id": "rss-2c8c7435ad74",
+      "id": "rss-ptt-fe1ce783d42d",
       "date": "2026-12-21",
-      "time": "17:21",
-      "added_at": "2026-12-21 19:50",
-      "title": "宏羚投資雲智維擴大AI資安版圖",
-      "summary": "宏羚再投資雲智維 攜手3家業者擴大AI資安版圖",
-      "rationale": "擴大AI資安版圖顯示產業佈局深化，具利多效果",
+      "time": "15:25",
+      "added_at": "2026-12-21 20:37",
+      "title": "香港金融公司系統遭入侵出現非授權交易",
+      "summary": "香港近日發生一起金融事故，. 一家金融公司的股票交易系統遭第三方入侵，. 有帳號出現非客戶本人授權交易，. 相關金融公司已暫停系統線上操作，並通報監管機構及執法部門。. 香港鴻昇金",
+      "rationale": "系統安全事件引發市場對金融穩定的擔憂，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -0.8,
+      "companies": [],
+      "source": "聯合新聞網",
+      "url": "https://money.udn.com/money/story/6721/9953223",
+      "ptt_push": "29",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-bfc70d75cecf",
+      "date": "2026-12-21",
+      "time": "17:18",
+      "added_at": "2026-12-21 20:36",
+      "title": "美媒爆料輝達出口申請抄維基高層稱",
+      "summary": "[新聞] 美媒爆料：輝達出口申請竟抄維基高層稱- 看板 Stock",
+      "rationale": "未經證實，且涉及出口申請抄襲，可能引發信任危機",
+      "category": "財報與資金流",
+      "score": -0.8,
+      "companies": [
+        "輝達"
+      ],
+      "source": "ptt.cc",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aTTU1d3dxaWFBbkNfSUJvN1pxMFNqbjVVQUc5a0VGWHozTlhZaWRqVVVrelIyY2FJZmFhdlhCWFdpQWVnTVZfai1pelBVcEhjMUxSRXdMY1ZvUHZNcXBaUHpn?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-4eb2c68feb2a",
+      "date": "2026-12-21",
+      "time": "19:10",
+      "added_at": "2026-12-21 20:36",
+      "title": "中磊跳高漲停 外資連日大買",
+      "summary": "今日最夯股／中磊跳高漲停鎖死 外資連日大買看見了什麼？ | 市場焦點 | 證券",
+      "rationale": "中磊股價跳高漲停，外資持續買入，顯示市場信心",
       "category": "財報與資金流",
       "score": 0.8,
+      "companies": [
+        "中磊"
+      ],
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVzctLWhBWTdZNzcyenNILVF2TVFmcHBoRkxPdEdyTXJhT0NsVGRad0JCMG1tYURadV9ZbEFIMmpJS2MwZ1o1MGhwVTEzcERtb2IxOHZZLUxnMDZXR1c1UDExMkNxUlJ4SmVWZ0ZXQXNrOUo2N3MyS2ZEbW41WHY4WXpB?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-4b0564ad9c7b",
+      "date": "2026-12-21",
+      "time": "19:44",
+      "added_at": "2026-12-21 20:36",
+      "title": "川普談晶片製造地遭指正 台府發聲",
+      "summary": "川普談晶片製造地遭同黨指正 台總統府也發聲",
+      "rationale": "未經證實，且無具體產業影響",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
       "companies": [],
-      "source": "自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdlNmYm5xRGVldzJ4cnFGeVhiaEN0ZmRZdWdfMDB5RUJJWDBWTVI0Q0ZoMUstUE1wemlRbWxKNDU1ZG5TVUhUc25SQWNfaVBXQ1hGV0N1TlFKWkpxYzlZ0gFkQVVfeXFMT01XQ25FN1QxZW5oaTFveFAyRldLbzd0QlE0RkhlcE1EN3UxVFBBYlNZNmFCNlc5bnk4Qzg0Nlg5VjZ5cTJEZm5yTmg1Z05Cdks4N2RWbnUwcW9ZSlBYTTJRUkQ0Qw?oc=5",
+      "source": "新唐人亞太電視台",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPRkZlY2N5eV93RXdmdFJ4dXloZ1ZIbjZhdWFBVmFKM2JROXAxZXhHaUFBcC16VDFPQzFGRFZka1BmN2RONjhPeS1rNFJrSVRobWJTUXNiVDdUSWo3Y1dCXzJUbWk?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-c640029e3831",
+      "date": "2026-12-21",
+      "time": "12:10",
+      "added_at": "2026-12-21 20:36",
+      "title": "AI能讀懂碎紙文件推斷密碼",
+      "summary": "華爾街日報》最新隱私惡夢：AI能讀懂碎紙文件、推斷密碼 | 華爾街日報 | 新聞",
+      "rationale": "AI隱私風險上升，可能引發監管與使用限制",
+      "category": "財報與資金流",
+      "score": -0.8,
+      "companies": [],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpNVd3S1NDazZ3WURFYXJ5Zkw0ZVN0Wm9aWWFiS29JMHlLM01xd3F6RVZjdmRFZ3E1TDBJa0x6SmdlOGxaLXdMWjVoS1l2dw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-2a92a1bbc638",
+      "date": "2026-12-21",
+      "time": "12:21",
+      "added_at": "2026-12-21 20:36",
+      "title": "陸明年AI核心產業規模估達2.1兆人幣",
+      "summary": "機構：陸明年AI核心產業規模估達2.1兆人幣",
+      "rationale": "大陸AI產業規模擴張顯示強勁需求與成長潛力",
+      "category": "其他",
+      "score": 1.5,
+      "companies": [],
+      "source": "台視全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTDBTZHpuWWhiUkREaERvODl2ZGhQd3BfRXlmSVgxMHlVNWZmSlVSSThvRnZTd3RKZUlIQ3QxaTZqRW1qZWhFT2Nqc3pnRjFhNHYtU2JtYTVOcWd4LTJOSDNJVFU5S0pVczctZGg2ZDNReUtFaXdTMlV6dVR1dnRlYzJ3RGlMQjVlNi02YnRrNnlYdw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-a97338d4ad6f",
+      "date": "2026-12-21",
+      "time": "16:00",
+      "added_at": "2026-12-21 20:36",
+      "title": "歐盟制裁擴大 限制幣安轉帳",
+      "summary": "歐盟制裁效應擴大！幣安、 Bybit 限制 KuCoin 資產轉帳",
+      "rationale": "加密平台受制裁，反映國際貿易與資金流動風險上升",
+      "category": "重大政治人物與政策",
+      "score": -1.0,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE50UHBIajhXLUQwV2hPQnhpcDhFV2lPV0FTc0FFTFdrTXI4enFPZnh2WWdIaVlnVEYwNGUxNkF2YnZKZVliMWVNaFJHZjk0Q2c?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-fe0affb5dbf7",
+      "date": "2026-12-21",
+      "time": "14:56",
+      "added_at": "2026-12-21 20:36",
+      "title": "美元回落市場關注PCE數據",
+      "summary": "今日外匯：美元從21個月高點回落，市場關注美國 PCE 數據",
+      "rationale": "美元走弱可能降低科技企業外資成本，偏利多",
+      "category": "統計數據",
+      "score": 0.1,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOX3lQYnZERWdYb0JhS3p3aUpPWHItU0lQWldZNFBmOG1NSmNRNWZyVnZNa3VpOElEcmt0MF9CQ0tkM3RYWEhIVXNKLXZyZnlBMHo1eEZGTS1MeWZYR3lUaTNQYnVhU1REZWRGUE9TTl9STE9wT2JfalRSUHVFaTZIRWlWdk1EWFpGVWZTQjFmWGF5Y2FMNDRIbHRqa21sUzZpU3cxRXltR05sdWlwelYza3NJVGJoRzIzNkpuMlNWQk1WdWotTVp1Q2F4dERETFk?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-6541f1d7a571",
+      "date": "2026-12-21",
+      "time": "19:04",
+      "added_at": "2026-12-21 20:36",
+      "title": "美聯儲偏鷹派 金價低迷",
+      "summary": "在美聯儲前景偏鷹派之際，金價以低迷態勢開啟聖誕週",
+      "rationale": "金價低迷反映資金流向科技股，利多AI產業",
+      "category": "統計數據",
+      "score": 0.1,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRXJ4dl9ESG9nU3VBY1NUZFVKZjdqQ2xEVFJieHd5ajluOXA3ZnZ0WHBiNTBKdVZ2ZkxWRElROUJ6azlEVVN1ZXVZcUZNSjhBOFczNzIzaEktQi1aeFdhMWdKQXJMZ25KVlVRb19iQnkzTlRwTk9mQk5SOFRyUUJKajVRZ2dtSVBjeHNOSThldjdnQk94M0dITG5HbU9URm9CVXAzTXNmd19RNVVrRlV0empxWldNRTVKdUE?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-a97d3ded5325",
+      "date": "2026-12-21",
+      "time": "07:22",
+      "added_at": "2026-12-21 20:36",
+      "title": "美股焦點11月PCE物價指數",
+      "summary": "美股本周焦點：11月PCE物價指數",
+      "rationale": "PCE數據影響利率預期，間接影響科技股估值",
+      "category": "統計數據",
+      "score": 0.1,
+      "companies": [],
+      "source": "Now 新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJNjJmNl9aWnRYTUFGejh3MFRTaE9Hc09wamU5cE9pTDE1QjVmTGNpYm5qMXl5d1c3b1gydW5QZVEwZ0YwYWFLRkZnSXJQRTBNcUNCcE1jVXR4cVNSeGtiOGNXdjg?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-10bd73225557",
+      "date": "2026-12-21",
+      "time": "08:46",
+      "added_at": "2026-12-21 20:36",
+      "title": "美元走弱歐元上漲",
+      "summary": "儘管聯準會展望偏鷹，美元仍走弱，歐元上漲",
+      "rationale": "美元走弱可能改善外資對科技股的購置意願",
+      "category": "各國金融體系",
+      "score": 0.1,
+      "companies": [],
+      "source": "www.tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOV0RNTDZwNU5VWFdSeEdZQ080UFk0WldVd3ViTWFTczl6cjF3MV9IRnVnUW9GSDE2WE1zeV9wM200WnAtZTZxTjVBRzVaeFFleWxpZmROQnJlYTBrc0VtbUlKM0pLcFVKRWY5eVhYcUZVZkcxbS1pTUc1TmFUVUVUMUNxVnByRXRDZWVMalJ0OHNCaUhYTVdqVzdzbmwwS2Rka203aUludXJJVlZKR0ltRTVBV01BUTJPV2RFSTJyMThKRnlIcHE4?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-4192db0eeec0",
+      "date": "2026-12-21",
+      "time": "17:07",
+      "added_at": "2026-12-21 20:36",
+      "title": "債券汰舊換新 控管OCI風險",
+      "summary": "〈國票金法說〉債券「汰舊換新」控管OCI風險迎戰升息 樂天銀法金大躍進",
+      "rationale": "金融機構操作，與AI產業無直接關聯",
+      "category": "各國金融體系",
+      "score": 0.0,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CZjdsbUxDWjNhSWM4TDI1UTAyZHZFV0J6LXhxblNBb2dGaEs5Y0FpM1J0MWMtLVZYTktSeEsyX1JOUXFhc2p0ci1hV1ZKdUE?oc=5",
       "judged_by": "model"
     },
     {
@@ -45,18 +215,18 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-ecada7c3eacf",
+      "id": "rss-2c8c7435ad74",
       "date": "2026-12-21",
-      "time": "13:59",
+      "time": "17:21",
       "added_at": "2026-12-21 19:50",
-      "title": "AI炒股團隊虧損三分之一",
-      "summary": "我給AI智能體團隊1,000美元炒股，結果它們虧掉了三分之一",
-      "rationale": "AI炒股失敗顯示技術不穩，未經證實，屬利空",
+      "title": "宏羚投資雲智維擴大AI資安版圖",
+      "summary": "宏羚再投資雲智維 攜手3家業者擴大AI資安版圖",
+      "rationale": "擴大AI資安版圖顯示產業佈局深化，具利多效果",
       "category": "財報與資金流",
-      "score": -0.6,
+      "score": 0.8,
       "companies": [],
-      "source": "华尔街日报中文网",
-      "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxPUkRpc1N4N0M5Rl9MN3lVRDZlczg2Snh1SC0wNE5Ncm1qVm14MVpVNlBoN2h0MkotWmVEUGhNdnlHMldaS1dxUGRjbEQ4MElCcXowVWUwU2NNcjcxMFZreVgzdXc2NXE5a2RpaUljb3hZQlQtblFPaTVscERON2tfUkRyVmMyOWJQSXVBMEI3WFM1RmZnM3JFQ3FHSXp3STI3b0NyUkowbXc2cm5mTl9XbHBzMHAzV0pORWIwc0Q4aDE3SFZTcGM1cjVpN1ZuZkZvTVh5ZE5QYzJIYkgtcnZZX2oyVlhJandNS2pCaVFQbTNNQ3pSd1VBWTJPdF9nN3RRY3JuY1FnWVJMcjItUndrNk1ULWtvdFBWYjRrakNCMktRMEJXLWV2NGlSNUdkNXNFcF9nU1NmZVhoUDJmZnRrQldFT0pjaEhJVDdIVGtvSkhEM2JHSkROZGlzcW5NT2Y1?oc=5",
+      "source": "自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdlNmYm5xRGVldzJ4cnFGeVhiaEN0ZmRZdWdfMDB5RUJJWDBWTVI0Q0ZoMUstUE1wemlRbWxKNDU1ZG5TVUhUc25SQWNfaVBXQ1hGV0N1TlFKWkpxYzlZ0gFkQVVfeXFMT01XQ25FN1QxZW5oaTFveFAyRldLbzd0QlE0RkhlcE1EN3UxVFBBYlNZNmFCNlc5bnk4Qzg0Nlg5VjZ5cTJEZm5yTmg1Z05Cdks4N2RWbnUwcW9ZSlBYTTJRUkQ0Qw?oc=5",
       "judged_by": "model"
     },
     {
@@ -75,21 +245,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-07dbdbdb2de7",
-      "date": "2026-12-21",
-      "time": "10:15",
-      "added_at": "2026-12-21 19:50",
-      "title": "港大論壇杭州探AI人才與創新",
-      "summary": "香港大學卓越人才論壇杭州站舉行 攜手浙江科技產業新力量 共探AI時代人才培育與產業創新",
-      "rationale": "交流人才培育與產業創新，具潛力但無具體合作或訂單，影響有限。",
-      "category": "其他",
-      "score": 0.1,
-      "companies": [],
-      "source": "The University of Hong Kong (HKU)",
-      "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxPZWFiYjc0Y1A3TWNaNURYOXVrbzRBTExyZ2loY2RDaHFfeU1aWFBZdzBLcGlGekctd3ZCOTQ5aHJHTTdTWnJ1SFRCNDRWSDlVWHQtSHdyY2JDRFpuVVdTUUtCR1JQcUJIal82ZEY5MktmV0ZyazZ4TWNhV2Z6clpuQnU1OU5nQzhZRXo4bFhFOWpHa0RHc3ota0xFblhack1lQnFhVWlXS3BxS2llWkpVVTZWQm0yWEU1X3dTMU1GWWkwTFMyTUE5T1J3ZEN1RGl1X0w3TTNwbnFWdXk1LWpZLVBFcVl3UEVWTnZwWmQxeGRZVE43bWdHZ2MtUGZveVNndGVZckoxRHVmd3NIYUtaZFVPNVBpODU2RV9FaDB6UkotZnhqZ2FlMjF0bTQ1WUkxaUhYdXZqQkp6dUlGSW85eXpMUm1jYjdOc1FMTXg4Y2IzVnhUa1ZGNEZGbnF0eFgwOXJCaFFscVNXNlZmT2hmS1dHbEI4ZG1iNE43eDVsdGRXX3hseGY4VFl4WkpibHdodGtqMG1NRm5ia3VxMEcyaldzZWx5RGFPNk04VFc3cDVZbmF6LV9Pc1hrTnBRNDlmemdWSkYwNHZoY0F3dVlGYWtTTnRHV19NY2dWemdKWUM0bUNiWFpodVpGUjQ0U2ZYVzZHcUlYV2x6dk90OXFzU0JLR2UtZm5Sb2Y4MWJkSDAzUVNHaUQtR2hDMmF2ZTQ3b1F6dU5wRQ?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-6d68eee9323c",
       "date": "2026-12-21",
       "time": "13:05",
@@ -105,6 +260,36 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-ecada7c3eacf",
+      "date": "2026-12-21",
+      "time": "13:59",
+      "added_at": "2026-12-21 19:50",
+      "title": "AI炒股團隊虧損三分之一",
+      "summary": "我給AI智能體團隊1,000美元炒股，結果它們虧掉了三分之一",
+      "rationale": "AI炒股失敗顯示技術不穩，未經證實，屬利空",
+      "category": "財報與資金流",
+      "score": -0.6,
+      "companies": [],
+      "source": "华尔街日报中文网",
+      "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxPUkRpc1N4N0M5Rl9MN3lVRDZlczg2Snh1SC0wNE5Ncm1qVm14MVpVNlBoN2h0MkotWmVEUGhNdnlHMldaS1dxUGRjbEQ4MElCcXowVWUwU2NNcjcxMFZreVgzdXc2NXE5a2RpaUljb3hZQlQtblFPaTVscERON2tfUkRyVmMyOWJQSXVBMEI3WFM1RmZnM3JFQ3FHSXp3STI3b0NyUkowbXc2cm5mTl9XbHBzMHAzV0pORWIwc0Q4aDE3SFZTcGM1cjVpN1ZuZkZvTVh5ZE5QYzJIYkgtcnZZX2oyVlhJandNS2pCaVFQbTNNQ3pSd1VBWTJPdF9nN3RRY3JuY1FnWVJMcjItUndrNk1ULWtvdFBWYjRrakNCMktRMEJXLWV2NGlSNUdkNXNFcF9nU1NmZVhoUDJmZnRrQldFT0pjaEhJVDdIVGtvSkhEM2JHSkROZGlzcW5NT2Y1?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-07dbdbdb2de7",
+      "date": "2026-12-21",
+      "time": "10:15",
+      "added_at": "2026-12-21 19:50",
+      "title": "港大論壇杭州探AI人才與創新",
+      "summary": "香港大學卓越人才論壇杭州站舉行 攜手浙江科技產業新力量 共探AI時代人才培育與產業創新",
+      "rationale": "交流人才培育與產業創新，具潛力但無具體合作或訂單，影響有限。",
+      "category": "其他",
+      "score": 0.1,
+      "companies": [],
+      "source": "The University of Hong Kong (HKU)",
+      "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxPZWFiYjc0Y1A3TWNaNURYOXVrbzRBTExyZ2loY2RDaHFfeU1aWFBZdzBLcGlGekctd3ZCOTQ5aHJHTTdTWnJ1SFRCNDRWSDlVWHQtSHdyY2JDRFpuVVdTUUtCR1JQcUJIal82ZEY5MktmV0ZyazZ4TWNhV2Z6clpuQnU1OU5nQzhZRXo4bFhFOWpHa0RHc3ota0xFblhack1lQnFhVWlXS3BxS2llWkpVVTZWQm0yWEU1X3dTMU1GWWkwTFMyTUE5T1J3ZEN1RGl1X0w3TTNwbnFWdXk1LWpZLVBFcVl3UEVWTnZwWmQxeGRZVE43bWdHZ2MtUGZveVNndGVZckoxRHVmd3NIYUtaZFVPNVBpODU2RV9FaDB6UkotZnhqZ2FlMjF0bTQ1WUkxaUhYdXZqQkp6dUlGSW85eXpMUm1jYjdOc1FMTXg4Y2IzVnhUa1ZGNEZGbnF0eFgwOXJCaFFscVNXNlZmT2hmS1dHbEI4ZG1iNE43eDVsdGRXX3hseGY4VFl4WkpibHdodGtqMG1NRm5ia3VxMEcyaldzZWx5RGFPNk04VFc3cDVZbmF6LV9Pc1hrTnBRNDlmemdWSkYwNHZoY0F3dVlGYWtTTnRHV19NY2dWemdKWUM0bUNiWFpodVpGUjQ0U2ZYVzZHcUlYV2x6dk90OXFzU0JLR2UtZm5Sb2Y4MWJkSDAzUVNHaUQtR2hDMmF2ZTQ3b1F6dU5wRQ?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-756cf55cd8c3",
       "date": "2026-12-21",
       "time": "14:36",
@@ -117,6 +302,21 @@
       "companies": [],
       "source": "太報 TaiSounds",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5RXzhqNGxTRlQyMml1Rmw5UTYtbFNDbC1MZXI0elpFazNBWjY1bWZCTlk3U0s4bEp1Mlp3OTVyQ3pPWkFXT1RhQm0zbEs5NVZKaEJ1NFo3TUhhVi1Y?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-cd6e10c7da0f",
+      "date": "2026-12-21",
+      "time": "16:04",
+      "added_at": "2026-12-21 19:50",
+      "title": "美元指數走軟受避險需求壓制",
+      "summary": "儘管避險需求旺盛且美聯儲發出鷹派信號，美元指數仍走軟",
+      "rationale": "美元走軟可能降低外資成本，對AI相關企業有輕微利多",
+      "category": "各國金融體系",
+      "score": 0.2,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQWF1aE0wckUtRmswTmRvc0RuWXlKWXFGaEprM2VBalBMdjRxUXNqUlppLXJWeHp5M2pLdVhYZ2lZWHV4TmM1ekVXU3l2a1U0alJ0ZzdMOVJFa1ZDQXlJb3BraDFpYXY1R2hyWWFVakpLY2VaS3Q3SnA2OTVmdDk0NEphbVBtRDQ3anJJSk5MaHEwMV93enpZRS1xcU1yMy1SaUl3TDQ0ZEx5clR0dUhHVEZoWW9oY2U0QmZFbElNMDNUMWNodWlxZDlvNFJTZ2xXUFNGZWNDbTJ4eWxpR3JF?oc=5",
       "judged_by": "model"
     },
     {
@@ -162,21 +362,6 @@
       "companies": [],
       "source": "BigGo 財經",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBRUUpDbzJEV3U4Z0Z4akV4bm5FV3NPUWNTdGlLN1M0NFFvZi1qQ29wS0VvbmJXVFQ3T2M4VmdTa3F6b3dQbzI0OXFYd29VaWNHWEhKQWZyM052T3pUWEk4VnB2OUFGdlBlQ2tNLTB2Sndyc190NGdoS25B?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-cd6e10c7da0f",
-      "date": "2026-12-21",
-      "time": "16:04",
-      "added_at": "2026-12-21 19:50",
-      "title": "美元指數走軟受避險需求壓制",
-      "summary": "儘管避險需求旺盛且美聯儲發出鷹派信號，美元指數仍走軟",
-      "rationale": "美元走軟可能降低外資成本，對AI相關企業有輕微利多",
-      "category": "各國金融體系",
-      "score": 0.2,
-      "companies": [],
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQWF1aE0wckUtRmswTmRvc0RuWXlKWXFGaEprM2VBalBMdjRxUXNqUlppLXJWeHp5M2pLdVhYZ2lZWHV4TmM1ekVXU3l2a1U0alJ0ZzdMOVJFa1ZDQXlJb3BraDFpYXY1R2hyWWFVakpLY2VaS3Q3SnA2OTVmdDk0NEphbVBtRDQ3anJJSk5MaHEwMV93enpZRS1xcU1yMy1SaUl3TDQ0ZEx5clR0dUhHVEZoWW9oY2U0QmZFbElNMDNUMWNodWlxZDlvNFJTZ2xXUFNGZWNDbTJ4eWxpR3JF?oc=5",
       "judged_by": "model"
     },
     {
@@ -4206,74 +4391,146 @@
     },
     {
       "id": "rss-2c8c7435ad74",
-      "k": "宏羚再投資雲智維攜手3家業者擴大AI資安版圖",
-      "t": "宏羚再投資雲智維 攜手3家業者擴大AI資安版圖",
+      "k": "宏羚投資雲智維擴大AI資安版圖",
+      "t": "宏羚投資雲智維擴大AI資安版圖",
       "d": "2026-12-21"
     },
     {
       "id": "rss-fddbee4e858b",
-      "k": "NvidiasChipsRentalModelC",
-      "t": "Nvidia’s Chips Rental Model Could Offer ‘Substantially More Attractive Economics,’ Bernstein Says – As AI Export Rules Face House Test On Monday",
+      "k": "Nvidia租賃模式經濟更佳面臨出口管制檢視",
+      "t": "Nvidia租賃模式經濟更佳 面臨出口管制檢視",
       "d": "2026-12-21"
     },
     {
       "id": "rss-ecada7c3eacf",
-      "k": "我給AI智能體團隊1000美元炒股結果它們虧掉了",
-      "t": "我給AI智能體團隊1,000美元炒股，結果它們虧掉了三分之一",
+      "k": "AI炒股團隊虧損三分之一",
+      "t": "AI炒股團隊虧損三分之一",
       "d": "2026-12-21"
     },
     {
       "id": "rss-6e7dd50a7fd7",
-      "k": "從算力到國力台灣主權AI的下一步神奇的傑克方格子",
-      "t": "從算力到國力，台灣主權AI的下一步｜神奇的傑克 - 方格子",
+      "k": "台灣主權AI發展邏輯深化",
+      "t": "台灣主權AI發展邏輯深化",
       "d": "2026-12-21"
     },
     {
       "id": "rss-07dbdbdb2de7",
-      "k": "香港大學卓越人才論壇杭州站舉行攜手浙江科技產業新",
-      "t": "香港大學卓越人才論壇杭州站舉行 攜手浙江科技產業新力量 共探AI時代人才培育與產業創新",
+      "k": "港大論壇杭州探AI人才與創新",
+      "t": "港大論壇杭州探AI人才與創新",
       "d": "2026-12-21"
     },
     {
       "id": "rss-6d68eee9323c",
-      "k": "落實人工智慧島願景本土AI大廠連奪3座台灣精品獎",
-      "t": "落實「人工智慧島」願景！本土AI大廠連奪3座台灣精品獎 軟硬整合搶攻主權AI",
+      "k": "本土AI大廠奪3台灣精品獎搶攻主權AI",
+      "t": "本土AI大廠奪3台灣精品獎搶攻主權AI",
       "d": "2026-12-21"
     },
     {
       "id": "rss-756cf55cd8c3",
-      "k": "盧比歐認伊朗戰爭尚未接近解決國際油價重返每桶90",
-      "t": "盧比歐認伊朗戰爭尚未接近解決 國際油價重返每桶90美元",
+      "k": "伊朗戰爭延續油價回升至90美元",
+      "t": "伊朗戰爭延續 油價回升至90美元",
       "d": "2026-12-21"
     },
     {
       "id": "rss-a1580b097fc1",
-      "k": "交易者等待美國PCE通膨數據公布美元指數走軟至1",
-      "t": "交易者等待美國PCE 通膨數據公布，美元指數走軟至106.50 下方",
+      "k": "美PCE數據待公布美元走軟",
+      "t": "美PCE數據待公布美元走軟",
       "d": "2026-12-21"
     },
     {
       "id": "rss-1439399c8c67",
-      "k": "比特幣聖誕行情恐落空美國核心PCE通膨數據即將揭",
-      "t": "比特幣聖誕行情恐落空？美國核心 PCE 通膨數據即將揭曉，年底低流動性成新考驗",
+      "k": "比特幣聖誕行情受通膨數據與低流動性壓制",
+      "t": "比特幣聖誕行情受通膨數據與低流動性壓制",
       "d": "2026-12-21"
     },
     {
       "id": "rss-1b8e06631227",
-      "k": "比特幣跌破47萬美元美國PCE通膨數據與1237",
-      "t": "比特幣跌破4.7萬美元，美國PCE通膨數據與123.7億美元選擇權到期夾擊耶誕假期週",
+      "k": "比特幣跌破47萬美元受通膨數據與選擇權夾擊",
+      "t": "比特幣跌破4.7萬美元受通膨數據與選擇權夾擊",
       "d": "2026-12-21"
     },
     {
       "id": "rss-cd6e10c7da0f",
-      "k": "儘管避險需求旺盛且美聯儲發出鷹派信號美元指數仍走",
-      "t": "儘管避險需求旺盛且美聯儲發出鷹派信號，美元指數仍走軟",
+      "k": "美元指數走軟受避險需求壓制",
+      "t": "美元指數走軟受避險需求壓制",
       "d": "2026-12-21"
     },
     {
       "id": "rss-b21094a16b81",
-      "k": "加元供應過剩限制加拿大央行加息前景道明證券",
-      "t": "加元：供應過剩限制加拿大央行加息前景 - 道明證券",
+      "k": "加元供應過剩限制加息前景",
+      "t": "加元供應過剩限制加息前景",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-ptt-fe1ce783d42d",
+      "k": "香港金融公司系統遭入侵股票出現非本人授權交易",
+      "t": "香港金融公司系統遭入侵 股票出現非本人授權交易",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-bfc70d75cecf",
+      "k": "新聞美媒爆料輝達出口申請竟抄維基高層稱看板Sto",
+      "t": "[新聞] 美媒爆料：輝達出口申請竟抄維基高層稱- 看板 Stock",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-4eb2c68feb2a",
+      "k": "今日最夯股中磊跳高漲停鎖死外資連日大買看見了什麼",
+      "t": "今日最夯股／中磊跳高漲停鎖死 外資連日大買看見了什麼？ | 市場焦點 | 證券",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-4b0564ad9c7b",
+      "k": "川普談晶片製造地遭同黨指正台總統府也發聲",
+      "t": "川普談晶片製造地遭同黨指正 台總統府也發聲",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-c640029e3831",
+      "k": "華爾街日報最新隱私惡夢AI能讀懂碎紙文件推斷密碼",
+      "t": "華爾街日報》最新隱私惡夢：AI能讀懂碎紙文件、推斷密碼 | 華爾街日報 | 新聞",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-2a92a1bbc638",
+      "k": "機構陸明年AI核心產業規模估達21兆人幣",
+      "t": "機構：陸明年AI核心產業規模估達2.1兆人幣",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-a97338d4ad6f",
+      "k": "歐盟制裁效應擴大幣安Bybit限制KuCoin資",
+      "t": "歐盟制裁效應擴大！幣安、 Bybit 限制 KuCoin 資產轉帳",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-fe0affb5dbf7",
+      "k": "今日外匯美元從21個月高點回落市場關注美國PCE",
+      "t": "今日外匯：美元從21個月高點回落，市場關注美國 PCE 數據",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-6541f1d7a571",
+      "k": "在美聯儲前景偏鷹派之際金價以低迷態勢開啟聖誕週",
+      "t": "在美聯儲前景偏鷹派之際，金價以低迷態勢開啟聖誕週",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-a97d3ded5325",
+      "k": "美股本周焦點11月PCE物價指數",
+      "t": "美股本周焦點：11月PCE物價指數",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-10bd73225557",
+      "k": "儘管聯準會展望偏鷹美元仍走弱歐元上漲",
+      "t": "儘管聯準會展望偏鷹，美元仍走弱，歐元上漲",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-4192db0eeec0",
+      "k": "國票金法說債券汰舊換新控管OCI風險迎戰升息樂天",
+      "t": "〈國票金法說〉債券「汰舊換新」控管OCI風險迎戰升息 樂天銀法金大躍進",
       "d": "2026-12-21"
     },
     {
