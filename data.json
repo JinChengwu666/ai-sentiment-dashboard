@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-22 01:09",
+  "updated_at": "2026-12-22 01:54",
   "range": {
     "start": "2026/12/18",
     "end": "2026/12/22"
   },
-  "headline": "AI產業動能強勁，美台股表現亮眼，但地緣與成本風險仍存",
+  "headline": "AI相關成本與風險上升，資安與地緣議題影響半導體與科技股",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,24 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-ptt-7fe1a62d7315",
+      "date": "2026-12-22",
+      "time": "00:59",
+      "added_at": "2026-12-22 01:54",
+      "title": "微軟納德拉警示AI進步推高資安成本",
+      "summary": "微軟董事長兼執行長納德拉示警，ＡＩ技術日益進步，使網路攻擊手法愈來愈精密、成本愈來愈低，恐推升全球企業的資安成本，成為永久的「稅負」。. 摩根大通執行長戴蒙日前才把向頂尖ＡＩ開發商付費購買資安服務，比喻為「向縱火犯買滅火器」，納德拉隨後在社群平台Ｘ發文說：「我們應該擔心的是，每當",
+      "rationale": "AI進步導致資安攻擊更精密，企業成本上升，未經證實",
+      "category": "財報與資金流",
+      "score": -0.6,
+      "companies": [
+        "微軟"
+      ],
+      "source": "聯合新聞網",
+      "url": "https://udn.com/news/story/6811/9954258",
+      "ptt_push": "13",
+      "judged_by": "model"
+    },
     {
       "id": "rss-f1bffae2da76",
       "date": "2026-12-22",
@@ -27,6 +45,42 @@
       "companies": [],
       "source": "udn",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvS2FpcHk1eEZlbFo2Rzc5OUNzakQxdmVHWUZBRlpFVEg2cHl2Y1d0SDF3LU5fMWN5V1h0SlJoLVdyVVdDeEdxNHFDend3akVT0gFWQVVfeXFMTlhRNTJKU2hfWXAzY0d2bkgwWlZ6VWhVQTdETVlra0FobTY3Y3FQMFVFT2Jib0JCTmZ2dEdXQmtPaGJlLXNzcmI3a2hVOFJSMnF1OFd0aWc?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-ebc122bdc721",
+      "date": "2026-12-21",
+      "time": "23:08",
+      "added_at": "2026-12-22 01:54",
+      "title": "26年前看好的股票下市引發投資討論",
+      "summary": "26年前專家最看好的「這檔股票」今下市！網：完美解釋為什麼要買0050",
+      "rationale": "談論歷史推薦股票與0050投資關係模糊，無實質AI產業影響",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "元大台灣50"
+      ],
+      "source": "三立新聞網",
+      "url": "https://www.setn.com/news/1959423",
+      "ptt_push": "6",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-955efc5aa54a",
+      "date": "2026-12-21",
+      "time": "20:41",
+      "added_at": "2026-12-22 01:54",
+      "title": "威剛重啟庫藏股擬買回6000張",
+      "summary": "威剛重啟庫藏股 明起擬買回6000張",
+      "rationale": "公司買回庫藏股顯示信心，屬利多信號",
+      "category": "財報與資金流",
+      "score": 0.5,
+      "companies": [
+        "威剛"
+      ],
+      "source": "PTT股票板",
+      "url": "https://www.pttweb.cc/bbs/Stock/M.1797856905.A.BD2",
+      "ptt_push": "5",
       "judged_by": "model"
     },
     {
@@ -45,18 +99,18 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-2a0113c8c929",
+      "id": "rss-704c05629b79",
       "date": "2026-12-21",
-      "time": "17:09",
+      "time": "23:20",
       "added_at": "2026-12-22 01:09",
-      "title": "外資大買台股 空單破10萬口",
-      "summary": "外資大買472億「空單卻破10萬口」？達人：熟悉的台股回來了",
-      "rationale": "外資大買顯示資金回流，反映台股資金面改善",
-      "category": "財報與資金流",
-      "score": 0.5,
+      "title": "南韓警報防AI作弊 英國94%學生用AI交作業",
+      "summary": "AI時代還能公平考試嗎？南韓大考發全國警報防AI作弊，94%英國大學生用AI交作業| BBC News 中文 | 新聞",
+      "rationale": "AI作弊問題升溫，反映教育場域對AI使用管控，增加技術應用限制，屬利空。",
+      "category": "其他",
+      "score": -1.1,
       "companies": [],
-      "source": "東森電視",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zcWZwTGtuVHg1VzZTX3hyUEVyRUVrSFROTnVOM1BYZTdxX3ZLSWZXbVZoemM0Q1lfSjFPT0FDSEZpc2NVTHF2a21LakFoenowTXdYV2pR?oc=5",
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0yN3FMVXFMVUpDcjUtc3laZmxYblZNSUFLcU9OWkduZWdWS1BnbTdrSlE1ajFtTWg0NnRaUnQ5Z1c5OXJjVHFEMEFOV3ByQQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -75,18 +129,18 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-704c05629b79",
+      "id": "rss-2a0113c8c929",
       "date": "2026-12-21",
-      "time": "23:20",
+      "time": "17:09",
       "added_at": "2026-12-22 01:09",
-      "title": "南韓警報防AI作弊 英國94%學生用AI交作業",
-      "summary": "AI時代還能公平考試嗎？南韓大考發全國警報防AI作弊，94%英國大學生用AI交作業| BBC News 中文 | 新聞",
-      "rationale": "AI作弊問題升溫，反映教育場域對AI使用管控，增加技術應用限制，屬利空。",
-      "category": "其他",
-      "score": -1.1,
+      "title": "外資大買台股 空單破10萬口",
+      "summary": "外資大買472億「空單卻破10萬口」？達人：熟悉的台股回來了",
+      "rationale": "外資大買顯示資金回流，反映台股資金面改善",
+      "category": "財報與資金流",
+      "score": 0.5,
       "companies": [],
-      "source": "風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0yN3FMVXFMVUpDcjUtc3laZmxYblZNSUFLcU9OWkduZWdWS1BnbTdrSlE1ajFtTWg0NnRaUnQ5Z1c5OXJjVHFEMEFOV3ByQQ?oc=5",
+      "source": "東森電視",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zcWZwTGtuVHg1VzZTX3hyUEVyRUVrSFROTnVOM1BYZTdxX3ZLSWZXbVZoemM0Q1lfSjFPT0FDSEZpc2NVTHF2a21LakFoenowTXdYV2pR?oc=5",
       "judged_by": "model"
     },
     {
@@ -105,6 +159,21 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-972e930c7690",
+      "date": "2026-12-21",
+      "time": "21:10",
+      "added_at": "2026-12-22 01:09",
+      "title": "國安基金目標1兆元引關注",
+      "summary": "國安基金規模引關注 財政部：盼提升至1兆元",
+      "rationale": "國安基金擴大規模有助AI產業資金支持，未經證實",
+      "category": "各國金融體系",
+      "score": 0.8,
+      "companies": [],
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbFNmQ1ZyMGVwZ3Q1ckhIMjM0UWkxUVJINFQtMl9XbHE1S09GZUNMMGV3bTAtSEZKbFduQkttNmxmMkd1anRTOW91Nk9kSXZNb1Q4RjRTYXR0d2pXM3BsczBmLXQ2TnUwQVYybEkyU29GZFRVaElMMW5oeVZMcm90N9IBX0FVX3lxTE5iU0VVUlQzVVBHRzhvNGFyaWd5aFdBa2c2cHJ1Y0tFbnZzdGdRZVp1T1BqNzBmSGFTbTF3djFpTFY4Smp4amd0NW5DS0N0Yk9vQWNRYTJNQkF2T214cEw0?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-320f3d9f78ff",
       "date": "2026-12-21",
       "time": "17:12",
@@ -117,6 +186,21 @@
       "companies": [],
       "source": "FXStreet",
       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOLU9yYjJPQ1R4dmFGckRudXY3YXhLRFVJWFpoTUZMei1nSG9UelRoV1R6cXd4Z05iRnZHZThNQ2pGbzdid2wySEstX1BMSHZKcE5vMVlsb19odUJHekdNYU01VFRXMlpKTXlHLWpibzZXMGlTN3RVVlkwNk1JRzk5RUhkc3FSVmk0ODd3MWUwQWsxblJSaXZBd0lqeUszbHpVN19VMXY0bEhzel9mQ0p4cnVJTUJkTFc1ZVowaDg3ZC1HVlBkS2J0TjhXNDFER2x6RE0xa29GWFEzTUwxT0ZWOV9Kd0hUM3NLcFlnZ1Bld0F6SjM5RWRwbW0tSThsOWYwYk1fYUpHLVM?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-e5957c4f5a8e",
+      "date": "2026-12-21",
+      "time": "23:02",
+      "added_at": "2026-12-22 01:09",
+      "title": "美鷹派政策拖累全球復甦",
+      "summary": "歐元小幅上漲，但美聯儲偏鷹派的前景令復甦蒙上陰影，美國PCE數據成為焦點",
+      "rationale": "美聯儲偏鷹派抑制資金流動，不利AI產業投資與擴產，未經證實",
+      "category": "統計數據",
+      "score": -0.6,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNc1FqM2kwTXRhdXJBQlF5ZUVFS3RpQUxIVjdBenRoS2xlR0dUZ2JsV2wxVzNZcm9qTGVhdGFTcUxXcmp1SDVhbVpicUhRQW1NYkNzTl81SjkyemdKdnd4NExCMnB5YkRud2Y2V19mNmJzbnAzbU04Z1VCTzZyLXlZVl91UnQ4OTV6Znd1MUJDMmZGVUtYdHctdElYLTF1UkRQLUhNemJTcnpFemctZFRvOWV0VWxEdGl4LUhaWlZkeHYzOUp6UE9DZTdXNFctQ2N0eXFIMjJNTE9RZmx6Sm1sbzhySmNFX1pteHNZX2JKSVhvbndBaURxRDRmbkhMUHhpLWNueDF2NVlJQUZYVFJj?oc=5",
       "judged_by": "model"
     },
     {
@@ -135,18 +219,18 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-972e930c7690",
+      "id": "rss-ccbe96e83b09",
       "date": "2026-12-21",
-      "time": "21:10",
+      "time": "08:40",
       "added_at": "2026-12-22 01:09",
-      "title": "國安基金目標1兆元引關注",
-      "summary": "國安基金規模引關注 財政部：盼提升至1兆元",
-      "rationale": "國安基金擴大規模有助AI產業資金支持，未經證實",
+      "title": "美元掙扎歐元上漲",
+      "summary": "儘管美聯儲前景偏鷹派，美元苦苦掙扎，歐元上漲",
+      "rationale": "匯率波動可能間接影響國際AI投資成本",
       "category": "各國金融體系",
-      "score": 0.8,
+      "score": 0.1,
       "companies": [],
-      "source": "經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbFNmQ1ZyMGVwZ3Q1ckhIMjM0UWkxUVJINFQtMl9XbHE1S09GZUNMMGV3bTAtSEZKbFduQkttNmxmMkd1anRTOW91Nk9kSXZNb1Q4RjRTYXR0d2pXM3BsczBmLXQ2TnUwQVYybEkyU29GZFRVaElMMW5oeVZMcm90N9IBX0FVX3lxTE5iU0VVUlQzVVBHRzhvNGFyaWd5aFdBa2c2cHJ1Y0tFbnZzdGdRZVp1T1BqNzBmSGFTbTF3djFpTFY4Smp4amd0NW5DS0N0Yk9vQWNRYTJNQkF2T214cEw0?oc=5",
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSGFVaVRCUl9GWGZCcUljSDJwVFF5QlJHQTFMX09YNFdfSGJMeW5VSmdFZDd0UXV2b1lyR2VrbDBZOExTTUVrRE9zdWw4Vm1mSmFySElBZGhWVlc5ZXF5SDlNcWM4RDdHbzU5ZHVaMlJzTXlrNldoUW1hMmZPYnE2NHlhRC11SHNfVHVmWFNEMWt3TVd5U2Z3RDBOZ1BRdkxhZVdtY2FVVkZGQVg1V1U0REV5dzVlMUVwZFBzRDI2N1puS1FfWDEyaWlkcmc?oc=5",
       "judged_by": "model"
     },
     {
@@ -177,36 +261,6 @@
       "companies": [],
       "source": "www.tmgm.com",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSUpkRWFkQjkwNUs3RUV5NXZmZlJ0ajNLU3hVMEM1ZEg2WjNVaEpOaXZxdmduTEVvNFhaeGhnV2xVMEozUkk2aTFRazAtdXlXOHAzZlpVY1ZJVUZMQ3BnWms0UGdONElUcmNPcGgyajNPSEZGbFNoZTduSXY0eXJkRUpOb2pLaXN1N196U3dNWWJScDRHOVg0RHBaQVMyWXVUSk96WS1URXRxNkI2MC0xaHUyR18?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-e5957c4f5a8e",
-      "date": "2026-12-21",
-      "time": "23:02",
-      "added_at": "2026-12-22 01:09",
-      "title": "美鷹派政策拖累全球復甦",
-      "summary": "歐元小幅上漲，但美聯儲偏鷹派的前景令復甦蒙上陰影，美國PCE數據成為焦點",
-      "rationale": "美聯儲偏鷹派抑制資金流動，不利AI產業投資與擴產，未經證實",
-      "category": "統計數據",
-      "score": -0.6,
-      "companies": [],
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNc1FqM2kwTXRhdXJBQlF5ZUVFS3RpQUxIVjdBenRoS2xlR0dUZ2JsV2wxVzNZcm9qTGVhdGFTcUxXcmp1SDVhbVpicUhRQW1NYkNzTl81SjkyemdKdnd4NExCMnB5YkRud2Y2V19mNmJzbnAzbU04Z1VCTzZyLXlZVl91UnQ4OTV6Znd1MUJDMmZGVUtYdHctdElYLTF1UkRQLUhNemJTcnpFemctZFRvOWV0VWxEdGl4LUhaWlZkeHYzOUp6UE9DZTdXNFctQ2N0eXFIMjJNTE9RZmx6Sm1sbzhySmNFX1pteHNZX2JKSVhvbndBaURxRDRmbkhMUHhpLWNueDF2NVlJQUZYVFJj?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ccbe96e83b09",
-      "date": "2026-12-21",
-      "time": "08:40",
-      "added_at": "2026-12-22 01:09",
-      "title": "美元掙扎歐元上漲",
-      "summary": "儘管美聯儲前景偏鷹派，美元苦苦掙扎，歐元上漲",
-      "rationale": "匯率波動可能間接影響國際AI投資成本",
-      "category": "各國金融體系",
-      "score": 0.1,
-      "companies": [],
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSGFVaVRCUl9GWGZCcUljSDJwVFF5QlJHQTFMX09YNFdfSGJMeW5VSmdFZDd0UXV2b1lyR2VrbDBZOExTTUVrRE9zdWw4Vm1mSmFySElBZGhWVlc5ZXF5SDlNcWM4RDdHbzU5ZHVaMlJzTXlrNldoUW1hMmZPYnE2NHlhRC11SHNfVHVmWFNEMWt3TVd5U2Z3RDBOZ1BRdkxhZVdtY2FVVkZGQVg1V1U0REV5dzVlMUVwZFBzRDI2N1puS1FfWDEyaWlkcmc?oc=5",
       "judged_by": "model"
     },
     {
@@ -2860,12 +2914,12 @@
   ],
   "stance": {
     "tw": {
-      "label": "利多",
-      "text": "台股狂漲反映資金流入，聯發科與資安基金表現強勁，資金對AI應用與新興商機持續看好"
+      "label": "中性偏多",
+      "text": "台積電、聯發科營收表現佳，資安股受資金支持，但地緣風險與AI成本憂慮仍存。"
     },
     "us": {
-      "label": "利多",
-      "text": "輝達營收強勁撐美元，AI算力需求擴張，雖有地緣與供應鏈風險，整體產業動能仍偏多"
+      "label": "利空",
+      "text": "AI進步推高資安成本，美中晶片管制與算力商機爭議加劇，市場持謹慎態度。"
     }
   },
   "market": {
@@ -2902,53 +2956,53 @@
     {
       "name": "輝達",
       "stance": "相對偏多",
-      "text": "營收上修與中國算力商機推動，但遠端業務受質疑，風險與機會並存"
+      "text": "市值突破2兆美元，中國算力商機擴張，但出口管制與內部風險受關注。"
     },
     {
       "name": "台積電",
-      "stance": "中性偏多",
-      "text": "被指走私風險，但獲英特爾製程支援，產業地位穩健"
+      "stance": "偏多",
+      "text": "獲英特爾技術合作，營收與製程進展穩健，地緣風險未顯著影響。"
     },
     {
       "name": "聯發科／博通",
       "stance": "偏多",
-      "text": "11月營收創新高，AI ASIC動能強，市場信心提升"
+      "text": "11月營收創新高，AI ASIC動能強，市場對成長動能有信心。"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "中性",
-      "text": "無直接事件支持，AI雲端發展未見重大動能變化"
+      "text": "無直接事件支持，AI與雲端發展未見明顯動能變化。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "多檔企業財報強勁，資金持續流入，AI應用與新興商機受重視"
+      "text": "多項AI相關財報與建設消息正面，資金流入科技基金。"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性偏多",
-      "text": "宏羚與貿聯等擴張AI資安，顯示中小企業參與度提升"
+      "text": "資安與AI應用商機受關注，但缺乏具體資金動向支撐。"
     },
     {
       "name": "資安基金／ETF",
       "stance": "偏多",
-      "text": "群聯搶攻後量子資安，惠輝達策略轉向，資安需求擴張"
+      "text": "AI驅動駭客攻擊上升，資安股漲停，資金積極布局。"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "PE股息延遲至2027年，無明顯資金流入跡象"
+      "text": "無直接利多，PE股息延遲，整體無明顯資金轉向。"
     }
   ],
   "watchlist": [
-    "輝達擴充中國遠端算力遭爆料，需觀察是否影響國際貿易政策",
-    "台股狂漲背後外資買超動能，需持續追蹤資金流向變化",
-    "PCE數據引發美債波動，影響利率環境與資產配置",
-    "中美AI晶片管制爭議升溫，可能影響供應鏈穩定性",
-    "教育與主權AI計畫推動，長期產業佈局將逐步顯現"
+    "輝達中國算力業務擴張受地緣管制影響，需觀察實際進度。",
+    "台積電製程合作與出口風險，持續關注國際供應鏈動態。",
+    "AI應用導致資安成本上升，金融業與企業加強防禦措施。",
+    "聯發科AI ASIC動能是否持續，觀察後續營收與訂單。",
+    "教育與主權AI計畫推動，可能帶來長期產業政策支持。"
   ],
   "market_updated_at": "2026-12-22 01:09",
-  "overview_updated_at": "2026-12-22 00:23",
+  "overview_updated_at": "2026-12-22 01:58",
   "morning_report": {
     "date": "2026-12-21",
     "updated_at": "2026-12-21 07:50",
@@ -3665,6 +3719,12 @@
       "id": "rss-f1bffae2da76",
       "k": "AI盛極而衰恐拖累美經濟",
       "t": "AI盛極而衰恐拖累美經濟",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-ptt-7fe1a62d7315",
+      "k": "微軟執行長示警防駭像永久課稅",
+      "t": "微軟執行長示警 防駭像永久課稅",
       "d": "2026-12-22"
     },
     {
@@ -4467,26 +4527,26 @@
     },
     {
       "id": "rss-985828dbaa16",
-      "k": "AI助長駭客攻擊暴增90倍華爾街金融巨頭全面戒備",
-      "t": "AI 助長駭客攻擊暴增 90 倍 華爾街金融巨頭全面戒備",
+      "k": "AI增加駭客攻擊90倍金融業戒備",
+      "t": "AI 增加駭客攻擊 90 倍 金融業戒備",
       "d": "2026-12-21"
     },
     {
       "id": "rss-2a0113c8c929",
-      "k": "外資大買472億空單卻破10萬口達人熟悉的台股回",
-      "t": "外資大買472億「空單卻破10萬口」？達人：熟悉的台股回來了",
+      "k": "外資大買台股空單破10萬口",
+      "t": "外資大買台股 空單破10萬口",
       "d": "2026-12-21"
     },
     {
       "id": "rss-54f59cb1b6e6",
-      "k": "台股再飆1083點資安網通股掀漲停潮法人看好3大",
-      "t": "台股再飆1083點！資安、網通股掀漲停潮 法人看好3大族群",
+      "k": "台股資安網通股漲停法人看好三大族群",
+      "t": "台股資安網通股漲停 法人看好三大族群",
       "d": "2026-12-21"
     },
     {
       "id": "rss-704c05629b79",
-      "k": "AI時代還能公平考試嗎南韓大考發全國警報防AI作",
-      "t": "AI時代還能公平考試嗎？南韓大考發全國警報防AI作弊，94%英國大學生用AI交作業| BBC News 中文 | 新聞",
+      "k": "南韓警報防AI作弊英國94學生用AI交作業",
+      "t": "南韓警報防AI作弊 英國94%學生用AI交作業",
       "d": "2026-12-21"
     },
     {
@@ -4497,44 +4557,56 @@
     },
     {
       "id": "rss-320f3d9f78ff",
-      "k": "道瓊斯期貨小幅走高儘管市場對人工智能持謹慎態度並",
-      "t": "道瓊斯期貨小幅走高，儘管市場對人工智能持謹慎態度，並押注美聯儲偏鷹派政策",
+      "k": "道瓊斯期貨微升人工智能持謹慎態度",
+      "t": "道瓊斯期貨微升 人工智能持謹慎態度",
       "d": "2026-12-21"
     },
     {
       "id": "rss-fd7b767f02ce",
-      "k": "WTI原油在80美元上方守住漲幅霍爾木茲襲擊事件",
-      "t": "WTI 原油在80美元上方守住漲幅，霍爾木茲襲擊事件重新引發供應擔憂",
+      "k": "霍爾木茲襲擊引供應擔憂油價上漲",
+      "t": "霍爾木茲襲擊引供應擔憂，油價上漲",
       "d": "2026-12-21"
     },
     {
       "id": "rss-972e930c7690",
-      "k": "國安基金規模引關注財政部盼提升至1兆元",
-      "t": "國安基金規模引關注　財政部：盼提升至1兆元",
+      "k": "國安基金目標1兆元引關注",
+      "t": "國安基金目標1兆元引關注",
       "d": "2026-12-21"
     },
     {
       "id": "rss-493355fdfbfd",
-      "k": "白銀價格預測美國PCE數據公布前XAGUSD維持",
-      "t": "白銀價格預測：美國 PCE 數據公布前，XAG/USD 維持區間震盪，交投於 43.00 美元下方",
+      "k": "白銀價格維持震盪",
+      "t": "白銀價格維持震盪",
       "d": "2026-12-21"
     },
     {
       "id": "rss-4c3e68c7c60a",
-      "k": "美國通膨數據公布前英鎊重返128關卡",
-      "t": "美國通膨數據公布前，英鎊重返1.28關卡",
+      "k": "英鎊回升受通膨數據影響",
+      "t": "英鎊回升受通膨數據影響",
       "d": "2026-12-21"
     },
     {
       "id": "rss-e5957c4f5a8e",
-      "k": "歐元小幅上漲但美聯儲偏鷹派的前景令復甦蒙上陰影美",
-      "t": "歐元小幅上漲，但美聯儲偏鷹派的前景令復甦蒙上陰影，美國PCE數據成為焦點",
+      "k": "美鷹派政策拖累全球復甦",
+      "t": "美鷹派政策拖累全球復甦",
       "d": "2026-12-21"
     },
     {
       "id": "rss-ccbe96e83b09",
-      "k": "儘管美聯儲前景偏鷹派美元苦苦掙扎歐元上漲",
-      "t": "儘管美聯儲前景偏鷹派，美元苦苦掙扎，歐元上漲",
+      "k": "美元掙扎歐元上漲",
+      "t": "美元掙扎歐元上漲",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-ptt-ebc122bdc721",
+      "k": "26年前專家最看好的這檔股票今下市網完美解釋為什",
+      "t": "26年前專家最看好的「這檔股票」今下市！網：完美解釋為什麼要買0050",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-ptt-955efc5aa54a",
+      "k": "威剛重啟庫藏股明起擬買回6000張",
+      "t": "威剛重啟庫藏股 明起擬買回6000張",
       "d": "2026-12-21"
     },
     {
