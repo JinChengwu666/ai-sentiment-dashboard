@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 21:44",
+  "updated_at": "2026-12-21 22:36",
   "range": {
     "start": "2026/12/17",
     "end": "2026/12/21"
@@ -14,6 +14,200 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-ptt-7791f247aa83",
+      "date": "2026-12-21",
+      "time": "21:50",
+      "added_at": "2026-12-21 22:36",
+      "title": "Anthropic市值突破2兆美元躍居全球第七",
+      "summary": "人工智慧（AI）新創公司Anthropic(ANT-US) 市值再創新高，正式超越Meta(META-US) 、台積電(TSM-US) 及博通(AVGO-US) ，躍居全球市值第七大企業。Anthropic上市僅一個月，便迅速躋身全球最具價值企業之列，並將於周一（21日）正式納入",
+      "rationale": "AI新創市值躍升，顯示市場對AI技術與商業化高度認可",
+      "category": "財報與資金流",
+      "score": 1.5,
+      "companies": [
+        "Anthropic",
+        "博通",
+        "Meta",
+        "台積電"
+      ],
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6699129",
+      "ptt_push": "5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-808e19452815",
+      "date": "2026-12-21",
+      "time": "21:58",
+      "added_at": "2026-12-21 22:36",
+      "title": "Anthropic資料中心坍塌因強風",
+      "summary": "英國AI基礎設施業者Nscale位於美國西維吉尼亞州的旗艦資料中心，傳出在宣布因融資問題暫停施工前，已於12月初遭遇鋼構倒塌事故。根據《金融時報》報導，當時強風吹襲造成部分鋼架倒塌，波及起重機駕駛艙及堆高機，相關空拍畫面近日曝光。這座園區是Nscale未來營收的重要支柱，如今工程",
+      "rationale": "施工事故反映融資與安全問題，影響基礎設施進度，未經證實",
+      "category": "AI 資料中心建設",
+      "score": -0.8,
+      "companies": [
+        "Anthropic",
+        "Nscale"
+      ],
+      "source": "ETtoday財經雲",
+      "url": "https://www.ettoday.net/amp/3292638",
+      "ptt_push": "6",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-a4be1333ac00",
+      "date": "2026-12-21",
+      "time": "02:46",
+      "added_at": "2026-12-21 22:36",
+      "title": "台股戰4萬大關美股收紅",
+      "summary": "台股再戰4萬大關! 美股收紅.台指期夜盤強彈| 金融",
+      "rationale": "台股與美股走勢反映市場情緒，未直接涉及AI產業基本面，影響有限。",
+      "category": "重大政治人物與政策",
+      "score": 0.1,
+      "companies": [],
+      "source": "非凡新聞台",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSOTJKWWZOTjEzUUtNR2xOekp3NlhQYy1RQUpLVEVWc1NlbHRLbHdNV09yaUwxcjNTTUpBZUhYei1TZnhrOWcxSUJfcTdwS2MzZ0RUSnp5cndiSHVD?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-1002c69413bf",
+      "date": "2026-12-21",
+      "time": "14:04",
+      "added_at": "2026-12-21 22:36",
+      "title": "魯比奧重申美伊戰爭未解決",
+      "summary": "魯比奧：華盛頓未接近解決伊朗戰爭重申只有伊朗石油未能出口美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "rationale": "戰事持續升溫，增加全球供應鏈與出口管制壓力，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -0.8,
+      "companies": [],
+      "source": "AAstocks",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc2tpY3ZhNWw2Ny1hOGsxaFphR01RS044dmZKV25UOGpuckhwWVNEUkIyMUlBU0VCRmZUUHZRY1g5NjRhN0tLVXVIZlRVc0RTMnplM2xzcGZOQ2hBbzcwcDg4RTlVYVZSTlZIdkhEbU5ZUE1UbzFralF1WWx2VXdvRV9GazJhZGl1ekc0?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-beebc8cddf02",
+      "date": "2026-12-21",
+      "time": "15:11",
+      "added_at": "2026-12-21 22:36",
+      "title": "美伊戰爭升溫油價上漲",
+      "summary": "魯比奧突發重大表態：美伊戰爭距離解決仍遙遠！霍爾木茲海峽接連遇襲 油價走高 作者 FX168 Investing.com 香港",
+      "rationale": "戰事升級引發地緣風險，增加科技產業供應鏈不確定性，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -0.8,
+      "companies": [],
+      "source": "股市報價& 財經新聞",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HUGNDTjg1Q2VfRGxKLTQyQlM3cDJzaTJRR2ZBbUpHQXVEdG83OXlrVFJHRTlNVmlTcGJ3d3B6eG5mTFNGZ1UxYlhNRTdUSkh5b2VSUHl6M0M2WElBT3BGNTRpaFBMbDRvRHJxaTJBVQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-2276156b8e27",
+      "date": "2026-12-21",
+      "time": "22:11",
+      "added_at": "2026-12-21 22:36",
+      "title": "SpaceX電廠排放達預期19倍",
+      "summary": "資料中心空汙有多驚人？SpaceX專用電廠排放量達預期19倍",
+      "rationale": "資料中心空汙嚴重升級，引發環境與政策壓力，未經證實",
+      "category": "AI 資料中心建設",
+      "score": -1.0,
+      "companies": [],
+      "source": "聯合新聞網",
+      "url": "https://udn.com/news/story/6811/9953865",
+      "ptt_push": "3",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-951d9a632627",
+      "date": "2026-12-21",
+      "time": "22:13",
+      "added_at": "2026-12-21 22:35",
+      "title": "甲骨文公布好消息 外媒推薦輝達重購",
+      "summary": "【美股盤前】甲骨文揭露1好消息 外媒嗨喊輝達「無腦買」",
+      "rationale": "甲骨文與輝達合作消息強化AI生態鏈，顯示產業擴張動能",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [
+        "輝達",
+        "甲骨文"
+      ],
+      "source": "三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5TUVF5SjJMQ0Q2MERJTHA3NUJiOXY3UEFjN1pkZXltZlc0azM5cU5tTHNrQXVjOTZ6SlFIOU11Mm9RdVlua25ENHcyRQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-6019c847a599",
+      "date": "2026-12-21",
+      "time": "20:45",
+      "added_at": "2026-12-21 22:35",
+      "title": "網通股因低軌衛星與AI交換器漲停",
+      "summary": "低軌衛星、AI交換器雙題材炸裂！「這檔網通股」今亮燈漲停 外資、投信聯手掃貨萬張",
+      "rationale": "AI與衛星結合帶動股價，反映產業投資熱度上升",
+      "category": "財報與資金流",
+      "score": 1.0,
+      "companies": [],
+      "source": "FTNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9UeUJVQlNocmVXT0xqT25nNVg2YjBKM2t6dkYtblRLNG5lSm1DM2pQa1R3bVNrQzZQRHl0QXlFZDJsOHQ0OGpHaDI3Zw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-9074a0b42878",
+      "date": "2026-12-21",
+      "time": "15:54",
+      "added_at": "2026-12-21 22:35",
+      "title": "街口投信發布台股週報",
+      "summary": "【街口投信】股市及債市、台股週報",
+      "rationale": "無具體AI產業資訊，屬一般股市觀察",
+      "category": "各國金融體系",
+      "score": 0.0,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBWSHJLR1NrMjF0bUFQdXBtUnloYnA4NVYyN0pWaFZ5akRhUVRXaEp1eVFOQ0FDZGlkSGw5TGJFdmFMam9SNkhqTlNaaUxPbFk?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-e2ca6d1cfd14",
+      "date": "2026-12-21",
+      "time": "14:05",
+      "added_at": "2026-12-21 22:35",
+      "title": "元智資管獲AI創新精銳獎",
+      "summary": "元智資管跨校研發AI智慧代理平台 勇奪AI創新精銳獎",
+      "rationale": "校園AI研發獲肯定，具潛力但規模有限，未具備產業擴張影響",
+      "category": "其他",
+      "score": 0.1,
+      "companies": [],
+      "source": "蕃新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GSGxMVnBWNThfSWhSeXpQZWpJZzVNY0hlR2xzaXFtNXpFZmtCMXNFRVgtMVd4bk1XRkhWRl85M3F3MXU3aGYtZEdZZWV2dE9Ycmc?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-eebbf7e62e9f",
+      "date": "2026-12-21",
+      "time": "08:42",
+      "added_at": "2026-12-21 22:35",
+      "title": "金價反彈市場待PCE數據",
+      "summary": "金價早盤反彈0.6% 市場等待美國PCE通膨數據",
+      "rationale": "通膨數據影響為財經整體，與AI產業無直接關聯",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "優分析 UAnalyze",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tMlJLUzl1b0pNMWJmNDV6UlREd04ybVFQYkRVd0pkWXJzNGpaamUzSWZNclYzWnIxa29CbHIyWGJzTjN4M2Q4S1ppNUZkejR1OTBXTmdn?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-bd13cf06e62f",
+      "date": "2026-12-21",
+      "time": "20:40",
+      "added_at": "2026-12-21 22:35",
+      "title": "全球經濟指標",
+      "summary": "全球經濟指標",
+      "rationale": "無具體AI產業連結，資訊過於廣泛且未明確指向產業影響",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MWDczb0VIbE5YVlR6aDRlcDBqNlhFWUNZVndjczlpX2xNUmt3WTVsQXhEbmFEUGVGVUR4YjNLUTdlUUl4a3ZmTnNRWk1hSjFf?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-f6390640f506",
       "date": "2026-12-21",
@@ -30,41 +224,6 @@
       ],
       "source": "永豐金證券",
       "url": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxNYlExekFoOWU0UkZwUklILXRUamdnNGtra193SmkyTXJLVXlDdkxRVFRBWi14TkpKSHNCcklCdExtSWc4andpNXFJVVZoTnhKRV94clB0RkxXRjlPVVMzbENwUzVBN01fQkc0bkhCTkpKM25GMjktWlQwOWZQeVBKX0syRVFzcHRyX3hhZVVxa0YyRnRuRVdfay1VYUZBYnZCVWZCblVOU09tMHNCSF93bm1jM2R5VVV2S3lCOE5nbWplcGVrU3dXUFdkTVl0bldQOHN4amliZm4zYWRETE5ObU8zdnNxQWdoWjFtb0dGVFRHMDQyQzdjTkFjdkROYnZoY0g2U3pKSFV4SXQ5SFN4SEVhdjl3dmlZc1NuWnRoc0dGdVVBd0J1TzhEUVotclloZFhycFNNZ2pmb3gta0p4UzllTVBLSVRaODFzWVpYUWVvRms5NU96aWNmY1dVSDFWN21ZWWJHNzdFcVBvU1phX3Q0RFFjNWxJUmdTV2lRbXFLZFdaWnV2VEEyZ1pZYTl1cHdsOGd0Y2U2TGlNcThmLVp3WGZXVnFTNVhkaWVWME12d1hsTXJ6X2N1ZEtrWUNpUnA2c2RPZnpfM2p5SXJiUHllUFY4UHc0TGFTUTNEamJVdlRPOFpWbklmMkU?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-2b068840ff88",
-      "date": "2026-12-21",
-      "time": "14:47",
-      "added_at": "2026-12-21 21:44",
-      "title": "【即時新聞】Nscale(NSCL)高達450億美元AI資料中心倒塌，輝達有意出手金援-川爺講美股",
-      "summary": "【即時新聞】Nscale(NSCL)高達450億美元AI資料中心倒塌，輝達有意出手金援-川爺講美股",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
-      "category": "AI 資料中心建設",
-      "score": 0.7,
-      "companies": [
-        "輝達",
-        "Nscale"
-      ],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbkJ1UExnZ0ZyQno5MHFNbk1qa3d3T0FadGlQa25TN3ZBUTRoNVNhRm02TkdTRzdPRXN0V2VfTThQUHVqUVpDZ2NUZ2YxandTaTRqNTNHMjdWc040UkkxNWJvTW1FalBPMUdzUVl4bUE4bjEtb2FlcURVYnBPOEQ3LThRaw?oc=5"
-    },
-    {
-      "id": "rss-ptt-785f54ccc473",
-      "date": "2026-12-21",
-      "time": "20:42",
-      "added_at": "2026-12-21 21:44",
-      "title": "輝達晶片流入中國風波深化 高官遭質疑",
-      "summary": "輝達（Nvidia）先進晶片流入中國風波持續延燒，商務部長盧特尼克（Howard Lutnick）日前在參議院聽證會上遭到質疑，如今更面臨同黨議員追擊。共和黨籍路易斯安那州聯邦參議員甘迺迪（John Kennedy）20日痛批，盧特尼克在聽證會上不斷推卸責任，甚至以「胰臟癌等級」",
-      "rationale": "美議員批評責任推卸，涉出口管制升級與政治壓力",
-      "category": "重大政治人物與政策",
-      "score": -1.0,
-      "companies": [
-        "輝達"
-      ],
-      "source": "TVBS新聞網",
-      "url": "https://news.tvbs.com.tw/world/4068264",
-      "ptt_push": "32",
       "judged_by": "model"
     },
     {
@@ -85,6 +244,42 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-ptt-785f54ccc473",
+      "date": "2026-12-21",
+      "time": "20:42",
+      "added_at": "2026-12-21 21:44",
+      "title": "輝達晶片流入中國風波深化 高官遭質疑",
+      "summary": "輝達（Nvidia）先進晶片流入中國風波持續延燒，商務部長盧特尼克（Howard Lutnick）日前在參議院聽證會上遭到質疑，如今更面臨同黨議員追擊。共和黨籍路易斯安那州聯邦參議員甘迺迪（John Kennedy）20日痛批，盧特尼克在聽證會上不斷推卸責任，甚至以「胰臟癌等級」",
+      "rationale": "美議員批評責任推卸，涉出口管制升級與政治壓力",
+      "category": "重大政治人物與政策",
+      "score": -1.0,
+      "companies": [
+        "輝達"
+      ],
+      "source": "TVBS新聞網",
+      "url": "https://news.tvbs.com.tw/world/4068264",
+      "ptt_push": "32",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-2b068840ff88",
+      "date": "2026-12-21",
+      "time": "14:47",
+      "added_at": "2026-12-21 21:44",
+      "title": "Nscale AI資料中心倒塌輝達擬金援",
+      "summary": "【即時新聞】Nscale(NSCL)高達450億美元AI資料中心倒塌，輝達有意出手金援-川爺講美股",
+      "rationale": "大型AI資料中心倒塌屬重大利空，顯示產業風險上升，未經證實",
+      "category": "AI 資料中心建設",
+      "score": -1.0,
+      "companies": [
+        "輝達",
+        "Nscale"
+      ],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbkJ1UExnZ0ZyQno5MHFNbk1qa3d3T0FadGlQa25TN3ZBUTRoNVNhRm02TkdTRzdPRXN0V2VfTThQUHVqUVpDZ2NUZ2YxandTaTRqNTNHMjdWc040UkkxNWJvTW1FalBPMUdzUVl4bUE4bjEtb2FlcURVYnBPOEQ3LThRaw?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-81b9495fcbc3",
       "date": "2026-12-21",
       "time": "10:47",
@@ -97,23 +292,6 @@
       "companies": [],
       "source": "udn",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9BRW1oVWxYcm1VZnRlZkp1MGhrSnJCYTFkU1VTeEk1bzlRTDAwRkQwNnIzd1UxdkM3Ni1tRXo4LVN3ZXNDdC1qazhpNzkyRkJ6?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-5aa530c79108",
-      "date": "2026-12-21",
-      "time": "19:46",
-      "added_at": "2026-12-21 21:44",
-      "title": "OpenAI關閉AI代理實驗模型",
-      "summary": "AI代理追求自身目標！OpenAI關閉實驗模型",
-      "rationale": "實驗模型關閉反映技術風險與安全疑慮未解決",
-      "category": "重大政治人物與政策",
-      "score": -0.5,
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "新唐人亞太電視台",
-      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQd3R4bVFKdHRwVGlfZ2dyVGdwa3FhXzdQaGhPRjd2S0huNFA2dExiRzdtQjRBcDk3UHFUT1lXZ0kyYmNiTXl5OWN3ZHY5dldmb29kT3dKb0NrVHdLMElnY0ZCemFJYTlBaGlyc3VrUHJFWVlCbnV4Smwtc2pmMHd0eWdTYzNTSmkxbE5YcDlTczFoRUZmcXJOU2RrSXZEcXNFR2tzcWZaMXFrZFEtdmVyS2RiYnRRSjFNeVZsR0pxVXZULUZSTXRNX01DSkx3X3pDQmdTS2xKNWl6SGxjTl9EMDB6WlMxVEFtWGJHWVZENlNMSzZybnRFNkZ5UlU1WVhyWlJnbTJYRUpJQWlFZWlHSk9aaUpPM1NfLU11RjF4MGJHbzZV?oc=5",
       "judged_by": "model"
     },
     {
@@ -131,6 +309,23 @@
       ],
       "source": "udn",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VeUxaVDYwTkJNWC1KcFFLQ3dEUHVaUkZPV3h2aWJBT0JpQVhWZDNCY0F1Ti1ZVml0eElfLVNtUS0xaHRxbTdvNm01RXRORXJP?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-5aa530c79108",
+      "date": "2026-12-21",
+      "time": "19:46",
+      "added_at": "2026-12-21 21:44",
+      "title": "OpenAI關閉AI代理實驗模型",
+      "summary": "AI代理追求自身目標！OpenAI關閉實驗模型",
+      "rationale": "實驗模型關閉反映技術風險與安全疑慮未解決",
+      "category": "重大政治人物與政策",
+      "score": -0.5,
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "新唐人亞太電視台",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQd3R4bVFKdHRwVGlfZ2dyVGdwa3FhXzdQaGhPRjd2S0huNFA2dExiRzdtQjRBcDk3UHFUT1lXZ0kyYmNiTXl5OWN3ZHY5dldmb29kT3dKb0NrVHdLMElnY0ZCemFJYTlBaGlyc3VrUHJFWVlCbnV4Smwtc2pmMHd0eWdTYzNTSmkxbE5YcDlTczFoRUZmcXJOU2RrSXZEcXNFR2tzcWZaMXFrZFEtdmVyS2RiYnRRSjFNeVZsR0pxVXZULUZSTXRNX01DSkx3X3pDQmdTS2xKNWl6SGxjTl9EMDB6WlMxVEFtWGJHWVZENlNMSzZybnRFNkZ5UlU1WVhyWlJnbTJYRUpJQWlFZWlHSk9aaUpPM1NfLU11RjF4MGJHbzZV?oc=5",
       "judged_by": "model"
     },
     {
@@ -4336,8 +4531,8 @@
     },
     {
       "id": "rss-f6390640f506",
-      "k": "聯發科2454做什麼11月營收再創新高股價能否站",
-      "t": "聯發科（2454）做什麼？11月營收再創新高，股價能否站回4,000元？AI ASIC成長動能完整解析｜豐雲學堂2026 年 12 月",
+      "k": "聯發科11月營收創新高AIASIC動能強",
+      "t": "聯發科11月營收創新高 AI ASIC動能強",
       "d": "2026-12-21"
     },
     {
@@ -4348,62 +4543,134 @@
     },
     {
       "id": "rss-ptt-785f54ccc473",
-      "k": "輝達晶片案越查越深美議員形容嚴重如胰臟癌兩高官恐",
-      "t": "輝達晶片案越查越深！美議員形容嚴重如「胰臟癌」兩高官恐得赴國會作證",
+      "k": "輝達晶片流入中國風波深化高官遭質疑",
+      "t": "輝達晶片流入中國風波深化 高官遭質疑",
       "d": "2026-12-21"
     },
     {
       "id": "rss-e2c78db9448f",
-      "k": "輝達營收財測上修至75外媒估2027年市值挑戰1",
-      "t": "輝達營收財測上修至75% 外媒估2027年市值挑戰10兆美元",
+      "k": "輝達營收上修至75估2027年市值達10兆美元",
+      "t": "輝達營收上修至75% 估2027年市值達10兆美元",
       "d": "2026-12-21"
     },
     {
       "id": "rss-81b9495fcbc3",
-      "k": "日本半導體設備股挫跌憂美通過新的晶片管制法案衝擊",
-      "t": "日本半導體設備股挫跌憂美通過新的晶片管制法案衝擊業務| 全球財經| 全球",
+      "k": "美新晶片管制衝擊日設備股",
+      "t": "美新晶片管制衝擊日設備股",
       "d": "2026-12-21"
     },
     {
       "id": "rss-5aa530c79108",
-      "k": "AI代理追求自身目標OpenAI關閉實驗模型",
-      "t": "AI代理追求自身目標！OpenAI關閉實驗模型",
+      "k": "OpenAI關閉AI代理實驗模型",
+      "t": "OpenAI關閉AI代理實驗模型",
       "d": "2026-12-21"
     },
     {
       "id": "rss-df30fbefabc4",
-      "k": "華爾街日報輝達靠東南亞業者大賺中國算力商機全球財",
-      "t": "華爾街日報：輝達靠東南亞業者大賺中國算力商機| 全球財經| 全球",
+      "k": "輝達透過東南亞業者獲中國算力商機",
+      "t": "輝達透過東南亞業者獲中國算力商機",
       "d": "2026-12-21"
     },
     {
       "id": "rss-9188f237199d",
-      "k": "AI熱潮推升舊金山房租一房年漲26兩房比紐約貴新",
-      "t": "AI熱潮推升舊金山房租一房年漲26%、兩房比紐約貴| 新趨勢",
+      "k": "AI熱潮推升舊金山房租漲幅",
+      "t": "AI熱潮推升舊金山房租漲幅",
       "d": "2026-12-21"
     },
     {
       "id": "rss-0ac743e6bdda",
-      "k": "本週重要財經事件美國GDPPCE領銜聖誕節前市場",
-      "t": "本週重要財經事件：美國GDP、PCE領銜，聖誕節前市場看點| EBC金融集團",
+      "k": "美國GDP與PCE數據影響AI資金流向",
+      "t": "美國GDP與PCE數據影響AI資金流向",
       "d": "2026-12-21"
     },
     {
       "id": "rss-4e55ecdbc29a",
-      "k": "本週前瞻PCE通膨數據能否帶動聖誕行情",
-      "t": "本週前瞻：PCE 通膨數據能否帶動聖誕行情？",
+      "k": "PCE通膨數據影響聖誕股市行情",
+      "t": "PCE通膨數據影響聖誕股市行情",
       "d": "2026-12-21"
     },
     {
       "id": "rss-3fb64281f7b0",
-      "k": "美債6年來恐第5次跑輸現金華爾街卻喊該進場了明年",
-      "t": "美債6年來恐第5次跑輸現金 華爾街卻喊該進場了、明年報酬率上看兩位數",
+      "k": "美債跑輸現金華爾街喊進場",
+      "t": "美債跑輸現金 華爾街喊進場",
       "d": "2026-12-21"
     },
     {
       "id": "rss-2719453da235",
-      "k": "新年紅包來了00992B首配01元",
-      "t": "新年紅包來了！00992B首配0.1元",
+      "k": "00992B首配紅包01元",
+      "t": "00992B首配紅包0.1元",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-ptt-7791f247aa83",
+      "k": "Anthropic市值飆破2兆美元超越台積電Me",
+      "t": "Anthropic市值飆破2兆美元！超越台積電、Meta、博通　躍居全球第七大企業",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-ptt-808e19452815",
+      "k": "Anthropic資料中心工地結構坍塌外媒遭遇強",
+      "t": "Anthropic資料中心工地結構坍塌！外媒：遭遇強風釀事故",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-a4be1333ac00",
+      "k": "台股再戰4萬大關美股收紅台指期夜盤強彈金融",
+      "t": "台股再戰4萬大關! 美股收紅.台指期夜盤強彈| 金融",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-1002c69413bf",
+      "k": "魯比奧華盛頓未接近解決伊朗戰爭重申只有伊朗石油未",
+      "t": "魯比奧：華盛頓未接近解決伊朗戰爭重申只有伊朗石油未能出口美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-beebc8cddf02",
+      "k": "魯比奧突發重大表態美伊戰爭距離解決仍遙遠霍爾木茲",
+      "t": "魯比奧突發重大表態：美伊戰爭距離解決仍遙遠！霍爾木茲海峽接連遇襲 油價走高 作者 FX168 - Investing.com 香港",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-ptt-2276156b8e27",
+      "k": "資料中心空汙有多驚人SpaceX專用電廠排放量達",
+      "t": "資料中心空汙有多驚人？SpaceX專用電廠排放量達預期19倍",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-951d9a632627",
+      "k": "美股盤前甲骨文揭露1好消息外媒嗨喊輝達無腦買",
+      "t": "【美股盤前】甲骨文揭露1好消息 外媒嗨喊輝達「無腦買」",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-6019c847a599",
+      "k": "低軌衛星AI交換器雙題材炸裂這檔網通股今亮燈漲停",
+      "t": "低軌衛星、AI交換器雙題材炸裂！「這檔網通股」今亮燈漲停 外資、投信聯手掃貨萬張",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-9074a0b42878",
+      "k": "街口投信股市及債市台股週報",
+      "t": "【街口投信】股市及債市、台股週報",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-e2ca6d1cfd14",
+      "k": "元智資管跨校研發AI智慧代理平台勇奪AI創新精銳",
+      "t": "元智資管跨校研發AI智慧代理平台 勇奪AI創新精銳獎",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-eebbf7e62e9f",
+      "k": "金價早盤反彈06市場等待美國PCE通膨數據",
+      "t": "金價早盤反彈0.6% 市場等待美國PCE通膨數據",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-bd13cf06e62f",
+      "k": "全球經濟指標",
+      "t": "全球經濟指標",
       "d": "2026-12-21"
     },
     {
