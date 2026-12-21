@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-21 12:44",
+  "updated_at": "2026-12-21 13:47",
   "range": {
     "start": "2026/12/17",
     "end": "2026/12/21"
   },
-  "headline": "台積電受外資重視，AI供應鏈面臨美管制壓力，市場信心部分回穩",
+  "headline": "台股受關稅與晶片管制衝擊，AI相關資金流動顯著，市場呈現分化。",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,69 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-30dbd254b397",
+      "date": "2026-12-21",
+      "time": "12:32",
+      "added_at": "2026-12-21 13:46",
+      "title": "台股重挫創歷史 市場受關稅戰爭衝擊",
+      "summary": "台股盤中狂瀉3737點創歷史！歷次重挫原因整理 美股、關稅與戰爭如何衝擊市場",
+      "rationale": "台股重挫反映市場恐慌，可能波及AI相關股價，屬系統性利空",
+      "category": "重大政治人物與政策",
+      "score": -1.0,
+      "companies": [],
+      "source": "maygoddejia.com.tw",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA2REw3T2NkM1ZtTVJkai1VVm1vc3ZNOXUtTVBjdk4wWXpQbkNoZGxOYzBFVllUeThvOE4wdXRsdmJOVlkxNmd2N0NlZw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-07f7988c1317",
+      "date": "2026-12-21",
+      "time": "12:32",
+      "added_at": "2026-12-21 13:46",
+      "title": "台股狂漲新台幣升值 外資買超",
+      "summary": "股匯雙漲！台股今早跳空大漲，目前盤中漲點超過千點，新台幣兌美元匯率同步走升，中午暫時收在33.057元、升值4.8分，台北外匯經紀公司成交量7.07億美元。. 全球「超級央行週」上週落幕，儘管台灣央行睽違近3年再度升息半碼，但新台幣匯價仍連續三週收黑。不過，外資上週五轉為買超台股",
+      "rationale": "外資買超顯示資金流入，有利AI相關股價表現，短期利多",
+      "category": "各國金融體系",
+      "score": 0.3,
+      "companies": [],
+      "source": "自由財經",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5679198",
+      "ptt_push": "30",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-1d9b9fb44b7e",
+      "date": "2026-12-21",
+      "time": "07:11",
+      "added_at": "2026-12-21 13:46",
+      "title": "美參院通過晶片管制 黃仁勳被點名",
+      "summary": "美參院通過晶片管制方案 黃仁勳直接被點名 | NOWNEWS今日新聞",
+      "rationale": "晶片管制升級直接增加AI產業出口風險，未經證實但政策壓力明顯",
+      "category": "財報與資金流",
+      "score": -1.5,
+      "companies": [],
+      "source": "LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UaGRUVnFjQmN1MWJxc3V1NTA4Tk9wdkNidzl2M3F4Y2stekZpTjZvemlBWEtJeDVwaTZsM2lwd3hxaklmN083dnVtZnprakNxaTgzc3VB?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-c7b424a94526",
+      "date": "2026-12-21",
+      "time": "12:36",
+      "added_at": "2026-12-21 13:46",
+      "title": "美光業績超預期 HBM制約DRAM供應",
+      "summary": "《大行》大和：美光(MU.US)首季業績勝預期HBM將持續制約DRAM供應財經新聞Financial News",
+      "rationale": "HBM供應制約反映DRAM市場緊張，但未直接觸及AI核心需求，影響有限",
+      "category": "重大政治人物與政策",
+      "score": 0.1,
+      "companies": [
+        "美光"
+      ],
+      "source": "AAstocks",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOXVONEZPUzhwQ0lINFZmbG1UN2ZCX2k3MzNTQ09XYnllVm9VdjhzZkZZZzFrTEtMaFI3Q2tvTXJpU1M5bHJsMVV6VTFSaGlQN2tGZ2ZSbW1ObF9NSm80RmVIYTF0VXN2UDJKeWtNa1JfZ1JMVGo4czhidFpud1JJMVRXNF94dw?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-4ec37e09dd8f",
       "date": "2026-12-21",
@@ -1168,36 +1231,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-00aa6bf1e808",
-      "date": "2026-12-19",
-      "time": "22:06",
-      "added_at": "2026-12-20 04:32",
-      "title": "AI通膨壓縮全球債市",
-      "summary": "AI通膨與美債占GDP破100%夾擊 全球債市2027年恐成最大風險",
-      "rationale": "AI通膨加劇財政壓力，引發債市風險，未經證實",
-      "category": "統計數據",
-      "score": -1.0,
-      "companies": [],
-      "source": "VOCO News",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54Z1BwWGFyOXhybmg2UlVLMTJDVFl4bkJYb0wtTDh0dGdfUlNXZ1F0ZFN3UmhkSTRJbm5iRzdSeDFRbTZYRC02YmNuSXJQYW5GblJfX1BYSHdFbFAwcXhvRHlVYWlIVWVNTjNCWVE5WS1wczBqU0l3?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-2b4523cb729c",
-      "date": "2026-12-19",
-      "time": "21:57",
-      "added_at": "2026-12-20 01:04",
-      "title": "全球債市動盪威脅AI產業資金",
-      "summary": "AI通膨＋高赤字＋戰火夾擊 2027全球債市動盪恐成最大風險",
-      "rationale": "高赤字與戰火導致債市動盪，增加企業融資成本，未經證實",
-      "category": "重大政治人物與政策",
-      "score": -1.0,
-      "companies": [],
-      "source": "自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PLXNzczNsQzNqUFpFMVAyaEsxTXlfNS1FNUZxazZOWlFTbnZqRDVpVUktOVZ4N1MxWkEwMlFIcTVjSUdJbEhwdk1QQkVJV2lFcmZ5U0RzNG8?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-f36998946bf6",
       "date": "2026-12-19",
       "time": "12:07",
@@ -2171,21 +2204,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-7b20b7533a2e",
-      "date": "2026-12-18",
-      "time": "11:48",
-      "added_at": "2026-12-18 14:12",
-      "title": "AI泡沫破滅引發市場憂慮",
-      "summary": "AI泡沫破滅之日3／AI若讓經濟衰退、市場暴跌 各國央行能再出面救火嗎？",
-      "rationale": "AI導致經濟衰退風險上升，引發市場恐慌與利空情緒",
-      "category": "各國金融體系",
-      "score": -1.5,
-      "companies": [],
-      "source": "經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpUWVvblUwemo5ako0UzlXNzlWZGFxLTZSQkJHN1YyRHBBRlhMM2dwMG1EM3FQRE53cVlGUTIyaUNmeFZpMmhqblJrcFpXOW53Nm4wMXFDZUIycFJSYUk4T2d30gFiQVVfeXFMUGlRZW9uVTB6ajlqSjRTOVc3OVZkYXEtNlJCQkc3VjJEcEFGWEwzZ3AwbUQzcVBETndxWUZRMjJpQ2Z4VmkyaGpuUmtwWlc5bnc2bjAxcUNlQjJwUlJhSThPZ3c?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-fe74079c2dc7",
       "date": "2026-12-18",
       "time": "08:40",
@@ -2253,21 +2271,6 @@
       "companies": [],
       "source": "FTNN 新聞網",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zMzBPN0V2SmRYQ1ltSGJJT3BaVWJaWWY4NmdSYmFjM1U2a2RFOEd5YkZoQ01KT1VjWHJNNFZWYzlVdU5pa3RDMHcyWQ?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-821eade76faf",
-      "date": "2026-12-18",
-      "time": "06:40",
-      "added_at": "2026-12-18 13:27",
-      "title": "科技股反彈半導體暴漲15%",
-      "summary": "12月18日財經早餐：科技股反彈，半導體兩日暴漲15%，美元跳水、黃金重返3700附近，油價因中東警報飆升",
-      "rationale": "半導體股兩日暴漲反映市場對AI相關技術需求看多",
-      "category": "重大政治人物與政策",
-      "score": 1.5,
-      "companies": [],
-      "source": "富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRnBGZnNuNUZUOVhhZDA3VFhtTXhyVm10MFdRTnYwOHdpZXE2ZFJKdFB1bGlEVnVLZUd2V3JEZkp4alpNYV94REtxazJZOXZyRzJkTDJ0OXpNd09TdWx1LTFSM2VpbWN6QVhwMGljVmhDZGhudTRHOE0wQXE4ZXBnQ3BvUmdPandKclpLZWlXcG9EdGhlN0lwZzJwaG9JeUZtTTB4WS1CLThTSV90VDVHdWhaZDlfZw?oc=5",
       "judged_by": "model"
     },
     {
@@ -3309,69 +3312,69 @@
   ],
   "stance": {
     "tw": {
-      "label": "中性偏多",
-      "text": "外資持續買入台積電與AI相關股，台積電探討3D DRAM新商機，顯示技術布局仍具吸引力。"
+      "label": "中性偏空",
+      "text": "台股受關稅戰與晶片管制影響，短期走勢偏弱，但AI資金流入提供部分支撐。"
     },
     "us": {
       "label": "利空",
-      "text": "多項AI晶片出口管制法案通過，美國對台積電與相關供應鏈施壓，影響產業信心與資金流動。"
+      "text": "美通過強力晶片管制與AI出口法案，直接壓制台灣供應鏈利潤與投資信心。"
     }
   },
   "market": {
     "gold": {
-      "value": 3677.6,
+      "value": 3672.3,
       "unit": "美元／盎司",
-      "change7d": -1.62,
+      "change7d": -1.76,
       "series": [
         3738.1,
         3638.8,
         3734.6,
         3677.9,
-        3677.6
+        3672.3
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-21 12:44（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-21 13:47（台北時間）。"
     },
     "fx": {
-      "value": 33.039,
+      "value": 33.044,
       "unit": "新台幣／美元",
-      "change7d": -0.05,
+      "change7d": -0.03,
       "series": [
         33.055,
         33.104,
         33.067,
         33.099,
-        33.039
+        33.044
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-21 12:44（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-21 13:47（台北時間）。"
     }
   },
   "sectors": [
     {
       "name": "輝達",
       "stance": "偏空",
-      "text": "遭美強化管制，晶片出口受限，影響全球AI供應鏈與訂單。"
+      "text": "遭美管制與晶片走私風暴影響，市場信心受挫。"
     },
     {
       "name": "台積電",
-      "stance": "偏多",
-      "text": "外資重視其技術地位，探討3D DRAM新商機，資金持續流入。"
+      "stance": "相對偏多",
+      "text": "探討3D DRAM新商機，外資持續重視其AI供應鏈地位。"
     },
     {
       "name": "聯發科／博通",
       "stance": "中性",
-      "text": "未見直接政策或財報影響，市場關注度穩定。"
+      "text": "未見重大政策或財報影響，市場關注度穩定。"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "中性偏空",
-      "text": "受美中AI半導體僵局影響，算力需求與供應面面臨壓力。"
+      "text": "AI晶片管制擴大，影響其算力供應與合作條件。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
-      "stance": "相對偏多",
-      "text": "台積電與AI相關股獲外資重購，資金流動正面。"
+      "stance": "偏多",
+      "text": "AI募資熱潮與資金流入，推動相關基金表現。"
     },
     {
       "name": "台灣中小型基金",
@@ -3380,24 +3383,24 @@
     },
     {
       "name": "資安基金／ETF",
-      "stance": "偏多",
-      "text": "中國AI駭客工具引發全球攻擊，資安需求上升。"
+      "stance": "中性",
+      "text": "無直接事件觸發，未見明顯資金流向變化。"
     },
     {
       "name": "高股息基金／ETF",
-      "stance": "中性",
-      "text": "市場升息壓力增加，股息吸引力受資金流動影響。"
+      "stance": "中性偏多",
+      "text": "市場反彈中，部分資金流入具備穩定性。"
     }
   ],
   "watchlist": [
-    "台積電3D DRAM新商機是否取得實際訂單，將影響長期成長性。",
-    "美國AI晶片出口管制對台灣供應鏈的實際執行與替代方案。",
-    "OpenAI融資條件收緊，是否反映AI硬體市場資金需求轉弱。",
-    "中國AI駭客攻擊擴大，是否引發全球銀行資安投資增加。",
-    "外資對台灣科技股持續買盤，反映資金配置趨勢是否穩定。"
+    "美通過晶片管制法案對台廠影響持續擴大，需觀察實際供應鏈調整。",
+    "台股受關稅與市場情緒衝擊，外資買超動能是否能延續。",
+    "AI募資降溫與融資條件收緊，反映產業資金環境轉趨緊縮。",
+    "台積電3D DRAM新商機若落地，將為半導體提供新成長點。",
+    "OpenAI與台灣晶片合作進展，可能影響AI硬體供應鏈結構。"
   ],
-  "market_updated_at": "2026-12-21 12:44",
-  "overview_updated_at": "2026-12-21 12:47",
+  "market_updated_at": "2026-12-21 13:47",
+  "overview_updated_at": "2026-12-21 13:53",
   "morning_report": {
     "date": "2026-12-21",
     "updated_at": "2026-12-21 07:50",
@@ -3493,7 +3496,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-21 12:44",
+    "updated_at": "2026-12-21 13:47",
     "date": "2026-12-17",
     "prev_days": 5,
     "history": [
@@ -3981,9 +3984,9 @@
     "verdict": "資金由玻璃陶瓷、其他電子、塑膠流出，轉向半導體、電腦週邊、電子通路；半導體成交占比升至 38.15%，較前5日平均增加 1.52 個百分點。",
     "source_label": "證交所類股成交量值（12/17 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-21 12:44",
+  "sector_rotation_updated_at": "2026-12-21 13:47",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-21 12:44",
+    "updated_at": "2026-12-21 13:47",
     "source_label": "12/18 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4020,7 +4023,7 @@
         "change": 1.0,
         "chg_pct": 0.17,
         "volume_lots": 64499,
-        "industry": "半導體"
+        "industry": null
       },
       {
         "code": "3037",
@@ -4108,7 +4111,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-21 12:44",
+  "tw_turnover_updated_at": "2026-12-21 13:47",
   "seen_events": [
     {
       "id": "rss-d12b835129ae",
@@ -4298,8 +4301,32 @@
     },
     {
       "id": "rss-4ec37e09dd8f",
-      "k": "AI引領台股大市值新時代估值回歸基本面龍頭企業成",
-      "t": "AI引領台股大市值新時代，估值回歸基本面、龍頭企業成布局關鍵 | 張小燕 | 品味生活",
+      "k": "AI引領台股大市值新時代龍頭企業成關鍵",
+      "t": "AI引領台股大市值新時代龍頭企業成關鍵",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-30dbd254b397",
+      "k": "台股盤中狂瀉3737點創歷史歷次重挫原因整理美股",
+      "t": "台股盤中狂瀉3737點創歷史！歷次重挫原因整理 美股、關稅與戰爭如何衝擊市場",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-ptt-07f7988c1317",
+      "k": "股匯雙漲台股狂奔千點新台幣暫收33057元",
+      "t": "股匯雙漲！台股狂奔千點 新台幣暫收33.057元",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-1d9b9fb44b7e",
+      "k": "美參院通過晶片管制方案黃仁勳直接被點名NOWNE",
+      "t": "美參院通過晶片管制方案 黃仁勳直接被點名 | NOWNEWS今日新聞",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-c7b424a94526",
+      "k": "大行大和美光MUUS首季業績勝預期HBM將持續制",
+      "t": "《大行》大和：美光(MU.US)首季業績勝預期HBM將持續制約DRAM供應財經新聞Financial News",
       "d": "2026-12-21"
     },
     {
@@ -4712,14 +4739,14 @@
     },
     {
       "id": "rss-051a7f14e01b",
-      "k": "台積電純晶圓代工市占衝近七成2025年營收突破3",
-      "t": "台積電純晶圓代工市占衝近七成 2025年營收突破3.8兆元 - 商傳媒",
+      "k": "台積電純晶圓市占近七成2025營收破38兆元",
+      "t": "台積電純晶圓市占近七成2025營收破3.8兆元",
       "d": "2026-12-20"
     },
     {
       "id": "rss-36679fdcc27a",
-      "k": "輝達AI大單助攻這大廠11月獲利狂飆5516目標",
-      "t": "輝達AI大單助攻！「這大廠」11月獲利狂飆5516% 目標價曝光",
+      "k": "輝達AI大單助大廠獲利飆升5516",
+      "t": "輝達AI大單助大廠獲利飆升5516%",
       "d": "2026-12-20"
     },
     {
