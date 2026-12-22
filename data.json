@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-23 01:19",
+  "updated_at": "2026-12-23 02:00",
   "range": {
     "start": "2026/12/19",
     "end": "2026/12/23"
   },
-  "headline": "AI晶片競爭加熱，輝達面臨多角攻擊，資安與電力瓶頸引發產業風險",
+  "headline": "美中晶片管制加嚴與AI競爭加劇，市場關注技術替代與資金流動。",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,23 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-32dd415d574c",
+      "date": "2026-12-23",
+      "time": "00:16",
+      "added_at": "2026-12-23 02:00",
+      "title": "美光財報曝光GPU過剩疑慮",
+      "summary": "美光財報與 GPU 過剩疑慮？｜The Circuit",
+      "rationale": "GPU過剩導致需求疲軟，未經證實",
+      "category": "財報與資金流",
+      "score": -0.6,
+      "companies": [
+        "美光"
+      ],
+      "source": "BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBmZVpQZXVGNEZod0hETEFFaGZYYXYxN3dOcG5SZXVVZXVONjRPaEFMcGdmVl9pNGEwcFFFTU1CS0s4N3pfUUluTjE1bFU3NnVOTjRvUXVCZUFPVWVVRVY1Wnltbw?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-24767211b853",
       "date": "2026-12-23",
@@ -30,35 +47,156 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-082cd975a34d",
+      "date": "2026-12-22",
+      "time": "16:10",
+      "added_at": "2026-12-23 02:00",
+      "title": "AI支出支撐全球成長",
+      "summary": "Trillion-dollar AI spending underpins one-quarter of global growth! Allianz: Is this a Minsky Moment?",
+      "rationale": "全球AI支出龐大，顯示強勁需求與成長動能",
+      "category": "財報與資金流",
+      "score": 1.5,
+      "companies": [],
+      "source": "富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLWw1ZGpqbTZNU0FLaWczUlZKSmhjbUNKeHZwWkEycWRyTkhtVlBSMVdfeFJoSFpaT2VVR2VmLXVNd29taDF2VUtwamxrQURCOE5ma3Y0Z3dweVZPeTdJYVdWVUloYjYwaTJlRmtzQ3E0ajgzci1fY005V2JXekpvX25BaEdacEIySm1aUHJ2eFpuWF9uNE5mRHE0QlR2MzlIZjRhOVdFZmE3VkRhTmc?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ff332064a85b",
+      "date": "2026-12-22",
+      "time": "19:52",
+      "added_at": "2026-12-23 02:00",
+      "title": "美國收緊AI晶片對華出口",
+      "summary": "美國國會收緊AI晶片對華出口：需了解哪些要點",
+      "rationale": "出口管制升級增加供應鏈風險與政治壓力",
+      "category": "財報與資金流",
+      "score": -1.0,
+      "companies": [],
+      "source": "华尔街日报中文网",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOOWZBUmVzcE9hLUhsSzFTSGRDYzdmLXlpZW1wTW1hUXBzUkZoUXZuVUZhNW0zb3J2UHNmcTZZVFRoTmVYdVlMejQ0RUNSakpNUkN2dWNDZ2hzRkdtVkdEZ3BkNE1RRFh2T0tfZEJLRXdTNU10TUFBWktNUWNjbXd3aDA5M3JtSlN4aWx5OHNfR09VREZSejhheVVtRXZMVjFMUWVkVXo5Vy1XZGdudDQxMVdkeEEzRHl4UVlpeTF3WldIcTlJQm9KamFnRVpsQ3JZbWtGdzEzSHlsZ3l3TFdVS0ROeTdydUN1MVhWTUtscHN6dU5hS0k4eVY1THotZXRqNEhpVENQbjhCeldQVXg3c0V4am5IWURZcFhDTk8tZXlLUHBHS1NWLUdlM1pUbmVGdk9FaVBn?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-405c0183be4f",
+      "date": "2026-12-22",
+      "time": "21:34",
+      "added_at": "2026-12-23 02:00",
+      "title": "債券免稅延至2036年",
+      "summary": "重大「利」多！公司債、金融債及債券ETF免證交稅 再延10年至2036年底",
+      "rationale": "金融負債成本降低，刺激投資與AI相關融資",
+      "category": "重大政治人物與政策",
+      "score": 0.8,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wWERzeUZyZGhXc25OSVNPbGZhaU5JazNhdVp2aFgzZ1FialJ4YnkybmZvakZOVEdzWlhyTjNOdlZpZnptbXVXdS1GaXhZb19saTlB?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-07660b7d8423",
+      "date": "2026-12-22",
+      "time": "10:05",
+      "added_at": "2026-12-23 02:00",
+      "title": "韓國評估完善股市交易限制",
+      "summary": "韓國財政部：隨時準備採取穩市場措施，將評估如何完善股票交易限制機制",
+      "rationale": "未涉及AI產業或相關股票具體影響，內容屬一般股市調控，無實質連結",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tRmJyQm1jLXB6NTh4ZDdaNjlWWHRaUUZKYy1YSVFjZWNiX1RKTnV6b21FZGwzck1RZGdlaDA1MHExMFEyV0FleXk3MTR6ZEk?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-d5cb1df37669",
+      "date": "2026-12-22",
+      "time": "12:49",
+      "added_at": "2026-12-23 02:00",
+      "title": "油價上漲關注中東風險",
+      "summary": "大宗商品綜述：油價漲 關註中東襲擊 倫銅升 美元弱而股市漲 金價跌",
+      "rationale": "能源價格上漲增加運輸成本，未經證實",
+      "category": "重大政治人物與政策",
+      "score": 0.1,
+      "companies": [],
+      "source": "風火輪傳媒有限公司",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMR3pkSFFyVmRlNlBmRVE4RE9MVEh5dTRoUUgyekMtdURsTUFRVXdiZGVUWFdfNDZKb0RtLWw5RHZwRlFFMUIycWY0NG9ka3p0OHF5c0VUWFV4SHR4QWppT0VVZVlpUjNrQzhlV1dJekQ0SEpQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-8b20147e0049",
+      "date": "2026-12-22",
+      "time": "13:48",
+      "added_at": "2026-12-23 02:00",
+      "title": "網銀OTP退場強化資安需求",
+      "summary": "網銀簡訊OTP明年退場！金管會強化防詐 本土資安廠搶商機",
+      "rationale": "網銀防詐強化提升資安需求，本土資安廠獲利潛力增加",
+      "category": "各國金融體系",
+      "score": 0.5,
+      "companies": [],
+      "source": "Newtalk新聞",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HVGFOZ0xKWmVYdmotUjFzUDdyVlVZX3FMczdKc3hZQ2JpNTFYWTVJRHpHanJLZDJ6RGZ0M1gtcTFWYnlRMmFFZE1lNmJrbFhmVWJJUG50bDFpc2M?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-efe0f976131d",
+      "date": "2026-12-22",
+      "time": "06:55",
+      "added_at": "2026-12-23 02:00",
+      "title": "美債利率升 科技股反彈",
+      "summary": "《美債》科技股強彈 10年債殖利率重返5% - 頭條新聞 - 新聞",
+      "rationale": "10年債殖利率回升增加科技股成本，但短期強彈反映市場對AI投資信心，未經證實",
+      "category": "各國金融體系",
+      "score": 0.1,
+      "companies": [],
+      "source": "MoneyDJ理財網",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWHkwbk1QZ1ZYbzV4Tjk1bjZmWFRBUHBwcENoX2dNWnRBbTFLUDdWbUh6YlNSQm9xVjMwclJvNTFWY3VEU2ROSHdHbV9XZmVEakl2SUs0M2tISFhsSDhVcWFzX3BhcS1vbm9uSGFfQzRQRURxaUVQR3VOT3p0SU9vN2hqWEtaOTlVV3RDYy1jd0NBQQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-6d484ce1a0fd",
+      "date": "2026-12-22",
+      "time": "18:19",
+      "added_at": "2026-12-23 02:00",
+      "title": "美債殖利率長居5%",
+      "summary": "美債殖利率明年恐長居5%！專家：股債配置思維變了、市場將有新領頭羊",
+      "rationale": "利率上升增加企業融資成本，利空AI投資",
+      "category": "各國金融體系",
+      "score": -0.5,
+      "companies": [],
+      "source": "Newtalk新聞",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByYkRhZUZ4Q2d6aUxnMWlpcGtxSER5T0R5UDl5WVZvX09oQTZEU05nMy1kT0lWUjZ5VWs5b0luRzJDTGtJM0ZqTnZ6Q1hTU2kyUHJpU2o4X1JBVHc?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-afe557483bc3",
+      "date": "2026-12-22",
+      "time": "23:34",
+      "added_at": "2026-12-23 02:00",
+      "title": "美元停滯通脹數據將至",
+      "summary": "美元漲勢停滯，美國 PCE 通脹數據將至，黃金重返3,600美元上方",
+      "rationale": "美元走弱可能降低科技企業成本，利多AI產業",
+      "category": "統計數據",
+      "score": 0.1,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQk51b0REeldTNmpzeWlpWVhmTlVZSFVjZ1pweEszcHBBdmJicWdzWUZqRmc4TWJSUGFGc3dFa05RQklXdmp1MzR4bTk5b0x2RHptUlFITmRSUW1qb2pwMTB4VHEwdmM1UlRpMmNuelVUaF9pZXdKbUxVWC0xM28tOUlDNXdROHpzZXhKaVBUcy1DU3g2cE14eHNaM2RWdlBHd0dZNmFfdV9lOGxZeUVVLThZaDZKNF94eFdpQjlERkRkX1NOR3dITFBIN09uUQ?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-ptt-46c44ca21476",
       "date": "2026-12-22",
       "time": "11:54",
       "added_at": "2026-12-23 01:19",
-      "title": "輝達收購Hugging Face案　華倫籲嚴審以利公平競爭",
+      "title": "華倫呼籲嚴審輝達收購Hugging Face",
       "summary": "美國參議員華倫今天呼籲司法部嚴審輝達收購Hugging Face案。她警告輝達此舉恐鞏固其AI晶片主導地位，不利競爭。Hugging Face執行長反駁，稱已向證管會提交中立承諾。. 路透社報導，民主黨聯邦參議員華倫（Elizabeth Warren）今天呼籲司法部「密切審查」輝",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "rationale": "收購案引發競爭憂慮，可能限制市場多元性，未經證實但影響產業公平競爭",
       "category": "重大政治人物與政策",
-      "score": -0.7,
+      "score": -0.8,
       "companies": [
         "輝達"
       ],
       "source": "中央社",
       "url": "https://www.cna.com.tw/news/afe/202612220080.aspx",
-      "ptt_push": "33"
-    },
-    {
-      "id": "rss-3d1d1d4044f5",
-      "date": "2026-12-22",
-      "time": "23:50",
-      "added_at": "2026-12-23 01:19",
-      "title": "晶片管制法打斷美股年末行情",
-      "summary": "[新聞] 美股早盤／晶片管制法打斷年末行情費半- 看板 Stock - 批踢踢實業坊",
-      "rationale": "晶片管制法升級增加產業供應風險，未經證實",
-      "category": "財報與資金流",
-      "score": -0.9,
-      "companies": [],
-      "source": "ptt.cc",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hd3U2ejFmU0FXZ0VPam5UZHZkUWl0XzFZZ2tUQ0ljcmpOWjJSQUplMGlxWWlWWTQzNV95ZU9xUXM4ZGVTTXhQT0FPaGZKVmU0cmlWOXRMV3V2WXR5eGswYTB3?oc=5",
+      "ptt_push": "33",
       "judged_by": "model"
     },
     {
@@ -93,6 +231,21 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-3d1d1d4044f5",
+      "date": "2026-12-22",
+      "time": "23:50",
+      "added_at": "2026-12-23 01:19",
+      "title": "晶片管制法打斷美股年末行情",
+      "summary": "[新聞] 美股早盤／晶片管制法打斷年末行情費半- 看板 Stock - 批踢踢實業坊",
+      "rationale": "晶片管制法升級增加產業供應風險，未經證實",
+      "category": "財報與資金流",
+      "score": -0.9,
+      "companies": [],
+      "source": "ptt.cc",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hd3U2ejFmU0FXZ0VPam5UZHZkUWl0XzFZZ2tUQ0ljcmpOWjJSQUplMGlxWWlWWTQzNV95ZU9xUXM4ZGVTTXhQT0FPaGZKVmU0cmlWOXRMV3V2WXR5eGswYTB3?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-650a43f36067",
       "date": "2026-12-22",
       "time": "19:00",
@@ -123,6 +276,22 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-ptt-e5963b1117eb",
+      "date": "2026-12-22",
+      "time": "21:29",
+      "added_at": "2026-12-23 01:19",
+      "title": "日本擬限境外存取高階算力 防軍用轉化",
+      "summary": "日本擬限境外存取資料中心高階算力 以防轉為軍事用途",
+      "rationale": "軍用用途風險升高，引發出口管制擴張與政治壓力",
+      "category": "AI 資料中心建設",
+      "score": -1.0,
+      "companies": [],
+      "source": "中時新聞網",
+      "url": "https://www.chinatimes.com/realtimenews/20261222004357-260408?chdtv",
+      "ptt_push": "4",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-b13af8b5ca07",
       "date": "2026-12-22",
       "time": "22:12",
@@ -150,22 +319,6 @@
       "companies": [],
       "source": "www.tmgm.com",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRHlDemY4RWE0RDR6THdEeFlGRGV6Z2VLRVJfNTBpRDlHYk1UdzZvcmdOQXk0aE9zNjBMREVFblJmeEg3cmVET1dqVzRYS2g1RnB2a05hbjduZTlkWnVSYUswR1d1ejN1MlVtR0otc29tRC10VkYycGJ4Q2NtLVljM3ZueGhMdGl6TzdIWXlXREtJUUhHS3VwTXlXZHZaT1dBdzY2b296bU8xSk5VR1ZNeU1pSEV1SERJUDZ5cmNCMA?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ptt-e5963b1117eb",
-      "date": "2026-12-22",
-      "time": "21:29",
-      "added_at": "2026-12-23 01:19",
-      "title": "日本擬限境外存取高階算力 防軍用轉化",
-      "summary": "日本擬限境外存取資料中心高階算力 以防轉為軍事用途",
-      "rationale": "軍用用途風險升高，引發出口管制擴張與政治壓力",
-      "category": "AI 資料中心建設",
-      "score": -1.0,
-      "companies": [],
-      "source": "中時新聞網",
-      "url": "https://www.chinatimes.com/realtimenews/20261222004357-260408?chdtv",
-      "ptt_push": "4",
       "judged_by": "model"
     },
     {
@@ -3112,11 +3265,11 @@
   "stance": {
     "tw": {
       "label": "中性偏空",
-      "text": "台股大跌與電網壓力反映市場憂慮，資金流動受制，政策與成本問題尚未解決"
+      "text": "台股大跌反映資金流出，財報與政策利空集中，缺乏強力逆勢因素。"
     },
     "us": {
       "label": "中性偏多",
-      "text": "美晶片管制強化推動AI晶片需求，輝達繞道中國商機獲利，企業採購意願回升"
+      "text": "AI技術突破與晶片競爭推動企業訂單，部分領域出現成長動能。"
     }
   },
   "market": {
@@ -3153,53 +3306,53 @@
     {
       "name": "輝達",
       "stance": "偏空",
-      "text": "AMD與博通搶市，輝達軟體護城河受衝擊，成本與市場壓力上升"
+      "text": "OpenAI與AMD挑戰軟體與晶片優勢，GPU過剩疑慮增加。"
     },
     {
       "name": "台積電",
       "stance": "中性",
-      "text": "無直接事件，但晶片管制與電力瓶頸影響整體產業環境"
+      "text": "無直接事件，未見明確利多或利空，市場關注度有限。"
     },
     {
       "name": "聯發科／博通",
       "stance": "偏多",
-      "text": "博通搶市客製化晶片，聯發科獲採購承諾，市場需求顯著上升"
+      "text": "博通搶市客製化晶片，聯發科受AI需求支撐，訂單表現穩健。"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "中性偏多",
-      "text": "AI算力需求上升，雲端與資料中心擴張帶動服務需求"
+      "text": "AI雲端需求上升，但晶片管制限制其對華擴張空間。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
-      "stance": "偏多",
-      "text": "AI資安需求與晶片競爭推動基金投資，多項訂單與技術進步支持"
+      "stance": "偏空",
+      "text": "財報與政策利空集中，市場對AI晶片出口管制反應負向。"
     },
     {
       "name": "台灣中小型基金",
-      "stance": "分化",
-      "text": "部分受AI投資推動，但台股下跌與電力風險導致資金動能不穩"
+      "stance": "中性偏空",
+      "text": "台股大跌引發市場憂慮，資金流動受壓。"
     },
     {
       "name": "資安基金／ETF",
       "stance": "偏多",
-      "text": "AI網攻引發安全需求，資拓宏宇訂單暴增，資安投資趨熱"
+      "text": "AI資安需求升溫，訂單暴增提供明確成長支撐。"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性偏空",
-      "text": "高利率與監管嚴苛壓縮投資人布局，股息吸引力下降"
+      "text": "高利率與AI監管嚴苛，投資人布局受壓。"
     }
   ],
   "watchlist": [
-    "輝達繞道中國市場獲利，反映全球晶片供應鏈調整趨勢",
-    "AI資料中心電力瓶頸持續，電網危機影響長期建構",
-    "博通與AMD搶佔輝達市場，技術與成本競爭加劇",
-    "美國晶片管制擴及東南亞，數據中心融資轉向美系雲端",
-    "AI資安需求上升，資拓宏宇訂單暴增反映產業實際需求"
+    "美國對華晶片出口管制加嚴，影響半導體供應鏈與企業訂單。",
+    "OpenAI與Anthropic新模型釋放，可能改變AI軟體市場格局。",
+    "AI資料中心電力需求引發電網壓力，需關注基建費負擔。",
+    "博通與AMD擴張對輝達的替代性，反映市場技術轉型動能。",
+    "AI資安需求成長，資安基金訂單增加，具備短期成長潛力。"
   ],
   "market_updated_at": "2026-12-23 01:19",
-  "overview_updated_at": "2026-12-23 00:35",
+  "overview_updated_at": "2026-12-23 02:07",
   "morning_report": {
     "date": "2026-12-22",
     "updated_at": "2026-12-22 07:48",
@@ -3914,8 +4067,14 @@
   "seen_events": [
     {
       "id": "rss-24767211b853",
-      "k": "台股走跌853點法人點評耶誕行情封關行情",
-      "t": "台股走跌853點 法人點評耶誕行情＋封關行情！",
+      "k": "台股跌853點法人點評耶誕封關行情",
+      "t": "台股跌853點 法人點評耶誕封關行情",
+      "d": "2026-12-23"
+    },
+    {
+      "id": "rss-32dd415d574c",
+      "k": "美光財報與GPU過剩疑慮TheCircuit",
+      "t": "美光財報與 GPU 過剩疑慮？｜The Circuit",
       "d": "2026-12-23"
     },
     {
@@ -4910,8 +5069,8 @@
     },
     {
       "id": "rss-51667ac0b344",
-      "k": "美國關鍵通膨數據公布在即美元高檔持穩主要貨幣震盪",
-      "t": "美國關鍵通膨數據公布在即 美元高檔持穩主要貨幣震盪 | 民視新聞網",
+      "k": "美國通膨數據將公布美元持穩貨幣震盪",
+      "t": "美國通膨數據將公布 美元持穩貨幣震盪",
       "d": "2026-12-22"
     },
     {
@@ -4934,62 +5093,116 @@
     },
     {
       "id": "rss-3d1d1d4044f5",
-      "k": "新聞美股早盤晶片管制法打斷年末行情費半看板Sto",
-      "t": "[新聞] 美股早盤／晶片管制法打斷年末行情費半- 看板 Stock - 批踢踢實業坊",
+      "k": "晶片管制法打斷美股年末行情",
+      "t": "晶片管制法打斷美股年末行情",
       "d": "2026-12-22"
     },
     {
       "id": "rss-4843382f575c",
-      "k": "即時美國國會通過針對中國的全面性AI晶片出口限制",
-      "t": "（即時）美國國會通過針對中國的全面性AI晶片出口限制後，北京警告可能採取報復反制，「半導體」相關企業領跌。",
+      "k": "美國限中國AI晶片出口北京警告反制半導體企業領跌",
+      "t": "美國限中國AI晶片出口 北京警告反制 半導體企業領跌",
       "d": "2026-12-22"
     },
     {
       "id": "rss-ptt-1cec5be519f3",
-      "k": "華爾街看多落空MSCI中國指數今年跌逾23",
-      "t": "華爾街看多落空 MSCI中國指數今年跌逾23%",
+      "k": "AI企業營收有限致中國股市跌逾23",
+      "t": "AI企業營收有限致中國股市跌逾23%",
       "d": "2026-12-22"
     },
     {
       "id": "rss-650a43f36067",
-      "k": "2027年利率走升與AI對美國銀行及資產管理業者",
-      "t": "2027 年利率走升與 AI 對美國銀行及資產管理業者的意義｜Goldman Sachs: Exchanges",
+      "k": "2027年利率走升對美國銀行AI業務影響",
+      "t": "2027年利率走升對美國銀行AI業務影響",
       "d": "2026-12-22"
     },
     {
       "id": "rss-1b6ad914543a",
-      "k": "原油油價在清淡交投中守住漲幅市場關註中東襲擊事件",
-      "t": "原油：油價在清淡交投中守住漲幅 市場關註中東襲擊事件",
+      "k": "油價守住漲幅中東襲擊受關注",
+      "t": "油價守住漲幅 中東襲擊受關注",
       "d": "2026-12-22"
     },
     {
       "id": "rss-b13af8b5ca07",
-      "k": "專家一致認為金價短期內仍容易延續看跌走勢",
-      "t": "專家一致認為：金價短期內“仍容易延續看跌走勢”",
+      "k": "金價短期看跌走勢",
+      "t": "金價短期看跌走勢",
       "d": "2026-12-22"
     },
     {
       "id": "rss-a03b8cf33b80",
-      "k": "交易員靜待美國通膨數據歐元持續低迷",
-      "t": "交易員靜待美國通膨數據，歐元持續低迷",
+      "k": "交易員待美國通膨數據欧元低迷",
+      "t": "交易員待美國通膨數據 欧元低迷",
       "d": "2026-12-22"
     },
     {
       "id": "rss-ptt-e5963b1117eb",
-      "k": "日本擬限境外存取資料中心高階算力以防轉為軍事用途",
-      "t": "日本擬限境外存取資料中心高階算力 以防轉為軍事用途",
+      "k": "日本擬限境外存取高階算力防軍用轉化",
+      "t": "日本擬限境外存取高階算力 防軍用轉化",
       "d": "2026-12-22"
     },
     {
       "id": "rss-dfc4e119934a",
-      "k": "儘管英國國內生產總值GDP疲弱且聯準會前景偏鷹派",
-      "t": "儘管英國國內生產總值（GDP）疲弱且聯準會前景偏鷹派，英鎊仍走強",
+      "k": "英鎊走強因GDP疲弱與鷹派聯準會",
+      "t": "英鎊走強因GDP疲弱與鷹派聯準會",
       "d": "2026-12-22"
     },
     {
       "id": "rss-8492cddc7c7b",
-      "k": "財經青紅燈這次護盤為何特別難",
-      "t": "財經青紅燈》這次護盤為何特別難?",
+      "k": "護盤難度提升",
+      "t": "護盤難度提升",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-082cd975a34d",
+      "k": "TrilliondollarAIspending",
+      "t": "Trillion-dollar AI spending underpins one-quarter of global growth! Allianz: Is this a Minsky Moment?",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-ff332064a85b",
+      "k": "美國國會收緊AI晶片對華出口需了解哪些要點",
+      "t": "美國國會收緊AI晶片對華出口：需了解哪些要點",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-405c0183be4f",
+      "k": "重大利多公司債金融債及債券ETF免證交稅再延10",
+      "t": "重大「利」多！公司債、金融債及債券ETF免證交稅 再延10年至2036年底",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-07660b7d8423",
+      "k": "韓國財政部隨時準備採取穩市場措施將評估如何完善股",
+      "t": "韓國財政部：隨時準備採取穩市場措施，將評估如何完善股票交易限制機制",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-d5cb1df37669",
+      "k": "大宗商品綜述油價漲關註中東襲擊倫銅升美元弱而股市",
+      "t": "大宗商品綜述：油價漲 關註中東襲擊 倫銅升 美元弱而股市漲 金價跌",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-8b20147e0049",
+      "k": "網銀簡訊OTP明年退場金管會強化防詐本土資安廠搶",
+      "t": "網銀簡訊OTP明年退場！金管會強化防詐 本土資安廠搶商機",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-efe0f976131d",
+      "k": "美債科技股強彈10年債殖利率重返5頭條新聞新聞",
+      "t": "《美債》科技股強彈 10年債殖利率重返5% - 頭條新聞 - 新聞",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-6d484ce1a0fd",
+      "k": "美債殖利率明年恐長居5專家股債配置思維變了市場將",
+      "t": "美債殖利率明年恐長居5%！專家：股債配置思維變了、市場將有新領頭羊",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-afe557483bc3",
+      "k": "美元漲勢停滯美國PCE通脹數據將至黃金重返360",
+      "t": "美元漲勢停滯，美國 PCE 通脹數據將至，黃金重返3,600美元上方",
       "d": "2026-12-22"
     },
     {
