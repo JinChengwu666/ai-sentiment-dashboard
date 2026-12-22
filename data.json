@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-23 04:26",
+  "updated_at": "2026-12-23 05:13",
   "range": {
     "start": "2026/12/19",
     "end": "2026/12/23"
   },
-  "headline": "AI競爭加劇與晶片管制加嚴，半導體鏈受壓，資安需求升溫帶動相關投資。",
+  "headline": "AI晶片競爭加劇，中美管制緊繃，台廠受壓但資安需求增溫",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -126,6 +126,57 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-fd8a7d926255",
+      "date": "2026-12-22",
+      "time": "16:31",
+      "added_at": "2026-12-23 05:13",
+      "title": "英特爾搶下中國AI晶片大單220億美元",
+      "summary": "輝達落難，英特爾趁機搶下中國AI晶片大單！3大科技巨頭採購金額上看220億美元| 林彥呈| 財經",
+      "rationale": "中國大單擴張顯示AI晶片需求強勁，英特爾獲利多支撐",
+      "category": "財報與資金流",
+      "score": 0.5,
+      "companies": [
+        "輝達"
+      ],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5ckdSMjhTYWZyMEoxY0dRSnJ4Y2QxQmo3NVZiajRoekFEUXg4TUsyVjgxOTlPLUxLei1XZF9ZbE1pRWZvY2k4dEQ3UUkyUQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-c523bae86e40",
+      "date": "2026-12-22",
+      "time": "09:17",
+      "added_at": "2026-12-23 05:13",
+      "title": "AI推動網通升級三廠受惠",
+      "summary": "[新聞] AI掀網通升級潮三廠沾光- 看板 Stock - 批踢踢實業坊",
+      "rationale": "AI引領網通升級，三廠獲利擴張，顯示產業需求成長",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [],
+      "source": "ptt.cc",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMLTJ1ZTN2M0ZvbThPZy1XNFRWdVFqb2gzT0tQOExtaEJoQ2dneGZsZVhWYXRwTFdhb2FKMWo5LUgxTzVESWI1MkFRWk04WGxRSnMzQktDTVVEMmJOVjdkdmpn?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-af7f062b9f66",
+      "date": "2026-12-22",
+      "time": "17:37",
+      "added_at": "2026-12-23 05:13",
+      "title": "群聯華邦電買盤仍存疑慮",
+      "summary": "群聯、華邦電還能買？ 郭哲榮喊「弱中透",
+      "rationale": "投資人對兩公司前景存疑，未經證實",
+      "category": "財報與資金流",
+      "score": -0.5,
+      "companies": [
+        "華邦電",
+        "群聯"
+      ],
+      "source": "工商時報",
+      "url": "https://www.ctee.com.tw/news/20261222701349-430201",
+      "ptt_push": "16",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-cf24cc131972",
       "date": "2026-12-22",
       "time": "19:05",
@@ -141,21 +192,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-20d8df4005eb",
-      "date": "2026-12-22",
-      "time": "14:23",
-      "added_at": "2026-12-23 04:25",
-      "title": "凱基投顧預估恐慌殺盤近尾聲",
-      "summary": "[新聞] 凱基投顧：估恐慌性殺盤近尾聲台股有望- 看板 Stock - 批踢踢實業坊",
-      "rationale": "市場情緒改善，但未明確指向AI產業，影響有限",
-      "category": "財報與資金流",
-      "score": 0.1,
-      "companies": [],
-      "source": "ptt.cc",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lSkdqUEpMR21vRy1XMmhEa2JRa2NOdU5GMWllTGQzM1JwdFcwX3FOQlZzeGpic3lCTkRMS3pzTjUyTDc0QUluTlhDZTh6RGlYcGVfQWxyWEI4bFJ0TjJBR0l3?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-bc45c430f05e",
       "date": "2026-12-22",
       "time": "11:41",
@@ -168,6 +204,21 @@
       "companies": [],
       "source": "Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOVGhfamY3cHNERFpYbThPY1E2QVJrRTJleDJNdGZaa3QxNHpWMm1KUG1TNEJmMDE3T0hIQWkwcVV0LXoxeW92bHpYRC1wR3hlNEhvUzlfaUd1aktkZExpOVJBdnU2OXBTZHVRRll3aGpTMWljTGNMaWRySUZaVUVoRENna3hHZXozelpTYUxTa0xTMkpSbThZdFVvck9NbjJNcE9JZjhUM2lHVFJ0V21iQjdsa2gwSGRyOXBIdEVqTWtCOTNXZnZzYV8zQ0xrSk1IMU42dkpuZjMybmhkc0hOcTJBTFd3MEM1dVdlWlBRMm5tOU5lNzFKVTFMQk5KNnFFai00amZ3Ry1hRUVqWEVNVlozV1JndGZiVXVfMWRn?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-20d8df4005eb",
+      "date": "2026-12-22",
+      "time": "14:23",
+      "added_at": "2026-12-23 04:25",
+      "title": "凱基投顧預估恐慌殺盤近尾聲",
+      "summary": "[新聞] 凱基投顧：估恐慌性殺盤近尾聲台股有望- 看板 Stock - 批踢踢實業坊",
+      "rationale": "市場情緒改善，但未明確指向AI產業，影響有限",
+      "category": "財報與資金流",
+      "score": 0.1,
+      "companies": [],
+      "source": "ptt.cc",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lSkdqUEpMR21vRy1XMmhEa2JRa2NOdU5GMWllTGQzM1JwdFcwX3FOQlZzeGpic3lCTkRMS3pzTjUyTDc0QUluTlhDZTh6RGlYcGVfQWxyWEI4bFJ0TjJBR0l3?oc=5",
       "judged_by": "model"
     },
     {
@@ -215,21 +266,6 @@
       "companies": [],
       "source": "udn",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE02amx0d2Q5eFhURFFYU2ROY1hZcmVMRkp3dlN3NURxSVRJS2hKaTQ5UmZGbEZZZ1Vpa2NrQS1ZSnFJZnA0OUlGR0wwMjZaaDU5?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-33f62955fa63",
-      "date": "2026-12-22",
-      "time": "17:50",
-      "added_at": "2026-12-23 03:38",
-      "title": "油價反彈引發通膨擔憂",
-      "summary": "油價反彈重燃通膨擔憂，現貨黃金再度失守3,600美元！恐創2013年以來最差年度表現，跌跌不休何時才到頭？",
-      "rationale": "通膨壓力可能影響企業成本，屬負面外溢",
-      "category": "重大政治人物與政策",
-      "score": -0.2,
-      "companies": [],
-      "source": "TOP1markets",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLTRKbE1sX3RTUXEzRkZucHd5T3lMS2h1ZldEMWkwRFBkaVZSTi1neVBjaldZVDdOLVd5aWttakxXd3ZuZFdFcHBFb05GNEVGemQtR05xckZTMzN5Y3lPQ1lsRXMxTkhDM2hxVUswb25xX3RtVlY5RzItRzI0OVdVOElqUXM1enpYRHg5cXV6VXREcEQtOEVVVFFfWWZaNkk?oc=5",
       "judged_by": "model"
     },
     {
@@ -339,21 +375,6 @@
       "companies": [],
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wWERzeUZyZGhXc25OSVNPbGZhaU5JazNhdVp2aFgzZ1FialJ4YnkybmZvakZOVEdzWlhyTjNOdlZpZnptbXVXdS1GaXhZb19saTlB?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-07660b7d8423",
-      "date": "2026-12-22",
-      "time": "10:05",
-      "added_at": "2026-12-23 02:00",
-      "title": "韓國評估完善股市交易限制",
-      "summary": "韓國財政部：隨時準備採取穩市場措施，將評估如何完善股票交易限制機制",
-      "rationale": "未涉及AI產業或相關股票具體影響，內容屬一般股市調控，無實質連結",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tRmJyQm1jLXB6NTh4ZDdaNjlWWHRaUUZKYy1YSVFjZWNiX1RKTnV6b21FZGwzck1RZGdlaDA1MHExMFEyV0FleXk3MTR6ZEk?oc=5",
       "judged_by": "model"
     },
     {
@@ -2935,21 +2956,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-831efc8f13d7",
-      "date": "2026-12-20",
-      "time": "17:53",
-      "added_at": "2026-12-20 18:53",
-      "title": "美國出口管制加劇 中國AI股暴跌",
-      "summary": "美國出口管制加劇！中國AI股先飆漲後暴跌 泡沫瀕臨破裂",
-      "rationale": "出口管制升級導致供應鏈受阻，產業面臨重大限制，未經證實",
-      "category": "重大政治人物與政策",
-      "score": -2.0,
-      "companies": [],
-      "source": "自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DcXozRzhjSzBLZVJ3T3FjejF4bkdvOFhBcHNRajhJdkJXV1EyNGFvNlpNWmFNRWxla0E0OXhiRnZVNE5UVDZZTTBVby1tcml3dHJZQjRpWndGd254OUw40gFkQVVfeXFMT1h0S19pVUwwMzhhLU9hU0V4cmtJaUNxNWwwUWMtN0pibF9PN2NUS21mUU9NTTlDRXRmTzNpeFJSczY5V2xwTTIxMmJHMm1XSUtuSmJDV0xQUTBqUnlkTXNUXzZpbA?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ptt-5b1344e07f20",
       "date": "2026-12-20",
       "time": "13:09",
@@ -3274,11 +3280,11 @@
   "stance": {
     "tw": {
       "label": "中性偏空",
-      "text": "台股大跌與成本公開引發市場憂慮，晶片管制與財報不佳拖累表現，但資安需求成長提供部分支撐。"
+      "text": "台股大跌與晶片管制加嚴影響台廠，資金流動疲弱，但資安需求提升提供部分支撐。"
     },
     "us": {
       "label": "中性偏空",
-      "text": "美國晶片管制加嚴與AI監管趨嚴，導致半導體企業受創，雖有技術突破，整體環境仍偏負面。"
+      "text": "美國晶片管制與出口限制加劇，AI企業受壓，但部分企業如英特爾獲大單，顯示局部利多。"
     }
   },
   "market": {
@@ -3315,53 +3321,53 @@
     {
       "name": "輝達",
       "stance": "分化",
-      "text": "新模型與技術突破提供利多，但晶片管制與競爭壓力導致整體評價中性。"
+      "text": "黃仁勳定調新身分，但美光與OpenAI競爭，GPU過剩疑慮存。"
     },
     {
       "name": "台積電",
       "stance": "中性",
-      "text": "未見直接事件，缺乏明確影響，整體趨勢不明。"
+      "text": "無直接事件，未見明確利多或利空，影響有限。"
     },
     {
       "name": "聯發科／博通",
       "stance": "偏多",
-      "text": "博通搶市客製化晶片帶動需求，對抗輝達形成正面動能。"
+      "text": "博通搶市客製化晶片，台廠受部分替代壓力，但訂單仍具潛力。"
     },
     {
       "name": "甲骨文／CoreWeave",
-      "stance": "中性偏多",
-      "text": "AI應用擴張帶動雲端需求，但競爭與監管風險仍存。"
+      "stance": "中性偏空",
+      "text": "美國出口管制影響AI股，核心雲服務受制於地緣限制。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏空",
-      "text": "晶片管制與財報過剩疑慮壓制市場，整體景氣受阻。"
+      "text": "晶片管制與財報過剩疑慮壓制市場，資金流動偏負。"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性",
-      "text": "缺乏具體事件影響，資金流動未見明顯變化。"
+      "text": "台股大跌引發憂慮，但無具體資金動向或政策支撐。"
     },
     {
       "name": "資安基金／ETF",
       "stance": "偏多",
-      "text": "AI資安需求升溫，訂單暴增帶動相關投資熱度。"
+      "text": "AI資安需求升溫，資拓宏宇訂單暴增，反映實際需求增長。"
     },
     {
       "name": "高股息基金／ETF",
-      "stance": "中性偏空",
-      "text": "高利率與監管嚴苛壓縮投資人布局，收益吸引力下降。"
+      "stance": "中性",
+      "text": "高利率與監管嚴苛壓制投資，但無明確資金流入數據。"
     }
   ],
   "watchlist": [
-    "美國晶片管制加嚴對全球半導體供應鏈的實際影響與應對措施。",
-    "輝達軟體護城河受OpenAI挑戰，其GPU市場佔有率變化趨勢。",
-    "AI資安需求成長是否持續，並反映於資安基金訂單與訂單成長率。",
-    "台股成本公開引發的市場擔憂，是否影響台灣科技產業信心。",
-    "AI資料中心用電引發電網壓力，是否將推動電力成本與政策調整。"
+    "美國晶片管制法案簽署後對台灣半導體供應鏈的實際影響",
+    "OpenAI與Anthropic新模型對輝達軟體護城河的具體衝擊",
+    "AI資安需求增長是否持續推動資安基金訂單擴張",
+    "博通與英特爾在中國市場的採購動向對台廠的替代風險",
+    "台股成本公開引發的市場信心與資金流動變化"
   ],
   "market_updated_at": "2026-12-23 04:26",
-  "overview_updated_at": "2026-12-23 03:41",
+  "overview_updated_at": "2026-12-23 05:17",
   "morning_report": {
     "date": "2026-12-22",
     "updated_at": "2026-12-22 07:48",
@@ -5312,20 +5318,38 @@
     },
     {
       "id": "rss-cf24cc131972",
-      "k": "EuropeanAIStocksFallAfte",
-      "t": "European AI Stocks Fall After U.S. Congress Passes Export Restrictions -- Market Talk",
+      "k": "歐洲AI股因美國出口管制下跌",
+      "t": "歐洲AI股因美國出口管制下跌",
       "d": "2026-12-22"
     },
     {
       "id": "rss-20d8df4005eb",
-      "k": "新聞凱基投顧估恐慌性殺盤近尾聲台股有望看板Sto",
-      "t": "[新聞] 凱基投顧：估恐慌性殺盤近尾聲台股有望- 看板 Stock - 批踢踢實業坊",
+      "k": "凱基投顧預估恐慌殺盤近尾聲",
+      "t": "凱基投顧預估恐慌殺盤近尾聲",
       "d": "2026-12-22"
     },
     {
       "id": "rss-bc45c430f05e",
-      "k": "DJ在線AI伺服器淡季不淡ODM明年Q1動能可期",
-      "t": "《DJ在線》AI伺服器淡季不淡，ODM明年Q1動能可期",
+      "k": "AI伺服器淡季不淡動能可期",
+      "t": "AI伺服器淡季不淡動能可期",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-fd8a7d926255",
+      "k": "輝達落難英特爾趁機搶下中國AI晶片大單3大科技巨",
+      "t": "輝達落難，英特爾趁機搶下中國AI晶片大單！3大科技巨頭採購金額上看220億美元| 林彥呈| 財經",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-c523bae86e40",
+      "k": "新聞AI掀網通升級潮三廠沾光看板Stock批踢踢",
+      "t": "[新聞] AI掀網通升級潮三廠沾光- 看板 Stock - 批踢踢實業坊",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-ptt-af7f062b9f66",
+      "k": "群聯華邦電還能買郭哲榮喊弱中透",
+      "t": "群聯、華邦電還能買？ 郭哲榮喊「弱中透",
       "d": "2026-12-22"
     },
     {
