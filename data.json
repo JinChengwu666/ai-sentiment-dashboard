@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 05:13",
+  "updated_at": "2026-12-23 05:58",
   "range": {
     "start": "2026/12/19",
     "end": "2026/12/23"
@@ -15,18 +15,48 @@
   },
   "events": [
     {
-      "id": "rss-59975dd2a903",
+      "id": "rss-dfe86f2e484f",
       "date": "2026-12-23",
-      "time": "02:01",
-      "added_at": "2026-12-23 04:25",
-      "title": "布倫特原油(現金)今期期貨 (2702) (BZCURRENT) 期貨",
-      "summary": "布倫特原油(現金)今期期貨 (2702) (BZCURRENT) 期貨",
-      "rationale": "與AI產業無直接關聯，屬中性",
+      "time": "05:40",
+      "added_at": "2026-12-23 05:58",
+      "title": "美國出口法案衝擊晶片製造商",
+      "summary": "美國出口法案衝擊晶片製造商，納斯達克100指數下跌",
+      "rationale": "出口法案限制晶片供應，影響AI核心元件，未經證實",
       "category": "重大政治人物與政策",
-      "score": 0.0,
+      "score": -1.5,
       "companies": [],
-      "source": "Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxORlR0bnA5UzRYdFBOMU90XzRiSWlGUHFtX3U3b29sUjRiLURoeWh2ZEROWVEyMUNYVEFCN01ZTnJGTXFVR19XZ1YxSFViUkJTczJxeHVGU2JPZTVRRmVGNG9tdmpPLWxsdWxzSmpKTTQwNUM4WGtkTzFhQVV3YlZhUmpaY3NjbkhIWk9YbTRzOHJ0cVByTmdtLVdReHJhWXVtOC1jaDFCMkRIazVYalVMeUdXbFlSVXg4a0g3cmNza3BrWXJ1a3g4cjRpcFR3SW4xdTdxNlBYR3RydFpCOXlRRDlTT2V6Q0p4Vzk4RFBsX3p5OVA2SnJsU0VjWW1uaUZxamh3dUIyTU9mUmtSOTlzLVJsSzRsejlPenNmUVJzWWh6YllSVzRmWWJ3TXBvUDhpcVBR?oc=5",
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZ053Q2JUUmFnR3lrTHlXSlFPSEx4eFhsd05Yb1lkMlJBY0dTT1duREtSTWNYeHFLV19EbzFKNUx0WG9mNEZHRTd4U2R6Nnprc2l0Q1lJVFVfWl82c2diODEwMGltRXEzcHI1amp6N2w4ckNtX0lTVDlESnJQM2J2bWxIVWVlckkweVNrMjdJODRSQ0YweUtBZ0FiTUttTW4zZTZtVXN3RnB1VzNJbFhUUl80TjFDTm5zS0dlcWdlWG92QQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-309eeb93c691",
+      "date": "2026-12-23",
+      "time": "02:42",
+      "added_at": "2026-12-23 05:58",
+      "title": "戴爾股價暴漲183% 華爾街重視AI動能",
+      "summary": "戴爾今年狂漲183%！擊敗多數AI股華爾街看到了什麼？美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "rationale": "戴爾股價大幅上漲反映AI需求旺盛，顯示市場對AI相關投資信心強烈",
+      "category": "財報與資金流",
+      "score": 1.5,
+      "companies": [],
+      "source": "AASTOCKS.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRHhPNHNvdGxWRDBBbXo2QzQ2azdkdnptMXFZc2Q4a3ZRS0lnTlJlNExtcTdUYlc2ZGxLaGUzS2c5ejBjdURBNmdGMmNudExRY1RTRDdnbTlFQzl5OTZ4MFJZTzYtTlM4aWE3VU5NM3d2S3lpODhMUUtBZXJGQlV0Y3A2SHhtR1FT?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-a6cacad58bde",
+      "date": "2026-12-23",
+      "time": "05:20",
+      "added_at": "2026-12-23 05:58",
+      "title": "AI接管鏈上金流，金融監理防線受議",
+      "summary": "觀點投書：當AI代理人接管鏈上金流，金融監理如何守住毫秒級防線 | 李逸元 | 評論",
+      "rationale": "討論AI影響金融監理，屬技術議題，未經證實具體風險或利多",
+      "category": "重大政治人物與政策",
+      "score": 0.1,
+      "companies": [],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBQWUN0dVJOZEZNV1g2bDlqOGJrWUJJcldsQTU2RHF3RUVSdEFTZTBoNVNUcVpSWGhLRXd6RFNwUGIxMGlxS0ZvYUpVcHAxZw?oc=5",
       "judged_by": "model"
     },
     {
@@ -79,21 +109,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-97f99a08d5d9",
-      "date": "2026-12-23",
-      "time": "01:14",
-      "added_at": "2026-12-23 02:50",
-      "title": "美國布倫特原油基金有限合伙企業(BNO)股價、新聞、報價和圖表",
-      "summary": "美國布倫特原油基金有限合伙企業(BNO)股價、新聞、報價和圖表",
-      "rationale": "與AI產業無直接關聯，屬中性",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxOWE1Td0RHdm12MlVJaVdYYm9wQmYtaWdDRE1tUmdBOTc2Y25DRmdLbXdLS0hfbUdTSlZ1bVR5VWR0VGRTd3ZWRWh5NVVSNFdRajRxWkNWdzJ1cVp4YUNjU183REJpYXZRTTVLc0tOblNNUlhMbXR2aEY0c1FfdW8zMjRkSnZUeFRIZmp0RDRWS190Y3VYX0ZFWDBuNzE5dURoTDJ2MUFnVzkzLXFKRnRkbElmQjN0aWhmRUU5M05qUkZlUERuU1VSeGRnbEQ3cUE1MF9WSHhKUkdXOGdsT0VZNXZwOTdHcGFFdG4zRW8xN21td2hQM21PaWo3TGp3bE5OR2NJOElJQjVsUmZ5bTM0el9zVGVGSk1CY0xCTFVxdUhoZlFGa3pGdW9FcGF2NDE2cjR5ZzB3dHVvT1VTdU9rS3pLTmlzaUVwY3gyN1JHNlhmS1lnc2ZYMm1sandxamhOOWZUa050QmpmT2drZVpSa1FBdFNSZzMwS1J1M1ZQUTZyRTRUV0psTlV3SnliSDBpMkkxRW9YaGtPYW1vOHlXa1hBMU1vWU5C?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-32dd415d574c",
       "date": "2026-12-23",
       "time": "00:16",
@@ -126,6 +141,41 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-42b875e15580",
+      "date": "2026-12-22",
+      "time": "17:37",
+      "added_at": "2026-12-23 05:58",
+      "title": "群聯華邦電投資前景存疑",
+      "summary": "[新聞] 群聯、華邦電還能買？ 郭哲榮喊「弱中透- 看板 Stock - 批踢踢實業坊",
+      "rationale": "投資人對電池與記憶體需求擔憂，未經證實",
+      "category": "財報與資金流",
+      "score": -0.6,
+      "companies": [
+        "華邦電",
+        "群聯"
+      ],
+      "source": "ptt.cc",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9LNnZwV0V3XzItQmIwQjFtcTEzeGFFRTk1Y0Y2TFpUSmJsdkJOMms2LWpIMk1VelluQXJoV2dZdkVibmFKamhZT21jVWdCMnphUFhkaHJxdFNwTDBrTS00aXdB?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-8c0d8c7a9ba1",
+      "date": "2026-12-22",
+      "time": "17:30",
+      "added_at": "2026-12-23 05:58",
+      "title": "PQC換機潮引爆股價漲停",
+      "summary": "PQC引爆網通換機潮：7檔漲停，但中磊自己說「大規模導入還要好幾年」",
+      "rationale": "PQC推動網通換機，7檔漲停顯示市場熱絡，雖中磊指導入需數年，但現象反映產業轉型動能，為利多。",
+      "category": "財報與資金流",
+      "score": 1.1,
+      "companies": [
+        "中磊"
+      ],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB6bUdDcEdXNU9SVGRINXd4cjlMbjFMYW9OX1hsalEwYk5sUU5oQkM1TFVMVk1fR2M2TE1TODN6NmNPX0hnQlV3SW00MmRJWlRvRVZGTl9yYVpZcUZBU3VVZ2pJdE9FUjlqZEthYU03RkgyX1htUXg3Wk5kbExnQQ?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-fd8a7d926255",
       "date": "2026-12-22",
       "time": "16:31",
@@ -140,21 +190,6 @@
       ],
       "source": "風傳媒",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5ckdSMjhTYWZyMEoxY0dRSnJ4Y2QxQmo3NVZiajRoekFEUXg4TUsyVjgxOTlPLUxLei1XZF9ZbE1pRWZvY2k4dEQ3UUkyUQ?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-c523bae86e40",
-      "date": "2026-12-22",
-      "time": "09:17",
-      "added_at": "2026-12-23 05:13",
-      "title": "AI推動網通升級三廠受惠",
-      "summary": "[新聞] AI掀網通升級潮三廠沾光- 看板 Stock - 批踢踢實業坊",
-      "rationale": "AI引領網通升級，三廠獲利擴張，顯示產業需求成長",
-      "category": "財報與資金流",
-      "score": 0.8,
-      "companies": [],
-      "source": "ptt.cc",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMLTJ1ZTN2M0ZvbThPZy1XNFRWdVFqb2gzT0tQOExtaEJoQ2dneGZsZVhWYXRwTFdhb2FKMWo5LUgxTzVESWI1MkFRWk04WGxRSnMzQktDTVVEMmJOVjdkdmpn?oc=5",
       "judged_by": "model"
     },
     {
@@ -315,36 +350,6 @@
       ],
       "source": "Newtalk新聞",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaN3NMaElGcUZ5cXRrZ1NxVEpWR2Q2MnVQM0VUcWVjMkZZY0VqZGpyV2M4MmppNUhyX0JRakx3ajBkLUx5SWYwbURvUnNvYUhiSzc1c2ZndVJwY3M?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-860ddf95d761",
-      "date": "2026-12-22",
-      "time": "09:46",
-      "added_at": "2026-12-23 02:50",
-      "title": "中東局勢升溫引國際油價震盪",
-      "summary": "油輪遇襲、沙國煉油廠也遭攻擊！中東局勢升溫 國際油價震盪",
-      "rationale": "能源價格波動影響AI相關供應鏈成本，屬利空",
-      "category": "重大政治人物與政策",
-      "score": -0.5,
-      "companies": [],
-      "source": "自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5maVUzSmRMM3NtdGxab1c5NnZGZ1ZkR3JmUlZIdktHOU1uUGJqVXBmNFVMcExxOGMwSlV6bkRyRE1DMmo0NGRFQ1VRT0ZFMHZ0V3QwWXROdXZxUDBzc1Mw0gFkQVVfeXFMUEh3QVl3d3hmT3hQeVVFS2NKeGdtMkNZT1lmdHVkY21PQ1Q5UERHNFMzaUlNQ3dhODJSOHcyR2tRWk91Yl9MUjdyRDdPcFJRc2JpcjJ2NHVNNEVhektoazM2dURycg?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-311ef8c4127e",
-      "date": "2026-12-22",
-      "time": "19:35",
-      "added_at": "2026-12-23 02:50",
-      "title": "國安基金擴大審議 財政部建議1兆",
-      "summary": "立法院23日排審「國安基金擴大」！財政部建議1兆 立委主張2兆",
-      "rationale": "國安基金擴大可能提供AI產業重大政策支持與資金挹注",
-      "category": "各國金融體系",
-      "score": 1.0,
-      "companies": [],
-      "source": "LIFE 生活網",
-      "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOV1NGYk1xZ3VZSlZ6Z0NKZVdOVGYyUV9JeHRHc2xZYlUtS1VuZmRGUGdSOHRuRW1DUU96UDBQYzNhMGlLUVN4ODZpZnRDWEpuX1JXc21UMWxwb0Y2MVBhRnNndzdvWjQ3Q1JnWUtZYzlzX0kzQzFuQUFmVkl1VWRGdklJR3U3MkpHUzNCbGdkb3dTVTR2THZQWDYtamdhSGF6UU93bEw4TmpKLXFTamRoN0FnbzBUX2ZkQVNsaGhnUHp5Y1VKQVQ5V1ZGWnhPZEhvOWNsZ0tTQmJWbVBESzIxSUxEQW9QVFhWSS1mdnNvUjliNjR0VTZHd3J0Y1ZWQ1BHemc5OF9DdWhIdmtqR3FVeGZwWk9aenJyUjEwOTdaLXFiVHlXQWhic1VYd0dIMXBrLVNRT2Roc09IclZRU2pjSnJXbmZNd01VYkMwdHdaY2NaTzNSQWhsTnpmbWhtMEJXTjlXbA?oc=5",
       "judged_by": "model"
     },
     {
@@ -3289,32 +3294,32 @@
   },
   "market": {
     "gold": {
-      "value": 3608.1,
+      "value": 3613.8,
       "unit": "美元／盎司",
-      "change7d": -0.84,
+      "change7d": -0.69,
       "series": [
         3638.8,
         3734.6,
         3677.9,
         3635.9,
-        3608.1
+        3613.8
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-23 04:26（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-23 05:58（台北時間）。"
     },
     "fx": {
-      "value": 33.107,
+      "value": 33.093,
       "unit": "新台幣／美元",
-      "change7d": 0.01,
+      "change7d": -0.03,
       "series": [
         33.104,
         33.067,
         33.099,
         33.104,
-        33.107
+        33.093
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-23 04:26（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-23 05:58（台北時間）。"
     }
   },
   "sectors": [
@@ -3366,7 +3371,7 @@
     "博通與英特爾在中國市場的採購動向對台廠的替代風險",
     "台股成本公開引發的市場信心與資金流動變化"
   ],
-  "market_updated_at": "2026-12-23 04:26",
+  "market_updated_at": "2026-12-23 05:58",
   "overview_updated_at": "2026-12-23 05:17",
   "morning_report": {
     "date": "2026-12-22",
@@ -3463,7 +3468,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-23 04:26",
+    "updated_at": "2026-12-23 05:58",
     "date": "2026-12-22",
     "prev_days": 5,
     "history": [
@@ -3951,9 +3956,9 @@
     "verdict": "資金由半導體、電子零組件、光電流出，轉向通信網路、電機、電腦週邊；通信網路成交占比升至 8.93%，較前5日平均增加 4.01 個百分點。",
     "source_label": "證交所類股成交量值（12/22 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-23 04:26",
+  "sector_rotation_updated_at": "2026-12-23 05:58",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-23 04:26",
+    "updated_at": "2026-12-23 05:58",
     "source_label": "12/22 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4078,7 +4083,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-23 04:26",
+  "tw_turnover_updated_at": "2026-12-23 05:58",
   "seen_events": [
     {
       "id": "rss-24767211b853",
@@ -4132,6 +4137,24 @@
       "id": "rss-59975dd2a903",
       "k": "布倫特原油現金今期期貨2702BZCURRENT",
       "t": "布倫特原油(現金)今期期貨 (2702) (BZCURRENT) 期貨",
+      "d": "2026-12-23"
+    },
+    {
+      "id": "rss-dfe86f2e484f",
+      "k": "美國出口法案衝擊晶片製造商納斯達克100指數下跌",
+      "t": "美國出口法案衝擊晶片製造商，納斯達克100指數下跌",
+      "d": "2026-12-23"
+    },
+    {
+      "id": "rss-309eeb93c691",
+      "k": "戴爾今年狂漲183擊敗多數AI股華爾街看到了什麼",
+      "t": "戴爾今年狂漲183%！擊敗多數AI股華爾街看到了什麼？美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "d": "2026-12-23"
+    },
+    {
+      "id": "rss-a6cacad58bde",
+      "k": "觀點投書當AI代理人接管鏈上金流金融監理如何守住",
+      "t": "觀點投書：當AI代理人接管鏈上金流，金融監理如何守住毫秒級防線 | 李逸元 | 評論",
       "d": "2026-12-23"
     },
     {
@@ -5336,8 +5359,8 @@
     },
     {
       "id": "rss-fd8a7d926255",
-      "k": "輝達落難英特爾趁機搶下中國AI晶片大單3大科技巨",
-      "t": "輝達落難，英特爾趁機搶下中國AI晶片大單！3大科技巨頭採購金額上看220億美元| 林彥呈| 財經",
+      "k": "英特爾搶下中國AI晶片大單220億美元",
+      "t": "英特爾搶下中國AI晶片大單220億美元",
       "d": "2026-12-22"
     },
     {
@@ -5348,8 +5371,20 @@
     },
     {
       "id": "rss-ptt-af7f062b9f66",
-      "k": "群聯華邦電還能買郭哲榮喊弱中透",
-      "t": "群聯、華邦電還能買？ 郭哲榮喊「弱中透",
+      "k": "群聯華邦電買盤仍存疑慮",
+      "t": "群聯華邦電買盤仍存疑慮",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-42b875e15580",
+      "k": "新聞群聯華邦電還能買郭哲榮喊弱中透看板Stock",
+      "t": "[新聞] 群聯、華邦電還能買？ 郭哲榮喊「弱中透- 看板 Stock - 批踢踢實業坊",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-8c0d8c7a9ba1",
+      "k": "PQC引爆網通換機潮7檔漲停但中磊自己說大規模導",
+      "t": "PQC引爆網通換機潮：7檔漲停，但中磊自己說「大規模導入還要好幾年」",
       "d": "2026-12-22"
     },
     {
