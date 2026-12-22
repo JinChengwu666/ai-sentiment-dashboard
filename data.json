@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 03:38",
+  "updated_at": "2026-12-23 04:26",
   "range": {
     "start": "2026/12/19",
     "end": "2026/12/23"
@@ -15,6 +15,21 @@
   },
   "events": [
     {
+      "id": "rss-59975dd2a903",
+      "date": "2026-12-23",
+      "time": "02:01",
+      "added_at": "2026-12-23 04:25",
+      "title": "布倫特原油(現金)今期期貨 (2702) (BZCURRENT) 期貨",
+      "summary": "布倫特原油(現金)今期期貨 (2702) (BZCURRENT) 期貨",
+      "rationale": "與AI產業無直接關聯，屬中性",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxORlR0bnA5UzRYdFBOMU90XzRiSWlGUHFtX3U3b29sUjRiLURoeWh2ZEROWVEyMUNYVEFCN01ZTnJGTXFVR19XZ1YxSFViUkJTczJxeHVGU2JPZTVRRmVGNG9tdmpPLWxsdWxzSmpKTTQwNUM4WGtkTzFhQVV3YlZhUmpaY3NjbkhIWk9YbTRzOHJ0cVByTmdtLVdReHJhWXVtOC1jaDFCMkRIazVYalVMeUdXbFlSVXg4a0g3cmNza3BrWXJ1a3g4cjRpcFR3SW4xdTdxNlBYR3RydFpCOXlRRDlTT2V6Q0p4Vzk4RFBsX3p5OVA2SnJsU0VjWW1uaUZxamh3dUIyTU9mUmtSOTlzLVJsSzRsejlPenNmUVJzWWh6YllSVzRmWWJ3TXBvUDhpcVBR?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-a9167009bfeb",
       "date": "2026-12-23",
       "time": "03:07",
@@ -29,21 +44,6 @@
       ],
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hbV83QW9hWHRVcjR2V1BEZUEzYWlzYUlsSnAtYWV4YjV2eTZTSHI0MC1BQTVfZmFDcjUwel9ZbEg3MnBic3dMUWR0Z2xHLUU?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-a86e5753577f",
-      "date": "2026-12-23",
-      "time": "02:05",
-      "added_at": "2026-12-23 03:38",
-      "title": "歐盟封殺俄氣美國搶市場",
-      "summary": "歐盟全面封殺俄羅斯液化天然氣 美國擴大出口搶占歐洲市場 商傳媒",
-      "rationale": "能源市場變動可能間接影響科技供應鏈，影響有限，未經證實。",
-      "category": "重大政治人物與政策",
-      "score": 0.1,
-      "companies": [],
-      "source": "SUN MEDIA",
-      "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxPcnVpZURVSG92QURnZ3h6RUFjTzJpXzFGWDdQQXVTaXpkVHM2bnpyTDBweTNMNjNFWEUybS12WWY5czR0aHpaak8waUFoVWF3MExYYnBpYUpvdS15aG5vWlRYY2F0U05qb3NBWTlDdXFqTTZMNml0TWlJSUJwc0lYam13V1JMMWw2dnU5MDBMSTcyd0p6MGQza1ZYaXNuMTk3S3dRTDlUckFvcHZaTkFfdHFibmlWVG1uUDJZYVNSRmt6SEkybnpGamZ6YnY2azU1RHBJRnJHNmJIQW5HSEsyQmZDd2MyUGhzRDgyQkc0S3FNODdlUkpjNElRVk1LZFJfbTBHenpIN2FhcTc3YkJvdkc0YTdvRlJPUUZaSWMtYWRQRFJtSFpZanNfRnp4MENZN2pSb1VTaVFyUGU4cy0zNG91ZEUybFprWTRrNE9HZHIwYWQyQi1UOUU3U2RXa3BnaW9zSWpqdjViMGdkOHB1dnFsM0FVbzQ5RGRudnEyeUVZcDFCclVfemtDN2VmX01yLVMzNVhNUmEwbFdJcVJjR08wTFBXZ2F1R2ZnNQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -94,21 +94,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-04c93644e6d3",
-      "date": "2026-12-23",
-      "time": "02:02",
-      "added_at": "2026-12-23 02:50",
-      "title": "美元指數橫盤 等待PCE數據",
-      "summary": "美國美元指數橫盤整理，交易員等待美國 PCE 通脹數據。",
-      "rationale": "通脹數據影響利率，間接影響AI企業融資成本，影響有限",
-      "category": "統計數據",
-      "score": 0.1,
-      "companies": [],
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaGpaVGJuSnQyMDk0UV9SRUdpYjEzMlFaMXNJMzB4R3kwMVU5dnlqdFo3d2tHdUR5bTlRM2x4b2tJUTltLXFqX2plTW5iTjMwVFc4NWRza29uRHM2ZXZYNlRQb2xRM3BFRkJRUFhhel9SMDZZU0p6U1k3OGtpOWlsSGVaNExUOHdfNVJGVzZEZW4tX0hYRjAwVEE3akhqQ3A5OEN2dkFTSkt4TnFIY0I5TzhhT3hUeThUOWpYWmFvVFZNc2xtVWloSDdGc3JnT1hCc1E?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-32dd415d574c",
       "date": "2026-12-23",
       "time": "00:16",
@@ -141,20 +126,48 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-0f4e3d883a95",
+      "id": "rss-cf24cc131972",
       "date": "2026-12-22",
-      "time": "03:25",
-      "added_at": "2026-12-23 03:38",
-      "title": "廣達AI伺服器將領退休新任接任",
-      "summary": "廣達 AI 伺服器事業大將 楊麒令下月退休 職缺將由趙茂贊接任",
-      "rationale": "高階人事變動影響團隊穩定性，但未經證實具重大影響",
+      "time": "19:05",
+      "added_at": "2026-12-23 04:25",
+      "title": "歐洲AI股因美國出口管制下跌",
+      "summary": "European AI Stocks Fall After U.S. Congress Passes Export Restrictions -- Market Talk",
+      "rationale": "美國出口管制升級，升高AI產業政治壓力與利空，未經證實",
+      "category": "財報與資金流",
+      "score": -1.5,
+      "companies": [],
+      "source": "富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSFUtMkVNM2VoWnBNenVtdjk2UXdybDc3OVRYbWhIVHlFRW1QaHFHb0RrSTd0Y01zTFFiTTdYU1RBNW5raFgxeldDdC1kQi13STdHLXZZVFlRNXYwMFFQVm53MFktZ01HeDBLWnJTY0REZXhjUTJhOExkYXY1VV9tdWlxckhheTRwWTdUT3d6T1hLbDUwV2pWTDRQSHRON1FEWXEyRWFRV3E2eVZTNG4zeA?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-20d8df4005eb",
+      "date": "2026-12-22",
+      "time": "14:23",
+      "added_at": "2026-12-23 04:25",
+      "title": "凱基投顧預估恐慌殺盤近尾聲",
+      "summary": "[新聞] 凱基投顧：估恐慌性殺盤近尾聲台股有望- 看板 Stock - 批踢踢實業坊",
+      "rationale": "市場情緒改善，但未明確指向AI產業，影響有限",
       "category": "財報與資金流",
       "score": 0.1,
-      "companies": [
-        "廣達"
-      ],
-      "source": "經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rN0dhRk1nT1p4TmRqV0tnSk1iWGlTQThOejlCMjVkUGYxSEptVVM0V2Z2azE2OVdObzJrcXpBUFNneUgwd1NhQUJRNF9Nck5fc2tqQkx2Qnp0UdIBX0FVX3lxTE9UMU12YkVRU2tzaTVZOS1PcERJWnVKd05JcHFReG1hSHcwamFTUDFfT0FCM1pBQUtBbWFCcTdYcDdnQ1ZNQU9ZMnRlbVFEMWZMMFdITDNOdnN0VE1wMEFB?oc=5",
+      "companies": [],
+      "source": "ptt.cc",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lSkdqUEpMR21vRy1XMmhEa2JRa2NOdU5GMWllTGQzM1JwdFcwX3FOQlZzeGpic3lCTkRMS3pzTjUyTDc0QUluTlhDZTh6RGlYcGVfQWxyWEI4bFJ0TjJBR0l3?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-bc45c430f05e",
+      "date": "2026-12-22",
+      "time": "11:41",
+      "added_at": "2026-12-23 04:25",
+      "title": "AI伺服器淡季不淡動能可期",
+      "summary": "《DJ在線》AI伺服器淡季不淡，ODM明年Q1動能可期",
+      "rationale": "AI伺服器需求穩定，ODM動能可期，顯示產業需求強勁",
+      "category": "財報與資金流",
+      "score": 1.2,
+      "companies": [],
+      "source": "Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOVGhfamY3cHNERFpYbThPY1E2QVJrRTJleDJNdGZaa3QxNHpWMm1KUG1TNEJmMDE3T0hIQWkwcVV0LXoxeW92bHpYRC1wR3hlNEhvUzlfaUd1aktkZExpOVJBdnU2OXBTZHVRRll3aGpTMWljTGNMaWRySUZaVUVoRENna3hHZXozelpTYUxTa0xTMkpSbThZdFVvck9NbjJNcE9JZjhUM2lHVFJ0V21iQjdsa2gwSGRyOXBIdEVqTWtCOTNXZnZzYV8zQ0xrSk1IMU42dkpuZjMybmhkc0hOcTJBTFd3MEM1dVdlWlBRMm5tOU5lNzFKVTFMQk5KNnFFai00amZ3Ry1hRUVqWEVNVlozV1JndGZiVXVfMWRn?oc=5",
       "judged_by": "model"
     },
     {
@@ -170,6 +183,23 @@
       "companies": [],
       "source": "Yahoo新聞",
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUld0N2h1MThnYXFyTHFvTERBOXNyMXVoaHVRMTgweVVOdW1yOGZSWFlqbm1aOWMwVWVqVWVYWFJZQmNEa1ZuMnlkcDJSbjNsRk5ZdnJJX2Nza3ExOWZaR05WUWpBSE0zekdWZkw0XzI4VVYxekFfdEo1TVRyM2ZkY1B0NHR6MWxnRWs1QzBGc1Y2UjI4VkZDV2RmY0dSaVlvNmYxZjFaMTJWcVpjX1BGVW1BSktzclNxcVVxekg1Zl9IdkFhaWZhUk4xUnpacmsyX3V2bGZQUUx0VWpOMnI3Vzd4RGk3cmZ6bkZtc2ExUUhDX0lB?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-0f4e3d883a95",
+      "date": "2026-12-22",
+      "time": "03:25",
+      "added_at": "2026-12-23 03:38",
+      "title": "廣達AI伺服器將領退休新任接任",
+      "summary": "廣達 AI 伺服器事業大將 楊麒令下月退休 職缺將由趙茂贊接任",
+      "rationale": "高階人事變動影響團隊穩定性，但未經證實具重大影響",
+      "category": "財報與資金流",
+      "score": 0.1,
+      "companies": [
+        "廣達"
+      ],
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rN0dhRk1nT1p4TmRqV0tnSk1iWGlTQThOejlCMjVkUGYxSEptVVM0V2Z2azE2OVdObzJrcXpBUFNneUgwd1NhQUJRNF9Nck5fc2tqQkx2Qnp0UdIBX0FVX3lxTE9UMU12YkVRU2tzaTVZOS1PcERJWnVKd05JcHFReG1hSHcwamFTUDFfT0FCM1pBQUtBbWFCcTdYcDdnQ1ZNQU9ZMnRlbVFEMWZMMFdITDNOdnN0VE1wMEFB?oc=5",
       "judged_by": "model"
     },
     {
@@ -403,37 +433,6 @@
       "companies": [],
       "source": "BigGo 財經",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE90ZzlndU5rdEM2LWRUeWV4cGVWOUMxbTRFYkg2bkFpZXJUOEttY0JQY0FZNi1IaUhsUEgxcVBNemhKTktDMzBueW1zVkt3eVdVNzBtUF83aHMwTF9iYjBpOW1aMA?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-1b6ad914543a",
-      "date": "2026-12-22",
-      "time": "14:32",
-      "added_at": "2026-12-23 01:19",
-      "title": "油價守住漲幅 中東襲擊受關注",
-      "summary": "原油：油價在清淡交投中守住漲幅 市場關註中東襲擊事件",
-      "rationale": "能源價格與AI產業無直接關聯，屬中性",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "風火輪傳媒有限公司",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBXRTI1MXhneFM4NWZiQXBDaEtHUjJBRG1hTVNYRDFPQkYxUUVQa3llVll3TXM1S1pMNmZCV21wLUh2WGF2bXpVcFFDVm50MWlNc3Z0WjZRbi1sbGQ1TmFtUFFGekZ5Z2tWR3Z3LVp4dDRhY2JC?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ptt-e5963b1117eb",
-      "date": "2026-12-22",
-      "time": "21:29",
-      "added_at": "2026-12-23 01:19",
-      "title": "日本擬限境外存取高階算力 防軍用轉化",
-      "summary": "日本擬限境外存取資料中心高階算力 以防轉為軍事用途",
-      "rationale": "軍用用途風險升高，引發出口管制擴張與政治壓力",
-      "category": "AI 資料中心建設",
-      "score": -1.0,
-      "companies": [],
-      "source": "中時新聞網",
-      "url": "https://www.chinatimes.com/realtimenews/20261222004357-260408?chdtv",
-      "ptt_push": "4",
       "judged_by": "model"
     },
     {
@@ -3284,32 +3283,32 @@
   },
   "market": {
     "gold": {
-      "value": 3607.4,
+      "value": 3608.1,
       "unit": "美元／盎司",
-      "change7d": -0.86,
+      "change7d": -0.84,
       "series": [
         3638.8,
         3734.6,
         3677.9,
         3635.9,
-        3607.4
+        3608.1
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-23 02:50（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-23 04:26（台北時間）。"
     },
     "fx": {
-      "value": 33.113,
+      "value": 33.107,
       "unit": "新台幣／美元",
-      "change7d": 0.03,
+      "change7d": 0.01,
       "series": [
         33.104,
         33.067,
         33.099,
         33.104,
-        33.113
+        33.107
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-23 02:50（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-23 04:26（台北時間）。"
     }
   },
   "sectors": [
@@ -3361,7 +3360,7 @@
     "台股成本公開引發的市場擔憂，是否影響台灣科技產業信心。",
     "AI資料中心用電引發電網壓力，是否將推動電力成本與政策調整。"
   ],
-  "market_updated_at": "2026-12-23 02:50",
+  "market_updated_at": "2026-12-23 04:26",
   "overview_updated_at": "2026-12-23 03:41",
   "morning_report": {
     "date": "2026-12-22",
@@ -3458,7 +3457,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-23 02:50",
+    "updated_at": "2026-12-23 04:26",
     "date": "2026-12-22",
     "prev_days": 5,
     "history": [
@@ -3946,9 +3945,9 @@
     "verdict": "資金由半導體、電子零組件、光電流出，轉向通信網路、電機、電腦週邊；通信網路成交占比升至 8.93%，較前5日平均增加 4.01 個百分點。",
     "source_label": "證交所類股成交量值（12/22 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-23 02:50",
+  "sector_rotation_updated_at": "2026-12-23 04:26",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-23 02:50",
+    "updated_at": "2026-12-23 04:26",
     "source_label": "12/22 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4073,7 +4072,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-23 02:50",
+  "tw_turnover_updated_at": "2026-12-23 04:26",
   "seen_events": [
     {
       "id": "rss-24767211b853",
@@ -4113,14 +4112,20 @@
     },
     {
       "id": "rss-a9167009bfeb",
-      "k": "輝達信評遭降至AA標普點名兩大風險不排除再降級",
-      "t": "輝達信評遭降至AA-！標普點名兩大風險 不排除再降級",
+      "k": "輝達信評降級風險上升",
+      "t": "輝達信評降級風險上升",
       "d": "2026-12-23"
     },
     {
       "id": "rss-a86e5753577f",
       "k": "歐盟全面封殺俄羅斯液化天然氣美國擴大出口搶占歐洲",
       "t": "歐盟全面封殺俄羅斯液化天然氣 美國擴大出口搶占歐洲市場 - 商傳媒",
+      "d": "2026-12-23"
+    },
+    {
+      "id": "rss-59975dd2a903",
+      "k": "布倫特原油現金今期期貨2702BZCURRENT",
+      "t": "布倫特原油(現金)今期期貨 (2702) (BZCURRENT) 期貨",
       "d": "2026-12-23"
     },
     {
@@ -5283,26 +5288,44 @@
     },
     {
       "id": "rss-0f4e3d883a95",
-      "k": "廣達AI伺服器事業大將楊麒令下月退休職缺將由趙茂",
-      "t": "廣達 AI 伺服器事業大將 楊麒令下月退休 職缺將由趙茂贊接任",
+      "k": "廣達AI伺服器將領退休新任接任",
+      "t": "廣達AI伺服器將領退休新任接任",
       "d": "2026-12-22"
     },
     {
       "id": "rss-329f2d7f66e9",
-      "k": "盤中失39K線台股跌至38857點跌逾700點",
-      "t": "盤中失39K線！台股跌至38857點、跌逾700點",
+      "k": "台股盤中大跌逾700點",
+      "t": "台股盤中大跌逾700點",
       "d": "2026-12-22"
     },
     {
       "id": "rss-8a8feb39fef4",
-      "k": "台新銀攜手穆迪推AI企業徵信20打造智慧授信與永",
-      "t": "台新銀攜手穆迪推「AI 企業徵信2.0」 打造智慧授信與永續金融新標竿| 科技產業| 產經",
+      "k": "台新銀推AI企業徵信20",
+      "t": "台新銀推AI企業徵信2.0",
       "d": "2026-12-22"
     },
     {
       "id": "rss-33f62955fa63",
-      "k": "油價反彈重燃通膨擔憂現貨黃金再度失守3600美元",
-      "t": "油價反彈重燃通膨擔憂，現貨黃金再度失守3,600美元！恐創2013年以來最差年度表現，跌跌不休何時才到頭？",
+      "k": "油價反彈引發通膨擔憂",
+      "t": "油價反彈引發通膨擔憂",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-cf24cc131972",
+      "k": "EuropeanAIStocksFallAfte",
+      "t": "European AI Stocks Fall After U.S. Congress Passes Export Restrictions -- Market Talk",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-20d8df4005eb",
+      "k": "新聞凱基投顧估恐慌性殺盤近尾聲台股有望看板Sto",
+      "t": "[新聞] 凱基投顧：估恐慌性殺盤近尾聲台股有望- 看板 Stock - 批踢踢實業坊",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-bc45c430f05e",
+      "k": "DJ在線AI伺服器淡季不淡ODM明年Q1動能可期",
+      "t": "《DJ在線》AI伺服器淡季不淡，ODM明年Q1動能可期",
       "d": "2026-12-22"
     },
     {
