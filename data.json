@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 00:27",
+  "updated_at": "2026-12-23 01:19",
   "range": {
     "start": "2026/12/19",
     "end": "2026/12/23"
@@ -14,6 +14,190 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-24767211b853",
+      "date": "2026-12-23",
+      "time": "00:02",
+      "added_at": "2026-12-23 01:19",
+      "title": "台股跌853點 法人點評耶誕封關行情",
+      "summary": "台股走跌853點 法人點評耶誕行情＋封關行情！",
+      "rationale": "台股大幅下跌反映市場風險偏好降低，未經證實",
+      "category": "財報與資金流",
+      "score": -0.8,
+      "companies": [],
+      "source": "LIFE 生活網",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOUWxmRFR2TmY0Wnk5clQ2Ukpua2toNmlkczhIdVV6REUtVU1rdE1McjRkTlNDRHZRU1pLQ3pXQ0NEcWxjVTU1LXN3M2hTdy03SkRpMmQzLWYzaE5aTUNFTk8xOGxvbjF5UWNMMlRlQk9jbzN0SWJSUE4wRzlDUGtzR2l3V1dmVTZEQXdLUE1ZV3ZHYUFFd0ZzYlFXV29QNTJmdzAyMTAxVGtFdW82ZWFwR04wenFnMWpFdlRkYndDZE5nNDBSU3pEUkpwLXBMQ2x0MW9iTEpXQzZaNmZDQkpuNm5yNEZXUXRuOGhBUl8tVFhCM0ozMXhlQTFrX1ZlY0s5WWl4YWs0SGNINFI0T21NWWNyZlliYlFL?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-46c44ca21476",
+      "date": "2026-12-22",
+      "time": "11:54",
+      "added_at": "2026-12-23 01:19",
+      "title": "輝達收購Hugging Face案　華倫籲嚴審以利公平競爭",
+      "summary": "美國參議員華倫今天呼籲司法部嚴審輝達收購Hugging Face案。她警告輝達此舉恐鞏固其AI晶片主導地位，不利競爭。Hugging Face執行長反駁，稱已向證管會提交中立承諾。. 路透社報導，民主黨聯邦參議員華倫（Elizabeth Warren）今天呼籲司法部「密切審查」輝",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": -0.7,
+      "companies": [
+        "輝達"
+      ],
+      "source": "中央社",
+      "url": "https://www.cna.com.tw/news/afe/202612220080.aspx",
+      "ptt_push": "33"
+    },
+    {
+      "id": "rss-3d1d1d4044f5",
+      "date": "2026-12-22",
+      "time": "23:50",
+      "added_at": "2026-12-23 01:19",
+      "title": "晶片管制法打斷美股年末行情",
+      "summary": "[新聞] 美股早盤／晶片管制法打斷年末行情費半- 看板 Stock - 批踢踢實業坊",
+      "rationale": "晶片管制法升級增加產業供應風險，未經證實",
+      "category": "財報與資金流",
+      "score": -0.9,
+      "companies": [],
+      "source": "ptt.cc",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hd3U2ejFmU0FXZ0VPam5UZHZkUWl0XzFZZ2tUQ0ljcmpOWjJSQUplMGlxWWlWWTQzNV95ZU9xUXM4ZGVTTXhQT0FPaGZKVmU0cmlWOXRMV3V2WXR5eGswYTB3?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-4843382f575c",
+      "date": "2026-12-22",
+      "time": "21:47",
+      "added_at": "2026-12-23 01:19",
+      "title": "美國限中國AI晶片出口 北京警告反制 半導體企業領跌",
+      "summary": "（即時）美國國會通過針對中國的全面性AI晶片出口限制後，北京警告可能採取報復反制，「半導體」相關企業領跌。",
+      "rationale": "出口限制升級導致供應鏈緊張，產業利空且未經證實反制效果",
+      "category": "重大政治人物與政策",
+      "score": -1.5,
+      "companies": [],
+      "source": "Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxNSG5oRjl1OVROWjljR1RTUm1ySEZZb2Vjd2g2SlRTOVpMcG9PMmx2VWhqMDhjU2xoWEdZLW9jWWZsSlc4WU16M3hISUZua0kyR0xTT05ZdkR4QlZlZXZmZXJUWmZIT2FQeXotOXJraWIwbkdvM2RUWWZCWUlESWxWekl5VWNPMjh1b21iR0ZSRVJsdGxIMkozc1BlOG9qOEFBZDk4TVQyYXhSQlN6OGVMaTBIU0lQU3FnbGNxUEgwRWk4M0o5UFc2LU4xSG5lTFRKMy1Jams0cVBCWFd4UjNwNTE1T0VDbVJOV2w2bWZIVzNUUDRpdkxraTFRdUpiUG1kNGh2cm9wQ1h0eVJldHhqdzVicDZ6TkhlZGZuR1hFQVJPaGhuVnR5Z0dXV01lVFdFN1E1aWI0UjhLWjdLWVg2YUJzSm9BQ2ZzY0Jic0VTSmxkTWlHbTl6Y1NOUExvb3EwbHA2TGlTaDFyMjVCUm1yY1VVTjhDWTBMbzJXeWg5ZE1RN3c1cHNSbmd3c3FETlVMQl9yY0I1YUxvdUFMd0VjS0FjcWo?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-1cec5be519f3",
+      "date": "2026-12-22",
+      "time": "23:52",
+      "added_at": "2026-12-23 01:19",
+      "title": "AI企業營收有限致中國股市跌逾23%",
+      "summary": "三家華爾街大型投資銀行2026年初時看好中國股市，預期會漲。其中一家更是預測MSCI中國指數在2026年有望上漲20%，然而該指數實際下跌23%，因為華爾街預期的市場樂觀因素均未實現——房市繼續惡化，消費仍低迷，人工智能（AI）企業營收有限，外資持續外流等。. 摩根大通（JPMo",
+      "rationale": "AI企業營收有限顯示產業成長動能不足，未經證實",
+      "category": "財報與資金流",
+      "score": -1.0,
+      "companies": [],
+      "source": "PTT股票板",
+      "url": "https://www.epochtimes.com/b5/26/12/22/n14911777.htm",
+      "ptt_push": "3",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-650a43f36067",
+      "date": "2026-12-22",
+      "time": "19:00",
+      "added_at": "2026-12-23 01:19",
+      "title": "2027年利率走升對美國銀行AI業務影響",
+      "summary": "2027 年利率走升與 AI 對美國銀行及資產管理業者的意義｜Goldman Sachs: Exchanges",
+      "rationale": "利率走升增加金融成本，間接影響AI相關資產配置",
+      "category": "AI 資料中心建設",
+      "score": -0.5,
+      "companies": [],
+      "source": "BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE90ZzlndU5rdEM2LWRUeWV4cGVWOUMxbTRFYkg2bkFpZXJUOEttY0JQY0FZNi1IaUhsUEgxcVBNemhKTktDMzBueW1zVkt3eVdVNzBtUF83aHMwTF9iYjBpOW1aMA?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-1b6ad914543a",
+      "date": "2026-12-22",
+      "time": "14:32",
+      "added_at": "2026-12-23 01:19",
+      "title": "油價守住漲幅 中東襲擊受關注",
+      "summary": "原油：油價在清淡交投中守住漲幅 市場關註中東襲擊事件",
+      "rationale": "能源價格與AI產業無直接關聯，屬中性",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "風火輪傳媒有限公司",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBXRTI1MXhneFM4NWZiQXBDaEtHUjJBRG1hTVNYRDFPQkYxUUVQa3llVll3TXM1S1pMNmZCV21wLUh2WGF2bXpVcFFDVm50MWlNc3Z0WjZRbi1sbGQ1TmFtUFFGekZ5Z2tWR3Z3LVp4dDRhY2JC?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-b13af8b5ca07",
+      "date": "2026-12-22",
+      "time": "22:12",
+      "added_at": "2026-12-23 01:19",
+      "title": "金價短期看跌走勢",
+      "summary": "專家一致認為：金價短期內“仍容易延續看跌走勢”",
+      "rationale": "黃金價格走勢與AI產業無直接關聯，中性",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeUIxakhCVlNvUFc2YWctUU54RlpHUUVMVklZVFJ0SW5QUWtNanFtUGZCQjNOdWk0eEZhMHR3aDdRaGlCU1pBS3RJZ2d2NUlwckF3OTlzMkwzRmJmZjZvbVQ1UkF1VUswdkVtYy1Vd3ExV3JQWE9zbnRMWU5EaU1KRzk5eVJoZjNsc2JiQmljMUtPbjNkbHh0cE52dWRoUEUxUHk2dURyWFZBem5aUmN6MFF5bl9XcS1Dd3RuU1RVbm0?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-a03b8cf33b80",
+      "date": "2026-12-22",
+      "time": "22:14",
+      "added_at": "2026-12-23 01:19",
+      "title": "交易員待美國通膨數據 欧元低迷",
+      "summary": "交易員靜待美國通膨數據，歐元持續低迷",
+      "rationale": "貨幣市場動向與AI產業無實質影響，中性",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "www.tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRHlDemY4RWE0RDR6THdEeFlGRGV6Z2VLRVJfNTBpRDlHYk1UdzZvcmdOQXk0aE9zNjBMREVFblJmeEg3cmVET1dqVzRYS2g1RnB2a05hbjduZTlkWnVSYUswR1d1ejN1MlVtR0otc29tRC10VkYycGJ4Q2NtLVljM3ZueGhMdGl6TzdIWXlXREtJUUhHS3VwTXlXZHZaT1dBdzY2b296bU8xSk5VR1ZNeU1pSEV1SERJUDZ5cmNCMA?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-e5963b1117eb",
+      "date": "2026-12-22",
+      "time": "21:29",
+      "added_at": "2026-12-23 01:19",
+      "title": "日本擬限境外存取高階算力 防軍用轉化",
+      "summary": "日本擬限境外存取資料中心高階算力 以防轉為軍事用途",
+      "rationale": "軍用用途風險升高，引發出口管制擴張與政治壓力",
+      "category": "AI 資料中心建設",
+      "score": -1.0,
+      "companies": [],
+      "source": "中時新聞網",
+      "url": "https://www.chinatimes.com/realtimenews/20261222004357-260408?chdtv",
+      "ptt_push": "4",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-dfc4e119934a",
+      "date": "2026-12-22",
+      "time": "22:46",
+      "added_at": "2026-12-23 01:19",
+      "title": "英鎊走強因GDP疲弱與鷹派聯準會",
+      "summary": "儘管英國國內生產總值（GDP）疲弱且聯準會前景偏鷹派，英鎊仍走強",
+      "rationale": "外幣走勢與AI產業無直接關聯，中性",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNYnJGRkZvaWRaUVVPS2gyVUtGcEFISmF3WGJpdXp5NGNnMHVZM3pYMWVJeTZzaGVJOWY4S3UtLUdxSUhXNTdZSmtYSjM2akdNRjNWLWRUUW5yc3hUYUZidURpOFQ0NUNQWExxREVWSDhoalJZODRma0ZEUERpTUJER3ZaYkNPLVcwVUczdW54NVlJZnA5d0FBaElPMFpac2tvYm5NcFhJZkc3MXo2Um5DeXdHa0xsN3BXUDlBckpxU1BhNUVFb2dFeUlxUmNuVGZZZXdCaUZkaTUtSEMzRXRCS0xmRnAwQ0w0RnQ0bzdiZUJaVlg3S3BV?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-8492cddc7c7b",
+      "date": "2026-12-22",
+      "time": "05:30",
+      "added_at": "2026-12-23 01:19",
+      "title": "護盤難度提升",
+      "summary": "財經青紅燈》這次護盤為何特別難?",
+      "rationale": "未經證實，且無直接AI產業影響",
+      "category": "各國金融體系",
+      "score": 0.0,
+      "companies": [],
+      "source": "自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBQjMxUjk1SF9kcV9RdWV1Z3kyOGJyaGNXeHFSVHBCcm1wNVJTZm5uTmFfbV9JZzdvdXQwUXlfSVoteUVseFk4STdiMkN6REctV19WRGhB0gFbQVVfeXFMTjlkSWFOMW5uZDh5clo0dTEzY0N5VTV0LTlkQ1haWDJTM1NnRUN3ajAtWnY4QVliUjdnX1RJQVN2Mm5nbVowZDZkZkdKRHJLUzhZZlBqbGhwT2JOSQ?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-ptt-58a4b38d4bc4",
       "date": "2026-12-22",
@@ -85,21 +269,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-7213990b53eb",
-      "date": "2026-12-22",
-      "time": "09:45",
-      "added_at": "2026-12-23 00:27",
-      "title": "中東不平靜油價上漲",
-      "summary": "《美股》消息面：美伊戰爭沒接近結束 中東不平靜油價續揚",
-      "rationale": "油價上漲增加全球成本，間接影響AI企業營運成本，但影響有限且未經證實",
-      "category": "重大政治人物與政策",
-      "score": 0.1,
-      "companies": [],
-      "source": "富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVGZFNjZpdlFEaWkwRVJjLVJlaWdUX0FQcVZaeHNLeXIyLW9UTnlOZWh4NHd0dFZSQi1BamNtV3ZZS2M4bHl3dFd2bXJDaXpMb013WkVLcU5PTi1UTzczcWsxLWdMOVFmc3N1SmVNSGFzTC11Qzg2Qm5EeXJnUEpFall2NXh0TW51?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-53d0d021c523",
       "date": "2026-12-22",
       "time": "16:32",
@@ -145,33 +314,19 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-500636a19658",
+      "id": "rss-7213990b53eb",
       "date": "2026-12-22",
-      "time": "16:25",
-      "added_at": "2026-12-23 00:26",
-      "title": "美聯儲利率預計2027年達4.5%",
-      "summary": "美聯儲：利率預計將在2027年3月達到4.50%的峰值 - 荷蘭合作銀行",
-      "rationale": "高利率增加企業融資成本，但AI產業長期投資仍具潛力，影響中性偏利多",
-      "category": "統計數據",
+      "time": "09:45",
+      "added_at": "2026-12-23 00:27",
+      "title": "中東不平靜油價上漲",
+      "summary": "《美股》消息面：美伊戰爭沒接近結束 中東不平靜油價續揚",
+      "rationale": "油價上漲增加全球成本，間接影響AI企業營運成本，但影響有限且未經證實",
+      "category": "重大政治人物與政策",
       "score": 0.1,
       "companies": [],
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZkJKam1RTmZ4RC1CeU00Q1VPVlBJeG0wTjhKMEtqcFplYmJRRDk0TzlCSzM3Zk45dUNqTXhvd2U3dFN0SWFIYmZvVWN4MTRQcE5LOXFwVjd1cWZna2F6dWNCeWQyYkpFMkQyNW1tQWQ1ei13aGZNTjcxNzRmTUtWaC1Ea1JjWXJzbmhoZ1lfdnFLR2F6SmllOHBvRVJiR3E3ZEFyalNTenRCSzVoRVc0dzE3TExWNjZpOGFhOFlmUDExMk9qSkkyREdRc1JrTGhH?oc=5",
+      "source": "富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVGZFNjZpdlFEaWkwRVJjLVJlaWdUX0FQcVZaeHNLeXIyLW9UTnlOZWh4NHd0dFZSQi1BamNtV3ZZS2M4bHl3dFd2bXJDaXpMb013WkVLcU5PTi1UTzczcWsxLWdMOVFmc3N1SmVNSGFzTC11Qzg2Qm5EeXJnUEpFall2NXh0TW51?oc=5",
       "judged_by": "model"
-    },
-    {
-      "id": "rss-51667ac0b344",
-      "date": "2026-12-22",
-      "time": "21:52",
-      "added_at": "2026-12-23 00:26",
-      "title": "美國關鍵通膨數據公布在即 美元高檔持穩主要貨幣震盪 | 民視新聞網",
-      "summary": "美國關鍵通膨數據公布在即 美元高檔持穩主要貨幣震盪 | 民視新聞網",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
-      "category": "統計數據",
-      "score": 0.0,
-      "companies": [],
-      "source": "LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zc0JNWkRZR1piZjlsNmFaM1VCVzA0N1I5b0FOelBQcWdaNDUwclJMNE5iSEhOcEdZRl8yUldTZThpSUI4M1dRWE02N0JaMjhlWkZHSkh3?oc=5"
     },
     {
       "id": "rss-6938572b671c",
@@ -201,6 +356,36 @@
       "companies": [],
       "source": "FXStreet",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRHRxWlluUUwyQlFtZ3Y0MUVPOU5zQlYtQjFpT0hXN2s5U3NTX2VhUHA0bUtOOGF1aEpsRndfUkxYcEpYQnB3aFYzMVBjT25Zb0ExZE5WQnBHRVdaQUlPSEdlejVIaWN0WVEtNUdZaW1rVlBoV1VSSWdIV09PT1ZYZzhBUkUwMVdJZDcydHlueThNdFBCRUJpWVFpWmNId0hpaTZ3WDlmTmZlMmdUSmRZUU1sMjRyU1N6NzVWTmt3?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-500636a19658",
+      "date": "2026-12-22",
+      "time": "16:25",
+      "added_at": "2026-12-23 00:26",
+      "title": "美聯儲利率預計2027年達4.5%",
+      "summary": "美聯儲：利率預計將在2027年3月達到4.50%的峰值 - 荷蘭合作銀行",
+      "rationale": "高利率增加企業融資成本，但AI產業長期投資仍具潛力，影響中性偏利多",
+      "category": "統計數據",
+      "score": 0.1,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZkJKam1RTmZ4RC1CeU00Q1VPVlBJeG0wTjhKMEtqcFplYmJRRDk0TzlCSzM3Zk45dUNqTXhvd2U3dFN0SWFIYmZvVWN4MTRQcE5LOXFwVjd1cWZna2F6dWNCeWQyYkpFMkQyNW1tQWQ1ei13aGZNTjcxNzRmTUtWaC1Ea1JjWXJzbmhoZ1lfdnFLR2F6SmllOHBvRVJiR3E3ZEFyalNTenRCSzVoRVc0dzE3TExWNjZpOGFhOFlmUDExMk9qSkkyREdRc1JrTGhH?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-51667ac0b344",
+      "date": "2026-12-22",
+      "time": "21:52",
+      "added_at": "2026-12-23 00:26",
+      "title": "美國通膨數據將公布 美元持穩貨幣震盪",
+      "summary": "美國關鍵通膨數據公布在即 美元高檔持穩主要貨幣震盪 | 民視新聞網",
+      "rationale": "通膨數據影響貨幣政策，與AI產業無直接關聯",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zc0JNWkRZR1piZjlsNmFaM1VCVzA0N1I5b0FOelBQcWdaNDUwclJMNE5iSEhOcEdZRl8yUldTZThpSUI4M1dRWE02N0JaMjhlWkZHSkh3?oc=5",
       "judged_by": "model"
     },
     {
@@ -2936,32 +3121,32 @@
   },
   "market": {
     "gold": {
-      "value": 3629.2,
+      "value": 3611.6,
       "unit": "美元／盎司",
-      "change7d": -0.26,
+      "change7d": -0.75,
       "series": [
         3638.8,
         3734.6,
         3677.9,
         3635.9,
-        3629.2
+        3611.6
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-22 23:33（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-23 01:19（台北時間）。"
     },
     "fx": {
-      "value": 33.093,
+      "value": 33.106,
       "unit": "新台幣／美元",
-      "change7d": -0.03,
+      "change7d": 0.01,
       "series": [
         33.104,
         33.067,
         33.099,
         33.104,
-        33.093
+        33.106
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-22 23:33（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-23 01:19（台北時間）。"
     }
   },
   "sectors": [
@@ -3013,7 +3198,7 @@
     "美國晶片管制擴及東南亞，數據中心融資轉向美系雲端",
     "AI資安需求上升，資拓宏宇訂單暴增反映產業實際需求"
   ],
-  "market_updated_at": "2026-12-22 23:33",
+  "market_updated_at": "2026-12-23 01:19",
   "overview_updated_at": "2026-12-23 00:35",
   "morning_report": {
     "date": "2026-12-22",
@@ -3110,7 +3295,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-22 23:33",
+    "updated_at": "2026-12-23 01:19",
     "date": "2026-12-22",
     "prev_days": 5,
     "history": [
@@ -3598,9 +3783,9 @@
     "verdict": "資金由半導體、電子零組件、光電流出，轉向通信網路、電機、電腦週邊；通信網路成交占比升至 8.93%，較前5日平均增加 4.01 個百分點。",
     "source_label": "證交所類股成交量值（12/22 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-22 23:33",
+  "sector_rotation_updated_at": "2026-12-23 01:19",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-22 23:33",
+    "updated_at": "2026-12-23 01:19",
     "source_label": "12/22 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -3725,8 +3910,14 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-22 23:33",
+  "tw_turnover_updated_at": "2026-12-23 01:19",
   "seen_events": [
+    {
+      "id": "rss-24767211b853",
+      "k": "台股走跌853點法人點評耶誕行情封關行情",
+      "t": "台股走跌853點 法人點評耶誕行情＋封關行情！",
+      "d": "2026-12-23"
+    },
     {
       "id": "rss-f1bffae2da76",
       "k": "AI盛極而衰恐拖累美經濟",
@@ -4665,56 +4856,56 @@
     },
     {
       "id": "rss-ptt-58a4b38d4bc4",
-      "k": "美股早盤晶片管制法打斷年末行情費半重挫5",
-      "t": "美股早盤／晶片管制法打斷年末行情 費半重挫5%",
+      "k": "晶片管制加嚴費半重挫5",
+      "t": "晶片管制加嚴 費半重挫5%",
       "d": "2026-12-22"
     },
     {
       "id": "rss-c120b3dea6a7",
-      "k": "台股盤後加權大跌853點瑞昱達發亮燈漲停CMon",
-      "t": "【台股盤後】加權大跌853點，瑞昱達發亮燈漲停-CMoney研究員發文",
+      "k": "台股大跌瑞昱達漲停",
+      "t": "台股大跌瑞昱達漲停",
       "d": "2026-12-22"
     },
     {
       "id": "rss-ptt-0fdeb080c42e",
-      "k": "Anthropic推出Claude56強化空間推",
-      "t": "Anthropic推出Claude 5.6，強化空間推理及科研安全限制",
+      "k": "Anthropic推Claude56強化空間推理",
+      "t": "Anthropic推Claude 5.6強化空間推理與安全",
       "d": "2026-12-22"
     },
     {
       "id": "rss-ptt-78c4b7393f32",
-      "k": "法人觀點富蘭克林看好基本面韌性足建議布局全球平衡",
-      "t": "法人觀點：富蘭克林看好基本面韌性足，建議布局全球平衡型基金",
+      "k": "富蘭克林看好AI基本面韌性",
+      "t": "富蘭克林看好AI基本面韌性",
       "d": "2026-12-22"
     },
     {
       "id": "rss-7213990b53eb",
-      "k": "美股消息面美伊戰爭沒接近結束中東不平靜油價續揚",
-      "t": "《美股》消息面：美伊戰爭沒接近結束 中東不平靜油價續揚",
+      "k": "中東不平靜油價上漲",
+      "t": "中東不平靜油價上漲",
       "d": "2026-12-22"
     },
     {
       "id": "rss-53d0d021c523",
-      "k": "美國祭出了兩萬多項制裁為何越來越難奏效",
-      "t": "美國祭出了兩萬多項制裁，為何越來越難奏效？",
+      "k": "美國制裁越加難奏效",
+      "t": "美國制裁越加難奏效",
       "d": "2026-12-22"
     },
     {
       "id": "rss-687ac3d1ff7b",
-      "k": "AI代理走入日常購物AIFIAN伴伴尋寶服務接住",
-      "t": "AI代理走入日常購物 AIFIAN伴伴尋寶服務接住深夜許願清單 | 王秀禾 | 地方新聞",
+      "k": "AI代理進日常購物服務擴展",
+      "t": "AI代理進日常購物服務擴展",
       "d": "2026-12-22"
     },
     {
       "id": "rss-28ce050138bf",
-      "k": "銀行行員注意金管會擬訂4大禁令明年上半年實施",
-      "t": "銀行行員注意！金管會擬訂4大禁令 明年上半年實施",
+      "k": "金管會擬4大禁令明年上路",
+      "t": "金管會擬4大禁令 明年上路",
       "d": "2026-12-22"
     },
     {
       "id": "rss-500636a19658",
-      "k": "美聯儲利率預計將在2027年3月達到450的峰值",
-      "t": "美聯儲：利率預計將在2027年3月達到4.50%的峰值 - 荷蘭合作銀行",
+      "k": "美聯儲利率預計2027年達45",
+      "t": "美聯儲利率預計2027年達4.5%",
       "d": "2026-12-22"
     },
     {
@@ -4725,14 +4916,80 @@
     },
     {
       "id": "rss-6938572b671c",
-      "k": "道瓊斯期貨上漲儘管市場擔憂人工智慧估值並押注美聯",
-      "t": "道瓊斯期貨上漲，儘管市場擔憂人工智慧估值並押注美聯儲加息",
+      "k": "道瓊斯期貨上漲AI估值憂慮並存",
+      "t": "道瓊斯期貨上漲，AI估值憂慮並存",
       "d": "2026-12-22"
     },
     {
       "id": "rss-e7e681a4aa1a",
-      "k": "鷹派聯準會前景下日圓難以獲得上行動能",
-      "t": "鷹派聯準會前景下，日圓難以獲得上行動能",
+      "k": "鷹派聯準會壓制日圓匯率",
+      "t": "鷹派聯準會壓制日圓匯率",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-ptt-46c44ca21476",
+      "k": "輝達收購HuggingFace案華倫籲嚴審以利公",
+      "t": "輝達收購Hugging Face案　華倫籲嚴審以利公平競爭",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-3d1d1d4044f5",
+      "k": "新聞美股早盤晶片管制法打斷年末行情費半看板Sto",
+      "t": "[新聞] 美股早盤／晶片管制法打斷年末行情費半- 看板 Stock - 批踢踢實業坊",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-4843382f575c",
+      "k": "即時美國國會通過針對中國的全面性AI晶片出口限制",
+      "t": "（即時）美國國會通過針對中國的全面性AI晶片出口限制後，北京警告可能採取報復反制，「半導體」相關企業領跌。",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-ptt-1cec5be519f3",
+      "k": "華爾街看多落空MSCI中國指數今年跌逾23",
+      "t": "華爾街看多落空 MSCI中國指數今年跌逾23%",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-650a43f36067",
+      "k": "2027年利率走升與AI對美國銀行及資產管理業者",
+      "t": "2027 年利率走升與 AI 對美國銀行及資產管理業者的意義｜Goldman Sachs: Exchanges",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-1b6ad914543a",
+      "k": "原油油價在清淡交投中守住漲幅市場關註中東襲擊事件",
+      "t": "原油：油價在清淡交投中守住漲幅 市場關註中東襲擊事件",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-b13af8b5ca07",
+      "k": "專家一致認為金價短期內仍容易延續看跌走勢",
+      "t": "專家一致認為：金價短期內“仍容易延續看跌走勢”",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-a03b8cf33b80",
+      "k": "交易員靜待美國通膨數據歐元持續低迷",
+      "t": "交易員靜待美國通膨數據，歐元持續低迷",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-ptt-e5963b1117eb",
+      "k": "日本擬限境外存取資料中心高階算力以防轉為軍事用途",
+      "t": "日本擬限境外存取資料中心高階算力 以防轉為軍事用途",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-dfc4e119934a",
+      "k": "儘管英國國內生產總值GDP疲弱且聯準會前景偏鷹派",
+      "t": "儘管英國國內生產總值（GDP）疲弱且聯準會前景偏鷹派，英鎊仍走強",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-8492cddc7c7b",
+      "k": "財經青紅燈這次護盤為何特別難",
+      "t": "財經青紅燈》這次護盤為何特別難?",
       "d": "2026-12-22"
     },
     {
