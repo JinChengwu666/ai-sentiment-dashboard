@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-23 05:58",
+  "updated_at": "2026-12-23 06:38",
   "range": {
     "start": "2026/12/19",
     "end": "2026/12/23"
   },
-  "headline": "AI晶片競爭加劇，中美管制緊繃，台廠受壓但資安需求增溫",
+  "headline": "AI技術進步與地緣管制衝突，半導體股受壓，資安與AI應用需求顯現",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,25 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-305790b878f3",
+      "date": "2026-12-23",
+      "time": "06:07",
+      "added_at": "2026-12-23 06:38",
+      "title": "老AI股遭利空質疑仍有肉嗎",
+      "summary": "AI利空多到怕？鴻海、廣達、緯創…3檔老AI還有肉嗎？官股法人喊撿便宜曝最新目標價- 上市櫃",
+      "rationale": "官股法人喊撿便宜反映市場利空擔憂，顯示投資人對老AI股信心不足，未經證實",
+      "category": "財報與資金流",
+      "score": -1.1,
+      "companies": [
+        "鴻海",
+        "廣達",
+        "緯創"
+      ],
+      "source": "旺得富理財網",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZUFMtMVFIZkRsUUdISVN4SV95bTF1dGlwUWZaZXdSVFBEZ0k4NnhUQ3Qzak5OcGdVNV9lNDhOYTU0b3pLdURaVmZyZGxoTndKVWNvYVAzS2xHbnNiR3ZXOTl5ZG42YURXNEE?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-dfe86f2e484f",
       "date": "2026-12-23",
@@ -141,21 +160,37 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-42b875e15580",
+      "id": "rss-4b10510005e0",
       "date": "2026-12-22",
-      "time": "17:37",
-      "added_at": "2026-12-23 05:58",
-      "title": "群聯華邦電投資前景存疑",
-      "summary": "[新聞] 群聯、華邦電還能買？ 郭哲榮喊「弱中透- 看板 Stock - 批踢踢實業坊",
-      "rationale": "投資人對電池與記憶體需求擔憂，未經證實",
+      "time": "11:54",
+      "added_at": "2026-12-23 06:38",
+      "title": "合勤控爆量漲停，4檔網通概念同步卡位",
+      "summary": "【即時新聞】合勤控(3704)爆量衝近漲停，這「4檔網通概念股」大戶同步卡位！",
+      "rationale": "合勤控漲停反映市場對網通概念股熱情，顯示AI相關供應鏈需求上升，屬利多。",
       "category": "財報與資金流",
-      "score": -0.6,
+      "score": 0.8,
       "companies": [
-        "華邦電",
-        "群聯"
+        "合勤控"
       ],
-      "source": "ptt.cc",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9LNnZwV0V3XzItQmIwQjFtcTEzeGFFRTk1Y0Y2TFpUSmJsdkJOMms2LWpIMk1VelluQXJoV2dZdkVibmFKamhZT21jVWdCMnphUFhkaHJxdFNwTDBrTS00aXdB?oc=5",
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVUdvSE5NU3JoZjFEeWU2VkxkRlh4U09BWngtVlczTDdncThpZG5TZm5mc0k1U2ppTnllN0JMUjhLSlNwRk1ydHlhS3ZldmxBcDViVlhSbUZMTGtjeHhYTmF4NjN3SHJXRURSWkptdm9GamFQR2RtYk5xc2Y4RkJYZzZsQVhLWFR0eWo2bDBIa2M?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-51906206998e",
+      "date": "2026-12-22",
+      "time": "14:43",
+      "added_at": "2026-12-23 06:38",
+      "title": "智易爆量攻漲停法人狂掃",
+      "summary": "【即時新聞】智易爆量1.4萬張攻漲停189.5元，法人狂掃還能追？",
+      "rationale": "股價暴漲且法人大量買入，顯示市場熱絡與投資信心，屬利多。",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [
+        "智易"
+      ],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOakpEU2ZTSGFsU25wdHZtbmZWQTd6Q3NwaFFESGlkdTd2UlNmUFRXcHpqcDBPM3p4ckwyamFzamJwZGlNUzJIZ1cwZlJoTi05ZkRlY0FpdlU0NUlidzgzOUZrdGc5TlNKREN2a0ttckdUMEdfYXJuMFE0SS1mWDVhYzY0alZldFZEYS1tMjFGT0Q?oc=5",
       "judged_by": "model"
     },
     {
@@ -532,21 +567,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-53d0d021c523",
-      "date": "2026-12-22",
-      "time": "16:32",
-      "added_at": "2026-12-23 00:27",
-      "title": "美國制裁越加難奏效",
-      "summary": "美國祭出了兩萬多項制裁，為何越來越難奏效？",
-      "rationale": "制裁難奏效反映技術封鎖失效，增加國際合作風險，未經證實",
-      "category": "重大政治人物與政策",
-      "score": -0.8,
-      "companies": [],
-      "source": "华尔街日报中文网",
-      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOanRXb0JtS3RIRkYxenhYLXctN0hFZUYzR01HTkljcTc1RGl3bUtRel82S3R1aUtESHZIM1p3bWE3ZlNGS2M3YWdXMmFPVWQxUGRybkxHMXd1RGEtSFp1WXNXSTExYUZVbjY2b1R1MWVEQW5SV2oxLXIwQ0lGWDdMYTRVRXZMb1ZfVHRYSEk1akdwOWR3VFM2blR4OTJVdzlBTUF4TFJ0OGtCdmk0NjQ0Q00tVGdOc28ySWY3TkJKbDdlc3hpU0lycmJvRFV0VDhMdGNJcVctUDgxYWl0b1JPYngzWTZkX1VOZHJuMFRmNU5EU2RsUHNRdUEwNl9QUlZmN09lY1k0UHh6blZGN01VbTloYVppM19TWXZydy11VURmRmlRV0NLSDJnYjA1YS1IeE9v?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-6938572b671c",
       "date": "2026-12-22",
       "time": "16:55",
@@ -623,21 +643,6 @@
       "companies": [],
       "source": "LIFE 生活網",
       "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxQSWFnc1dveFBOb05va3FYVzlRTGNKUGR6azJPNmx1MUxEbHhCNDh4b0p4UDBua2h6ejFGTkhTcTBuTzQ5MDBnaG5UdVQ4bnJ3d21mbVFLbHN2eTNtd1hsdHUwbTZlcTJsZDF0WkZIWE84RzZEU3loZk9jbFo3Z0ZLRzBZNGRHZFY5b1Zkc0pLcDdSY1ZXc1c1aGxqek9oRFVYZnBuc08tZGtNZzF0SVRiVlRXRTU1NG5OMzYzS3lxSnlURm1VN3F1akRWY2RiVGpGTm1hRUExYWNYVGszUkR5ckNzNzBISXRWeUp3S3dXZ1VvRlVaaW1abTcxTFNSY1A0bll3LUZrczdIaGsydUp1RHFMRDA5UWp0QUlWNHpWaG5rMzFuTWhtbll2enVtZ25objJBc0JYMGxvV1llN3R1NG11b3ZySjNzMHNuY29LYXJaTE1Uc2k4SUhwbDRaVDlCMV9ZVGoxeUhHRVNjTEM5eWd1ZTNwQ2c5ZURQWVhncXh2OHZX?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-3b5f630210c0",
-      "date": "2026-12-22",
-      "time": "18:04",
-      "added_at": "2026-12-22 23:33",
-      "title": "美以攻打伊朗油價飆升至110美元",
-      "summary": "2026美以攻打伊朗戰火不斷！荷姆茲封鎖油價飆破110美元！",
-      "rationale": "地緣戰火升溫影響全球供應鏈，未直接關聯AI產業，屬外生風險，微利空",
-      "category": "重大政治人物與政策",
-      "score": -0.2,
-      "companies": [],
-      "source": "JUKSY 街星",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5Rc2ZLQXdXN0VJazA2T05ZWHducTJOSXRMcWFQVWVsZEIxaWM1dEx5T1R2cXQ3UHRva09CcWNuUnlZTVdGQmVEbF9RaDM?oc=5",
       "judged_by": "model"
     },
     {
@@ -3285,11 +3290,11 @@
   "stance": {
     "tw": {
       "label": "中性偏空",
-      "text": "台股大跌與晶片管制加嚴影響台廠，資金流動疲弱，但資安需求提升提供部分支撐。"
+      "text": "台股大跌與成本公開引發市場憂慮，資金流動受抑，雖有AI需求成長，但整體偏空"
     },
     "us": {
-      "label": "中性偏空",
-      "text": "美國晶片管制與出口限制加劇，AI企業受壓，但部分企業如英特爾獲大單，顯示局部利多。"
+      "label": "中性偏多",
+      "text": "AI軟體與晶片技術進步推動部分應用，但出口管制與過剩疑慮限制成長空間"
     }
   },
   "market": {
@@ -3326,53 +3331,53 @@
     {
       "name": "輝達",
       "stance": "分化",
-      "text": "黃仁勳定調新身分，但美光與OpenAI競爭，GPU過剩疑慮存。"
+      "text": "黃仁勳定調新身分與OpenAI競爭，但晶片過剩與管制風險並存"
     },
     {
       "name": "台積電",
       "stance": "中性",
-      "text": "無直接事件，未見明確利多或利空，影響有限。"
+      "text": "無直接事件，未見明確利多或利空，影響有限"
     },
     {
       "name": "聯發科／博通",
       "stance": "偏多",
-      "text": "博通搶市客製化晶片，台廠受部分替代壓力，但訂單仍具潛力。"
+      "text": "博通搶市客製化晶片，聯發科獲中國大單，顯示市場需求支撐"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "中性偏空",
-      "text": "美國出口管制影響AI股，核心雲服務受制於地緣限制。"
+      "text": "AI接管金流議題引發監理關注，但無具體利多支撐"
     },
     {
       "name": "AI／半導體、台灣科技基金",
-      "stance": "偏空",
-      "text": "晶片管制與財報過剩疑慮壓制市場，資金流動偏負。"
+      "stance": "偏多",
+      "text": "AI資安需求與晶片應用擴張，帶動相關基金買盤"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性",
-      "text": "台股大跌引發憂慮，但無具體資金動向或政策支撐。"
+      "text": "無直接事件，資金流動受大盤與政策影響，缺乏明確方向"
     },
     {
       "name": "資安基金／ETF",
       "stance": "偏多",
-      "text": "AI資安需求升溫，資拓宏宇訂單暴增，反映實際需求增長。"
+      "text": "AI網攻引發資安需求，資拓宏宇訂單暴增，反映實際需求"
     },
     {
       "name": "高股息基金／ETF",
-      "stance": "中性",
-      "text": "高利率與監管嚴苛壓制投資，但無明確資金流入數據。"
+      "stance": "中性偏空",
+      "text": "高利率與監管嚴苛壓制投資人布局，收益吸引力下降"
     }
   ],
   "watchlist": [
-    "美國晶片管制法案簽署後對台灣半導體供應鏈的實際影響",
-    "OpenAI與Anthropic新模型對輝達軟體護城河的具體衝擊",
-    "AI資安需求增長是否持續推動資安基金訂單擴張",
-    "博通與英特爾在中國市場的採購動向對台廠的替代風險",
-    "台股成本公開引發的市場信心與資金流動變化"
+    "美國晶片管制法案簽署後對全球供應鏈的實際影響與企業應對",
+    "輝達與AMD在AI軟體與晶片性價比上的競爭態勢演進",
+    "AI資安需求擴張對資安基金訂單與訂單成長的持續性",
+    "台股成本公開引發的市場信心與資金流動變化",
+    "GPT-Ada設計晶片能力對企業硬體成本的實際節省效果"
   ],
   "market_updated_at": "2026-12-23 05:58",
-  "overview_updated_at": "2026-12-23 05:17",
+  "overview_updated_at": "2026-12-23 06:44",
   "morning_report": {
     "date": "2026-12-22",
     "updated_at": "2026-12-22 07:48",
@@ -4141,20 +4146,26 @@
     },
     {
       "id": "rss-dfe86f2e484f",
-      "k": "美國出口法案衝擊晶片製造商納斯達克100指數下跌",
-      "t": "美國出口法案衝擊晶片製造商，納斯達克100指數下跌",
+      "k": "美國出口法案衝擊晶片製造商",
+      "t": "美國出口法案衝擊晶片製造商",
       "d": "2026-12-23"
     },
     {
       "id": "rss-309eeb93c691",
-      "k": "戴爾今年狂漲183擊敗多數AI股華爾街看到了什麼",
-      "t": "戴爾今年狂漲183%！擊敗多數AI股華爾街看到了什麼？美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "k": "戴爾股價暴漲183華爾街重視AI動能",
+      "t": "戴爾股價暴漲183% 華爾街重視AI動能",
       "d": "2026-12-23"
     },
     {
       "id": "rss-a6cacad58bde",
-      "k": "觀點投書當AI代理人接管鏈上金流金融監理如何守住",
-      "t": "觀點投書：當AI代理人接管鏈上金流，金融監理如何守住毫秒級防線 | 李逸元 | 評論",
+      "k": "AI接管鏈上金流金融監理防線受議",
+      "t": "AI接管鏈上金流，金融監理防線受議",
+      "d": "2026-12-23"
+    },
+    {
+      "id": "rss-305790b878f3",
+      "k": "AI利空多到怕鴻海廣達緯創3檔老AI還有肉嗎官股",
+      "t": "AI利空多到怕？鴻海、廣達、緯創…3檔老AI還有肉嗎？官股法人喊撿便宜曝最新目標價- 上市櫃",
       "d": "2026-12-23"
     },
     {
@@ -5383,8 +5394,20 @@
     },
     {
       "id": "rss-8c0d8c7a9ba1",
-      "k": "PQC引爆網通換機潮7檔漲停但中磊自己說大規模導",
-      "t": "PQC引爆網通換機潮：7檔漲停，但中磊自己說「大規模導入還要好幾年」",
+      "k": "PQC換機潮引爆股價漲停",
+      "t": "PQC換機潮引爆股價漲停",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-4b10510005e0",
+      "k": "即時新聞合勤控3704爆量衝近漲停這4檔網通概念",
+      "t": "【即時新聞】合勤控(3704)爆量衝近漲停，這「4檔網通概念股」大戶同步卡位！",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-51906206998e",
+      "k": "即時新聞智易爆量14萬張攻漲停1895元法人狂掃",
+      "t": "【即時新聞】智易爆量1.4萬張攻漲停189.5元，法人狂掃還能追？",
       "d": "2026-12-22"
     },
     {
