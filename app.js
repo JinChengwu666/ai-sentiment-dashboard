@@ -514,6 +514,9 @@ function renderMorningChips(chips){
   if(window.echarts){
     ecBindResize();
     const fEl=el.querySelector(".ec-foreign");
+    // y 軸上下留白給柱外標籤：負值標籤在柱下，若軸底貼齊最小值會壓到 x 軸日期
+    const fVals=f5.map(i=>i.net_yi), fSpan=(Math.max(...fVals,0)-Math.min(...fVals,0))||1;
+    const fYMin=Math.min(...fVals,0)-fSpan*0.24, fYMax=Math.max(...fVals,0)+fSpan*0.16;
     if(fEl && f5.length) ecMount(fEl,215).setOption({...ecAnim(),
       tooltip:{...ecTip,formatter:p=>{const i=f5[p.dataIndex];
         return `${fmtDate(i.date)} 外資 ${i.net_yi>=0?"買超":"賣超"} ${Math.abs(i.net_yi).toFixed(1)}億`;}},
@@ -521,7 +524,7 @@ function renderMorningChips(chips){
       xAxis:{type:"category",data:f5.map(i=>fmtDate(i.date)),
         axisLine:{lineStyle:{color:"rgba(203,189,157,.55)"}},axisTick:{show:false},
         axisLabel:{...ecAxisLabel}},
-      yAxis:{type:"value",axisLabel:{show:false},
+      yAxis:{type:"value",min:fYMin,max:fYMax,axisLabel:{show:false},
         splitLine:{lineStyle:{color:GRID,type:"dashed",opacity:.55}}},
       series:[{type:"bar",barWidth:"48%",...ecTrack,emphasis:ecBarEmph,
         data:f5.map(i=>{const c=i.net_yi>0.05?COLORS.bull:i.net_yi<-0.05?COLORS.bear:COLORS.neutral;
@@ -572,10 +575,14 @@ function renderMorning(d){
   const idxEl=$("#morningIndices");
   if(window.echarts && idxRows.length){
     idxEl.innerHTML=""; ecBindResize();
+    // x 軸左留白給負值柱外標籤：軸左貼齊最小值時標籤會壓到 y 軸類別名（如費半）
+    const iVals=idxRows.map(r=>r.value),
+      iSpan=(Math.max(...iVals,0)-Math.min(...iVals,0))||1;
+    const iXMin=Math.min(...iVals,0)-iSpan*0.34, iXMax=Math.max(...iVals,0)+iSpan*0.06;
     ecMount(idxEl,idxRows.length*40+16).setOption({...ecAnim(),
       tooltip:{...ecTip,formatter:p=>`${p.name} ${idxRows[p.dataIndex].text}`},
       grid:{left:4,right:76,top:4,bottom:2,containLabel:true},
-      xAxis:{type:"value",axisLabel:{show:false},
+      xAxis:{type:"value",min:iXMin,max:iXMax,axisLabel:{show:false},
         splitLine:{lineStyle:{color:GRID,type:"dashed",opacity:.55}}},
       yAxis:{type:"category",inverse:true,data:idxRows.map(r=>r.label),
         axisLine:{show:false},axisTick:{show:false},
