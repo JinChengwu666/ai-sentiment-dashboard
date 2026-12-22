@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 06:38",
+  "updated_at": "2026-12-23 07:15",
   "range": {
     "start": "2026/12/19",
     "end": "2026/12/23"
@@ -14,6 +14,54 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-ptt-467bbc44d91f",
+      "date": "2026-12-23",
+      "time": "06:38",
+      "added_at": "2026-12-23 07:15",
+      "title": "輝達信用評等降風險升",
+      "summary": "輝達信用評等遭降至「AA-」 標普點名2大風險成隱患",
+      "rationale": "信用評等下降反映財務風險增加",
+      "category": "財報與資金流",
+      "score": -0.8,
+      "companies": [
+        "輝達"
+      ],
+      "source": "PTT股票板",
+      "url": "https://www.pttweb.cc/bbs/Stock/M.1797979099.A.19A",
+      "ptt_push": "6",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-9f205a4bf981",
+      "date": "2026-12-23",
+      "time": "07:02",
+      "added_at": "2026-12-23 07:15",
+      "title": "出口禁令重擊費半股價急跌",
+      "summary": "【美股盤勢】出口禁令重擊，費半急殺逾4.5%（2026.12.23）",
+      "rationale": "出口管制升級導致股價重挫，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -2.0,
+      "companies": [],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSHgwT1BmekJIZlNZWkdCRHJnYXUxY21DOXN2ek1ha0FUSTBWVTA1cDd0YkMxS2x4cDR4RVI3VTgxWWZSQmg5a2RWR2RsZFdQQTdxNllaV2pSSUtFSnZJYzNld2xQNnFoaW50MDNlVjRjUlBaMkZ2ci1Rck1ndXZKZHlLc1FFM0F1a2NoUmp3?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-e9ed07619240",
+      "date": "2026-12-23",
+      "time": "06:32",
+      "added_at": "2026-12-23 07:15",
+      "title": "晶片股血洗費半慘跌",
+      "summary": "美股晶片股再遭血洗 費半慘跌4.57%",
+      "rationale": "股價重挫顯示市場對產業信心受損",
+      "category": "財報與資金流",
+      "score": -2.0,
+      "companies": [],
+      "source": "Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTDI4TjFaN0xGcUZuN3lrZzl6Z3hIRlJ1NlhxQ3JmMEZ1cURqOWg2aGFtaE1Ob2l5NmJKRjFSUi16QTJVMjFfVTVNalhoZktZcXAxcUtBNXQ2aGhNcFBBbjF3TDNvRnZlbnlBb3VRZUVJOGpIMm9MYktybWtEaE1Gd3dnazZxM0M5T1R3emI5bHBGM2lybWpRYjhGVTExNFoxQXdEemctOTRZajR0Z2FXa2syYlBtOWRvU3picHVOS3JaMy1kcFZSaFZIMGxoaEZNemZMLUZmVUlaWWN2d093c3ViYmdwMzYtZkctRm80WHloeVZ6NVE?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-305790b878f3",
       "date": "2026-12-23",
@@ -157,40 +205,6 @@
       "companies": [],
       "source": "LIFE 生活網",
       "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOUWxmRFR2TmY0Wnk5clQ2Ukpua2toNmlkczhIdVV6REUtVU1rdE1McjRkTlNDRHZRU1pLQ3pXQ0NEcWxjVTU1LXN3M2hTdy03SkRpMmQzLWYzaE5aTUNFTk8xOGxvbjF5UWNMMlRlQk9jbzN0SWJSUE4wRzlDUGtzR2l3V1dmVTZEQXdLUE1ZV3ZHYUFFd0ZzYlFXV29QNTJmdzAyMTAxVGtFdW82ZWFwR04wenFnMWpFdlRkYndDZE5nNDBSU3pEUkpwLXBMQ2x0MW9iTEpXQzZaNmZDQkpuNm5yNEZXUXRuOGhBUl8tVFhCM0ozMXhlQTFrX1ZlY0s5WWl4YWs0SGNINFI0T21NWWNyZlliYlFL?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-4b10510005e0",
-      "date": "2026-12-22",
-      "time": "11:54",
-      "added_at": "2026-12-23 06:38",
-      "title": "合勤控爆量漲停，4檔網通概念同步卡位",
-      "summary": "【即時新聞】合勤控(3704)爆量衝近漲停，這「4檔網通概念股」大戶同步卡位！",
-      "rationale": "合勤控漲停反映市場對網通概念股熱情，顯示AI相關供應鏈需求上升，屬利多。",
-      "category": "財報與資金流",
-      "score": 0.8,
-      "companies": [
-        "合勤控"
-      ],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVUdvSE5NU3JoZjFEeWU2VkxkRlh4U09BWngtVlczTDdncThpZG5TZm5mc0k1U2ppTnllN0JMUjhLSlNwRk1ydHlhS3ZldmxBcDViVlhSbUZMTGtjeHhYTmF4NjN3SHJXRURSWkptdm9GamFQR2RtYk5xc2Y4RkJYZzZsQVhLWFR0eWo2bDBIa2M?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-51906206998e",
-      "date": "2026-12-22",
-      "time": "14:43",
-      "added_at": "2026-12-23 06:38",
-      "title": "智易爆量攻漲停法人狂掃",
-      "summary": "【即時新聞】智易爆量1.4萬張攻漲停189.5元，法人狂掃還能追？",
-      "rationale": "股價暴漲且法人大量買入，顯示市場熱絡與投資信心，屬利多。",
-      "category": "財報與資金流",
-      "score": 0.8,
-      "companies": [
-        "智易"
-      ],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOakpEU2ZTSGFsU25wdHZtbmZWQTd6Q3NwaFFESGlkdTd2UlNmUFRXcHpqcDBPM3p4ckwyamFzamJwZGlNUzJIZ1cwZlJoTi05ZkRlY0FpdlU0NUlidzgzOUZrdGc5TlNKREN2a0ttckdUMEdfYXJuMFE0SS1mWDVhYzY0alZldFZEYS1tMjFGT0Q?oc=5",
       "judged_by": "model"
     },
     {
@@ -400,21 +414,6 @@
       "companies": [],
       "source": "富途牛牛",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLWw1ZGpqbTZNU0FLaWczUlZKSmhjbUNKeHZwWkEycWRyTkhtVlBSMVdfeFJoSFpaT2VVR2VmLXVNd29taDF2VUtwamxrQURCOE5ma3Y0Z3dweVZPeTdJYVdWVUloYjYwaTJlRmtzQ3E0ajgzci1fY005V2JXekpvX25BaEdacEIySm1aUHJ2eFpuWF9uNE5mRHE0QlR2MzlIZjRhOVdFZmE3VkRhTmc?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-405c0183be4f",
-      "date": "2026-12-22",
-      "time": "21:34",
-      "added_at": "2026-12-23 02:00",
-      "title": "債券免稅延至2036年",
-      "summary": "重大「利」多！公司債、金融債及債券ETF免證交稅 再延10年至2036年底",
-      "rationale": "金融負債成本降低，刺激投資與AI相關融資",
-      "category": "重大政治人物與政策",
-      "score": 0.8,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wWERzeUZyZGhXc25OSVNPbGZhaU5JazNhdVp2aFgzZ1FialJ4YnkybmZvakZOVEdzWlhyTjNOdlZpZnptbXVXdS1GaXhZb19saTlB?oc=5",
       "judged_by": "model"
     },
     {
@@ -3299,32 +3298,32 @@
   },
   "market": {
     "gold": {
-      "value": 3613.8,
+      "value": 3618.7,
       "unit": "美元／盎司",
-      "change7d": -0.69,
+      "change7d": -0.55,
       "series": [
         3638.8,
         3734.6,
         3677.9,
         3635.9,
-        3613.8
+        3618.7
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-23 05:58（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-23 07:15（台北時間）。"
     },
     "fx": {
-      "value": 33.093,
+      "value": 33.083,
       "unit": "新台幣／美元",
-      "change7d": -0.03,
+      "change7d": -0.06,
       "series": [
         33.104,
         33.067,
         33.099,
         33.104,
-        33.093
+        33.083
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-23 05:58（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-23 07:15（台北時間）。"
     }
   },
   "sectors": [
@@ -3376,7 +3375,7 @@
     "台股成本公開引發的市場信心與資金流動變化",
     "GPT-Ada設計晶片能力對企業硬體成本的實際節省效果"
   ],
-  "market_updated_at": "2026-12-23 05:58",
+  "market_updated_at": "2026-12-23 07:15",
   "overview_updated_at": "2026-12-23 06:44",
   "morning_report": {
     "date": "2026-12-22",
@@ -3473,7 +3472,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-23 05:58",
+    "updated_at": "2026-12-23 07:15",
     "date": "2026-12-22",
     "prev_days": 5,
     "history": [
@@ -3961,9 +3960,9 @@
     "verdict": "資金由半導體、電子零組件、光電流出，轉向通信網路、電機、電腦週邊；通信網路成交占比升至 8.93%，較前5日平均增加 4.01 個百分點。",
     "source_label": "證交所類股成交量值（12/22 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-23 05:58",
+  "sector_rotation_updated_at": "2026-12-23 07:15",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-23 05:58",
+    "updated_at": "2026-12-23 07:15",
     "source_label": "12/22 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4088,7 +4087,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-23 05:58",
+  "tw_turnover_updated_at": "2026-12-23 07:15",
   "seen_events": [
     {
       "id": "rss-24767211b853",
@@ -4164,8 +4163,26 @@
     },
     {
       "id": "rss-305790b878f3",
-      "k": "AI利空多到怕鴻海廣達緯創3檔老AI還有肉嗎官股",
-      "t": "AI利空多到怕？鴻海、廣達、緯創…3檔老AI還有肉嗎？官股法人喊撿便宜曝最新目標價- 上市櫃",
+      "k": "老AI股遭利空質疑仍有肉嗎",
+      "t": "老AI股遭利空質疑仍有肉嗎",
+      "d": "2026-12-23"
+    },
+    {
+      "id": "rss-ptt-467bbc44d91f",
+      "k": "輝達信用評等遭降至AA標普點名2大風險成隱患",
+      "t": "輝達信用評等遭降至「AA-」 標普點名2大風險成隱患",
+      "d": "2026-12-23"
+    },
+    {
+      "id": "rss-9f205a4bf981",
+      "k": "美股盤勢出口禁令重擊費半急殺逾452026122",
+      "t": "【美股盤勢】出口禁令重擊，費半急殺逾4.5%（2026.12.23）",
+      "d": "2026-12-23"
+    },
+    {
+      "id": "rss-e9ed07619240",
+      "k": "美股晶片股再遭血洗費半慘跌457",
+      "t": "美股晶片股再遭血洗 費半慘跌4.57%",
       "d": "2026-12-23"
     },
     {
