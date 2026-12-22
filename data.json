@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 17:49",
+  "updated_at": "2026-12-22 18:33",
   "range": {
     "start": "2026/12/18",
     "end": "2026/12/22"
@@ -14,6 +14,176 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-742e8d125822",
+      "date": "2026-12-22",
+      "time": "18:11",
+      "added_at": "2026-12-22 18:33",
+      "title": "美國通過晶片出口管制 台廠承諾遵守法規",
+      "summary": "美國會通過晶片出口管制法案，經部：台廠將與客戶遵守法規 TechNews",
+      "rationale": "出口管制升級增加供應鏈風險，影響台廠營運，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -1.0,
+      "companies": [],
+      "source": "TechNews 科技新報",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdFZDSktmaHBWQUN5OU5lT0ZadG15b2RVekRUX3Y3cDNHTTgxYzJabXVaZS1FYUwtWWFHLTBRMnh6ZnB5QjUxQnF2MkxmbjZWWjRPM3FqdWZmRFZDeE9FM1FVVEROUXpad01ralpuRVhmRU92MEtEZ0lUNUdXUUIxYnFXOVR3M0stYjh0UTlVLUhERnpzQkVGb3JlQQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-c3fbe52f86ae",
+      "date": "2026-12-22",
+      "time": "18:00",
+      "added_at": "2026-12-22 18:33",
+      "title": "央行升息因素影響股市決策",
+      "summary": "打破十連凍央行升息半碼為哪樁？升息的「息」是什麼？哪些因素會影響央行決策？｜看圖說股市",
+      "rationale": "討論升息因素，無直接產業影響，屬中性",
+      "category": "各國金融體系",
+      "score": 0.0,
+      "companies": [],
+      "source": "Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi4ARBVV95cUxOUHZVdGVLbUliS1d0NjEzRWhyT09GWmRXYXd1aWgxbGE0ZGZrS3UzTkNvRHZGMGlMSUR5REJQSjZocHd3X19fbFZSQ09lMC1tRmlCUEc4eDhXYVg1S0R4a3o2b1M5ajg4TjFNYjF5SkQxcmxINk1WaU1vdmdtdDczY0lydzBsbFhTUVJHeHEtckppRlF1OHB1WXZsOVdoZkxtekhJNTVXd1VCT2k0OUFzNm1WSXc0SUdUcEI0WDBTOGFHek9LSHludUZiVTlBaDI4dHNnTHY0b0JOdW1PNnh0Ym1MRW1FaWU3RXVKMnZDSmdWaHBUYjVIOTlNdDkzRlQ0ZHpfSmxva0l2TlVPdmp3SFphUk1IcGdBV0tDVlJXQ1NsSTZqNHB1MFIxM09WRERzNkJWdS1NLWEwTTN1N245R1VRRHBWU0wzbXhCUmxhLTRTOFd4MndGVFNLV2MycjBIaGw5dnZzRXg3eW1RVmxvMVJGekc2M1k5VmRURTFDbmdiZ3lsbHN0Q1BlYkpjWVhPM3NwOEtJYjlyN1U0UVQ3V0NtUFBqNlo3alhxZ19sZHlrU3VwMjVmd3B0RTc1dnd2QzBOZVp6U05za2VJZ3FrWG1ZZUhKaUV6MVoxVVNqZmpsTlJrU0VieU5nLWdCMjViSjFVR09EajhNaGsxbFJCVTl5TEZkQ0R4dFpzTmo5RF9UQ1lteFVmenptMXZTc2UzYURleEVVdnV1X25laTl1WURNc3ZaRVVEVjhndmNFZm1RNkFLNE9FNHNWc1U4WTBQUlh2VjFlbVBkcXhJMFFyVw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-45260214d8fa",
+      "date": "2026-12-22",
+      "time": "13:29",
+      "added_at": "2026-12-22 18:32",
+      "title": "輝達晶片管制法案通過黃仁勳道歉",
+      "summary": "輝達晶片管制法案倒數！眾院 331 比 0 通過、黃仁勳年終信認錯道歉，2027 三道監管期限一次看懂｜股市話題",
+      "rationale": "晶片管制法案通過，影響AI供應鏈，未經證實具體執行細節",
+      "category": "重大政治人物與政策",
+      "score": -1.5,
+      "companies": [
+        "輝達",
+        "永豐金"
+      ],
+      "source": "永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPdWUyMFZCRkk1czRoNkN5N1hHRTZYZTJjc2xCdmNVSnRoS0RQMkVKWU1ScXZEYnpPY25rQV9jT29JNkFzdFFHQS1GX0pQQzhwYk5MOXVjdl9JSDVZZlFPMXcyeHNtSkxyTmZSYko3TEdDSkRjeGY1VGJ6SGxnOGVXbkhoS2xzandEYzJtcFVzVXM3eTRXdGl6UnJudXh0RXFvazhIVXJmU2FJdVJfd3M0M1QzajRLTzZVeDE2UVRfZno3QjJHOENzUGZuNjNiYnRwdzVza3Q3RGY0SUREMWROdDVEQXRwZlBtNGtNeEJhMWpSdlpjTkkxa1BpYi1IWVo5SGNrX0JUbG1PNkt4ZVZHcml2eXR5RXlzR1laS3d1VlhjdDZ3N0Y5S09PNFBwTnE3QUt4bmlMNm90cEw4UnZxQWpoam9QV1lqbzBXV1RpUVRzRnU0czVrRFdac3FCN3prSWpIY0lXM0YyZXE0cWJ2VkwzdGQyeVdMSDAzdmQzQkhPeUw1aGs2czctTno0eVRSN1JfNG4wX0FXbGxZMjB3OG1sZnVLTkppYUNWamhXcnJGRHJaNGlsc2dmVWEwLVFrRnl2SjJ5T2dFY0lndHMwX3dKWG8wdVBma00zajNsT2ZwUk1hOXJaNTRkQTVZV3R1MlVtQlNUSERnTjNod3NTT3kyYlB3SHNQQkV1ekJVdXY4NXV1UzZtM3pUbG0wWDAwNkhocU1Oem9VUWxVSGNuVnN3OE5JZnJ1cDd5eUNZR0NWTmkxZF9tZ1pTRm1uSmY0dEVtLUlWckM5VmV4TmZteXBGdE0tU2M?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-0dfd3046d36d",
+      "date": "2026-12-22",
+      "time": "15:19",
+      "added_at": "2026-12-22 18:32",
+      "title": "亞馬遜印度建資料中心引爆缺水抗議",
+      "summary": "亞馬遜砸200億美元印度建資料中心！「22個足球場大」引爆缺水危機 居民抗議要求停工",
+      "rationale": "大型資料中心建設引發環境與社會風險，屬利空",
+      "category": "AI 資料中心建設",
+      "score": -0.8,
+      "companies": [
+        "亞馬遜"
+      ],
+      "source": "FTNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Ib1RxSjI4QUwwaUhFZk14c0ZrNzdlajJTODJoVEo5Tm45QlVqN3FkOFYzRVN5QWF3elFuUjM5bDk3YkNGZmRGLUJCWQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-d3998c380e1b",
+      "date": "2026-12-22",
+      "time": "16:26",
+      "added_at": "2026-12-22 18:32",
+      "title": "金價因升息持穩於3600美元下方",
+      "summary": "金價因聯準會升息、美元堅挺，持穩於3,600美元下方的三週低點附近",
+      "rationale": "升息影響資產配置，間接影響科技股估值",
+      "category": "各國金融體系",
+      "score": 0.1,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOdEMwdVVUSThtYlA3S3FfSjhUbjZ2U1BLVG9RUWt1QUZTV0xTcWZyNW83aW42WEdWZDVHdUtEeWZJb2lRY3JEUlZsNmVRNkJJQi1TV1k5dVQ2eEtyQUFDMTNJdnhpRm5KZWRLeWhVUk02QWYyMUxGXzZfbVNxdVF5U0NZekVCYzVXajdGY1cxZXUtdER6aWxjN2ZyZW9KeGdrTEFjNDNHMTJEX1dnY2Q4VmNWcFpFbmVRM0ZEZVVXRFBlUUVxRllRc3dTOHVvX1RWcmxXQWFEc2Nfa1I0TWc5Y2Flc1hmUnczcXdPalpIOC1SeDlWNG5VRWZ5aHBnTjBlWF83cXFlYkhuSXBZR1E?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-d27386bb610b",
+      "date": "2026-12-22",
+      "time": "12:17",
+      "added_at": "2026-12-22 18:32",
+      "title": "美國通過史上最強晶片管制法案",
+      "summary": "美國參議員形容為「史上最強出口管制措施」！國會兩院一致通過三項晶片管制法案， 川普尚未表明是否簽署",
+      "rationale": "最強出口管制升級，直接威脅AI晶片供應，未經證實執行細節",
+      "category": "重大政治人物與政策",
+      "score": -2.0,
+      "companies": [],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA4dy0zSkh1Rmt0UDhqOS14eWZMNjU4QW9Edkd4ZVU5U0V1c1k1TTR1Y2hQZTIyRWpXWDJzYzUtV0tCVkdHdFlCOWxIeGJBUQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-44ad84a4741b",
+      "date": "2026-12-22",
+      "time": "13:31",
+      "added_at": "2026-12-22 18:32",
+      "title": "台股重返多頭凱基投顧點名三大投資方向",
+      "summary": "台股恐慌性殺盤近尾聲！凱基投顧看好重返多頭 揭3大投資方向",
+      "rationale": "投資方向提及AI相關產業，但無具體資訊，影響有限",
+      "category": "財報與資金流",
+      "score": 0.1,
+      "companies": [],
+      "source": "Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxOVDA5WW84UG02NFNzN0RpWkVjZVNJOHpKRkN3YlVCV2NHajJWR05CSldrR1lhS0d6NXM3eTRscklhODQ1eS1MYnJ4N0I4S1hIdVlJc1pUeDcwempHMndreDZtQWxhb1JNT3l1cUtLWl81UGMyTVJJV0w5UzgyMlBMSWsxMXNkbm4xbXJRY0lyeG1NRVU2Y0FKUm81SGZva2VQLXA3Rjh2eTBqZUYyZENiNFo4c296cDFmenVlVmZ4bi1fOVVKRndEeUNmck9CR2l4X2NtcDRTVTdEQkNXWmRjako4eVA0U1RZNmVzdENKN2Y3a0E2c05OMzNienN2SGZ4YjU0b1dHa0RCaHRKTGFueXB3SXVoTHMtQVNWYW16emJLTGs1QzBtcW5DdklCTEp4YlRFXzE0cmFVMUNDVkl1bU5zMDJ2X0VlV3ptbF9fUXhMakNzOWpNU2w3Z0lTXy1RTmdHb1d1cE4wSFpUZkotMkR4U3dSUEcwWnIwMmdMdXl1TndLai1XUjlFV1FSZW5KYzRDMDlqWkZPdTYwVk1CalZn?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-5f009f40e471",
+      "date": "2026-12-22",
+      "time": "12:40",
+      "added_at": "2026-12-22 18:32",
+      "title": "軟體股明年有望反彈瑞穗點名六檔股票",
+      "summary": "金融熱議》今年備受AI重挫的軟體股，明年有望反彈！ 瑞穗點名這六檔股票為首選",
+      "rationale": "軟體股反彈預期，反映AI產業回穩，具積極信號",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE00RTVMdHJYT0V0N3ZZSlFodm1LTm40enZDbEZHUllQUXI3eEhjZ1Vfa2hnaWdCcmNGNmhCNTZ3d1lXaDFyZkNReUlTNklXUQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-b12124c5c4af",
+      "date": "2026-12-22",
+      "time": "14:03",
+      "added_at": "2026-12-22 18:32",
+      "title": "台股重挫853點失守39K線",
+      "summary": "失守39K線！台股重挫853點 收跌至38667點",
+      "rationale": "股價重挫反映市場信心受損，屬利空",
+      "category": "財報與資金流",
+      "score": -1.5,
+      "companies": [],
+      "source": "PChome Online 新聞",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYVM0bnB4MXEzNFZ4aHJ3UnFrNFRsd2FWVGsyLS1JY2Q0X0FpZVFqUzRjUjY4M3dCSGJQdWZEVmFGRHB0ekhTeFRfMDd6bjlpSG1tZURDZ1dfcXpxWWxyeUtRcjNCWUJKZy1lSks2UlVZMUlmUzRRcFloTnh5SXp1VmN5Vlo0ak1Pbl80?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-b5560b3ff6bd",
+      "date": "2026-12-22",
+      "time": "18:18",
+      "added_at": "2026-12-22 18:32",
+      "title": "AI資料中心用電引發電網危機 美國強制業者自付基建費",
+      "summary": "AI資料中心用電引發電網危機 美國立法強制業者自付基建費",
+      "rationale": "AI資料中心耗電衝擊電網，業者自付基建費增加成本，未經證實",
+      "category": "AI 資料中心建設",
+      "score": -1.5,
+      "companies": [],
+      "source": "LIFE 生活網",
+      "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQYldaRXdhMG1KbFZZVWZVaWI4ZXczQ0hxRUNQOHBEU3BFLWE0dWFBODFTYjk0OWRUU1pSeFJMOVBrYnZLLVlCRWtramRWZ2hrS2JHSzNwbnhRNGVUTVEyZzFjc3pTVl9yTkRrV0lRZzVMVnd1LWR3cnRQbzJadU9DTmxPanhfTXhjZmFSY05qUE0ybUR6SE1GdlBDbzVuR1RNN1lfbHBBenF3MGhBaWgzWkgtMW9NLTAtRlVpazRwWFpBbUpuLXRnYk1JalBZMEdXeDM4Qy1YSFdoMUlXWGlBQTAwSm9VMndicVdOaFExT1lzdUpBRHhUT3d4SEtfd0hjZmp6aUZrNDRDWE9hMjNnMG1iZnNRT0ZBRHRQZnpRWTAxMWJ3c3B5dVpnLVAxVlFWcWFqdlpEWjBoOUNaenM4c1hWQzRZc0wybk9aTEJkLWRmMnFSZXkwNVJwZTl0TlZXR3hUMnBqaXAyN2xweUFpS19nVUw4TG8?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-26d91c3af6d7",
+      "date": "2026-12-22",
+      "time": "12:30",
+      "added_at": "2026-12-22 18:32",
+      "title": "美元指數維持106上方關注PCE前景",
+      "summary": "美元指數維持在106上方，多頭瞄準PCE和聯準會前景",
+      "rationale": "美元與AI產業無直接關聯，屬中性外部因素",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNY0Nyc3NfX2hHSTdZLUhabFkxQmlSQ2FTVlh3eEJ2ZE93ZW9MX2pPU0owLWJOT29ZTEQtYWZLa1dJSEZSSHdqSjlJMnVCSDA0TW1TeXlFSE94RHBOSW5ubGI5WDg4RklIZjBudE12TzZ4dHdkNjJjN0hWZTZGNXNqXzRsYlFvZzVCeGlNMWY2THVITFUxWVJTemdYb25oY3NuWTZwbzBVcTJmQ3dpcGhGMnBLbVN4aWpORXQ5d2dBcVRVd3dTdFN4czZicUliLVFXS3J6dDFGVzQ3VGducHAtay1EVTF2aGtfaEE?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-ptt-375c8fb8ee3e",
       "date": "2026-12-22",
@@ -31,6 +201,23 @@
       "source": "鉅亨網",
       "url": "https://news.cnyes.com/news/id/6701181",
       "ptt_push": "37",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-fd91aadb7a88",
+      "date": "2026-12-22",
+      "time": "15:23",
+      "added_at": "2026-12-22 17:49",
+      "title": "鴻海廣宇與川崎簽MOU成立AI機器人合資公司",
+      "summary": "鴻海集團旗下廣宇與川崎重工簽署MOU，在台成立AI機器人合資公司",
+      "rationale": "跨企業合作成立合資公司，顯示AI機器人產業落地與訂單擴產",
+      "category": "財報與資金流",
+      "score": 0.9,
+      "companies": [
+        "鴻海"
+      ],
+      "source": "財訊快報",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMHEwakp2MWYzVDZrUjJMY2hxRHZydGhDZUQxMHl0YVNpamJVamJGOE1FeEZnQVFFSkcxRjc4OVFmaDZZNTdhWkR3WWFCQWk4bDBWUzBkYnVZWWM2LXZVSm92SW5NczFPOU1XZHFLdkZTOHd3TjUwVjJubXAycC1KNk13?oc=5",
       "judged_by": "model"
     },
     {
@@ -64,23 +251,6 @@
       "companies": [],
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CdWZsZFlZYk1uQ1BOeTU5X2ZHZmNEam5idDVYX2NEbVJubWpaNFJrVThBY3MyS2czRGRSSzk5c0lKYkJGdUlobFNVeEJmbm8?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-fd91aadb7a88",
-      "date": "2026-12-22",
-      "time": "15:23",
-      "added_at": "2026-12-22 17:49",
-      "title": "鴻海廣宇與川崎簽MOU成立AI機器人合資公司",
-      "summary": "鴻海集團旗下廣宇與川崎重工簽署MOU，在台成立AI機器人合資公司",
-      "rationale": "跨企業合作成立合資公司，顯示AI機器人產業落地與訂單擴產",
-      "category": "財報與資金流",
-      "score": 0.9,
-      "companies": [
-        "鴻海"
-      ],
-      "source": "財訊快報",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMHEwakp2MWYzVDZrUjJMY2hxRHZydGhDZUQxMHl0YVNpamJVamJGOE1FeEZnQVFFSkcxRjc4OVFmaDZZNTdhWkR3WWFCQWk4bDBWUzBkYnVZWWM2LXZVSm92SW5NczFPOU1XZHFLdkZTOHd3TjUwVjJubXAycC1KNk13?oc=5",
       "judged_by": "model"
     },
     {
@@ -617,6 +787,21 @@
       "companies": [],
       "source": "udn",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvS2FpcHk1eEZlbFo2Rzc5OUNzakQxdmVHWUZBRlpFVEg2cHl2Y1d0SDF3LU5fMWN5V1h0SlJoLVdyVVdDeEdxNHFDend3akVT0gFWQVVfeXFMTlhRNTJKU2hfWXAzY0d2bkgwWlZ6VWhVQTdETVlra0FobTY3Y3FQMFVFT2Jib0JCTmZ2dEdXQmtPaGJlLXNzcmI3a2hVOFJSMnF1OFd0aWc?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-0f2042bb6787",
+      "date": "2026-12-21",
+      "time": "11:00",
+      "added_at": "2026-12-22 18:33",
+      "title": "國安基金難救台股限空令有極限",
+      "summary": "國安基金難救台股？限空令也有極限？拆解台股最大危機",
+      "rationale": "市場信心受挫，反映資金面壓力，屬信用擴張風險",
+      "category": "各國金融體系",
+      "score": -0.5,
+      "companies": [],
+      "source": "中時新聞網",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05LWdqdUEtYklVUFpwcER4dV9uTDA0OEZzeWZmYWN0ZE5Yd0pPaW8xLVF2TzRFUVVpVXlFXzBRQUJ4M2d1OFdsY2VkaGVxNXpZOWs2X2wyaUpEa2l2NFVnYnZoMDhmSDRnMWZaaEV3?oc=5",
       "judged_by": "model"
     },
     {
@@ -3991,26 +4176,26 @@
     },
     {
       "id": "rss-ptt-375c8fb8ee3e",
-      "k": "OpenAI新王牌GPTAda登場能設計晶片操控",
-      "t": "OpenAI新王牌GPT-Ada登場！能設計晶片、操控機器人 還能幫企業省下7成硬體費",
+      "k": "GPTAda能設計晶片操控機器人企業省七成硬體費",
+      "t": "GPT-Ada能設計晶片操控機器人 企業省七成硬體費",
       "d": "2026-12-22"
     },
     {
       "id": "rss-80c3b745978f",
-      "k": "AI安全爭論擴大OpenAIAnthropic同",
-      "t": "AI安全爭論擴大！OpenAI、Anthropic同步發布新一代模型",
+      "k": "AI安全爭論擴大OpenAIAnthropic發",
+      "t": "AI安全爭論擴大 OpenAI Anthropic發布新模型",
       "d": "2026-12-22"
     },
     {
       "id": "rss-9b201575dfa9",
-      "k": "Bitunix分析師AI算力擴張遭遇電力瓶頸華爾",
-      "t": "Bitunix分析師：AI算力擴張遭遇電力瓶頸，華爾街樂觀定價面臨考驗",
+      "k": "AI算力擴張遇電力瓶頸華爾街樂觀定價受考驗",
+      "t": "AI算力擴張遇電力瓶頸 華爾街樂觀定價受考驗",
       "d": "2026-12-22"
     },
     {
       "id": "rss-fd91aadb7a88",
-      "k": "鴻海集團旗下廣宇與川崎重工簽署MOU在台成立AI",
-      "t": "鴻海集團旗下廣宇與川崎重工簽署MOU，在台成立AI機器人合資公司",
+      "k": "鴻海廣宇與川崎簽MOU成立AI機器人合資公司",
+      "t": "鴻海廣宇與川崎簽MOU成立AI機器人合資公司",
       "d": "2026-12-22"
     },
     {
@@ -4023,6 +4208,72 @@
       "id": "rss-f5d30f6eda93",
       "k": "涉違規轉運AI晶片遭美列黑名單經濟部啟動調查10",
       "t": "涉違規轉運AI晶片遭美列黑名單 經濟部啟動調查10家台企",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-742e8d125822",
+      "k": "美國會通過晶片出口管制法案經部台廠將與客戶遵守法",
+      "t": "美國會通過晶片出口管制法案，經部：台廠將與客戶遵守法規",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-c3fbe52f86ae",
+      "k": "打破十連凍央行升息半碼為哪樁升息的息是什麼哪些因",
+      "t": "打破十連凍央行升息半碼為哪樁？升息的「息」是什麼？哪些因素會影響央行決策？｜看圖說股市",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-45260214d8fa",
+      "k": "輝達晶片管制法案倒數眾院331比0通過黃仁勳年終",
+      "t": "輝達晶片管制法案倒數！眾院 331 比 0 通過、黃仁勳年終信認錯道歉，2027 三道監管期限一次看懂｜股市話題",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-0dfd3046d36d",
+      "k": "亞馬遜砸200億美元印度建資料中心22個足球場大",
+      "t": "亞馬遜砸200億美元印度建資料中心！「22個足球場大」引爆缺水危機 居民抗議要求停工",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-d3998c380e1b",
+      "k": "金價因聯準會升息美元堅挺持穩於3600美元下方的",
+      "t": "金價因聯準會升息、美元堅挺，持穩於3,600美元下方的三週低點附近",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-d27386bb610b",
+      "k": "美國參議員形容為史上最強出口管制措施國會兩院一致",
+      "t": "美國參議員形容為「史上最強出口管制措施」！國會兩院一致通過三項晶片管制法案， 川普尚未表明是否簽署",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-44ad84a4741b",
+      "k": "台股恐慌性殺盤近尾聲凱基投顧看好重返多頭揭3大投",
+      "t": "台股恐慌性殺盤近尾聲！凱基投顧看好重返多頭 揭3大投資方向",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-5f009f40e471",
+      "k": "金融熱議今年備受AI重挫的軟體股明年有望反彈瑞穗",
+      "t": "金融熱議》今年備受AI重挫的軟體股，明年有望反彈！ 瑞穗點名這六檔股票為首選",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-b12124c5c4af",
+      "k": "失守39K線台股重挫853點收跌至38667點",
+      "t": "失守39K線！台股重挫853點 收跌至38667點",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-b5560b3ff6bd",
+      "k": "AI資料中心用電引發電網危機美國立法強制業者自付",
+      "t": "AI資料中心用電引發電網危機 美國立法強制業者自付基建費",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-26d91c3af6d7",
+      "k": "美元指數維持在106上方多頭瞄準PCE和聯準會前",
+      "t": "美元指數維持在106上方，多頭瞄準PCE和聯準會前景",
       "d": "2026-12-22"
     },
     {
@@ -5151,6 +5402,12 @@
       "id": "rss-e6f6708483d4",
       "k": "華府封鎖升級中國AI產業追趕難度升高只能寄望美國",
       "t": "華府封鎖升級！中國AI產業追趕難度升高 只能寄望美國泡沫破裂",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-0f2042bb6787",
+      "k": "國安基金難救台股限空令也有極限拆解台股最大危機",
+      "t": "國安基金難救台股？限空令也有極限？拆解台股最大危機",
       "d": "2026-12-21"
     },
     {
