@@ -626,28 +626,32 @@ def update_sector_rotation(data: dict, now) -> None:
         pass
     old = data.get("sector_rotation") or {}
     history = {h["date"]: h for h in old.get("history", []) if h.get("shares")}
-    # 往回探 14 天，補齊近 6 個交易日（今日盤後未出就用最近交易日）
-    day, probes = now.date(), 0
-    while len(history) < 6 and probes < 14:
-        if day.isoformat() not in history:
-            try:
-                got = fetch_sector_day(day)
-            except Exception as exc:
-                print(f"sector {day} 失敗: {exc}", file=sys.stderr)
-                got = {}
-            if got:
-                history[got["date"]] = {"date": got["date"], "shares": got["shares"]}
-                if "latest" not in locals() or got["date"] > latest["date"]:
-                    latest = got
-            probes += 1
-        day -= timedelta(days=1)
+    # 往回探 14 天補新交易日（今日盤後未出就用最近交易日）。
+    # 注意：history 已滿 6 天也要探，否則日期永遠停在舊的最新日；
+    # 由新往舊探，碰到已在 history 的日期代表更新的日期都查過了，可停。
+    latest = {}
+    for offset in range(14):
+        day = now.date() - timedelta(days=offset)
+        if day.isoformat() in history:
+            if len(history) >= 6:
+                break
+            continue
+        try:
+            got = fetch_sector_day(day)
+        except Exception as exc:
+            print(f"sector {day} 失敗: {exc}", file=sys.stderr)
+            got = {}
+        if got:
+            history[got["date"]] = {"date": got["date"], "shares": got["shares"]}
+            if not latest or got["date"] > latest["date"]:
+                latest = got
     if not history:
         return  # 完全抓不到，保留舊資料（或維持無此區塊）
     dates = sorted(history)[-6:]
     history = {d: history[d] for d in dates}
     today_date = dates[-1]
     # 最新日完整資料（成交金額/漲跌%）：本次有抓到就用，否則沿用舊 items 對應值
-    if "latest" not in locals() or latest["date"] != today_date:
+    if latest.get("date") != today_date:
         try:
             latest = fetch_sector_day(datetime.fromisoformat(today_date).date())
         except Exception:
