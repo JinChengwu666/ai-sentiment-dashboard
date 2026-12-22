@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 20:02",
+  "updated_at": "2026-12-22 20:57",
   "range": {
     "start": "2026/12/18",
     "end": "2026/12/22"
@@ -15,18 +15,204 @@
   },
   "events": [
     {
-      "id": "rss-b49b36712e1d",
+      "id": "rss-9b660e40be41",
       "date": "2026-12-22",
-      "time": "15:54",
-      "added_at": "2026-12-22 20:01",
-      "title": "玉山舉辦AI Agent投資決策挑戰賽",
-      "summary": "玉山人工智慧公開挑戰賽 打造「AI Agent 經理人」挑戰投資決策力",
-      "rationale": "推動AI應用實作，提升產業參與與技術驗證",
+      "time": "08:00",
+      "added_at": "2026-12-22 20:57",
+      "title": "晶片聽證會揭示美國晶片戰爭劣勢",
+      "summary": "《六圖華爾街》導讀 ｜晶片聽證會全解讀！晶片戰爭，美國已成「自食其果」的劣勢方？ | 金牛幫幫忙 | 財經",
+      "rationale": "美國晶片劣勢可能影響全球供應鏈，利空AI關鍵元件",
+      "category": "重大政治人物與政策",
+      "score": -0.8,
+      "companies": [],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA0SU41bTRvNXVGN2pQWHVDQmFoMGJwY0ltVFlXcExXLUZJTVNSTVFiLUFnWmxaQ3BUU3loTnB6MHN6WWYzaDduYzZFb0NGdw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-3d9759c43de9",
+      "date": "2026-12-22",
+      "time": "18:40",
+      "added_at": "2026-12-22 20:57",
+      "title": "AI網攻引紙本復甦全錄飆漲",
+      "summary": "以KawzInvests之名發文的匿名分析師挑選紙本復甦的九檔概念股，分別為全錄、Sylvamo、惠普、柯達、Iron Mountain、文具廠ACCO、檔案櫃製造商HNI、Pitney Bowes、. Quantum Corporation。. 網路攻擊激增，各家企業正",
+      "rationale": "AI網攻推動紙本需求，意外受惠於實體替代需求",
       "category": "財報與資金流",
-      "score": 0.5,
+      "score": 0.4,
+      "companies": [],
+      "source": "聯合新聞網",
+      "url": "https://money.udn.com/money/story/123398/9956117?dark_mode=1",
+      "ptt_push": "28",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-efbca1d9366f",
+      "date": "2026-12-22",
+      "time": "20:34",
+      "added_at": "2026-12-22 20:56",
+      "title": "博通搶市客製化AI晶片挑戰輝達",
+      "summary": "輝達地位面臨挑戰！ 博通執行長：客製化AI晶片快速搶市",
+      "rationale": "客製化AI晶片擴張競爭，利多產業多元化與技術替代",
+      "category": "財報與資金流",
+      "score": 0.2,
+      "companies": [
+        "輝達",
+        "博通"
+      ],
+      "source": "TVBS新聞",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDbnpuS1h5eFVxUjlFZTloZ1RRVEdLbklCUDZ2NGtNQzZIX1o1SG52bl85MlNONDF1VDVzWFlDWG1PRmZ3ZDVtLUQ1UmRFNjA?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-fda5b860ba7a",
+      "date": "2026-12-22",
+      "time": "20:07",
+      "added_at": "2026-12-22 20:56",
+      "title": "美國晶片管制川普口袋否決成變數",
+      "summary": "美國會祭晶片管制 川普「口袋否決」成變數",
+      "rationale": "晶片管制升級加劇供應鏈風險，未經證實但具政治壓力",
+      "category": "重大政治人物與政策",
+      "score": -1.0,
+      "companies": [],
+      "source": "新唐人亞太電視台",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CVERPVWw3cUg4cnMzQUVLN2lidWJaRWU4Z25pWG1qVXFVbDVkcVkzX1puYTNsb2x0aFRFY2V4TlpRVlBnOEtmNWtvZFB4dk9jei1IanljeVRvQmtkQWtac0doNjk?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-49dea5d40a2c",
+      "date": "2026-12-22",
+      "time": "00:59",
+      "added_at": "2026-12-22 20:56",
+      "title": "微軟執行長警告防駭像永久課稅",
+      "summary": "[新聞] 微軟執行長示警防駭像永久課稅- 看板 Stock - 批踢踢實業坊",
+      "rationale": "防駭課稅增加AI企業營運成本，未經證實但具潛在利空",
+      "category": "財報與資金流",
+      "score": -0.5,
+      "companies": [
+        "微軟"
+      ],
+      "source": "ptt.cc",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE90ZXZwVVdMNWU1MEwtdmtNcnBDdm5SXzB1VFh0VHRqa2hRNEtjZjdJU2xiNWF2dzhlb2p5RjN6elhSc0F5Rm5HS29YQXhUejFHMkZiSjhJS2NoTDFnUDJ5LVl3?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-54eeedad7467",
+      "date": "2026-12-22",
+      "time": "13:17",
+      "added_at": "2026-12-22 20:56",
+      "title": "凱基投顧預期台股反彈 多頭回穩",
+      "summary": "凱基投顧：估恐慌性殺盤近尾聲 台股有望迎來反彈重返多頭",
+      "rationale": "台股反彈可能帶動AI相關股價上揚，影響微幅",
+      "category": "重大政治人物與政策",
+      "score": 0.1,
       "companies": [],
       "source": "udn",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NTVRJNkpwdENNZ3JLRV9BMGJIOGJMQkM0Z01OSzZEZER5STNkTlk5R1JJN3Vzd291VURib0hydnA3MHZyVDRkOFNCM0htaVB5TURtR19rd2FqRkNIVWlVbTNvUklLeC1PX3Q2M09DOTNtcTVWbTlZVDFzRjnSAVZBVV95cUxPWHJuTk03N1VLbXVRck4zaGpKb3ZxZU13Sk9BblhzZWptWnA2TG0zRE5PZTE2b1ZFdXhhWWpieGVfUmNWcjMyYjQ3VW92RGJqSWZtWjFFUQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IMHEyNHhRRE9YU1Rxcy1qYU1VTUg3ck1lVXozOHptTnpTV28taU9FVy1ZemZSYm5IdFhPUTlELW5sOUJ5TVZFVndVa1NvLXN6QWZfc3FB0gFWQVVfeXFMTUgwcTI0eFFET1hTVHFzLWphTVVNSDdyTWVVejM4em1OelNXby1pT0VXLVl6ZlJibkh0WE9ROUQtbmw5QnlNVkVWd1VrU28tc3pBZl9zcUE?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-852236199deb",
+      "date": "2026-12-22",
+      "time": "09:58",
+      "added_at": "2026-12-22 20:56",
+      "title": "聯準會鷹派言論拖累歐元 美國PCE將公布",
+      "summary": "聯準會鷹派言論拖累歐元走弱至1.0700下方，美國PCE通膨數據即將公布",
+      "rationale": "通膨數據與利率政策影響市場，未直接觸及AI產業",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "www.tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaUNyQ0tGaTJ1VDNBYldyUXljcXhPRDlDRjBUNjk5UU1GMkUtaVlrb0VBM0xNWjRSQ0FUSVQxcVNfUFB6eU5MTG1NWlpob3N1OE5ZSkNRNklkcjBHeEFoQzZzZl9WM2R1bFkyTHU2VEthcmJMSGNqa2swcU9GbHM0Q29HOWtGRWw5akdXbFJRUGNuRUlYbktpb20wdmRwNllnc1l1UnFpTmduLVhSck9ieHdJMVZwSnk4MjJnbnVBUjVHbUd4aExqMkNxTWdfUXhBNHRValpXbUF2d28?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-f57c89a8a613",
+      "date": "2026-12-22",
+      "time": "18:48",
+      "added_at": "2026-12-22 20:56",
+      "title": "美股反彈引發Fed升息預期",
+      "summary": "【即時新聞】年底美股反彈恐促使Fed再升息，黃金漲勢受限2027年底目標價看4000美元-川爺講美股",
+      "rationale": "升息預期增加企業負債成本，利空AI相關投資",
+      "category": "各國金融體系",
+      "score": -0.5,
+      "companies": [],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWlRFYlY5VFhzRWRRenhtemt3Vk05YS1kb0NESFNveGprMW1HTUVXYTk1cnNYN1JkYnhtR3RYQ1pnM2FDeDZSbDNha3Z6X3FBQWNJSG5LUFFycl9MOTE0OG91NlhISFNoRUxOZXdoSThTN1pZQWJpMmJrVE83VXFfX0I2NA?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-d69ce67c1022",
+      "date": "2026-12-22",
+      "time": "16:00",
+      "added_at": "2026-12-22 20:56",
+      "title": "摩根大通詳解2027美股報告",
+      "summary": "摩根大通：146頁報告，詳解2027年的美股| 美股",
+      "rationale": "產業前瞻分析提供投資方向，具中性偏利多參考",
+      "category": "AI 資料中心建設",
+      "score": 0.1,
+      "companies": [],
+      "source": "鉅亨號",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5vczczMVRxVUl6NkJoeXE3cmlhSVBzU3VjN3UtRzM4WC1ib2tJaWdhcWNmMUk2aWQtVTk5N2tQdVBDNEZyM1BRRQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ac2fc95f1f64",
+      "date": "2026-12-22",
+      "time": "14:48",
+      "added_at": "2026-12-22 20:56",
+      "title": "美國通膨數據將公布 澳幣守穩反彈",
+      "summary": "美國通膨數據公布進入倒數，澳幣兌美元守住近期反彈成果",
+      "rationale": "通膨數據影響宏觀環境，未直接涉AI產業",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "www.tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVnNYZUlzWXQ4VkxKcHRMaDUyekNHY2d2dGNUdV81UGVBS3dkVk4tTFhIcEZKVml5MFNxeFZ5NGRlS2tfVzN3cUstNC1nckRHZ0p3LXlENmkxR2E1dGZYbWp5eUVtWG1xQjU2WlRvX0dnYU1QMnc4MUtzNU5nV2l3SHFYcXVXMm9YUDZ3ZDdyYTRPYnJUdllweG95cjBvdXJ4R1EyVFg2YjRKc0NpeVdoMzVPTkJ1bjRZTWR0Zm9WMEhrdWhtQllQWEM1cWtzT1BTWWZNQ0xfaGJRNV84LS1FVW5rWlcxeUFs?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-fa619fb6e596",
+      "date": "2026-12-22",
+      "time": "18:11",
+      "added_at": "2026-12-22 20:56",
+      "title": "升息預期影響債券配置",
+      "summary": "等不到降息行情、反而等來升息預期？2027 債券配置該怎麼做？",
+      "rationale": "升息環境壓縮資產報酬，利空科技股估值",
+      "category": "各國金融體系",
+      "score": -0.2,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE11X2NZZnlHbDg5eGJPUS1nakxOWW9MNFJjWU5xbk8zbHlMZEZqajRyTEpsVXIzU1d2YlpYSDFYdjB1WEtWQTJCUXRRWG5ISDQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-b3b8c36b6fe4",
+      "date": "2026-12-22",
+      "time": "09:25",
+      "added_at": "2026-12-22 20:01",
+      "title": "川普簽AI資安備忘錄強化系統盤點",
+      "summary": "川普簽AI資安備忘錄！聯邦機關30天內要盤點系統、180天掃完所有漏洞",
+      "rationale": "AI資安管制加嚴，引發出口管制與企業風險，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -1.0,
+      "companies": [],
+      "source": "加密城市CryptoCity",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcWptMVFzazJPTGMycmlRZEJiZEFENFhZX2g2R3BLZWNKSzBlTHgzN2lKYk1ONEQwUDNGdVB1YVRIdlV2OGFNQmtwUGM4dzFJejNtQkhJbWNSemNuQk5ZUGhpcjNKelkzbElvbDQ1bVNnQnh4Tm1ZSURhTWlsY2hDMi1nTHRLUQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-3f19b6f56a13",
+      "date": "2026-12-22",
+      "time": "11:43",
+      "added_at": "2026-12-22 20:01",
+      "title": "美國推後量子資安台灣供應鏈成黑馬",
+      "summary": "AI加速破解密碼危機！美國急推後量子資安革命PQC、QKD雙引擎啟動，台灣供應鏈誰將成為下一匹黑馬？",
+      "rationale": "台灣關鍵供應鏈被視為後量子資安發展重點，重大利多",
+      "category": "其他",
+      "score": 1.0,
+      "companies": [],
+      "source": "理財周刊",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IMkVMaEM3OUFMUS1xWXZIU2dtYUdlM1pZLVoyQmVLLXFRSEdNa0xuTXFmbmpybjNlVGZOVHVmUnAwWXRBR1NlZjk1SEVwMUJ2dlVocVZjaEhzNkVUSllFZGhWUHVUX3NldWtMUkVjUQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -60,6 +246,21 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-7ad4bccd15b4",
+      "date": "2026-12-22",
+      "time": "09:03",
+      "added_at": "2026-12-22 20:01",
+      "title": "AI帶動拉丁美洲銅礦開發熱潮",
+      "summary": "AI與能源轉型帶動拉丁美洲銅礦開發熱潮 - 頭條新聞 - 新聞",
+      "rationale": "AI與能源轉型推動礦業投資，間接利多硬體供應鏈",
+      "category": "AI 資料中心建設",
+      "score": 0.8,
+      "companies": [],
+      "source": "MoneyDJ理財網",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY052SGFxRkZqVDUwVnhKM1lTZ1ZfMGZNZlJoV3d0ZlBKa3B0YTRmemdaZFBJR0FBbkdJV19peW4wUnRyNW5zeVYxdm9rQnhvOGJvYy1lVXl6dUdQbHhwbndZUFJudmd0WGZHVUJGZ3ZCb0N4aGdLdEdmV3l2YlZhY2FvdFpVOXJXeHlSc2Fac2REQQ?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-edeb8b1c420e",
       "date": "2026-12-22",
       "time": "13:39",
@@ -75,18 +276,18 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-b3b8c36b6fe4",
+      "id": "rss-b49b36712e1d",
       "date": "2026-12-22",
-      "time": "09:25",
+      "time": "15:54",
       "added_at": "2026-12-22 20:01",
-      "title": "川普簽AI資安備忘錄強化系統盤點",
-      "summary": "川普簽AI資安備忘錄！聯邦機關30天內要盤點系統、180天掃完所有漏洞",
-      "rationale": "AI資安管制加嚴，引發出口管制與企業風險，未經證實",
-      "category": "重大政治人物與政策",
-      "score": -1.0,
+      "title": "玉山舉辦AI Agent投資決策挑戰賽",
+      "summary": "玉山人工智慧公開挑戰賽 打造「AI Agent 經理人」挑戰投資決策力",
+      "rationale": "推動AI應用實作，提升產業參與與技術驗證",
+      "category": "財報與資金流",
+      "score": 0.5,
       "companies": [],
-      "source": "加密城市CryptoCity",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcWptMVFzazJPTGMycmlRZEJiZEFENFhZX2g2R3BLZWNKSzBlTHgzN2lKYk1ONEQwUDNGdVB1YVRIdlV2OGFNQmtwUGM4dzFJejNtQkhJbWNSemNuQk5ZUGhpcjNKelkzbElvbDQ1bVNnQnh4Tm1ZSURhTWlsY2hDMi1nTHRLUQ?oc=5",
+      "source": "udn",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NTVRJNkpwdENNZ3JLRV9BMGJIOGJMQkM0Z01OSzZEZER5STNkTlk5R1JJN3Vzd291VURib0hydnA3MHZyVDRkOFNCM0htaVB5TURtR19rd2FqRkNIVWlVbTNvUklLeC1PX3Q2M09DOTNtcTVWbTlZVDFzRjnSAVZBVV95cUxPWHJuTk03N1VLbXVRck4zaGpKb3ZxZU13Sk9BblhzZWptWnA2TG0zRE5PZTE2b1ZFdXhhWWpieGVfUmNWcjMyYjQ3VW92RGJqSWZtWjFFUQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -132,36 +333,6 @@
       "companies": [],
       "source": "www.tmgm.com",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWE5vNjVDaUkzOWszb3dEclFxWHRnc3VhWWNaVGdwZmVKZ20zSE5hdFZMTlJMSGZ5WkZ6Yi1TQkdqTzItcERxQmN0VHdpc0d1bk1vckllVV96b2h5UTZ3LW16MDlRcE5LMVlrWlp4ZTROVHV2MktGdXh0U2VQSk45N0MxNFBwT240UTZBTWhPNmloY05GY2V3VVNxV1c0UXFkRjNPWlZxcVU0VlMxRDVqUGZVR2NZcmExUmpQc0V2U2hyNW5Bb1F5VlFnUGF3bVZJTmoteGQwUFBLQQ?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-7ad4bccd15b4",
-      "date": "2026-12-22",
-      "time": "09:03",
-      "added_at": "2026-12-22 20:01",
-      "title": "AI帶動拉丁美洲銅礦開發熱潮",
-      "summary": "AI與能源轉型帶動拉丁美洲銅礦開發熱潮 - 頭條新聞 - 新聞",
-      "rationale": "AI與能源轉型推動礦業投資，間接利多硬體供應鏈",
-      "category": "AI 資料中心建設",
-      "score": 0.8,
-      "companies": [],
-      "source": "MoneyDJ理財網",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY052SGFxRkZqVDUwVnhKM1lTZ1ZfMGZNZlJoV3d0ZlBKa3B0YTRmemdaZFBJR0FBbkdJV19peW4wUnRyNW5zeVYxdm9rQnhvOGJvYy1lVXl6dUdQbHhwbndZUFJudmd0WGZHVUJGZ3ZCb0N4aGdLdEdmV3l2YlZhY2FvdFpVOXJXeHlSc2Fac2REQQ?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-3f19b6f56a13",
-      "date": "2026-12-22",
-      "time": "11:43",
-      "added_at": "2026-12-22 20:01",
-      "title": "美國推後量子資安台灣供應鏈成黑馬",
-      "summary": "AI加速破解密碼危機！美國急推後量子資安革命PQC、QKD雙引擎啟動，台灣供應鏈誰將成為下一匹黑馬？",
-      "rationale": "台灣關鍵供應鏈被視為後量子資安發展重點，重大利多",
-      "category": "其他",
-      "score": 1.0,
-      "companies": [],
-      "source": "理財周刊",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IMkVMaEM3OUFMUS1xWXZIU2dtYUdlM1pZLVoyQmVLLXFRSEdNa0xuTXFmbmpybjNlVGZOVHVmUnAwWXRBR1NlZjk1SEVwMUJ2dlVocVZjaEhzNkVUSllFZGhWUHVUX3NldWtMUkVjUQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -888,6 +1059,21 @@
       "companies": [],
       "source": "udn",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvS2FpcHk1eEZlbFo2Rzc5OUNzakQxdmVHWUZBRlpFVEg2cHl2Y1d0SDF3LU5fMWN5V1h0SlJoLVdyVVdDeEdxNHFDend3akVT0gFWQVVfeXFMTlhRNTJKU2hfWXAzY0d2bkgwWlZ6VWhVQTdETVlra0FobTY3Y3FQMFVFT2Jib0JCTmZ2dEdXQmtPaGJlLXNzcmI3a2hVOFJSMnF1OFd0aWc?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-8dc5e4d4def7",
+      "date": "2026-12-21",
+      "time": "18:08",
+      "added_at": "2026-12-22 20:56",
+      "title": "美國PCE與日本利率牽動美股黃金",
+      "summary": "聖誕休市前「超級星期三」前瞻：美國PCE、GDP與日本1.5%利率如何牽動美股與黃金走勢？",
+      "rationale": "宏觀數據影響市場情緒，未直接涉及AI產業",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "MEXC",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbEdVQmJWaTFERWo2M1ZjcXBGcXBIeC1tcG9EQW95Y2pkdWozMlQwTXJnZVBJeEc1ZnVPOFhTNG5Dck4xdVR6WDM1V0ItTFJ0NHExR0FCSjdZRmcyWVduTEhJQXM3bEZ6eGVhVDVLaWhJT3ZubFZnUjFIZThsTFU3ZXVIUktxeHpGVDRn?oc=5",
       "judged_by": "model"
     },
     {
@@ -3022,32 +3208,32 @@
   },
   "market": {
     "gold": {
-      "value": 3606.0,
+      "value": 3597.5,
       "unit": "美元／盎司",
-      "change7d": -0.9,
+      "change7d": -1.13,
       "series": [
         3638.8,
         3734.6,
         3677.9,
         3635.9,
-        3606.0
+        3597.5
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-22 19:18（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-22 20:57（台北時間）。"
     },
     "fx": {
-      "value": 33.114,
+      "value": 33.103,
       "unit": "新台幣／美元",
-      "change7d": 0.03,
+      "change7d": -0.0,
       "series": [
         33.104,
         33.067,
         33.099,
         33.104,
-        33.114
+        33.103
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-22 19:18（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-22 20:57（台北時間）。"
     }
   },
   "sectors": [
@@ -3099,7 +3285,7 @@
     "輝達應收帳款問題引發機構看空，需關注財務狀況與訂單回補。",
     "OpenAI實體產品上市帶動台廠點單，AI應用落地進度將影響產業成長。"
   ],
-  "market_updated_at": "2026-12-22 19:18",
+  "market_updated_at": "2026-12-22 20:57",
   "overview_updated_at": "2026-12-22 19:23",
   "morning_report": {
     "date": "2026-12-22",
@@ -3196,121 +3382,10 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-22 19:18",
-    "date": "2026-12-17",
+    "updated_at": "2026-12-22 20:57",
+    "date": "2026-12-22",
     "prev_days": 5,
     "history": [
-      {
-        "date": "2026-12-10",
-        "shares": {
-          "水泥": 0.083,
-          "食品": 0.169,
-          "塑膠": 3.936,
-          "紡織": 0.273,
-          "電機": 2.445,
-          "電器電纜": 0.06,
-          "化學": 0.204,
-          "生技醫療": 1.395,
-          "玻璃陶瓷": 2.772,
-          "造紙": 0.01,
-          "鋼鐵": 0.295,
-          "橡膠": 0.022,
-          "汽車": 0.167,
-          "半導體": 33.959,
-          "電腦週邊": 6.396,
-          "光電": 3.795,
-          "通信網路": 5.555,
-          "電子零組件": 25.576,
-          "電子通路": 0.589,
-          "資訊服務": 1.173,
-          "其他電子": 4.878,
-          "建材營造": 0.196,
-          "航運": 1.328,
-          "觀光餐旅": 0.024,
-          "金融保險": 2.557,
-          "貿易百貨": 0.08,
-          "油電燃氣": 0.127,
-          "其他": 0.486,
-          "綠能環保": 0.231,
-          "數位雲端": 1.089,
-          "運動休閒": 0.103,
-          "居家生活": 0.027
-        }
-      },
-      {
-        "date": "2026-12-11",
-        "shares": {
-          "水泥": 0.218,
-          "食品": 0.237,
-          "塑膠": 2.487,
-          "紡織": 0.423,
-          "電機": 2.007,
-          "電器電纜": 0.15,
-          "化學": 0.317,
-          "生技醫療": 1.847,
-          "玻璃陶瓷": 2.295,
-          "造紙": 0.017,
-          "鋼鐵": 0.35,
-          "橡膠": 0.054,
-          "汽車": 0.215,
-          "半導體": 39.219,
-          "電腦週邊": 6.952,
-          "光電": 3.166,
-          "通信網路": 3.725,
-          "電子零組件": 18.765,
-          "電子通路": 0.638,
-          "資訊服務": 1.944,
-          "其他電子": 4.37,
-          "建材營造": 0.241,
-          "航運": 1.639,
-          "觀光餐旅": 0.037,
-          "金融保險": 4.58,
-          "貿易百貨": 0.113,
-          "油電燃氣": 0.428,
-          "其他": 0.728,
-          "綠能環保": 0.208,
-          "數位雲端": 2.409,
-          "運動休閒": 0.173,
-          "居家生活": 0.048
-        }
-      },
-      {
-        "date": "2026-12-14",
-        "shares": {
-          "水泥": 0.111,
-          "食品": 0.17,
-          "塑膠": 3.645,
-          "紡織": 0.216,
-          "電機": 2.864,
-          "電器電纜": 0.059,
-          "化學": 0.23,
-          "生技醫療": 1.225,
-          "玻璃陶瓷": 2.203,
-          "造紙": 0.01,
-          "鋼鐵": 0.232,
-          "橡膠": 0.048,
-          "汽車": 0.153,
-          "半導體": 35.169,
-          "電腦週邊": 6.587,
-          "光電": 3.094,
-          "通信網路": 4.503,
-          "電子零組件": 25.307,
-          "電子通路": 0.497,
-          "資訊服務": 1.446,
-          "其他電子": 3.935,
-          "建材營造": 0.201,
-          "航運": 1.865,
-          "觀光餐旅": 0.019,
-          "金融保險": 3.716,
-          "貿易百貨": 0.085,
-          "油電燃氣": 0.386,
-          "其他": 0.493,
-          "綠能環保": 0.182,
-          "數位雲端": 1.179,
-          "運動休閒": 0.115,
-          "居家生活": 0.054
-        }
-      },
       {
         "date": "2026-12-15",
         "shares": {
@@ -3421,272 +3496,383 @@
           "運動休閒": 0.15,
           "居家生活": 0.024
         }
+      },
+      {
+        "date": "2026-12-18",
+        "shares": {
+          "水泥": 0.116,
+          "食品": 0.218,
+          "塑膠": 3.651,
+          "紡織": 0.243,
+          "電機": 3.955,
+          "電器電纜": 0.068,
+          "化學": 0.152,
+          "生技醫療": 0.7,
+          "玻璃陶瓷": 1.435,
+          "造紙": 0.009,
+          "鋼鐵": 0.31,
+          "橡膠": 0.131,
+          "汽車": 0.2,
+          "半導體": 34.726,
+          "電腦週邊": 9.412,
+          "光電": 3.035,
+          "通信網路": 4.969,
+          "電子零組件": 19.963,
+          "電子通路": 1.287,
+          "資訊服務": 1.071,
+          "其他電子": 4.091,
+          "建材營造": 0.486,
+          "航運": 1.219,
+          "觀光餐旅": 0.019,
+          "金融保險": 5.958,
+          "貿易百貨": 0.11,
+          "油電燃氣": 0.419,
+          "其他": 0.494,
+          "綠能環保": 0.187,
+          "數位雲端": 1.176,
+          "運動休閒": 0.168,
+          "居家生活": 0.023
+        }
+      },
+      {
+        "date": "2026-12-21",
+        "shares": {
+          "水泥": 0.089,
+          "食品": 0.223,
+          "塑膠": 3.136,
+          "紡織": 0.301,
+          "電機": 5.374,
+          "電器電纜": 0.064,
+          "化學": 0.152,
+          "生技醫療": 0.74,
+          "玻璃陶瓷": 0.757,
+          "造紙": 0.009,
+          "鋼鐵": 0.253,
+          "橡膠": 0.192,
+          "汽車": 0.258,
+          "半導體": 32.148,
+          "電腦週邊": 9.422,
+          "光電": 2.732,
+          "通信網路": 5.81,
+          "電子零組件": 17.928,
+          "電子通路": 1.279,
+          "資訊服務": 1.508,
+          "其他電子": 5.943,
+          "建材營造": 0.915,
+          "航運": 1.801,
+          "觀光餐旅": 0.016,
+          "金融保險": 6.914,
+          "貿易百貨": 0.093,
+          "油電燃氣": 0.525,
+          "其他": 0.476,
+          "綠能環保": 0.117,
+          "數位雲端": 0.563,
+          "運動休閒": 0.235,
+          "居家生活": 0.029
+        }
+      },
+      {
+        "date": "2026-12-22",
+        "shares": {
+          "水泥": 0.049,
+          "食品": 0.188,
+          "塑膠": 2.579,
+          "紡織": 0.249,
+          "電機": 5.355,
+          "電器電纜": 0.049,
+          "化學": 0.147,
+          "生技醫療": 0.889,
+          "玻璃陶瓷": 0.807,
+          "造紙": 0.006,
+          "鋼鐵": 0.19,
+          "橡膠": 0.17,
+          "汽車": 0.295,
+          "半導體": 32.508,
+          "電腦週邊": 8.89,
+          "光電": 2.528,
+          "通信網路": 8.925,
+          "電子零組件": 18.951,
+          "電子通路": 1.115,
+          "資訊服務": 1.634,
+          "其他電子": 4.317,
+          "建材營造": 0.287,
+          "航運": 1.25,
+          "觀光餐旅": 0.012,
+          "金融保險": 6.096,
+          "貿易百貨": 0.065,
+          "油電燃氣": 0.477,
+          "其他": 0.361,
+          "綠能環保": 0.101,
+          "數位雲端": 1.311,
+          "運動休閒": 0.166,
+          "居家生活": 0.036
+        }
       }
     ],
     "items": [
       {
-        "name": "半導體",
-        "share": 38.15,
-        "avg_share": 36.63,
-        "delta_pp": 1.52,
-        "value_yi": 2646.2,
-        "chg_pct": 3.7
+        "name": "通信網路",
+        "share": 8.93,
+        "avg_share": 4.91,
+        "delta_pp": 4.01,
+        "value_yi": 601.0,
+        "chg_pct": -2.61
+      },
+      {
+        "name": "電機",
+        "share": 5.36,
+        "avg_share": 3.29,
+        "delta_pp": 2.07,
+        "value_yi": 360.6,
+        "chg_pct": 0.44
       },
       {
         "name": "電腦週邊",
-        "share": 7.83,
-        "avg_share": 6.5,
-        "delta_pp": 1.33,
-        "value_yi": 543.2,
-        "chg_pct": 4.45
-      },
-      {
-        "name": "電子通路",
-        "share": 1.71,
-        "avg_share": 0.62,
-        "delta_pp": 1.09,
-        "value_yi": 118.4,
-        "chg_pct": 3.15
-      },
-      {
-        "name": "電子零組件",
-        "share": 23.37,
-        "avg_share": 22.89,
-        "delta_pp": 0.49,
-        "value_yi": 1621.3,
-        "chg_pct": 7.12
-      },
-      {
-        "name": "通信網路",
-        "share": 4.92,
-        "avg_share": 4.53,
-        "delta_pp": 0.39,
-        "value_yi": 341.4,
-        "chg_pct": 2.05
-      },
-      {
-        "name": "資訊服務",
-        "share": 1.92,
-        "avg_share": 1.69,
-        "delta_pp": 0.23,
-        "value_yi": 133.3,
-        "chg_pct": 4.28
-      },
-      {
-        "name": "貿易百貨",
-        "share": 0.23,
-        "avg_share": 0.09,
-        "delta_pp": 0.14,
-        "value_yi": 16.2,
-        "chg_pct": -0.39
+        "share": 8.89,
+        "avg_share": 7.85,
+        "delta_pp": 1.04,
+        "value_yi": 598.6,
+        "chg_pct": -1.93
       },
       {
         "name": "金融保險",
-        "share": 4.01,
-        "avg_share": 3.9,
+        "share": 6.1,
+        "avg_share": 5.11,
+        "delta_pp": 0.99,
+        "value_yi": 410.5,
+        "chg_pct": -1.67
+      },
+      {
+        "name": "油電燃氣",
+        "share": 0.48,
+        "avg_share": 0.36,
         "delta_pp": 0.12,
-        "value_yi": 278.5,
-        "chg_pct": 2.03
+        "value_yi": 32.1,
+        "chg_pct": 0.92
       },
       {
-        "name": "紡織",
-        "share": 0.38,
-        "avg_share": 0.29,
-        "delta_pp": 0.09,
-        "value_yi": 26.7,
-        "chg_pct": 1.82
-      },
-      {
-        "name": "鋼鐵",
+        "name": "汽車",
         "share": 0.29,
-        "avg_share": 0.27,
-        "delta_pp": 0.02,
+        "avg_share": 0.19,
+        "delta_pp": 0.1,
         "value_yi": 19.9,
-        "chg_pct": 1.94
+        "chg_pct": 1.1
       },
       {
-        "name": "建材營造",
-        "share": 0.24,
-        "avg_share": 0.21,
-        "delta_pp": 0.02,
-        "value_yi": 16.5,
-        "chg_pct": 0.47
+        "name": "橡膠",
+        "share": 0.17,
+        "avg_share": 0.09,
+        "delta_pp": 0.09,
+        "value_yi": 11.4,
+        "chg_pct": -0.33
       },
       {
         "name": "運動休閒",
-        "share": 0.15,
-        "avg_share": 0.13,
-        "delta_pp": 0.02,
-        "value_yi": 10.4,
-        "chg_pct": 3.71
+        "share": 0.17,
+        "avg_share": 0.16,
+        "delta_pp": 0.01,
+        "value_yi": 11.2,
+        "chg_pct": null
       },
       {
-        "name": "食品",
-        "share": 0.19,
-        "avg_share": 0.18,
+        "name": "居家生活",
+        "share": 0.04,
+        "avg_share": 0.03,
         "delta_pp": 0.01,
-        "value_yi": 13.4,
-        "chg_pct": -0.63
+        "value_yi": 2.4,
+        "chg_pct": -1.11
       },
       {
-        "name": "電器電纜",
-        "share": 0.1,
-        "avg_share": 0.09,
-        "delta_pp": 0.01,
-        "value_yi": 6.9,
-        "chg_pct": 2.83
+        "name": "生技醫療",
+        "share": 0.89,
+        "avg_share": 0.89,
+        "delta_pp": -0.0,
+        "value_yi": 59.9,
+        "chg_pct": 1.0
       },
       {
         "name": "造紙",
         "share": 0.01,
         "avg_share": 0.01,
         "delta_pp": -0.0,
-        "value_yi": 0.6,
-        "chg_pct": 0.07
+        "value_yi": 0.4,
+        "chg_pct": -0.27
       },
       {
-        "name": "汽車",
-        "share": 0.17,
-        "avg_share": 0.17,
-        "delta_pp": 0.0,
-        "value_yi": 12.2,
-        "chg_pct": 1.57
-      },
-      {
-        "name": "綠能環保",
+        "name": "食品",
         "share": 0.19,
-        "avg_share": 0.18,
-        "delta_pp": 0.0,
-        "value_yi": 12.9,
-        "chg_pct": 4.09
+        "avg_share": 0.2,
+        "delta_pp": -0.01,
+        "value_yi": 12.6,
+        "chg_pct": 0.02
       },
       {
-        "name": "橡膠",
-        "share": 0.03,
-        "avg_share": 0.04,
+        "name": "電子通路",
+        "share": 1.11,
+        "avg_share": 1.13,
         "delta_pp": -0.01,
-        "value_yi": 2.0,
-        "chg_pct": -0.2
+        "value_yi": 75.1,
+        "chg_pct": 0.2
+      },
+      {
+        "name": "其他電子",
+        "share": 4.32,
+        "avg_share": 4.32,
+        "delta_pp": -0.01,
+        "value_yi": 290.7,
+        "chg_pct": -1.73
       },
       {
         "name": "觀光餐旅",
         "share": 0.01,
-        "avg_share": 0.03,
+        "avg_share": 0.02,
         "delta_pp": -0.01,
-        "value_yi": 1.0,
-        "chg_pct": 0.76
+        "value_yi": 0.8,
+        "chg_pct": -0.12
       },
       {
-        "name": "居家生活",
-        "share": 0.02,
-        "avg_share": 0.04,
-        "delta_pp": -0.01,
-        "value_yi": 1.7,
-        "chg_pct": 2.78
+        "name": "電器電纜",
+        "share": 0.05,
+        "avg_share": 0.08,
+        "delta_pp": -0.03,
+        "value_yi": 3.3,
+        "chg_pct": -0.17
       },
       {
-        "name": "水泥",
-        "share": 0.09,
-        "avg_share": 0.13,
-        "delta_pp": -0.04,
-        "value_yi": 6.2,
-        "chg_pct": 0.21
-      },
-      {
-        "name": "油電燃氣",
-        "share": 0.26,
+        "name": "紡織",
+        "share": 0.25,
         "avg_share": 0.3,
         "delta_pp": -0.05,
-        "value_yi": 17.8,
-        "chg_pct": 5.61
+        "value_yi": 16.8,
+        "chg_pct": 0.55
       },
       {
         "name": "化學",
-        "share": 0.18,
-        "avg_share": 0.24,
-        "delta_pp": -0.07,
-        "value_yi": 12.5,
-        "chg_pct": 2.59
+        "share": 0.15,
+        "avg_share": 0.19,
+        "delta_pp": -0.05,
+        "value_yi": 9.9,
+        "chg_pct": -0.23
+      },
+      {
+        "name": "資訊服務",
+        "share": 1.63,
+        "avg_share": 1.68,
+        "delta_pp": -0.05,
+        "value_yi": 110.1,
+        "chg_pct": 1.38
+      },
+      {
+        "name": "水泥",
+        "share": 0.05,
+        "avg_share": 0.11,
+        "delta_pp": -0.06,
+        "value_yi": 3.3,
+        "chg_pct": -0.86
+      },
+      {
+        "name": "貿易百貨",
+        "share": 0.07,
+        "avg_share": 0.12,
+        "delta_pp": -0.06,
+        "value_yi": 4.4,
+        "chg_pct": -0.14
+      },
+      {
+        "name": "綠能環保",
+        "share": 0.1,
+        "avg_share": 0.16,
+        "delta_pp": -0.06,
+        "value_yi": 6.8,
+        "chg_pct": -0.76
+      },
+      {
+        "name": "鋼鐵",
+        "share": 0.19,
+        "avg_share": 0.27,
+        "delta_pp": -0.08,
+        "value_yi": 12.8,
+        "chg_pct": -0.05
+      },
+      {
+        "name": "建材營造",
+        "share": 0.29,
+        "avg_share": 0.41,
+        "delta_pp": -0.13,
+        "value_yi": 19.3,
+        "chg_pct": -0.59
       },
       {
         "name": "其他",
-        "share": 0.44,
-        "avg_share": 0.56,
-        "delta_pp": -0.13,
-        "value_yi": 30.3,
-        "chg_pct": 0.45
-      },
-      {
-        "name": "電機",
-        "share": 2.26,
-        "avg_share": 2.43,
-        "delta_pp": -0.17,
-        "value_yi": 156.7,
-        "chg_pct": 6.19
+        "share": 0.36,
+        "avg_share": 0.5,
+        "delta_pp": -0.14,
+        "value_yi": 24.3,
+        "chg_pct": 0.22
       },
       {
         "name": "數位雲端",
-        "share": 1.54,
-        "avg_share": 1.74,
-        "delta_pp": -0.2,
-        "value_yi": 106.8,
-        "chg_pct": 7.21
-      },
-      {
-        "name": "生技醫療",
-        "share": 1.05,
-        "avg_share": 1.29,
-        "delta_pp": -0.24,
-        "value_yi": 72.7,
-        "chg_pct": 3.96
-      },
-      {
-        "name": "光電",
-        "share": 2.98,
-        "avg_share": 3.42,
-        "delta_pp": -0.44,
-        "value_yi": 206.7,
-        "chg_pct": 4.0
+        "share": 1.31,
+        "avg_share": 1.46,
+        "delta_pp": -0.15,
+        "value_yi": 88.3,
+        "chg_pct": 1.64
       },
       {
         "name": "航運",
-        "share": 1.1,
-        "avg_share": 1.67,
-        "delta_pp": -0.57,
-        "value_yi": 76.1,
-        "chg_pct": 3.33
-      },
-      {
-        "name": "塑膠",
-        "share": 2.52,
-        "avg_share": 3.28,
-        "delta_pp": -0.76,
-        "value_yi": 175.0,
-        "chg_pct": 7.9
-      },
-      {
-        "name": "其他電子",
-        "share": 3.17,
-        "avg_share": 4.32,
-        "delta_pp": -1.15,
-        "value_yi": 219.8,
-        "chg_pct": 3.09
+        "share": 1.25,
+        "avg_share": 1.52,
+        "delta_pp": -0.27,
+        "value_yi": 84.2,
+        "chg_pct": -0.21
       },
       {
         "name": "玻璃陶瓷",
-        "share": 0.48,
-        "avg_share": 2.11,
-        "delta_pp": -1.63,
-        "value_yi": 33.3,
-        "chg_pct": 9.21
+        "share": 0.81,
+        "avg_share": 1.19,
+        "delta_pp": -0.38,
+        "value_yi": 54.3,
+        "chg_pct": -1.67
+      },
+      {
+        "name": "塑膠",
+        "share": 2.58,
+        "avg_share": 3.13,
+        "delta_pp": -0.55,
+        "value_yi": 173.6,
+        "chg_pct": -4.21
+      },
+      {
+        "name": "光電",
+        "share": 2.53,
+        "avg_share": 3.15,
+        "delta_pp": -0.63,
+        "value_yi": 170.2,
+        "chg_pct": -1.0
+      },
+      {
+        "name": "電子零組件",
+        "share": 18.95,
+        "avg_share": 21.21,
+        "delta_pp": -2.26,
+        "value_yi": 1276.1,
+        "chg_pct": -5.08
+      },
+      {
+        "name": "半導體",
+        "share": 32.51,
+        "avg_share": 35.97,
+        "delta_pp": -3.46,
+        "value_yi": 2189.0,
+        "chg_pct": -2.23
       }
     ],
-    "verdict": "資金由玻璃陶瓷、其他電子、塑膠流出，轉向半導體、電腦週邊、電子通路；半導體成交占比升至 38.15%，較前5日平均增加 1.52 個百分點。",
-    "source_label": "證交所類股成交量值（12/17 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
+    "verdict": "資金由半導體、電子零組件、光電流出，轉向通信網路、電機、電腦週邊；通信網路成交占比升至 8.93%，較前5日平均增加 4.01 個百分點。",
+    "source_label": "證交所類股成交量值（12/22 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-22 19:18",
+  "sector_rotation_updated_at": "2026-12-22 20:57",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-22 19:18",
+    "updated_at": "2026-12-22 20:57",
     "source_label": "12/22 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -3811,7 +3997,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-22 19:18",
+  "tw_turnover_updated_at": "2026-12-22 20:57",
   "seen_events": [
     {
       "id": "rss-f1bffae2da76",
@@ -4499,62 +4685,128 @@
     },
     {
       "id": "rss-b49b36712e1d",
-      "k": "玉山人工智慧公開挑戰賽打造AIAgent經理人挑",
-      "t": "玉山人工智慧公開挑戰賽 打造「AI Agent 經理人」挑戰投資決策力",
+      "k": "玉山舉辦AIAgent投資決策挑戰賽",
+      "t": "玉山舉辦AI Agent投資決策挑戰賽",
       "d": "2026-12-22"
     },
     {
       "id": "rss-1bcb912d6afb",
-      "k": "台股漲7成又跌3成黃金白銀比特幣全崩2027投資",
-      "t": "台股漲7成又跌3成！黃金白銀比特幣全崩 2027投資這樣布局",
+      "k": "台股大幅波動黃金比特幣崩跌",
+      "t": "台股大幅波動黃金比特幣崩跌",
       "d": "2026-12-22"
     },
     {
       "id": "rss-86fd64d46030",
-      "k": "美國通過晶片三法防走私經濟部急回4點台廠只代工不",
-      "t": "美國通過晶片三法防走私！經濟部急回4點：台廠只代工不賣",
+      "k": "美國通過晶片三法台廠強調只代工不賣",
+      "t": "美國通過晶片三法台廠強調只代工不賣",
       "d": "2026-12-22"
     },
     {
       "id": "rss-edeb8b1c420e",
-      "k": "獲國際雙獎經濟部國際貿易署攜手工研院推AI會展科",
-      "t": "獲國際雙獎 經濟部國際貿易署攜手工研院推AI會展科技串聯逾3,000家企業",
+      "k": "經濟部推AI會展串聯3000企業",
+      "t": "經濟部推AI會展串聯3000企業",
       "d": "2026-12-22"
     },
     {
       "id": "rss-b3b8c36b6fe4",
-      "k": "川普簽AI資安備忘錄聯邦機關30天內要盤點系統1",
-      "t": "川普簽AI資安備忘錄！聯邦機關30天內要盤點系統、180天掃完所有漏洞",
+      "k": "川普簽AI資安備忘錄強化系統盤點",
+      "t": "川普簽AI資安備忘錄強化系統盤點",
       "d": "2026-12-22"
     },
     {
       "id": "rss-37c85f0860d4",
-      "k": "美國10年期公債殖利率突破5金價觸及三週低點聖誕",
-      "t": "美國10年期公債殖利率突破5%，金價觸及三週低點，聖誕節前PCE數據成市場焦點！",
+      "k": "美國10年期債殖利率突破5",
+      "t": "美國10年期債殖利率突破5%",
       "d": "2026-12-22"
     },
     {
       "id": "rss-c42bd938a567",
-      "k": "幣價SOL守住5629美元反彈至5807美元ET",
-      "t": "【幣價】SOL守住56.29美元反彈至58.07美元，ETF一週只進46萬，究竟反彈靠什麼撐？",
+      "k": "SOL價反彈至58美元ETF進金僅46萬",
+      "t": "SOL價反彈至58美元，ETF進金僅46萬",
       "d": "2026-12-22"
     },
     {
       "id": "rss-29e7aeee2ed5",
-      "k": "美國公債殖利率攀升黃金在美國PCE通膨數據公布前",
-      "t": "美國公債殖利率攀升，黃金在美國PCE通膨數據公布前跌至3,600美元附近",
+      "k": "美公債殖利率上升黃金下跌",
+      "t": "美公債殖利率上升黃金下跌",
       "d": "2026-12-22"
     },
     {
       "id": "rss-7ad4bccd15b4",
-      "k": "AI與能源轉型帶動拉丁美洲銅礦開發熱潮頭條新聞新",
-      "t": "AI與能源轉型帶動拉丁美洲銅礦開發熱潮 - 頭條新聞 - 新聞",
+      "k": "AI帶動拉丁美洲銅礦開發熱潮",
+      "t": "AI帶動拉丁美洲銅礦開發熱潮",
       "d": "2026-12-22"
     },
     {
       "id": "rss-3f19b6f56a13",
-      "k": "AI加速破解密碼危機美國急推後量子資安革命PQC",
-      "t": "AI加速破解密碼危機！美國急推後量子資安革命PQC、QKD雙引擎啟動，台灣供應鏈誰將成為下一匹黑馬？",
+      "k": "美國推後量子資安台灣供應鏈成黑馬",
+      "t": "美國推後量子資安台灣供應鏈成黑馬",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-9b660e40be41",
+      "k": "六圖華爾街導讀晶片聽證會全解讀晶片戰爭美國已成自",
+      "t": "《六圖華爾街》導讀 ｜晶片聽證會全解讀！晶片戰爭，美國已成「自食其果」的劣勢方？ | 金牛幫幫忙 | 財經",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-ptt-3d9759c43de9",
+      "k": "AI網攻引爆紙本復甦影印機大廠全錄飆漲42這些公",
+      "t": "AI網攻引爆紙本復甦？影印機大廠全錄飆漲42% 這些公司也可能意外受惠",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-efbca1d9366f",
+      "k": "輝達地位面臨挑戰博通執行長客製化AI晶片快速搶市",
+      "t": "輝達地位面臨挑戰！ 博通執行長：客製化AI晶片快速搶市",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-fda5b860ba7a",
+      "k": "美國會祭晶片管制川普口袋否決成變數",
+      "t": "美國會祭晶片管制 川普「口袋否決」成變數",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-49dea5d40a2c",
+      "k": "新聞微軟執行長示警防駭像永久課稅看板Stock批",
+      "t": "[新聞] 微軟執行長示警防駭像永久課稅- 看板 Stock - 批踢踢實業坊",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-54eeedad7467",
+      "k": "凱基投顧估恐慌性殺盤近尾聲台股有望迎來反彈重返多",
+      "t": "凱基投顧：估恐慌性殺盤近尾聲 台股有望迎來反彈重返多頭",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-852236199deb",
+      "k": "聯準會鷹派言論拖累歐元走弱至10700下方美國P",
+      "t": "聯準會鷹派言論拖累歐元走弱至1.0700下方，美國PCE通膨數據即將公布",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-f57c89a8a613",
+      "k": "即時新聞年底美股反彈恐促使Fed再升息黃金漲勢受",
+      "t": "【即時新聞】年底美股反彈恐促使Fed再升息，黃金漲勢受限2027年底目標價看4000美元-川爺講美股",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-d69ce67c1022",
+      "k": "摩根大通146頁報告詳解2027年的美股美股",
+      "t": "摩根大通：146頁報告，詳解2027年的美股| 美股",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-ac2fc95f1f64",
+      "k": "美國通膨數據公布進入倒數澳幣兌美元守住近期反彈成",
+      "t": "美國通膨數據公布進入倒數，澳幣兌美元守住近期反彈成果",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-fa619fb6e596",
+      "k": "等不到降息行情反而等來升息預期2027債券配置該",
+      "t": "等不到降息行情、反而等來升息預期？2027 債券配置該怎麼做？",
       "d": "2026-12-22"
     },
     {
@@ -5723,14 +5975,20 @@
     },
     {
       "id": "rss-4632aca4b71b",
-      "k": "AI加速資安風險微軟PQC轉型提前兩年關鍵產品與",
-      "t": "AI加速資安風險，微軟PQC轉型提前兩年！關鍵產品與服務拚2027年底導入混合式密碼學| 魏鑫陽 | 財經",
+      "k": "微軟提前兩年轉型PQC密碼學",
+      "t": "微軟提前兩年轉型PQC密碼學",
       "d": "2026-12-21"
     },
     {
       "id": "rss-bc26247addd6",
       "k": "財經烏瞰通膨怪獸恐揮之不去",
       "t": "《財經烏瞰》「通膨怪獸」恐揮之不去",
+      "d": "2026-12-21"
+    },
+    {
+      "id": "rss-8dc5e4d4def7",
+      "k": "聖誕休市前超級星期三前瞻美國PCEGDP與日本1",
+      "t": "聖誕休市前「超級星期三」前瞻：美國PCE、GDP與日本1.5%利率如何牽動美股與黃金走勢？",
       "d": "2026-12-21"
     },
     {
