@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 00:29",
+  "updated_at": "2026-12-24 01:15",
   "range": {
     "start": "2026/12/20",
     "end": "2026/12/24"
@@ -14,6 +14,81 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-e77039dc5282",
+      "date": "2026-12-24",
+      "time": "00:32",
+      "added_at": "2026-12-24 01:15",
+      "title": "AI強化老科技價值",
+      "summary": "AI愈強、老科技愈值錢？柯達兩周狂漲43% 這家影印機大廠更4天翻倍",
+      "rationale": "老科技因AI發展獲利重估，反映市場結構性轉變",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVUTIwY1ZTTUFzdzJDWnZSRk1EUk1kWTV2TkkzV3VsVTJDTm5UclducV92NlF3bmRtOVlrV1V5N2NwT1BvZFY0TFQ3b3dleGs?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-23e11d3fe5c0",
+      "date": "2026-12-24",
+      "time": "01:06",
+      "added_at": "2026-12-24 01:15",
+      "title": "新唐連飆漲停爆量震盪",
+      "summary": "【即時新聞】新唐連飆2根漲停後爆量震盪11%，外資轉賣還能追嗎？",
+      "rationale": "股價爆量震盪，未明確顯示基本面改善，屬短期波動",
+      "category": "財報與資金流",
+      "score": 0.1,
+      "companies": [],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR0J6T0xGMENRSU9oMEw4QWNMbFFOVExhZDE2aU5Yelc4TWotRVVLeU9Ga3hjMjZab3ZpM1QxUF90b2N1MW5aU09HZjktM21VYmxXcWVIbWtTeUFqN3ZTZHdpaTdFTVdvTFJXTXdFZTBhaUlTR05WM2pScGtDUjNQQXFIVjZOWjU5cnlWbktLbVA?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-8a42a9dace13",
+      "date": "2026-12-24",
+      "time": "01:01",
+      "added_at": "2026-12-24 01:15",
+      "title": "美國限制中國AI晶片出口",
+      "summary": "【即時新聞】美國限制對中國出口先進ai晶片如何影響美股與半導體股最新走勢?，投信逆勢狂掃3.3萬張！",
+      "rationale": "出口管制升級，影響半導體供應鏈，未經證實影響範圍",
+      "category": "財報與資金流",
+      "score": -1.5,
+      "companies": [],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVnNMUUwwRVY0Y1h3enVuZlNxcXdqSFpIZHVsVWltREtOSm5EdFRJR0JSMjA2Y0taVjgzWXdXTmlTWVVrUHdVTTlpZWxCX2pydklXRnJUVTVLaHBvZnkxeWRkRklPaHoxdWpoY2tsUm9qZWZpNlZkZWJEQkpybktLYmJGNGhJNFdNLUNyWU9mMk8?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-b44a2126f741",
+      "date": "2026-12-23",
+      "time": "22:12",
+      "added_at": "2026-12-24 01:15",
+      "title": "美國PCE數據維持升息預期",
+      "summary": "美國 PCE 數據令聯準會升息預期保持不變，金價跌破3,600美元",
+      "rationale": "無直接影響AI產業，屬宏觀利率政策訊號",
+      "category": "統計數據",
+      "score": 0.0,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYW01UC1TV2FUSWhUVTNNSnlMcXItelJKUFc5YzliRzJ5QUxXUlhPVy1YcUtxUmhJWEpnSFUtb0tPX0tPN1pMR0FfaGo0akRTQU1HcXozbnNwb3N0Q2FPRUtJMWxYUGpNalhFRmdyWkJyZ2Q0SXJGdXE1dEpTMzBQMW1faFg3Um41ck9RaW1nbkpsNFdLbzhSV3JfZHM3NXAzY0xUSEpZNTZESkpIOXpHVnJsOEpIVjBHa0tEd2tlVXBWbl8ydlY3S2Jn?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-06eb34304f87",
+      "date": "2026-12-23",
+      "time": "12:23",
+      "added_at": "2026-12-24 01:15",
+      "title": "台灣升息押注再升1次",
+      "summary": "台灣升息還沒完？彭博：利率交換市場押注2027年底前央行再升息1次",
+      "rationale": "利率上揚增加企業負債成本，不利AI投資與擴產",
+      "category": "各國金融體系",
+      "score": -0.6,
+      "companies": [],
+      "source": "udn",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5yYjlIV3liUlhoY2dRUi1VREFWZW9vT0xBVmV1NnhLdDF3eTFxOUpsRHh6bE9rVElQODV5T3JIcWpWSEdmSFhwODZPTkxoSnRH?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-ptt-c9c4924f4a91",
       "date": "2026-12-23",
@@ -60,66 +135,6 @@
       "companies": [],
       "source": "CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRW04WlJFNTl2VDhpaGtyTkYtSjUxdVEwalF4Q2lxNUhPN3Q5cDVxTzh2TkFzQnBwdU81MUxyMjdQWDQ0OUxmemhvZWc5eE1naFdEeXNKMzdmRVF1YnlGenVLRl9SZ01tOHBjS3g0RXpidWNORjFmODlmVzNaWkI5WFM2NWNsdw?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-b321161c82eb",
-      "date": "2026-12-23",
-      "time": "20:18",
-      "added_at": "2026-12-24 00:22",
-      "title": "聯邦投信看好台股與美債配置",
-      "summary": "聯邦投信：2027看好台股與美國投資級公司債配置",
-      "rationale": "台股與美債配置受資金流影響，間接支持AI相關產業投資，未經證實",
-      "category": "財報與資金流",
-      "score": 0.1,
-      "companies": [],
-      "source": "PChome Online 新聞",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUVdybGVJYWV0Qk1lUVpRVGJmMHQ2OEZIeVV5SDg5Q0QtRmpRTEQxTkpTZk5RMTNwV2VzeVNtN3MwVnRYWmlLZXg5NFo0azZzaF9aOG5yejRjazRYOWIxZm1tM3FSemdzY2U2WVdFckIzWllTb3VUQk51NEw1YXJlWGZxS3JzZw?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-f498efd43593",
-      "date": "2026-12-23",
-      "time": "15:26",
-      "added_at": "2026-12-24 00:22",
-      "title": "國安基金擴張至1兆元支持AI發展",
-      "summary": "立院初審過關！國安基金銀彈擴大至1兆元",
-      "rationale": "國安基金擴大投入顯示政策支持AI發展，具利多效果",
-      "category": "各國金融體系",
-      "score": 1.5,
-      "companies": [],
-      "source": "Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPY2JBczkyT0NjYUo0eUkyVU1IR3hScnE3XzdfbjdXZWxnYTUxVzNtcS15QnhoUUFYRXBMb3g2Wk5KRWkzWVM4R0JQNklQV3doLWNvVnBjdDdscE1YbFd1UjJEaVBOenRhdW9rTGZuV3dMTExrSVAyaUNtbTdZMkp2N0VGZXZuT2ZkVVlFcUtIQUNyVXdzSXlvTDZGRU0tRmQ1TlJlcHdidVE0bW15ZHduM1czVHZSNVdyQVNnMjRlYUp3LTg0RGZZTWN3S2c4ZzVpNjlRUXB4OVhRLUFfbDlTWmJzSldHdU12NjNEVmp0RW9XYmZvUlItTlBLeG9XS0U5NHZ4bEVJZUxoZzVhN0FhUTZmalNxMHAzLVpLTlVvUHhETENGMlp5ZFdB?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-4a9542290852",
-      "date": "2026-12-23",
-      "time": "21:39",
-      "added_at": "2026-12-24 00:22",
-      "title": "美通膨高企升息機率升",
-      "summary": "Fed最愛通膨指標拉警報！美11月核心PCE創3年新高 下月升息機率逾八成",
-      "rationale": "高利率將增加企業融資成本，不利AI產業投資擴張",
-      "category": "統計數據",
-      "score": 0.1,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5KRTVlNUJDNTAzVW1NcnduZm04RVBfQndIbUJDTExsMXVNZkJ6LTZfb2V0ekxBMlNQWkF4dzBnb1d5bDEwSjBON3REYUQ0MGs?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-08eba06dba9b",
-      "date": "2026-12-23",
-      "time": "13:45",
-      "added_at": "2026-12-24 00:22",
-      "title": "科技股修正不改AI長線趨勢",
-      "summary": "景順：科技股修正不改AI長線趨勢，惟資金轉向優企",
-      "rationale": "資金轉向優企反映市場優化，未改變AI長線趨勢，屬中性偏利多",
-      "category": "AI 資料中心建設",
-      "score": 0.1,
-      "companies": [],
-      "source": "台視全球資訊網",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObjVCYW01dERWWS03TEhsc3hvaWlzRDJ6MUhBalZ3RkRlV01BQThvSTgwZmt3eUhTekpGd19qYVVyeEFURGRkR0IxM3BRRjlPcWg1RF9Uc18zSkN6U2FqWjdqOElWNTZMdDlyeTNxYzNBX2k0RzVrTEl0ZkJ5cUIyZmZDTnU3elZUUDA4OElZbV9XUQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -2881,23 +2896,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-daa7a322abce",
-      "date": "2026-12-21",
-      "time": "18:18",
-      "added_at": "2026-12-21 19:03",
-      "title": "台積電被指中國製造走私風險轉向台灣",
-      "summary": "台積電遭川普稱「中國製造」！郭明錤：晶片走私焦點恐轉向台灣",
-      "rationale": "晶片走私指控升級，引發出口管制與政治壓力，利空台灣半導體產業",
-      "category": "重大政治人物與政策",
-      "score": -1.0,
-      "companies": [
-        "台積電"
-      ],
-      "source": "鏈新聞 ABMedia",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KUVpMd2ZueEdNWWNYM2hPQUxLWUFWR1RFS3NHRlVIQnpZbHB3a3V0bXRabzJLT2pfMXQ4RkZYc3lOVXVfM2NoVXRQQUxnclZ0c2RkV0h3?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ptt-24e691b56885",
       "date": "2026-12-21",
       "time": "16:57",
@@ -4136,6 +4134,24 @@
   "tw_turnover_updated_at": "2026-12-24 00:29",
   "seen_events": [
     {
+      "id": "rss-e77039dc5282",
+      "k": "AI愈強老科技愈值錢柯達兩周狂漲43這家影印機大",
+      "t": "AI愈強、老科技愈值錢？柯達兩周狂漲43% 這家影印機大廠更4天翻倍",
+      "d": "2026-12-24"
+    },
+    {
+      "id": "rss-23e11d3fe5c0",
+      "k": "即時新聞新唐連飆2根漲停後爆量震盪11外資轉賣還",
+      "t": "【即時新聞】新唐連飆2根漲停後爆量震盪11%，外資轉賣還能追嗎？",
+      "d": "2026-12-24"
+    },
+    {
+      "id": "rss-8a42a9dace13",
+      "k": "即時新聞美國限制對中國出口先進ai晶片如何影響美",
+      "t": "【即時新聞】美國限制對中國出口先進ai晶片如何影響美股與半導體股最新走勢?，投信逆勢狂掃3.3萬張！",
+      "d": "2026-12-24"
+    },
+    {
       "id": "rss-24767211b853",
       "k": "台股跌853點法人點評耶誕封關行情",
       "t": "台股跌853點 法人點評耶誕封關行情",
@@ -4827,20 +4843,20 @@
     },
     {
       "id": "rss-ptt-c9c4924f4a91",
-      "k": "陳嘉偉喊敢拉起來大逆不道今放空台股13檔全公開示",
-      "t": "陳嘉偉喊「敢拉起來大逆不道」！今放空台股13檔全公開　示警無均線支撐最慘下場",
+      "k": "陳嘉偉放空台股13檔示警下跌",
+      "t": "陳嘉偉放空台股13檔示警下跌",
       "d": "2026-12-23"
     },
     {
       "id": "rss-a31766b610d2",
-      "k": "華爾街早報特朗普擔憂的芯片管制拋售成真Anthr",
-      "t": "華爾街早報：特朗普擔憂的“芯片管制拋售”成真，Anthropic兩日重挫11%，油價五日飆升13%",
+      "k": "芯片管制拋售致AI股重挫",
+      "t": "芯片管制拋售致AI股重挫",
       "d": "2026-12-23"
     },
     {
       "id": "rss-ace8f2da91ab",
-      "k": "AI基礎設施支出看到16兆美元2028年後還撐得",
-      "t": "AI基礎設施支出看到1.6兆美元，2028年後還撐得住嗎？-美股財經週報 - 阿筠",
+      "k": "AI基礎設施支出達16兆美元",
+      "t": "AI基礎設施支出達1.6兆美元",
       "d": "2026-12-23"
     },
     {
@@ -4865,6 +4881,18 @@
       "id": "rss-08eba06dba9b",
       "k": "景順科技股修正不改AI長線趨勢惟資金轉向優企",
       "t": "景順：科技股修正不改AI長線趨勢，惟資金轉向優企",
+      "d": "2026-12-23"
+    },
+    {
+      "id": "rss-b44a2126f741",
+      "k": "美國PCE數據令聯準會升息預期保持不變金價跌破3",
+      "t": "美國 PCE 數據令聯準會升息預期保持不變，金價跌破3,600美元",
+      "d": "2026-12-23"
+    },
+    {
+      "id": "rss-06eb34304f87",
+      "k": "台灣升息還沒完彭博利率交換市場押注2027年底前",
+      "t": "台灣升息還沒完？彭博：利率交換市場押注2027年底前央行再升息1次",
       "d": "2026-12-23"
     },
     {
