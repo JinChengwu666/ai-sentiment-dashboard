@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-23 22:34",
+  "updated_at": "2026-12-23 23:29",
   "range": {
     "start": "2026/12/19",
     "end": "2026/12/23"
   },
-  "headline": "美晶片管制升級與AI利空頻傳，台積電受政策支持，輝達遭多項評級降級",
+  "headline": "輝達受政策與財報雙重衝擊，台積電與AI相關股獲支持，市場呈分化格局",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -15,33 +15,81 @@
   },
   "events": [
     {
-      "id": "rss-adfdf80e48e0",
+      "id": "rss-394729950ea8",
       "date": "2026-12-23",
       "time": "21:02",
-      "added_at": "2026-12-23 22:34",
-      "title": "油價下跌因晶片規則言論引發市場波動",
+      "added_at": "2026-12-23 23:29",
+      "title": "美股期貨微升油價因晶片言論下跌",
       "summary": "美國股指期貨微升 油價因特朗普就晶片規則及伊朗戰爭言論下跌",
-      "rationale": "晶片規則言論可能影響產業政策，但未明確利空或利多",
+      "rationale": "晶片規則言論影響市場情緒，未經證實具備產業實質衝擊",
       "category": "重大政治人物與政策",
-      "score": 0.1,
+      "score": -0.2,
       "companies": [],
       "source": "AASTOCKS.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObWV1bnY4dEsxNXlzUXA0Q3lzRWt6Zm5tYjZzMTJpdlBobS1OQzM5QWlmMTcxRWRza1NGSXNEVE5Zb0FKY2VSVFNzMmFFRktGajBOTW1iakg3dGJBTGQ5bWFMTmJLZXJTOFVTZS1jRE1oY2VGN0JSQmZHbVFNdmUzZUtNTU0?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBybVY5WkJkUzRlTWhCNlpDRFdVWWFOeENpbjZaQzljaHltbENtZE14Z0ttc3JsMXVEMXZiRXBCX2JfTlFkQnhGTVR5VDBtTUdhU1lReDZEWnNPM1RxWHdudmZ4T2hyWldfcjRheHBSSkk?oc=5",
       "judged_by": "model"
     },
     {
-      "id": "rss-f2855df67563",
+      "id": "rss-ddabb36320c5",
       "date": "2026-12-23",
-      "time": "10:23",
-      "added_at": "2026-12-23 22:34",
-      "title": "國安基金虧損92%稱實際未虧",
-      "summary": "國安基金護盤曾虧損92%？操盤手稱沒虧那麼多 最後都獲利出場 | 股匯投資 | 財經",
-      "rationale": "無實質產業影響，僅為基金操作資訊，未經證實",
+      "time": "22:59",
+      "added_at": "2026-12-23 23:29",
+      "title": "國安基金九次護盤獲利繳庫664億",
+      "summary": "國安基金前九次護盤 處分持股獲利繳庫數達664.03億元",
+      "rationale": "國安基金獲利繳庫反映市場資金回流，未經證實對產業直接影響",
       "category": "各國金融體系",
-      "score": 0.0,
+      "score": 0.1,
       "companies": [],
-      "source": "NOWnews今日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ROHU1eFh5aFZhUFV2eURlNGV1RTMtVnYyV2p3M1pINk11Z1VuX0xhbUxLbEprM2EzM0tFb3AtajJMT0FydWZZcS0xRjI?oc=5",
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wSUNzQmlBZDdoUHFpR0E2UmpDSDJHR0RBTl9SY1A5WS1JeTd3dzVsR3VmQno2b2d0ODdHN0JQQm5UNjQ1WDdUUTJvbWVuRGUzMUdNTDFrUEMtQdIBX0FVX3lxTE9vZ0owRy1hTWdTaXFtYzlxNllLdDItTThheTM5b3VoUy13ZTlHdnY5WVJzT0pFczlTUVA3WWktLWVvNDVCMUZrNHVHNUg3aGdVZS14Z2oxZUlKYWh5d3kw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-03376a0fa26a",
+      "date": "2026-12-23",
+      "time": "22:32",
+      "added_at": "2026-12-23 23:29",
+      "title": "美國MATCH法案引盟友反彈",
+      "summary": "美國國會通過旨在限制中國取得關鍵半導體製造設備及售後維修服務的《MATCH法案》，引發歐盟、荷蘭和日本等盟友反彈。歐盟反對具有「域外效力」的出口管制措施；荷蘭斥責該法案侵犯該國主權；日本稱這會削弱其他國家自主決定出口管制的權利。. 歐盟執委會主席馮德萊恩說，歐盟對美國國會通過《M",
+      "rationale": "出口管制升級引發盟友反彈，升高國際政治壓力與供應鏈風險",
+      "category": "重大政治人物與政策",
+      "score": -1.0,
+      "companies": [],
+      "source": "工商時報",
+      "url": "https://www.ctee.com.tw/news/20261223700042-439901",
+      "ptt_push": "9",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-51b0e27da7f5",
+      "date": "2026-12-23",
+      "time": "20:10",
+      "added_at": "2026-12-23 23:28",
+      "title": "晶片出口法案降評壓低輝達股價",
+      "summary": "【即時新聞】晶片出口法案重擊AI情緒，輝達(NVDA)遭降評股價跌4.6%拖累美股",
+      "rationale": "出口法案直接限制AI關鍵設備，導致股價重挫，利空明顯",
+      "category": "重大政治人物與政策",
+      "score": -1.5,
+      "companies": [
+        "輝達"
+      ],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVklkVUZqTGY0S2JCMXpCUVQ5bVhleXg0NEF5REdpX0NGNkswaWpsQnk4VHJnUlhyamR2RlhRbHZ2T3V6VXg4b1Z6SU8tbmphMUNnMm5BRFNrZm1vYmF5WXgxOU9vcjlMejNoTERKSFBvTXNpYmNBam9VRkpEekt5U0pEVHpZcXJUS2hxUEVJOVM?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-1869e3884e3e",
+      "date": "2026-12-23",
+      "time": "16:48",
+      "added_at": "2026-12-23 23:28",
+      "title": "OECD警示美AI企業發債台廠搶訂單",
+      "summary": "OECD示警美AI企業大量發債 台廠搶海外擴廠訂單留意3大風險",
+      "rationale": "美企發債引台廠搶訂單，反映海外擴產需求，利多產業擴張",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [],
+      "source": "自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2WEE5TFZYWDZNSkpxZndhZHZJYTRMUmZwVHRFVVppWEY2Z2JhZ3doem5KOEZpTXUzdnhYZllSOURIMkJ6WW5UZ2xUSkhMbTE4MDhWUlZ3ZV8?oc=5",
       "judged_by": "model"
     },
     {
@@ -63,18 +111,18 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-3bc99e70425c",
+      "id": "rss-f2855df67563",
       "date": "2026-12-23",
-      "time": "22:15",
+      "time": "10:23",
       "added_at": "2026-12-23 22:34",
-      "title": "黃金期貨跌破3600推升聯準會升息預期",
-      "summary": "【即時新聞】黃金(XAUUSD)期貨跌破3600美元，油價大漲推升聯準會升息預期-川爺講美股",
-      "rationale": "升息預期增加將壓低科技股估值，未經證實",
-      "category": "重大政治人物與政策",
-      "score": -0.1,
+      "title": "國安基金虧損92%稱實際未虧",
+      "summary": "國安基金護盤曾虧損92%？操盤手稱沒虧那麼多 最後都獲利出場 | 股匯投資 | 財經",
+      "rationale": "無實質產業影響，僅為基金操作資訊，未經證實",
+      "category": "各國金融體系",
+      "score": 0.0,
       "companies": [],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOWFUeFN1cm81a1VMRWdkWU5aN2lMc0tqYV9iNDhCZnBoam0wNnpzUWNuSTNyRnBLU3VoQUZOSnhzUmRiT2RjVkhCZ0JlakNrT2g5TjRjSXAwcDFncjVQVEdXWmo1akFBemZXOGsxOHk5NWNPdW11bHFnMXBQbmJ2azh1aw?oc=5",
+      "source": "NOWnews今日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ROHU1eFh5aFZhUFV2eURlNGV1RTMtVnYyV2p3M1pINk11Z1VuX0xhbUxLbEprM2EzM0tFb3AtajJMT0FydWZZcS0xRjI?oc=5",
       "judged_by": "model"
     },
     {
@@ -1700,21 +1748,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-bc45c430f05e",
-      "date": "2026-12-22",
-      "time": "11:41",
-      "added_at": "2026-12-23 04:25",
-      "title": "AI伺服器淡季不淡動能可期",
-      "summary": "《DJ在線》AI伺服器淡季不淡，ODM明年Q1動能可期",
-      "rationale": "AI伺服器需求穩定，ODM動能可期，顯示產業需求強勁",
-      "category": "財報與資金流",
-      "score": 1.2,
-      "companies": [],
-      "source": "Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOVGhfamY3cHNERFpYbThPY1E2QVJrRTJleDJNdGZaa3QxNHpWMm1KUG1TNEJmMDE3T0hIQWkwcVV0LXoxeW92bHpYRC1wR3hlNEhvUzlfaUd1aktkZExpOVJBdnU2OXBTZHVRRll3aGpTMWljTGNMaWRySUZaVUVoRENna3hHZXozelpTYUxTa0xTMkpSbThZdFVvck9NbjJNcE9JZjhUM2lHVFJ0V21iQjdsa2gwSGRyOXBIdEVqTWtCOTNXZnZzYV8zQ0xrSk1IMU42dkpuZjMybmhkc0hOcTJBTFd3MEM1dVdlWlBRMm5tOU5lNzFKVTFMQk5KNnFFai00amZ3Ry1hRUVqWEVNVlozV1JndGZiVXVfMWRn?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-082cd975a34d",
       "date": "2026-12-22",
       "time": "16:10",
@@ -3264,23 +3297,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-9b6ef8e016c8",
-      "date": "2026-12-19",
-      "time": "11:00",
-      "added_at": "2026-12-19 12:48",
-      "title": "習近平恐武力犯台 輝達爭議升級為十級火警",
-      "summary": "習近平恐武力犯台？希拉蕊點出兩大關鍵 示警輝達爭議如「十級火警」",
-      "rationale": "軍用需求曝光引發政治壓力，出口管制風險升高，未經證實",
-      "category": "重大政治人物與政策",
-      "score": -1.5,
-      "companies": [
-        "輝達"
-      ],
-      "source": "Newtalk新聞",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXa3lPUjFScm1FUGszNG9WMDAzZURKT254dGxhZWJFZHducDRydmVadUdJeHFPQ09IU0V2M2Z5NFFXYlNsamdtMTc0eW94Z2paUFZpaUNvaXRjSzQ?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ptt-f57e5b0f17fc",
       "date": "2026-12-19",
       "time": "10:09",
@@ -3315,23 +3331,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-cabd88abcc1f",
-      "date": "2026-12-19",
-      "time": "08:33",
-      "added_at": "2026-12-19 09:10",
-      "title": "Anthropic入那指100股價飆13%",
-      "summary": "標題 [新聞] Anthropic將納入那指100！股價飆近13%創",
-      "rationale": "納入那指100提升市場曝光與投資信心，利多AI產業發展。",
-      "category": "財報與資金流",
-      "score": 1.5,
-      "companies": [
-        "Anthropic"
-      ],
-      "source": "ptt.cc",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14R3Y3NVMyWllDRXNSV3Y2eHc5bEtQQmpmS3ZQYTV1UkRoS3VMNWdWbEt3eFNtVTFEeWw4MEs4UzVCRHR3R1NNWm15ZTk1WXNEVVE4ampoM25KZTFPbkJyS0JB?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-dd3b12dcf689",
       "date": "2026-12-19",
       "time": "08:03",
@@ -3353,95 +3352,95 @@
   ],
   "stance": {
     "tw": {
-      "label": "中性偏多",
-      "text": "台積電財測與董事增持顯示信心，國安基金擴張提供政策支持，台股跌幅收窄。"
+      "label": "中性偏空",
+      "text": "台股重挫與證券業殺盤反映市場擔憂，但台積電財測與董事行動提供部分支撐，整體偏空但有穩定因素"
     },
     "us": {
-      "label": "利空",
-      "text": "美晶片管制升級、AI晶片出口限制頻傳，輝達評級被砍、客戶涉違規，科技股受壓。"
+      "label": "中性偏空",
+      "text": "美國晶片管制升級與出口限制加劇科技股壓力，雖有AI應用與訂單支撐，但政策風險仍主導負面情緒"
     }
   },
   "market": {
     "gold": {
-      "value": 3612.8,
+      "value": 3586.6,
       "unit": "美元／盎司",
-      "change7d": -3.26,
+      "change7d": -3.96,
       "series": [
         3734.6,
         3677.9,
         3635.9,
         3607.3,
-        3612.8
+        3586.6
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-23 21:42（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-23 23:29（台北時間）。"
     },
     "fx": {
-      "value": 33.05,
+      "value": 33.062,
       "unit": "新台幣／美元",
-      "change7d": -0.05,
+      "change7d": -0.02,
       "series": [
         33.067,
         33.099,
         33.104,
         33.016,
-        33.05
+        33.062
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-23 21:42（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-23 23:29（台北時間）。"
     }
   },
   "sectors": [
     {
       "name": "輝達",
       "stance": "偏空",
-      "text": "評級被連續降級，客戶違規與政策管制加劇市場擔憂。"
+      "text": "多項政策管制與財報降評壓低股價，市場信心受創"
     },
     {
       "name": "台積電",
       "stance": "偏多",
-      "text": "財測衝高、董事增持與政策支持強化投資信心。"
+      "text": "財測衝高與董事增持顯示信心，AI投資需求強化"
     },
     {
       "name": "聯發科／博通",
-      "stance": "中性偏多",
-      "text": "博通獲力撐，但市場關注AI代理說謊問題與供應鏈風險。"
+      "stance": "分化",
+      "text": "博通獲力撐，聯發科未見明確動能，市場關注度不一"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "中性",
-      "text": "AI應用面受技術問題影響，缺乏明確利多支撐。"
+      "text": "AI應用擴張但無重大政策或財報支持，影響有限"
     },
     {
       "name": "AI／半導體、台灣科技基金",
-      "stance": "分化",
-      "text": "政策管制利空顯著，但台積電財測帶動部分基金看多。"
+      "stance": "偏空",
+      "text": "輝達受政策與財報衝擊，半導體鏈面臨出口管制壓力"
     },
     {
       "name": "台灣中小型基金",
-      "stance": "中性偏空",
-      "text": "台股血崩與市場恐慌導致資金流出，缺乏明確反彈訊號。"
+      "stance": "中性",
+      "text": "缺乏具體事件支撐，市場反應有限"
     },
     {
       "name": "資安基金／ETF",
       "stance": "中性",
-      "text": "無直接事件影響，市場關注點偏移至科技與財報。"
+      "text": "無直接相關事件，未見明顯動向或影響"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "無相關事件，市場資金流向成長股，未見明顯動能。"
+      "text": "無相關財報或政策影響，未見明顯動能"
     }
   ],
   "watchlist": [
-    "美晶片管制延長導致記憶體缺貨，影響半導體供應鏈穩定。",
-    "輝達評級持續被調降，反映市場對AI晶片風險擔憂加劇。",
-    "台積電財測與董事增持顯示長期信心，可能帶動台灣科技股反彈。",
-    "AI代理說謊問題浮現，影響大模型應用信任與商業落地。",
-    "美國強推域外晶片管制，歐日抗議反映國際政策分歧加劇。"
+    "美國晶片出口管制持續升級，對輝達與台灣半導體訂單構成直接壓力",
+    "台積電財測與董事增持持續強化市場對AI長期投資的信心",
+    "輝達信評被調降與客戶訂單風險需持續觀察",
+    "美國域外管制擴張引發歐日抗議，可能影響全球AI供應鏈佈局",
+    "AI代理說謊問題浮現，可能影響大模型應用與客戶信任"
   ],
-  "market_updated_at": "2026-12-23 21:42",
-  "overview_updated_at": "2026-12-23 21:46",
+  "market_updated_at": "2026-12-23 23:29",
+  "overview_updated_at": "2026-12-23 23:35",
   "morning_report": {
     "date": "2026-12-23",
     "updated_at": "2026-12-23 07:48",
@@ -3537,7 +3536,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-23 21:42",
+    "updated_at": "2026-12-23 23:29",
     "date": "2026-12-23",
     "prev_days": 5,
     "history": [
@@ -4025,10 +4024,10 @@
     "verdict": "資金由半導體、電子零組件、電腦週邊流出，轉向通信網路、生技醫療、金融保險；通信網路成交占比升至 10.04%，較前5日平均增加 4.22 個百分點。",
     "source_label": "證交所類股成交量值（12/23 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-23 21:42",
+  "sector_rotation_updated_at": "2026-12-23 23:29",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-23 21:42",
-    "source_label": "12/23 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
+    "updated_at": "2026-12-23 23:29",
+    "source_label": "12/23 盤後成交金額排名（上市，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
         "code": "2330",
@@ -4052,18 +4051,6 @@
         "change": -220.0,
         "chg_pct": -5.9,
         "volume_lots": 8788,
-        "industry": "半導體"
-      },
-      {
-        "code": "3105",
-        "name": "穩懋",
-        "market": "上櫃",
-        "is_etf": false,
-        "value_yi": 222.9,
-        "close": 518.0,
-        "change": -57.0,
-        "chg_pct": -9.91,
-        "volume_lots": 41132,
         "industry": "半導體"
       },
       {
@@ -4139,20 +4126,32 @@
         "industry": "半導體"
       },
       {
-        "code": "3529",
-        "name": "力旺",
-        "market": "上櫃",
+        "code": "3661",
+        "name": "世芯-KY",
+        "market": "上市",
         "is_etf": false,
-        "value_yi": 139.4,
-        "close": 3785.0,
-        "change": -240.0,
-        "chg_pct": -5.96,
-        "volume_lots": 3742,
+        "value_yi": 137.6,
+        "close": 4200.0,
+        "change": -465.0,
+        "chg_pct": -9.97,
+        "volume_lots": 3154,
         "industry": "半導體"
+      },
+      {
+        "code": "2383",
+        "name": "台光電",
+        "market": "上市",
+        "is_etf": false,
+        "value_yi": 137.3,
+        "close": 3090.0,
+        "change": -300.0,
+        "chg_pct": -8.85,
+        "volume_lots": 4314,
+        "industry": "電子零組件"
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-23 21:42",
+  "tw_turnover_updated_at": "2026-12-23 23:29",
   "seen_events": [
     {
       "id": "rss-24767211b853",
@@ -4798,20 +4797,50 @@
     },
     {
       "id": "rss-f2855df67563",
-      "k": "國安基金護盤曾虧損92操盤手稱沒虧那麼多最後都獲",
-      "t": "國安基金護盤曾虧損92%？操盤手稱沒虧那麼多 最後都獲利出場 | 股匯投資 | 財經",
+      "k": "國安基金虧損92稱實際未虧",
+      "t": "國安基金虧損92%稱實際未虧",
       "d": "2026-12-23"
     },
     {
       "id": "rss-ptt-420a05f5d190",
-      "k": "紐時SpaceX成輝達最大客戶包辦明年13營收",
-      "t": "紐時：SpaceX 成輝達最大客戶 包辦明年1/3營收",
+      "k": "SpaceX成輝達最大客戶採購2500億美元晶片",
+      "t": "SpaceX成輝達最大客戶採購2500億美元晶片",
       "d": "2026-12-23"
     },
     {
       "id": "rss-3bc99e70425c",
       "k": "即時新聞黃金XAUUSD期貨跌破3600美元油價",
       "t": "【即時新聞】黃金(XAUUSD)期貨跌破3600美元，油價大漲推升聯準會升息預期-川爺講美股",
+      "d": "2026-12-23"
+    },
+    {
+      "id": "rss-394729950ea8",
+      "k": "美國股指期貨微升油價因特朗普就晶片規則及伊朗戰爭",
+      "t": "美國股指期貨微升 油價因特朗普就晶片規則及伊朗戰爭言論下跌",
+      "d": "2026-12-23"
+    },
+    {
+      "id": "rss-ddabb36320c5",
+      "k": "國安基金前九次護盤處分持股獲利繳庫數達66403",
+      "t": "國安基金前九次護盤 處分持股獲利繳庫數達664.03億元",
+      "d": "2026-12-23"
+    },
+    {
+      "id": "rss-ptt-03376a0fa26a",
+      "k": "傷敵一千自損八百美國MATCH法案",
+      "t": "傷敵一千、自損八百？美國《MATCH法案》",
+      "d": "2026-12-23"
+    },
+    {
+      "id": "rss-51b0e27da7f5",
+      "k": "即時新聞晶片出口法案重擊AI情緒輝達NVDA遭降",
+      "t": "【即時新聞】晶片出口法案重擊AI情緒，輝達(NVDA)遭降評股價跌4.6%拖累美股",
+      "d": "2026-12-23"
+    },
+    {
+      "id": "rss-1869e3884e3e",
+      "k": "OECD示警美AI企業大量發債台廠搶海外擴廠訂單",
+      "t": "OECD示警美AI企業大量發債 台廠搶海外擴廠訂單留意3大風險",
       "d": "2026-12-23"
     },
     {
@@ -8922,36 +8951,6 @@
       "id": "rss-e1ebae160259",
       "k": "AI股暴跌後出現反彈",
       "t": "AI股暴跌後出現反彈",
-      "d": "2026-12-17"
-    },
-    {
-      "id": "rss-2cf51df2749e",
-      "k": "央行升息護盤國安基金銀彈吃緊",
-      "t": "央行升息護盤國安基金銀彈吃緊",
-      "d": "2026-12-17"
-    },
-    {
-      "id": "rss-008890681696",
-      "k": "禾伸堂受惠AI電源供不應求",
-      "t": "禾伸堂受惠AI電源供不應求",
-      "d": "2026-12-17"
-    },
-    {
-      "id": "rss-ptt-ee422d7cc30d",
-      "k": "央行升息但鬆房貸",
-      "t": "央行升息但鬆房貸",
-      "d": "2026-12-17"
-    },
-    {
-      "id": "rss-cbb455500335",
-      "k": "AI熱潮舉債驚動聯準會警告股市波及",
-      "t": "AI熱潮舉債驚動聯準會 警告股市波及",
-      "d": "2026-12-17"
-    },
-    {
-      "id": "rss-ptt-e10f3353f653",
-      "k": "鴻佰GPU晶片遭竊疑主管涉案",
-      "t": "鴻佰GPU晶片遭竊疑主管涉案",
       "d": "2026-12-17"
     }
   ]
