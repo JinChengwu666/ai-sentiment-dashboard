@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 21:42",
+  "updated_at": "2026-12-23 22:34",
   "range": {
     "start": "2026/12/19",
     "end": "2026/12/23"
@@ -14,6 +14,69 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-adfdf80e48e0",
+      "date": "2026-12-23",
+      "time": "21:02",
+      "added_at": "2026-12-23 22:34",
+      "title": "油價下跌因晶片規則言論引發市場波動",
+      "summary": "美國股指期貨微升 油價因特朗普就晶片規則及伊朗戰爭言論下跌",
+      "rationale": "晶片規則言論可能影響產業政策，但未明確利空或利多",
+      "category": "重大政治人物與政策",
+      "score": 0.1,
+      "companies": [],
+      "source": "AASTOCKS.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObWV1bnY4dEsxNXlzUXA0Q3lzRWt6Zm5tYjZzMTJpdlBobS1OQzM5QWlmMTcxRWRza1NGSXNEVE5Zb0FKY2VSVFNzMmFFRktGajBOTW1iakg3dGJBTGQ5bWFMTmJLZXJTOFVTZS1jRE1oY2VGN0JSQmZHbVFNdmUzZUtNTU0?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-f2855df67563",
+      "date": "2026-12-23",
+      "time": "10:23",
+      "added_at": "2026-12-23 22:34",
+      "title": "國安基金虧損92%稱實際未虧",
+      "summary": "國安基金護盤曾虧損92%？操盤手稱沒虧那麼多 最後都獲利出場 | 股匯投資 | 財經",
+      "rationale": "無實質產業影響，僅為基金操作資訊，未經證實",
+      "category": "各國金融體系",
+      "score": 0.0,
+      "companies": [],
+      "source": "NOWnews今日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ROHU1eFh5aFZhUFV2eURlNGV1RTMtVnYyV2p3M1pINk11Z1VuX0xhbUxLbEprM2EzM0tFb3AtajJMT0FydWZZcS0xRjI?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-420a05f5d190",
+      "date": "2026-12-23",
+      "time": "18:53",
+      "added_at": "2026-12-23 22:34",
+      "title": "SpaceX成輝達最大客戶採購2500億美元晶片",
+      "summary": "紐約時報引述消息人士指出，SpaceX 已成輝達最大客戶，明年可望採購約 2,500 億美元輝達晶片，約占輝達預估 7,000 億美元營收三分之一。. 輝達給予 SpaceX 折扣，部分情況下還允許無須排隊優先採購零組件；有問題時，馬斯克會直接打電話給黃仁勳。. SpaceX 資",
+      "rationale": "重大訂單擴產，直接提升輝達營收與成長性，未經證實。",
+      "category": "財報與資金流",
+      "score": 1.5,
+      "companies": [
+        "輝達"
+      ],
+      "source": "聯合新聞網",
+      "url": "https://money.udn.com/money/story/123398/9958555",
+      "ptt_push": "9",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-3bc99e70425c",
+      "date": "2026-12-23",
+      "time": "22:15",
+      "added_at": "2026-12-23 22:34",
+      "title": "黃金期貨跌破3600推升聯準會升息預期",
+      "summary": "【即時新聞】黃金(XAUUSD)期貨跌破3600美元，油價大漲推升聯準會升息預期-川爺講美股",
+      "rationale": "升息預期增加將壓低科技股估值，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -0.1,
+      "companies": [],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOWFUeFN1cm81a1VMRWdkWU5aN2lMc0tqYV9iNDhCZnBoam0wNnpzUWNuSTNyRnBLU3VoQUZOSnhzUmRiT2RjVkhCZ0JlakNrT2g5TjRjSXAwcDFncjVQVEdXWmo1akFBemZXOGsxOHk5NWNPdW11bHFnMXBQbmJ2azh1aw?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-3f772c56f405",
       "date": "2026-12-23",
@@ -32,23 +95,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-e35b3819c025",
-      "date": "2026-12-23",
-      "time": "21:10",
-      "added_at": "2026-12-23 21:42",
-      "title": "美晶片管制升級 Nvidia衝擊有限 美光受惠",
-      "summary": "美晶片管制升級 Nvidia短期衝擊有限、美光可望受惠 誰最傷？",
-      "rationale": "晶片管制升級影響供應鏈，未經證實，但可能增加成本與限制，屬利空",
-      "category": "重大政治人物與政策",
-      "score": -0.8,
-      "companies": [
-        "美光"
-      ],
-      "source": "世界新聞網",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCUXhWdE04c2pjLWMzcDhIcXVQR2lPQWZpOXd1emxCckF1dXBrZDFXbDhsTnF0NlVZaG1mMnBlNTItTnQ5YXNZdU9IaGFCcEFGY0pwY0x6NVQ0ME5xcmU1OExYLXBmNWEwbzNfd2ZLNE80WWRqV0R6US01WkZFd9IBZ0FVX3lxTFAxX0Z2dFU2eG8tM3BSdkJNbVZCZTB6aWlUX1RZNl9Fb21nVzB3eXFkTHp6d2lPSjlFVDRMakQ1OGNQQWRvNExhTVVncXZSU3U2UXplY3lwQ1RDbE5FYnV0RWlQSlRaM0k?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-b34db065e125",
       "date": "2026-12-23",
       "time": "20:26",
@@ -63,6 +109,23 @@
       ],
       "source": "CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS2Z4alVBeEVaQmZtaDdTaGFGT2Ztb0F1VW12WmlYNVZGNmkxNmtTNjdJUnpnc0p1bk5XRGpNcDdubWVSNnVYcTFQQS1QbUxaUkp2WHdKZm1yMlhZWHlWdkNDZFpRUWZxQWh5b0xyYjZ3UFNGbnRWSFZPVjdmWGhIOVlrSHVVZjY2SUwwR3llQzE?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-e35b3819c025",
+      "date": "2026-12-23",
+      "time": "21:10",
+      "added_at": "2026-12-23 21:42",
+      "title": "美晶片管制升級 Nvidia衝擊有限 美光受惠",
+      "summary": "美晶片管制升級 Nvidia短期衝擊有限、美光可望受惠 誰最傷？",
+      "rationale": "晶片管制升級影響供應鏈，未經證實，但可能增加成本與限制，屬利空",
+      "category": "重大政治人物與政策",
+      "score": -0.8,
+      "companies": [
+        "美光"
+      ],
+      "source": "世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCUXhWdE04c2pjLWMzcDhIcXVQR2lPQWZpOXd1emxCckF1dXBrZDFXbDhsTnF0NlVZaG1mMnBlNTItTnQ5YXNZdU9IaGFCcEFGY0pwY0x6NVQ0ME5xcmU1OExYLXBmNWEwbzNfd2ZLNE80WWRqV0R6US01WkZFd9IBZ0FVX3lxTFAxX0Z2dFU2eG8tM3BSdkJNbVZCZTB6aWlUX1RZNl9Fb21nVzB3eXFkTHp6d2lPSjlFVDRMakQ1OGNQQWRvNExhTVVncXZSU3U2UXplY3lwQ1RDbE5FYnV0RWlQSlRaM0k?oc=5",
       "judged_by": "model"
     },
     {
@@ -1933,22 +1996,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-ptt-3d9759c43de9",
-      "date": "2026-12-22",
-      "time": "18:40",
-      "added_at": "2026-12-22 20:57",
-      "title": "AI網攻引紙本復甦全錄飆漲",
-      "summary": "以KawzInvests之名發文的匿名分析師挑選紙本復甦的九檔概念股，分別為全錄、Sylvamo、惠普、柯達、Iron Mountain、文具廠ACCO、檔案櫃製造商HNI、Pitney Bowes、. Quantum Corporation。. 網路攻擊激增，各家企業正",
-      "rationale": "AI網攻推動紙本需求，意外受惠於實體替代需求",
-      "category": "財報與資金流",
-      "score": 0.4,
-      "companies": [],
-      "source": "聯合新聞網",
-      "url": "https://money.udn.com/money/story/123398/9956117?dark_mode=1",
-      "ptt_push": "28",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-efbca1d9366f",
       "date": "2026-12-22",
       "time": "20:34",
@@ -2710,24 +2757,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-ptt-f6f3ef517dfa",
-      "date": "2026-12-21",
-      "time": "17:18",
-      "added_at": "2026-12-21 19:03",
-      "title": "輝達擴充中國遠端算力業務遭爆料",
-      "summary": "華爾街日報報導，輝達深陷晶片走私及國安醜聞，但問題遠不止執行長黃仁勳的婚外情。多名知情人士透露，輝達因東南亞本土AI需求不如預期，轉而大力拓展向中國提供遠端算力的業務，並透過寬鬆的合規審查及各種變通手段大賺一筆。輝達前全球銷售主管甚至多次將公司比作槍械製造商，稱無須對產品的用途及",
-      "rationale": "透過變通手段向中國提供算力，涉及晶片走私風險，未經證實但具國安疑慮",
-      "category": "財報與資金流",
-      "score": -0.8,
-      "companies": [
-        "輝達"
-      ],
-      "source": "聯合新聞網",
-      "url": "https://money.udn.com/money/amp/story/5599/9952702",
-      "ptt_push": "3",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ptt-24e691b56885",
       "date": "2026-12-21",
       "time": "16:57",
@@ -2778,24 +2807,6 @@
       "source": "PTT股票板",
       "url": "https://www.pttweb.cc/bbs/Stock/M.1797847071.A.7D8",
       "ptt_push": "10",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ptt-4323f0cfb8ae",
-      "date": "2026-12-21",
-      "time": "16:45",
-      "added_at": "2026-12-21 18:12",
-      "title": "貿聯HPC需求擴張獲惠輝達策略轉向",
-      "summary": "AI基礎建設需求持續擴張，輝達(NVIDIA)營運及供應鏈策略的轉變，也為貿聯-KY(3665)帶來兩大市占率提升契機，貿聯運算與運輸",
-      "rationale": "AI基礎建設需求擴張，貿聯市占率提升具利多",
-      "category": "財報與資金流",
-      "score": 0.8,
-      "companies": [
-        "輝達"
-      ],
-      "source": "PTT股票板",
-      "url": "https://www.pttweb.cc/bbs/Stock/M.1797842750.A.915",
-      "ptt_push": "6",
       "judged_by": "model"
     },
     {
@@ -3123,21 +3134,6 @@
       "source": "聯合新聞網",
       "url": "https://udn.com/news/AMP/story/7239/9951305",
       "ptt_push": "爆",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-09781fdbe12b",
-      "date": "2026-12-20",
-      "time": "17:00",
-      "added_at": "2026-12-20 18:13",
-      "title": "美AI管制引東協洗牌台廠布局受考驗",
-      "summary": "美AI管制引爆東協大洗牌！專家看好越菲紅利 台廠布局迎新考驗 | 股匯投資 | 財經",
-      "rationale": "美AI管制升級導致東協市場重組，台廠出口受壓，屬利空",
-      "category": "財報與資金流",
-      "score": -1.1,
-      "companies": [],
-      "source": "NOWnews今日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5XRk9VaG5WcWoyZXc3cGtQSW1WcklzaEUtRmFmcFBoWjZ0elBfMkIzZUFoOUlHOGQ1UF9UYzRBQ0lXRXJ4Yk9EMzhDbXU?oc=5",
       "judged_by": "model"
     },
     {
@@ -4766,32 +4762,56 @@
     },
     {
       "id": "rss-3f772c56f405",
-      "k": "輝達遭降評爆新危機303億美元台灣訂單藏風險這5",
-      "t": "輝達遭降評爆新危機！303億美元台灣訂單藏風險？這5台廠恐掀庫存風暴",
+      "k": "輝達降評台灣訂單藏庫存風險",
+      "t": "輝達降評 台灣訂單藏庫存風險",
       "d": "2026-12-23"
     },
     {
       "id": "rss-e35b3819c025",
-      "k": "美晶片管制升級Nvidia短期衝擊有限美光可望受",
-      "t": "美晶片管制升級 Nvidia短期衝擊有限、美光可望受惠 誰最傷？",
+      "k": "美晶片管制升級Nvidia衝擊有限美光受惠",
+      "t": "美晶片管制升級 Nvidia衝擊有限 美光受惠",
       "d": "2026-12-23"
     },
     {
       "id": "rss-b34db065e125",
-      "k": "即時新聞輝達NVDA等AI巨頭股價暴跌三大企業市",
-      "t": "【即時新聞】輝達(NVDA)等AI巨頭股價暴跌，三大企業市值狂崩近5.8兆美元！",
+      "k": "輝達股價暴跌市值狂跌58兆美元",
+      "t": "輝達股價暴跌 市值狂跌5.8兆美元",
       "d": "2026-12-23"
     },
     {
       "id": "rss-ptt-fe88909fd55b",
-      "k": "台股血崩1396點郭哲榮揭殺盤元兇",
-      "t": "台股血崩1396點！郭哲榮揭「殺盤元兇」",
+      "k": "台股血崩1396點證券業揭殺盤元兇",
+      "t": "台股血崩1396點 證券業揭殺盤元兇",
       "d": "2026-12-23"
     },
     {
       "id": "rss-6c8bab486b76",
-      "k": "AI利空頻傳台股重挫新台幣逆勢收升24分",
-      "t": "AI利空頻傳台股重挫 新台幣逆勢收升2.4分",
+      "k": "AI利空頻傳台股重挫新台幣逆升",
+      "t": "AI利空頻傳 台股重挫新台幣逆升",
+      "d": "2026-12-23"
+    },
+    {
+      "id": "rss-adfdf80e48e0",
+      "k": "美國股指期貨微升油價因特朗普就晶片規則及伊朗戰爭",
+      "t": "美國股指期貨微升 油價因特朗普就晶片規則及伊朗戰爭言論下跌",
+      "d": "2026-12-23"
+    },
+    {
+      "id": "rss-f2855df67563",
+      "k": "國安基金護盤曾虧損92操盤手稱沒虧那麼多最後都獲",
+      "t": "國安基金護盤曾虧損92%？操盤手稱沒虧那麼多 最後都獲利出場 | 股匯投資 | 財經",
+      "d": "2026-12-23"
+    },
+    {
+      "id": "rss-ptt-420a05f5d190",
+      "k": "紐時SpaceX成輝達最大客戶包辦明年13營收",
+      "t": "紐時：SpaceX 成輝達最大客戶 包辦明年1/3營收",
+      "d": "2026-12-23"
+    },
+    {
+      "id": "rss-3bc99e70425c",
+      "k": "即時新聞黃金XAUUSD期貨跌破3600美元油價",
+      "t": "【即時新聞】黃金(XAUUSD)期貨跌破3600美元，油價大漲推升聯準會升息預期-川爺講美股",
       "d": "2026-12-23"
     },
     {
@@ -8932,30 +8952,6 @@
       "id": "rss-ptt-e10f3353f653",
       "k": "鴻佰GPU晶片遭竊疑主管涉案",
       "t": "鴻佰GPU晶片遭竊疑主管涉案",
-      "d": "2026-12-17"
-    },
-    {
-      "id": "rss-3efd909c5994",
-      "k": "阿里視訊AI爆火賺300億",
-      "t": "阿里視訊AI爆火賺300億",
-      "d": "2026-12-17"
-    },
-    {
-      "id": "rss-e7f90d2d0a5d",
-      "k": "台股強彈外資調節三大法人買超",
-      "t": "台股強彈外資調節三大法人買超",
-      "d": "2026-12-17"
-    },
-    {
-      "id": "rss-c36ecb321be4",
-      "k": "Databricks再募40億美元估值2360億",
-      "t": "Databricks再募40億美元估值2360億",
-      "d": "2026-12-17"
-    },
-    {
-      "id": "rss-ptt-c6eb3da71235",
-      "k": "三星加碼美國晶片投資至1330億",
-      "t": "三星加碼美國晶片投資至1330億",
       "d": "2026-12-17"
     }
   ]
