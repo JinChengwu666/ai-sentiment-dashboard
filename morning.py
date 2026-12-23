@@ -20,7 +20,7 @@ import sys
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, time as dtime, timedelta, timezone
+from datetime import date, datetime, time as dtime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -103,7 +103,7 @@ def pick_events(data, anchor):
     return pool, picked
 
 
-def fetch_index(symbol, tz_name, close_hm, now=None):
+def fetch_index(symbol, tz_name, close_hm, now=None, cutoff=None):
     """Yahoo 公開圖表資料（免金鑰）：前一交易日收盤、單日與近 5 日漲跌。
 
     日線最後一根若是該市場今天且尚未收盤（例如晚間手動觸發時的美股），
@@ -127,7 +127,8 @@ def fetch_index(symbol, tz_name, close_hm, now=None):
     today = now_market.date()
     closed_today = now_market.time() >= dtime(*close_hm)
     complete = [(day, bars[day]) for day in sorted(bars)
-                if day < today or (day == today and closed_today)]
+                if (day < today or (day == today and closed_today))
+                and (cutoff is None or day < cutoff)]
     if len(complete) < 2:
         return None
     series = [close for _, close in complete[-5:]]
@@ -136,10 +137,13 @@ def fetch_index(symbol, tz_name, close_hm, now=None):
     return {"price": round(series[-1], 2), "chg1": round(chg1, 2),
             "chg5": round(chg5, 2), "date": complete[-1][0].isoformat()}
 
-def fetch_indices():
+def fetch_indices(cutoff=None):
+    """各指數前一交易日收盤；cutoff=早報日期，只取該日之前的交易日，
+    晚間手動重跑同一份早報也不會混入當日盤後資料。台灣加權優先
+    證交所官方盤後，Yahoo 日期較新時才用 Yahoo，兩邊都舊就取較新者。"""
     out = {}
     with ThreadPoolExecutor(max_workers=5) as ex:
-        futs = {ex.submit(fetch_index, sym, tz_name, close_hm): key
+        futs = {ex.submit(fetch_index, sym, tz_name, close_hm, None, cutoff): key
                 for key, _, sym, tz_name, close_hm in INDICES}
         for fut, key in futs.items():
             try:
@@ -147,6 +151,15 @@ def fetch_indices():
             except Exception as exc:
                 print(f"morning: 指數 {key} 抓取失敗略過 {exc}")
                 out[key] = None
+    if cutoff is not None:
+        try:
+            twse = fetch_tw_index_twse(cutoff)
+        except Exception as exc:
+            print(f"morning: 台灣加權證交所抓取失敗退回 Yahoo {exc}")
+            twse = None
+        yahoo = out.get("tw")
+        if twse and (not yahoo or twse["date"] >= yahoo.get("date", "")):
+            out["tw"] = twse
     return out
 
 
@@ -201,10 +214,55 @@ def fetch_margin_day(day):
     return None
 
 
-def fetch_chips(now=None):
+
+def _roc_day(text):
+    """證交所民國日期 115/12/22 -> date(2026,12,22)。"""
+    y, m, d = (int(x) for x in str(text).strip().split("/"))
+    return date(y + 1911, m, d)
+
+
+def fetch_tw_index_twse(cutoff):
+    """台灣加權指數以證交所盤後 FMTQIK 為準（免費免金鑰）。
+
+    Yahoo ^TWII 曾缺最新交易日日線（2026-12-22 為 null），導致早報
+    指數停在前一日、內文方向寫反；證交所是官方盤後資料，與籌碼同源。
+    只取 cutoff（早報日期）之前的交易日，晚間重跑也不會混入當日收盤。
+    抓不到或資料不足回 None，由呼叫端退回 Yahoo。
+    """
+    bars = {}
+    # 最新可能交易日所在月與前月各抓一次，月初也湊得滿近 5 日；
+    # 用 cutoff 前一天當查詢日，避免查未來日期整月回空
+    latest = cutoff - timedelta(days=1)
+    months = [latest, latest.replace(day=1) - timedelta(days=1)]
+    for ref in months:
+        url = ("https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date="
+               + ref.strftime("%Y%m%d") + "&response=json")
+        d = _twse_json(url)
+        if d.get("stat") != "OK":
+            continue
+        for row in d.get("data") or []:
+            try:
+                day = _roc_day(row[0])
+                close = _num(row[4])
+            except (IndexError, ValueError):
+                continue
+            if close and day < cutoff:
+                bars[day] = close
+    complete = [(day, bars[day]) for day in sorted(bars)]
+    if len(complete) < 2:
+        return None
+    series = [close for _, close in complete[-5:]]
+    return {"price": round(series[-1], 2),
+            "chg1": round((series[-1] / series[-2] - 1) * 100, 2),
+            "chg5": round((series[-1] / series[0] - 1) * 100, 2),
+            "date": complete[-1][0].isoformat()}
+
+
+def fetch_chips(now=None, end=None):
     """最近 5 個交易日外資買賣超＋融資餘額。任一項抓不到該項為空，不編造。"""
     now = now or datetime.now(TAIPEI)
-    end = now.date() if now.hour >= 21 else now.date() - timedelta(days=1)
+    if end is None:
+        end = now.date() if now.hour >= 21 else now.date() - timedelta(days=1)
     days = [end - timedelta(days=i) for i in range(14)]
     foreign = {}
     with ThreadPoolExecutor(max_workers=5) as ex:
@@ -464,13 +522,25 @@ def build_report(data, now=None):
     if len(picked) < 5:
         print(f"morning: 前24小時已判讀事件僅 {len(picked)} 件，保留舊早報")
         return None
-    indices = fetch_indices()
+    indices = fetch_indices(cutoff=anchor.date())
     idx_lines = index_lines(indices)
     try:
-        chips = fetch_chips(now)
+        chips = fetch_chips(now, end=anchor.date() - timedelta(days=1))
     except Exception as exc:
         print(f"morning: 台股籌碼抓取失敗略過 {exc}")
         chips = None
+    # 日期一致性把關：台股指數日期落後籌碼最新日期（來源缺日線）時，
+    # 寧可標資料暫缺，也不讓內文用舊方向寫（2026-12-23 指數停 12/21、
+    # 籌碼已到 12/22，內文把收黑寫成收紅）。
+    tw_idx = indices.get("tw")
+    chip_latest = None
+    if chips and chips.get("foreign_5d"):
+        chip_latest = chips["foreign_5d"][-1]["date"]
+    if tw_idx and chip_latest and tw_idx.get("date", "") < chip_latest:
+        print(f"morning: 台灣加權日期 {tw_idx.get('date')} 落後籌碼 {chip_latest}，"
+              "指數改標資料暫缺，避免內文方向寫反")
+        indices["tw"] = None
+        idx_lines = index_lines(indices)
     chip_lines = chips_lines(chips)
     ev_lines = event_lines(picked)
     scores = [e.get("score") or 0 for e in pool]
@@ -509,6 +579,23 @@ def build_report(data, now=None):
                 return None
         if "【四大市場】" in article or "【今日展望】" in article:
             print("morning: 文章出現已取消的舊節名，不合格")
+            return None
+        # 方向把關：內文收紅/收黑不得與實際指數方向矛盾
+        for label, key in (("台灣加權", "tw"), ("台股", "tw"),
+                           ("費半", "us_sox"), ("那斯達克", "us_ixic"),
+                           ("標普500", "us_spx"), ("美股", "us_spx")):
+            v = indices.get(key)
+            if not v:
+                continue
+            if v["chg1"] < -0.05 and f"{label}收紅" in article:
+                print(f"morning: {label}實際收黑，內文寫收紅，不合格")
+                return None
+            if v["chg1"] > 0.05 and f"{label}收黑" in article:
+                print(f"morning: {label}實際收紅，內文寫收黑，不合格")
+                return None
+        if not indices.get("tw") and ("台灣加權收紅" in article
+                                       or "台灣加權收黑" in article):
+            print("morning: 台灣加權資料暫缺，內文不得斷言收紅收黑，不合格")
             return None
         tw_sec = article.split("【台股分析】", 1)[-1]
         # 軟檢查：台股分析段至少點名 2 檔不同台股（prompt 要求 3 檔，
