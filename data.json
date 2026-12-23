@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-23 12:31",
+  "updated_at": "2026-12-23 13:25",
   "range": {
     "start": "2026/12/19",
     "end": "2026/12/23"
   },
-  "headline": "美晶片管制加碼衝擊半導體股，AI供應鏈動能受壓，台積電與聯發科受利空影響，部分AI相關股受惠於成本降與應用擴張。",
+  "headline": "晶片管制加碼衝擊市場，台積電受美出口政策影響，AI供應鏈動能仍存",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,54 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-55f107ef2700",
+      "date": "2026-12-23",
+      "time": "13:03",
+      "added_at": "2026-12-23 13:25",
+      "title": "國安基金銀彈增至1兆向四大基金借款3千億",
+      "summary": "立法院初審通過！國安基金銀彈增至1兆 向4大基金借款3千億保留 | 股匯投資 | 財經",
+      "rationale": "政策支持強化國防科技資金，利多AI相關供應鏈",
+      "category": "各國金融體系",
+      "score": 1.1,
+      "companies": [],
+      "source": "NOWnews今日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNMVBaTDNKMnU4SmxIRDBnUGRiTVNKcHByRk1DZmE4YXFEejFIUE14NTdqYktNVEFZVG8zZVJ0YnVlNzdVb215UExDb1k?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-5ded510af9ba",
+      "date": "2026-12-23",
+      "time": "07:21",
+      "added_at": "2026-12-23 13:25",
+      "title": "特朗普擔憂晶片出口限制法案",
+      "summary": "美國總統唐納德·特朗普對限制晶片出口的法案表示擔憂",
+      "rationale": "未經證實擔憂可能引發政策變動，屬未經證實風險",
+      "category": "重大政治人物與政策",
+      "score": -0.6,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSV9WQjU1UTBLOWtlWXl5QlZMd20ydVI3OEhsZTlqZ2pPSko3ME01TUo2TXEzZnh2dlh5NXlnaEkweFlJbWo0NGtYUnNJZm02a0dZTTlQN0dIOXI4MDJTalBPb3BQb1lGLTJRbU1zYWoyejY1ano2S25wRW5vWWI1WjZiVGVYbkszTEM1VFNpMGdySlI0Q29aZWtnNk9Yd3RFMVJRaWJjTU5LcGUtRkNqRENpZkVSU3FOYncxcllYR1hncVdpUWEweEUyZmxNdmt4emw1ag?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-8f877a7bc244",
+      "date": "2026-12-23",
+      "time": "11:19",
+      "added_at": "2026-12-23 13:25",
+      "title": "全台股ETF明年上市不配息權重高台積電",
+      "summary": "台灣指數公司已公布「台灣全市場核心指數」編製規則，追蹤該指數的台股全市場ETF預計最快明年第一季上市。投資達人清流君在臉書發文指出，不配息能避免稅費摩擦成本，但因市場結構，台積電權重仍逾4成，且模擬組合小型股配置為0%。. 清流君舉例，假設持有1000萬元台股ETF並配發20萬元",
+      "rationale": "台積電權重高反映市場集中，但無直接產業擴張，影響有限",
+      "category": "財報與資金流",
+      "score": 0.5,
+      "companies": [
+        "台積電"
+      ],
+      "source": "PTT股票板",
+      "url": "https://www.storm.mg/article/11193469",
+      "ptt_push": "73",
+      "judged_by": "model"
+    },
     {
       "id": "rss-8cc8313933b0",
       "date": "2026-12-23",
@@ -61,24 +109,6 @@
       ],
       "source": "NOWnews今日新聞",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5PN0ZBQjkydWxZMDJhMmdiMnM1RHpVVTFVRVQ3LUJtaFlSUjdpZ2VZbm1vaXdsc2szTDR2bEdCV2xpV1VfeExrYnhIMzQ?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ptt-05335f58fd6a",
-      "date": "2026-12-23",
-      "time": "11:52",
-      "added_at": "2026-12-23 12:31",
-      "title": "Anthropic發佈抗量子研究 比特幣上漲",
-      "summary": "美國AI人工智慧大廠Anthropic在GitHub發布數位錢包抵禦量子運算攻擊的研究報告，緩解市場疑慮，刺激比特幣一度狂飆10.9%，突破4.9萬美元（約新台幣162萬元）。. 這項報告提出了保護加密貨幣的潛在技術方案，讓先前擔憂量子電腦威脅加密資產安全的市場情緒出現轉折",
-      "rationale": "抗量子研究緩解市場擔憂，但屬加密資產影響，對AI產業影響微弱",
-      "category": "財報與資金流",
-      "score": 0.1,
-      "companies": [
-        "Anthropic"
-      ],
-      "source": "ETtoday財經雲",
-      "url": "https://finance.ettoday.net/amp/3293274",
-      "ptt_push": "8",
       "judged_by": "model"
     },
     {
@@ -734,6 +764,21 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-70a4a0c4fa18",
+      "date": "2026-12-22",
+      "time": "21:18",
+      "added_at": "2026-12-23 13:25",
+      "title": "美眾院無異議通過晶片出口管制法",
+      "summary": "[新聞] 美眾院331比0無異議通過晶片出口管制法- 看板 Stock",
+      "rationale": "出口管制升級直接增加AI晶片供應風險，屬重大利空",
+      "category": "重大政治人物與政策",
+      "score": -1.8,
+      "companies": [],
+      "source": "ptt.cc",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wMzZEcVFPUzV2clJpM2I5dnpfNTRiR182VzRIdHBxc3piQ2FqMFlSenRrbDd3aHFJaFhwYlFBVi0xZE5rd0lFUGNmWWZ3UnVKYzkzRHlXSGgtcnBhODlUOVdB?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-3fc51e539356",
       "date": "2026-12-22",
       "time": "09:22",
@@ -748,23 +793,6 @@
       ],
       "source": "經濟日報",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wTGNwOVBBT3duVVhaN21KM3hOcjh3NWUwMnJCOHJCNjVvRk0xM3VsUjE4VVYteXdJVUpKVW5tYUVfWFFlVmprdlJPS29OeVdWd2R1dHlDWGs4UdIBX0FVX3lxTE00MTNtd2xHanFWTjkyTGRjbjJEMXRPR1VrZXI5bVIydlcyTG05SndlbmNiWEtyMzFjODBMZl9fbjlkTWVYbGRycDgyQVdDbHVGUlh4bmlES1N5QkN4SGdV?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-fafdd767e40c",
-      "date": "2026-12-22",
-      "time": "16:31",
-      "added_at": "2026-12-23 11:34",
-      "title": "台積電盤中下跌領跌台股失守月線",
-      "summary": "【即時新聞】台積電盤中下跌60元至2135元，領跌壓盤導致台股大盤失守月線",
-      "rationale": "台積電領跌導致大盤失守月線，反映AI產業鏈資金風險擴張",
-      "category": "財報與資金流",
-      "score": -1.0,
-      "companies": [
-        "台積電"
-      ],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWi1WdjBzQnpzZG1SQjVEeWdDb3Q5T1JFaFNHQko3MkRGOXNzZ0Z0WHpmTFpkYnZ6emMyZGVSbnJjY25ldUNpbE1yX21xbE91emExTW1JOGFWMGtiOVhrQ0Vzb1BySGc5bXVNRFZGVGV2bllhUWh5dmRodTJIWWhFQXlMR2FzZzJ4c3Q4M1lfYms?oc=5",
       "judged_by": "model"
     },
     {
@@ -2255,22 +2283,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-ptt-2e57e09dcbc2",
-      "date": "2026-12-21",
-      "time": "22:58",
-      "added_at": "2026-12-21 23:28",
-      "title": "陳嘉偉放空13檔台股喊不怕",
-      "summary": "陳嘉偉突曬「放空13檔」喊不怕人看！台股",
-      "rationale": "放空13檔台股反映市場擔憂，未經證實但具負面情緒",
-      "category": "財報與資金流",
-      "score": -0.8,
-      "companies": [],
-      "source": "PTT股票板",
-      "url": "https://www.pttweb.cc/bbs/Stock/M.1797865119.A.E4A",
-      "ptt_push": "13",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ptt-7791f247aa83",
       "date": "2026-12-21",
       "time": "21:50",
@@ -3051,21 +3063,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-cc58f2053200",
-      "date": "2026-12-20",
-      "time": "12:32",
-      "added_at": "2026-12-20 17:34",
-      "title": "日元貶值升息 日本企業獲利爆發 AI 接棒",
-      "summary": "日元貶、升息雙引擎！日本企業獲利大爆發 富達點名4大產業接棒AI",
-      "rationale": "略偏空：富達點名其他產業接棒AI，顯示資金輪動離開AI主軸；日股獲利題材對台股AI供應鏈無直接支撐。",
-      "category": "各國金融體系",
-      "score": -0.3,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZamY5TVhwRHNZWkhKNGN6WGU2N0JsenA0dXlUckszbFd2bkw5US1xUDVkZ0UtaTZoZkJ6S0lRLXlSNWl3b3VJMEE2RC1HX3M?oc=5",
-      "judged_by": "muse"
-    },
-    {
       "id": "rss-fc4a8dba025f",
       "date": "2026-12-20",
       "time": "12:40",
@@ -3326,11 +3323,11 @@
   "stance": {
     "tw": {
       "label": "利空",
-      "text": "台股受美晶片管制與出口禁令衝擊，台積電遭直接點名，資金流出明顯，多檔股價下挫。"
+      "text": "美出口管制直接衝擊台積電，晶片股遭重創，資金流出明顯，短期利空強烈。"
     },
     "us": {
       "label": "利空",
-      "text": "美通過AI晶片禁令與出口管制，導致晶片股暴跌，輝達信評調降，費半股價急跌，產業信心受創。"
+      "text": "美國加強晶片出口管制，導致輝達等股價暴跌，信用評等調降，供應鏈受創。"
     }
   },
   "market": {
@@ -3367,53 +3364,53 @@
     {
       "name": "輝達",
       "stance": "偏空",
-      "text": "美出口管制與信評調降，晶片管制升級，股價遭重創。"
+      "text": "出口管制與信用評等調降，股價急跌，供應鏈受創。"
     },
     {
       "name": "台積電",
       "stance": "偏空",
-      "text": "遭美出口管制點名，台股同步重挫，資金流出明顯。"
+      "text": "美出口管制直接影響，股價下挫，市場憂慮擴大。"
     },
     {
       "name": "聯發科／博通",
-      "stance": "偏多",
-      "text": "ASIC超車GPU，聯發科創意獲利受惠，股價現甜甜價。"
+      "stance": "中性偏多",
+      "text": "ASIC技術突破，聯發科獲利擴張，具備替代優勢。"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "中性",
-      "text": "AI鏈上金流議題出現，但無具體政策或財報支撐。"
+      "text": "AI應用擴張，但無直接政策或財報支持，影響有限。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "分化",
-      "text": "晶片管制利空明顯，但OpenAI成本降與AI實體應用提供部分支撐。"
+      "text": "晶片管制利空明顯，但AI供應鏈部分技術仍具成長動能。"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性",
-      "text": "無直接事件觸發，資金流動未顯著變化。"
+      "text": "缺乏具體事件支持，資金流動未見明顯變化。"
     },
     {
       "name": "資安基金／ETF",
       "stance": "中性偏多",
-      "text": "AI導入消防等應用初現，資安需求有潛在擴張。"
+      "text": "AI資安需求上升，MIC伺服器出貨增溫，潛力受關注。"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "無相關財報或政策直接影響，表現未受顯著動能驅動。"
+      "text": "台股下跌影響資金配置，但無明確利多支撐。"
     }
   ],
   "watchlist": [
-    "美晶片出口管制持續加碼，對台積電與聯發科的實際影響程度仍待觀察。",
-    "OpenAI硬體成本降動能是否可轉化為台股實際利多，需進一步財報驗證。",
-    "輝達信評調降與晶片管制升級，是否引發全球供應鏈重新調整。",
-    "ASIC技術突破是否能持續帶動聯發科與世芯的營收成長。",
-    "AI應用擴張如智慧防災，是否將推動資安與半導體需求上升。"
+    "美出口管制持續加碼，對台積電與輝達的實際影響需觀察是否擴大。",
+    "輝達信用評等調降，反映市場對AI供應鏈風險的擔憂升溫。",
+    "聯發科ASIC技術突破，可能成為GPU替代方案的重要支點。",
+    "台積電與聯發科股價現甜甜價，反映市場對技術優勢的重估。",
+    "晶片股下跌後是否出現資金回流，需觀察ETF與資金流動變化。"
   ],
   "market_updated_at": "2026-12-23 12:31",
-  "overview_updated_at": "2026-12-23 11:39",
+  "overview_updated_at": "2026-12-23 13:29",
   "morning_report": {
     "date": "2026-12-23",
     "updated_at": "2026-12-23 07:48",
@@ -4416,20 +4413,20 @@
     },
     {
       "id": "rss-8cc8313933b0",
-      "k": "輝達NVDA二十萬張GPU部署到2030年電力與",
-      "t": "輝達(NVDA)二十萬張GPU部署到2030年，電力與融資會讓營收延後嗎？-柏宇 KD 獲利模式",
+      "k": "輝達20萬張GPU部署至2030年融資電力疑慮",
+      "t": "輝達20萬張GPU部署至2030年 融資電力疑慮",
       "d": "2026-12-23"
     },
     {
       "id": "rss-23841375a170",
-      "k": "美國收緊晶片出口管制大陸算力缺口持續擴大10月起",
-      "t": "美國收緊晶片出口管制 大陸算力缺口持續擴大 10月起大模型開發速度放慢",
+      "k": "美國收緊晶片管制大陸算力缺口擴大",
+      "t": "美國收緊晶片管制 大陸算力缺口擴大",
       "d": "2026-12-23"
     },
     {
       "id": "rss-e01805a89591",
-      "k": "川普又拿台積電誇關稅政績喊美國很快就能生產全球5",
-      "t": "川普又拿台積電誇關稅政績！喊美國很快就能生產全球50%晶片 | 國際要聞 | 全球",
+      "k": "川普喊美國產全球50晶片台積電受關注",
+      "t": "川普喊美國產全球50%晶片 台積電受關注",
       "d": "2026-12-23"
     },
     {
@@ -4440,14 +4437,32 @@
     },
     {
       "id": "rss-2d8b132cdc6b",
-      "k": "川普豪言美國將產全球50晶片再提台積電卻憂這類股",
-      "t": "川普豪言美國將產全球50％晶片！再提台積電、卻憂「這類股」挫咧等",
+      "k": "川普再提美國產50晶片憂這類股挫跌",
+      "t": "川普再提美國產50%晶片 憂「這類股」挫跌",
       "d": "2026-12-23"
     },
     {
       "id": "rss-ptt-9ceb4b49415f",
-      "k": "晶片股跌可能是買進機會華爾街大多頭標普500明年",
-      "t": "晶片股跌可能是買進機會？華爾街大多頭：標普 500 明年 5 月上 8500 點",
+      "k": "晶片股下跌或為買進機會標普明年上8500點",
+      "t": "晶片股下跌或為買進機會 標普明年上8500點",
+      "d": "2026-12-23"
+    },
+    {
+      "id": "rss-55f107ef2700",
+      "k": "立法院初審通過國安基金銀彈增至1兆向4大基金借款",
+      "t": "立法院初審通過！國安基金銀彈增至1兆 向4大基金借款3千億保留 | 股匯投資 | 財經",
+      "d": "2026-12-23"
+    },
+    {
+      "id": "rss-5ded510af9ba",
+      "k": "美國總統唐納德特朗普對限制晶片出口的法案表示擔憂",
+      "t": "美國總統唐納德·特朗普對限制晶片出口的法案表示擔憂",
+      "d": "2026-12-23"
+    },
+    {
+      "id": "rss-ptt-8f877a7bc244",
+      "k": "全台股ETF明年要來了確定不配息",
+      "t": "「全台股ETF」明年要來了！ 確定不配息",
       "d": "2026-12-23"
     },
     {
@@ -5730,8 +5745,14 @@
     },
     {
       "id": "rss-3fc51e539356",
-      "k": "台股早盤跌逾500點台積電跌35元",
-      "t": "台股早盤跌逾500點　台積電跌35元",
+      "k": "台股早盤大跌台積電下跌",
+      "t": "台股早盤大跌 台積電下跌",
+      "d": "2026-12-22"
+    },
+    {
+      "id": "rss-70a4a0c4fa18",
+      "k": "新聞美眾院331比0無異議通過晶片出口管制法看板",
+      "t": "[新聞] 美眾院331比0無異議通過晶片出口管制法- 看板 Stock",
       "d": "2026-12-22"
     },
     {
