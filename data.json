@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 03:36",
+  "updated_at": "2026-12-24 04:19",
   "range": {
     "start": "2026/12/20",
     "end": "2026/12/24"
@@ -14,6 +14,21 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-dbdd5d9bfb4d",
+      "date": "2026-12-24",
+      "time": "03:36",
+      "added_at": "2026-12-24 04:18",
+      "title": "中國擬擴大限制稀土出口反制美國晶片戰",
+      "summary": "【即時新聞】傳中國擬擴大限制稀土出口反制美國晶片戰，MP Materials(MP)大漲逾10%",
+      "rationale": "稀土關鍵材料受控，提升MP Materials供應安全與需求，未經證實",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbWNGck04WHd0UTdYbEg4d2xMalh0aEZjeHRxN3RfQmJJa3FnVVF5WjVGM2pSUEJ1WVdyWC10TmtNbXlhVDBWMmY2cWhVb1p2Q3dXcXBQYU0wSUlxYVFHNDFUOEhJQ1JJMmx6aGdTV0VINWtlNlh4Mkk0QWdHTkFPNTV4NkdrQVhqbXZqVk1DQlU?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-656b133fd04d",
       "date": "2026-12-24",
@@ -2948,24 +2963,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-ptt-223e82a66c57",
-      "date": "2026-12-21",
-      "time": "17:57",
-      "added_at": "2026-12-21 18:12",
-      "title": "英特爾交台積電2奈米製程",
-      "summary": "英特爾次世代處理器 傳交台積電2奈米製程",
-      "rationale": "台積電2奈米製程提升英特爾競爭力，利多AI處理器供應，未經證實。",
-      "category": "財報與資金流",
-      "score": 0.8,
-      "companies": [
-        "台積電"
-      ],
-      "source": "PTT股票板",
-      "url": "https://www.pttweb.cc/bbs/Stock/M.1797847071.A.7D8",
-      "ptt_push": "10",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-b33fb477b315",
       "date": "2026-12-21",
       "time": "05:09",
@@ -4160,6 +4157,12 @@
       "id": "rss-656b133fd04d",
       "k": "美擬對加車件徵50關稅",
       "t": "美擬對加車件徵50%關稅",
+      "d": "2026-12-24"
+    },
+    {
+      "id": "rss-dbdd5d9bfb4d",
+      "k": "即時新聞傳中國擬擴大限制稀土出口反制美國晶片戰M",
+      "t": "【即時新聞】傳中國擬擴大限制稀土出口反制美國晶片戰，MP Materials(MP)大漲逾10%",
       "d": "2026-12-24"
     },
     {
