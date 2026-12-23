@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 02:00",
+  "updated_at": "2026-12-24 02:50",
   "range": {
     "start": "2026/12/20",
     "end": "2026/12/24"
@@ -14,6 +14,21 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-656b133fd04d",
+      "date": "2026-12-24",
+      "time": "01:07",
+      "added_at": "2026-12-24 02:50",
+      "title": "美擬對加車件徵50%關稅",
+      "summary": "加拿大元面臨美國1月1日起對汽車及零部件徵收50%關稅的威脅",
+      "rationale": "影響汽車供應鏈，可能波及AI車規元件供應，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -1.5,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUHN6VDJTeFBYQTNvNmNKOEdhdG8yYWNST051bVFEZjh3aGdObFZHbC1sTzduc09NQXhITG5Jckkxb1B5MnU0OGtvcEZWMnVTN2NKQXl3RGpYU3FIc0FqX21qWW1RTEFWMERpWkwwMVc3Rkp4SzZqZzFMb0dQcGZleDdGVURBczBZYUhrLXhlblBDNkplUkIzVDQzNEFUdWFmQm51SnJDOTNMLTVaSlRObUVVRDhkUmVCX0ZfNm5RWjRNalBaS1dzQldKbkRueV9DU21HRWNJRGg?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-e00efa43a86e",
       "date": "2026-12-24",
@@ -48,18 +63,51 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-8b676449e55a",
+      "id": "rss-ptt-d41137188a13",
       "date": "2026-12-23",
-      "time": "17:35",
-      "added_at": "2026-12-24 01:59",
-      "title": "AI投資週期支撐牛市延續",
-      "summary": "標題 [新聞] AI投資週期支撐牛市延續！大摩、小摩、高盛",
-      "rationale": "國際投行看好AI投資週期，反映市場信心強，利多產業發展與股價表現",
-      "category": "財報與資金流",
-      "score": 1.1,
+      "time": "23:46",
+      "added_at": "2026-12-24 02:50",
+      "title": "哲哲捐救護車助桃園無關AI",
+      "summary": "曾因雞排、珍奶「祭品文」引發關注的投資分析師「哲哲」郭哲榮，這次將投資成果化為救護能量。郭哲榮今（23）日捐贈1輛救護車給桃園市政府消防局，配置於龜山區坪頂分隊，由消防局長龔永信代表接受，並回贈感謝狀。消防局表示，這是郭哲榮繼2025年捐車給三軍總醫院後，捐出的第二輛救護車。.",
+      "rationale": "事件屬個人公益行為，與AI產業無關，無實質影響。",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
       "companies": [],
-      "source": "ptt.cc",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KX0hZMDNDMll0TzE4MGlhZjM5aTBtNXF6NVBhc1lDY0U5WXhKNVBoYk5HRTVQQWwxekJ5UWxYOEVpZldBRGRpbjhMZXNDYWZrcVZRWlBING9wMW9DY0VaTmdR?oc=5",
+      "source": "TVBS新聞網",
+      "url": "https://news.tvbs.com.tw/life/4069580",
+      "ptt_push": "爆",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-a50f2ede9a5a",
+      "date": "2026-12-23",
+      "time": "11:22",
+      "added_at": "2026-12-24 02:50",
+      "title": "台智雲營收25.8億 輝達只租不賣影響",
+      "summary": "台智雲（7735）值多少？拆開 25.8 億營收，再看輝達「只租不賣」會打到誰",
+      "rationale": "輝達租賃模式可能影響AI伺服器需求，但數據未經證實",
+      "category": "財報與資金流",
+      "score": 0.1,
+      "companies": [
+        "輝達"
+      ],
+      "source": "vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDQTFuZnpibnBiS1NLZDN6VTV6N3dESnhkU0dmVGlxbzJkTXdUX0ItWjk3QVg2LTlWai1xUnQwQkN1LXB4SG9MLWFjYk5JT2E4R2daT0VORTJoZXpBaHfSAWNBVV95cUxNTEtNWm5fRU1MQTNhZ205QmRmdzZjTllYRV94VUR1cjVhM0pLejAzZ1c3YWg1UjZrQnhWQ3ZTMWRPVFlQd2JTU0JYMVpwa3p4MllpVlI4bk5VMkJkV0U1SmpVUkU?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ea7548f8a8ff",
+      "date": "2026-12-23",
+      "time": "13:56",
+      "added_at": "2026-12-24 02:50",
+      "title": "AMD盤中跌7.36％因出口限制影響",
+      "summary": "AMD 傳出盤中跌 7.36％，為什麼 AI 晶片出口限制對各家公司的傷害不同？-下午先生",
+      "rationale": "AMD股價重挫顯示出口限制帶來直接利空，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -1.1,
+      "companies": [],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01S21OSjc5bzlqS0t6WmZVSXRZNmFpN0p1d3pjWVR4QkpMTjlQNzQxUDR0OWQ0M2tjNEVTZnZhRERsTXFJLXpzOUk3YnY4WkhGRWs1d0NKVG5fMzFRQk9WRUdvSzhXeS0zek9EWTdVcXJ1NU5UWVlRYnFQOA?oc=5",
       "judged_by": "model"
     },
     {
@@ -75,6 +123,21 @@
       "companies": [],
       "source": "CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQX2ZOVG5XTVA2c3BXNFl4eUpxQ0NFeHpDa3Faamx6VnNLa2xBVVZESXR1ZDN6Vm9mbUlLcnpFbnFQdmQ5NVc5Z3BlRmpLOVVFUDlwS2JMb21LWkx5TG1sQ0pjbkttNmtHXzh0YWR2c2lXaEFoUWJMTGtuZVg5bDl3OHBQWHM4UWR5NUFXbkdkdEg?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-8b676449e55a",
+      "date": "2026-12-23",
+      "time": "17:35",
+      "added_at": "2026-12-24 01:59",
+      "title": "AI投資週期支撐牛市延續",
+      "summary": "標題 [新聞] AI投資週期支撐牛市延續！大摩、小摩、高盛",
+      "rationale": "國際投行看好AI投資週期，反映市場信心強，利多產業發展與股價表現",
+      "category": "財報與資金流",
+      "score": 1.1,
+      "companies": [],
+      "source": "ptt.cc",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KX0hZMDNDMll0TzE4MGlhZjM5aTBtNXF6NVBhc1lDY0U5WXhKNVBoYk5HRTVQQWwxekJ5UWxYOEVpZldBRGRpbjhMZXNDYWZrcVZRWlBING9wMW9DY0VaTmdR?oc=5",
       "judged_by": "model"
     },
     {
@@ -1827,38 +1890,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-1ed7257a6b37",
-      "date": "2026-12-22",
-      "time": "22:00",
-      "added_at": "2026-12-23 08:57",
-      "title": "AI燒錢潮預估2028年見頂",
-      "summary": "AI燒錢潮還能持續多久？巴克萊調查：投資人估最晚2028年見頂",
-      "rationale": "資金需求減緩反映產業擴張減速，屬利空",
-      "category": "財報與資金流",
-      "score": -0.5,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5nYXc4TWVDeFA5RThJZGJrM21wXzVlWEtVbUxxOV9ZTy1DcHlOWGpDWk5OdTFFWVdNcmtXaVBEekQ3SFJyTXloSGw5dnVyb2M?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-fd8a7d926255",
-      "date": "2026-12-22",
-      "time": "16:31",
-      "added_at": "2026-12-23 05:13",
-      "title": "英特爾搶下中國AI晶片大單220億美元",
-      "summary": "輝達落難，英特爾趁機搶下中國AI晶片大單！3大科技巨頭採購金額上看220億美元| 林彥呈| 財經",
-      "rationale": "中國大單擴張顯示AI晶片需求強勁，英特爾獲利多支撐",
-      "category": "財報與資金流",
-      "score": 0.5,
-      "companies": [
-        "輝達"
-      ],
-      "source": "風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5ckdSMjhTYWZyMEoxY0dRSnJ4Y2QxQmo3NVZiajRoekFEUXg4TUsyVjgxOTlPLUxLei1XZF9ZbE1pRWZvY2k4dEQ3UUkyUQ?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-cf24cc131972",
       "date": "2026-12-22",
       "time": "19:05",
@@ -2200,23 +2231,6 @@
       "companies": [],
       "source": "新唐人亞太電視台",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CVERPVWw3cUg4cnMzQUVLN2lidWJaRWU4Z25pWG1qVXFVbDVkcVkzX1puYTNsb2x0aFRFY2V4TlpRVlBnOEtmNWtvZFB4dk9jei1IanljeVRvQmtkQWtac0doNjk?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-49dea5d40a2c",
-      "date": "2026-12-22",
-      "time": "00:59",
-      "added_at": "2026-12-22 20:56",
-      "title": "微軟執行長警告防駭像永久課稅",
-      "summary": "[新聞] 微軟執行長示警防駭像永久課稅- 看板 Stock - 批踢踢實業坊",
-      "rationale": "防駭課稅增加AI企業營運成本，未經證實但具潛在利空",
-      "category": "財報與資金流",
-      "score": -0.5,
-      "companies": [
-        "微軟"
-      ],
-      "source": "ptt.cc",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE90ZXZwVVdMNWU1MEwtdmtNcnBDdm5SXzB1VFh0VHRqa2hRNEtjZjdJU2xiNWF2dzhlb2p5RjN6elhSc0F5Rm5HS29YQXhUejFHMkZiSjhJS2NoTDFnUDJ5LVl3?oc=5",
       "judged_by": "model"
     },
     {
@@ -2968,24 +2982,6 @@
       ],
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxWkNWUXUwYkJicGQwQl9Ya3plQmltR0lnb2pHbzRzRUNheFY5d3ZYejA4S0ZRQXI3b2JEVUY2YkRiTTNiYmRVWWc5a1k4Z2s?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ptt-5935c1fee8d0",
-      "date": "2026-12-21",
-      "time": "15:05",
-      "added_at": "2026-12-21 17:11",
-      "title": "緯謙上線國家主權AI算力平台",
-      "summary": "緯創（3231）旗下 AI 算力服務商緯謙科技正式宣布，「WiMaaS國家主權AI算力平台」上線，緯謙科技總經理夏志豪表示，公司不僅要出租算力，還會提供怎麼使用客戶 AI 算力服務，未來不論是機器人、醫療、資訊服務等相關業者都歡迎一同打造 AI 算力生態系。. 隨著 AI 成為驅",
-      "rationale": "國家主權AI算力平台上線，顯示政策支持與生態系建設，具重大利多",
-      "category": "重大政治人物與政策",
-      "score": 1.0,
-      "companies": [
-        "緯創"
-      ],
-      "source": "聯合新聞網",
-      "url": "https://money.udn.com/money/amp/story/5612/9953169",
-      "ptt_push": "1",
       "judged_by": "model"
     },
     {
@@ -4156,8 +4152,14 @@
     },
     {
       "id": "rss-e00efa43a86e",
-      "k": "即時新聞輝達NVDA與甲骨文ORCL牽動AI融資",
-      "t": "【即時新聞】輝達(NVDA)與甲骨文(ORCL)牽動AI融資網，經濟學家警告2027年恐面臨巨大尾部風險！",
+      "k": "輝達甲骨文牽動AI融資風險升",
+      "t": "輝達甲骨文牽動AI融資風險升",
+      "d": "2026-12-24"
+    },
+    {
+      "id": "rss-656b133fd04d",
+      "k": "加拿大元面臨美國1月1日起對汽車及零部件徵收50",
+      "t": "加拿大元面臨美國1月1日起對汽車及零部件徵收50%關稅的威脅",
       "d": "2026-12-24"
     },
     {
@@ -4906,14 +4908,32 @@
     },
     {
       "id": "rss-8b676449e55a",
-      "k": "標題新聞AI投資週期支撐牛市延續大摩小摩高盛",
-      "t": "標題 [新聞] AI投資週期支撐牛市延續！大摩、小摩、高盛",
+      "k": "AI投資週期支撐牛市延續",
+      "t": "AI投資週期支撐牛市延續",
       "d": "2026-12-23"
     },
     {
       "id": "rss-0f6892e7f6cc",
-      "k": "即時新聞易威強勢抗震台股狂瀉千點資金避險生技飆股",
-      "t": "【即時新聞】易威強勢抗震！台股狂瀉千點資金避險，生技飆股亮燈漲停爆發",
+      "k": "台股暴跌資金避險生技股漲停",
+      "t": "台股暴跌資金避險生技股漲停",
+      "d": "2026-12-23"
+    },
+    {
+      "id": "rss-ptt-d41137188a13",
+      "k": "雞排珍奶祭品文之外哲哲捐救護車助桃園",
+      "t": "雞排珍奶祭品文之外！　哲哲捐救護車助桃園",
+      "d": "2026-12-23"
+    },
+    {
+      "id": "rss-a50f2ede9a5a",
+      "k": "台智雲7735值多少拆開258億營收再看輝達只租",
+      "t": "台智雲（7735）值多少？拆開 25.8 億營收，再看輝達「只租不賣」會打到誰",
+      "d": "2026-12-23"
+    },
+    {
+      "id": "rss-ea7548f8a8ff",
+      "k": "AMD傳出盤中跌736為什麼AI晶片出口限制對各",
+      "t": "AMD 傳出盤中跌 7.36％，為什麼 AI 晶片出口限制對各家公司的傷害不同？-下午先生",
       "d": "2026-12-23"
     },
     {
