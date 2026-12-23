@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 06:24",
+  "updated_at": "2026-12-24 06:59",
   "range": {
     "start": "2026/12/20",
     "end": "2026/12/24"
@@ -14,6 +14,67 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-d02d21ce0ffb",
+      "date": "2026-12-24",
+      "time": "06:08",
+      "added_at": "2026-12-24 06:59",
+      "title": "美中貿易休兵關稅不升 AI晶片禁令成變數",
+      "summary": "美中貿易休兵再延半年！川普承諾關稅不再升級 AI晶片禁令成變數",
+      "rationale": "關稅暫緩降低產業壓力，AI晶片禁令變數仍存，偏利多",
+      "category": "重大政治人物與政策",
+      "score": 0.5,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5VazBpZVZ3cUhYSkx2WG0zSTUwYUMzUE1sZGVaclFDWmd2QmJYaHZLUEVqbnNpekdidU9PZ3pHX1pZQlg1TG9vS1hjRQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-50c2bdc595b4",
+      "date": "2026-12-24",
+      "time": "06:27",
+      "added_at": "2026-12-24 06:59",
+      "title": "美中關稅戰暫緩重燃 AI晶片管制仍是新戰場",
+      "summary": "美中關稅戰暫緩重燃 AI晶片管制仍是新戰場",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": -0.7,
+      "companies": [],
+      "source": "Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPTGxYZ21RR0NkdnhXUU5GSENxNnBTWlNOVzNOMEJBVTFqTDdOeXVCTXI4dUZ0cWdVNXNaUG45YndXalMzNGlMXzE3UWY2NGprb0ZFcE1ZTE5FMjhFV3pwNTVWUGVVQWtrZ2hCcWJraC02QlVZMTQ4OTgzTzFDOHFscU16SkNjdENYeWNOSzZ3aEx4R3ZuelNXcjRDVGVxUmFTUHNrZHFrc1BtVWdPeC1uQW1UeEpNMExsQUltVy1oanhKRmJKNU5odWlWTnZRdDYySVNKb0dEcnV0QlhLVl9xU253ZFJXYzVEa0p5X2dpM1Y0UFFNT0daSzhQdzhBc19jVUhGeWlSQUw5ZV9pZWd1UEJXYTl0M2g1VWtrcTNwbkNZRUF4bUlZc1dZSGluZ0k?oc=5"
+    },
+    {
+      "id": "rss-e49bc3ece169",
+      "date": "2026-12-24",
+      "time": "05:57",
+      "added_at": "2026-12-24 06:59",
+      "title": "藍天法前三季純益暴增159.6%強推輝達新品",
+      "summary": "【即時新聞】藍天法說釋利多！前三季純益暴增159.6%，明年首季強推輝達AI新品",
+      "rationale": "財報大幅超預期且強推AI新品，利多明確",
+      "category": "財報與資金流",
+      "score": 1.5,
+      "companies": [
+        "輝達"
+      ],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY0lWemZBWVRfSTRseVdacGlBZVZ3UGxGRnpoc3BueTZuaGh3aDljNC1MdXJqYXdKeEJYVDhXWkpkRjRRMFQ4NTBmVnBsdVpZMlE1bmdLOGQ1Z3RFZzZHSGYzTEVEdjRFZXh2ck1UcUQtNFNwcWs0enB2ZkY4elNsMkg2Q01LZ0VGZXhFcG54blE?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-6535c0cb8e46",
+      "date": "2026-12-24",
+      "time": "04:34",
+      "added_at": "2026-12-24 06:59",
+      "title": "AI基礎建設支出續增供應鏈股價將修正",
+      "summary": "AI基礎建設支出續增，2027年後供應鏈股價會先修正嗎？-美股財經週報 - 阿筠",
+      "rationale": "預測股價修正反映市場風險擴張，屬利空",
+      "category": "財報與資金流",
+      "score": -0.8,
+      "companies": [],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVFQ3ZXBOY0pOMFBiVFZIREZQdFlSV2dHbzVvb08wTUI0UUZtc3pqSW5pVHpRVmkzQVkyNHIzX1NFWmVOeFc5RW9BZnFMVTJVYndsR0F5Y0p6clBobmFYWjBSVjN0MG1FZVVhVkduMXB6LXBhOVpNQ0dZbC1lU3VyekhteGtNdw?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-fe8e1519f1bc",
       "date": "2026-12-24",
@@ -221,21 +282,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-ace8f2da91ab",
-      "date": "2026-12-23",
-      "time": "19:42",
-      "added_at": "2026-12-24 00:22",
-      "title": "AI基礎設施支出達1.6兆美元",
-      "summary": "AI基礎設施支出看到1.6兆美元，2028年後還撐得住嗎？-美股財經週報 - 阿筠",
-      "rationale": "AI基礎設施支出達1.6兆美元，顯示市場擴張需求強勁，預示產業成長動能持續",
-      "category": "財報與資金流",
-      "score": 0.8,
-      "companies": [],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRW04WlJFNTl2VDhpaGtyTkYtSjUxdVEwalF4Q2lxNUhPN3Q5cDVxTzh2TkFzQnBwdU81MUxyMjdQWDQ0OUxmemhvZWc5eE1naFdEeXNKMzdmRVF1YnlGenVLRl9SZ01tOHBjS3g0RXpidWNORjFmODlmVzNaWkI5WFM2NWNsdw?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ddabb36320c5",
       "date": "2026-12-23",
       "time": "22:59",
@@ -264,21 +310,6 @@
       "source": "工商時報",
       "url": "https://www.ctee.com.tw/news/20261223700042-439901",
       "ptt_push": "9",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-394729950ea8",
-      "date": "2026-12-23",
-      "time": "21:02",
-      "added_at": "2026-12-23 23:29",
-      "title": "美股期貨微升油價因晶片言論下跌",
-      "summary": "美國股指期貨微升 油價因特朗普就晶片規則及伊朗戰爭言論下跌",
-      "rationale": "晶片規則言論影響市場情緒，未經證實具備產業實質衝擊",
-      "category": "重大政治人物與政策",
-      "score": -0.2,
-      "companies": [],
-      "source": "AASTOCKS.com",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBybVY5WkJkUzRlTWhCNlpDRFdVWWFOeENpbjZaQzljaHltbENtZE14Z0ttc3JsMXVEMXZiRXBCX2JfTlFkQnhGTVR5VDBtTUdhU1lReDZEWnNPM1RxWHdudmZ4T2hyWldfcjRheHBSSkk?oc=5",
       "judged_by": "model"
     },
     {
@@ -1360,36 +1391,6 @@
       "companies": [],
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1SakVtRXI4bm5DQmV5VjZ3R1BmMnhsTEp5WGhxSGl5bjRyZjcyZnhieXo1QmFFVzJPMEVuTF9VNS12TGQzYzNfMGxrSlNFODA?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-f788c24203c1",
-      "date": "2026-12-23",
-      "time": "10:14",
-      "added_at": "2026-12-23 10:48",
-      "title": "北科大與中科院合作研發AI無人載具",
-      "summary": "北科大與中科院合作 聚焦 AI、無人載具、機器人、光機電整合等研發",
-      "rationale": "聚焦AI與無人載具研發，具備技術擴產潛力，利多產業",
-      "category": "其他",
-      "score": 0.8,
-      "companies": [],
-      "source": "udn",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BdUw0WlZ2RUpRS3lzdjVEUHF5SVI0Y3lPU2IzMU1UTWNkWDA1SktrS1pWQjhLUmtEWng1TXpXTUNsMjc3N1VpYkJGU3JzSUJB0gFWQVVfeXFMTzZ3OEp4S21YSk54SmhGMHRKXzA2bDI5U2FfaUdqVXVXaTRLUnZOWjRrR0d1OGkxZXhsOHpSa3MtWFlYT19QVE9jTFMxb1lKbEFGVDFPLXc?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-4b41df2a33ef",
-      "date": "2026-12-23",
-      "time": "10:02",
-      "added_at": "2026-12-23 10:48",
-      "title": "MIC 2027伺服器出貨增溫 AI轉向實體應用與資安",
-      "summary": "MIC：2027伺服器出貨增溫 AI競局轉向實體應用與資安攻防",
-      "rationale": "AI應用擴展至實體與資安領域，反映市場需求多元化，利多產業發展",
-      "category": "AI 資料中心建設",
-      "score": 0.8,
-      "companies": [],
-      "source": "電子工程專輯",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU09JZ29LeGw5eGJsTXRtWEpzSkhxalRjTHBMSldrWjdIU2lQUzlvb0R0Y0dPa3lJMW94WlJ4c0ZVRmJBTHEyWmdtdEtuMWZxSGgtVkxpTVZjQmNmSDlEVEV0OWljak4tMGxHeWQ0TFdhN3JPc0k5cW1JSnRUTzJ4YUh5VG90bHlvTkpz?oc=5",
       "judged_by": "model"
     },
     {
@@ -4171,6 +4172,30 @@
       "id": "rss-fe8e1519f1bc",
       "k": "輝達爭議催生AI晶片禁令法案",
       "t": "輝達爭議催生AI晶片禁令法案",
+      "d": "2026-12-24"
+    },
+    {
+      "id": "rss-d02d21ce0ffb",
+      "k": "美中貿易休兵再延半年川普承諾關稅不再升級AI晶片",
+      "t": "美中貿易休兵再延半年！川普承諾關稅不再升級 AI晶片禁令成變數",
+      "d": "2026-12-24"
+    },
+    {
+      "id": "rss-50c2bdc595b4",
+      "k": "美中關稅戰暫緩重燃AI晶片管制仍是新戰場",
+      "t": "美中關稅戰暫緩重燃 AI晶片管制仍是新戰場",
+      "d": "2026-12-24"
+    },
+    {
+      "id": "rss-e49bc3ece169",
+      "k": "即時新聞藍天法說釋利多前三季純益暴增1596明年",
+      "t": "【即時新聞】藍天法說釋利多！前三季純益暴增159.6%，明年首季強推輝達AI新品",
+      "d": "2026-12-24"
+    },
+    {
+      "id": "rss-6535c0cb8e46",
+      "k": "AI基礎建設支出續增2027年後供應鏈股價會先修",
+      "t": "AI基礎建設支出續增，2027年後供應鏈股價會先修正嗎？-美股財經週報 - 阿筠",
       "d": "2026-12-24"
     },
     {
@@ -8905,30 +8930,6 @@
       "id": "rss-335857994b22",
       "k": "台股回升台積電衝上2160元",
       "t": "台股回升 台積電衝上2160元",
-      "d": "2026-12-18"
-    },
-    {
-      "id": "rss-7e56d5a10129",
-      "k": "華邦電南亞科飆漲停外資點名高Beta股",
-      "t": "華邦電南亞科飆漲停外資點名高Beta股",
-      "d": "2026-12-18"
-    },
-    {
-      "id": "rss-ptt-4dc065973be6",
-      "k": "外資買超台股買台積電調節聯電塑電",
-      "t": "外資買超台股買台積電調節聯電塑電",
-      "d": "2026-12-18"
-    },
-    {
-      "id": "rss-6e1a83ea2627",
-      "k": "升息半碼台股免驚劉宗聖看後市審慎樂觀2027年現",
-      "t": "升息半碼台股免驚？劉宗聖看後市「審慎樂觀」 2027年現金股利上看4.8兆元",
-      "d": "2026-12-18"
-    },
-    {
-      "id": "rss-b8f75e60d0b0",
-      "k": "外資連賣7天終回頭台積電買超2186張成交值奪冠",
-      "t": "外資連賣7天終回頭！台積電買超2,186張 成交值奪冠、撐起大盤325點",
       "d": "2026-12-18"
     }
   ]
