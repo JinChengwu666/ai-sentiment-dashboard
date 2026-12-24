@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 01:42",
+  "updated_at": "2026-12-25 02:19",
   "range": {
     "start": "2026/12/21",
     "end": "2026/12/25"
@@ -49,24 +49,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-ff3b508efa27",
-      "date": "2026-12-24",
-      "time": "08:02",
-      "added_at": "2026-12-25 01:41",
-      "title": "輝達馬斯克禁預訓練引議論",
-      "summary": "輝達與馬斯克圍剿！引爆眾怒的Anthropic禁預訓練研究，是安全還是築壟斷高牆？",
-      "rationale": "禁預訓練被視為築壟斷，可能引發出口管制與政治壓力，未經證實",
-      "category": "財報與資金流",
-      "score": -0.9,
-      "companies": [
-        "輝達",
-        "Anthropic"
-      ],
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wcGJEdE45ZE91eDJfYlpoQlpXTE5JeHhMSHZQRlNrZXVlbzhNUHRzSWtDbTJMQWtGbG9WV2c2Y2QzMXRyRGw2OS1XSF84NEdDWTdBZl9IcVF4d0k2aEHSAWNBVV95cUxNaThsYzhVd21jSVpwNFNZeERMdmhoYzFYU3hmanFVeGM2cjZuVzNRRkpxWWJKU1VtdmdVZ0pWREJSQmxaWWxoaGpSa0tMZWlucjN5VGxqVUNvYlRPUUZLNkFfbXM?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-54d8c0e99ecb",
       "date": "2026-12-24",
       "time": "14:00",
@@ -82,6 +64,24 @@
       ],
       "source": "永豐金證券",
       "url": "https://news.google.com/rss/articles/CBMi8ARBVV95cUxOSFpNRDZQamM0czY1WlB3WFBqY21aMWRKak5neXFrdnhxeXk4OHhTS054ejRfamlZSDFPck9ZNDg1a1JUYzNJbHR2dEFlSW1MNTFLOXd6VXFXZHB1N1dVMEpmNWQzN0ZIeEVXdmVPMVc4NTNkZC1SN0NwZXNvR1VkZnlBRW1zQVBUMFV4dXpsTDdjWERyc3M2REhrN3B4OUNnZS1OUEl1bk51TmhaY1FfWlB2d0E5T3JDb0ZsVnBxT1ZzY1FTZE9PRXlpOUF4ZjFMZFFUMkdCRE9BQTZDd0VHbXRhM1doN05iNzNISm1BeTUyWDE2UFotdkwtTTF6VnBIdlVhQzZlc05qQ2tTYjQxS2d1bHR4Tm1Vamc2UlJsLXhZOE8tVlkxcmt4OVdqVURUTk5VOW5FekJBd3dRcmQ1NUQ3WF9vcmN2VjBWemFJTV9HUGJQUE9VVzJ6VzN3NXlJWHRZSDRiTE91c1RaZjc1VU9PQnZBSWV0VVg3UTFfWGVFQnM2UDAtdXBCbkZRVURvQUJGaFlScmVTc2UyM1ZCT0VNa3BvdlhzUno4VEFVeVk5MmxIM2tJcW1MR09iUXR0WkwwSnVTMGZxOF9oNnVIcVBiOW9uUVlHQTlSUlN0cjJzZEFJckN4Mzk5c2JBOUpQOThDNkpRcmRPdl8wMC1jNU5fVk5MY1BHaGlHVFpPejU4ZF9aZVRfa0tYVElKVU5kTXFnT09qUDFtb3VrQVBtWlVKWVBIa3oxTzFqUkptaUpNVTZYekRJQ2JJbTlCcnBVWGU2X0JlQThNVkVKZXozeXdCLU9WT0dRWThGckhrZWg?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ff3b508efa27",
+      "date": "2026-12-24",
+      "time": "08:02",
+      "added_at": "2026-12-25 01:41",
+      "title": "輝達馬斯克禁預訓練引議論",
+      "summary": "輝達與馬斯克圍剿！引爆眾怒的Anthropic禁預訓練研究，是安全還是築壟斷高牆？",
+      "rationale": "禁預訓練被視為築壟斷，可能引發出口管制與政治壓力，未經證實",
+      "category": "財報與資金流",
+      "score": -0.9,
+      "companies": [
+        "輝達",
+        "Anthropic"
+      ],
+      "source": "vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wcGJEdE45ZE91eDJfYlpoQlpXTE5JeHhMSHZQRlNrZXVlbzhNUHRzSWtDbTJMQWtGbG9WV2c2Y2QzMXRyRGw2OS1XSF84NEdDWTdBZl9IcVF4d0k2aEHSAWNBVV95cUxNaThsYzhVd21jSVpwNFNZeERMdmhoYzFYU3hmanFVeGM2cjZuVzNRRkpxWWJKU1VtdmdVZ0pWREJSQmxaWWxoaGpSa0tMZWlucjN5VGxqVUNvYlRPUUZLNkFfbXM?oc=5",
       "judged_by": "model"
     },
     {
@@ -4581,20 +4581,20 @@
     },
     {
       "id": "rss-ff3b508efa27",
-      "k": "輝達與馬斯克圍剿引爆眾怒的Anthropic禁預",
-      "t": "輝達與馬斯克圍剿！引爆眾怒的Anthropic禁預訓練研究，是安全還是築壟斷高牆？",
+      "k": "輝達馬斯克禁預訓練引議論",
+      "t": "輝達馬斯克禁預訓練引議論",
       "d": "2026-12-24"
     },
     {
       "id": "rss-54d8c0e99ecb",
-      "k": "奇鋐3017做什麼股價先崩跌停隔天再攻漲停前三季",
-      "t": "奇鋐（3017）做什麼？股價先崩跌停、隔天再攻漲停？前三季EPS 73.86 元，從電腦風扇轉型到AI伺服器液冷廠｜股市話題",
+      "k": "奇鋐前三季EPS達7386元轉型AI伺服器",
+      "t": "奇鋐前三季EPS達73.86元轉型AI伺服器",
       "d": "2026-12-24"
     },
     {
       "id": "rss-e1f2db4e4dae",
-      "k": "黑石2027年投資展望AI擴張爭奪資金資本成最大",
-      "t": "黑石《2027年投資展望》：AI擴張爭奪資金，資本成最大瓶頸、融資成本恐長期高企",
+      "k": "AI擴張爭奪資金融資成本高企",
+      "t": "AI擴張爭奪資金融資成本高企",
       "d": "2026-12-24"
     },
     {
