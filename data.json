@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 19:53",
+  "updated_at": "2026-12-24 20:41",
   "range": {
     "start": "2026/12/20",
     "end": "2026/12/24"
@@ -15,15 +15,32 @@
   },
   "events": [
     {
+      "id": "rss-03ec3231bff8",
+      "date": "2026-12-24",
+      "time": "19:54",
+      "added_at": "2026-12-24 20:40",
+      "title": "台股強彈台積電收2120元量縮千億",
+      "summary": "台灣股市強彈768點重返3萬8！ 台積電收2120元、量縮逾千億元",
+      "rationale": "台積電收盤價上揚反映市場對半導體信心強化，利多AI產業供應鏈",
+      "category": "各國金融體系",
+      "score": 0.8,
+      "companies": [
+        "台積電"
+      ],
+      "source": "VOCO News",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9aUFJJTHhtOFlmNngzRlJ1eWZPMzJKYk9WWnZFbE1jbTFHV2tMejgyajl6S3RIT2h1b1ZrUzhzbDAzZDc4M1BreW9uTjhNQWluU0NDRlFHMEFaYXhKNDNXbmlVejFPbVB6U1JoMm9NSXVOWHNBMmNz?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-083783d131de",
       "date": "2026-12-24",
       "time": "13:00",
       "added_at": "2026-12-24 19:52",
-      "title": "AI股漲跌分明！「前股后」狂飆325元重回5500大關、健策鎖漲停瑞昱、祥碩齊跌3%、信驊重摔逾8%",
+      "title": "AI股漲跌分明前股后飆漲瑞昱跌信驊",
       "summary": "AI股漲跌分明！「前股后」狂飆325元重回5500大關、健策鎖漲停瑞昱、祥碩齊跌3%、信驊重摔逾8%",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "rationale": "AI股分化顯示市場風險偏好，但前股后漲仍帶利多信號",
       "category": "財報與資金流",
-      "score": 0.0,
+      "score": 0.1,
       "companies": [
         "健策",
         "瑞昱",
@@ -31,7 +48,8 @@
         "信驊"
       ],
       "source": "FTNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5rUjdNSWx3RUwyR2ZQMlhSNkhuR1dFUGNneDRwR19BYnVaaUZLOXFLZ29sM21WSG1jSnhuWllweDlmWVFsUXVjS21uSQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5rUjdNSWx3RUwyR2ZQMlhSNkhuR1dFUGNneDRwR19BYnVaaUZLOXFLZ29sM21WSG1jSnhuWllweDlmWVFsUXVjS21uSQ?oc=5",
+      "judged_by": "model"
     },
     {
       "id": "rss-182859f9958e",
@@ -782,6 +800,23 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-afcf359eb7b4",
+      "date": "2026-12-23",
+      "time": "16:00",
+      "added_at": "2026-12-24 20:40",
+      "title": "輝達財報超預期台廠供應鏈受惠",
+      "summary": "整理包／黃仁勳概念股笑了！輝達季度財報超預期 完整台廠供應鏈名單、潛在受惠股一次看",
+      "rationale": "輝達財報超預期直接強化AI產業需求，台廠供應鏈受惠明顯",
+      "category": "財報與資金流",
+      "score": 1.5,
+      "companies": [
+        "輝達"
+      ],
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQUlViSHpPeDVlY29yaHFNNE5NcVlUQnE3ZThTcXRGNHgxYTVPOVVTRDlaTDV6Zml5WEwxVHNSeGFDcnVHUHhRSW15SzNpU0dYVDU3dThWNEVCbkZI?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-c11dcd89d089",
       "date": "2026-12-23",
       "time": "06:56",
@@ -955,22 +990,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-ptt-03376a0fa26a",
-      "date": "2026-12-23",
-      "time": "22:32",
-      "added_at": "2026-12-23 23:29",
-      "title": "美國MATCH法案引盟友反彈",
-      "summary": "美國國會通過旨在限制中國取得關鍵半導體製造設備及售後維修服務的《MATCH法案》，引發歐盟、荷蘭和日本等盟友反彈。歐盟反對具有「域外效力」的出口管制措施；荷蘭斥責該法案侵犯該國主權；日本稱這會削弱其他國家自主決定出口管制的權利。. 歐盟執委會主席馮德萊恩說，歐盟對美國國會通過《M",
-      "rationale": "出口管制升級引發盟友反彈，升高國際政治壓力與供應鏈風險",
-      "category": "重大政治人物與政策",
-      "score": -1.0,
-      "companies": [],
-      "source": "工商時報",
-      "url": "https://www.ctee.com.tw/news/20261223700042-439901",
-      "ptt_push": "9",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-51b0e27da7f5",
       "date": "2026-12-23",
       "time": "20:10",
@@ -1069,22 +1088,6 @@
       ],
       "source": "世界新聞網",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCUXhWdE04c2pjLWMzcDhIcXVQR2lPQWZpOXd1emxCckF1dXBrZDFXbDhsTnF0NlVZaG1mMnBlNTItTnQ5YXNZdU9IaGFCcEFGY0pwY0x6NVQ0ME5xcmU1OExYLXBmNWEwbzNfd2ZLNE80WWRqV0R6US01WkZFd9IBZ0FVX3lxTFAxX0Z2dFU2eG8tM3BSdkJNbVZCZTB6aWlUX1RZNl9Fb21nVzB3eXFkTHp6d2lPSjlFVDRMakQ1OGNQQWRvNExhTVVncXZSU3U2UXplY3lwQ1RDbE5FYnV0RWlQSlRaM0k?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ptt-fe88909fd55b",
-      "date": "2026-12-23",
-      "time": "19:19",
-      "added_at": "2026-12-23 21:42",
-      "title": "台股血崩1396點 證券業揭殺盤元兇",
-      "summary": "台股血崩1396點！郭哲榮揭「殺盤元兇」",
-      "rationale": "股價崩跌反映市場資金緊縮，但未明確指出AI相關，屬中度利空",
-      "category": "財報與資金流",
-      "score": -0.5,
-      "companies": [],
-      "source": "三立新聞網",
-      "url": "https://inews.setn.com/news/1960443",
-      "ptt_push": "29",
       "judged_by": "model"
     },
     {
@@ -4461,14 +4464,20 @@
     },
     {
       "id": "rss-182859f9958e",
-      "k": "美通過新晶片出口管制措施經濟部初估對台影響有限",
-      "t": "美通過新晶片出口管制措施 經濟部：初估對台影響有限",
+      "k": "美加嚴晶片管制台影響初估有限",
+      "t": "美加嚴晶片管制 台影響初估有限",
       "d": "2026-12-24"
     },
     {
       "id": "rss-b173ed5c0278",
-      "k": "新聞0050台積電太無聊想拚短期翻倍他手握看板S",
-      "t": "[新聞] 0050、台積電太無聊想拚短期翻倍？他手握- 看板 Stock",
+      "k": "台積電想拚短期翻倍引議",
+      "t": "台積電想拚短期翻倍引議",
+      "d": "2026-12-24"
+    },
+    {
+      "id": "rss-03ec3231bff8",
+      "k": "台灣股市強彈768點重返3萬8台積電收2120元",
+      "t": "台灣股市強彈768點重返3萬8！ 台積電收2120元、量縮逾千億元",
       "d": "2026-12-24"
     },
     {
@@ -5277,8 +5286,14 @@
     },
     {
       "id": "rss-c11dcd89d089",
-      "k": "貴金屬盤後油價飆逾3推升Fed升息預期金價連三跌",
-      "t": "〈貴金屬盤後〉油價飆逾3%推升Fed升息預期 金價連三跌創逾三周新低",
+      "k": "油價飆升推升升息預期金價連三跌",
+      "t": "油價飆升推升升息預期 金價連三跌",
+      "d": "2026-12-23"
+    },
+    {
+      "id": "rss-afcf359eb7b4",
+      "k": "整理包黃仁勳概念股笑了輝達季度財報超預期完整台廠",
+      "t": "整理包／黃仁勳概念股笑了！輝達季度財報超預期 完整台廠供應鏈名單、潛在受惠股一次看",
       "d": "2026-12-23"
     },
     {
@@ -8939,18 +8954,6 @@
       "id": "rss-69340cada69d",
       "k": "金管會鬆綁台股警示制度",
       "t": "金管會鬆綁台股警示制度",
-      "d": "2026-12-18"
-    },
-    {
-      "id": "rss-8f0d1ebffa3e",
-      "k": "Anthropic研究AI研發速度若不放慢",
-      "t": "Anthropic研究AI研發速度若不放慢",
-      "d": "2026-12-18"
-    },
-    {
-      "id": "rss-2113faa8b907",
-      "k": "鴻海等三廠明年營收暴增67衝破7兆",
-      "t": "鴻海等三廠明年營收暴增67％衝破7兆",
       "d": "2026-12-18"
     }
   ]
