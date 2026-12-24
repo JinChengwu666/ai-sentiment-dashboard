@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 00:13",
+  "updated_at": "2026-12-25 01:02",
   "range": {
     "start": "2026/12/21",
     "end": "2026/12/25"
@@ -14,6 +14,23 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-83b60ed75ed3",
+      "date": "2026-12-25",
+      "time": "00:46",
+      "added_at": "2026-12-25 01:00",
+      "title": "賣空機構掃瞄博通AI客製化商機",
+      "summary": "【即時新聞】大賣空本尊狂掃博通(AVGO)卡位AI客製化商機，預告營收迎爆發！",
+      "rationale": "賣空機構大規模掃貨顯示市場擔憂，未經證實",
+      "category": "財報與資金流",
+      "score": -1.5,
+      "companies": [
+        "博通"
+      ],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZUJLSzNCa2lCcEZrUFFhVUR3Qlh6anpvM1YyVUd3Tl9MVGhkckliN2huejlhVHhmNUxURFc5YmNLUldXU21zZHJZRndhYW9scF9TcThPUjZTdk1LVFFSVXJiR2JXZ0cydy1DdDItTm9OSUFwcVFNWmFIVDFBYVMxUE9EQmpnSGphZkQ1bjVNeUI?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-4d23e570a14c",
       "date": "2026-12-25",
@@ -32,6 +49,42 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-6384cb3feca0",
+      "date": "2026-12-24",
+      "time": "05:43",
+      "added_at": "2026-12-25 01:00",
+      "title": "美中貿易休兵延長半年 AI股強勁上漲",
+      "summary": "〈美股盤後〉美中貿易休兵延長半年！道瓊重返5萬點 輝達強彈逾4% Anthropic飆近11%",
+      "rationale": "貿易休兵延長降低商業風險，有利AI企業擴張與投資，未經證實",
+      "category": "財報與資金流",
+      "score": 1.5,
+      "companies": [
+        "輝達",
+        "Anthropic"
+      ],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5RcUVWc0hoNHlfSW5JblBVdURURVhEVzd3SXpaYk1yaWFGZmdMSXFtTnZUNkpwV0ZhNHNHamctMkRPN09WSy1qdVlZcDQ5T1E?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-dfa545276179",
+      "date": "2026-12-24",
+      "time": "23:25",
+      "added_at": "2026-12-25 01:00",
+      "title": "黃仁勳台酒風波 輝達延後財報",
+      "summary": "全球四大會計師事務所之一的PwC美國執行長葛里格斯（Paul Griggs），被爆料當著數百名同事的面，與輝達創辦人黃仁勳在台上豪飲威士忌，甚至疑似喝到口齒不清。沒想到短短幾週後，黃仁勳婚外情曝光，加上輝達延後公布財報，讓這家晶片大廠與其簽證會計師事務所之間的關係受到外界檢視。.",
+      "rationale": "輝達延後財報導致市場擔憂，且事件涉及高管行為與財務透明度，未經證實的婚外情與飲酒風波加劇利空",
+      "category": "財報與資金流",
+      "score": -0.6,
+      "companies": [
+        "輝達"
+      ],
+      "source": "ETtoday財經雲",
+      "url": "https://www.ettoday.net/news/20261224/3293917.htm",
+      "ptt_push": "34",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-f1d95c6ecd34",
       "date": "2026-12-24",
       "time": "23:42",
@@ -46,38 +99,6 @@
       ],
       "source": "CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbEdmMGFJYlc1bWphMXIyM2VpQ08wMnEzck84UnZIcWRwYldBUjRqdUhXQUdUaTBhNTl3S1laUmdqZ2kzdS1xaHpYUGoxdWNlelV4VDJ4aU55RUp4ZUgzNVlDaGxtUWF2aWdzSHAzTV9NQkJRdHJWSlFqbWY1bEl2RExIVVJoMVIwNnhVQlpZUGI?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-b9d8f4e8a087",
-      "date": "2026-12-24",
-      "time": "17:36",
-      "added_at": "2026-12-25 00:12",
-      "title": "記憶體現貨價跌逾一成美光漲價受挫",
-      "summary": "【美股快訊】記憶體現貨價跌逾一成！美光還能繼續漲價嗎？-莫紹晉",
-      "rationale": "記憶體價格下跌反映供應過剩，壓縮AI相關元件利潤，利空",
-      "category": "財報與資金流",
-      "score": -0.2,
-      "companies": [
-        "美光"
-      ],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT05XTjg3TXA3LUx6RHpRNjJMM05jUzE4U0ZPWkFCdnY3cVBVZEtCSkk5bEg3X3VQSVQ2Tnoyc1E5YU12RVcybDc4LXRsbmV0MlJzNmY2S0xwdnJWQnRvV082eVlUMXkzaW5jNGJFOHRCVi1zMWhrbnhwV3h2clZXOHVrOEt3QnJ1eDdIQmhoRkFZbFlWbFk2OUdaclFEa0ptc1l2cGFEYmE1d1NOYlpfaVZpMUczN3BhM1NEag?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-314bd3461c64",
-      "date": "2026-12-24",
-      "time": "12:23",
-      "added_at": "2026-12-25 00:12",
-      "title": "美中科技戰持續威脅AI代工廠",
-      "summary": "美中關稅休兵、科技戰未停！台經院示警AI代工廠新挑戰| 財經焦點",
-      "rationale": "關稅與科技戰持續，增加AI代工廠營運風險與成本壓力",
-      "category": "重大政治人物與政策",
-      "score": -0.8,
-      "companies": [],
-      "source": "太報 TaiSounds",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpT2lDcDhxR21uaWlqYUQ0dG14TlcycEJSWEtVRHJUMWl3V3N4U21QVWpyOFV6dWZ4R3JXZzNTekVKaVBtZG9DUWtRZjVleDRXU2pqWGFUSk9xMTQx?oc=5",
       "judged_by": "model"
     },
     {
@@ -126,18 +147,18 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-a6bf9de8cd2a",
+      "id": "rss-314bd3461c64",
       "date": "2026-12-24",
-      "time": "15:56",
+      "time": "12:23",
       "added_at": "2026-12-25 00:12",
-      "title": "國安基金防投信倒貨恐引波動",
-      "summary": "阻外資撤離變「防投信倒貨」！游庭皓曝國安基金新任務 揭「這情形」恐成波動來源",
-      "rationale": "國安基金介入引發市場波動，顯示資金不穩定，屬信用風險利空",
-      "category": "各國金融體系",
+      "title": "美中科技戰持續威脅AI代工廠",
+      "summary": "美中關稅休兵、科技戰未停！台經院示警AI代工廠新挑戰| 財經焦點",
+      "rationale": "關稅與科技戰持續，增加AI代工廠營運風險與成本壓力",
+      "category": "重大政治人物與政策",
       "score": -0.8,
       "companies": [],
-      "source": "Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxOMzlIQVNnQ1dHTjNnZUktSUlYQXhxLTltYWhHV2g5SUszZ1dIWFFnSjdaYUllRzVoYUFDR3FmWGNJT1MxLWtKNkd5emttZVdIZGZ6RlVUeno3cTNaX3B5TXU4LTVFWENUU2dZYjY0TGZCallKcjJwTFNuR3dQWGlyeWtqSEJ0cjZodHB1ejVrTlNYc2g5NElkY1M4OFRXT0pPcjFkLWxzYUFIU0t2em5KM3B5YXVRdTMtZHhvNFNMS0ZHNGNLa2xsT0Jla2F1MlpxdC1aNDJQNk5LeXFyTV9Yc09HbU9mRUF2dXRmTEVONGdxdHRKTGdJdExrc2hzNldzc0FJSVpKR0Jvc01yUGV4ZUJlTnFqUVNDdWNjUzBrX2N0SHJVT3RWUVFWODlBWWlQU3B1aUJTcXU2U090Qk5PRmFVNHBoRDRzcnExS00yZG9sZUE5MGhsbXZwYV9QM2dpOGFKV3VNZ01mMzNPNE5oaWl1WnNLVTJ1Z0U2Z0MzSDNJVVBZeDNkV0VzQjlGYTNPRkc2V1NKV3I?oc=5",
+      "source": "太報 TaiSounds",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpT2lDcDhxR21uaWlqYUQ0dG14TlcycEJSWEtVRHJUMWl3V3N4U21QVWpyOFV6dWZ4R3JXZzNTekVKaVBtZG9DUWtRZjVleDRXU2pqWGFUSk9xMTQx?oc=5",
       "judged_by": "model"
     },
     {
@@ -154,21 +175,6 @@
       "source": "自由財經",
       "url": "https://news.ltn.com.tw/news/world/breakingnews/5682541",
       "ptt_push": "82",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-5b85219e4a0a",
-      "date": "2026-12-24",
-      "time": "08:40",
-      "added_at": "2026-12-25 00:12",
-      "title": "美通膨降溫恐致升息過久風險",
-      "summary": "PIMCO：美通膨降溫恐快於預期 Fed面臨升息過久風險",
-      "rationale": "通膨降溫延長升息風險，不利AI產業資金與擴產規劃",
-      "category": "各國金融體系",
-      "score": -0.5,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1yT0NnNjZTQlBWUnAyREhTWm5OUDhCWmZVY1J0RmtvRlZMMmZYb2N5a2RXQzZYSlRlVlRFVmVnXzJOaVByRHUtMHF6NkVqWHM?oc=5",
       "judged_by": "model"
     },
     {
@@ -4134,8 +4140,14 @@
   "seen_events": [
     {
       "id": "rss-4d23e570a14c",
-      "k": "即時新聞蘋果AAPL靠穩健獲利重奪市值龍頭擊敗輝",
-      "t": "【即時新聞】蘋果(AAPL)靠穩健獲利重奪市值龍頭！擊敗輝達(NVDA)成AI熱潮下避風港",
+      "k": "蘋果穩健獲利重奪市值龍頭成AI避風港",
+      "t": "蘋果穩健獲利重奪市值龍頭成AI避風港",
+      "d": "2026-12-25"
+    },
+    {
+      "id": "rss-83b60ed75ed3",
+      "k": "即時新聞大賣空本尊狂掃博通AVGO卡位AI客製化",
+      "t": "【即時新聞】大賣空本尊狂掃博通(AVGO)卡位AI客製化商機，預告營收迎爆發！",
       "d": "2026-12-25"
     },
     {
@@ -4500,8 +4512,8 @@
     },
     {
       "id": "rss-f1d95c6ecd34",
-      "k": "即時新聞台積電AI效應吸納市場資金帶動台股市值暴",
-      "t": "【即時新聞】台積電AI效應吸納市場資金！帶動台股市值暴增逾30兆元",
+      "k": "台積電AI效應帶動台股市值暴增",
+      "t": "台積電AI效應帶動台股市值暴增",
       "d": "2026-12-24"
     },
     {
@@ -4512,26 +4524,26 @@
     },
     {
       "id": "rss-314bd3461c64",
-      "k": "美中關稅休兵科技戰未停台經院示警AI代工廠新挑戰",
-      "t": "美中關稅休兵、科技戰未停！台經院示警AI代工廠新挑戰| 財經焦點",
+      "k": "美中科技戰持續威脅AI代工廠",
+      "t": "美中科技戰持續威脅AI代工廠",
       "d": "2026-12-24"
     },
     {
       "id": "rss-8f4ee411c86f",
-      "k": "美國通膨再度升溫核心PCE創三年新高聯準會利率政",
-      "t": "美國通膨再度升溫！核心PCE創三年新高，聯準會利率政策面臨新考驗",
+      "k": "美國通膨升溫聯準會利率政策受考驗",
+      "t": "美國通膨升溫聯準會利率政策受考驗",
       "d": "2026-12-24"
     },
     {
       "id": "rss-10ebf9682c97",
-      "k": "美國第三季GDP終值成長43市場預期聯準會1月升",
-      "t": "美國第三季GDP終值成長4.3% 市場預期聯準會1月升息",
+      "k": "美國GDP成長超預期將升息",
+      "t": "美國GDP成長超預期將升息",
       "d": "2026-12-24"
     },
     {
       "id": "rss-e6739084b453",
-      "k": "美國關稅不確定性消除台灣機械業接單回溫轉攻AI與",
-      "t": "美國關稅不確定性消除 台灣機械業接單回溫：轉攻AI與半導體商機 | 馮建棨 | 新聞",
+      "k": "美國關稅不確定性消除機械業轉攻AI商機",
+      "t": "美國關稅不確定性消除機械業轉攻AI商機",
       "d": "2026-12-24"
     },
     {
@@ -4542,14 +4554,26 @@
     },
     {
       "id": "rss-ptt-72591419e5ce",
-      "k": "星鏈限速惹禍美民主黨提案凍資金",
-      "t": "星鏈限速惹禍！美民主黨提案凍資金",
+      "k": "星鏈限速引民主黨提案凍資金",
+      "t": "星鏈限速引民主黨提案凍資金",
       "d": "2026-12-24"
     },
     {
       "id": "rss-5b85219e4a0a",
       "k": "PIMCO美通膨降溫恐快於預期Fed面臨升息過久",
       "t": "PIMCO：美通膨降溫恐快於預期 Fed面臨升息過久風險",
+      "d": "2026-12-24"
+    },
+    {
+      "id": "rss-6384cb3feca0",
+      "k": "美股盤後美中貿易休兵延長半年道瓊重返5萬點輝達強",
+      "t": "〈美股盤後〉美中貿易休兵延長半年！道瓊重返5萬點 輝達強彈逾4% Anthropic飆近11%",
+      "d": "2026-12-24"
+    },
+    {
+      "id": "rss-ptt-dfa545276179",
+      "k": "黃仁勳台上拚酒PwC美國執行長被爆喝超茫高層憂心",
+      "t": "黃仁勳台上拚酒！PwC美國執行長被爆「喝超茫」　高層憂心",
       "d": "2026-12-24"
     },
     {
