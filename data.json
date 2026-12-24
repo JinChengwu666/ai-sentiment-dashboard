@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 18:12",
+  "updated_at": "2026-12-24 19:04",
   "range": {
     "start": "2026/12/20",
     "end": "2026/12/24"
@@ -14,6 +14,75 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-ptt-b314d7360795",
+      "date": "2026-12-24",
+      "time": "16:55",
+      "added_at": "2026-12-24 19:03",
+      "title": "台股指數回升台積電表現亮眼",
+      "summary": "今（24）日台股加權指數收在38040.02點，上漲768.89點，漲幅2.06％，相較於昨（23）日開低走低的行情，順利站",
+      "rationale": "台股上漲反映市場情緒改善，台積電為AI核心，具利多潛力",
+      "category": "財報與資金流",
+      "score": 0.4,
+      "companies": [
+        "元大台灣50",
+        "台積電"
+      ],
+      "source": "PTT股票板",
+      "url": "https://www.pttweb.cc/bbs/Stock/M.1798106648.A.510",
+      "ptt_push": "8",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-b20e1e49627a",
+      "date": "2026-12-24",
+      "time": "17:36",
+      "added_at": "2026-12-24 19:03",
+      "title": "記憶體價格大跌美光漲價受挫",
+      "summary": "【美股快訊】記憶體現貨價跌逾一成！美光還能繼續漲價嗎？-莫紹晉",
+      "rationale": "記憶體價格下跌反映需求疲弱，不利AI相關元件利潤，未經證實",
+      "category": "財報與資金流",
+      "score": -0.5,
+      "companies": [
+        "美光"
+      ],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9YOFNqcThHcWRzTG8xeXFod0JEV0hOaF9qd01mUW9aTWxQQ3JqMGNJUmtMdkVMTmNNWk40eGh6d3M0dERRc2RXc21zY2dDZGxSWEVxY0pqUzJKdzV0WThZU0lDN3luSkZNckhIa3I0QkNpSEZOWWxCZ25rOA?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-6853874ab8eb",
+      "date": "2026-12-24",
+      "time": "18:23",
+      "added_at": "2026-12-24 19:03",
+      "title": "女股神加碼台積電持股",
+      "summary": "在美國總統川普對於簽署半導體出口管制新法案表現猶豫之際，. 「女股神」伍德（Cathie Wood）旗下方舟投資（Ark Invest）加大台積電持倉部位，. 23日買進約900",
+      "rationale": "機構重倉台積電反映市場對半導體信心，利多AI供應鏈",
+      "category": "重大政治人物與政策",
+      "score": 0.8,
+      "companies": [
+        "台積電"
+      ],
+      "source": "自由財經",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5682842",
+      "ptt_push": "20",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-73bf6e1533b5",
+      "date": "2026-12-24",
+      "time": "13:43",
+      "added_at": "2026-12-24 19:03",
+      "title": "基金平台建議布局AI趨勢投資",
+      "summary": "2027股市還有戲？ 基金平台：善用母子基金賺AI趨勢財兼顧節稅",
+      "rationale": "基金推薦AI趨勢投資，反映市場對AI長期成長信心",
+      "category": "各國金融體系",
+      "score": 0.5,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE91VklvQkhiTUEyWE1MMTlPczFuX0hGSjZwWEE4dkVCRGJNS2VNRnRpTU41REhoeVlvdVpROWZOazU1cHA4NklXa1VsM19aTVk?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-48d7898611d5",
       "date": "2026-12-24",
@@ -44,21 +113,6 @@
       "companies": [],
       "source": "CMoney",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MbDBrWWd0RE5GbzRteEdOWEVlTW5vY2lVTXYyWXYtZWJRaTE5WHR2WjMybVBabHFBakN0RXF2Uy1zTklVWTJoX3FGS3U5RXg3N2dVVDZzYVUtVDFrM0pkZmpVSl9ndmVvRXVtQjFrN2pMaFlhODZXU2MzNA?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-3f7c850d2bc9",
-      "date": "2026-12-24",
-      "time": "17:40",
-      "added_at": "2026-12-24 18:12",
-      "title": "護盤銀彈增至1兆元外資補鈔",
-      "summary": "護盤銀彈暴增至1兆元！ 網見消息酸：根本替外資補鈔",
-      "rationale": "未經證實，且內容聚焦資金操作而非產業實質影響",
-      "category": "各國金融體系",
-      "score": 0.0,
-      "companies": [],
-      "source": "Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPRTEybmMtMVIwX18tVnhRWlU4MmpVWlFFSk1MdjQ2M1VodFUtT3ZPcmE5YzcyRnJZWnJfMENJNUVNZnV6ZTNJRmJYYjR0UUJfMGJaV0ZScnVWaG9PaEMyalhIV2xXVEx1UkFkT1pGTUhNMmx3dTJPNWd6RnJwM2wzTWZjVnZISG12cE1qQ3J3ZzN4R1hVLVBHckFaeEVZS0EyRktLMEFTODBWcVR2V0F2VDAybUVQeDJjcUdzWXdaQ3dHdTVVVG1nY3VMUDJYRWM2QnhheVNDS0VQRXNQZ1Fia1UwY1JGRTNVM3p4SHgwSi1EOVNmQ2V1M05xRTViVzFfZzJCcUlVWnVqNnZxSEVqQkFYRDNBbDBiNWtpNUhXaEw0a2xGWjRPZ0ZUdm9lZ3FNRHVicXdsMVYzSldmVkVYS3RreV9MUzBOaXVQUjVwSEZkdk0tVlhXSzJBMA?oc=5",
       "judged_by": "model"
     },
     {
@@ -2471,39 +2525,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-efbca1d9366f",
-      "date": "2026-12-22",
-      "time": "20:34",
-      "added_at": "2026-12-22 20:56",
-      "title": "博通搶市客製化AI晶片挑戰輝達",
-      "summary": "輝達地位面臨挑戰！ 博通執行長：客製化AI晶片快速搶市",
-      "rationale": "客製化AI晶片擴張競爭，利多產業多元化與技術替代",
-      "category": "財報與資金流",
-      "score": 0.2,
-      "companies": [
-        "輝達",
-        "博通"
-      ],
-      "source": "TVBS新聞",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDbnpuS1h5eFVxUjlFZTloZ1RRVEdLbklCUDZ2NGtNQzZIX1o1SG52bl85MlNONDF1VDVzWFlDWG1PRmZ3ZDVtLUQ1UmRFNjA?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-f57c89a8a613",
-      "date": "2026-12-22",
-      "time": "18:48",
-      "added_at": "2026-12-22 20:56",
-      "title": "美股反彈引發Fed升息預期",
-      "summary": "【即時新聞】年底美股反彈恐促使Fed再升息，黃金漲勢受限2027年底目標價看4000美元-川爺講美股",
-      "rationale": "升息預期增加企業負債成本，利空AI相關投資",
-      "category": "各國金融體系",
-      "score": -0.5,
-      "companies": [],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWlRFYlY5VFhzRWRRenhtemt3Vk05YS1kb0NESFNveGprMW1HTUVXYTk1cnNYN1JkYnhtR3RYQ1pnM2FDeDZSbDNha3Z6X3FBQWNJSG5LUFFycl9MOTE0OG91NlhISFNoRUxOZXdoSThTN1pZQWJpMmJrVE83VXFfX0I2NA?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ptt-4ba607874ec7",
       "date": "2026-12-22",
       "time": "18:40",
@@ -2666,21 +2687,6 @@
       "companies": [],
       "source": "PChome Online 新聞",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOc1piTVJHUTFOallmS0o1MVBSMTdOQXNyWmJQQ2wwMDNtd3l3WFpSUkppMVpNOUpCbVo1cl9sNWhNQUliLS1TYXNDeU9lM1N1UE8xV3N6Vi16V1FHUDZISy1hRzFNZElTSElYbGFxVEExMmJwQV9TS2ZrRGRfSkstSUEyOGNjYU12NlZB?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-818223633742",
-      "date": "2026-12-22",
-      "time": "15:14",
-      "added_at": "2026-12-22 16:05",
-      "title": "央行警示台廠AI競爭與融資風險",
-      "summary": "央行示警全球AI產業逆風 台廠面臨中國競爭與融資隱憂",
-      "rationale": "中國競爭加劇且融資隱憂未經證實，顯示產業面臨壓力",
-      "category": "各國金融體系",
-      "score": -1.1,
-      "companies": [],
-      "source": "LIFE 生活網",
-      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNTkY0a3l3am5RUHZfODEtUjhiNy1hSG5Nc0dMbkpBWlRiTWVpVkFzTElQbXFHcXcwM3pZdWZDck0wOUdscHdOMnhGaGtTR0J6UDl4Sl84eFF1VHhESVRQWXhrQUU5TzM4NTZmQnkwUVhSQUxqMy0tR0dEd1BseEYwaEpUZ016dEJZN01GMWI1OVhYRHVPbVBtZXkzTkJtTE1jSFlzZFR6V3prd3FpaDFMRmdFLUJsV1VsRTZ6c29IWm1rQklqWXluSlRRWVZKQnNtcUU3QnVJaDA3Wm94VU1pcVlLT3J4OHlzb25XTkY5RW5GNDlBS1BNS3RZR0tycXJGNmtuY2V0OTUzTkxja0ViQXV2b19TQThISW05ZjdBVVR0RUdQUzFBVXJQN1g1MldlckpTQ281TlIyQUtDSDNMbXM4QkdIOVM4Znoxb1ctS19jRUZLZkE3Ynd0RjhERGM?oc=5",
       "judged_by": "model"
     },
     {
@@ -4400,20 +4406,44 @@
     },
     {
       "id": "rss-48d7898611d5",
-      "k": "即時新聞輝達NVDA醜聞拖累南韓股市暴跌約43A",
-      "t": "【即時新聞】輝達(NVDA)醜聞拖累南韓股市暴跌約43%！AI狂潮下的市場動盪與產業變革",
+      "k": "輝達醜聞拖累南韓股市暴跌",
+      "t": "輝達醜聞拖累南韓股市暴跌",
       "d": "2026-12-24"
     },
     {
       "id": "rss-fea9ed62cb4c",
-      "k": "台股盤中一度重挫逾1400點外資賣超為何如此沉重",
-      "t": "台股盤中一度重挫逾1,400點，外資賣超為何如此沉重?",
+      "k": "台股重挫外資賣超嚴重",
+      "t": "台股重挫外資賣超嚴重",
       "d": "2026-12-24"
     },
     {
       "id": "rss-3f7c850d2bc9",
       "k": "護盤銀彈暴增至1兆元網見消息酸根本替外資補鈔",
       "t": "護盤銀彈暴增至1兆元！ 網見消息酸：根本替外資補鈔",
+      "d": "2026-12-24"
+    },
+    {
+      "id": "rss-ptt-b314d7360795",
+      "k": "0050台積電太無聊想拚短期翻倍他手握",
+      "t": "0050、台積電太無聊想拚短期翻倍？他手握",
+      "d": "2026-12-24"
+    },
+    {
+      "id": "rss-b20e1e49627a",
+      "k": "美股快訊記憶體現貨價跌逾一成美光還能繼續漲價嗎莫",
+      "t": "【美股快訊】記憶體現貨價跌逾一成！美光還能繼續漲價嗎？-莫紹晉",
+      "d": "2026-12-24"
+    },
+    {
+      "id": "rss-ptt-6853874ab8eb",
+      "k": "女股神伍德加碼台積電單日砸3億買進約26萬股",
+      "t": "女股神伍德加碼台積電 單日砸3億買進約2.6萬股",
+      "d": "2026-12-24"
+    },
+    {
+      "id": "rss-73bf6e1533b5",
+      "k": "2027股市還有戲基金平台善用母子基金賺AI趨勢",
+      "t": "2027股市還有戲？ 基金平台：善用母子基金賺AI趨勢財兼顧節稅",
       "d": "2026-12-24"
     },
     {
@@ -8914,30 +8944,6 @@
       "id": "rss-e38defdaeaf4",
       "k": "賴士葆批國安基金政治性護盤",
       "t": "賴士葆批國安基金政治性護盤",
-      "d": "2026-12-18"
-    },
-    {
-      "id": "rss-5d3b372af899",
-      "k": "輝達H200流入台灣列第10市場",
-      "t": "輝達H200流入台灣列第10市場",
-      "d": "2026-12-18"
-    },
-    {
-      "id": "rss-89b3d2286ffa",
-      "k": "中美晶片合作台灣需對策",
-      "t": "中美晶片合作台灣需對策",
-      "d": "2026-12-18"
-    },
-    {
-      "id": "rss-ptt-3b69b1e096b3",
-      "k": "美參院要求輝達董事長等作證說明晶片外流",
-      "t": "美參院要求輝達董事長等作證說明晶片外流",
-      "d": "2026-12-18"
-    },
-    {
-      "id": "rss-cffe5ccd7f75",
-      "k": "傳輝達重大危機PwC考慮辭職",
-      "t": "傳輝達重大危機PwC考慮辭職",
       "d": "2026-12-18"
     }
   ]
