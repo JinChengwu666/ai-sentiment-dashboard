@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-24 12:19",
+  "updated_at": "2026-12-24 13:19",
   "range": {
     "start": "2026/12/20",
     "end": "2026/12/24"
   },
-  "headline": "美中晶片管制升級致供應鏈風險加劇，AI相關產業受壓，台積電與輝達面臨出口與資金雙重壓力。",
+  "headline": "美對中晶片管制加碼，台積電受壓，AI供應鏈資金流動分化，部分企業股價受挫。",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,23 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-522370ef372a",
+      "date": "2026-12-24",
+      "time": "11:25",
+      "added_at": "2026-12-24 13:16",
+      "title": "博通護城河與兩場新博弈",
+      "summary": "別只拿半導體週期看博通：它的真正護城河與兩場新博弈",
+      "rationale": "未經證實，僅提及戰略博弈，無具體產業影響",
+      "category": "財報與資金流",
+      "score": 0.1,
+      "companies": [
+        "博通"
+      ],
+      "source": "HK MoneyClub",
+      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOdDI3Tmh3S1RGU21LT0R4bElBMkJCbFByTk1xWDJuUC0xckRMYXI2djhpZ2JJOEFVMUdJUUtlVkdkeFFrX2ZLU1RTR19HMzVuSnVoVGk1VGRXQjUxOXBqVEdzcEYtenVtZWZDZ2lWRlcyd1FNRlpBd280X0plUGxSUHpjaVRtMDZCV1J5bXpQVkRGeUJjck5Pb2xlcHZXOVNFbzltQlFYcFdMVzZLX0puMTVtQ1pEWXpaaE9Sd3RreXBwbzFvcUFUMUxYMUpBMWdoNXZJVXVyZkRkOTB0NEcydjdzS1RsenJtRjFmUmFFcmxiMjh6MGNhLVgyLW9IQ3NzdVpMb0R2cG5wR25YblFpQTl4UTJ6TXVpQ0Fub1pGLVdjNXpfcUozc0U0MUNDYzlVLW9zMi02S082REcxbTRDdVhNYXVseUYxTnNtc1JqZEdnTGlVblR5a3pB?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-3e3eb046e0f9",
       "date": "2026-12-24",
@@ -32,21 +49,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-c4159909e726",
-      "date": "2026-12-24",
-      "time": "11:36",
-      "added_at": "2026-12-24 12:19",
-      "title": "川普想擋中晶片禁令 但外媒指無效",
-      "summary": "川普一原因想擋國會對中晶片禁令！外媒揭「殘酷現實」：否決也沒用",
-      "rationale": "禁令難以否決，顯示出口管制持續，未經證實但增加政治與技術風險",
-      "category": "重大政治人物與政策",
-      "score": -0.5,
-      "companies": [],
-      "source": "TVBS新聞",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE91bDBoX2tRTFNFcHdPZW5kQ3dCcGZhc3pRM296ck9QdWNUa0hmT05tZXRGWElyVVVjcGNFTk5pMzRyTlI5dUV0RUFQTkNIZnc?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-410da05396d5",
       "date": "2026-12-24",
       "time": "11:15",
@@ -61,6 +63,21 @@
       ],
       "source": "中時新聞網",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JdXZ5NUdiY3p3Nkw4NmtkV3JZV0VrR2R5N1l0VFQtNHd3Q0VHemw4a3lUUG56VE1XQ3oxVFFDSTY1Yk83NVFuUTJ2cnQtX18xWkIzVlZBRWdlRkdqWUVpQndXQVo5WUI4VjgtbkZR?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-c4159909e726",
+      "date": "2026-12-24",
+      "time": "11:36",
+      "added_at": "2026-12-24 12:19",
+      "title": "川普想擋中晶片禁令 但外媒指無效",
+      "summary": "川普一原因想擋國會對中晶片禁令！外媒揭「殘酷現實」：否決也沒用",
+      "rationale": "禁令難以否決，顯示出口管制持續，未經證實但增加政治與技術風險",
+      "category": "重大政治人物與政策",
+      "score": -0.5,
+      "companies": [],
+      "source": "TVBS新聞",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE91bDBoX2tRTFNFcHdPZW5kQ3dCcGZhc3pRM296ck9QdWNUa0hmT05tZXRGWElyVVVjcGNFTk5pMzRyTlI5dUV0RUFQTkNIZnc?oc=5",
       "judged_by": "model"
     },
     {
@@ -2830,21 +2847,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-9ca5e2566e0c",
-      "date": "2026-12-21",
-      "time": "20:02",
-      "added_at": "2026-12-22 16:57",
-      "title": "美收緊高科技出口管制 限制晶片與設備",
-      "summary": "FOCUS全球新聞／史上最嚴立法！美收緊高科技出口管制 從晶片定位追蹤到設備禁售 | TVBS",
-      "rationale": "出口管制升級增加供應鏈風險，未經證實影響台灣AI企業",
-      "category": "重大政治人物與政策",
-      "score": -1.5,
-      "companies": [],
-      "source": "LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SRlljRkRVSzI3VTJTSFFqd0ZPY0VfUU5TZ0VxYjlBVWtYYnB0QnVkdnJHOVdQa0txeDh0UGtucW9VZU1XNzMtX1E0NVV2bURPWHhsZk5R?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-1d735c3a75ce",
       "date": "2026-12-21",
       "time": "12:13",
@@ -3336,94 +3338,94 @@
   "stance": {
     "tw": {
       "label": "中性偏空",
-      "text": "台灣晶片出口管制加嚴，台積電受美中禁令影響，台灣中小型基金與資安基金資金流動性受壓。"
+      "text": "台灣科技企業受美晶片管制影響，台積電出口受限，但國安基金護盤，整體偏空但有支撐。"
     },
     "us": {
-      "label": "中性偏空",
-      "text": "美國晶片管制升級與AI相關法案頻傳，輝達受信評與訂單衝擊，供應鏈調整中，市場信心受挫。"
+      "label": "利空",
+      "text": "美國升級晶片管制與對中出口禁令加碼，導致輝達、美光受衝擊，AI相關融資風險上升。"
     }
   },
   "market": {
     "gold": {
-      "value": 3648.3,
+      "value": 3659.3,
       "unit": "美元／盎司",
-      "change7d": -0.8,
+      "change7d": -0.51,
       "series": [
         3677.9,
         3635.9,
         3607.3,
         3618.6,
-        3648.3
+        3659.3
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-24 12:19（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-24 13:19（台北時間）。"
     },
     "fx": {
-      "value": 33.046,
+      "value": 33.051,
       "unit": "新台幣／美元",
-      "change7d": -0.16,
+      "change7d": -0.14,
       "series": [
         33.099,
         33.104,
         33.016,
         33.078,
-        33.046
+        33.051
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-24 12:19（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-24 13:19（台北時間）。"
     }
   },
   "sectors": [
     {
       "name": "輝達",
       "stance": "偏空",
-      "text": "輝達遭多項管制與信評降，訂單與庫存風險上升，股價與市值持續下挫。"
+      "text": "晶片管制升級與法案通過導致股價暴跌，市值損失明顯。"
     },
     {
       "name": "台積電",
-      "stance": "分化",
-      "text": "晶片管制加嚴影響出口，但台灣掌握市場地位，短期受壓但長期仍具優勢。"
+      "stance": "中性偏空",
+      "text": "美國升級管制影響出口，但美國客戶營收仍占七成，受壓但未崩跌。"
     },
     {
       "name": "聯發科／博通",
       "stance": "中性",
-      "text": "未直接提及管制，但晶片風波影響供應鏈，整體表現受動態影響。"
+      "text": "博通護城河穩健，但無明確利多，整體受地緣政策影響有限。"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "偏空",
-      "text": "AI融資風險上升，甲骨文被指為泡沫代表，資金流動性受壓。"
+      "text": "AI融資風險上升，甲骨文被指可能倒下，資金面承壓。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
-      "stance": "偏空",
-      "text": "AI晶片管制與融資風險升高，半導體供應鏈受制，基金投資面臨調整壓力。"
+      "stance": "分化",
+      "text": "海力士擴大AI投資，台積電受壓，資金流動呈現兩極。"
     },
     {
       "name": "台灣中小型基金",
-      "stance": "偏空",
-      "text": "台灣科技與晶片風暴導致資金流動性緊縮，投資信心受損。"
+      "stance": "中性",
+      "text": "無直接事件影響，資金流動未顯著變化。"
     },
     {
       "name": "資安基金／ETF",
-      "stance": "中性",
-      "text": "未直接受晶片事件影響，但地緣風險提升，資安議題受關注。"
+      "stance": "偏多",
+      "text": "國安基金多次護盤，顯示政策支持持續存在。"
     },
     {
       "name": "高股息基金／ETF",
-      "stance": "中性偏多",
-      "text": "通膨放緩引發升息時程延後，高股息資產受資金偏好支持。"
+      "stance": "中性",
+      "text": "無直接事件觸發，股價表現與市場整體趨勢同步。"
     }
   ],
   "watchlist": [
-    "美中晶片管制升級持續影響台積電與輝達出口，需觀察實際訂單動態。",
-    "ASML設備管制鬆綁進度將決定半導體設備供應鏈穩定性。",
-    "海力士AI投資與台灣供應鏈合作，可能成為替代方案。",
-    "AI融資風險上升，甲骨文與輝達資金流動性需持續追蹤。",
-    "國安基金多次護盤顯示政策支持，台灣科技產業獲穩定性支撐。"
+    "美國晶片管制升級對台積電出口影響持續擴大，需觀察實際出口數據。",
+    "輝達股價暴跌反映AI晶片供應鏈風險，後續是否出現供應調整尚待觀察。",
+    "海力士AI投資動能是否帶動半導體供應鏈股價反彈，需進一步驗證。",
+    "美中貿易休戰延長，但晶片禁令未鬆，地緣風險仍高，需持續追蹤。",
+    "甲骨文AI融資風險上升，可能影響相關AI服務與基礎建設支出。"
   ],
-  "market_updated_at": "2026-12-24 12:19",
-  "overview_updated_at": "2026-12-24 11:28",
+  "market_updated_at": "2026-12-24 13:19",
+  "overview_updated_at": "2026-12-24 13:25",
   "morning_report": {
     "date": "2026-12-24",
     "updated_at": "2026-12-24 07:49",
@@ -3519,7 +3521,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-24 12:19",
+    "updated_at": "2026-12-24 13:19",
     "date": "2026-12-23",
     "prev_days": 5,
     "history": [
@@ -4007,10 +4009,10 @@
     "verdict": "資金由半導體、電子零組件、電腦週邊流出，轉向通信網路、生技醫療、金融保險；通信網路成交占比升至 10.04%，較前5日平均增加 4.22 個百分點。",
     "source_label": "證交所類股成交量值（12/23 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-24 12:19",
+  "sector_rotation_updated_at": "2026-12-24 13:19",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-24 12:19",
-    "source_label": "12/23 盤後成交金額排名（上市，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
+    "updated_at": "2026-12-24 13:19",
+    "source_label": "12/23 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
         "code": "2330",
@@ -4035,6 +4037,18 @@
         "chg_pct": -5.9,
         "volume_lots": 8788,
         "industry": "半導體"
+      },
+      {
+        "code": "3105",
+        "name": "穩懋",
+        "market": "上櫃",
+        "is_etf": false,
+        "value_yi": 222.9,
+        "close": 518.0,
+        "change": -57.0,
+        "chg_pct": -9.91,
+        "volume_lots": 41132,
+        "industry": null
       },
       {
         "code": "6285",
@@ -4109,32 +4123,20 @@
         "industry": "半導體"
       },
       {
-        "code": "3661",
-        "name": "世芯-KY",
-        "market": "上市",
+        "code": "3529",
+        "name": "力旺",
+        "market": "上櫃",
         "is_etf": false,
-        "value_yi": 137.6,
-        "close": 4200.0,
-        "change": -465.0,
-        "chg_pct": -9.97,
-        "volume_lots": 3154,
-        "industry": "半導體"
-      },
-      {
-        "code": "2383",
-        "name": "台光電",
-        "market": "上市",
-        "is_etf": false,
-        "value_yi": 137.3,
-        "close": 3090.0,
-        "change": -300.0,
-        "chg_pct": -8.85,
-        "volume_lots": 4314,
-        "industry": "電子零組件"
+        "value_yi": 139.4,
+        "close": 3785.0,
+        "change": -240.0,
+        "chg_pct": -5.96,
+        "volume_lots": 3742,
+        "industry": null
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-24 12:19",
+  "tw_turnover_updated_at": "2026-12-24 13:19",
   "seen_events": [
     {
       "id": "rss-e77039dc5282",
@@ -4312,20 +4314,26 @@
     },
     {
       "id": "rss-3e3eb046e0f9",
-      "k": "台積電美國客戶營收占比約七成美國力拚半導體製造自",
-      "t": "台積電美國客戶營收占比約七成，美國力拚半導體製造自主壓力大",
+      "k": "台積電美國客戶營收七成美國力拚半導體自主",
+      "t": "台積電美國客戶營收七成 美國力拚半導體自主",
       "d": "2026-12-24"
     },
     {
       "id": "rss-c4159909e726",
-      "k": "川普一原因想擋國會對中晶片禁令外媒揭殘酷現實否決",
-      "t": "川普一原因想擋國會對中晶片禁令！外媒揭「殘酷現實」：否決也沒用",
+      "k": "川普想擋中晶片禁令但外媒指無效",
+      "t": "川普想擋中晶片禁令 但外媒指無效",
       "d": "2026-12-24"
     },
     {
       "id": "rss-410da05396d5",
-      "k": "輝達Blackwell恐15分鐘後過時川普喊話低",
-      "t": "「輝達Blackwell恐15分鐘後過時」川普喊話低一階晶片可賣大陸- 財經",
+      "k": "輝達Blackwell恐過時川普喊可賣大陸",
+      "t": "輝達Blackwell恐過時 川普喊可賣大陸",
+      "d": "2026-12-24"
+    },
+    {
+      "id": "rss-522370ef372a",
+      "k": "別只拿半導體週期看博通它的真正護城河與兩場新博弈",
+      "t": "別只拿半導體週期看博通：它的真正護城河與兩場新博弈",
       "d": "2026-12-24"
     },
     {
@@ -5128,8 +5136,8 @@
     },
     {
       "id": "rss-71ab388e58d4",
-      "k": "即時新聞訊連爆量鎖漲停衝上719元外資連兩日買超",
-      "t": "【即時新聞】訊連爆量鎖漲停衝上71.9元！外資連兩日買超力挺力抗財報利空",
+      "k": "訊連爆量漲停外資力挺抗財報利空",
+      "t": "訊連爆量漲停 外資力挺抗財報利空",
       "d": "2026-12-23"
     },
     {
@@ -8928,12 +8936,6 @@
       "id": "rss-ptt-73a9eec32bbf",
       "k": "輝達晶片出貨恐卡關美國新規上路經銷5",
       "t": "輝達晶片出貨恐卡關！美國新規上路 經銷5",
-      "d": "2026-12-18"
-    },
-    {
-      "id": "rss-ptt-fec3dffb2e21",
-      "k": "美光警示NAND需求降溫致股價跳水",
-      "t": "美光警示NAND需求降溫致股價跳水",
       "d": "2026-12-18"
     }
   ]
