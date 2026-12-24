@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 22:55",
+  "updated_at": "2026-12-24 23:22",
   "range": {
     "start": "2026/12/20",
     "end": "2026/12/24"
@@ -15,6 +15,38 @@
   },
   "events": [
     {
+      "id": "rss-cbd8e0fb0058",
+      "date": "2026-12-24",
+      "time": "23:07",
+      "added_at": "2026-12-24 23:22",
+      "title": "輝達管理風暴黃仁勳遭點名股價漲逾4%",
+      "summary": "【即時新聞】輝達(NVDA)陷管理風暴！黃仁勳遭點名下台，AI巨頭遇信任危機股價仍漲逾4%",
+      "rationale": "管理風暴引發信任危機，但股價仍上漲，顯示市場信心未受重大衝擊，未經證實",
+      "category": "財報與資金流",
+      "score": 0.1,
+      "companies": [
+        "輝達"
+      ],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPemxTMzRWRUgtRklyR0pKaFJQSkNYZXVmUGl5aG84dXpyVm0zSm90SVRCU0JYS0hGUjRTX2VUTGUwVG15dGVRbUFjeno4OFQxV2RQdFRkZWZ5V3F4NjNTRHJKaG1MYUdUeE5uWGY2Ul9GNDNnZk1rd3pxRnItNmNXN3hETUQyV1JqQ3YzdTVfeEM?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-9fdd15b5f835",
+      "date": "2026-12-24",
+      "time": "05:36",
+      "added_at": "2026-12-24 23:22",
+      "title": "AI雲端算力全球金融戰升級",
+      "summary": "AI雲端「上天入地」：從SpaceX太空機房到Fed利率壓力，全球算力金融戰開打",
+      "rationale": "全球算力競爭加劇，金融環境壓力上升，反映產業戰略與資金動能變化",
+      "category": "AI 資料中心建設",
+      "score": 1.2,
+      "companies": [],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN1NEMlU3aEtHclh6Sk04V3BiT2hDbXFBMWtiSzFkUllILTdrV3RxX3UzQy1OTV9ON3NqTWRrSWU1QndfY3pWdU9uVzFKTHFJRlBBajRQcHV4ejhXQ3owMHJyZGhiMmlNaUNNVFVXZ3BVdFZVRkVCNmYwYTUyeDRuaU5LblowSTRNZlZocDVB?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-9821e8943950",
       "date": "2026-12-24",
       "time": "21:24",
@@ -27,21 +59,6 @@
       "companies": [],
       "source": "LINE TODAY",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51ZXNfZmp2UC1iNUFNUXRsOGVicHVKcnQ3X1BLdUVsOVFnejg0WkpwUk5MbE9CWE0wMng2UjFuODR2S2dIWE5BUGxyOTcxTk55Zk96bGZR?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-855c4e8141e0",
-      "date": "2026-12-24",
-      "time": "21:24",
-      "added_at": "2026-12-24 22:30",
-      "title": "國銀房貸逾放百億 升息加重還款壓力",
-      "summary": "國銀房貸逾放逼近百億！ 央行升息、台股震盪恐加重還款壓力 金管會揭「風險可控」原因 | 太報",
-      "rationale": "房貸壓力擴大反映消費者資金吃緊，可能影響科技產業消費與投資，屬利空",
-      "category": "各國金融體系",
-      "score": -0.6,
-      "companies": [],
-      "source": "LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGTjVROXk1aFFhWHJOZzFUSGZRUVlpTE1ZQWxhQmxHbmx1QkhFTDNHQ2piRk1yM2hjUVJhcFBTbEh5MlN6QVhoVW9TTnRpYmo5WU9CSk1n?oc=5",
       "judged_by": "model"
     },
     {
@@ -59,6 +76,21 @@
       ],
       "source": "CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQX3B5ZFUxYW5tcWtENllIVWp0NHZtUWQwWnJUWW9wZjhETldLeVk1NzAxR3lYQzBBdlpCX2E2bS0zdjBCbEtYRi1RcXRVN2dhU0lWc18wdGd4bXNkZkRTNGlBNHIxamtCRlB4aUtUV3hPSzJmN3gyeXhPWVZFWVRxTklIQzNRNUE5UnNHcDdGMEs?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-855c4e8141e0",
+      "date": "2026-12-24",
+      "time": "21:24",
+      "added_at": "2026-12-24 22:30",
+      "title": "國銀房貸逾放百億 升息加重還款壓力",
+      "summary": "國銀房貸逾放逼近百億！ 央行升息、台股震盪恐加重還款壓力 金管會揭「風險可控」原因 | 太報",
+      "rationale": "房貸壓力擴大反映消費者資金吃緊，可能影響科技產業消費與投資，屬利空",
+      "category": "各國金融體系",
+      "score": -0.6,
+      "companies": [],
+      "source": "LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGTjVROXk1aFFhWHJOZzFUSGZRUVlpTE1ZQWxhQmxHbmx1QkhFTDNHQ2piRk1yM2hjUVJhcFBTbEh5MlN6QVhoVW9TTnRpYmo5WU9CSk1n?oc=5",
       "judged_by": "model"
     },
     {
@@ -1828,23 +1860,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-2d8b132cdc6b",
-      "date": "2026-12-23",
-      "time": "11:42",
-      "added_at": "2026-12-23 12:31",
-      "title": "川普再提美國產50%晶片 憂「這類股」挫跌",
-      "summary": "川普豪言美國將產全球50％晶片！再提台積電、卻憂「這類股」挫咧等",
-      "rationale": "對特定晶片股憂慮反映市場風險，屬信用擴張利空",
-      "category": "重大政治人物與政策",
-      "score": -0.5,
-      "companies": [
-        "台積電"
-      ],
-      "source": "Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQR0tpbldMNno3ZHoxOVFzb1NrbWpjclNTZnFISVpBaUFDdWhmRU00SVQ1a05MRFRUV0ZOVW81Qkh4dUUtMDJnSW1udE5zNDYwUVlQeFF3QXlQZ2xlSnBwX0JobDU0eFJ6MFpRZktxbS1IZ3dkcTh2b0IyR0EwUldNWWRLSkwwUF83aTdlQ1pNWDRjQThwQV94ZXNlZHpSMENxVkFaYUYtcV9uRmdubDk2VmZlZGZmM0pBYkJUNEprRWFyNm10RWduZmExM3RxODdMRDNuQ3hLMmNfeHQyVHdPZEY0LTY2OXBWSEI5endGZC0zN0tWSVI5dW1RZ3dPcjhnR3V3dEh5ZlBNdFhGQnplUll2R0hRWXdBNmdudzNoWUNLM1o4dnBna2dPOGJwYjFaYUJkeVM1dFdxQTNaNE54S3JjRW4wbEY2cWtPaUxyMjhINXoyVnJNa0xPaU44NzN3RGdF?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ptt-9ea07e6fc5b5",
       "date": "2026-12-23",
       "time": "10:41",
@@ -1974,21 +1989,6 @@
       "source": "鉅亨網",
       "url": "https://news.cnyes.com/news/id/6702081",
       "ptt_push": "66",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-a38d2a141b09",
-      "date": "2026-12-23",
-      "time": "10:13",
-      "added_at": "2026-12-23 10:48",
-      "title": "台股跌近千點恐慌殺盤近尾聲",
-      "summary": "台股又跌近千點 凱基給這些偏多理由 料恐慌殺盤近尾聲",
-      "rationale": "股價重挫反映市場恐慌，屬信用與情緒風險，利空產業信心",
-      "category": "重大政治人物與政策",
-      "score": -0.5,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1SakVtRXI4bm5DQmV5VjZ3R1BmMnhsTEp5WGhxSGl5bjRyZjcyZnhieXo1QmFFVzJPMEVuTF9VNS12TGQzYzNfMGxrSlNFODA?oc=5",
       "judged_by": "model"
     },
     {
@@ -4484,20 +4484,32 @@
     },
     {
       "id": "rss-9821e8943950",
-      "k": "國安基金護盤逾1個月台股仍跌612金管會這樣看太",
-      "t": "國安基金護盤逾1個月 台股仍跌6.12％ 金管會這樣看 | 太報",
+      "k": "國安基金護盤台股仍跌金管會觀點",
+      "t": "國安基金護盤台股仍跌 金管會觀點",
       "d": "2026-12-24"
     },
     {
       "id": "rss-855c4e8141e0",
-      "k": "國銀房貸逾放逼近百億央行升息台股震盪恐加重還款壓",
-      "t": "國銀房貸逾放逼近百億！ 央行升息、台股震盪恐加重還款壓力 金管會揭「風險可控」原因 | 太報",
+      "k": "國銀房貸逾放百億升息加重還款壓力",
+      "t": "國銀房貸逾放百億 升息加重還款壓力",
       "d": "2026-12-24"
     },
     {
       "id": "rss-19b27a633307",
-      "k": "即時新聞輝達NVDA市值跌12兆美元AI熱潮下的",
-      "t": "【即時新聞】輝達(NVDA)市值跌1.2兆美元！AI熱潮下的美股震盪與這檔大飆股",
+      "k": "輝達市值跌12兆美元AI熱潮下美股震盪",
+      "t": "輝達市值跌1.2兆美元 AI熱潮下美股震盪",
+      "d": "2026-12-24"
+    },
+    {
+      "id": "rss-cbd8e0fb0058",
+      "k": "即時新聞輝達NVDA陷管理風暴黃仁勳遭點名下台A",
+      "t": "【即時新聞】輝達(NVDA)陷管理風暴！黃仁勳遭點名下台，AI巨頭遇信任危機股價仍漲逾4%",
+      "d": "2026-12-24"
+    },
+    {
+      "id": "rss-9fdd15b5f835",
+      "k": "AI雲端上天入地從SpaceX太空機房到Fed利",
+      "t": "AI雲端「上天入地」：從SpaceX太空機房到Fed利率壓力，全球算力金融戰開打",
       "d": "2026-12-24"
     },
     {
@@ -5318,8 +5330,8 @@
     },
     {
       "id": "rss-3c262ffba75a",
-      "k": "2026超級央行週落幕日本央行升息至150美台歐",
-      "t": "2026 超級央行週落幕！日本央行升息至 1.50%、美台歐日齊緊縮，英國按兵不動，2027 匯率股債怎麼走？｜股市話題",
+      "k": "美台歐日齊緊縮2027匯率股債走向",
+      "t": "美台歐日齊緊縮 2027匯率股債走向",
       "d": "2026-12-23"
     },
     {
@@ -8938,18 +8950,6 @@
       "id": "rss-ptt-041ea9d06d2e",
       "k": "美光預估AI資料中心營收優於預期",
       "t": "美光預估AI資料中心營收優於預期",
-      "d": "2026-12-18"
-    },
-    {
-      "id": "rss-67d077d1b7ef",
-      "k": "美股半導體類股漲Nvidia大漲12",
-      "t": "美股半導體類股漲Nvidia大漲12%",
-      "d": "2026-12-18"
-    },
-    {
-      "id": "rss-b49af01722ca",
-      "k": "台股開盤漲台積電開2155元",
-      "t": "台股開盤漲台積電開2155元",
       "d": "2026-12-18"
     }
   ]
