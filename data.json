@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 04:39",
+  "updated_at": "2026-12-25 05:17",
   "range": {
     "start": "2026/12/21",
     "end": "2026/12/25"
@@ -14,21 +14,6 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
-    {
-      "id": "rss-dc75809d84b4",
-      "date": "2026-12-25",
-      "time": "03:52",
-      "added_at": "2026-12-25 04:38",
-      "title": "Bitdeer擴展德州AI基礎設施股價飆漲",
-      "summary": "【即時新聞】Bitdeer(BTDR)擴展德州AI基礎設施，股價飆漲逾11%甩開融資陰霾-川爺講美股",
-      "rationale": "擴展AI基礎設施且股價飆漲，顯示市場對其發展與需求認可，屬重大利多。",
-      "category": "財報與資金流",
-      "score": 1.5,
-      "companies": [],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZWNLREg5Smltc1ZkLUt0SXNYSFNfMUZGMlJrX2RXV1lDRi1ZSm9Yc0FkSm1zc25LWGc0bnJaYV9EN1A0NzZrSm50U0RwWjFEbFVlRWpKS3RtRjVxOUF5QW9FaG5OQV9mMXVMV3NDYmMzbVo3QjhVWks3TVk4bTM2WDJfNA?oc=5",
-      "judged_by": "model"
-    },
     {
       "id": "rss-d2770665f212",
       "date": "2026-12-25",
@@ -45,18 +30,18 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-081b16b7c55d",
+      "id": "rss-dc75809d84b4",
       "date": "2026-12-25",
-      "time": "04:22",
+      "time": "03:52",
       "added_at": "2026-12-25 04:38",
-      "title": "美股明年關注AI投資增減",
-      "summary": "財經觀察/美股明年方向關注AI投資增與減\\李耀華- 經濟",
-      "rationale": "投資方向調整可能影響AI產業資金流，未經證實",
+      "title": "Bitdeer擴展德州AI基礎設施股價飆漲",
+      "summary": "【即時新聞】Bitdeer(BTDR)擴展德州AI基礎設施，股價飆漲逾11%甩開融資陰霾-川爺講美股",
+      "rationale": "擴展AI基礎設施且股價飆漲，顯示市場對其發展與需求認可，屬重大利多。",
       "category": "財報與資金流",
-      "score": 0.1,
+      "score": 1.5,
       "companies": [],
-      "source": "大公文匯網",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUc1QwQjlpRjhjY3BTeXFYQW5JcENDd3ZubVRRQU9VUC1BTDNmdXNTSEpYVjZkQm9menVWSjE2aThaaWFaMnFxeWVlOVhjQmhPN2NoOU5hcEh4b2hkM0d6aUhFRDl1OFhrR1FaemxtQmhBUFp4?oc=5",
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZWNLREg5Smltc1ZkLUt0SXNYSFNfMUZGMlJrX2RXV1lDRi1ZSm9Yc0FkSm1zc25LWGc0bnJaYV9EN1A0NzZrSm50U0RwWjFEbFVlRWpKS3RtRjVxOUF5QW9FaG5OQV9mMXVMV3NDYmMzbVo3QjhVWks3TVk4bTM2WDJfNA?oc=5",
       "judged_by": "model"
     },
     {
@@ -109,6 +94,23 @@
       ],
       "source": "CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcnc3NlBwdWtYcDR5QksybGxUaEZVRFRyNjIydXNQaF9Gal93M1k3MlRJdXBCOGxkRUhBdVJWeUJzeHYtbWUteUhUR0dUVTdSZHVlNzdnSzA2ckZIRnhoSzNKT3N2MEN4MzZwZThNT0t2TGk1dUx2YnczUHdDakZsbFItQ2hjRjdYUFJyVmJLMlA?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-547e3f2ceb2d",
+      "date": "2026-12-24",
+      "time": "20:22",
+      "added_at": "2026-12-25 05:17",
+      "title": "台股反彈769點0050回2200元",
+      "summary": "台股反彈 769 點，0050 一張貴回 2,200 元：昨天撿的人贏了，今天追的人呢？",
+      "rationale": "股市反彈反映市場情緒回暖，但未提及AI產業具體動向，影響有限",
+      "category": "財報與資金流",
+      "score": 0.1,
+      "companies": [
+        "元大台灣50"
+      ],
+      "source": "vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SbEJJbGVMTEZYS29ETDkyQUtncUdEUWdpZDBfd3kxSlB1MEt5bl96djBHTFJpV1BGUDl0emRlbHoxZFZoS1lWQ3l6QnRmLWs3a1ZsdmV2aER4RzNTdWfSAWNBVV95cUxPLTVOdHRUNHpKNUpneEI0dmE2WTMyM3ktSjFzV19WVEZhOUFFVUhCOWZrOV9oQVJsTTVtakZVYmFQU29DVXlZSVg0bVExQ0E0a0xuUnhTZ2Q2NE9CUjdmbUIzLWc?oc=5",
       "judged_by": "model"
     },
     {
@@ -4164,14 +4166,14 @@
     },
     {
       "id": "rss-dc75809d84b4",
-      "k": "即時新聞BitdeerBTDR擴展德州AI基礎設",
-      "t": "【即時新聞】Bitdeer(BTDR)擴展德州AI基礎設施，股價飆漲逾11%甩開融資陰霾-川爺講美股",
+      "k": "Bitdeer擴展德州AI基礎設施股價飆漲",
+      "t": "Bitdeer擴展德州AI基礎設施股價飆漲",
       "d": "2026-12-25"
     },
     {
       "id": "rss-d2770665f212",
-      "k": "坍塌停工融資受阻3510億算力合同恐泡湯美數據中",
-      "t": "坍塌停工融資受阻 3510億算力合同恐泡湯 美數據中心或「爆雷」 馬斯克警示「AI債務危機」",
+      "k": "融資受阻3510億算力合同泡湯",
+      "t": "融資受阻 3510億算力合同泡湯",
       "d": "2026-12-25"
     },
     {
@@ -4622,6 +4624,12 @@
       "id": "rss-e1f2db4e4dae",
       "k": "AI擴張爭奪資金融資成本高企",
       "t": "AI擴張爭奪資金融資成本高企",
+      "d": "2026-12-24"
+    },
+    {
+      "id": "rss-547e3f2ceb2d",
+      "k": "台股反彈769點0050一張貴回2200元昨天撿",
+      "t": "台股反彈 769 點，0050 一張貴回 2,200 元：昨天撿的人贏了，今天追的人呢？",
       "d": "2026-12-24"
     },
     {
