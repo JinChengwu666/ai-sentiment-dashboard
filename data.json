@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 07:37",
+  "updated_at": "2026-12-24 08:14",
   "range": {
     "start": "2026/12/20",
     "end": "2026/12/24"
@@ -14,6 +14,51 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-0fff2abcfba1",
+      "date": "2026-12-24",
+      "time": "07:38",
+      "added_at": "2026-12-24 08:14",
+      "title": "ASML遭美升級管制傳將遊說鬆綁",
+      "summary": "ASML遭美升級晶片管制波及！傳將遊說國會鬆綁 憂中國加速仿製曝光機",
+      "rationale": "美升級晶片管制影響ASML供應鏈，未經證實但風險升高",
+      "category": "重大政治人物與政策",
+      "score": -1.2,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE90MEZpU19xeFRBdDNNTkZSTGFKOHk0aURuS1pHeGRndl9INENieWRTdnRTdDBBRGR2U0dicUlwYmxjQ0VGMnppV0JNUk9icjQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ae7b232286c5",
+      "date": "2026-12-24",
+      "time": "07:45",
+      "added_at": "2026-12-24 08:14",
+      "title": "美議員建議關稅減讓收緊對中晶片管制",
+      "summary": "國際財經：傳美議員建議川普祭關稅減讓，換歐亞盟友配合收緊對中晶片管制",
+      "rationale": "未經證實，美擬收緊對中晶片管制，可能引發產業風險與不確定性",
+      "category": "重大政治人物與政策",
+      "score": -1.0,
+      "companies": [],
+      "source": "富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMDhWcElyVlh0OHNnMGtqa3Q3bkpVM1cyMksxRS12QlJodHFQX1ZXaGpwSTJucmVPbzJxc2pjb0RPU0F5Und6QWdrR1paN1VkQnpzQU9OTElSSjBRS3NwdFM1cGk3ME1yOFR3M1ZoQkRzQ0tuRDFJaEsxMF9UV005MmxqUTJTUWU3?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-e87d1d5347ae",
+      "date": "2026-12-24",
+      "time": "07:47",
+      "added_at": "2026-12-24 08:14",
+      "title": "國安基金倍增官股護盤唯一非電檔",
+      "summary": "12／24盤前｜國安基金規模倍增、官股護盤前十大名單 唯一非電「這1檔」",
+      "rationale": "官股護盤顯示市場信心，有助穩定AI相關股價",
+      "category": "各國金融體系",
+      "score": 0.8,
+      "companies": [],
+      "source": "工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xZTBwOHYxYWRwMVprMnZhNHVYLVY0ZjBnLUN0ZHRzQXJmNExCYU56bnVSMmNqM2pQZzJsdDhQZy1DOWw3LUlTVlZfZ0ZQWFpqb3NiYjFjNG9tQVJGS0hB?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-d02d21ce0ffb",
       "date": "2026-12-24",
@@ -154,6 +199,21 @@
       "companies": [],
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVUTIwY1ZTTUFzdzJDWnZSRk1EUk1kWTV2TkkzV3VsVTJDTm5UclducV92NlF3bmRtOVlrV1V5N2NwT1BvZFY0TFQ3b3dleGs?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-684666d776e0",
+      "date": "2026-12-23",
+      "time": "19:37",
+      "added_at": "2026-12-24 08:14",
+      "title": "川普稱晶片管制恐致大規模貿易戰",
+      "summary": "華爾街日報：川普稱美中目前往來順利晶片管制恐致大規模貿易戰| 國際",
+      "rationale": "美中貿易戰風險上升，將加劇全球晶片供應鏈不確定性",
+      "category": "重大政治人物與政策",
+      "score": -1.5,
+      "companies": [],
+      "source": "中央社 CNA",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sQ1BLZjJSWG9xMGJ5dUp5WFB0S3AwZkVuMEJSODhGamdJc1N2X2swa3JwNjdia3Rud2t3Y3RzUFYzQm0xTUdpNVVpRjB6YXJXMEFOXzM3S1IxRDlRcnJn?oc=5",
       "judged_by": "model"
     },
     {
@@ -670,21 +730,6 @@
       "companies": [],
       "source": "中央社 CNA",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CM2pVc0M5YUdETDBQMDlXaF9fdnpmX3R2SDlTYXptMmxRMFpBN01ZODMyUy01OUVwcEczT3pOMW9JekE4aHpuMTE0VDlNa3BYQjlGTVgzQ201dEU?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-845feb7f2303",
-      "date": "2026-12-23",
-      "time": "10:51",
-      "added_at": "2026-12-23 19:08",
-      "title": "美AI晶片管制升級老股有望重返榮耀",
-      "summary": "美AI晶片管制升級！分析師點名4檔老AI股有望重返榮耀",
-      "rationale": "管制升級導致產業壓力，老股受影響，利空",
-      "category": "財報與資金流",
-      "score": -0.9,
-      "companies": [],
-      "source": "壹蘋新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOWR4aUN0dmhwb253TkxCRVI1SWF1M3BYWDRkNjJjR29ZWjZVeDloUGFPNDV0a0xYY05qSTFpZFQwNWFxWkVBdWdZeFE1MWttS2FhOXFDZk45ME44VUFQMW5kY2pPTVB2MmhOd2dFd0ZrQVo0dHJsbG9PVFBiVGs2TGpR?oc=5",
       "judged_by": "model"
     },
     {
@@ -1232,22 +1277,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-ptt-9ceb4b49415f",
-      "date": "2026-12-23",
-      "time": "10:11",
-      "added_at": "2026-12-23 12:31",
-      "title": "晶片股下跌或為買進機會 標普明年上8500點",
-      "summary": "晶片股跌可能是買進機會？華爾街大多頭：標普 500 明年 5 月上 8500 點",
-      "rationale": "市場看漲，視為產業整體趨勢利多",
-      "category": "財報與資金流",
-      "score": 0.5,
-      "companies": [],
-      "source": "聯合新聞網",
-      "url": "https://money.udn.com/money/story/123398/9956616?from=edn_newestlist_rank",
-      "ptt_push": "13",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ptt-9ea07e6fc5b5",
       "date": "2026-12-23",
       "time": "10:41",
@@ -1461,21 +1490,6 @@
       ],
       "source": "台灣好新聞",
       "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxNakZCWGNKMHFiN3dWU1RyNDhrc0FZRUdpdjJWMkFpYkhwSUxHNUVUVlZzZHZ3eXNxdDhZSVFpdTFHT0k0N3pPT2JvZDZpdUFJVkdSTlVrWU40eXgxbENaMEZQYmdjT09kTWMtYkMtdXdWMWNLNThEN1I4NTYzaExqZTRSdEJJVW1yTzlzeGJnY1NIU1dpd3ZzdUpzdGF0NzJMblktY2lQTllNX01XdlJuX0ZNSnBwNTI1UDNzbVZWNmdfeVlOMVdCOVZMTmN4NFpDaHNJTlo5RlYxSDFNOS0zRThxVms3QmIzX1QzeU9WVmxBV1AteTFSUDNCZUdtTExIYm4yYlZ2MGNaYmdITDJQakI1YXI5UGwtRUVMVTZUYmhlZW1jRl85dXpSMGc1MFN6RjEtZHQ4eHdYUFd0REEtaXZoRW51SnBnZTVoTWRiUTlXNnozSDRKbFhTMUVzTUVqcEEySmgyTjhma19naUEzckZrUHNobGxUeGQ3Ry1fU2MyYnEyU1F3SkVRdEpINERhclVDSWJveHJ5ZFlXMUF0T0NDU25BUXg1dWUw?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-15795de02c7b",
-      "date": "2026-12-23",
-      "time": "06:10",
-      "added_at": "2026-12-23 09:57",
-      "title": "晶片管制升級打擊開源AI與中國生意",
-      "summary": "呂紹煒專欄：晶片管制升級打擊硬體扼殺開源AI、砍斷ASML與中國生意 | 呂紹煒 | 評論",
-      "rationale": "晶片管制升級限制硬體供應，未經證實影響開源AI與ASML中國業務",
-      "category": "財報與資金流",
-      "score": -1.5,
-      "companies": [],
-      "source": "風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE42aG1QLWRtTWtYT2dSMkxYc0VwYW9lcEg0ckx5WnZzYzFEb3BGR0lBUm11ZzZXWHBDWDA5eWZTeERXUE9obTJwMjBWSFIwQQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -3054,23 +3068,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-916eeba95233",
-      "date": "2026-12-21",
-      "time": "11:12",
-      "added_at": "2026-12-21 11:42",
-      "title": "川普指台灣晶片為大陸製 台積電受質疑",
-      "summary": "台積電被拖下水？川普稱台灣晶片「是大陸製」 外媒揭最大隱憂- 財經",
-      "rationale": "技術歸屬誤判引發地緣政治壓力，未經證實但可能影響晶片信任與出口",
-      "category": "重大政治人物與政策",
-      "score": -1.1,
-      "companies": [
-        "台積電"
-      ],
-      "source": "中時新聞網",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ONV9XWWM2RENDQ2RXRUl5NE4yc3NSVkdSX1JOT1ZTUHk4TDEyNG9yS0hwS083Q3p3dklHcHRvTlpzdzN5RjRVdnJ5Q25tamZFWmI1RU1BX3pVMVhzRnZkR29OSHNUWXRWckNvcWNB?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ptt-77a12208d6af",
       "date": "2026-12-21",
       "time": "08:44",
@@ -4183,8 +4180,8 @@
     },
     {
       "id": "rss-50c2bdc595b4",
-      "k": "美中關稅戰暫緩重燃AI晶片管制仍是新戰場",
-      "t": "美中關稅戰暫緩重燃 AI晶片管制仍是新戰場",
+      "k": "美中暫緩關稅AI晶片管制升級",
+      "t": "美中暫緩關稅 AI晶片管制升級",
       "d": "2026-12-24"
     },
     {
@@ -4197,6 +4194,24 @@
       "id": "rss-6535c0cb8e46",
       "k": "AI基礎建設支出續增供應鏈股價將修正",
       "t": "AI基礎建設支出續增供應鏈股價將修正",
+      "d": "2026-12-24"
+    },
+    {
+      "id": "rss-0fff2abcfba1",
+      "k": "ASML遭美升級晶片管制波及傳將遊說國會鬆綁憂中",
+      "t": "ASML遭美升級晶片管制波及！傳將遊說國會鬆綁 憂中國加速仿製曝光機",
+      "d": "2026-12-24"
+    },
+    {
+      "id": "rss-ae7b232286c5",
+      "k": "國際財經傳美議員建議川普祭關稅減讓換歐亞盟友配合",
+      "t": "國際財經：傳美議員建議川普祭關稅減讓，換歐亞盟友配合收緊對中晶片管制",
+      "d": "2026-12-24"
+    },
+    {
+      "id": "rss-e87d1d5347ae",
+      "k": "1224盤前國安基金規模倍增官股護盤前十大名單唯",
+      "t": "12／24盤前｜國安基金規模倍增、官股護盤前十大名單 唯一非電「這1檔」",
       "d": "2026-12-24"
     },
     {
@@ -4971,6 +4986,12 @@
       "id": "rss-ea7548f8a8ff",
       "k": "AMD盤中跌736因出口限制影響",
       "t": "AMD盤中跌7.36％因出口限制影響",
+      "d": "2026-12-23"
+    },
+    {
+      "id": "rss-684666d776e0",
+      "k": "華爾街日報川普稱美中目前往來順利晶片管制恐致大規",
+      "t": "華爾街日報：川普稱美中目前往來順利晶片管制恐致大規模貿易戰| 國際",
       "d": "2026-12-23"
     },
     {
@@ -8907,30 +8928,6 @@
       "id": "rss-3aa123c7cff5",
       "k": "輝達帶動科技股上升",
       "t": "輝達帶動科技股上升",
-      "d": "2026-12-18"
-    },
-    {
-      "id": "rss-9bc5f597c539",
-      "k": "鴻海集團衝刺業績多路進擊",
-      "t": "鴻海集團衝刺業績多路進擊",
-      "d": "2026-12-18"
-    },
-    {
-      "id": "rss-90443ba9fa9a",
-      "k": "OpenAI招聘PR職位瞄準散戶",
-      "t": "OpenAI招聘PR職位瞄準散戶",
-      "d": "2026-12-18"
-    },
-    {
-      "id": "rss-f45df38731e9",
-      "k": "台股直逼前低僅三檔逆勢收紅",
-      "t": "台股直逼前低僅三檔逆勢收紅",
-      "d": "2026-12-18"
-    },
-    {
-      "id": "rss-335857994b22",
-      "k": "台股回升台積電衝上2160元",
-      "t": "台股回升 台積電衝上2160元",
       "d": "2026-12-18"
     }
   ]
