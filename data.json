@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 11:22",
+  "updated_at": "2026-12-24 12:19",
   "range": {
     "start": "2026/12/20",
     "end": "2026/12/24"
@@ -15,6 +15,55 @@
   },
   "events": [
     {
+      "id": "rss-3e3eb046e0f9",
+      "date": "2026-12-24",
+      "time": "12:12",
+      "added_at": "2026-12-24 12:19",
+      "title": "台積電美國客戶營收七成 美國力拚半導體自主",
+      "summary": "台積電美國客戶營收占比約七成，美國力拚半導體製造自主壓力大 TechNews",
+      "rationale": "美國強化半導體自主壓力，提升台積電美國市場依賴，利多AI供應鏈穩定性",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [
+        "台積電"
+      ],
+      "source": "TechNews 科技新報",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRWVpck5pcG5NeHlpSTIwUVVoRjJtaXhscDhXTFVlNGZnQmtMUEd3MFVGN3pyZ0Z1dnFtRHI1X05YQmJKdHpQcURlZkVMUWVmQkJWWHdxMTdmdkZrVDBzdHA2VWF2RnVmY0dRTEprcTU3b0NFVzY3REpTVjlXc1BCWEM5MG1YVnJCLUhfdzJXR2VuZw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-c4159909e726",
+      "date": "2026-12-24",
+      "time": "11:36",
+      "added_at": "2026-12-24 12:19",
+      "title": "川普想擋中晶片禁令 但外媒指無效",
+      "summary": "川普一原因想擋國會對中晶片禁令！外媒揭「殘酷現實」：否決也沒用",
+      "rationale": "禁令難以否決，顯示出口管制持續，未經證實但增加政治與技術風險",
+      "category": "重大政治人物與政策",
+      "score": -0.5,
+      "companies": [],
+      "source": "TVBS新聞",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE91bDBoX2tRTFNFcHdPZW5kQ3dCcGZhc3pRM296ck9QdWNUa0hmT05tZXRGWElyVVVjcGNFTk5pMzRyTlI5dUV0RUFQTkNIZnc?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-410da05396d5",
+      "date": "2026-12-24",
+      "time": "11:15",
+      "added_at": "2026-12-24 12:19",
+      "title": "輝達Blackwell恐過時 川普喊可賣大陸",
+      "summary": "「輝達Blackwell恐15分鐘後過時」川普喊話低一階晶片可賣大陸- 財經",
+      "rationale": "低階晶片銷售至大陸引發技術外流疑慮，升高出口管制與地緣風險，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -0.8,
+      "companies": [
+        "輝達"
+      ],
+      "source": "中時新聞網",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JdXZ5NUdiY3p3Nkw4NmtkV3JZV0VrR2R5N1l0VFQtNHd3Q0VHemw4a3lUUG56VE1XQ3oxVFFDSTY1Yk83NVFuUTJ2cnQtX18xWkIzVlZBRWdlRkdqWUVpQndXQVo5WUI4VjgtbkZR?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-ptt-d79d99395ed9",
       "date": "2026-12-24",
       "time": "09:47",
@@ -28,6 +77,24 @@
       "source": "聯合新聞網",
       "url": "https://money.udn.com/money/story/5599/9959408?from=edn_newest_index",
       "ptt_push": "爆",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-6aa95dab5b18",
+      "date": "2026-12-24",
+      "time": "09:09",
+      "added_at": "2026-12-24 11:22",
+      "title": "川普澄清台灣掌握近100%晶片市場",
+      "summary": "美國總統川普日前談及先進AI晶片時，稱台灣晶片是中國製造，引發批評。不過，他今天在一場活動致詞時改口澄清，台積電董事長暨總裁「魏哲家掌握近100%的市場，這些晶片都來自台灣」。. 川普（Donald Trump）今天在佛州棕櫚灘海湖俱樂部（Mar-a-Lago）一場活動談及美",
+      "rationale": "強調台灣晶片主導地位，提升產業信心與利多",
+      "category": "重大政治人物與政策",
+      "score": 0.5,
+      "companies": [
+        "台積電"
+      ],
+      "source": "中央社",
+      "url": "https://www.cna.com.tw/news/aipl/202612240029.aspx",
+      "ptt_push": "44",
       "judged_by": "model"
     },
     {
@@ -50,24 +117,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-ptt-6aa95dab5b18",
-      "date": "2026-12-24",
-      "time": "09:09",
-      "added_at": "2026-12-24 11:22",
-      "title": "川普澄清台灣掌握近100%晶片市場",
-      "summary": "美國總統川普日前談及先進AI晶片時，稱台灣晶片是中國製造，引發批評。不過，他今天在一場活動致詞時改口澄清，台積電董事長暨總裁「魏哲家掌握近100%的市場，這些晶片都來自台灣」。. 川普（Donald Trump）今天在佛州棕櫚灘海湖俱樂部（Mar-a-Lago）一場活動談及美",
-      "rationale": "強調台灣晶片主導地位，提升產業信心與利多",
-      "category": "重大政治人物與政策",
-      "score": 0.5,
-      "companies": [
-        "台積電"
-      ],
-      "source": "中央社",
-      "url": "https://www.cna.com.tw/news/aipl/202612240029.aspx",
-      "ptt_push": "44",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-4153b1f8455e",
       "date": "2026-12-24",
       "time": "07:30",
@@ -83,21 +132,6 @@
       ],
       "source": "Yahoo 財經",
       "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxQS3dXMkFYelZFdUN0VmpDYk1kVTNCcWpZMmVabWtuLVI1Z2ZWbzR0V0duWjVULXB5S3FSS3ZsckhUX2haTnJEc1Fvbzk2aEk1U2Z6cDFQN0t5WnNXX3oyWmxhcXVid0tvTTlYVFVsT2xLLTBxUmZ3UXVpTGVIbUlidmY5ZGpvSnlSUGktaktqR0ZLeGhFajF1NlpGZXUzelNfeDNUeFlxMF9jVnB0bE00R3BUUjRTRzRuQUhoazVYOGFkVFJJVm90M2w1bGkyaWtQV1ZkU3ZyVnFQa0RHVUN5ZVplbHRpekNDMXE4akF1UEtTdHdUV0VVaGk2Sl9sZHdjbFhZZWV0UVNXalZxNE5JZVV4VTJGY1pFa1VjMmJ5ZS1iajV1RHVKNDRrczJBVDFIQ19meHQxX29jRUszMnFfem5FM1NZdTNFZ2Qyc3B5NmNubk9XWUl6TENLUEprNEdWeE5JcjdKbzQ5eVBnMkwzTlRqWXF0YTZiUDdwWlF3bmZ3MTFqNXhGNkJWLWlFQ1B0NnFnSlF0dTBjNDFFRkUxbHR4YVZPeHM1YlRjR29fV1ZvYnI2YUE?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-7b286cb69270",
-      "date": "2026-12-24",
-      "time": "10:43",
-      "added_at": "2026-12-24 11:22",
-      "title": "美中貿易休兵延長半年 晶片管制成變數",
-      "summary": "美中貿易休兵再延長半年！ 川普是否簽署對中晶片管制法案成變數",
-      "rationale": "貿易休兵延長但管制法案未確認，影響未經證實",
-      "category": "重大政治人物與政策",
-      "score": 0.1,
-      "companies": [],
-      "source": "VOCO News",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2aVNuT2NYSU5jWG13aVdoWC15UnNFRzlGcVZhZHVOMVFVdFZYTW5hRWNkMDJDeUtqNmFFV3Z4SlduZ25BcFhXWHM0ZXdGZENqNFdBUkQwTUQ5X0p4TTFBRWd5aV9YOVBnTHB6VHd6RU0zb1ZsWDNB?oc=5",
       "judged_by": "model"
     },
     {
@@ -136,23 +170,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-015538233a2f",
-      "date": "2026-12-24",
-      "time": "09:51",
-      "added_at": "2026-12-24 10:24",
-      "title": "海力士明年投100億美元押注AI",
-      "summary": "SK海力士明年將投資100億美元押注AI",
-      "rationale": "大筆投資直接強化AI芯片供應，利多產業與股價",
-      "category": "財報與資金流",
-      "score": 1.5,
-      "companies": [
-        "SK海力士"
-      ],
-      "source": "华尔街日报中文网",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNVVhqMUwtNDVSZDhMYlk1M3BmWExMaGxLOW9nRFhzSGxvU1B3bUE3d0hiZ04yUW53aGl0VVJOekdmWlNUQnpHeERDWmZhRlFxU0p3VXJac3F1bTJJalpzR3NvcnVLNHZLVTVGM0lWXy1fM0RoN1FKM0xBVTdXMms0ZG5nbG5jM3pBSGlHczIzeVpXWWZKdWRxN2VkUVNTUkNXQjVmUm5mUDZ5dEVLVmM0SnVEVFdlWGF0eUhONVFYd3pNSl9NdTYzcmw4LXhObFZCczNIYkphODk4ZExtSU93WGs0cEpzYjhBZWJCdGUtRDZnbDg?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-189299963aba",
       "date": "2026-12-24",
       "time": "10:17",
@@ -167,6 +184,23 @@
       ],
       "source": "vocus.cc",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42MXdfNk13UHdMVDZ4enFIalZfYXhDU1hTWFlpSERmXy15TVVIYVI5NldfVmlzN0syZGtlb2VxVHlQSXhJWUVZM0lSSVpwT3Znd05GSmZxcVVYdVhKamfSAWNBVV95cUxNLU5VdUNqd0ctMWxkN0JUaHpmX3lsbUV6TmJzMTd5UHVEME1UUF95b1hfRzAycTQzd1ZUV0otcUkyY2FoaFhCWVJOYXVCdmdjTEMwRDZWWmR0d2liXzVROEpxMGM?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-015538233a2f",
+      "date": "2026-12-24",
+      "time": "09:51",
+      "added_at": "2026-12-24 10:24",
+      "title": "海力士明年投100億美元押注AI",
+      "summary": "SK海力士明年將投資100億美元押注AI",
+      "rationale": "大筆投資直接強化AI芯片供應，利多產業與股價",
+      "category": "財報與資金流",
+      "score": 1.5,
+      "companies": [
+        "SK海力士"
+      ],
+      "source": "华尔街日报中文网",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNVVhqMUwtNDVSZDhMYlk1M3BmWExMaGxLOW9nRFhzSGxvU1B3bUE3d0hiZ04yUW53aGl0VVJOekdmWlNUQnpHeERDWmZhRlFxU0p3VXJac3F1bTJJalpzR3NvcnVLNHZLVTVGM0lWXy1fM0RoN1FKM0xBVTdXMms0ZG5nbG5jM3pBSGlHczIzeVpXWWZKdWRxN2VkUVNTUkNXQjVmUm5mUDZ5dEVLVmM0SnVEVFdlWGF0eUhONVFYd3pNSl9NdTYzcmw4LXhObFZCczNIYkphODk4ZExtSU93WGs0cEpzYjhBZWJCdGUtRDZnbDg?oc=5",
       "judged_by": "model"
     },
     {
@@ -451,14 +485,15 @@
       "date": "2026-12-23",
       "time": "21:42",
       "added_at": "2026-12-24 10:24",
-      "title": "【即時新聞】訊連爆量鎖漲停衝上71.9元！外資連兩日買超力挺力抗財報利空",
+      "title": "訊連爆量漲停 外資力挺抗財報利空",
       "summary": "【即時新聞】訊連爆量鎖漲停衝上71.9元！外資連兩日買超力挺力抗財報利空",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "rationale": "外資持續買超，市場信心強化，反映AI概念股資金流入與實際表現支持",
       "category": "財報與資金流",
-      "score": 0.7,
+      "score": 1.0,
       "companies": [],
       "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTWtMWTlsZzhJYnAxaTFSRkpfeWtfbm5jYzlZOWNqT0VjOW1wUWFrS1FQREpHQVVRWjJ6Q2FCTUVlUmNIQnI3VGI5cDdGMmdVZE9lcFBJWjBIcHRLNkRWVGdCTU1WcmF6a3FqNmRYSVhhVEZwOXZVaXBoODl2eGM5a2tuY3lMWjAyZktaRVViemM?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTWtMWTlsZzhJYnAxaTFSRkpfeWtfbm5jYzlZOWNqT0VjOW1wUWFrS1FQREpHQVVRWjJ6Q2FCTUVlUmNIQnI3VGI5cDdGMmdVZE9lcFBJWjBIcHRLNkRWVGdCTU1WcmF6a3FqNmRYSVhhVEZwOXZVaXBoODl2eGM5a2tuY3lMWjAyZktaRVViemM?oc=5",
+      "judged_by": "model"
     },
     {
       "id": "rss-6484b741cb86",
@@ -2081,23 +2116,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-34fbd7f62469",
-      "date": "2026-12-22",
-      "time": "15:37",
-      "added_at": "2026-12-23 16:34",
-      "title": "台25大國際品牌價值創新高 華碩居首",
-      "summary": "台灣25大國際品牌總價值170.29億美元創高 華碩蟬聯榜首",
-      "rationale": "華碩蟬聯榜首反映台灣科技品牌強勢，有利AI相關產業信心與投資",
-      "category": "財報與資金流",
-      "score": 0.8,
-      "companies": [
-        "華碩"
-      ],
-      "source": "經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1U0pDcWY1NjA2eW96V3RGT0gteVdfVHRLS1BxTFlja19tU0VQMWdxamZjdGEyYlRvZjJ6VVhvSkFsRzB1NVEydVdrYmJYMGZ2bW9lMkd6cXhZZ9IBX0FVX3lxTE1TU1NhSnE5R0toSmRjZG9keVNOejk2Z2s4WUExSF9mT2ZtenhpNGpjTjFOQXQ3UkpuZERNOEh0dkJwYl9xaFFHWHFQQkQ5ZXZQdk1ueEN5QmoyQldNQVhV?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-3fc51e539356",
       "date": "2026-12-22",
       "time": "09:22",
@@ -2951,21 +2969,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-f7a1b16c45b6",
-      "date": "2026-12-21",
-      "time": "10:51",
-      "added_at": "2026-12-21 19:03",
-      "title": "南韓晶片出口暴增83.5％創新高",
-      "summary": "「晶片一枝獨秀」南韓12月前20天出口飆83.5%創新高！半導體占比衝上49.8%",
-      "rationale": "半導體出口大幅成長，強化AI核心元件供應，利多AI產業與相關股",
-      "category": "重大政治人物與政策",
-      "score": 1.5,
-      "companies": [],
-      "source": "VOCO News",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81WkFSMjh1YXl1dDZaSkMwamxYRDV3ZEtjVG5GMmQyODk3aExxWGJPcHY0N1BhQUR5bzhBSG93UV9hanBwQ1Vzc2hPQlFVOVZESG9pRHVLQUJKZjB6UmlGeGVqWG1jUDlnMnp5M0d4VGd5Ty1JY1JZ?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ptt-24e691b56885",
       "date": "2026-12-21",
       "time": "16:57",
@@ -3342,32 +3345,32 @@
   },
   "market": {
     "gold": {
-      "value": 3643.7,
+      "value": 3648.3,
       "unit": "美元／盎司",
-      "change7d": -0.93,
+      "change7d": -0.8,
       "series": [
         3677.9,
         3635.9,
         3607.3,
         3618.6,
-        3643.7
+        3648.3
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-24 11:22（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-24 12:19（台北時間）。"
     },
     "fx": {
-      "value": 33.065,
+      "value": 33.046,
       "unit": "新台幣／美元",
-      "change7d": -0.1,
+      "change7d": -0.16,
       "series": [
         33.099,
         33.104,
         33.016,
         33.078,
-        33.065
+        33.046
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-24 11:22（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-24 12:19（台北時間）。"
     }
   },
   "sectors": [
@@ -3419,7 +3422,7 @@
     "AI融資風險上升，甲骨文與輝達資金流動性需持續追蹤。",
     "國安基金多次護盤顯示政策支持，台灣科技產業獲穩定性支撐。"
   ],
-  "market_updated_at": "2026-12-24 11:22",
+  "market_updated_at": "2026-12-24 12:19",
   "overview_updated_at": "2026-12-24 11:28",
   "morning_report": {
     "date": "2026-12-24",
@@ -3516,7 +3519,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-24 11:22",
+    "updated_at": "2026-12-24 12:19",
     "date": "2026-12-23",
     "prev_days": 5,
     "history": [
@@ -4004,10 +4007,10 @@
     "verdict": "資金由半導體、電子零組件、電腦週邊流出，轉向通信網路、生技醫療、金融保險；通信網路成交占比升至 10.04%，較前5日平均增加 4.22 個百分點。",
     "source_label": "證交所類股成交量值（12/23 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-24 11:22",
+  "sector_rotation_updated_at": "2026-12-24 12:19",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-24 11:22",
-    "source_label": "12/23 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
+    "updated_at": "2026-12-24 12:19",
+    "source_label": "12/23 盤後成交金額排名（上市，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
         "code": "2330",
@@ -4031,18 +4034,6 @@
         "change": -220.0,
         "chg_pct": -5.9,
         "volume_lots": 8788,
-        "industry": "半導體"
-      },
-      {
-        "code": "3105",
-        "name": "穩懋",
-        "market": "上櫃",
-        "is_etf": false,
-        "value_yi": 222.9,
-        "close": 518.0,
-        "change": -57.0,
-        "chg_pct": -9.91,
-        "volume_lots": 41132,
         "industry": "半導體"
       },
       {
@@ -4118,20 +4109,32 @@
         "industry": "半導體"
       },
       {
-        "code": "3529",
-        "name": "力旺",
-        "market": "上櫃",
+        "code": "3661",
+        "name": "世芯-KY",
+        "market": "上市",
         "is_etf": false,
-        "value_yi": 139.4,
-        "close": 3785.0,
-        "change": -240.0,
-        "chg_pct": -5.96,
-        "volume_lots": 3742,
+        "value_yi": 137.6,
+        "close": 4200.0,
+        "change": -465.0,
+        "chg_pct": -9.97,
+        "volume_lots": 3154,
         "industry": "半導體"
+      },
+      {
+        "code": "2383",
+        "name": "台光電",
+        "market": "上市",
+        "is_etf": false,
+        "value_yi": 137.3,
+        "close": 3090.0,
+        "change": -300.0,
+        "chg_pct": -8.85,
+        "volume_lots": 4314,
+        "industry": "電子零組件"
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-24 11:22",
+  "tw_turnover_updated_at": "2026-12-24 12:19",
   "seen_events": [
     {
       "id": "rss-e77039dc5282",
@@ -4273,26 +4276,26 @@
     },
     {
       "id": "rss-ptt-d79d99395ed9",
-      "k": "美媒查台灣中國900萬頁文件驚見洗",
-      "t": "美媒查台灣、中國 900 萬頁文件！驚見洗",
+      "k": "美媒查台中900萬頁文件惊見洗",
+      "t": "美媒查台中900萬頁文件 惊見洗",
       "d": "2026-12-24"
     },
     {
       "id": "rss-37d6dfecb268",
-      "k": "焦點速報馬斯克傳砸2500億美元買輝達晶片健策漲",
-      "t": "【焦點速報】馬斯克傳砸2500億美元買輝達晶片！健策漲停、廣達卻只漲1%！同是供應鏈差在哪？-起漲K線",
+      "k": "馬斯克傳砸2500億買輝達晶片供應鏈差異顯現",
+      "t": "馬斯克傳砸2500億買輝達晶片 供應鏈差異顯現",
       "d": "2026-12-24"
     },
     {
       "id": "rss-ptt-6aa95dab5b18",
-      "k": "川普改口澄清魏哲家掌握全球近100市場晶片都來自",
-      "t": "川普改口澄清：魏哲家掌握全球近100%市場晶片都來自台灣",
+      "k": "川普澄清台灣掌握近100晶片市場",
+      "t": "川普澄清台灣掌握近100%晶片市場",
       "d": "2026-12-24"
     },
     {
       "id": "rss-4153b1f8455e",
-      "k": "甲骨文可能倒下大賣空貝瑞AI泡沫2027年現形O",
-      "t": "甲骨文可能倒下！大賣空貝瑞：AI泡沫2027年現形 OpenAI若出事恐成災難性愚蠢",
+      "k": "甲骨文可能倒下AI泡沫2027年現形",
+      "t": "甲骨文可能倒下 AI泡沫2027年現形",
       "d": "2026-12-24"
     },
     {
@@ -4303,8 +4306,26 @@
     },
     {
       "id": "rss-b2b2ff6849be",
-      "k": "韭日報20261223眾院全票封堵對中晶片出口A",
-      "t": "韭日報｜2026-12-23：眾院全票封堵對中晶片出口、AI 融資警訊升高，孫正義押 2040 年 46 兆美元商機",
+      "k": "眾院封堵對中晶片出口融資警訊升高",
+      "t": "眾院封堵對中晶片出口 融資警訊升高",
+      "d": "2026-12-24"
+    },
+    {
+      "id": "rss-3e3eb046e0f9",
+      "k": "台積電美國客戶營收占比約七成美國力拚半導體製造自",
+      "t": "台積電美國客戶營收占比約七成，美國力拚半導體製造自主壓力大",
+      "d": "2026-12-24"
+    },
+    {
+      "id": "rss-c4159909e726",
+      "k": "川普一原因想擋國會對中晶片禁令外媒揭殘酷現實否決",
+      "t": "川普一原因想擋國會對中晶片禁令！外媒揭「殘酷現實」：否決也沒用",
+      "d": "2026-12-24"
+    },
+    {
+      "id": "rss-410da05396d5",
+      "k": "輝達Blackwell恐15分鐘後過時川普喊話低",
+      "t": "「輝達Blackwell恐15分鐘後過時」川普喊話低一階晶片可賣大陸- 財經",
       "d": "2026-12-24"
     },
     {
@@ -8913,24 +8934,6 @@
       "id": "rss-ptt-fec3dffb2e21",
       "k": "美光警示NAND需求降溫致股價跳水",
       "t": "美光警示NAND需求降溫致股價跳水",
-      "d": "2026-12-18"
-    },
-    {
-      "id": "rss-82e120600a59",
-      "k": "即時新聞波灣油輪遇襲推升油價大漲4AI熱潮帶動那",
-      "t": "【即時新聞】波灣油輪遇襲推升油價大漲4%，AI熱潮帶動那斯達克(IXIC)撐能源需求-川爺講美股",
-      "d": "2026-12-18"
-    },
-    {
-      "id": "rss-5eaf6f10cf52",
-      "k": "美國劃定AI晶片出口紅線限制轉移",
-      "t": "美國劃定AI晶片出口紅線限制轉移",
-      "d": "2026-12-18"
-    },
-    {
-      "id": "rss-053c2f5275ce",
-      "k": "央行升息房市鬆綁台股漲科技股領軍",
-      "t": "央行升息房市鬆綁台股漲科技股領軍",
       "d": "2026-12-18"
     }
   ]
