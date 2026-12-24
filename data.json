@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 13:19",
+  "updated_at": "2026-12-24 14:09",
   "range": {
     "start": "2026/12/20",
     "end": "2026/12/24"
@@ -14,6 +14,74 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-580f0b247f34",
+      "date": "2026-12-24",
+      "time": "11:37",
+      "added_at": "2026-12-24 14:09",
+      "title": "鴻海等廠商遭外資降評砍股價",
+      "summary": "鴻海、廣達、緯創、技嘉…它為何被降評還砍股價？外資獨鍾「這檔」喊到4字頭，最新目標價一次看",
+      "rationale": "外資降評砍股價反映市場對AI相關廠商信心流失",
+      "category": "財報與資金流",
+      "score": -0.8,
+      "companies": [
+        "鴻海",
+        "廣達",
+        "緯創",
+        "技嘉"
+      ],
+      "source": "今周刊",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM0xueTI5aFFBNUgzLWIzQzBxQ1pPaDRscTZQRVpsdjZpc1E0MklGejYwNk0tZVFSSTEyMVc5X01yT0xoNllfeHNEMW5kTFZkQlA2bUVmR0xXS3lqVThJX1doX3JNT3ZZM2Q5cC1XOGVsU1pYY0RvOTdWRHVDUHFPag?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-023834a3313f",
+      "date": "2026-12-24",
+      "time": "13:45",
+      "added_at": "2026-12-24 14:09",
+      "title": "川普否決晶片法案引AI半導體反擊",
+      "summary": "川普要親手否決晶片法案？AI半導體絕地反擊！油價重挫，黃金觸底反彈！",
+      "rationale": "川普否決晶片法案未經證實，引發政策不確定性，利空AI半導體產業",
+      "category": "重大政治人物與政策",
+      "score": -1.0,
+      "companies": [],
+      "source": "鉅亨號",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBsVHdXWFhrZTFGSlp4M2Y0VG9DR2JHWHVrNEl3OEYxMTNuUEJWZjVPcFlCWVd0Tl9wOVAyUDd5djlhYUFuSnJxaA?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-0d159d47ced9",
+      "date": "2026-12-24",
+      "time": "14:06",
+      "added_at": "2026-12-24 14:09",
+      "title": "台積電漲幅支撐台股收復關卡",
+      "summary": "台積電上漲55元支撐！台股終場大漲769點收復整數關卡-財經焦點情報站",
+      "rationale": "台積電上漲支撐台股，反映AI半導體需求強勁",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [
+        "台積電"
+      ],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQjdhbU1xZGFMdDBUV2F2b1BBZmZZSGVDeFBaanZvUURrcHdHcUd3d2o3UWV5RGZZaGdFYXY3Qk5kc1dFRGo5WV9aUWJybVg3cHFQSE9xY0tIekdjTUhXY3lRUkpacVVpaVRublRZSV9XTThSZnJiMFJ3a3U2cmJ0aGhR?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-53315c7b2f72",
+      "date": "2026-12-24",
+      "time": "11:04",
+      "added_at": "2026-12-24 14:09",
+      "title": "中國團隊攻下JEPA引爆全球AI圈",
+      "summary": "中國團隊攻堅JEPA，引爆全球AI圈 獨家對話360°-JEPA一A",
+      "rationale": "中國團隊攻下JEPA技術，顯示AI技術進展，具利多意義",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [],
+      "source": "PTT股票板",
+      "url": "https://www.pttweb.cc/bbs/Stock/M.1798081457.A.343",
+      "ptt_push": "26",
+      "judged_by": "model"
+    },
     {
       "id": "rss-522370ef372a",
       "date": "2026-12-24",
@@ -2404,21 +2472,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-fda5b860ba7a",
-      "date": "2026-12-22",
-      "time": "20:07",
-      "added_at": "2026-12-22 20:56",
-      "title": "美國晶片管制川普口袋否決成變數",
-      "summary": "美國會祭晶片管制 川普「口袋否決」成變數",
-      "rationale": "晶片管制升級加劇供應鏈風險，未經證實但具政治壓力",
-      "category": "重大政治人物與政策",
-      "score": -1.0,
-      "companies": [],
-      "source": "新唐人亞太電視台",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CVERPVWw3cUg4cnMzQUVLN2lidWJaRWU4Z25pWG1qVXFVbDVkcVkzX1puYTNsb2x0aFRFY2V4TlpRVlBnOEtmNWtvZFB4dk9jei1IanljeVRvQmtkQWtac0doNjk?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ptt-4ba607874ec7",
       "date": "2026-12-22",
       "time": "18:40",
@@ -2483,24 +2536,6 @@
       "source": "鉅亨網",
       "url": "https://news.cnyes.com/news/id/6701181",
       "ptt_push": "37",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-80c3b745978f",
-      "date": "2026-12-22",
-      "time": "17:18",
-      "added_at": "2026-12-22 17:49",
-      "title": "AI安全爭論擴大 OpenAI Anthropic發布新模型",
-      "summary": "AI安全爭論擴大！OpenAI、Anthropic同步發布新一代模型",
-      "rationale": "新模型發布屬技術進展，但安全爭論未明確影響產業擴張，影響有限",
-      "category": "其他",
-      "score": 0.1,
-      "companies": [
-        "Anthropic",
-        "OpenAI"
-      ],
-      "source": "PChome Online 新聞",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWmlkSU5EOHY3VzF0VDFyRFNjUGNFdkRMRjMydjhHZXBSYXczcFUwZVJhVmR4UnRsMjRRa2oxM1UtLVBpRDhJTlcwYjhJX0Ita0t2ZkRNeHhvVDJGa2drVUJETzFKbXFJVXgtNVBVVnBzVXQyb3JOTm9ja1R0R0g3VzRvQ0l5MU94YkhpWg?oc=5",
       "judged_by": "model"
     },
     {
@@ -2704,21 +2739,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-1910c1e661d5",
-      "date": "2026-12-22",
-      "time": "07:55",
-      "added_at": "2026-12-22 12:14",
-      "title": "美債殖利率破5%壓抑市場 升息預期重擊",
-      "summary": "美債殖利率衝破5%壓抑聖誕週行情 聯準會升息預期重擊市場",
-      "rationale": "高利率壓抑投資情緒，利空AI產業資金",
-      "category": "各國金融體系",
-      "score": -1.0,
-      "companies": [],
-      "source": "蕃新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMTFZMNTg4blpRTGtNcGhEVUhLbkRLdnlXUlIwQmR4MHJtM2NBZHMxMmhYZ0k2R25CUVkxTXJ3Vlo2OTBBeFJRWTJYUzV4MTFBZnc?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ptt-464047a4f9ef",
       "date": "2026-12-22",
       "time": "09:18",
@@ -2792,23 +2812,6 @@
       "url": "https://news.cnyes.com/news/id/6701035",
       "ptt_push": "34",
       "judged_by": "muse"
-    },
-    {
-      "id": "rss-b2e7c61c1f01",
-      "date": "2026-12-22",
-      "time": "03:50",
-      "added_at": "2026-12-22 04:11",
-      "title": "OpenAI急推上市引投資人憂慮",
-      "summary": "OpenAI趕著上市、投資人卻盼它別急！兆美元IPO面臨哪三大考驗？",
-      "rationale": "未經證實，市場對IPO考驗尚無實質產業影響",
-      "category": "財報與資金流",
-      "score": 0.1,
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxVEx6Y1FBSGFDVEJiaEdVS3AzdGgweEQ0SFVlbGZ2S1pMeUFkTHFscHZkVElRZFVMRHAwS1N1ZV9DaGpCSkU1Q2kzNHlOZjA?oc=5",
-      "judged_by": "model"
     },
     {
       "id": "rss-ptt-7fe1a62d7315",
@@ -4332,8 +4335,32 @@
     },
     {
       "id": "rss-522370ef372a",
-      "k": "別只拿半導體週期看博通它的真正護城河與兩場新博弈",
-      "t": "別只拿半導體週期看博通：它的真正護城河與兩場新博弈",
+      "k": "博通護城河與兩場新博弈",
+      "t": "博通護城河與兩場新博弈",
+      "d": "2026-12-24"
+    },
+    {
+      "id": "rss-580f0b247f34",
+      "k": "鴻海廣達緯創技嘉它為何被降評還砍股價外資獨鍾這檔",
+      "t": "鴻海、廣達、緯創、技嘉…它為何被降評還砍股價？外資獨鍾「這檔」喊到4字頭，最新目標價一次看",
+      "d": "2026-12-24"
+    },
+    {
+      "id": "rss-023834a3313f",
+      "k": "川普要親手否決晶片法案AI半導體絕地反擊油價重挫",
+      "t": "川普要親手否決晶片法案？AI半導體絕地反擊！油價重挫，黃金觸底反彈！",
+      "d": "2026-12-24"
+    },
+    {
+      "id": "rss-0d159d47ced9",
+      "k": "台積電上漲55元支撐台股終場大漲769點收復整數",
+      "t": "台積電上漲55元支撐！台股終場大漲769點收復整數關卡-財經焦點情報站",
+      "d": "2026-12-24"
+    },
+    {
+      "id": "rss-ptt-53315c7b2f72",
+      "k": "中國團隊攻堅JEPA引爆全球AI圈獨家對話360",
+      "t": "中國團隊攻堅JEPA，引爆全球AI圈 獨家對話360°-JEPA一A",
       "d": "2026-12-24"
     },
     {
@@ -8912,30 +8939,6 @@
       "id": "rss-ptt-b2ef44421dd1",
       "k": "輝達推GPU時租每小時5美元",
       "t": "輝達推GPU時租每小時5美元",
-      "d": "2026-12-18"
-    },
-    {
-      "id": "rss-6764e8e7f14a",
-      "k": "地緣政治影響AI相關資產",
-      "t": "地緣政治影響AI相關資產",
-      "d": "2026-12-18"
-    },
-    {
-      "id": "rss-426e91452d2e",
-      "k": "臺南市高科技廠房智慧營運研討會促進AI與數位轉型",
-      "t": "臺南市高科技廠房智慧營運研討會 促進AI與數位轉型",
-      "d": "2026-12-18"
-    },
-    {
-      "id": "rss-8138a8ee7bbf",
-      "k": "即時新聞健策3653營收暴增104創高這3檔散熱",
-      "t": "【即時新聞】健策(3653)營收暴增104%創高，這「3檔散熱概念股」買盤逆勢卡位！",
-      "d": "2026-12-18"
-    },
-    {
-      "id": "rss-ptt-73a9eec32bbf",
-      "k": "輝達晶片出貨恐卡關美國新規上路經銷5",
-      "t": "輝達晶片出貨恐卡關！美國新規上路 經銷5",
       "d": "2026-12-18"
     }
   ]
