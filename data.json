@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 16:27",
+  "updated_at": "2026-12-24 17:20",
   "range": {
     "start": "2026/12/20",
     "end": "2026/12/24"
@@ -14,6 +14,21 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-974edd2ce7d9",
+      "date": "2026-12-24",
+      "time": "16:47",
+      "added_at": "2026-12-24 17:20",
+      "title": "AI泡沫觀察指標國泰證期看台股2027攻47000點",
+      "summary": "AI 是否泡沫有三大觀察指標！國泰證期逆勢看台股 2027 挑戰 47,000 點 TechNews",
+      "rationale": "提出泡沫觀察指標，未明確證實，屬中性偏利多觀察",
+      "category": "重大政治人物與政策",
+      "score": 0.1,
+      "companies": [],
+      "source": "TechNews 科技新報",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE52a19GYWwtdzlZWTNCRWljekJWZWs5aXp2MktUdnRxbWNqTVR3MmdaR1dzNFdUa002ekNBc0VSbzViU0FYdV90R3VsS0M3bmxHRzAxMk5Yc0dtbHFhUlpwZGtncHE?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-cf6dbdac6d56",
       "date": "2026-12-24",
@@ -32,6 +47,21 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-bb4d96bdc17a",
+      "date": "2026-12-24",
+      "time": "15:10",
+      "added_at": "2026-12-24 16:27",
+      "title": "外資加碼台股 三大法人買超246億",
+      "summary": "台股連假前站回3萬8 外資加碼253億、三大法人買超246.59億元",
+      "rationale": "外資與法人買超顯示市場信心強化，利多AI相關股票",
+      "category": "財報與資金流",
+      "score": 1.0,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YXzg0ckpxd2JNbnNXR2NhcUxMLUw4d2tUbEdFUm9SSHo0Q0x4QTZYYmVLMTU0U0VJNzEwa3lpd3VjMWZDV2JJeWxBVFNHdUU?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-ptt-d72129fbd9ab",
       "date": "2026-12-24",
       "time": "14:55",
@@ -45,21 +75,6 @@
       "source": "PTT股票板",
       "url": "https://www.pttweb.cc/bbs/Stock/M.1798095301.A.FCA",
       "ptt_push": "43",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-bb4d96bdc17a",
-      "date": "2026-12-24",
-      "time": "15:10",
-      "added_at": "2026-12-24 16:27",
-      "title": "外資加碼台股 三大法人買超246億",
-      "summary": "台股連假前站回3萬8 外資加碼253億、三大法人買超246.59億元",
-      "rationale": "外資與法人買超顯示市場信心強化，利多AI相關股票",
-      "category": "財報與資金流",
-      "score": 1.0,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YXzg0ckpxd2JNbnNXR2NhcUxMLUw4d2tUbEdFUm9SSHo0Q0x4QTZYYmVLMTU0U0VJNzEwa3lpd3VjMWZDV2JJeWxBVFNHdUU?oc=5",
       "judged_by": "model"
     },
     {
@@ -2251,23 +2266,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-3049eb2f1bf4",
-      "date": "2026-12-22",
-      "time": "17:02",
-      "added_at": "2026-12-23 11:34",
-      "title": "輝達高點重挫後強彈黃仁勳致歉",
-      "summary": "【即時新聞】輝達(NVDA)自高點重挫40%後強彈！黃仁勳發內部致歉信宣示力挽狂瀾",
-      "rationale": "強彈反映市場對輝達基本面與技術力的重估與信心恢復",
-      "category": "財報與資金流",
-      "score": 0.9,
-      "companies": [
-        "輝達"
-      ],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZ3FXcGpLZjllX0QxMEZPblpIZzJ6NGV1YTdyUEZNTXJoR0dybm5ETmU5U283ZEFhVmNFLS1rNVV4U0ZVdERvVFNxNE5FZnhXQmd1bXZIRkxVbGdIc0oxRUpJNy1KQTFXYXFzV052UFFKZDN2NnZJVVQzdzRCRUNPRlRlM3Q1dUlNbkw5N1dPSWs?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-a2cce402f981",
       "date": "2026-12-22",
       "time": "08:20",
@@ -4380,20 +4378,26 @@
     },
     {
       "id": "rss-cf6dbdac6d56",
-      "k": "美股快訊AI愈來愈能獨立工作輝達的下一波成長機會",
-      "t": "【美股快訊】AI愈來愈能獨立工作，輝達的下一波成長機會來了？-莫紹晉",
+      "k": "AI獨立工作能力提升輝達成長機會來臨",
+      "t": "AI獨立工作能力提升 輝達成長機會來臨",
       "d": "2026-12-24"
     },
     {
       "id": "rss-ptt-d72129fbd9ab",
-      "k": "央行鬆綁房市也沒用台經院劉佩真2027房價難V轉",
-      "t": "央行鬆綁房市也沒用？台經院劉佩真：2027房價難V轉",
+      "k": "房價2027難V轉央行鬆綁無效",
+      "t": "房價2027難V轉 央行鬆綁無效",
       "d": "2026-12-24"
     },
     {
       "id": "rss-bb4d96bdc17a",
-      "k": "台股連假前站回3萬8外資加碼253億三大法人買超",
-      "t": "台股連假前站回3萬8 外資加碼253億、三大法人買超246.59億元",
+      "k": "外資加碼台股三大法人買超246億",
+      "t": "外資加碼台股 三大法人買超246億",
+      "d": "2026-12-24"
+    },
+    {
+      "id": "rss-974edd2ce7d9",
+      "k": "AI是否泡沫有三大觀察指標國泰證期逆勢看台股20",
+      "t": "AI 是否泡沫有三大觀察指標！國泰證期逆勢看台股 2027 挑戰 47,000 點",
       "d": "2026-12-24"
     },
     {
@@ -8936,12 +8940,6 @@
       "id": "rss-153cfa8c35c7",
       "k": "美財長提晶片紅線輝達H200達銷中上限",
       "t": "美財長提晶片紅線 輝達H200達銷中上限",
-      "d": "2026-12-18"
-    },
-    {
-      "id": "rss-67c3881c2709",
-      "k": "JabilAI收入目標達276億美元",
-      "t": "Jabil AI收入目標達276億美元",
       "d": "2026-12-18"
     }
   ]
