@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-26 06:18",
+  "updated_at": "2026-12-26 06:55",
   "range": {
     "start": "2026/12/22",
     "end": "2026/12/26"
   },
-  "headline": "AI政策管制加劇，資金流動分化，台灣科技鏈受地緣與資金風險影響",
+  "headline": "美晶片管制加劇中企追趕，台股受壓；AI資料中心資金風險與全球算力管制成主要變數",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,21 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-37784ccafbca",
+      "date": "2026-12-26",
+      "time": "00:42",
+      "added_at": "2026-12-26 06:55",
+      "title": "AI資安攻擊成2027最大威脅擔憂度55%",
+      "summary": "華爾街示警AI資安攻擊成2027年最大威脅 擔憂度飆升至55% 商傳媒",
+      "rationale": "AI資安攻擊威脅升級，引發產業安全憂慮，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -1.2,
+      "companies": [],
+      "source": "SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxPNWRlcTRWajJFTG44eEJmZFhkS0VqanJCa0ZtcVlKT0h3RHU2Z0tXcWI2WFMtZTh4VnJJWnpVcUxvdWg2ZzN4UEJ0TS1KVHduZ2VxR2Njb1lXS3djbHdsMHZRN2NDS3RLUGJ1c2k3U1lCaS1CREY3Y2hYU1k0dER5MHVObDJmUU02bGJPZHVNcWlMaEg1UU5ZNWJSdGpIMXdrUkd4Y2VVQzBFVlA4QjVzb3Bmd0J4aFZ0YXFPV3NaZU9GNllhVUJxWDJ4ekVXLW1odjdmSmtNdE1Bc0JxNDFKXzJpX1BPM0pub1JuSDdmSURnN1piNm02NjdCdV9KLWpIU2pza2NYUGxaR2JJSi1SOUZaM2dkUXZWRDc0ZnBVN0k3SzZwM0VJODFTQ3QtVlQtN3pPNWF0VEdNdEU3aVFWdEJJekxxRlJldW80R3hPVDg2Zmp6emlLa0N5R2IzaldNVmFaRjRQQlczaUQyeFE?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-ad2a858632ab",
       "date": "2026-12-26",
@@ -245,21 +260,6 @@
       "companies": [],
       "source": "VOCO News",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtZ2Naa2czX1FZbTN2SHFnOHg0WkNhX1MweWV4dzEtOVNBeDRGWDdzNFhxdkhudE84ZUNKLUp5em5tUU5YX0lXYjhfMWozbC11SFl3ZTlNbXhOT1dZcU1TQVZYOUVYS2ZKM05KcmhYMXdWeTZob3J3?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ee3d40b3f655",
-      "date": "2026-12-25",
-      "time": "20:18",
-      "added_at": "2026-12-26 00:42",
-      "title": "AI增長受電力限制隱私成剛需",
-      "summary": "Hack VC 2027 年展望：AI 增長受制於電力，隱私成為剛需，股票代幣化加速",
-      "rationale": "電力限制與隱私需求增加，構成AI發展潛在瓶頸",
-      "category": "AI 資料中心建設",
-      "score": -0.3,
-      "companies": [],
-      "source": "PANews",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNREY1dHBPZGdIa21kYXUzSUROZHlReEhFOGxmNVE5ZHV0T0FCTFIxeUFobUdUTzkwUXptejZ5NU9XSFk4dktJWURsdXBkZ1JiNVJkVE9tWm00UE5nWGlVTXF4N0ZvYWVibl9ZSjhWZEdDdkVXRVpkc2pEUlZCTDA4ejkzQ1ZBZw?oc=5",
       "judged_by": "model"
     },
     {
@@ -3335,12 +3335,12 @@
   ],
   "stance": {
     "tw": {
-      "label": "中性偏空",
-      "text": "美台晶片管制升級與資金斷鏈風險增加，台積電代工調價壓力與供應鏈受制，台灣科技鏈整體承壓。"
+      "label": "利空",
+      "text": "川普簽署晶片管制法案引台股下挫，台積電代工受制，資金鏈緊繃，市場憂慮供應鏈受阻。"
     },
     "us": {
-      "label": "中性偏多",
-      "text": "美推動晶片管制與算力租賃限制，雖增強對中AI競爭，但政策執行效果與市場反應分歧，利多與利空並存。"
+      "label": "利多",
+      "text": "美推算力租賃管制與晶片出口限制，強化AI產業規範，推動輝達主導地位與全球投資重估。"
     }
   },
   "market": {
@@ -3376,54 +3376,54 @@
   "sectors": [
     {
       "name": "輝達",
-      "stance": "中性偏空",
-      "text": "美推算力租賃管制，輝達受影響，市場對主導地位出現空頭押注。"
+      "stance": "偏多",
+      "text": "美推算力租賃管制，輝達主導地位受肯定，AI投資重估帶動市場信心。"
     },
     {
       "name": "台積電",
-      "stance": "中性偏空",
-      "text": "晶片管制升級與資金斷鏈風險，代工調價壓力增加，供應鏈受制。"
+      "stance": "偏空",
+      "text": "美晶片管制加劇，台積電代工受制，資金與政策風險上升。"
     },
     {
       "name": "聯發科／博通",
       "stance": "中性",
-      "text": "無直接政策或財報影響，市場關注度有限，未見明顯動向。"
+      "text": "無直接資金或政策影響，市場關注度有限，未見明顯動向。"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "偏多",
-      "text": "AI數據分析推動智能交易，甲骨文相關技術應用持續擴張。"
+      "text": "AI數據分析推動智能交易，甲骨文雲端與AI整合受市場重視。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "分化",
-      "text": "資金流動受政策與電力限制影響，部分投資者轉向保守策略。"
+      "text": "資料中心資金告急與晶片管制風險，部分基金受壓，部分仍看漲AI成長。"
     },
     {
       "name": "台灣中小型基金",
-      "stance": "中性",
-      "text": "缺乏具體財報或政策支持，市場反應平淡，未見明顯動向。"
+      "stance": "中性偏空",
+      "text": "資金流動受晶片管制與AI泡沫影響，投資信心偏弱。"
     },
     {
       "name": "資安基金／ETF",
-      "stance": "中性偏多",
-      "text": "AI發展加速，資安需求上升，相關投資受關注但無明確政策支撐。"
+      "stance": "中性",
+      "text": "AI資安攻擊風險被提及，但無具體政策或資金動向支撐。"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "市場焦點轉向AI成長，高股息類型受資金分流影響。"
+      "text": "無直接相關事件，市場聚焦成長型AI與半導體，股息議題未受影響。"
     }
   ],
   "watchlist": [
-    "美台晶片管制升級對台灣半導體供應鏈的實際影響與應對策略",
-    "軟銀資料中心資金告急反映AI基建投資風險與資金可得性",
-    "輝達算力租賃管制對全球AI市場與企業部署的實際限制",
-    "台積電代工調價動向與客戶訂單穩定性對台灣科技鏈的影響",
-    "中美AI競爭下，中國企業進展與技術突破的實際進度"
+    "美晶片管制持續加碼，台灣半導體供應鏈受壓，台積電代工風險升溫。",
+    "軟銀資料中心資金告急，AI資料中心投資信心受考驗，需觀察資金動向。",
+    "全球Edge AI市場釋放279億商機，AI應用擴張帶動相關技術與資金投入。",
+    "輝達算力租賃管制生效，影響全球AI部署，需關注產業適應與替代方案。",
+    "川普推動晶片限制法案，中企AI發展受壓，台灣半導體角色受重視。"
   ],
   "market_updated_at": "2026-12-26 06:18",
-  "overview_updated_at": "2026-12-26 05:38",
+  "overview_updated_at": "2026-12-26 06:57",
   "morning_report": {
     "date": "2026-12-25",
     "updated_at": "2026-12-25 07:49",
@@ -4174,8 +4174,14 @@
     },
     {
       "id": "rss-ad2a858632ab",
-      "k": "美AI政策生變台股恐慌性殺盤近尾聲鎖定國安基金護",
-      "t": "美AI政策生變！　台股恐慌性殺盤近尾聲、鎖定國安基金護盤3族群",
+      "k": "美AI政策生變台股恐慌殺盤",
+      "t": "美AI政策生變台股恐慌殺盤",
+      "d": "2026-12-26"
+    },
+    {
+      "id": "rss-37784ccafbca",
+      "k": "華爾街示警AI資安攻擊成2027年最大威脅擔憂度",
+      "t": "華爾街示警AI資安攻擊成2027年最大威脅 擔憂度飆升至55% - 商傳媒",
       "d": "2026-12-26"
     },
     {
