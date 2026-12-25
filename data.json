@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-26 04:57",
+  "updated_at": "2026-12-26 05:35",
   "range": {
     "start": "2026/12/22",
     "end": "2026/12/26"
   },
-  "headline": "美中晶片管制加劇，AI資料中心資金風險上升，市場對半導體供應鏈穩定性存疑",
+  "headline": "AI政策管制加劇，資金流動分化，台灣科技鏈受地緣與資金風險影響",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,21 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-ec7ad1092c2c",
+      "date": "2026-12-26",
+      "time": "04:57",
+      "added_at": "2026-12-26 05:35",
+      "title": "軟銀停資料中心IPO 財務融資變數",
+      "summary": "【即時新聞】軟銀(SFTBY)暫停資料中心部門IPO，5千億美元AI專案融資添變數！-川爺講美股",
+      "rationale": "AI專案融資變數影響投資決策，未經證實",
+      "category": "AI 資料中心建設",
+      "score": 0.1,
+      "companies": [],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRHRZRzZNRVNrVVdBQTdvYS1TaDBDZmxDSWFHUnhfdnNWWmF6RHVMYm1qWUtvZHBoNUsyVTdDSE9WWmd5SmJ0Szc5eFV3RWdHZGVjampZaU5BMkUzTmpJVnYxT1dwaW9vOVBLVXlBOFkyTUhFSW1McUFYTGJUS3dJWWsxTQ?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-b38711695009",
       "date": "2026-12-26",
@@ -107,21 +122,6 @@
       ],
       "source": "CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5DMnZWWFdqemZLeUJDMFBJbFFXdUNmTVBZZkQ0OU56cGtYOGlaRGFnZkRCZ3BxeGZTSHZXLTYweFJXdklqTGFfRmdtcmVHRzdDektQUFVkaG0?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-535ae97d5627",
-      "date": "2026-12-25",
-      "time": "08:24",
-      "added_at": "2026-12-26 03:35",
-      "title": "美八大科技巨頭啟動AI安全評估",
-      "summary": "美八大科技巨頭敲定年底大限 全面啟動外部AI安全評估",
-      "rationale": "強化AI安全規範，可能增加開發成本，但未經證實影響規模",
-      "category": "其他",
-      "score": 0.1,
-      "companies": [],
-      "source": "Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxOM29vYXhNRTZvLUppaEQxdVRKUkZ1MnBFY0U0V0JqanQtYkNlYVlKQlZ3X3NDaGpKLTNqZFhhSGNxZG9TRjFYZ3ZZZjNabEZIOFhsMHdCTVdobTBRRVJFTVZ2RExqLWpRRUNUQ2Z6R1VEbkFkdFppWkRiRmJFeDlxVURfSmxoTm5sTXBLeG5RYWJKckpUbjlFRVRuVGtLMk9BdWhYaGFObHFGQjEtSGhzRFgtemdZV3ZnQ0FEX2JNcGFhaVpKYzNLdW1XZFdhNTZVdHVYSWdodm4tTUxweWk4bWt0TEFPeVNPdTRkNm5EOWwxT2VyRlRPMWFVNXZVLWYwNWltUTdqc0xfVklXWV9OaFQ5M2hmXzlPWDkzTndqR2hrYXNJaFY2d181UGZjMmRGdjAzUngwQVBFbEZPaHFSeWl2WVFNbUo5eEVmQ3pyemg3N1d0MXd0NWU5V01uN1N5anhRNzZFUHZvaGc2eXdxV0wxZw?oc=5",
       "judged_by": "model"
     },
     {
@@ -3336,11 +3336,11 @@
   "stance": {
     "tw": {
       "label": "中性偏空",
-      "text": "美推晶片管制影響台灣AI供應鏈，台積電代工調價風險與資金鏈緊張，短期利空顯現"
+      "text": "美台晶片管制升級與資金斷鏈風險增加，台積電代工調價壓力與供應鏈受制，台灣科技鏈整體承壓。"
     },
     "us": {
-      "label": "中性偏空",
-      "text": "美中晶片管制對峙加劇，出口限制擴張，AI產業擴張受阻，資金流動性面臨壓力"
+      "label": "中性偏多",
+      "text": "美推動晶片管制與算力租賃限制，雖增強對中AI競爭，但政策執行效果與市場反應分歧，利多與利空並存。"
     }
   },
   "market": {
@@ -3377,53 +3377,53 @@
     {
       "name": "輝達",
       "stance": "中性偏空",
-      "text": "晶片管制與算力租賃限制影響其市場擴張，資金流動性受壓"
+      "text": "美推算力租賃管制，輝達受影響，市場對主導地位出現空頭押注。"
     },
     {
       "name": "台積電",
       "stance": "中性偏空",
-      "text": "美管制加劇，代工調價風險與台灣供應鏈受壓，資金流動性受考驗"
+      "text": "晶片管制升級與資金斷鏈風險，代工調價壓力增加，供應鏈受制。"
     },
     {
       "name": "聯發科／博通",
       "stance": "中性",
-      "text": "晶片管制影響中企進展，但無直接產能或訂單衝擊明確證據"
+      "text": "無直接政策或財報影響，市場關注度有限，未見明顯動向。"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "偏多",
-      "text": "AI數據分析推動智能交易，雲端AI需求持續成長"
+      "text": "AI數據分析推動智能交易，甲骨文相關技術應用持續擴張。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "分化",
-      "text": "資料中心資金告急與電力限制，部分投資受挫，但AI成長仍具潛力"
+      "text": "資金流動受政策與電力限制影響，部分投資者轉向保守策略。"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性",
-      "text": "資金流動性受政策與晶片管制影響，缺乏明確成長支撐"
+      "text": "缺乏具體財報或政策支持，市場反應平淡，未見明顯動向。"
     },
     {
       "name": "資安基金／ETF",
       "stance": "中性偏多",
-      "text": "AI股與金融熱點波動，資安需求因AI擴張而提升"
+      "text": "AI發展加速，資安需求上升，相關投資受關注但無明確政策支撐。"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "市場關注晶片管制，但高股息資產未見顯著資金流入"
+      "text": "市場焦點轉向AI成長，高股息類型受資金分流影響。"
     }
   ],
   "watchlist": [
-    "美對台積電晶片管制加碼，影響台灣半導體供應鏈穩定性",
-    "軟銀AI園區融資斷鏈，資料中心投資風險上升",
-    "全球Edge AI市場釋放279億商機，顯示AI應用需求持續",
-    "美推晶片出口限制，中企AI進展受壓，技術追趕受制",
-    "輝達算力租賃管制生效，AI產業擴張面臨成本與供應限制"
+    "美台晶片管制升級對台灣半導體供應鏈的實際影響與應對策略",
+    "軟銀資料中心資金告急反映AI基建投資風險與資金可得性",
+    "輝達算力租賃管制對全球AI市場與企業部署的實際限制",
+    "台積電代工調價動向與客戶訂單穩定性對台灣科技鏈的影響",
+    "中美AI競爭下，中國企業進展與技術突破的實際進度"
   ],
   "market_updated_at": "2026-12-26 04:57",
-  "overview_updated_at": "2026-12-26 04:20",
+  "overview_updated_at": "2026-12-26 05:38",
   "morning_report": {
     "date": "2026-12-25",
     "updated_at": "2026-12-25 07:49",
@@ -4167,6 +4167,12 @@
       "d": "2026-12-26"
     },
     {
+      "id": "rss-ec7ad1092c2c",
+      "k": "即時新聞軟銀SFTBY暫停資料中心部門IPO5千",
+      "t": "【即時新聞】軟銀(SFTBY)暫停資料中心部門IPO，5千億美元AI專案融資添變數！-川爺講美股",
+      "d": "2026-12-26"
+    },
+    {
       "id": "rss-4d23e570a14c",
       "k": "蘋果穩健獲利重奪市值龍頭成AI避風港",
       "t": "蘋果穩健獲利重奪市值龍頭成AI避風港",
@@ -4552,8 +4558,8 @@
     },
     {
       "id": "rss-4b0024a92eab",
-      "k": "3661世芯KY台股個族群分析報告股市爆料同學會",
-      "t": "3661 世芯-KY - 台股個族群分析報告- 股市爆料同學會",
+      "k": "世芯科技台股群組分析報告",
+      "t": "世芯科技台股群組分析報告",
       "d": "2026-12-25"
     },
     {
