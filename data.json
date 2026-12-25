@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-25 09:11",
+  "updated_at": "2026-12-25 10:14",
   "range": {
     "start": "2026/12/21",
     "end": "2026/12/25"
   },
-  "headline": "晶片管制與AI需求拉動半導體成長，台積電領漲，市場資金轉向AI相關科技。",
+  "headline": "AI半導體需求強勁，台積電領漲，輝達受政策與財報影響偏空",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -31,24 +31,6 @@
       "source": "PTT股票板",
       "url": "https://www.pttweb.cc/bbs/Stock/M.1798158250.A.B6C",
       "ptt_push": "4",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ptt-59d645da0905",
-      "date": "2026-12-25",
-      "time": "08:50",
-      "added_at": "2026-12-25 09:10",
-      "title": "川普簽署晶片管制法案擴大監管",
-      "summary": "美國總統川普表示，將批准一項打擊中國取得美國敏感晶片技術的措施，並簽署一項全面改革美國出口管制制度的法案。這項立法源於輝達(NVDA-US) 晶片遭轉運至中國的爭議，將擴大國會對先進晶片出口的權限，要求企業追蹤晶片流向以防止走私，並要求美國盟友進一步收緊對中國出口晶片製造設備的限",
-      "rationale": "擴大出口管制與晶片流向追蹤，增加供應鏈不確定性，但屬政策強化，利多長期產業佈局",
-      "category": "重大政治人物與政策",
-      "score": 0.8,
-      "companies": [
-        "輝達"
-      ],
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6704640",
-      "ptt_push": "5",
       "judged_by": "model"
     },
     {
@@ -177,6 +159,39 @@
       ],
       "source": "CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcnc3NlBwdWtYcDR5QksybGxUaEZVRFRyNjIydXNQaF9Gal93M1k3MlRJdXBCOGxkRUhBdVJWeUJzeHYtbWUteUhUR0dUVTdSZHVlNzdnSzA2ckZIRnhoSzNKT3N2MEN4MzZwZThNT0t2TGk1dUx2YnczUHdDakZsbFItQ2hjRjdYUFJyVmJLMlA?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-659266d7262f",
+      "date": "2026-12-24",
+      "time": "17:10",
+      "added_at": "2026-12-25 10:13",
+      "title": "台股反彈外資買超 奇鋐健策漲停",
+      "summary": "TWA00 加權指數- 12/24｜台股反彈768點收復38000點，奇鋐、健策漲停，外資買超253億 - 股市爆料同學會",
+      "rationale": "AI相關股如奇鋐、健策漲停，反映市場資金流入與正向情緒，未經證實。",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [
+        "奇鋐",
+        "健策"
+      ],
+      "source": "CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOQUtQWnZRNHlZcUNyazREcjJiY3dVMnd2UUMzSjMwLUZfeW9QVGlfTFU4cXBGLTRSdndRSVhPbUxkdVhnSzNfaWxRWkNTaGJMb3B1LWExWFI?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-3d5c0b7577ac",
+      "date": "2026-12-24",
+      "time": "21:04",
+      "added_at": "2026-12-25 10:12",
+      "title": "HBM供需缺口50% 毛利率87% 2027年全數賣光",
+      "summary": "毛利率87%、2027年HBM全數賣光！供需缺口50%，AI戰爭打到記憶體與封裝的物理極限",
+      "rationale": "AI記憶體供應緊張，需求旺盛且毛利率高，顯示產業擴張與利潤強勁",
+      "category": "重大政治人物與政策",
+      "score": 1.5,
+      "companies": [],
+      "source": "vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9YTHdRZHp5TGtyZVc2bXlHa0lJNlVMNEpZNlNLZzRvTk9obUUwcE1IaERyaWtMWmtqLTBUQnBTQ29XbmgwVFFseHhmVkJNeThXVmdLLWdXRm1pak1rTmfSAWNBVV95cUxOTEJ1TVdQVk1jZE1KOTl5Y0ItNk5UemV6MWRBVHBtb3A0TExwZHFxNjJNYzVoaGVuWUNIbjJJd3YtaFRYemg1eXRGVjdaSUZsTjNpaGd6b01iQ3oxRERlcXAtY0U?oc=5",
       "judged_by": "model"
     },
     {
@@ -1468,21 +1483,6 @@
       "companies": [],
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBSSHZlaWVWaXFFQjNabFMwczlVOU1PanlsQi1kdnBjUUJXSk5DRUEtbGVTbUpMWEwtVkRfNllmQ3VmQk5tVUZaSDZyUzI4TEk?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-80312c7b059b",
-      "date": "2026-12-23",
-      "time": "17:11",
-      "added_at": "2026-12-23 19:51",
-      "title": "川普評晶片出口管制影響AI產業",
-      "summary": "川普評晶片出口管制；PCE數據即將公布——市場動向解析 作者 Investing.com Investing.com 香港",
-      "rationale": "川普評論出口管制可能影響晶片供應，未經證實但具政治風險",
-      "category": "統計數據",
-      "score": 0.8,
-      "companies": [],
-      "source": "股市報價& 財經新聞",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uejQwMHBKd0dsa0xIU2JMdk91b0drT1g2dXlpakgtci1aRG81NURidTF5cEZxUnllcFp4Wng4RmZZVHN1N21mSnNGakV4Rkd1RzQ4Mkc2MzZ2YTJranJkclJDdmUwLW1aM0E?oc=5",
       "judged_by": "model"
     },
     {
@@ -3344,12 +3344,12 @@
   ],
   "stance": {
     "tw": {
-      "label": "利多",
-      "text": "台積電表現亮眼帶動台股，外資買超顯著，AI產業資金持續流入台灣科技股。"
+      "label": "中性偏多",
+      "text": "台積電財報亮眼帶動台股反彈，外資買超顯著，AI伺服器轉型成效獲認可。"
     },
     "us": {
-      "label": "中性偏多",
-      "text": "晶片管制政策多變，但AI資料中心需求強勁，美電需求上升，整體產業仍具成長動能。"
+      "label": "中性偏空",
+      "text": "晶片出口管制與政策不確定性衝擊輝達，資金流動受壓，HBM供需缺口雖利多但整體環境偏負。"
     }
   },
   "market": {
@@ -3365,74 +3365,74 @@
         3646.7
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-25 09:11（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-25 10:14（台北時間）。"
     },
     "fx": {
-      "value": 32.981,
+      "value": 32.984,
       "unit": "新台幣／美元",
-      "change7d": -0.37,
+      "change7d": -0.36,
       "series": [
         33.104,
         33.016,
         33.078,
         33.054,
-        32.981
+        32.984
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-25 09:11（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-25 10:14（台北時間）。"
     }
   },
   "sectors": [
     {
       "name": "輝達",
-      "stance": "分化",
-      "text": "財報與資金流衝突，賣空與成長預期並存，市場信心受動盪。"
+      "stance": "偏空",
+      "text": "財報與賣空壓力加劇，市值下跌，輝達醜聞拖累南韓股市，市場信心受挫。"
     },
     {
       "name": "台積電",
       "stance": "偏多",
-      "text": "AI效應帶動營收與台股，美國客戶需求強勁，市值持續上揚。"
+      "text": "AI效應帶動市值暴增，美國客戶營收穩定，台股表現領先。"
     },
     {
       "name": "聯發科／博通",
-      "stance": "中性偏多",
-      "text": "博通獲資金關注，但賣空壓力存在，整體商機仍待觀察。"
+      "stance": "分化",
+      "text": "博通獲資金關注，聯發科無明確動能，財報與資金流動未顯著轉向。"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "中性",
-      "text": "無直接事件支持，AI雲端需求未顯著抬升，影響有限。"
+      "text": "AI資料中心需求上升，但無具體財報或政策支持，影響有限。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "台積電與AI資料中心動能強，資金持續流入台灣科技基金。"
+      "text": "台積電與AI資料中心動能強，資金持續流入台灣科技相關基金。"
     },
     {
       "name": "台灣中小型基金",
-      "stance": "中性",
-      "text": "無具體事件支持，資金流向仍以大型科技股為主。"
+      "stance": "中性偏多",
+      "text": "台股反彈與台積電表現強，中小基金獲利改善，但缺乏系統性動能。"
     },
     {
       "name": "資安基金／ETF",
       "stance": "中性",
-      "text": "無相關政策或事件觸發，資安議題未顯著影響市場。"
+      "text": "無直接事件觸發，資安議題未顯著反映在市場動能中。"
     },
     {
       "name": "高股息基金／ETF",
-      "stance": "中性偏空",
-      "text": "AI熱潮下資金流向成長股，高股息類型受資金拋售影響。"
+      "stance": "中性",
+      "text": "市場聚焦AI成長，高股息配置未受明顯影響，資金流動平穩。"
     }
   ],
   "watchlist": [
-    "台積電美國客戶營收持續成長，反映半導體自主力拚成果。",
-    "輝達財報與賣空訊號矛盾，需觀察後續財報與訂單動態。",
-    "AI資料中心擴張推動電力需求，台灣電力供應壓力需關注。",
-    "晶片管制政策變動頻繁，影響國際供應鏈穩定性。",
-    "外資買超台股，顯示資金對台灣科技產業信心回升。"
+    "台積電美國客戶營收穩定，反映半導體自主政策推動成效。",
+    "輝達財報與賣空壓力持續，需觀察後續市值回穩動能。",
+    "AI資料中心融資創紀錄，顯示資金對AI基礎建設信心強化。",
+    "台股外資買超趨勢持續，顯示資金對台灣科技股仍具興趣。",
+    "HBM供需缺口擴大，可能引發記憶體價格調整與產業再平衡。"
   ],
-  "market_updated_at": "2026-12-25 09:11",
-  "overview_updated_at": "2026-12-25 09:18",
+  "market_updated_at": "2026-12-25 10:14",
+  "overview_updated_at": "2026-12-25 10:17",
   "morning_report": {
     "date": "2026-12-25",
     "updated_at": "2026-12-25 07:49",
@@ -3528,7 +3528,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-25 09:11",
+    "updated_at": "2026-12-25 10:14",
     "date": "2026-12-24",
     "prev_days": 5,
     "history": [
@@ -4016,10 +4016,10 @@
     "verdict": "資金由半導體、電腦週邊、航運流出，轉向通信網路、生技醫療、電子零組件；通信網路成交占比升至 8.23%，較前5日平均增加 1.3 個百分點。",
     "source_label": "證交所類股成交量值（12/24 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-25 09:11",
+  "sector_rotation_updated_at": "2026-12-25 10:14",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-25 09:11",
-    "source_label": "12/24 盤後成交金額排名（上市，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
+    "updated_at": "2026-12-25 10:14",
+    "source_label": "12/24 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
         "code": "2330",
@@ -4031,6 +4031,18 @@
         "change": 55.0,
         "chg_pct": 2.66,
         "volume_lots": 14879,
+        "industry": "半導體"
+      },
+      {
+        "code": "3105",
+        "name": "穩懋",
+        "market": "上櫃",
+        "is_etf": false,
+        "value_yi": 205.3,
+        "close": 537.0,
+        "change": 19.0,
+        "chg_pct": 3.67,
+        "volume_lots": 38866,
         "industry": "半導體"
       },
       {
@@ -4128,22 +4140,10 @@
         "chg_pct": 2.17,
         "volume_lots": 200266,
         "industry": "金融保險"
-      },
-      {
-        "code": "3443",
-        "name": "創意",
-        "market": "上市",
-        "is_etf": false,
-        "value_yi": 108.6,
-        "close": 6445.0,
-        "change": 415.0,
-        "chg_pct": 6.88,
-        "volume_lots": 1713,
-        "industry": "半導體"
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-25 09:11",
+  "tw_turnover_updated_at": "2026-12-25 10:14",
   "seen_events": [
     {
       "id": "rss-4d23e570a14c",
@@ -4189,8 +4189,8 @@
     },
     {
       "id": "rss-ptt-588ddfe023f9",
-      "k": "大賣空本尊押注博通看衰輝達霸主地位預言博通營收將",
-      "t": "「大賣空」本尊押注博通 看衰輝達霸主地位 預言博通營收將高速成長",
+      "k": "賣空者看衰輝達預言博通高速成長",
+      "t": "賣空者看衰輝達 預言博通高速成長",
       "d": "2026-12-25"
     },
     {
@@ -4201,14 +4201,14 @@
     },
     {
       "id": "rss-c9e74346cf60",
-      "k": "半導體業者再添變數川普將簽署晶片出口管制法案",
-      "t": "半導體業者再添變數，川普將簽署晶片出口管制法案",
+      "k": "川普簽署晶片出口管制影響AI產業",
+      "t": "川普簽署晶片出口管制影響AI產業",
       "d": "2026-12-25"
     },
     {
       "id": "rss-7850a933583b",
-      "k": "AI資料中心推升美國用電需求成長至3引爆電網投資",
-      "t": "AI資料中心推升美國用電需求成長至3%，引爆電網投資潮",
+      "k": "AI資料中心推升美電需求至3",
+      "t": "AI資料中心推升美電需求至3%",
       "d": "2026-12-25"
     },
     {
@@ -4659,6 +4659,18 @@
       "id": "rss-547e3f2ceb2d",
       "k": "台股反彈769點0050回2200元",
       "t": "台股反彈769點0050回2200元",
+      "d": "2026-12-24"
+    },
+    {
+      "id": "rss-659266d7262f",
+      "k": "TWA00加權指數1224台股反彈768點收復3",
+      "t": "TWA00 加權指數- 12/24｜台股反彈768點收復38000點，奇鋐、健策漲停，外資買超253億 - 股市爆料同學會",
+      "d": "2026-12-24"
+    },
+    {
+      "id": "rss-3d5c0b7577ac",
+      "k": "毛利率872027年HBM全數賣光供需缺口50A",
+      "t": "毛利率87%、2027年HBM全數賣光！供需缺口50%，AI戰爭打到記憶體與封裝的物理極限",
       "d": "2026-12-24"
     },
     {
