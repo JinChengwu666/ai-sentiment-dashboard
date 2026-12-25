@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 10:14",
+  "updated_at": "2026-12-25 11:03",
   "range": {
     "start": "2026/12/21",
     "end": "2026/12/25"
@@ -14,6 +14,23 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-c8d76e8b4144",
+      "date": "2026-12-25",
+      "time": "10:37",
+      "added_at": "2026-12-25 11:03",
+      "title": "軟銀AI籌資遇阻暫緩IPO",
+      "summary": "軟銀AI開發籌資遇阻SB Energy傳暫緩IPO 輝達千億美元擔保也有條件| 全球財經| 全球",
+      "rationale": "AI開發籌資遇阻且IPO暫緩，顯示資金動能受挫，未經證實",
+      "category": "AI 資料中心建設",
+      "score": -0.6,
+      "companies": [
+        "輝達"
+      ],
+      "source": "UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAwcFNIRUtYUk9idWNvb1RKc1ZPNEZnUVA1WlY3dVFrT3hvSGdMa0pQY0tBMlJqQnk1cmUyN2cwUmloNnoxWUZ6UEROZjNDZWdn?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-ptt-588ddfe023f9",
       "date": "2026-12-25",
@@ -2512,21 +2529,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-4e3dcef1f25b",
-      "date": "2026-12-23",
-      "time": "01:28",
-      "added_at": "2026-12-23 02:50",
-      "title": "中國掌控稀土 美晶片管制受限",
-      "summary": "稀土握在中國手裡 華爾街日報：美晶片管制空間受限",
-      "rationale": "中國稀土優勢限制美晶片管制空間，增加全球供應鏈不確定性",
-      "category": "重大政治人物與政策",
-      "score": -0.8,
-      "companies": [],
-      "source": "世界新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YU0txSzFGQ0oyOWxKXzFxa1N0a0o4QnNBMWpQT1k4QVpCNWJCeHNtdkJQeEdZTl9hQnFLbWVBNHM3UTA0WHk0NmxqSU9JaENpU0JNbFItZnRNdzFpamVDQWJ4ODdONjjSAWdBVV95cUxPWFNLcUsxRkNKMjlsSl8xcWtTdGtKOEJzQTFqUE9ZOEFaQjViQnhzbXZCUHhHWU5fYUJxS21lQTRzN1EwNFh5NDZsaklPSWhDaVNCTWxSLWZ0TXcxaWplQ0FieDg3TjY4?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-32dd415d574c",
       "date": "2026-12-23",
       "time": "00:16",
@@ -4212,6 +4214,12 @@
       "d": "2026-12-25"
     },
     {
+      "id": "rss-c8d76e8b4144",
+      "k": "軟銀AI開發籌資遇阻SBEnergy傳暫緩IPO",
+      "t": "軟銀AI開發籌資遇阻SB Energy傳暫緩IPO 輝達千億美元擔保也有條件| 全球財經| 全球",
+      "d": "2026-12-25"
+    },
+    {
       "id": "rss-e77039dc5282",
       "k": "AI強化老科技價值",
       "t": "AI強化老科技價值",
@@ -4663,14 +4671,14 @@
     },
     {
       "id": "rss-659266d7262f",
-      "k": "TWA00加權指數1224台股反彈768點收復3",
-      "t": "TWA00 加權指數- 12/24｜台股反彈768點收復38000點，奇鋐、健策漲停，外資買超253億 - 股市爆料同學會",
+      "k": "台股反彈外資買超奇鋐健策漲停",
+      "t": "台股反彈外資買超 奇鋐健策漲停",
       "d": "2026-12-24"
     },
     {
       "id": "rss-3d5c0b7577ac",
-      "k": "毛利率872027年HBM全數賣光供需缺口50A",
-      "t": "毛利率87%、2027年HBM全數賣光！供需缺口50%，AI戰爭打到記憶體與封裝的物理極限",
+      "k": "HBM供需缺口50毛利率872027年全數賣光",
+      "t": "HBM供需缺口50% 毛利率87% 2027年全數賣光",
       "d": "2026-12-24"
     },
     {
