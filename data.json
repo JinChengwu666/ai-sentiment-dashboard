@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 17:36",
+  "updated_at": "2026-12-25 18:27",
   "range": {
     "start": "2026/12/21",
     "end": "2026/12/25"
@@ -14,6 +14,38 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-ptt-09127e9dbb11",
+      "date": "2026-12-25",
+      "time": "17:42",
+      "added_at": "2026-12-25 18:26",
+      "title": "ASML爭取中國設備維修許可",
+      "summary": "美國國會近日壓倒性通過《2026年出口管制現代化法案》（ECMA），進一步收緊AI晶片相關設備對中國出口限制，荷蘭半導體設備大廠艾司摩爾（ASML）亦被納入管制範圍。知情人士透露，ASML正計劃遊說美國國會，要求調整法案執行方式，避免影響已經在中國部署的設備及後續維修服務。. E",
+      "rationale": "出口管制升級影響設備維修，加劇中國AI產業供應鏈斷裂，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -1.1,
+      "companies": [],
+      "source": "工商時報",
+      "url": "https://www.ctee.com.tw/news/20261225700066-439901",
+      "ptt_push": "15",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-f9f12307c5d7",
+      "date": "2026-12-25",
+      "time": "17:49",
+      "added_at": "2026-12-25 18:26",
+      "title": "台積電據報擬於2027年調漲先進製程代工價格5%至10%",
+      "summary": "台積電據報擬於2027年調漲先進製程代工價格5%至10%",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "台積電"
+      ],
+      "source": "TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMjY3aFAtS2RfR2hsaFZWSWtmMVlHbDgybVJvMkhLWUQya25MT00wLWxIN2lzbWg2SXBxUGVZdkx1UFpqZmhvZHR1dlA0SHBGTUVTd3RXQjlHX05RQjF5REkzSjN0clR1U3F2UTNzRExiMFdqSldDaWdZQm5GbDBIN2UzZk1DYXh4dXZodWZxTXlrOVkyVHVlSGJTVU9pZ3g4blVtRjdkTjN2dWIxOXNtal9DQXd0Z2lucmJfVHFB?oc=5"
+    },
     {
       "id": "rss-ptt-be8444dde3d3",
       "date": "2026-12-25",
@@ -920,22 +952,6 @@
       "companies": [],
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YXzg0ckpxd2JNbnNXR2NhcUxMLUw4d2tUbEdFUm9SSHo0Q0x4QTZYYmVLMTU0U0VJNzEwa3lpd3VjMWZDV2JJeWxBVFNHdUU?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ptt-d72129fbd9ab",
-      "date": "2026-12-24",
-      "time": "14:55",
-      "added_at": "2026-12-24 16:27",
-      "title": "房價2027難V轉 央行鬆綁無效",
-      "summary": "央行鬆綁房市也沒用？台經院劉佩真：2027房價難V轉",
-      "rationale": "房市議題與AI產業無直接關聯，影響中性",
-      "category": "各國金融體系",
-      "score": 0.0,
-      "companies": [],
-      "source": "PTT股票板",
-      "url": "https://www.pttweb.cc/bbs/Stock/M.1798095301.A.FCA",
-      "ptt_push": "43",
       "judged_by": "model"
     },
     {
@@ -2911,21 +2927,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-69ad5a4d35c2",
-      "date": "2026-12-22",
-      "time": "14:58",
-      "added_at": "2026-12-22 16:05",
-      "title": "美國AI晶片管制經濟部協助因應",
-      "summary": "美國通過AI晶片管制 經濟部適時助業者因應",
-      "rationale": "美國出口管制升級，影響AI晶片供應，未經證實",
-      "category": "重大政治人物與政策",
-      "score": -1.5,
-      "companies": [],
-      "source": "PChome Online 新聞",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOc1piTVJHUTFOallmS0o1MVBSMTdOQXNyWmJQQ2wwMDNtd3l3WFpSUkppMVpNOUpCbVo1cl9sNWhNQUliLS1TYXNDeU9lM1N1UE8xV3N6Vi16V1FHUDZISy1hRzFNZElTSElYbGFxVEExMmJwQV9TS2ZrRGRfSkstSUEyOGNjYU12NlZB?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-f8397ce95bc3",
       "date": "2026-12-22",
       "time": "09:57",
@@ -3376,10 +3377,10 @@
         3646.7
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-25 16:51（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-25 18:27（台北時間）。"
     },
     "fx": {
-      "value": 32.984,
+      "value": 32.983,
       "unit": "新台幣／美元",
       "change7d": -0.36,
       "series": [
@@ -3387,10 +3388,10 @@
         33.016,
         33.078,
         33.054,
-        32.984
+        32.983
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-25 16:51（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-25 18:27（台北時間）。"
     }
   },
   "sectors": [
@@ -3442,7 +3443,7 @@
     "輝達財報延後與市值下跌，反映市場對AI主導地位的不確定性",
     "AI資料中心融資創紀錄，顯示資金持續流入，需關注成本與擴張速度"
   ],
-  "market_updated_at": "2026-12-25 16:51",
+  "market_updated_at": "2026-12-25 18:27",
   "overview_updated_at": "2026-12-25 17:38",
   "morning_report": {
     "date": "2026-12-25",
@@ -3539,7 +3540,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-25 16:51",
+    "updated_at": "2026-12-25 18:27",
     "date": "2026-12-24",
     "prev_days": 5,
     "history": [
@@ -4027,9 +4028,9 @@
     "verdict": "資金由半導體、電腦週邊、航運流出，轉向通信網路、生技醫療、電子零組件；通信網路成交占比升至 8.23%，較前5日平均增加 1.3 個百分點。",
     "source_label": "證交所類股成交量值（12/24 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-25 16:51",
+  "sector_rotation_updated_at": "2026-12-25 18:27",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-25 16:51",
+    "updated_at": "2026-12-25 18:27",
     "source_label": "12/24 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4154,7 +4155,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-25 16:51",
+  "tw_turnover_updated_at": "2026-12-25 18:27",
   "seen_events": [
     {
       "id": "rss-4d23e570a14c",
@@ -4303,7 +4304,7 @@
     {
       "id": "rss-e0e461df7e46",
       "k": "美晶片管制影響台灣AI供應鏈國銀看台股迎雙重支撐",
-      "t": "美晶片管制影響台灣 AI 供應鏈？國銀看台股迎雙重支撐 | 經濟日報",
+      "t": "美晶片管制影響台灣AI供應鏈國銀看台股迎雙重支撐",
       "d": "2026-12-25"
     },
     {
@@ -4350,8 +4351,20 @@
     },
     {
       "id": "rss-ptt-be8444dde3d3",
-      "k": "宣布了郭哲榮曝發雞排珍奶時間看好台股下週V轉挑戰",
-      "t": "宣布了！郭哲榮曝發雞排+珍奶時間　看好台股下週V轉挑戰42K",
+      "k": "郭哲榮曝雞排珍奶時間看好台股挑戰42K",
+      "t": "郭哲榮曝雞排珍奶時間看好台股挑戰42K",
+      "d": "2026-12-25"
+    },
+    {
+      "id": "rss-ptt-09127e9dbb11",
+      "k": "ASML爭取維修中國設備及個案許可",
+      "t": "ASML爭取維修中國設備及個案許可",
+      "d": "2026-12-25"
+    },
+    {
+      "id": "rss-f9f12307c5d7",
+      "k": "台積電據報擬於2027年調漲先進製程代工價格5至",
+      "t": "台積電據報擬於2027年調漲先進製程代工價格5%至10%",
       "d": "2026-12-25"
     },
     {
@@ -8942,18 +8955,6 @@
       "id": "rss-b1356795d0c1",
       "k": "AI衝擊年輕世代就業印度徵才腰斬",
       "t": "AI衝擊年輕世代就業 印度徵才腰斬",
-      "d": "2026-12-19"
-    },
-    {
-      "id": "rss-00aa6bf1e808",
-      "k": "AI通膨壓縮全球債市",
-      "t": "AI通膨壓縮全球債市",
-      "d": "2026-12-19"
-    },
-    {
-      "id": "rss-8aaae95c0f0b",
-      "k": "台廠AI籌資暴增六倍投銀搶貸",
-      "t": "台廠AI籌資暴增六倍投銀搶貸",
       "d": "2026-12-19"
     }
   ]
