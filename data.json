@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-26 02:05",
+  "updated_at": "2026-12-26 02:53",
   "range": {
     "start": "2026/12/22",
     "end": "2026/12/26"
   },
-  "headline": "美加劇晶片管制與AI競爭，台積電受關注，資金流動偏多但電力與供應鏈限制存疑",
+  "headline": "美中晶片管制加劇，AI產業政策與資金流動持續演變",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -48,6 +48,21 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-cd6be29fde04",
+      "date": "2026-12-25",
+      "time": "23:11",
+      "added_at": "2026-12-26 02:53",
+      "title": "美擬推8方聯合防堵中國買晶片",
+      "summary": "[新聞] 防堵中國繞道買晶片！美議員擬推8方聯合- 看板 Stock",
+      "rationale": "軍用需求曝光升高出口管制與政治壓力，未經證實",
+      "category": "財報與資金流",
+      "score": -1.5,
+      "companies": [],
+      "source": "ptt.cc",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9vNXd6SjY3R0tTSlJOVUtJVDFpVk9hLWp2REl2c0wxbGFKaUNoa0VZSC1JekFqSWNkX01rM2lGVVp0WGtua3JTSUdKVGVGaFNPamR1blBUR3VTQUZCRFF4dF9B?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-cb06fae73e3c",
       "date": "2026-12-25",
       "time": "09:40",
@@ -60,21 +75,6 @@
       "companies": [],
       "source": "信報網站",
       "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxOUTdLc1pmTjNYc3BVd3JHUWRFRTFRRkg3dGRHODUwNUJGTFZTaU5wX0p0OU11QnJhOFhEcGpXWHQyMDNWUGZoM1VyVUkzMmVNUldsSURNZC04VHp0Mk5jMEx3eU1UelNTQWdVQklhSW9wT0wzcmZvRURkZlk3T1ZraUFkaDM2MWEzWHMzRXhPUFl0OG5zZHBmWlQwSVU0aV9GR1o3STNncDBZSVhGQ0dGRjdxRWJWbDc1a2JpSzVwaXh2Q3ZrRzZaV3dsRjB0amtkbHQ1WnI3ZkE0SEVFOUN0N0ZYQ3FLMHA0amU5NVo4N2MzTGlaMGNlMHFfRkpEVHdPeTR1bFZhWVhob1lZUU50MWQ2b3B5RmVLc2FWM3FqTWJjMGRDYkVEV01kbmFLWFI1My1XdGtZZEp5bjZpWlpJVGFLNEFGay1WcHZGUlBBVmY3dUZSRi1BX1I3QThBYmRPa1ZTWXpJYjAydGwzV2VV?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-a9132aff603e",
-      "date": "2026-12-25",
-      "time": "13:19",
-      "added_at": "2026-12-26 02:05",
-      "title": "AI強化資安需求加密科技商機",
-      "summary": "AI 越強、資安越重要！加密科技產業迎新商機",
-      "rationale": "AI發展提升資安需求，加密科技迎市場擴張",
-      "category": "其他",
-      "score": 0.8,
-      "companies": [],
-      "source": "經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfU0dzMU5yb1kzV0Mza1ROT0JKM2tJNjk1bnl4RFk3WkotZUZ2eUpieEY1RmhkYzJrdHgwRUZ5dVhOUllxV0tiZUdmZmxLVU5BdDBjamEzN0tJQdIBX0FVX3lxTE1BWXcyeVRwbGNtQVRjcUtTOXdjallUdmhOZnVTX1YweDNCaVZLdHk5TEV4OElhTTRDUnEwVjI0T1BvU1J6U3FQeTc5WG5QYkFTaS1ZaDhfbmptbXZlYlJz?oc=5",
       "judged_by": "model"
     },
     {
@@ -3334,11 +3334,11 @@
   "stance": {
     "tw": {
       "label": "中性偏多",
-      "text": "台積電被強調為關鍵供應鏈，川普表態支持其地位，且中企追趕引發投資關注，技術自主受重視。"
+      "text": "台積電獲川普強調產能來源，台灣AI供應鏈受重視，但美對台晶片管制升級帶來部分風險。"
     },
     "us": {
       "label": "利空",
-      "text": "多項晶片出口管制加劇，尤其針對中國與東南亞，引發供應鏈緊張與產業調整壓力。"
+      "text": "多項晶片出口管制加碼，尤其針對中國與東南亞，引發產業鏈不確定性與成本壓力。"
     }
   },
   "market": {
@@ -3374,28 +3374,28 @@
   "sectors": [
     {
       "name": "輝達",
-      "stance": "中性偏空",
-      "text": "美國算力租賃管制與出口限制影響其市場地位，但Meta押注AI帶動需求。"
+      "stance": "偏多",
+      "text": "美國算力租賃管制與AI投資重估推動需求，主導地位受肯定。"
     },
     {
       "name": "台積電",
       "stance": "偏多",
-      "text": "川普強調其晶片來源，且全球AI競爭加劇，推動代工需求與投資信心。"
+      "text": "川普強調產能來源，台積電代工地位受肯定，2027調價預期帶動信心。"
     },
     {
       "name": "聯發科／博通",
       "stance": "中性",
-      "text": "未見直接政策或財報影響，市場關注度中性，無明顯動向。"
+      "text": "無直接政策或財報支持，市場關注度有限，影響力中性。"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "偏多",
-      "text": "AI數據分析與算力需求上升，推動雲端與AI基礎設施投資。"
+      "text": "AI數據分析與全球市場商機擴張，雲端AI需求持續成長。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "全球AI市場商機釋放，資金重估與技術自主引發投資興趣。"
+      "text": "全球Edge AI市場釋放商機，技術自主與資金重估推動投資意願。"
     },
     {
       "name": "台灣中小型基金",
@@ -3405,23 +3405,23 @@
     {
       "name": "資安基金／ETF",
       "stance": "中性",
-      "text": "AI發展與隱私需求提升，但無明確資安政策或事件推動。"
+      "text": "無直接事件觸發，AI發展與資安需求間關係未明確顯現。"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "無直接相關事件，市場焦點在成長型AI與半導體，股息受動能影響有限。"
+      "text": "市場關注AI資金流動，但高股息類型未受直接影響。"
     }
   ],
   "watchlist": [
-    "川普簽署晶片管制法案後，台積電代工需求與國際訂單變化。",
-    "美對東南亞晶片管制失效，台灣供應鏈受影響程度與應變。",
-    "AI資料中心電力限制與隱私需求，影響軟硬體投資決策。",
-    "輝達算力租賃管制生效後，全球AI訓練成本與市場結構調整。",
-    "中際旭創反駁砍單，2027擴產計畫是否獲得產業認可。"
+    "川普簽署晶片管制法案後，台積電與台灣供應鏈的實際影響程度。",
+    "美對東南亞晶片管制失效，對台灣半導體出口的實際衝擊與調整。",
+    "輝達算力租賃管制生效後，AI資料中心投資與企業採購行為變化。",
+    "中際旭創反駁砍單並宣布續擴產，對台灣中端半導體廠商的信號意義。",
+    "全球Edge AI市場商機釋放，對台灣AI應用與產業落地的推動力。"
   ],
   "market_updated_at": "2026-12-26 02:05",
-  "overview_updated_at": "2026-12-26 01:26",
+  "overview_updated_at": "2026-12-26 02:56",
   "morning_report": {
     "date": "2026-12-25",
     "updated_at": "2026-12-25 07:49",
@@ -4502,8 +4502,8 @@
     },
     {
       "id": "rss-cb06fae73e3c",
-      "k": "特朗普AI晶片法案恐損美經濟特朗普20時代政經動",
-      "t": "特朗普：AI晶片法案恐損美經濟 特朗普2.0時代政經動向 - 專題",
+      "k": "特朗普批AI晶片法案損美經濟",
+      "t": "特朗普批AI晶片法案損美經濟",
       "d": "2026-12-25"
     },
     {
@@ -4514,8 +4514,14 @@
     },
     {
       "id": "rss-1270af2a5ac9",
-      "k": "台灣經濟部公布生成式AI著作權指引籲業者建過濾機",
-      "t": "台灣經濟部公布生成式AI著作權指引 籲業者建過濾機制、用戶留紀錄",
+      "k": "台灣訂立生成式AI著作權過濾規範",
+      "t": "台灣訂立生成式AI著作權過濾規範",
+      "d": "2026-12-25"
+    },
+    {
+      "id": "rss-cd6be29fde04",
+      "k": "新聞防堵中國繞道買晶片美議員擬推8方聯合看板St",
+      "t": "[新聞] 防堵中國繞道買晶片！美議員擬推8方聯合- 看板 Stock",
       "d": "2026-12-25"
     },
     {
