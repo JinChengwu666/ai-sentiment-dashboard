@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 02:53",
+  "updated_at": "2026-12-26 03:36",
   "range": {
     "start": "2026/12/22",
     "end": "2026/12/26"
@@ -48,18 +48,18 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-cd6be29fde04",
+      "id": "rss-535ae97d5627",
       "date": "2026-12-25",
-      "time": "23:11",
-      "added_at": "2026-12-26 02:53",
-      "title": "美擬推8方聯合防堵中國買晶片",
-      "summary": "[新聞] 防堵中國繞道買晶片！美議員擬推8方聯合- 看板 Stock",
-      "rationale": "軍用需求曝光升高出口管制與政治壓力，未經證實",
-      "category": "財報與資金流",
-      "score": -1.5,
+      "time": "08:24",
+      "added_at": "2026-12-26 03:35",
+      "title": "美八大科技巨頭啟動AI安全評估",
+      "summary": "美八大科技巨頭敲定年底大限 全面啟動外部AI安全評估",
+      "rationale": "強化AI安全規範，可能增加開發成本，但未經證實影響規模",
+      "category": "其他",
+      "score": 0.1,
       "companies": [],
-      "source": "ptt.cc",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9vNXd6SjY3R0tTSlJOVUtJVDFpVk9hLWp2REl2c0wxbGFKaUNoa0VZSC1JekFqSWNkX01rM2lGVVp0WGtua3JTSUdKVGVGaFNPamR1blBUR3VTQUZCRFF4dF9B?oc=5",
+      "source": "Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxOM29vYXhNRTZvLUppaEQxdVRKUkZ1MnBFY0U0V0JqanQtYkNlYVlKQlZ3X3NDaGpKLTNqZFhhSGNxZG9TRjFYZ3ZZZjNabEZIOFhsMHdCTVdobTBRRVJFTVZ2RExqLWpRRUNUQ2Z6R1VEbkFkdFppWkRiRmJFeDlxVURfSmxoTm5sTXBLeG5RYWJKckpUbjlFRVRuVGtLMk9BdWhYaGFObHFGQjEtSGhzRFgtemdZV3ZnQ0FEX2JNcGFhaVpKYzNLdW1XZFdhNTZVdHVYSWdodm4tTUxweWk4bWt0TEFPeVNPdTRkNm5EOWwxT2VyRlRPMWFVNXZVLWYwNWltUTdqc0xfVklXWV9OaFQ5M2hmXzlPWDkzTndqR2hrYXNJaFY2d181UGZjMmRGdjAzUngwQVBFbEZPaHFSeWl2WVFNbUo5eEVmQ3pyemg3N1d0MXd0NWU5V01uN1N5anhRNzZFUHZvaGc2eXdxV0wxZw?oc=5",
       "judged_by": "model"
     },
     {
@@ -3354,10 +3354,10 @@
         3646.7
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-26 02:05（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-26 03:36（台北時間）。"
     },
     "fx": {
-      "value": 32.986,
+      "value": 32.984,
       "unit": "新台幣／美元",
       "change7d": -0.36,
       "series": [
@@ -3365,10 +3365,10 @@
         33.016,
         33.078,
         33.054,
-        32.986
+        32.984
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-26 02:05（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-26 03:36（台北時間）。"
     }
   },
   "sectors": [
@@ -3420,7 +3420,7 @@
     "中際旭創反駁砍單並宣布續擴產，對台灣中端半導體廠商的信號意義。",
     "全球Edge AI市場商機釋放，對台灣AI應用與產業落地的推動力。"
   ],
-  "market_updated_at": "2026-12-26 02:05",
+  "market_updated_at": "2026-12-26 03:36",
   "overview_updated_at": "2026-12-26 02:56",
   "morning_report": {
     "date": "2026-12-25",
@@ -3517,7 +3517,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-26 02:05",
+    "updated_at": "2026-12-26 03:36",
     "date": "2026-12-24",
     "prev_days": 5,
     "history": [
@@ -4005,9 +4005,9 @@
     "verdict": "資金由半導體、電腦週邊、航運流出，轉向通信網路、生技醫療、電子零組件；通信網路成交占比升至 8.23%，較前5日平均增加 1.3 個百分點。",
     "source_label": "證交所類股成交量值（12/24 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-26 02:05",
+  "sector_rotation_updated_at": "2026-12-26 03:36",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-26 02:05",
+    "updated_at": "2026-12-26 03:36",
     "source_label": "12/24 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4132,7 +4132,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-26 02:05",
+  "tw_turnover_updated_at": "2026-12-26 03:36",
   "seen_events": [
     {
       "id": "rss-ptt-ed3e0a3a7ef2",
@@ -4522,6 +4522,12 @@
       "id": "rss-cd6be29fde04",
       "k": "新聞防堵中國繞道買晶片美議員擬推8方聯合看板St",
       "t": "[新聞] 防堵中國繞道買晶片！美議員擬推8方聯合- 看板 Stock",
+      "d": "2026-12-25"
+    },
+    {
+      "id": "rss-535ae97d5627",
+      "k": "美八大科技巨頭敲定年底大限全面啟動外部AI安全評",
+      "t": "美八大科技巨頭敲定年底大限 全面啟動外部AI安全評估",
       "d": "2026-12-25"
     },
     {
