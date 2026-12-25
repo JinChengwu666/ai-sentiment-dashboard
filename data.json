@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 06:55",
+  "updated_at": "2026-12-26 07:33",
   "range": {
     "start": "2026/12/22",
     "end": "2026/12/26"
@@ -14,6 +14,23 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-2e47fd25ac1e",
+      "date": "2026-12-26",
+      "time": "07:12",
+      "added_at": "2026-12-26 07:32",
+      "title": "輝達股價回檔歷史漲幅僅五成",
+      "summary": "輝達距高點回檔40% 歷史數據揭財報後股價上漲機率僅五成 商傳媒",
+      "rationale": "股價回檔反映市場擔憂財報後表現，未經證實",
+      "category": "財報與資金流",
+      "score": -0.5,
+      "companies": [
+        "輝達"
+      ],
+      "source": "SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxPeENzUlZ1TUxxR2FGellWTEdXVExjaS1NWlZ5cDdGMVdVMng0ZF92VFhvMkhVY1NhLV9xSTJFYmhid3RBOW9mODRpUHhBT3V3ZkhGUURvOHhrSmtRUkJSaGQydGZ4TjRLdEY5QzFfWkxRSVBQQTd0emZUa0VTeTlPQjBxMWIyaFM3NFFSQWtESzQ2UlQxMzBwQU1NNjlPX3lXT21uVE5DNDZ0UFhYU2Uwc1AtdlN3dk9IdzlsX1JMOUZaYmJCUkpPV2k5NGwyV3JPUHNDc29lYXdaODlkN24xTFVfMWwtVFNNZ2pmYmFRRndPc2tlU0JMUEd2V0lxQjhZVWtRODJERmRKRlBIZGx5OG1vQm5LMjJMY0Y3OGZRajdmMUxxU3A5SGRJWUpkSDB1UlRMMmppLUN0YTVHaUNZOUFUSmhsaEVGcXhnMUVZLVdlUy1Ed0NhQ0tlUVhGOHdKNnFaMmNZX1BOOVl3NW1mS2ZFLVdTbnE0T0h5MHQwV2pFUndoaWtVNUdB?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-37784ccafbca",
       "date": "2026-12-26",
@@ -245,21 +262,6 @@
       "companies": [],
       "source": "vocus.cc",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vQk0yQ1RuMWh1MXdlNHVCYUZRVFNGc0swWnVPUHBxN0F6Q3JzbWRSQVFHajhVY09UYWdKNUZoZWJqZnNGNEFKdkFLcGNlNEZJeWZYcjZ0TUR0YXoycGfSAWNBVV95cUxPNXhQanlqS2RaSEx1c2diWWx1Q0M3X2tVcjljNEhLXzRUR04xcXA4Yml4Qjk4d2JuRWx5c1ZvZWtWSk1HRjQ5eWw5blRkRjBJakdZeGNYazlhQmwtYzhZWVI0cm8?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-08f1ec04f99e",
-      "date": "2026-12-25",
-      "time": "14:45",
-      "added_at": "2026-12-26 00:42",
-      "title": "美股展望分歧 標普目標最高9000點",
-      "summary": "華爾街2027美股展望分歧近30% 標普500目標最高9000點",
-      "rationale": "美股目標高點反映市場對科技股包括AI的樂觀預期",
-      "category": "各國金融體系",
-      "score": 0.5,
-      "companies": [],
-      "source": "VOCO News",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtZ2Naa2czX1FZbTN2SHFnOHg0WkNhX1MweWV4dzEtOVNBeDRGWDdzNFhxdkhudE84ZUNKLUp5em5tUU5YX0lXYjhfMWozbC11SFl3ZTlNbXhOT1dZcU1TQVZYOUVYS2ZKM05KcmhYMXdWeTZob3J3?oc=5",
       "judged_by": "model"
     },
     {
@@ -3356,7 +3358,7 @@
         3646.7
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-26 06:18（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-26 07:33（台北時間）。"
     },
     "fx": {
       "value": 32.983,
@@ -3370,7 +3372,7 @@
         32.983
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-26 06:18（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-26 07:33（台北時間）。"
     }
   },
   "sectors": [
@@ -3422,7 +3424,7 @@
     "輝達算力租賃管制生效，影響全球AI部署，需關注產業適應與替代方案。",
     "川普推動晶片限制法案，中企AI發展受壓，台灣半導體角色受重視。"
   ],
-  "market_updated_at": "2026-12-26 06:18",
+  "market_updated_at": "2026-12-26 07:33",
   "overview_updated_at": "2026-12-26 06:57",
   "morning_report": {
     "date": "2026-12-25",
@@ -3519,7 +3521,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-26 06:18",
+    "updated_at": "2026-12-26 07:33",
     "date": "2026-12-24",
     "prev_days": 5,
     "history": [
@@ -4007,9 +4009,9 @@
     "verdict": "資金由半導體、電腦週邊、航運流出，轉向通信網路、生技醫療、電子零組件；通信網路成交占比升至 8.23%，較前5日平均增加 1.3 個百分點。",
     "source_label": "證交所類股成交量值（12/24 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-26 06:18",
+  "sector_rotation_updated_at": "2026-12-26 07:33",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-26 06:18",
+    "updated_at": "2026-12-26 07:33",
     "source_label": "12/24 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4134,7 +4136,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-26 06:18",
+  "tw_turnover_updated_at": "2026-12-26 07:33",
   "seen_events": [
     {
       "id": "rss-ptt-ed3e0a3a7ef2",
@@ -4180,8 +4182,14 @@
     },
     {
       "id": "rss-37784ccafbca",
-      "k": "華爾街示警AI資安攻擊成2027年最大威脅擔憂度",
-      "t": "華爾街示警AI資安攻擊成2027年最大威脅 擔憂度飆升至55% - 商傳媒",
+      "k": "AI資安攻擊成2027最大威脅擔憂度55",
+      "t": "AI資安攻擊成2027最大威脅擔憂度55%",
+      "d": "2026-12-26"
+    },
+    {
+      "id": "rss-2e47fd25ac1e",
+      "k": "輝達距高點回檔40歷史數據揭財報後股價上漲機率僅",
+      "t": "輝達距高點回檔40% 歷史數據揭財報後股價上漲機率僅五成 - 商傳媒",
       "d": "2026-12-26"
     },
     {
