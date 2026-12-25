@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-25 19:58",
+  "updated_at": "2026-12-25 20:48",
   "range": {
     "start": "2026/12/21",
     "end": "2026/12/25"
   },
-  "headline": "AI產業政策與技術競爭加劇，台積電與博通獲利強勁，但晶片管制與資金流動帶來部分風險。",
+  "headline": "美中AI管制加劇，台積電與博通獲利強勁，半導體供應鏈受壓但技術進展穩健",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,53 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-ec5637972a5c",
+      "date": "2026-12-25",
+      "time": "20:40",
+      "added_at": "2026-12-25 20:48",
+      "title": "俄版星鏈投入戰場 美提案封殺供應鏈",
+      "summary": "俄版星鏈系統投入侵烏戰場 美國會提案跨國封殺供應鏈 商傳媒",
+      "rationale": "軍用需求曝光升高出口管制與政治壓力，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -1.5,
+      "companies": [],
+      "source": "SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNQllJcnJHWlpxdE9iVGlzUTNjaldGaE40MF9PU1BEM3BRNjd2cEh0TUh4VWJTTHFwR09ocHR0RG1PbFBXT0Qtc05raTlPNHlrNFUySHk2elcxQ1MwU3BGTXVtdzNwYWhnOXpEM3FCdjFoZ3QyOGU2ZVFiVzJCRzNMMlh3X1VtTDNxSWh4SEQyM0pwVlM2ck5IR2NPcTdXa01NZHJWZElvZXVlbHkwWjlvdEZaSW1mYzlxVnA1TW1PZUlxUkJyM2NpT0JKVzMybEVrSy1pdW9lR2ZnWXQyWHdwQVNuZ2h0angxRHduLTQ4ZlJ2SkJOT01QUXc3bzFabUdtbUt4b0FuNURFU2FwbEx5NDBOQVd3WWpOZUl4T3NtZDJHU0pNa1pQYVlPbGFzZXA3QV8tUDROMXYweHR6UGw1VEFxRXRVR3Y2Y0xqRkdGUDd4cUFaRWU5Zm9yNmk0Ul9ucWRJVUdjakVfMEZiMVVLRThrOHAtRkpjV3QxNUtaVFA2czUtU0Fz?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-6208e5ea374a",
+      "date": "2026-12-25",
+      "time": "20:10",
+      "added_at": "2026-12-25 20:48",
+      "title": "川普簽署晶片限制法案收緊中國AI管道",
+      "summary": "川普改口將簽署晶片限制法案！收緊中國AI晶片取得管道、曾憂引發美中貿易戰",
+      "rationale": "收緊中國AI晶片取得管道，增加供應鏈風險，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -2.0,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDaFdQczFid1ZZNkthTDZ3MW8wU1Jub3ZHZ2lEeFhheTV5V0g1TU1PX0FWaGlvcXNvMFFtZ3Q5djV6cFd0eFNXSnptQmc0Y1E?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-4e2b449d4da9",
+      "date": "2026-12-25",
+      "time": "14:15",
+      "added_at": "2026-12-25 20:48",
+      "title": "Meta千億押注AI 市場看漲破千元",
+      "summary": "Meta豪砸千億美元押注AI 選擇權市場看好長期漲破千元 商傳媒",
+      "rationale": "Meta大筆投入AI顯示產業信心，長期看漲反映市場對AI技術發展與應用的樂觀預期，未經證實。",
+      "category": "重大政治人物與政策",
+      "score": 1.1,
+      "companies": [
+        "Meta"
+      ],
+      "source": "SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQWXZnNEJqQUlOWVVWMkVhTjFLc2V4a1FkNmlsVlBDMUVRTUNYemZBc19PQzVacTQ4ZjV2MElpQkhVaXVWYjlRNm1id1Q1T3J5anRYZXRQa3htVTZFeEF6X1pWNFduczBqZjJ2eFlaZGszbC1NNjBuSEpHODdmMUJtTnRaeHR3dUJZWkpJMVlZbUsxYVNXRTg2YUxieHZFOXM3SWMySktiX1Ftc21XM2pDcnZKZVNOajg2aml1LS1VNVp6OEVuTEpfQ2lYVTR1ZDlxVzlTNEhGbTZvVkRaOF9DcFVpcENjS2VRZGQzR3pYQVlsNjl0TnBTTlF6a2NIeEtISVdDX2JXcG1IbmJXSGFWLXRNWW1nWm5XRFY5TC1aUkh3RVJlOEVKR2RGVkMxcEl2V1psOFhnbHlIa3FiZ3RNc1pvTERHVHc1LWlNUFNvQk5hSnpiV1ZFcDdxc1U0TWNJX0tsU3ltMA?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-f84953a9b5af",
       "date": "2026-12-25",
@@ -2181,21 +2228,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-4bf7acdaf569",
-      "date": "2026-12-23",
-      "time": "11:15",
-      "added_at": "2026-12-23 14:20",
-      "title": "晶片管制連累台股跌超千點",
-      "summary": "[新聞] 晶片管制連累台股跌超千點撐盤王者曝- 看板 Stock",
-      "rationale": "市場反應強烈，顯示產業受出口管制衝擊嚴重",
-      "category": "財報與資金流",
-      "score": -1.0,
-      "companies": [],
-      "source": "ptt.cc",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE43UkJwUDBHZTY3b1l5ODhlb3dGX1oyS0tjR0FJUXVvWEs0TlZVMk1adUtNREtkVU9qd0F3YjZhZkdVTEVmNUt1cHR6dW42dlFaQ1c5bFo1S0RZREt1WDhDX1F3?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-55f107ef2700",
       "date": "2026-12-23",
       "time": "13:03",
@@ -2325,21 +2357,6 @@
       "companies": [],
       "source": "TVBS新聞",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55a1Nja193dXNFcWdrbi1sQW42R1hzbS1fNDFYU0dYMHdFR3FfSHoyMDNxdjkwRV95TVNjWTd1QkR3Uk9zZTZjUE8yU3BEaEU?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-b76dde97c8a4",
-      "date": "2026-12-23",
-      "time": "09:17",
-      "added_at": "2026-12-23 10:48",
-      "title": "川普未點頭 晶片管制法案衝擊半導體股",
-      "summary": "川普尚未點頭！晶片管制法案衝擊台日半導體股、韓股逆勢漲2%",
-      "rationale": "晶片管制法案引發市場擔憂，雖韓股逆勢漲，但政策風險升高，屬利空",
-      "category": "重大政治人物與政策",
-      "score": -1.0,
-      "companies": [],
-      "source": "Newtalk新聞",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVbWNMVXZkUGJDV2pkbkduSnNyWERpQWZCc1RlUHR6REhGN0JqVVo3b0p3NkpGd3BoSEVienRYa21EZUw3ZWE5TGs0elNIaWlrcWJFTV9QMDltcE0?oc=5",
       "judged_by": "model"
     },
     {
@@ -2514,21 +2531,6 @@
       ],
       "source": "FTNN 新聞網",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5BVFN1NzNIUDRsMHI5N3VkTmtFWDcxSEZzLXJxZUM3TEtiTXdUYWJrX3N6Z2pFMkNtb1lzaE54N3R2NDJ3Q2ZBa201MA?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-46fa816ec04c",
-      "date": "2026-12-23",
-      "time": "07:47",
-      "added_at": "2026-12-23 07:54",
-      "title": "川普質疑晶片出口管制法案警告晶片股恐大跌",
-      "summary": "川普質疑晶片出口管制法案！警告晶片股恐大跌 未承諾簽署",
-      "rationale": "川普質疑出口管制法案且未承諾簽署，引發晶片股利空擔憂，未經證實",
-      "category": "重大政治人物與政策",
-      "score": -1.0,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oekhxT015cWFQUWVtRUVsSE5UVDhPVmJFOEZ6UWRINmxzblZkTmF6MndoS045NEZoTmFMeXg5amp3cGtQWXNHN0pSU0VnRTA?oc=5",
       "judged_by": "model"
     },
     {
@@ -3359,11 +3361,11 @@
   "stance": {
     "tw": {
       "label": "利多",
-      "text": "台積電AI效應帶動市值上漲，博通與三星合作擴張AI市場，台灣科技基金受惠於半導體成長。"
+      "text": "台積電AI效應帶動台股上漲，博通與三星合作擴張市場，台灣科技企業獲利表現亮眼"
     },
     "us": {
-      "label": "中性偏多",
-      "text": "美國晶片管制政策頻繁，影響供應鏈，但算力租賃與AI基礎設施需求上升，技術競爭持續。"
+      "label": "中性偏空",
+      "text": "美國晶片管制政策頻繁升級，影響出口與供應鏈，但AI投資與算力需求仍顯著"
     }
   },
   "market": {
@@ -3400,53 +3402,53 @@
     {
       "name": "輝達",
       "stance": "中性偏空",
-      "text": "晶片管制與賣空壓力增加，市值下挫，但AI熱潮仍維持需求。"
+      "text": "美國管制與賣空壓力增加，但算力租賃與市場需求仍存"
     },
     {
       "name": "台積電",
       "stance": "偏多",
-      "text": "AI效應帶動營收與市值成長，代工價調漲預期強化利潤展望。"
+      "text": "AI效應帶動營收與台股上漲，代工需求穩健"
     },
     {
       "name": "聯發科／博通",
       "stance": "偏多",
-      "text": "博通攜手三星攻佔AI市場，聯發科受惠於AI擴張與高成長訂單。"
+      "text": "博通攜手三星攻佔AI市場，聯發科受惠於AI擴張需求"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "中性",
-      "text": "AI監管示警與算力需求變化，缺乏明確利多支撐。"
+      "text": "AI發展受監管影響，雲端與資料中心需求未明顯轉強"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "台積電與博通表現強勁，台灣科技基金受AI產業成長帶動。"
+      "text": "台積電與博通表現強勁，AI相關基金獲利受動力支持"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性偏多",
-      "text": "台股受惠於半導體成長，但資金流動與政策風險仍存。"
+      "text": "部分企業如緯穎營收成長，反映產業基本面改善"
     },
     {
       "name": "資安基金／ETF",
       "stance": "中性",
-      "text": "無直接事件支持，未見資安相關政策或資金動向。"
+      "text": "無直接事件支持，資安需求未顯著提升"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "無相關財報或政策影響，市場關注點集中於成長型科技股。"
+      "text": "市場關注AI投資，高股息配置未受明顯影響"
     }
   ],
   "watchlist": [
-    "台積電AI代工效應持續強化，2027年調價預期仍具影響力。",
-    "博通與三星合作擴張AI封裝市場，可能改變半導體競爭格局。",
-    "美國晶片管制政策頻繁，對台灣供應鏈影響仍需觀察。",
-    "AI資料中心推升電力需求，反映產業擴張與基礎設施壓力。",
-    "資金流動受制於算力合同泡湯與融資受阻，投資者風險偏好下降。"
+    "台積電AI代工需求持續擴張，帶動台灣科技產業成長",
+    "博通與三星合作攻佔AI封裝市場，技術競爭加劇",
+    "美國晶片管制政策持續升級，影響全球供應鏈穩定性",
+    "AI資料中心推升電力需求，反映產業擴張動能",
+    "輝達受算力租賃與賣空壓力影響，市場地位面臨考驗"
   ],
   "market_updated_at": "2026-12-25 19:58",
-  "overview_updated_at": "2026-12-25 19:17",
+  "overview_updated_at": "2026-12-25 20:53",
   "morning_report": {
     "date": "2026-12-25",
     "updated_at": "2026-12-25 07:49",
@@ -4383,14 +4385,32 @@
     },
     {
       "id": "rss-f84953a9b5af",
-      "k": "新聞川普將簽晶片管制法案稱許多細節由總看板Sto",
-      "t": "[新聞] 川普將簽晶片管制法案！稱許多細節由總- 看板 Stock",
+      "k": "川普簽晶片管制法案引出口管制升級",
+      "t": "川普簽晶片管制法案引出口管制升級",
       "d": "2026-12-25"
     },
     {
       "id": "rss-ptt-d19dee7e4526",
-      "k": "分析兩大因素衝擊中國AI產業深陷陰霾",
-      "t": "分析：兩大因素衝擊 中國AI產業深陷陰霾",
+      "k": "中美AI競爭加劇出口管制壓縮中國進展",
+      "t": "中美AI競爭加劇出口管制壓縮中國進展",
+      "d": "2026-12-25"
+    },
+    {
+      "id": "rss-ec5637972a5c",
+      "k": "俄版星鏈系統投入侵烏戰場美國會提案跨國封殺供應鏈",
+      "t": "俄版星鏈系統投入侵烏戰場 美國會提案跨國封殺供應鏈 - 商傳媒",
+      "d": "2026-12-25"
+    },
+    {
+      "id": "rss-6208e5ea374a",
+      "k": "川普改口將簽署晶片限制法案收緊中國AI晶片取得管",
+      "t": "川普改口將簽署晶片限制法案！收緊中國AI晶片取得管道、曾憂引發美中貿易戰",
+      "d": "2026-12-25"
+    },
+    {
+      "id": "rss-4e2b449d4da9",
+      "k": "Meta豪砸千億美元押注AI選擇權市場看好長期漲",
+      "t": "Meta豪砸千億美元押注AI 選擇權市場看好長期漲破千元 - 商傳媒",
       "d": "2026-12-25"
     },
     {
@@ -8939,24 +8959,6 @@
       "id": "rss-2b4523cb729c",
       "k": "全球債市動盪威脅AI產業資金",
       "t": "全球債市動盪威脅AI產業資金",
-      "d": "2026-12-19"
-    },
-    {
-      "id": "rss-26d80f6fb092",
-      "k": "伊朗封鎖霍爾木茲海峽油價飆升",
-      "t": "伊朗封鎖霍爾木茲海峽油價飆升",
-      "d": "2026-12-19"
-    },
-    {
-      "id": "rss-ptt-da6a6c2865da",
-      "k": "華為尊界V800煞車問題設計缺陷",
-      "t": "華為尊界V800煞車問題設計缺陷",
-      "d": "2026-12-19"
-    },
-    {
-      "id": "rss-8c1312146cd4",
-      "k": "研華營運看旺法人買盤力挺周漲近2成",
-      "t": "研華營運看旺 法人買盤力挺 周漲近2成",
       "d": "2026-12-19"
     }
   ]
