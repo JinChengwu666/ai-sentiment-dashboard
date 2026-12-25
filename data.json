@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 05:35",
+  "updated_at": "2026-12-26 06:18",
   "range": {
     "start": "2026/12/22",
     "end": "2026/12/26"
@@ -14,6 +14,21 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-ad2a858632ab",
+      "date": "2026-12-26",
+      "time": "06:05",
+      "added_at": "2026-12-26 06:18",
+      "title": "美AI政策生變台股恐慌殺盤",
+      "summary": "美AI政策生變！ 台股恐慌性殺盤近尾聲、鎖定國安基金護盤3族群",
+      "rationale": "美AI政策變動引台股恐慌性殺盤，反映市場對地緣風險的擔憂，未經證實",
+      "category": "各國金融體系",
+      "score": -1.5,
+      "companies": [],
+      "source": "ETtoday財經雲",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HZy1kTGVRT1Utbzk4czg2cEI0Z2Vpbjc2SGFzWkIzby1wSDgyWG9OVS1neHpfYjVsM3ZCSDBwdUNaMklZdTJFM09HNkhtZjVfaGfSAVBBVV95cUxQQ1ZRZnFfRGxSSDM2UFlLUHpUNEVna09nbGYyeGNad0pjX0lSZEJTQ2lMZWU3RVUxeW4xckVCUzBqWmR1OTZ3S1RCRi16elZFMQ?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-ec7ad1092c2c",
       "date": "2026-12-26",
@@ -245,21 +260,6 @@
       "companies": [],
       "source": "PANews",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNREY1dHBPZGdIa21kYXUzSUROZHlReEhFOGxmNVE5ZHV0T0FCTFIxeUFobUdUTzkwUXptejZ5NU9XSFk4dktJWURsdXBkZ1JiNVJkVE9tWm00UE5nWGlVTXF4N0ZvYWVibl9ZSjhWZEdDdkVXRVpkc2pEUlZCTDA4ejkzQ1ZBZw?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-1d9526d05215",
-      "date": "2026-12-25",
-      "time": "07:34",
-      "added_at": "2026-12-26 00:42",
-      "title": "美股多空分歧 AI盛宴面臨考驗",
-      "summary": "美股明年9,000還是7,000點？華爾街多空差近三成 AI盛宴面臨兩大考驗 | 美股動態 | 國際",
-      "rationale": "雖有分歧，但提及AI盛宴，顯示市場對AI股仍具興趣",
-      "category": "各國金融體系",
-      "score": 0.2,
-      "companies": [],
-      "source": "經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQjBXMFU1cm9vZ1RxbGZWNFJ6U2RKSmYzYi1BaWFqQjNsUG5WNzU5Z2xyMmhZZm5ORE9wTlpPZmhBYTdfS1VHb2xJclkzMTBINzFYM3VrUFozN1lkckJCWnl5Z01Rb1Jmb1dEbk96aEtGTEJLWldFNURsWHI4dlloQmNVVQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -3356,10 +3356,10 @@
         3646.7
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-26 04:57（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-26 06:18（台北時間）。"
     },
     "fx": {
-      "value": 32.984,
+      "value": 32.983,
       "unit": "新台幣／美元",
       "change7d": -0.36,
       "series": [
@@ -3367,10 +3367,10 @@
         33.016,
         33.078,
         33.054,
-        32.984
+        32.983
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-26 04:57（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-26 06:18（台北時間）。"
     }
   },
   "sectors": [
@@ -3422,7 +3422,7 @@
     "台積電代工調價動向與客戶訂單穩定性對台灣科技鏈的影響",
     "中美AI競爭下，中國企業進展與技術突破的實際進度"
   ],
-  "market_updated_at": "2026-12-26 04:57",
+  "market_updated_at": "2026-12-26 06:18",
   "overview_updated_at": "2026-12-26 05:38",
   "morning_report": {
     "date": "2026-12-25",
@@ -3519,7 +3519,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-26 04:57",
+    "updated_at": "2026-12-26 06:18",
     "date": "2026-12-24",
     "prev_days": 5,
     "history": [
@@ -4007,9 +4007,9 @@
     "verdict": "資金由半導體、電腦週邊、航運流出，轉向通信網路、生技醫療、電子零組件；通信網路成交占比升至 8.23%，較前5日平均增加 1.3 個百分點。",
     "source_label": "證交所類股成交量值（12/24 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-26 04:57",
+  "sector_rotation_updated_at": "2026-12-26 06:18",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-26 04:57",
+    "updated_at": "2026-12-26 06:18",
     "source_label": "12/24 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4134,7 +4134,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-26 04:57",
+  "tw_turnover_updated_at": "2026-12-26 06:18",
   "seen_events": [
     {
       "id": "rss-ptt-ed3e0a3a7ef2",
@@ -4168,8 +4168,14 @@
     },
     {
       "id": "rss-ec7ad1092c2c",
-      "k": "即時新聞軟銀SFTBY暫停資料中心部門IPO5千",
-      "t": "【即時新聞】軟銀(SFTBY)暫停資料中心部門IPO，5千億美元AI專案融資添變數！-川爺講美股",
+      "k": "軟銀停資料中心IPO財務融資變數",
+      "t": "軟銀停資料中心IPO 財務融資變數",
+      "d": "2026-12-26"
+    },
+    {
+      "id": "rss-ad2a858632ab",
+      "k": "美AI政策生變台股恐慌性殺盤近尾聲鎖定國安基金護",
+      "t": "美AI政策生變！　台股恐慌性殺盤近尾聲、鎖定國安基金護盤3族群",
       "d": "2026-12-26"
     },
     {
