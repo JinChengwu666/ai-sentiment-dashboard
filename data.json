@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 13:52",
+  "updated_at": "2026-12-25 14:44",
   "range": {
     "start": "2026/12/21",
     "end": "2026/12/25"
@@ -15,18 +15,52 @@
   },
   "events": [
     {
-      "id": "rss-3c937fb20ed9",
+      "id": "rss-4c3e5b69d093",
       "date": "2026-12-25",
-      "time": "13:10",
-      "added_at": "2026-12-25 13:51",
-      "title": "美股展望分歧 AI泡沫成最大變數",
-      "summary": "華爾街對2027年美股展望分歧大！標普500最高看9000點、AI泡沫與Fed利率成最大變數",
-      "rationale": "AI泡沫風險提高，但未經證實對產業具直接衝擊",
-      "category": "各國金融體系",
-      "score": 0.1,
+      "time": "12:55",
+      "added_at": "2026-12-25 14:44",
+      "title": "美國晶片管制恐徒勞無功！BBC揭東南亞三大「不可能任務」",
+      "summary": "美國晶片管制恐徒勞無功！BBC揭東南亞三大「不可能任務」",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": -0.7,
       "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE16bFNrZVhpREM4MHFMMXpNbUhGeWlBLXRRdEhSMVF0cEVuUllmZXY4cXhvcVVZeWJDektBcG1IU1RGeFJtV091bzlEMVAwVVE?oc=5",
+      "source": "UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5menJTc2NYSGM5OVlmNUJKUm9rcmQ4WDg3LUxPYzcxWk92ajRRSzM5SlJYLS12NDVYc0dSTkJ0dUZwVGlCTzBURnRLSGk1Qlho?oc=5"
+    },
+    {
+      "id": "rss-ptt-32fa10cf839c",
+      "date": "2026-12-25",
+      "time": "13:59",
+      "added_at": "2026-12-25 14:44",
+      "title": "川普稱台積電晶片全來自台灣 設資逾四千億",
+      "summary": "美國總統川普日前談及先進ＡＩ晶片出口管制時，稱台灣晶片是在中國製造，引發爭議。川普廿三日在佛州海湖莊園出席農業法案簽署活動時改口表示，台積電董事長暨總裁魏哲家掌握全球近百分之一百市場，「這些晶片都來自台灣」。他聲稱台積電除了在亞利桑那州投資三六五○億美元，還可能斥資多達四五○○億",
+      "rationale": "川普肯定台積電全球領導地位，強化台灣晶片關鍵地位，未經證實但具正面信號",
+      "category": "重大政治人物與政策",
+      "score": 1.1,
+      "companies": [
+        "台積電"
+      ],
+      "source": "聯合新聞網",
+      "url": "https://udn.com/news/story/6811/9961474",
+      "ptt_push": "3",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-cef1b8fdc9a0",
+      "date": "2026-12-25",
+      "time": "12:42",
+      "added_at": "2026-12-25 14:44",
+      "title": "OpenAI示警AI發展到轉捩點 需加強監管",
+      "summary": "OpenAI執行長示警AI發展已到轉捩點 籲美國政府加強監管",
+      "rationale": "強調監管需求，可能引發政策限制，不利AI產業發展",
+      "category": "重大政治人物與政策",
+      "score": -0.5,
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "Rti 中央廣播電臺",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wUzNQaEN3R3oxNURHNlphS3o1U0NhTFQ3VU52ZjJ4eXFGVzdRNWIzN3BuLXd2QlJOaWpuWHU5TUNqQmd2MmZ6RjVhcGttc2M3bjRQWXVWVDg?oc=5",
       "judged_by": "model"
     },
     {
@@ -68,19 +102,18 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-ptt-ac4b7587b820",
+      "id": "rss-3c937fb20ed9",
       "date": "2026-12-25",
-      "time": "13:40",
+      "time": "13:10",
       "added_at": "2026-12-25 13:51",
-      "title": "南韓股市暴跌78兆外資狂賣",
-      "summary": "南韓股市與投資人在2026年，經歷一段宛如雲霄飛車般的劇烈震盪。綜合股價指數（. KOSPI）曾在6月22日創下9114.55點歷史收盤新高，卻在11月25日跌至4697.51點，較高點跌幅達48.5%。截至12月24日，",
-      "rationale": "股市劇烈下跌反映市場信心流失，外資拋售導致AI相關股價受連動利空，未經證實",
-      "category": "財報與資金流",
-      "score": -1.5,
+      "title": "美股展望分歧 AI泡沫成最大變數",
+      "summary": "華爾街對2027年美股展望分歧大！標普500最高看9000點、AI泡沫與Fed利率成最大變數",
+      "rationale": "AI泡沫風險提高，但未經證實對產業具直接衝擊",
+      "category": "各國金融體系",
+      "score": 0.1,
       "companies": [],
-      "source": "PTT股票板",
-      "url": "https://www.pttweb.cc/bbs/Stock/M.1798177215.A.7CB",
-      "ptt_push": "9",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE16bFNrZVhpREM4MHFMMXpNbUhGeWlBLXRRdEhSMVF0cEVuUllmZXY4cXhvcVVZeWJDektBcG1IU1RGeFJtV091bzlEMVAwVVE?oc=5",
       "judged_by": "model"
     },
     {
@@ -96,21 +129,6 @@
       "companies": [],
       "source": "自由財經",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9EakdaZW1oWTdDN0ZBVEVDZm1XS1NDU2pvTE9DLTd2aG03ZFptZnR4TlRlU1UtX0lVekktaWU4RF8wNU1YYm9ENUJQUXRKMU9UNEdzVTAtc1RKNmc1ZHBN0gFkQVVfeXFMTlQ0UjJwX2dvakptQ1BrSXh4T2JWbDc2V0lkZXB6Z25KMVE4Zm9ZSFBJdVVPdGIxMUUwOUEtZ1RScm9yeERHRTFoNVFVaFVjQlNqLVhGZWdrdmRlcGdYbjVQRlVDRg?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-a4cb51c7424b",
-      "date": "2026-12-25",
-      "time": "13:03",
-      "added_at": "2026-12-25 13:51",
-      "title": "美債高企AI變現受考驗",
-      "summary": "【觀點】先別期待Fed明年救市！美債恐長居5%、AI迎變現考驗 2027年資產怎麼配？",
-      "rationale": "美債高企增加資金成本，不利AI投資擴張，但未經證實",
-      "category": "各國金融體系",
-      "score": 0.1,
-      "companies": [],
-      "source": "Newtalk新聞",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yRGJUcDFKRHUxX0hnZTNucXNDbHBxNF9ad0szMm92T0E5UGloVklnQzQxVFhQeU81MVgtbzFJSnJKUkpvd1pwRldaZ2ZzY1NNR2VFSFg5Y25zN3c?oc=5",
       "judged_by": "model"
     },
     {
@@ -1865,21 +1883,6 @@
       "source": "三立新聞網",
       "url": "https://inews.setn.com/news/1960366",
       "ptt_push": "37",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-daabc02a14a7",
-      "date": "2026-12-23",
-      "time": "16:10",
-      "added_at": "2026-12-23 17:29",
-      "title": "台股重挫 股價重挫利空AI產業",
-      "summary": "重挫1396點 台股跌破3萬8 有望反彈？ 凱基投顧：建議關注三大方向！",
-      "rationale": "股價重挫反映市場信心流失，未經證實是否為AI特定影響",
-      "category": "重大政治人物與政策",
-      "score": -1.5,
-      "companies": [],
-      "source": "民視財經網",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yTzBHU3g5RU9ud1FwcGxIenZlRWZremY2NmVySnRJdGl5blJ1RWM0dUN5V2VaZldXLXdINjU5ZEZoWmNZUm4tdk8tbDZubHl3LVZ3a193VGJSU0FETnlFb1g0al9HZw?oc=5",
       "judged_by": "model"
     },
     {
@@ -4241,20 +4244,20 @@
     },
     {
       "id": "rss-3c937fb20ed9",
-      "k": "華爾街對2027年美股展望分歧大標普500最高看",
-      "t": "華爾街對2027年美股展望分歧大！標普500最高看9000點、AI泡沫與Fed利率成最大變數",
+      "k": "美股展望分歧AI泡沫成最大變數",
+      "t": "美股展望分歧 AI泡沫成最大變數",
       "d": "2026-12-25"
     },
     {
       "id": "rss-ptt-39f2b5b88c48",
-      "k": "川普將簽晶片管制法案稱許多細節由總統決定外媒暗示",
-      "t": "川普將簽晶片管制法案！稱許多細節由總統決定 外媒：暗示放寬執行",
+      "k": "川普簽晶片管制法案暗示放寬執行",
+      "t": "川普簽晶片管制法案暗示放寬執行",
       "d": "2026-12-25"
     },
     {
       "id": "rss-ptt-1dbc32cffdee",
-      "k": "PC品牌廠庫存警訊浮現華碩宏碁微",
-      "t": "PC 品牌廠庫存警訊浮現，華碩、宏碁、微",
+      "k": "PC廠庫存高漲因零件價格上漲",
+      "t": "PC廠庫存高漲因零件價格上漲",
       "d": "2026-12-25"
     },
     {
@@ -4265,14 +4268,32 @@
     },
     {
       "id": "rss-ca58bd5634cc",
-      "k": "軟銀子公司IPO暫停孫正義5000億美元資料中心",
-      "t": "軟銀子公司IPO暫停 孫正義5000億美元資料中心投資計畫受考驗",
+      "k": "軟銀IPO停擺資料中心投資受考驗",
+      "t": "軟銀IPO停擺 資料中心投資受考驗",
       "d": "2026-12-25"
     },
     {
       "id": "rss-a4cb51c7424b",
       "k": "觀點先別期待Fed明年救市美債恐長居5AI迎變現",
       "t": "【觀點】先別期待Fed明年救市！美債恐長居5%、AI迎變現考驗 2027年資產怎麼配？",
+      "d": "2026-12-25"
+    },
+    {
+      "id": "rss-4c3e5b69d093",
+      "k": "美國晶片管制恐徒勞無功BBC揭東南亞三大不可能任",
+      "t": "美國晶片管制恐徒勞無功！BBC揭東南亞三大「不可能任務」",
+      "d": "2026-12-25"
+    },
+    {
+      "id": "rss-ptt-32fa10cf839c",
+      "k": "川普大讚魏哲家改口說晶片都來自台灣",
+      "t": "川普大讚魏哲家 改口說「晶片都來自台灣」",
+      "d": "2026-12-25"
+    },
+    {
+      "id": "rss-cef1b8fdc9a0",
+      "k": "OpenAI執行長示警AI發展已到轉捩點籲美國政",
+      "t": "OpenAI執行長示警AI發展已到轉捩點 籲美國政府加強監管",
       "d": "2026-12-25"
     },
     {
