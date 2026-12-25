@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-25 16:51",
+  "updated_at": "2026-12-25 17:36",
   "range": {
     "start": "2026/12/21",
     "end": "2026/12/25"
   },
-  "headline": "美政策調整與台積電強勢帶動科技股，AI半導體競爭格局持續演變",
+  "headline": "美台晶片政策調整與AI供應鏈動能帶動半導體與台灣科技股正面反應",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,22 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-ptt-be8444dde3d3",
+      "date": "2026-12-25",
+      "time": "15:58",
+      "added_at": "2026-12-25 17:35",
+      "title": "郭哲榮曝雞排珍奶時間看好台股挑戰42K",
+      "summary": "宣布了！郭哲榮曝發雞排+珍奶時間 看好台股下週V轉挑戰42K",
+      "rationale": "未經證實，內容屬個人消費預測，與AI產業無關",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [],
+      "source": "TVBS新聞網",
+      "url": "https://news.tvbs.com.tw/money/4070514",
+      "ptt_push": "43",
+      "judged_by": "model"
+    },
     {
       "id": "rss-ptt-105d8cd50f0c",
       "date": "2026-12-25",
@@ -31,6 +47,23 @@
       "source": "聯合新聞網",
       "url": "https://money.udn.com/money/amp/story/5710/9961115",
       "ptt_push": "15",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-2f4a6ea12bdd",
+      "date": "2026-12-25",
+      "time": "16:01",
+      "added_at": "2026-12-25 16:51",
+      "title": "美國通過算力租賃管制 輝達受影響",
+      "summary": "美國參議院通過S.6088！連海外算力租賃與晶片定位都管，輝達還逃得掉嗎？",
+      "rationale": "規範海外算力租賃與晶片定位，提升出口管制風險，未經證實",
+      "category": "財報與資金流",
+      "score": 1.5,
+      "companies": [
+        "輝達"
+      ],
+      "source": "vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCd3pfbUtzTGxrTHA1LWdhRFhwOWRoMXhwSW53SW12dnMwQmZTZmlyTnJKOElSd25jeHNna09ZaUNOTHJ5QmY3eFI2b2NqZms0VkExd3Q5QUNDZ1NJX3fSAWNBVV95cUxONXBRa0l0Tk12QlBSWHJ4d1ljWGQwMUhqakxRZ2xzTmltY2dWX1JTQmVCXzZheWlUWm1tV2g1MDh0SzkzaFBrUkx3RG54RjBWM0lPbWNCZ2xsUndIUjFvd1YyQm8?oc=5",
       "judged_by": "model"
     },
     {
@@ -61,23 +94,6 @@
       "companies": [],
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1dHl2N2YwS2FGZmItZHVwNjJFQWltQm5SZXhWQXBMTmVQd2ZKa1I1dVc5NGdTLWZXZGQ3cVlTSEtCR2UxcDlKM3VSc1RveWs?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-2f4a6ea12bdd",
-      "date": "2026-12-25",
-      "time": "16:01",
-      "added_at": "2026-12-25 16:51",
-      "title": "美國通過算力租賃管制 輝達受影響",
-      "summary": "美國參議院通過S.6088！連海外算力租賃與晶片定位都管，輝達還逃得掉嗎？",
-      "rationale": "規範海外算力租賃與晶片定位，提升出口管制風險，未經證實",
-      "category": "財報與資金流",
-      "score": 1.5,
-      "companies": [
-        "輝達"
-      ],
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCd3pfbUtzTGxrTHA1LWdhRFhwOWRoMXhwSW53SW12dnMwQmZTZmlyTnJKOElSd25jeHNna09ZaUNOTHJ5QmY3eFI2b2NqZms0VkExd3Q5QUNDZ1NJX3fSAWNBVV95cUxONXBRa0l0Tk12QlBSWHJ4d1ljWGQwMUhqakxRZ2xzTmltY2dWX1JTQmVCXzZheWlUWm1tV2g1MDh0SzkzaFBrUkx3RG54RjBWM0lPbWNCZ2xsUndIUjFvd1YyQm8?oc=5",
       "judged_by": "model"
     },
     {
@@ -120,14 +136,15 @@
       "date": "2026-12-25",
       "time": "10:47",
       "added_at": "2026-12-25 15:54",
-      "title": "美晶片管制影響台灣 AI 供應鏈？國銀看台股迎雙重支撐 | 經濟日報",
+      "title": "美晶片管制影響台灣AI供應鏈國銀看台股迎雙重支撐",
       "summary": "美晶片管制影響台灣 AI 供應鏈？國銀看台股迎雙重支撐",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "rationale": "美晶片管制升級影響AI供應鏈，增加產業風險與出口管制壓力",
       "category": "各國金融體系",
-      "score": -0.7,
+      "score": -1.2,
       "companies": [],
       "source": "LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZeHM5VFR2YWUzYXJHQVFOY0QwOXJCZGVSS2U3Y2dVNi00MEg4Z1UySGY5NWdBRThjQlJDQXdjeTJZbEJMX1N3ZGN0Z3JXcU9MZVFmWjBB?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZeHM5VFR2YWUzYXJHQVFOY0QwOXJCZGVSS2U3Y2dVNi00MEg4Z1UySGY5NWdBRThjQlJDQXdjeTJZbEJMX1N3ZGN0Z3JXcU9MZVFmWjBB?oc=5",
+      "judged_by": "model"
     },
     {
       "id": "rss-5a8e25b63931",
@@ -209,24 +226,6 @@
       "companies": [],
       "source": "UDN",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5menJTc2NYSGM5OVlmNUJKUm9rcmQ4WDg3LUxPYzcxWk92ajRRSzM5SlJYLS12NDVYc0dSTkJ0dUZwVGlCTzBURnRLSGk1Qlho?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ptt-39f2b5b88c48",
-      "date": "2026-12-25",
-      "time": "13:20",
-      "added_at": "2026-12-25 13:51",
-      "title": "川普簽晶片管制法案暗示放寬執行",
-      "summary": "美國國會本周一致通過《出口管制現代化法案》（Export Controls Modernization Act），總統川普24日表示將簽署法案，但暗示可能放寬執行措施。外媒指出，法案設有執行期限及豁免條款，外界也推測川普打算行使行政裁量權。. 華盛頓郵報報導，輝達執行長黃仁勳與黃",
-      "rationale": "法案可能放寬執行，有利AI供應鏈穩定，未經證實",
-      "category": "重大政治人物與政策",
-      "score": 0.6,
-      "companies": [
-        "輝達"
-      ],
-      "source": "聯合新聞網",
-      "url": "https://udn.com/news/story/6813/9962015",
-      "ptt_push": "25",
       "judged_by": "model"
     },
     {
@@ -3357,11 +3356,11 @@
   "stance": {
     "tw": {
       "label": "利多",
-      "text": "台積電財報與AI效應帶動台股上漲，外資買超與女股神加碼持股，顯示市場對台灣半導體信心強化"
+      "text": "川普強調台積電晶片全產自台灣，並推動台股雙重支撐，台積電與台灣科技股獲強力利多支撐"
     },
     "us": {
       "label": "中性偏多",
-      "text": "晶片管制政策多變，博通與三星合作擴張AI市場，但資金流動與通膨壓力仍存不確定性"
+      "text": "美出台晶片管制與租賃限制，雖有負面影響，但AI產業資金重估與技術競爭持續推升市場信心"
     }
   },
   "market": {
@@ -3398,53 +3397,53 @@
     {
       "name": "輝達",
       "stance": "分化",
-      "text": "賣空壓力與市值下跌反映市場擔憂，但博通與三星合作提供替代成長支點"
+      "text": "晶片管制與賣空壓力影響，但AI擴張與數據中心需求提供部分支撐"
     },
     {
       "name": "台積電",
       "stance": "偏多",
-      "text": "AI效應帶動營收與台股上漲，獲利與市場信心同步提升"
+      "text": "AI效應帶動營收成長，市值暴增反映市場對台灣製造力肯定"
     },
     {
       "name": "聯發科／博通",
       "stance": "偏多",
-      "text": "博通攜手三星攻佔AI半導體市場，顯示產業競爭結構轉向"
+      "text": "博通攜三星攻佔AI市場，聯發科營收成長帶動台股上漲"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "中性",
-      "text": "AI資料中心需求上升，但無直接資金或政策支持明確利好"
+      "text": "AI發展監管示警，但數據中心需求穩定，未見明顯利多或利空"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "台積電與AI資料中心成長帶動基金表現，資金持續流入"
+      "text": "台積電與博通等財報強勁，AI資金重估與半導體需求持續上揚"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性偏多",
-      "text": "台股反彈與外資買超反映資金回流，但缺乏系統性成長支點"
+      "text": "台股整體走強，部分中小型科技股受財報與政策支持"
     },
     {
       "name": "資安基金／ETF",
       "stance": "中性",
-      "text": "無直接事件觸發，未見資安相關政策或資金動向"
+      "text": "無直接事件支持，未見明顯資金流動或政策影響"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "市場焦點在成長型科技股，高股息配置未見明顯動能"
+      "text": "市場聚焦成長股，高股息類別未受明顯資金流入影響"
     }
   ],
   "watchlist": [
-    "博通與三星合作攻佔AI半導體市場，顯示產業競爭格局轉移",
-    "台積電AI效應持續帶動台股，需觀察營收與產能擴張進度",
-    "美國晶片管制政策調整，影響東南亞與台灣供應鏈穩定性",
-    "AI資料中心融資創紀錄，反映資金對AI基礎設施信心強化",
-    "記憶體價格波動影響半導體成本，需關注供應鏈彈性"
+    "台積電AI效應持續帶動台股，需觀察營收與產能擴張具體數據",
+    "博通與三星合作攻佔AI市場，其技術落實與市佔率變化將影響產業格局",
+    "美對台晶片政策調整，是否引發供應鏈重組與資金再分配",
+    "輝達財報延後與市值下跌，反映市場對AI主導地位的不確定性",
+    "AI資料中心融資創紀錄，顯示資金持續流入，需關注成本與擴張速度"
   ],
   "market_updated_at": "2026-12-25 16:51",
-  "overview_updated_at": "2026-12-25 16:01",
+  "overview_updated_at": "2026-12-25 17:38",
   "morning_report": {
     "date": "2026-12-25",
     "updated_at": "2026-12-25 07:49",
@@ -4327,26 +4326,32 @@
     },
     {
       "id": "rss-ptt-105d8cd50f0c",
-      "k": "技嘉喊明年業績高成長庫存流動無須擔憂",
-      "t": "技嘉喊明年業績高成長 庫存流動無須擔憂",
+      "k": "技嘉喊明年業績高成長無憂",
+      "t": "技嘉喊明年業績高成長無憂",
       "d": "2026-12-25"
     },
     {
       "id": "rss-a7c8c84a93f4",
-      "k": "Bitunix分析師AI投資進入資本重估階段信用",
-      "t": "Bitunix分析師：AI投資進入資本重估階段，信用分化牽動全球風險偏好",
+      "k": "AI投資進入資本重估階段",
+      "t": "AI投資進入資本重估階段",
       "d": "2026-12-25"
     },
     {
       "id": "rss-8a16a966c888",
-      "k": "川普簽署100無煙煤關稅保護美國國內煤礦業",
-      "t": "川普簽署100%無煙煤關稅！保護美國國內煤礦業",
+      "k": "川普簽署無煙煤關稅保護國內煤礦",
+      "t": "川普簽署無煙煤關稅保護國內煤礦",
       "d": "2026-12-25"
     },
     {
       "id": "rss-2f4a6ea12bdd",
-      "k": "美國參議院通過S6088連海外算力租賃與晶片定位",
-      "t": "美國參議院通過S.6088！連海外算力租賃與晶片定位都管，輝達還逃得掉嗎？",
+      "k": "美國通過算力租賃管制輝達受影響",
+      "t": "美國通過算力租賃管制 輝達受影響",
+      "d": "2026-12-25"
+    },
+    {
+      "id": "rss-ptt-be8444dde3d3",
+      "k": "宣布了郭哲榮曝發雞排珍奶時間看好台股下週V轉挑戰",
+      "t": "宣布了！郭哲榮曝發雞排+珍奶時間　看好台股下週V轉挑戰42K",
       "d": "2026-12-25"
     },
     {
@@ -8949,12 +8954,6 @@
       "id": "rss-8aaae95c0f0b",
       "k": "台廠AI籌資暴增六倍投銀搶貸",
       "t": "台廠AI籌資暴增六倍投銀搶貸",
-      "d": "2026-12-19"
-    },
-    {
-      "id": "rss-f934d3a02662",
-      "k": "民主黨廢川普關稅終結伊朗戰爭",
-      "t": "民主黨廢川普關稅終結伊朗戰爭",
       "d": "2026-12-19"
     }
   ]
