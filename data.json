@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-25 23:16",
+  "updated_at": "2026-12-25 23:59",
   "range": {
     "start": "2026/12/21",
     "end": "2026/12/25"
   },
-  "headline": "美加劇AI晶片管制，台積電與博通獲利強化，半導體鏈條受壓但資金流仍偏多",
+  "headline": "美加劇晶片管制與AI競爭，台積電與半導體鏈受關注，部分資金流調降。",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,37 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-a420a37ff8ae",
+      "date": "2026-12-25",
+      "time": "21:21",
+      "added_at": "2026-12-25 23:59",
+      "title": "俄烏停火前沿AI模型不再普及",
+      "summary": "一週熱榜精選：俄烏迎來首次聖誕停火！前沿AI模型不再人人有份",
+      "rationale": "戰事停火與AI模型普及無直接關聯，產業影響微弱",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "群益期貨",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTURyN0Z4M1RrUkZuZUl3TXc4VEZnZlRsUm5BWWozRlhUMDQ4NlNQLXAtRVd5SWZvRG5Bcl8ydEhpbFMydUNLN1Jpc3VyQU90MU5WOGNKSVQzVDNlXzBVdDFzSUdYRzJoQjkwbGN3aWNIVXBIR1RNdVVENzNxVWxDVzYxN2ZUVXg3S3dkTnB2bw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-580b5999fac7",
+      "date": "2026-12-25",
+      "time": "23:11",
+      "added_at": "2026-12-25 23:59",
+      "title": "美擬推8方管制台灣入列防中國買晶片",
+      "summary": "美國對中國的半導體出口限制可能進一步擴大。除了即將上路的新一波晶片管制措施，美國國會也開始醞釀跨國合作機制，試圖從出口許可與晶片使用管理雙管齊下，降低中國透過第三地取得先進AI晶片的機會，而台灣也被列為潛在合作成員之一。. 台灣列入潛在名單 美議員構想8方共同把關. 據《Poli",
+      "rationale": "台灣入列聯合管制提升AI晶片出口安全，利多產業與供應鏈穩定",
+      "category": "財報與資金流",
+      "score": 1.1,
+      "companies": [],
+      "source": "TVBS新聞網",
+      "url": "https://news.tvbs.com.tw/world/4070322",
+      "ptt_push": "13",
+      "judged_by": "model"
+    },
     {
       "id": "rss-ptt-bf9de29dae35",
       "date": "2026-12-25",
@@ -635,6 +666,24 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-f0b5a12a21d5",
+      "date": "2026-12-24",
+      "time": "16:00",
+      "added_at": "2026-12-25 23:59",
+      "title": "墨國減稅打台灣AI伺服器供應鏈主意",
+      "summary": "墨國拚減免關稅 打台灣 AI 伺服器供應鏈主意 牽動廣達、鴻海等後市",
+      "rationale": "墨國針對台灣AI伺服器供應鏈施加關稅壓力，構成利空風險",
+      "category": "重大政治人物與政策",
+      "score": -0.8,
+      "companies": [
+        "鴻海",
+        "廣達"
+      ],
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jTldOMVdlYjVPMk9OcS1mcUhQLTFnSlpELW1tSnBZVXo4RVN6Y2piZXYwOGlicUhleUFIV010emJuTktBM0JaS1BlLXNPSDFvQUh0Q3g4RTBHZ9IBX0FVX3lxTE44Skd2d1lxdkVGRUQwZDFxM1NNalBJZnprWC1YZHd4dWRXbTMweDB1WlVyanNNTVpIMkZ1VFJZektqcFpvNWFsY24xcWxySHFKNU9mbXZuMTkwNVFvQU1F?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-67cf78a1dde8",
       "date": "2026-12-24",
       "time": "23:26",
@@ -816,21 +865,6 @@
       "companies": [],
       "source": "LIFE 生活網",
       "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPVjVVcVNDdUNmV3FoOGlzUFAtU1l5WTZVOGZSRnJLemt3X3lyNHZOa2MtT3ZQQWNGTWpyRjVGUFByeE8yY3NQUUQxWGZfUFVpSDlJb1Z6dU9CUV80VXhqb2toLVdrWjJCc3VQbHBkbWUtWjdXeGtmYXQybzVpMndsbmxsdTZTOUw0MDhDYTI2ZDgwTFZuZXpaZGU1dElVeWNLZkpiWmV0dmtpS3F6VWlrOUxzX3RoVkdWZVRsSmxyMk4wUUVPcDdoUEpNVkpLR3ZqNlV0LW5lT0Q3bXdNUWVUOFhJMVJjdTYtSllKSVRIb2VfSmRyWUkyWndPX3VySElEYjRwMTZnOE4tZ3NyZ3U2U2c1Z2ZtZjFMNXo3ZlN3VUdEem5pM1ZUWUtFeFR4ZXdGeVhJYw?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-e6739084b453",
-      "date": "2026-12-24",
-      "time": "20:57",
-      "added_at": "2026-12-25 00:12",
-      "title": "美國關稅不確定性消除機械業轉攻AI商機",
-      "summary": "美國關稅不確定性消除 台灣機械業接單回溫：轉攻AI與半導體商機 | 馮建棨 | 新聞",
-      "rationale": "關稅風險解除，台灣機械業拓展AI與半導體商機，利多產業發展",
-      "category": "重大政治人物與政策",
-      "score": 0.5,
-      "companies": [],
-      "source": "風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrenY3dFVsVk1BdVhrQTkwMXJ3REVVZldPekpFWkY0VlNnRlBXZ1RENnRCSGtNOTNFbGZNUWJjaU5YQ1BUeV9tTUZ0a19WUQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -1211,21 +1245,6 @@
       ],
       "source": "中時新聞網",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JdXZ5NUdiY3p3Nkw4NmtkV3JZV0VrR2R5N1l0VFQtNHd3Q0VHemw4a3lUUG56VE1XQ3oxVFFDSTY1Yk83NVFuUTJ2cnQtX18xWkIzVlZBRWdlRkdqWUVpQndXQVo5WUI4VjgtbkZR?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-c4159909e726",
-      "date": "2026-12-24",
-      "time": "11:36",
-      "added_at": "2026-12-24 12:19",
-      "title": "川普想擋中晶片禁令 但外媒指無效",
-      "summary": "川普一原因想擋國會對中晶片禁令！外媒揭「殘酷現實」：否決也沒用",
-      "rationale": "禁令難以否決，顯示出口管制持續，未經證實但增加政治與技術風險",
-      "category": "重大政治人物與政策",
-      "score": -0.5,
-      "companies": [],
-      "source": "TVBS新聞",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE91bDBoX2tRTFNFcHdPZW5kQ3dCcGZhc3pRM296ck9QdWNUa0hmT05tZXRGWElyVVVjcGNFTk5pMzRyTlI5dUV0RUFQTkNIZnc?oc=5",
       "judged_by": "model"
     },
     {
@@ -1632,21 +1651,6 @@
       "companies": [],
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XeEc0N0RDUDhHdVNGQVcxRmVlTmE3enB4QVQtOHZaWXBQN0l0OHJKTExaeHBrakFuSWE5VlhibERqLW93SVVPUjlMRmlqMVU?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-71ab388e58d4",
-      "date": "2026-12-23",
-      "time": "21:42",
-      "added_at": "2026-12-24 10:24",
-      "title": "訊連爆量漲停 外資力挺抗財報利空",
-      "summary": "【即時新聞】訊連爆量鎖漲停衝上71.9元！外資連兩日買超力挺力抗財報利空",
-      "rationale": "外資持續買超，市場信心強化，反映AI概念股資金流入與實際表現支持",
-      "category": "財報與資金流",
-      "score": 1.0,
-      "companies": [],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTWtMWTlsZzhJYnAxaTFSRkpfeWtfbm5jYzlZOWNqT0VjOW1wUWFrS1FQREpHQVVRWjJ6Q2FCTUVlUmNIQnI3VGI5cDdGMmdVZE9lcFBJWjBIcHRLNkRWVGdCTU1WcmF6a3FqNmRYSVhhVEZwOXZVaXBoODl2eGM5a2tuY3lMWjAyZktaRVViemM?oc=5",
       "judged_by": "model"
     },
     {
@@ -3364,11 +3368,11 @@
   "stance": {
     "tw": {
       "label": "中性偏多",
-      "text": "台積電AI效應帶動市值上漲，博通與三星合作擴張市場，台灣科技基金獲利穩健"
+      "text": "台積電代工調價與政策支持強化，但晶片管制加碼影響供應鏈，整體偏中性偏多。"
     },
     "us": {
-      "label": "中性偏空",
-      "text": "多項晶片管制法案加碼，輝達受影響，算力租賃與資本重估風險上升"
+      "label": "利空",
+      "text": "多項晶片出口管制與AI產業限制政策加碼，壓縮技術供應與市場擴張空間。"
     }
   },
   "market": {
@@ -3405,53 +3409,53 @@
     {
       "name": "輝達",
       "stance": "偏空",
-      "text": "美國算力租賃管制與出口管制加碼，市場對其主導地位存疑"
+      "text": "晶片管制與算力租賃限制影響其市場擴張，資金看衰主導地位。"
     },
     {
       "name": "台積電",
       "stance": "偏多",
-      "text": "AI效應帶動市值暴增，2027年擴產計畫受肯定"
+      "text": "政策支持與2027擴產計畫強化代工信心，調價訊號正面。"
     },
     {
       "name": "聯發科／博通",
-      "stance": "偏多",
-      "text": "博通攜手三星攻佔AI市場，聯發科未受直接衝擊"
+      "stance": "相對偏多",
+      "text": "博通攜三星攻佔AI市場，聯發科受動態影響，整體偏多。"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "中性",
-      "text": "AI資料中心需求上升，但無直接政策或財報支持"
+      "text": "AI資料中心需求上升，但無直接政策或財報支持，影響有限。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "台積電與博通表現強勁，資金流入台灣科技基金"
+      "text": "AI投資與半導體擴產消息強化，資金持續流入相關基金。"
     },
     {
       "name": "台灣中小型基金",
-      "stance": "中性偏多",
-      "text": "缺乏具體財報或政策支持，觀察資金動向"
+      "stance": "中性",
+      "text": "無具體事件支持或壓制，資金流動未顯著變化。"
     },
     {
       "name": "資安基金／ETF",
       "stance": "中性",
-      "text": "無直接事件影響，未見資安相關政策變動"
+      "text": "無直接相關事件，資安議題未被明確觸發。"
     },
     {
       "name": "高股息基金／ETF",
-      "stance": "中性",
-      "text": "AI投資推升資金需求，但高股息基金未見明顯反應"
+      "stance": "中性偏多",
+      "text": "AI與半導體資金流入，部分高股息標的獲利穩健支持。"
     }
   ],
   "watchlist": [
-    "台積電AI代工擴產與2027調價計畫持續獲市場認可",
-    "博通與三星合作攻佔AI封裝市場，技術路徑受關注",
-    "美國晶片管制對台灣供應鏈影響仍處觀察階段",
-    "輝達在算力租賃與出口管制下市占率面臨壓力",
-    "AI資料中心推升電力需求，反映產業實際擴張動能"
+    "台積電2027調價與擴產計畫具體進度影響代工市場信心。",
+    "美對華晶片管制政策是否擴及東南亞，影響台灣供應鏈穩定。",
+    "博通與三星合作攻佔AI市場，可能改變半導體供應格局。",
+    "AI資料中心擴建推升電力需求，反映產業實際成長動能。",
+    "美國晶片管制與出口限制對台灣科技企業的實際影響程度。"
   ],
   "market_updated_at": "2026-12-25 23:16",
-  "overview_updated_at": "2026-12-25 22:33",
+  "overview_updated_at": "2026-12-26 00:03",
   "morning_report": {
     "date": "2026-12-25",
     "updated_at": "2026-12-25 07:49",
@@ -4423,6 +4427,18 @@
       "d": "2026-12-25"
     },
     {
+      "id": "rss-a420a37ff8ae",
+      "k": "一週熱榜精選俄烏迎來首次聖誕停火前沿AI模型不再",
+      "t": "一週熱榜精選：俄烏迎來首次聖誕停火！前沿AI模型不再人人有份",
+      "d": "2026-12-25"
+    },
+    {
+      "id": "rss-ptt-580b5999fac7",
+      "k": "防堵中國繞道買晶片美議員擬推8方聯合管制台灣也入",
+      "t": "防堵中國繞道買晶片！美議員擬推8方聯合管制　台灣也入列",
+      "d": "2026-12-25"
+    },
+    {
       "id": "rss-e77039dc5282",
       "k": "AI強化老科技價值",
       "t": "AI強化老科技價值",
@@ -4894,6 +4910,12 @@
       "id": "rss-f0bcbb47bfcb",
       "k": "央行升息利多加持法人喊買三檔大型金控股",
       "t": "央行升息利多加持 法人喊買三檔大型金控股",
+      "d": "2026-12-24"
+    },
+    {
+      "id": "rss-f0b5a12a21d5",
+      "k": "墨國拚減免關稅打台灣AI伺服器供應鏈主意牽動廣達",
+      "t": "墨國拚減免關稅 打台灣 AI 伺服器供應鏈主意 牽動廣達、鴻海等後市",
       "d": "2026-12-24"
     },
     {
@@ -8944,24 +8966,6 @@
       "id": "rss-fadc0546dac1",
       "k": "台南推動高科技廠房數位轉型",
       "t": "台南推動高科技廠房數位轉型",
-      "d": "2026-12-19"
-    },
-    {
-      "id": "rss-9d6da1549d96",
-      "k": "AI算力散熱挑戰培育節能人才",
-      "t": "AI算力散熱挑戰培育節能人才",
-      "d": "2026-12-19"
-    },
-    {
-      "id": "rss-ptt-0b9ab18c6617",
-      "k": "台灣央行估再升息兩次",
-      "t": "台灣央行估再升息兩次",
-      "d": "2026-12-19"
-    },
-    {
-      "id": "rss-b4526f5262f2",
-      "k": "費城Fed總裁稱通膨需降溫才降息",
-      "t": "費城Fed總裁稱通膨需降溫才降息",
       "d": "2026-12-19"
     }
   ]
