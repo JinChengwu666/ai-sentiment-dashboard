@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 04:17",
+  "updated_at": "2026-12-26 04:57",
   "range": {
     "start": "2026/12/22",
     "end": "2026/12/26"
@@ -93,6 +93,23 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-4b0024a92eab",
+      "date": "2026-12-25",
+      "time": "20:18",
+      "added_at": "2026-12-26 04:57",
+      "title": "世芯科技台股群組分析報告",
+      "summary": "3661 世芯-KY - 台股個族群分析報告- 股市爆料同學會",
+      "rationale": "僅為個股群組分析，無產業實質影響，未經證實。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "世芯"
+      ],
+      "source": "CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5DMnZWWFdqemZLeUJDMFBJbFFXdUNmTVBZZkQ0OU56cGtYOGlaRGFnZkRCZ3BxeGZTSHZXLTYweFJXdklqTGFfRmdtcmVHRzdDektQUFVkaG0?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-535ae97d5627",
       "date": "2026-12-25",
       "time": "08:24",
@@ -120,21 +137,6 @@
       "companies": [],
       "source": "信報網站",
       "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxOUTdLc1pmTjNYc3BVd3JHUWRFRTFRRkg3dGRHODUwNUJGTFZTaU5wX0p0OU11QnJhOFhEcGpXWHQyMDNWUGZoM1VyVUkzMmVNUldsSURNZC04VHp0Mk5jMEx3eU1UelNTQWdVQklhSW9wT0wzcmZvRURkZlk3T1ZraUFkaDM2MWEzWHMzRXhPUFl0OG5zZHBmWlQwSVU0aV9GR1o3STNncDBZSVhGQ0dGRjdxRWJWbDc1a2JpSzVwaXh2Q3ZrRzZaV3dsRjB0amtkbHQ1WnI3ZkE0SEVFOUN0N0ZYQ3FLMHA0amU5NVo4N2MzTGlaMGNlMHFfRkpEVHdPeTR1bFZhWVhob1lZUU50MWQ2b3B5RmVLc2FWM3FqTWJjMGRDYkVEV01kbmFLWFI1My1XdGtZZEp5bjZpWlpJVGFLNEFGay1WcHZGUlBBVmY3dUZSRi1BX1I3QThBYmRPa1ZTWXpJYjAydGwzV2VV?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-1270af2a5ac9",
-      "date": "2026-12-25",
-      "time": "05:52",
-      "added_at": "2026-12-26 02:05",
-      "title": "台灣訂立生成式AI著作權過濾規範",
-      "summary": "台灣經濟部公布生成式AI著作權指引 籲業者建過濾機制、用戶留紀錄",
-      "rationale": "規範推動業者建立過濾機制，可能增加運營成本，但屬產業規範調整",
-      "category": "重大政治人物與政策",
-      "score": 0.1,
-      "companies": [],
-      "source": "VOCO News",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0yTVE2V1VPUzh4QWxxaGRkNm5mVFpPaW5tWkMxaVhMeXpsNEpYZW9FajM4UDBmSmVlZzAycWZpYWxKaEl5V3ZtUFNoaERqTzUyMkh1aE5RX0U5bHZ5a2xfYkVzWWhhZ21tSUlUQ1lvaVJ0MWFkRlJr?oc=5",
       "judged_by": "model"
     },
     {
@@ -3354,7 +3356,7 @@
         3646.7
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-26 03:36（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-26 04:57（台北時間）。"
     },
     "fx": {
       "value": 32.984,
@@ -3368,7 +3370,7 @@
         32.984
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-26 03:36（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-26 04:57（台北時間）。"
     }
   },
   "sectors": [
@@ -3420,7 +3422,7 @@
     "美推晶片出口限制，中企AI進展受壓，技術追趕受制",
     "輝達算力租賃管制生效，AI產業擴張面臨成本與供應限制"
   ],
-  "market_updated_at": "2026-12-26 03:36",
+  "market_updated_at": "2026-12-26 04:57",
   "overview_updated_at": "2026-12-26 04:20",
   "morning_report": {
     "date": "2026-12-25",
@@ -3517,7 +3519,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-26 03:36",
+    "updated_at": "2026-12-26 04:57",
     "date": "2026-12-24",
     "prev_days": 5,
     "history": [
@@ -4005,9 +4007,9 @@
     "verdict": "資金由半導體、電腦週邊、航運流出，轉向通信網路、生技醫療、電子零組件；通信網路成交占比升至 8.23%，較前5日平均增加 1.3 個百分點。",
     "source_label": "證交所類股成交量值（12/24 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-26 03:36",
+  "sector_rotation_updated_at": "2026-12-26 04:57",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-26 03:36",
+    "updated_at": "2026-12-26 04:57",
     "source_label": "12/24 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4132,7 +4134,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-26 03:36",
+  "tw_turnover_updated_at": "2026-12-26 04:57",
   "seen_events": [
     {
       "id": "rss-ptt-ed3e0a3a7ef2",
@@ -4148,20 +4150,20 @@
     },
     {
       "id": "rss-b38711695009",
-      "k": "軟銀押注5千億美元俄亥俄AI園區遇考驗SBEne",
-      "t": "軟銀押注5千億美元俄亥俄AI園區遇考驗：SB Energy暫緩上市，融資斷鏈風險攀升",
+      "k": "軟銀俄亥俄AI園區融資斷鏈風險攀升",
+      "t": "軟銀俄亥俄AI園區融資斷鏈風險攀升",
       "d": "2026-12-26"
     },
     {
       "id": "rss-3628a09ad93b",
-      "k": "BBC質疑美晶片管制成效長臂管轄三個不可能任務",
-      "t": "BBC質疑美晶片管制成效 長臂管轄…三個不可能任務",
+      "k": "BBC質疑美晶片管制成效長臂管轄",
+      "t": "BBC質疑美晶片管制成效長臂管轄",
       "d": "2026-12-26"
     },
     {
       "id": "rss-5a106deda52b",
-      "k": "5000億美元AI夢踩煞車SoftBank超級資",
-      "t": "5000億美元AI夢踩煞車？SoftBank超級資料中心計畫資金告急，產業泡沫疑慮升溫",
+      "k": "SoftBankAI資料中心資金告急泡沫疑慮升溫",
+      "t": "SoftBankAI資料中心資金告急泡沫疑慮升溫",
       "d": "2026-12-26"
     },
     {
@@ -4546,6 +4548,12 @@
       "id": "rss-535ae97d5627",
       "k": "美八大科技巨頭啟動AI安全評估",
       "t": "美八大科技巨頭啟動AI安全評估",
+      "d": "2026-12-25"
+    },
+    {
+      "id": "rss-4b0024a92eab",
+      "k": "3661世芯KY台股個族群分析報告股市爆料同學會",
+      "t": "3661 世芯-KY - 台股個族群分析報告- 股市爆料同學會",
       "d": "2026-12-25"
     },
     {
