@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-26 03:36",
+  "updated_at": "2026-12-26 04:17",
   "range": {
     "start": "2026/12/22",
     "end": "2026/12/26"
   },
-  "headline": "美中晶片管制加劇，AI產業政策與資金流動持續演變",
+  "headline": "美中晶片管制加劇，AI資料中心資金風險上升，市場對半導體供應鏈穩定性存疑",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,51 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-b38711695009",
+      "date": "2026-12-26",
+      "time": "04:02",
+      "added_at": "2026-12-26 04:17",
+      "title": "軟銀俄亥俄AI園區融資斷鏈風險攀升",
+      "summary": "軟銀押注5千億美元俄亥俄AI園區遇考驗：SB Energy暫緩上市，融資斷鏈風險攀升",
+      "rationale": "融資斷鏈風險攀升，資金問題影響AI園區發展，未經證實",
+      "category": "財報與資金流",
+      "score": -0.8,
+      "companies": [],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWVkxLUF0MXJtOXNaTVJ5cVN6c3hTbFpZMzVSVVZMQVQ3V2d2NGsyZ0daREFsQzRmUklBTVZFTjN3Mjg5b1Z5UUtrdFI5bHVmVE5JTG51bjJZTFctUzVmSlh0NWpHSXlxNHU1amZMdU9XM1E5SXBBX0Q0bmdiYUhPSktnWkQtZWJYdzJ1aExn?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-3628a09ad93b",
+      "date": "2026-12-26",
+      "time": "02:54",
+      "added_at": "2026-12-26 04:17",
+      "title": "BBC質疑美晶片管制成效長臂管轄",
+      "summary": "BBC質疑美晶片管制成效 長臂管轄…三個不可能任務",
+      "rationale": "晶片管制成效受質疑，可能降低技術供應穩定性，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -0.5,
+      "companies": [],
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rdkVRaVFvUWVPV0VhaUc3VW44QVFpdG5CX1d3RUtTdk5fWFZJUTdvbjZWNWdydFhKYUtxM1VsX3VrdWdOZ0psVFVFYmhqX0MtRkhMdWFtNEp4QdIBX0FVX3lxTE9FcWRFWG9yc1hZbUw1dnl4NFhRVlhoQjFPWHBOV0NzaHZzSnd0a3VUcDdlZVRPWThLVjctSFlHLXFsUWtnSEl5Wk5iSlgyUExJelpUM0hKWVNKVldtbmtF?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-5a106deda52b",
+      "date": "2026-12-26",
+      "time": "04:00",
+      "added_at": "2026-12-26 04:17",
+      "title": "SoftBankAI資料中心資金告急泡沫疑慮升溫",
+      "summary": "5000億美元AI夢踩煞車？SoftBank超級資料中心計畫資金告急，產業泡沫疑慮升溫",
+      "rationale": "資金告急且產業泡沫疑慮升溫，顯示計畫可行性受質疑，未經證實",
+      "category": "AI 資料中心建設",
+      "score": -1.0,
+      "companies": [],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMGpSSjdMVEp5a2NYcHZyQjJPSFRZZDlKbGdORktwRGxRd1FwM09abnFKdHM5TXhRUVpOQ1BoSFNlZnI1Q0p3RE84cjZ2UkhzNlBtd2UtbXFBc2hJWHdnckh0NUQ5VXpGSl81cFg5bTZYR20temQtQUR5dUl6VTRvdVhobFlsdTVkTkxQTHB3?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-ptt-ed3e0a3a7ef2",
       "date": "2026-12-26",
@@ -105,21 +150,6 @@
       "companies": [],
       "source": "堅料網",
       "url": "https://news.google.com/rss/articles/CBMiigRBVV95cUxPVHdXSTdXX21walVQa0ZzQkR5UWYtVFpiOUJ0bTc0QVpuMjZpdlROUzBCMnhJSnNUQWZSLXIxN1BRdEhmVGxqQV9BMFlrN2RTbzlMblpxcVNoVUhELUpPR1hSSVg1NnRHc01vLW5zZnJhUDI2bmNnQkVUN2dRSEVXQ19PbFVyQlNxN3BJMGVldjlHSUg1N3V4dDItSmFkZndZOHQ0NHpfQzE4ZU5wNVctY2tqZ3lpc3pIR0g1SzN4dG0tVEZMUHBIcFUzVXA0RlY1NlpvR3ZMdk1oR2I4UFc0bFFuZlNFVlRHaDIwNTFlSC1vNjlPUXp3dUxHYWZQR0VuM2lDeFdoWUswYVN3NFBjUmxhUnl2OTAzSHhqUHNjM2VUUFZQd1lya0FBa2cxVHE0UmN1TE54TmljQm42eEUtZ1ZSUlpPY0dqSm5TVl9HdUIzeVBxd2N6cC1BNG9qOUJHRHd5Mks4enVWWFNoOE5Kd2t2aDhjUXhjNDNzelBZMkZtYUs1TE1CeTVqaDdjN1VuY05RWTdib1A4aW83cG0taTdqR3Bpd2hnVFNlTnphV0U2aXZoei1Mc2lVcWEzajZTY3gwVk5aWXkzQTdyeVQ2T183ajN1R3NYa0lTMFNHbm53ajNqSzBSb3JDdVZTYVpJblp0Ui03OTZ2WkdMR1ZIMWNLdWZTdWppemc?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-1456e60611c8",
-      "date": "2026-12-25",
-      "time": "23:00",
-      "added_at": "2026-12-26 01:24",
-      "title": "AI牽動全球政經局勢",
-      "summary": "2026年財經十大新聞 AI牽動全球政經局勢",
-      "rationale": "全球政經局勢受AI影響，具潛在風險與機遇，但資訊未具體，屬中性偏利多",
-      "category": "重大政治人物與政策",
-      "score": 0.1,
-      "companies": [],
-      "source": "大紀元",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WeEw3bDlhdjJLdzRUX1c3N3FGaGJoVkNRbkZxaU9zMmRQVlZ6czdfOGZJcGFrclVuejNodUZpcVRDMHdMVHp5R2xsQWpSVWcta2w5N0RPZ0Q5MGQycGEyeHFR0gFnQVVfeXFMTnhwUVQzLUpBc0FnVHFKejNqcUdLNlhuWnRfdlFCVV92UmF1ck5sN3ZHdmo2WjVXRVFkVDNzV2ZDeEdjU3Q5MjV3NldrS0JaYnZ5QTFaRE5EU3ZtT2VJNjZ6M296Z1c2QQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -228,36 +258,6 @@
       "companies": [],
       "source": "經濟日報",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQjBXMFU1cm9vZ1RxbGZWNFJ6U2RKSmYzYi1BaWFqQjNsUG5WNzU5Z2xyMmhZZm5ORE9wTlpPZmhBYTdfS1VHb2xJclkzMTBINzFYM3VrUFozN1lkckJCWnl5Z01Rb1Jmb1dEbk96aEtGTEJLWldFNURsWHI4dlloQmNVVQ?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-fe7ddddb6dec",
-      "date": "2026-12-25",
-      "time": "19:09",
-      "added_at": "2026-12-26 00:42",
-      "title": "技術自主與人才培育是台灣未來競爭力",
-      "summary": "台灣不能只靠半導體撐起未來：技術自主、人才培育，才是國家真正的競爭力",
-      "rationale": "強調長期產業發展方向，有利技術自主與人才，屬正面但非直接利多",
-      "category": "其他",
-      "score": 0.1,
-      "companies": [],
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0yTzF6WGRjeGZuQ0pZVHZwTEwyZFh3SnJMU3ZWOUhSVUNIVE92SkpsTHplRHgxVmVkTE5XYjk5MnRPbDRmWVZyanA5c2FjTGJ1cV9XUG5iNWNTX3R0Q0HSAWNBVV95cUxQc0xpeW9tNzNFYndLUmdybjl3Y2NiX3NBVF9mWkI5RVJqN3lUT29qczRDQlFhWUtVMTJQeTRtaTVCY0RiTVl3eTA1bG05QXNsS21aMmI0LWl5QkRCNjh6N3V0VWs?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-014730d92515",
-      "date": "2026-12-25",
-      "time": "18:44",
-      "added_at": "2026-12-26 00:42",
-      "title": "台股社群輿情海巡日報",
-      "summary": "📊 2026-12-25 台股社群輿情海巡日報",
-      "rationale": "僅為輿情報告，無實質產業影響，與AI產業無直接關聯",
-      "category": "財報與資金流",
-      "score": 0.0,
-      "companies": [],
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9QWmRlZk55YU9EYUtqSjhsX2hFUGg1MFY1dTg3UEFfdWQtZUhRTXpZbXQ4TUJ6QnRmYVR2YWN3d2FzczExOWRKc1hRZGN4WUx6UTNuU1lrbFRBTXpYdVHSAWNBVV95cUxQbm9MQUJMOUU2QU1Cd3VERHVXdkljcnE2UGtwUjA3UDYxUXU4a3hJaG1HWTl6SWtsc1c4Z2FwTUNyd0xYNzlFMUpwbWxCQVRyaHpOMFY4STV4djZhb3Y3LTRVOGc?oc=5",
       "judged_by": "model"
     },
     {
@@ -3333,12 +3333,12 @@
   ],
   "stance": {
     "tw": {
-      "label": "中性偏多",
-      "text": "台積電獲川普強調產能來源，台灣AI供應鏈受重視，但美對台晶片管制升級帶來部分風險。"
+      "label": "中性偏空",
+      "text": "美推晶片管制影響台灣AI供應鏈，台積電代工調價風險與資金鏈緊張，短期利空顯現"
     },
     "us": {
-      "label": "利空",
-      "text": "多項晶片出口管制加碼，尤其針對中國與東南亞，引發產業鏈不確定性與成本壓力。"
+      "label": "中性偏空",
+      "text": "美中晶片管制對峙加劇，出口限制擴張，AI產業擴張受阻，資金流動性面臨壓力"
     }
   },
   "market": {
@@ -3374,54 +3374,54 @@
   "sectors": [
     {
       "name": "輝達",
-      "stance": "偏多",
-      "text": "美國算力租賃管制與AI投資重估推動需求，主導地位受肯定。"
+      "stance": "中性偏空",
+      "text": "晶片管制與算力租賃限制影響其市場擴張，資金流動性受壓"
     },
     {
       "name": "台積電",
-      "stance": "偏多",
-      "text": "川普強調產能來源，台積電代工地位受肯定，2027調價預期帶動信心。"
+      "stance": "中性偏空",
+      "text": "美管制加劇，代工調價風險與台灣供應鏈受壓，資金流動性受考驗"
     },
     {
       "name": "聯發科／博通",
       "stance": "中性",
-      "text": "無直接政策或財報支持，市場關注度有限，影響力中性。"
+      "text": "晶片管制影響中企進展，但無直接產能或訂單衝擊明確證據"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "偏多",
-      "text": "AI數據分析與全球市場商機擴張，雲端AI需求持續成長。"
+      "text": "AI數據分析推動智能交易，雲端AI需求持續成長"
     },
     {
       "name": "AI／半導體、台灣科技基金",
-      "stance": "偏多",
-      "text": "全球Edge AI市場釋放商機，技術自主與資金重估推動投資意願。"
+      "stance": "分化",
+      "text": "資料中心資金告急與電力限制，部分投資受挫，但AI成長仍具潛力"
     },
     {
       "name": "台灣中小型基金",
-      "stance": "中性偏多",
-      "text": "台股社群輿情與產業動能支持，但缺乏具體財報或政策支撐。"
+      "stance": "中性",
+      "text": "資金流動性受政策與晶片管制影響，缺乏明確成長支撐"
     },
     {
       "name": "資安基金／ETF",
-      "stance": "中性",
-      "text": "無直接事件觸發，AI發展與資安需求間關係未明確顯現。"
+      "stance": "中性偏多",
+      "text": "AI股與金融熱點波動，資安需求因AI擴張而提升"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "市場關注AI資金流動，但高股息類型未受直接影響。"
+      "text": "市場關注晶片管制，但高股息資產未見顯著資金流入"
     }
   ],
   "watchlist": [
-    "川普簽署晶片管制法案後，台積電與台灣供應鏈的實際影響程度。",
-    "美對東南亞晶片管制失效，對台灣半導體出口的實際衝擊與調整。",
-    "輝達算力租賃管制生效後，AI資料中心投資與企業採購行為變化。",
-    "中際旭創反駁砍單並宣布續擴產，對台灣中端半導體廠商的信號意義。",
-    "全球Edge AI市場商機釋放，對台灣AI應用與產業落地的推動力。"
+    "美對台積電晶片管制加碼，影響台灣半導體供應鏈穩定性",
+    "軟銀AI園區融資斷鏈，資料中心投資風險上升",
+    "全球Edge AI市場釋放279億商機，顯示AI應用需求持續",
+    "美推晶片出口限制，中企AI進展受壓，技術追趕受制",
+    "輝達算力租賃管制生效，AI產業擴張面臨成本與供應限制"
   ],
   "market_updated_at": "2026-12-26 03:36",
-  "overview_updated_at": "2026-12-26 02:56",
+  "overview_updated_at": "2026-12-26 04:20",
   "morning_report": {
     "date": "2026-12-25",
     "updated_at": "2026-12-25 07:49",
@@ -4147,6 +4147,24 @@
       "d": "2026-12-26"
     },
     {
+      "id": "rss-b38711695009",
+      "k": "軟銀押注5千億美元俄亥俄AI園區遇考驗SBEne",
+      "t": "軟銀押注5千億美元俄亥俄AI園區遇考驗：SB Energy暫緩上市，融資斷鏈風險攀升",
+      "d": "2026-12-26"
+    },
+    {
+      "id": "rss-3628a09ad93b",
+      "k": "BBC質疑美晶片管制成效長臂管轄三個不可能任務",
+      "t": "BBC質疑美晶片管制成效 長臂管轄…三個不可能任務",
+      "d": "2026-12-26"
+    },
+    {
+      "id": "rss-5a106deda52b",
+      "k": "5000億美元AI夢踩煞車SoftBank超級資",
+      "t": "5000億美元AI夢踩煞車？SoftBank超級資料中心計畫資金告急，產業泡沫疑慮升溫",
+      "d": "2026-12-26"
+    },
+    {
       "id": "rss-4d23e570a14c",
       "k": "蘋果穩健獲利重奪市值龍頭成AI避風港",
       "t": "蘋果穩健獲利重奪市值龍頭成AI避風港",
@@ -4526,8 +4544,8 @@
     },
     {
       "id": "rss-535ae97d5627",
-      "k": "美八大科技巨頭敲定年底大限全面啟動外部AI安全評",
-      "t": "美八大科技巨頭敲定年底大限 全面啟動外部AI安全評估",
+      "k": "美八大科技巨頭啟動AI安全評估",
+      "t": "美八大科技巨頭啟動AI安全評估",
       "d": "2026-12-25"
     },
     {
