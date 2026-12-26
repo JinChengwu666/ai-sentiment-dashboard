@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-27 01:17",
+  "updated_at": "2026-12-27 01:51",
   "range": {
     "start": "2026/12/23",
     "end": "2026/12/27"
   },
-  "headline": "AI需求熱絡推升半導體產能與資金進場，部分企業面臨成本與融資壓力",
+  "headline": "AI需求推動半導體產能擴張，台積電與輝達受利多支撐，記憶體價格走跌與資安風險形成部分壓力。",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,55 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-28594c87ed6b",
+      "date": "2026-12-26",
+      "time": "05:41",
+      "added_at": "2026-12-27 01:51",
+      "title": "鴻海廣達遭外資連續賣超",
+      "summary": "鴻海與廣達遭外資連續賣超，這波籌碼變化反映了什麼市場觀點?",
+      "rationale": "外資連續賣超反映市場對鴻海與廣達AI相關業務信心不足，屬利空",
+      "category": "財報與資金流",
+      "score": -1.0,
+      "companies": [
+        "鴻海",
+        "廣達"
+      ],
+      "source": "CMoney",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1zZVdjM2Z2NlJENmVkUGV1YmZuZERtNmZkTVhTR2p4X2ZnbHM2aU54OVFFX2JDSUxzaUhJRExXYU51TkVqR2VzaHR5NzBBR1ZkYnpYYWtXVzZDYWpiRno3MXlmUmVRemJuS3R5YjA0TWlsSWxYUFVWSDFNQQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-e5b192c7882c",
+      "date": "2026-12-26",
+      "time": "08:44",
+      "added_at": "2026-12-27 01:51",
+      "title": "Z世代批AI增工作難度計畫離職",
+      "summary": "人工智慧（AI）工具使用越來越普及，一項全球研究顯示，儘管Z世代以精通科技聞名，但在使用AI的企業中，58%的Z世代第一線員工計劃離職；高達73%的Z世代表示，AI讓工作更困難，然而，逾9成主管卻認為AI讓員工工作更輕鬆。. AI熱潮來襲，人力資源與勞動力管理軟體公司UKG和",
+      "rationale": "Z世代員工對AI工作難度不滿，可能影響企業人力穩定與AI應用接受度，未經證實",
+      "category": "財報與資金流",
+      "score": -0.8,
+      "companies": [],
+      "source": "中央社",
+      "url": "https://www.cna.com.tw/news/aopl/202612260010.aspx",
+      "ptt_push": "6",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-7c2ca4ff14b1",
+      "date": "2026-12-26",
+      "time": "02:45",
+      "added_at": "2026-12-27 01:51",
+      "title": "伊朗助中國船隻通過荷莫茲海峽",
+      "summary": "伊朗：美伊戰爭期間曾助中國船隻安全通過荷莫茲海峽",
+      "rationale": "涉及國際航運與地緣政治，未直接影響AI產業或相關股票，屬中性",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9RRXJjTnNrdXd3MDB6YllERUlHdHNCeFN3ckxfYW8tejA5bWdMUDRHek1CTlY1UHdOMjlxNXJxa0NKa3c0RENLclVKOExad2FfTTFDQjJNQ3N6LUwwNEV1RjVBZ2ZVZ9IBa0FVX3lxTE5WQUtJMkIxMk1oQUYybklBVFBWUGFmRXI1QnNTNHZ4cXFCUmNYaDFHcDBzVlhnZDkwbEhabWdmZ3Ztakk4SFpCUnRKZ1FIWkZadWtSd2VLOUEtYmh4bHhOWE9KZDlvWW81T05v?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-ptt-91ea86633ee5",
       "date": "2026-12-26",
@@ -215,36 +264,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-acf235b9fb09",
-      "date": "2026-12-26",
-      "time": "12:40",
-      "added_at": "2026-12-27 00:44",
-      "title": "伊朗戰爭推升能源成本，美俄受益",
-      "summary": "伊朗戰爭推升全球能源成本！燃料進口國被迫多付7千億美元，美俄受益最多 | 李靖棠 | 新聞",
-      "rationale": "未經證實，且與AI產業無直接關聯",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB5MENGa0xUTGNJMG8zSzZLNE96MDlzVC1LTW1UZUVYdzBPXy0zSzhpQzZjeVBQT2RMYS1kZGJSMVhrYU8zU2tZSkVoRmdqZw?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-0355b6e0ef80",
-      "date": "2026-12-26",
-      "time": "08:01",
-      "added_at": "2026-12-27 00:44",
-      "title": "第二戶放寬影響房貸與消費",
-      "summary": "【欸唉新跪的生存週報】我還在算每月多幾百塊房貸，新聞已經在聊第二戶放寬了",
-      "rationale": "房市政策調整與AI產業無直接關聯，屬中性",
-      "category": "各國金融體系",
-      "score": 0.0,
-      "companies": [],
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1iY1ZzWDFkVFhWX3lScFRaRGRqbzJhY0RZZXBBRjROTDAzOXhKdF9Vbm5IeFJaZVhKU3J0R25mYnFNdWlJUXdCS3FYZDJCVF9ydmNCY21sOUJiWlc3MnfSAWNBVV95cUxQTkNWNGZES1AwV0dPbDhIMG56M01TY0RuclVOZGRiTW5vMTRYNGlMeGxld3JVMlBsSzBmc1FiWjM4RnFQVFR6b0ZLc1lDaVA1WlpLNVFCR1AwOHh5LXZDdjNwVTA?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ptt-510676cb48fa",
       "date": "2026-12-26",
       "time": "23:24",
@@ -393,21 +412,6 @@
       "companies": [],
       "source": "BigGo 財經",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8tcy1hdGVZSVJDTEFscUhDbHdqdTBMUWkzdEwtQXlnc0tCN1haOERtaEhyNmc3MXBKMmxzd1VjbEV6bGh5dmlGT3ZFZUlndkRjYXp6U3dDV0RGRlJoU0tEOVNwRQ?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-68fbdc6af0d2",
-      "date": "2026-12-26",
-      "time": "07:13",
-      "added_at": "2026-12-27 00:06",
-      "title": "俄羅斯再度空襲基輔",
-      "summary": "俄羅斯在聖誕節停火結束後數小時內再度空襲基輔 作者 Investing.com Investing.com 香港",
-      "rationale": "地緣衝突升級可能影響全球供應鏈與出口管制，屬利空",
-      "category": "重大政治人物與政策",
-      "score": -0.5,
-      "companies": [],
-      "source": "股市報價& 財經新聞",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zSW5FM3llQVBTc1VTR2ZvQVlwWER0WEhKWmtPdFZONzRzYUZLaFBRU0RhM2hJTG4zdDVxTnF0b2hWWm1MRnpidXl2YXhVUGFxMW95LW4xazF2TFZEVTRfSU5YVmVpSWxmWXc?oc=5",
       "judged_by": "model"
     },
     {
@@ -3285,11 +3289,11 @@
   "stance": {
     "tw": {
       "label": "利多",
-      "text": "台積電產能逼近97%、麥肯錫肯定台灣半導體優勢，資金持續進場，AI需求強勁支持產業發展。"
+      "text": "台積電產能逼近97%、AI需求增強，且獲政策與市場資金支持，顯示台灣半導體優勢持續強化。"
     },
     "us": {
       "label": "利多",
-      "text": "黃仁勳調整AI財報規則、輝達資金流動與出貨增長，顯示AI生態鏈持續擴張與技術演進。"
+      "text": "輝達受AI需求與財報推動，雖有出口管制與資安風險，但整體市場仍偏多，反映技術領導地位。"
     }
   },
   "market": {
@@ -3305,7 +3309,7 @@
         3646.7
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-27 00:44（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-27 01:51（台北時間）。"
     },
     "fx": {
       "value": 32.983,
@@ -3319,60 +3323,60 @@
         32.983
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-27 00:44（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-27 01:51（台北時間）。"
     }
   },
   "sectors": [
     {
       "name": "輝達",
-      "stance": "相對偏多",
-      "text": "財報與資金流顯示市場對AI需求信心，雖有出口管制影響，但整體仍受資金支持。"
+      "stance": "偏多",
+      "text": "AI需求旺盛，出貨與財報表現強勁，資金持續流入。"
     },
     {
       "name": "台積電",
       "stance": "偏多",
-      "text": "產能逼近97%、資金加碼，AI需求強勁，漲價風險與成本壓力並存。"
+      "text": "產能逼近飽和，先進製程需求強，漲價訊號明確。"
     },
     {
       "name": "聯發科／博通",
       "stance": "中性偏多",
-      "text": "博通獲賣空者轉買，反映客製化晶片需求上升，聯發科未見明確動能。"
+      "text": "博通獲賣超資金，反映客製化晶片需求上升，聯發科未見明確動能。"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "中性",
-      "text": "AI應用擴張，但無直接財報或政策支持，市場關注有限。"
+      "text": "AI運算需求成長，但未見直接財報或政策支持，影響有限。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "AI需求過熱、產能飽和，資金持續流入相關基金，產業動能強。"
+      "text": "AI資料中心建設加速，台灣半導體具優勢，資金持續配置。"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性",
-      "text": "無明確財報或政策支持，資金流動偏保守，缺乏顯著動能。"
+      "text": "無明確事件支持或衝擊，資金流動未顯著變化。"
     },
     {
       "name": "資安基金／ETF",
-      "stance": "中性偏空",
-      "text": "AI駭客事件頻傳，但未造成系統性影響，資安風險屬短期性。"
+      "stance": "偏空",
+      "text": "AI駭客攻擊頻傳，引發資安風險關注，但未見實際供應鏈中斷。"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "市場波動影響對沖基金，高股息基金未見明顯資金流入或流出。"
+      "text": "無直接利多或利空事件，市場關注點偏移至成長型科技。"
     }
   ],
   "watchlist": [
-    "台積電產能逼近97%可能引發漲價，需觀察下游客戶訂單與成本承擔。",
-    "輝達出口管制與AI政策變動，影響全球供應鏈與台灣半導體出口。",
-    "AI融資潮擴大，2027償債壓力上升，需關注資金流動與企業負債結構。",
-    "記憶體價格下跌與通膨反覆，反映AI運算成本結構變化與市場調整。",
-    "軟銀AI園區融資斷鏈，可能影響全球AI資料中心建設與投資信心。"
+    "台積電產能逼近97%可能引發漲價，影響AI整體成本結構。",
+    "輝達出口管制與資安風險持續影響國際供應鏈穩定性。",
+    "記憶體價格下跌反映AI運算需求過熱，可能導致供應鏈調整。",
+    "資安事件頻傳，需觀察企業是否加速轉向內建防護機制。",
+    "AI融資壓力上升，可能影響後續投資與擴張計畫執行。"
   ],
-  "market_updated_at": "2026-12-27 00:44",
-  "overview_updated_at": "2026-12-27 00:53",
+  "market_updated_at": "2026-12-27 01:51",
+  "overview_updated_at": "2026-12-27 01:55",
   "morning_report": {
     "date": "2026-12-26",
     "updated_at": "2026-12-26 07:45",
@@ -3468,7 +3472,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-27 00:44",
+    "updated_at": "2026-12-27 01:51",
     "date": "2026-12-24",
     "prev_days": 5,
     "history": [
@@ -3956,9 +3960,9 @@
     "verdict": "資金由半導體、電腦週邊、航運流出，轉向通信網路、生技醫療、電子零組件；通信網路成交占比升至 8.23%，較前5日平均增加 1.3 個百分點。",
     "source_label": "證交所類股成交量值（12/24 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-27 00:44",
+  "sector_rotation_updated_at": "2026-12-27 01:51",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-27 00:44",
+    "updated_at": "2026-12-27 01:51",
     "source_label": "12/24 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4083,7 +4087,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-27 00:44",
+  "tw_turnover_updated_at": "2026-12-27 01:51",
   "seen_events": [
     {
       "id": "rss-ptt-ed3e0a3a7ef2",
@@ -4405,38 +4409,56 @@
     },
     {
       "id": "rss-ptt-91ea86633ee5",
-      "k": "中國車企營收增加1700億利潤卻減少1000億",
-      "t": "中國車企營收增加1700億 利潤卻減少1000億",
+      "k": "中國車企營收增1700億利潤減1000億",
+      "t": "中國車企營收增1700億利潤減1000億",
       "d": "2026-12-26"
     },
     {
       "id": "rss-43c2cbd938b6",
-      "k": "2330台積電晶片法案影響層次晶元封測ic設計伺",
-      "t": "2330 台積電 - 晶片法案影響層次：晶元、封測、ic設計、伺服器、設備廠務- 股市爆料同學會",
+      "k": "台積電受晶片法案影響層次擴大",
+      "t": "台積電受晶片法案影響層次擴大",
       "d": "2026-12-26"
     },
     {
       "id": "rss-64cb9853d00f",
-      "k": "日本航空旗下ZIPAIR載客破500萬人次傳統航",
-      "t": "日本航空旗下 ZIPAIR 載客破 500 萬人次 傳統航空搶攻低成本市場成轉型關鍵 - 商傳媒",
+      "k": "日本航空ZIPAIR載客破500萬人次",
+      "t": "日本航空ZIPAIR載客破500萬人次",
       "d": "2026-12-26"
     },
     {
       "id": "rss-077145c5ab13",
-      "k": "日月光投控11月營收月年雙增分析師持續看好後市營",
-      "t": "日月光投控11月營收月、年雙增 分析師持續看好後市營運表現",
+      "k": "日月光11月營收月年雙增",
+      "t": "日月光11月營收月年雙增",
       "d": "2026-12-26"
     },
     {
       "id": "rss-1647cd4fb0be",
-      "k": "川普贏學你信說美控制荷莫茲海峽油價卻衝破97美元",
-      "t": "川普「贏學」你信？說美控制荷莫茲海峽　油價卻衝破97美元",
+      "k": "美聲稱控荷莫茲海峽油價衝破97美元",
+      "t": "美聲稱控荷莫茲海峽油價衝破97美元",
       "d": "2026-12-26"
     },
     {
       "id": "rss-7abec91af48f",
-      "k": "EatonCorporationPLCETN股價",
-      "t": "Eaton Corporation, PLC | ETN 股價走勢與即時報價",
+      "k": "ETN股價即時報價",
+      "t": "ETN股價即時報價",
+      "d": "2026-12-26"
+    },
+    {
+      "id": "rss-28594c87ed6b",
+      "k": "鴻海與廣達遭外資連續賣超這波籌碼變化反映了什麼市",
+      "t": "鴻海與廣達遭外資連續賣超，這波籌碼變化反映了什麼市場觀點?",
+      "d": "2026-12-26"
+    },
+    {
+      "id": "rss-ptt-e5b192c7882c",
+      "k": "主管員工兩樣情研究揭多數Z世代批AI反增工作難度",
+      "t": "主管員工兩樣情　研究揭多數Z世代批AI反增工作難度",
+      "d": "2026-12-26"
+    },
+    {
+      "id": "rss-7c2ca4ff14b1",
+      "k": "伊朗美伊戰爭期間曾助中國船隻安全通過荷莫茲海峽",
+      "t": "伊朗：美伊戰爭期間曾助中國船隻安全通過荷莫茲海峽",
       "d": "2026-12-26"
     },
     {
