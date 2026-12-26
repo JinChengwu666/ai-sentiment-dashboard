@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-26 08:05",
+  "updated_at": "2026-12-26 09:08",
   "range": {
     "start": "2026/12/22",
     "end": "2026/12/26"
   },
-  "headline": "美晶片管制加劇中企追趕，AI資料中心資金風險上升，台股受政策與資金流雙重影響",
+  "headline": "美中晶片管制加劇，AI資料中心資金風險上升，台股受政策與資金流影響偏多與偏空並存",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,23 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-f58248024e19",
+      "date": "2026-12-26",
+      "time": "08:08",
+      "added_at": "2026-12-26 09:07",
+      "title": "華碩推出AI瞄準點電競螢幕",
+      "summary": "華碩250Hz曲面電競螢幕下殺269美元 導入AI瞄準點搶攻玩家市場 商傳媒",
+      "rationale": "AI功能導入電競螢幕，提升產品競爭力，但未明確影響AI產業核心，未經證實。",
+      "category": "重大政治人物與政策",
+      "score": 0.1,
+      "companies": [
+        "華碩"
+      ],
+      "source": "SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxOT0tPQVY0RFFNOGtPWnp0Z0tLNFRlSElKT2o2cS1mTVJFOVA2dkMyTk1KY2xXSU9EczRVOTRlR25QbkRnUHZWdjE2bWc3NnIybi1EOEdBVGJHOHVXQmt6OXA5YVVXQkM1MUJrX3pNbHZxMWNjU2xPNU9WbGRRd3M3QU1JNDQ5LUQ0YVpyTFVRdkdXRzgxWDRXS093Z2tVamRuYnk3ZDY4ZG5YZUM0c1piazZabjRFQ3F4eWdSZlh3bC1jM3NwZ1UzcC1ESXQ4eFJ2TlB1TUNxZWR0bkpUemsxMGF6RF9Pb2tTZDJUdFVZbTdmOWxGRW1BRzFDcHRCcUo0T19JelZNaEpGMDZNMFNPWHU0TzdGMWpXZWpIczBNVHlxaXVUWnRoWGJJSVEtMkxPNVhvMFB0eVBLTmgycXBTU1pOTFZCV0FkRTY1MjQ4UUdCZ0tzSG5QVTQ3WHJnRW5hci11VjZWalIzOHhMTmNvaUowOXFoMXQ0Q3dKMmNiX3l0R3ItWWN1dQ?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-2e47fd25ac1e",
       "date": "2026-12-26",
@@ -1100,21 +1117,6 @@
       "companies": [],
       "source": "vocus",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PVHgwdC1JZnRSaGhnam8tbFBIdnlhbGk3RWNFbXAwMlRiNTNTT3J1RUgtU0RZdGU0SHdJRVNqYUFDNlo5OEhEcWIyRy1uMmcydlZEWktoZktoaEFkRmfSAWNBVV95cUxQU091WXEwS1FPMzNUVGI1cVU0MVZPQTlkX2l4c3BLYURkSTBndlFDRDlZeDRQRE54bzg4UjUxV18tZ25iQ25SeUZvSEJtUzIxUTRJZGhTOXR6WHdOem5EeU9BbFk?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-10ebf9682c97",
-      "date": "2026-12-24",
-      "time": "11:13",
-      "added_at": "2026-12-25 00:12",
-      "title": "美國GDP成長超預期將升息",
-      "summary": "美國第三季GDP終值成長4.3% 市場預期聯準會1月升息",
-      "rationale": "高GDP引發升息預期，增加AI企業融資成本與投資風險",
-      "category": "統計數據",
-      "score": -0.5,
-      "companies": [],
-      "source": "LIFE 生活網",
-      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPVjVVcVNDdUNmV3FoOGlzUFAtU1l5WTZVOGZSRnJLemt3X3lyNHZOa2MtT3ZQQWNGTWpyRjVGUFByeE8yY3NQUUQxWGZfUFVpSDlJb1Z6dU9CUV80VXhqb2toLVdrWjJCc3VQbHBkbWUtWjdXeGtmYXQybzVpMndsbmxsdTZTOUw0MDhDYTI2ZDgwTFZuZXpaZGU1dElVeWNLZkpiWmV0dmtpS3F6VWlrOUxzX3RoVkdWZVRsSmxyMk4wUUVPcDdoUEpNVkpLR3ZqNlV0LW5lT0Q3bXdNUWVUOFhJMVJjdTYtSllKSVRIb2VfSmRyWUkyWndPX3VySElEYjRwMTZnOE4tZ3NyZ3U2U2c1Z2ZtZjFMNXo3ZlN3VUdEem5pM1ZUWUtFeFR4ZXdGeVhJYw?oc=5",
       "judged_by": "model"
     },
     {
@@ -3337,12 +3339,12 @@
   ],
   "stance": {
     "tw": {
-      "label": "中性偏空",
-      "text": "美推晶片管制與台股相關政策引發市場擔憂，台積電調價與資金斷鏈風險增加，但AI投資與部分財報正面訊號提供支撐。"
+      "label": "中性偏多",
+      "text": "華碩電競螢幕與中際旭創擴產提供正面動能，台積電調價與資金風險局部壓制，整體政策與財報訊號平衡。"
     },
     "us": {
       "label": "利空",
-      "text": "多項晶片管制政策加碼，包括川普簽署法案與出口限制，引發AI產業鏈供應鏈緊張與市場恐慌，資金流動受壓。"
+      "text": "多項晶片管制政策加碼，包括川普簽署法案與出口限制，引發AI供應鏈緊張與市場恐慌，影響全球資金流動。"
     }
   },
   "market": {
@@ -3358,74 +3360,74 @@
         3646.7
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-26 07:33（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-26 09:08（台北時間）。"
     },
     "fx": {
       "value": 32.983,
       "unit": "新台幣／美元",
-      "change7d": -0.36,
+      "change7d": -0.35,
       "series": [
+        33.099,
         33.104,
         33.016,
         33.078,
-        33.054,
         32.983
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-26 07:33（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-26 09:08（台北時間）。"
     }
   },
   "sectors": [
     {
       "name": "輝達",
-      "stance": "中性偏空",
-      "text": "美推動算力租賃管制與晶片管制，輝達主導地位受影響，資金流動性風險上升。"
+      "stance": "偏空",
+      "text": "美推算力租賃管制與晶片出口限制，影響其市場主導地位與資金流動。"
     },
     {
       "name": "台積電",
-      "stance": "偏空",
-      "text": "美晶片管制與調價風險加劇，台積電代工受政策影響，資金與市場信心受壓。"
+      "stance": "中性偏多",
+      "text": "川普強調其晶片產能，但代工價調漲引發成本壓力，政策與財務訊號混雜。"
     },
     {
       "name": "聯發科／博通",
       "stance": "中性",
-      "text": "無直接政策或財報影響，市場關注度有限，未見明顯利多或利空訊號。"
+      "text": "無直接事件，僅有PC廠庫存高漲，影響零組件供應，未顯著影響業績。"
     },
     {
       "name": "甲骨文／CoreWeave",
-      "stance": "中性偏多",
-      "text": "AI資安與算力需求上升，推動雲端與資料中心投資，具備長期成長潛力。"
+      "stance": "偏多",
+      "text": "AI數據分析與智能交易發展推動雲端與算力需求，帶動相關技術應用。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
-      "stance": "分化",
-      "text": "AI資料中心資金風險與晶片管制衝突，部分基金受壓，但全球市場仍具成長動能。"
+      "stance": "偏空",
+      "text": "軟銀資料中心融資斷鏈與資金告急，反映AI基建資金風險升溫。"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性",
-      "text": "缺乏具體財報或政策支持，市場關注度低，投資動能有限。"
+      "text": "無明確事件，僅有技術與財報資訊，缺乏直接影響評估。"
     },
     {
       "name": "資安基金／ETF",
-      "stance": "偏多",
-      "text": "AI資安攻擊風險被提昇，資安投資需求上升，反映政策與技術雙重動能。"
+      "stance": "中性偏多",
+      "text": "AI資安攻擊被列為2027最大威脅，反映資安投資需求提升。"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "無直接相關事件，市場對高股息配置興趣有限，未見明顯資金流入。"
+      "text": "無直接事件，市場波動主要由AI政策與資金流驅動，非股息相關因素。"
     }
   ],
   "watchlist": [
-    "美晶片管制政策持續加碼，影響台灣半導體供應鏈與代工需求。",
-    "軟銀資料中心資金斷鏈風險，反映AI資本支出動能受壓。",
-    "台積電代工價調漲可能引發產業鏈成本壓力與反應。",
-    "AI資安攻擊風險上升，資安基金與相關產業獲利動能受關注。",
-    "全球Edge AI市場商機釋放，可能帶動邊緣運算與設備需求。"
+    "美對台晶片管制政策持續加碼，影響台灣半導體出口與國際供應鏈結構。",
+    "軟銀資料中心融資斷鏈風險擴大，反映AI資本支出與財務融資變數升溫。",
+    "台積電代工價調漲可能影響客戶成本結構，需觀察下游訂單反應。",
+    "全球Edge AI市場釋放279億商機，顯示AI應用擴張潛力，具備長期成長空間。",
+    "美推算力租賃管制與輝達受影響，反映AI算力供應鏈政策風險上升。"
   ],
-  "market_updated_at": "2026-12-26 07:33",
-  "overview_updated_at": "2026-12-26 08:09",
+  "market_updated_at": "2026-12-26 09:08",
+  "overview_updated_at": "2026-12-26 09:10",
   "morning_report": {
     "date": "2026-12-26",
     "updated_at": "2026-12-26 07:45",
@@ -3521,7 +3523,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-26 07:33",
+    "updated_at": "2026-12-26 09:08",
     "date": "2026-12-24",
     "prev_days": 5,
     "history": [
@@ -4009,9 +4011,9 @@
     "verdict": "資金由半導體、電腦週邊、航運流出，轉向通信網路、生技醫療、電子零組件；通信網路成交占比升至 8.23%，較前5日平均增加 1.3 個百分點。",
     "source_label": "證交所類股成交量值（12/24 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-26 07:33",
+  "sector_rotation_updated_at": "2026-12-26 09:08",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-26 07:33",
+    "updated_at": "2026-12-26 09:08",
     "source_label": "12/24 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4136,7 +4138,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-26 07:33",
+  "tw_turnover_updated_at": "2026-12-26 09:08",
   "seen_events": [
     {
       "id": "rss-ptt-ed3e0a3a7ef2",
@@ -4190,6 +4192,12 @@
       "id": "rss-2e47fd25ac1e",
       "k": "輝達股價回檔歷史漲幅僅五成",
       "t": "輝達股價回檔歷史漲幅僅五成",
+      "d": "2026-12-26"
+    },
+    {
+      "id": "rss-f58248024e19",
+      "k": "華碩250Hz曲面電競螢幕下殺269美元導入AI",
+      "t": "華碩250Hz曲面電競螢幕下殺269美元 導入AI瞄準點搶攻玩家市場 - 商傳媒",
       "d": "2026-12-26"
     },
     {
