@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-26 10:02",
+  "updated_at": "2026-12-26 10:48",
   "range": {
     "start": "2026/12/22",
     "end": "2026/12/26"
   },
-  "headline": "美中晶片管制加劇，AI資料中心資金風險上升，台股受政策與資金流影響偏多與偏空並存",
+  "headline": "美晶片管制加劇中企追趕，台積電漲價風險與AI資金流動性受關注",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,56 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-bfb8c9cd6c88",
+      "date": "2026-12-26",
+      "time": "09:44",
+      "added_at": "2026-12-26 10:48",
+      "title": "賣空者出清輝達轉買博通押注客製化晶片",
+      "summary": "大賣空 Michael Burry 出清輝達看漲期權！轉買博通押注客製化晶片",
+      "rationale": "賣空者轉買博通反映市場對客製化晶片需求看漲，顯示產業信心提升",
+      "category": "財報與資金流",
+      "score": 0.6,
+      "companies": [
+        "輝達",
+        "博通"
+      ],
+      "source": "動區動趨",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT2R3eHhneFhlenUwRjFHb21vVTJlNlQ3eXRFRlNIc2M3cmZSeThCX1BtMTRXbGtPa2RKNno2VzJ2Yi1oZTd1ajJCNjNtZWtITlZVZzZTOU9BNXVfaHkzbGdUN3NwNVA2MGI3aDItR1J5UG1XOGdjNGpJYk00bUM4dDVMWWdoYV96NXN6Q2o5UWlxb29zRHBB?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-73788897df3c",
+      "date": "2026-12-26",
+      "time": "10:33",
+      "added_at": "2026-12-26 10:48",
+      "title": "台積電傳漲價5到10％影響AI成本",
+      "summary": "台積電傳漲價5％～10％，AI與手機大廠誰更難把成本轉給客戶？-下午先生",
+      "rationale": "未經證實，漲價將增加AI廠商成本，難轉嫁，利空產業與股價",
+      "category": "財報與資金流",
+      "score": -0.8,
+      "companies": [
+        "台積電"
+      ],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5fOHU0N095Q2M0bDdZX3hpbUNlY0I3OHhaNm5ObEI4WHF3NnlXbjFvRkN3dVVwTUM3ZW1TTTNmM245dGI5MXcxZXoxM2pjaXk1d3pKNmtIakVIeU4tVHNJc2Q0bEZDdmxYdkwyUEFfUmhYTHRJNjBhWDJaTQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ae9dc84b7352",
+      "date": "2026-12-26",
+      "time": "06:00",
+      "added_at": "2026-12-26 10:48",
+      "title": "AI泡沫未破信貸危機提前來",
+      "summary": "2027大預測》AI泡沫還沒破、信貸危機先敲門？ 「3大風暴」恐提前報到- 財經",
+      "rationale": "預測信貸危機提前，反映資金風險上升，未經證實",
+      "category": "各國金融體系",
+      "score": -1.5,
+      "companies": [],
+      "source": "中時新聞網",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BTllIX3k1aHNidXBEdjVWcVpHOGVxUGZoM0hyaDR5OUEwNkRTcnM5elVnb3VxMW02SjM4X0xsd1JnU2UtVDdWRFEwVlJnc290ZkltRkpISE15aHAxRF9nM0tVTW1UZjZyLW9oYlZn?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-39c2ae4eb4d5",
       "date": "2026-12-26",
@@ -189,6 +239,21 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-6c53421af20f",
+      "date": "2026-12-25",
+      "time": "03:17",
+      "added_at": "2026-12-26 10:48",
+      "title": "位元迪爾股價暴漲12%，AI轉型與融資風險",
+      "summary": "位元迪爾（BTDR）股價暴漲近12%，高波動下AI轉型與融資風險成焦點",
+      "rationale": "股價暴漲反映市場對AI轉型樂觀，雖有融資風險，但整體為利多",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVnJaT3laSFRTaG5DSmRRSEYxRFEtdW42MFJ1VUhlTV9EWWF6Q1BuMzNjZUhzY0ZPV0ZxQURmRUNHdUZpa3RRX2prVUo0c29hMTg0NlZJWlhyUTF1S0ZyTUNHc1pPS3ZkLWpZdkp3QVA0T0dFMWRISURTQmFNdEF1aVZCTHNNb0hHSGdzSV9B?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-4b0024a92eab",
       "date": "2026-12-25",
       "time": "20:18",
@@ -284,21 +349,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-9497001bf9da",
-      "date": "2026-12-25",
-      "time": "23:26",
-      "added_at": "2026-12-26 00:42",
-      "title": "美中晶片禁令雙方觀點對峙",
-      "summary": "美中 AI 晶片禁令：黃仁勳vs前白宮顧問，誰的看法更正確？",
-      "rationale": "未明確結果，僅為意見對比，無實質產業影響",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vQk0yQ1RuMWh1MXdlNHVCYUZRVFNGc0swWnVPUHBxN0F6Q3JzbWRSQVFHajhVY09UYWdKNUZoZWJqZnNGNEFKdkFLcGNlNEZJeWZYcjZ0TUR0YXoycGfSAWNBVV95cUxPNXhQanlqS2RaSEx1c2diWWx1Q0M3X2tVcjljNEhLXzRUR04xcXA4Yml4Qjk4d2JuRWx5c1ZvZWtWSk1HRjQ5eWw5blRkRjBJakdZeGNYazlhQmwtYzhZWVI0cm8?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ptt-580b5999fac7",
       "date": "2026-12-25",
       "time": "23:11",
@@ -312,21 +362,6 @@
       "source": "TVBS新聞網",
       "url": "https://news.tvbs.com.tw/world/4070322",
       "ptt_push": "13",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-a420a37ff8ae",
-      "date": "2026-12-25",
-      "time": "21:21",
-      "added_at": "2026-12-25 23:59",
-      "title": "俄烏停火前沿AI模型不再普及",
-      "summary": "一週熱榜精選：俄烏迎來首次聖誕停火！前沿AI模型不再人人有份",
-      "rationale": "戰事停火與AI模型普及無直接關聯，產業影響微弱",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "群益期貨",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTURyN0Z4M1RrUkZuZUl3TXc4VEZnZlRsUm5BWWozRlhUMDQ4NlNQLXAtRVd5SWZvRG5Bcl8ydEhpbFMydUNLN1Jpc3VyQU90MU5WOGNKSVQzVDNlXzBVdDFzSUdYRzJoQjkwbGN3aWNIVXBIR1RNdVVENzNxVWxDVzYxN2ZUVXg3S3dkTnB2bw?oc=5",
       "judged_by": "model"
     },
     {
@@ -1859,23 +1894,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-3c262ffba75a",
-      "date": "2026-12-23",
-      "time": "16:00",
-      "added_at": "2026-12-24 22:30",
-      "title": "美台歐日齊緊縮 2027匯率股債走向",
-      "summary": "2026 超級央行週落幕！日本央行升息至 1.50%、美台歐日齊緊縮，英國按兵不動，2027 匯率股債怎麼走？｜股市話題",
-      "rationale": "全球多國升息壓縮企業融資與投資，不利AI產業擴產與資金投入",
-      "category": "各國金融體系",
-      "score": -0.9,
-      "companies": [
-        "永豐金"
-      ],
-      "source": "永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMi4gRBVV95cUxQTkUyZ1RkQWFDX2p0Ylp5MmdrOWhybzNQREtKMEx4ZGFQQ2w0VmFsRkFxdW4ycHh1UEd6dVZGV2ZyRU5TUk44eU1DMC02NXNxMzB4WU4yLXNZMWtaNThMS0FOaVhaT19kNGZqSTU5NFhPZFlTcGdubzB5LWxVdmNQR3JKZXJjTDd2TDJERy1GTlVTbFlOWW1UV1RKU1BUQklpcXBSYTNwN21BTC1xcE5NSFNpbkpxWjdXWHI5YXZOeW1YSUR3QnNtR1pnZGRKbE5tZFVfT2EwOG5UUzZ3MVdxX3RJbmN4dFlEYXJMVE5DR3ZGVXlzU1dUY0xhMk9sdXVsZ1dLYk8xb0JleVFxZmltY1Vmb1Y5cm1YUWRqNVR4eGpLRUJ4NDEyY3JaYV9UNk12OUJTcDBDSG9SZzlrSlN2bVVzQkZ6bXg4S3dHUnEzVk5hM0lEc3lvODhhWjZJRC1yZkJvYWlkdlNDb2pwcXpTYi1MOXB0QnotX05YM3VHbExfQVJ6M1lyN0J3Nmt5czVpdEw3RG1TSnZ0Q1VUS1BKZTNQNlN4YWJQQW9HZk1BOWIyQmhRSWc0R3VZbWRIbWh0OGJxM1BzRjJDOFBKcnhSZUlmNXVLbzhTWTROUG0wMWlRNzlfRlBYWjhTemNqc1VHY001OUJ2NUhmODFYZFNDTWk2TVAxdzQ4NnBhZVF5WHY5NXIyQWU5eTRkcVJHOXhQQjF4SV84QTU1X3poSjg3OTFfd2J1YWNhVWcwWkNLb3FLUHd2Q09tX1h3dlJiOTBNX2Z2VG9EcURrVU9ab24waE5B?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-afcf359eb7b4",
       "date": "2026-12-23",
       "time": "16:00",
@@ -2825,24 +2843,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-ptt-467bbc44d91f",
-      "date": "2026-12-23",
-      "time": "06:38",
-      "added_at": "2026-12-23 07:15",
-      "title": "輝達信用評等降風險升",
-      "summary": "輝達信用評等遭降至「AA-」 標普點名2大風險成隱患",
-      "rationale": "信用評等下降反映財務風險增加",
-      "category": "財報與資金流",
-      "score": -0.8,
-      "companies": [
-        "輝達"
-      ],
-      "source": "PTT股票板",
-      "url": "https://www.pttweb.cc/bbs/Stock/M.1797979099.A.19A",
-      "ptt_push": "6",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-305790b878f3",
       "date": "2026-12-23",
       "time": "06:07",
@@ -3341,12 +3341,12 @@
   ],
   "stance": {
     "tw": {
-      "label": "中性偏多",
-      "text": "華碩電競螢幕與中際旭創擴產提供正面動能，台積電調價與資金風險局部壓制，整體政策與財報訊號平衡。"
+      "label": "中性偏空",
+      "text": "台積電漲價與美管制政策衝突，資金流動性受壓，但AI需求仍具支撐。"
     },
     "us": {
       "label": "利空",
-      "text": "多項晶片管制政策加碼，包括川普簽署法案與出口限制，引發AI供應鏈緊張與市場恐慌，影響全球資金流動。"
+      "text": "美多項晶片管制加碼，引發全球供應鏈緊張，AI產業擴張受阻。"
     }
   },
   "market": {
@@ -3362,7 +3362,7 @@
         3646.7
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-26 09:08（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-26 10:48（台北時間）。"
     },
     "fx": {
       "value": 32.983,
@@ -3376,60 +3376,60 @@
         32.983
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-26 09:08（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-26 10:48（台北時間）。"
     }
   },
   "sectors": [
     {
       "name": "輝達",
       "stance": "偏空",
-      "text": "美推算力租賃管制與晶片出口限制，影響其市場主導地位與資金流動。"
+      "text": "美推算力租賃管制，輝達主導地位受影響，市場出現空頭押注。"
     },
     {
       "name": "台積電",
-      "stance": "中性偏多",
-      "text": "川普強調其晶片產能，但代工價調漲引發成本壓力，政策與財務訊號混雜。"
+      "stance": "偏空",
+      "text": "傳漲價影響AI成本，且受美管制政策牽動，需求與利潤面受壓。"
     },
     {
       "name": "聯發科／博通",
-      "stance": "中性",
-      "text": "無直接事件，僅有PC廠庫存高漲，影響零組件供應，未顯著影響業績。"
+      "stance": "偏多",
+      "text": "賣空者出清轉買博通，反映客製化晶片需求上升。"
     },
     {
       "name": "甲骨文／CoreWeave",
-      "stance": "偏多",
-      "text": "AI數據分析與智能交易發展推動雲端與算力需求，帶動相關技術應用。"
+      "stance": "中性",
+      "text": "AI資料中心建設商機存在，但資金融資變數未明確。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
-      "stance": "偏空",
-      "text": "軟銀資料中心融資斷鏈與資金告急，反映AI基建資金風險升溫。"
+      "stance": "分化",
+      "text": "全球AI市場商機釋放，但資金鏈與管制風險並存。"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性",
-      "text": "無明確事件，僅有技術與財報資訊，缺乏直接影響評估。"
+      "text": "無具體事件支持，資金動向不明顯。"
     },
     {
       "name": "資安基金／ETF",
-      "stance": "中性偏多",
-      "text": "AI資安攻擊被列為2027最大威脅，反映資安投資需求提升。"
+      "stance": "偏多",
+      "text": "AI資安攻擊被列為2027最大威脅，投資風險上升。"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "無直接事件，市場波動主要由AI政策與資金流驅動，非股息相關因素。"
+      "text": "無直接事件影響，市場波動未顯著觸及高股息類別。"
     }
   ],
   "watchlist": [
-    "美對台晶片管制政策持續加碼，影響台灣半導體出口與國際供應鏈結構。",
-    "軟銀資料中心融資斷鏈風險擴大，反映AI資本支出與財務融資變數升溫。",
-    "台積電代工價調漲可能影響客戶成本結構，需觀察下游訂單反應。",
-    "全球Edge AI市場釋放279億商機，顯示AI應用擴張潛力，具備長期成長空間。",
-    "美推算力租賃管制與輝達受影響，反映AI算力供應鏈政策風險上升。"
+    "台積電漲價對AI代工成本的實際影響仍待證實。",
+    "美晶片管制對中國AI進展的實際限制效果需觀察。",
+    "輝達因算力租賃管制面臨的業務調整與客戶反應。",
+    "博通獲客製化晶片買盤是否具備可持續性。",
+    "AI資安攻擊風險上升對資安基金投資決策的影響。"
   ],
-  "market_updated_at": "2026-12-26 09:08",
-  "overview_updated_at": "2026-12-26 09:10",
+  "market_updated_at": "2026-12-26 10:48",
+  "overview_updated_at": "2026-12-26 10:54",
   "morning_report": {
     "date": "2026-12-26",
     "updated_at": "2026-12-26 07:45",
@@ -3525,7 +3525,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-26 09:08",
+    "updated_at": "2026-12-26 10:48",
     "date": "2026-12-24",
     "prev_days": 5,
     "history": [
@@ -4013,9 +4013,9 @@
     "verdict": "資金由半導體、電腦週邊、航運流出，轉向通信網路、生技醫療、電子零組件；通信網路成交占比升至 8.23%，較前5日平均增加 1.3 個百分點。",
     "source_label": "證交所類股成交量值（12/24 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-26 09:08",
+  "sector_rotation_updated_at": "2026-12-26 10:48",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-26 09:08",
+    "updated_at": "2026-12-26 10:48",
     "source_label": "12/24 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4140,7 +4140,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-26 09:08",
+  "tw_turnover_updated_at": "2026-12-26 10:48",
   "seen_events": [
     {
       "id": "rss-ptt-ed3e0a3a7ef2",
@@ -4204,8 +4204,26 @@
     },
     {
       "id": "rss-39c2ae4eb4d5",
-      "k": "新聞民主黨是一群笨蛋威剛董座美晶片管看板Stoc",
-      "t": "[新聞] 「民主黨是一群笨蛋」威剛董座：美晶片管- 看板 Stock",
+      "k": "威剛董座批民主黨笨蛋美晶片管",
+      "t": "威剛董座批民主黨笨蛋美晶片管",
+      "d": "2026-12-26"
+    },
+    {
+      "id": "rss-bfb8c9cd6c88",
+      "k": "大賣空MichaelBurry出清輝達看漲期權轉",
+      "t": "大賣空 Michael Burry 出清輝達看漲期權！轉買博通押注客製化晶片",
+      "d": "2026-12-26"
+    },
+    {
+      "id": "rss-73788897df3c",
+      "k": "台積電傳漲價510AI與手機大廠誰更難把成本轉給",
+      "t": "台積電傳漲價5％～10％，AI與手機大廠誰更難把成本轉給客戶？-下午先生",
+      "d": "2026-12-26"
+    },
+    {
+      "id": "rss-ae9dc84b7352",
+      "k": "2027大預測AI泡沫還沒破信貸危機先敲門3大風",
+      "t": "2027大預測》AI泡沫還沒破、信貸危機先敲門？ 「3大風暴」恐提前報到- 財經",
       "d": "2026-12-26"
     },
     {
@@ -4596,6 +4614,12 @@
       "id": "rss-4b0024a92eab",
       "k": "世芯科技台股群組分析報告",
       "t": "世芯科技台股群組分析報告",
+      "d": "2026-12-25"
+    },
+    {
+      "id": "rss-6c53421af20f",
+      "k": "位元迪爾BTDR股價暴漲近12高波動下AI轉型與",
+      "t": "位元迪爾（BTDR）股價暴漲近12%，高波動下AI轉型與融資風險成焦點",
       "d": "2026-12-25"
     },
     {
