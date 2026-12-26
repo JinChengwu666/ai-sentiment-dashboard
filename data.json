@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 18:20",
+  "updated_at": "2026-12-26 18:55",
   "range": {
     "start": "2026/12/22",
     "end": "2026/12/26"
@@ -14,6 +14,38 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-834603c9618f",
+      "date": "2026-12-26",
+      "time": "18:46",
+      "added_at": "2026-12-26 18:55",
+      "title": "輝達出口管制砍中國營收",
+      "summary": "輝達(NVDA)盤後回落，出口管制會砍掉多少中國營收？-柏宇 KD 獲利模式",
+      "rationale": "出口管制直接影響核心市場營收，未經證實但屬重大利空",
+      "category": "重大政治人物與政策",
+      "score": -1.0,
+      "companies": [
+        "輝達"
+      ],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNd0hTc09HLS1lVWxBbDhMdTBsMDRESmYxdzVEemN4bm9YaFl0bHF2LUpiQ0o3MER3a1B6cVVhVHdSX3o5OWRvcjJYRE1DUWhVVzdXbGtLd3JPZ1NZT0NVajFSV3A0RHpkYTZHREk4Y29JNlctUUNwMElGeEpqeFk0cw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-cc6e9c8b719f",
+      "date": "2026-12-26",
+      "time": "12:20",
+      "added_at": "2026-12-26 18:55",
+      "title": "中國反擊美國晶片管制",
+      "summary": "[新聞] 中國準備反擊川普晶片管制？專家揭北京恐- 看板 Stock",
+      "rationale": "軍用需求曝光引發出口管制升級，屬利空",
+      "category": "重大政治人物與政策",
+      "score": -0.8,
+      "companies": [],
+      "source": "ptt.cc",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rS0d6QzF1Q0ZfeFJ1d05fUkJmQS1NMGs2bGtUbDI4MTNuc2R0SEhsS29MTTE1LVlLaklMYUNIVmZsdGc1bnlZZGxmclRnSmpMYUF2QlBhb1VlZVRaSzc1TXVR?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-ptt-bfa45f371223",
       "date": "2026-12-26",
@@ -879,21 +911,6 @@
       "companies": [],
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE16bFNrZVhpREM4MHFMMXpNbUhGeWlBLXRRdEhSMVF0cEVuUllmZXY4cXhvcVVZeWJDektBcG1IU1RGeFJtV091bzlEMVAwVVE?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ca58bd5634cc",
-      "date": "2026-12-25",
-      "time": "13:20",
-      "added_at": "2026-12-25 13:51",
-      "title": "軟銀IPO停擺 資料中心投資受考驗",
-      "summary": "軟銀子公司IPO暫停 孫正義5000億美元資料中心投資計畫受考驗",
-      "rationale": "IPO暫停反映資金動能受阻，影響資料中心投資計畫，未經證實",
-      "category": "AI 資料中心建設",
-      "score": -0.8,
-      "companies": [],
-      "source": "自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9EakdaZW1oWTdDN0ZBVEVDZm1XS1NDU2pvTE9DLTd2aG03ZFptZnR4TlRlU1UtX0lVekktaWU4RF8wNU1YYm9ENUJQUXRKMU9UNEdzVTAtc1RKNmc1ZHBN0gFkQVVfeXFMTlQ0UjJwX2dvakptQ1BrSXh4T2JWbDc2V0lkZXB6Z25KMVE4Zm9ZSFBJdVVPdGIxMUUwOUEtZ1RScm9yeERHRTFoNVFVaFVjQlNqLVhGZWdrdmRlcGdYbjVQRlVDRg?oc=5",
       "judged_by": "model"
     },
     {
@@ -2421,22 +2438,6 @@
       "source": "PTT股票板",
       "url": "https://www.pttweb.cc/bbs/Stock/M.1798008593.A.1B6",
       "ptt_push": "38",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ptt-7b57a654ce01",
-      "date": "2026-12-23",
-      "time": "09:45",
-      "added_at": "2026-12-23 15:37",
-      "title": "墨西哥擬轉嫁台廠晶片順差遭經濟部駁回",
-      "summary": "針對外媒報導，墨西哥政府希望爭取將台灣廠商在墨西哥生產的產品納入台灣對美貿易數據，經濟部今天表示，依國際貿易實務，貨物原產地應依生產、製造或加工情形認定，並非以貨物存放地或出口地為準，墨方提出的作法未必符合美國原產地認定標準，仍應以美方官方資訊為準。. 彭博：墨西哥擬調整台灣晶片",
-      "rationale": "可能影響貿易數據認定，引發出口管制與政策壓力，屬利空",
-      "category": "重大政治人物與政策",
-      "score": -0.2,
-      "companies": [],
-      "source": "中央社",
-      "url": "https://www.cna.com.tw/news/afe/202612230030.aspx",
-      "ptt_push": "24",
       "judged_by": "model"
     },
     {
@@ -4268,8 +4269,20 @@
     },
     {
       "id": "rss-ptt-bfa45f371223",
-      "k": "台股飆漲排擠房市套牢凍成交",
-      "t": "台股飆漲排擠房市 套牢凍成交",
+      "k": "台股飆漲排擠房市",
+      "t": "台股飆漲排擠房市",
+      "d": "2026-12-26"
+    },
+    {
+      "id": "rss-834603c9618f",
+      "k": "輝達NVDA盤後回落出口管制會砍掉多少中國營收柏",
+      "t": "輝達(NVDA)盤後回落，出口管制會砍掉多少中國營收？-柏宇 KD 獲利模式",
+      "d": "2026-12-26"
+    },
+    {
+      "id": "rss-cc6e9c8b719f",
+      "k": "新聞中國準備反擊川普晶片管制專家揭北京恐看板St",
+      "t": "[新聞] 中國準備反擊川普晶片管制？專家揭北京恐- 看板 Stock",
       "d": "2026-12-26"
     },
     {
@@ -8926,18 +8939,6 @@
       "id": "rss-06f64fdb453e",
       "k": "美光財報大跌AI科技股反彈",
       "t": "美光財報大跌AI科技股反彈",
-      "d": "2026-12-20"
-    },
-    {
-      "id": "rss-197de46d079d",
-      "k": "台股震盪法人長線投資價值已現",
-      "t": "台股震盪 法人：長線投資價值已現",
-      "d": "2026-12-20"
-    },
-    {
-      "id": "rss-140df684934a",
-      "k": "台積電AI供應鏈僅ASIC獲利",
-      "t": "台積電AI供應鏈僅ASIC獲利",
       "d": "2026-12-20"
     }
   ]
