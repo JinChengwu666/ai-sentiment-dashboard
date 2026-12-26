@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 20:55",
+  "updated_at": "2026-12-26 21:43",
   "range": {
     "start": "2026/12/22",
     "end": "2026/12/26"
@@ -14,6 +14,24 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-ptt-97c5685604c4",
+      "date": "2026-12-26",
+      "time": "21:20",
+      "added_at": "2026-12-26 21:42",
+      "title": "台積電產能逼近97% 先進製程傳漲價",
+      "summary": "全球企業大舉擴建人工智慧（AI）資料中心，晶圓代工龍頭台積電也面臨產能吃緊。科技媒體《WCCFtech》引述產業報告指出，台積電整體產能利用率已飆升至約97%逼近滿載，不僅幾乎沒有空間消化臨時急單，更讓台積電握有絕對的定價主導權，市場傳出最快將從2027年第一季起調漲先進製程價格",
+      "rationale": "AI資料中心擴建推高產能需求，台積電掌握定價權，利多明顯，未經證實。",
+      "category": "AI 資料中心建設",
+      "score": 1.1,
+      "companies": [
+        "台積電"
+      ],
+      "source": "三立新聞網",
+      "url": "https://www.setn.com/news/1962106",
+      "ptt_push": "9",
+      "judged_by": "model"
+    },
     {
       "id": "rss-ptt-b987fa6bc04f",
       "date": "2026-12-26",
@@ -664,21 +682,6 @@
       "companies": [],
       "source": "SUN MEDIA",
       "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxONXlwNTlSQWx0b20zRXZNR3d0N2R4SUhYempreFN1U2VSSEJMU0xSWF90VXM4aE1nYWlPc0l4N2thR3M4cU9KYjNReENpQU9iM0lvWXlJaG5tNXdiNE05eGFNVzAzcE96UE5pMEhWYV8waUp1Qm9QcDBTMVJKU0FWaDNvWXBZUmdkVmEtbDQtdTRyMFVqcEtEV0NaN29wYVhta2s0WWpOMW45YmNTZnMwQjhGLWc2bGd3em0weDM5eUlsTkhVOEdjZ3VtZ0VBN0FJcFN3cDRIcWFTUmZBd01JTTJQaUhJZlBycEozLU5yNnlCck1YV0F6V29hQXFtVUdXSktXcUluREVmaTRRbTZUM1N6MjJDY2hzSDRWb3p1eTNyNjlRMDF6YlF2Z2lzTW5XTnVjYUhsM25ySlliX3lsbllhcm1oR0lwVHZpcFp6dFNxSEtmeWp4aUhNZFYzZ2hWMjN1OEE0RHIyMGRNeVgtUENSNzRhcDc5dGl2UlNrRUtodHgyanlPV1psbw?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ddd418252faf",
-      "date": "2026-12-25",
-      "time": "18:27",
-      "added_at": "2026-12-25 19:13",
-      "title": "特朗普支持芯片管制 AI交易撤退",
-      "summary": "華爾街早報：三大指數齊漲迎聖誕，特朗普轉向支持芯片管制，AI交易出現大撤退",
-      "rationale": "芯片管制支持利多，但AI交易撤退反映市場擔憂，未經證實",
-      "category": "財報與資金流",
-      "score": 0.2,
-      "companies": [],
-      "source": "PANews",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcWlqM1F4bElwbXlPN18tSzVUdF9YVWFNUl9wRmlwZXdneDVHZks5QVRJNXBtX1NKZl9wVG5NX0UySDZmTGE3cDBYWnc2Z0pzT1Y4N2RtWUV2djFSR0huUHhmcXY0OVVsUkVjZlFrWXUzS281eU1XR0JGbnhKN0tnZG5rS1Nldw?oc=5",
       "judged_by": "model"
     },
     {
@@ -4302,8 +4305,14 @@
     },
     {
       "id": "rss-ptt-b987fa6bc04f",
-      "k": "科技恐慌AI駭客多柯達全錄老牌廠逆轉勝",
-      "t": "科技恐慌！AI駭客多 柯達、全錄老牌廠逆轉勝",
+      "k": "AI駭客頻傳老牌廠重返微縮膠片生產",
+      "t": "AI駭客頻傳 老牌廠重返微縮膠片生產",
+      "d": "2026-12-26"
+    },
+    {
+      "id": "rss-ptt-97c5685604c4",
+      "k": "台積電產能利用率逼近97外媒爆明年Q1先進製程漲",
+      "t": "台積電產能利用率逼近97%！外媒爆明年Q1先進製程漲價5至10%",
       "d": "2026-12-26"
     },
     {
@@ -8936,12 +8945,6 @@
       "id": "rss-d4843cc8690e",
       "k": "NVIDIA財報影響台股AI族群",
       "t": "NVIDIA財報影響台股AI族群",
-      "d": "2026-12-20"
-    },
-    {
-      "id": "rss-2a8e04541407",
-      "k": "標題Re新聞Anthropic祭出重大AI安全限",
-      "t": "標題 Re: [新聞] Anthropic祭出重大AI安全限制！下一代Opu",
       "d": "2026-12-20"
     }
   ]
