@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-26 13:06",
+  "updated_at": "2026-12-26 13:49",
   "range": {
     "start": "2026/12/22",
     "end": "2026/12/26"
   },
-  "headline": "AI需求推動半導體建設，資金流動分化，地緣管制加劇成本壓力",
+  "headline": "AI財報規則調整與資金流轉反映市場對半導體供應鏈的重估，台積電與輝達動向帶動科技股多頭氛圍。",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,21 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-046d7c3eb8d1",
+      "date": "2026-12-26",
+      "time": "07:50",
+      "added_at": "2026-12-26 13:48",
+      "title": "AI錢荒央行揭3道壓力",
+      "summary": "AI鬧錢荒》AI股修正不只是漲多 央行揭露3道壓力",
+      "rationale": "央行揭露資金壓力，顯示AI產業資金緊張，未經證實",
+      "category": "各國金融體系",
+      "score": -1.5,
+      "companies": [],
+      "source": "自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5la0tsbW5kejl4Z1d4N1BNYUU2Uk1ocVRabFU4a1BVQVJfaVhEbEt3Sll2Z1J5b2sxVUFETDJOTEZjTWZoSmhPZTdlbmpESUtfUEF5aGtDMVk?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-055499eb30f1",
       "date": "2026-12-26",
@@ -27,21 +42,6 @@
       "companies": [],
       "source": "vocus.cc",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhVU9iQlpxYnllRlRPN053WVJhMVlDYWE0eVNmYThvRERzRjVTVTVjajBXYkU2YlBqUUt5X1Vidko5SU44cUZheEJzTk5YMXFWTGVnNjRHR1Y5WXQ4eWfSAWNBVV95cUxQZFU1TEJIcHJGcV9fQ0R6Y1cyRmtkUy1JMlNBTkk5bUlJeUF2eENTZzBLakFUZHRndlFnd2xLbE5tZ3Q3dzJKbzhWU1BsVmNpOGJ0VmVlNWZlcVYyZnFmaTROUUE?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-0adfaac1a5f3",
-      "date": "2026-12-26",
-      "time": "07:26",
-      "added_at": "2026-12-26 13:06",
-      "title": "軟銀暫緩俄州AI園區融資承壓",
-      "summary": "軟銀傳暫緩能源子公司IPO 5000億美元俄州AI園區融資承壓",
-      "rationale": "重大融資承壓顯示AI園區資金動能受挫，未經證實但影響投資信心",
-      "category": "財報與資金流",
-      "score": -0.6,
-      "companies": [],
-      "source": "PChome Online 新聞",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX21BUnlTcnlwU2c2dG01RFNtY1BGbXZ0SjFxcDUtTS1xVTV1SG4yWnNVbkRTcENuWlZLdFNjSG1YM0ZLa052OXJZZ3VCQWF1NWJZMzJxSGFscHhxNHdNLUxQZVh6ZVAwZ3ByTzhhWHJQYzB3SnFpM2JkWngtTktMMXhpX1FqZ1k?oc=5",
       "judged_by": "model"
     },
     {
@@ -282,6 +282,23 @@
       "companies": [],
       "source": "vocus.cc",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96TFNaRjM3TmZRVUdhZUlJSVlRUmZKbmpyTFc0cWpHOVhpeWFqYXpDY0dSTXZDVk92dk1RYnA2emxuTzUzYmtfeXppZkc2QnV3MHBrS0hrVmMzNW12NnfSAWNBVV95cUxOQkRycHg2VWtMeEM4MEF3eHNNVjJCQjBBY01WeWtJZW14ZUFkbC1PZVJxYndTQ1ZXY2oyaHA2Q1J1U05zOXdGVVVxQXBLa3EzbzdJMllqTVM5eVc0WmlxcmV2ek0?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-b71fe0107f3a",
+      "date": "2026-12-25",
+      "time": "22:52",
+      "added_at": "2026-12-26 13:48",
+      "title": "得州延遲併網 亞馬遜核電直供搶先機",
+      "summary": "得州擬推遲併網審查，亞馬遜靠核電直供搶得數據中心用電先機",
+      "rationale": "亞馬遜採用核電直供降低用電成本，有利AI數據中心擴張，未經證實",
+      "category": "AI 資料中心建設",
+      "score": 0.6,
+      "companies": [
+        "亞馬遜"
+      ],
+      "source": "富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN3A0VWlMVzRKcktuYXVrMWxCUU5nMDJOTFc3anhNbDF1UmdHM1FnR3djREFBZWJ0WTVQS1gwNXlqMHRaMUd2dVR5a2ZxRW5tT0k2WDJCc3F5VjRIYl9wb05acmF1c1JxeHFWUjhxTjdLb2R4RC10ekNnX1h5TFd4V0VQLXlWYnVMbV9BczFmZEI4d2ZWSndVaVVFbVdBYTN2SXlJeU9menhnd3hRR2pQRE1xQQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -782,21 +799,6 @@
       ],
       "source": "Rti 中央廣播電臺",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wUzNQaEN3R3oxNURHNlphS3o1U0NhTFQ3VU52ZjJ4eXFGVzdRNWIzN3BuLXd2QlJOaWpuWHU5TUNqQmd2MmZ6RjVhcGttc2M3bjRQWXVWVDg?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-4c3e5b69d093",
-      "date": "2026-12-25",
-      "time": "12:55",
-      "added_at": "2026-12-25 14:44",
-      "title": "美國晶片管制東南亞失效",
-      "summary": "美國晶片管制恐徒勞無功！BBC揭東南亞三大「不可能任務」",
-      "rationale": "東南亞繞過晶片管制，利多AI供應鏈彈性，未經證實",
-      "category": "重大政治人物與政策",
-      "score": 0.6,
-      "companies": [],
-      "source": "UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5menJTc2NYSGM5OVlmNUJKUm9rcmQ4WDg3LUxPYzcxWk92ajRRSzM5SlJYLS12NDVYc0dSTkJ0dUZwVGlCTzBURnRLSGk1Qlho?oc=5",
       "judged_by": "model"
     },
     {
@@ -3341,12 +3343,12 @@
   ],
   "stance": {
     "tw": {
-      "label": "中性偏多",
-      "text": "麥肯錫肯定台灣半導體優勢，輝達資金轉向博通，但美管制與資金風險仍存。"
+      "label": "利多",
+      "text": "麥肯錫指出台灣半導體具AI優勢，黃仁勳租賃政策調整反映產業結構轉型，資金流向台灣科技鏈積極。"
     },
     "us": {
-      "label": "利空",
-      "text": "多項AI出口管制與晶片限制法案加碼，影響全球供應鏈與市場信心。"
+      "label": "利多",
+      "text": "美推動晶片管制與算力租賃管制，強化AI供應鏈控制，刺激對台積電與AI資料中心需求。"
     }
   },
   "market": {
@@ -3362,7 +3364,7 @@
         3646.7
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-26 12:22（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-26 13:49（台北時間）。"
     },
     "fx": {
       "value": 32.983,
@@ -3376,60 +3378,60 @@
         32.983
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-26 12:22（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-26 13:49（台北時間）。"
     }
   },
   "sectors": [
     {
       "name": "輝達",
-      "stance": "分化",
-      "text": "資金出清轉向博通，但美國管制與租賃限制帶來負面影響。"
+      "stance": "偏多",
+      "text": "賣空出清轉買博通，資金押注客製化晶片，反映市場對AI算力需求穩定。"
     },
     {
       "name": "台積電",
-      "stance": "偏空",
-      "text": "漲價壓力與美管制加碼，成本與需求雙重壓力顯現。"
+      "stance": "分化",
+      "text": "漲價風險與AI需求優勢並存，財報與政策動能相互拉扯。"
     },
     {
       "name": "聯發科／博通",
       "stance": "偏多",
-      "text": "賣空者出清轉買博通，反映對客製化晶片需求上升。"
+      "text": "賣空者出清轉購博通，顯示對客製化晶片需求上升。"
     },
     {
       "name": "甲骨文／CoreWeave",
-      "stance": "中性",
-      "text": "AI數據分析推動智能交易，但無直接財報或政策支持。"
+      "stance": "中性偏多",
+      "text": "AI資料中心建設需求提升，但資金流動仍受全球政策影響。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "AI資料中心建設與市場商機擴大，資金持續投入。"
+      "text": "黃仁勳政策與麥肯錫報告強化台灣半導體優勢，資金持續流入。"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性",
-      "text": "無具體事件支持，資金動向未明確反映。"
+      "text": "無直接事件支持，資金動向未明顯反映在中小型科技公司。"
     },
     {
       "name": "資安基金／ETF",
-      "stance": "偏多",
-      "text": "AI資安攻擊被列為最大威脅，投資風險意識提升。"
+      "stance": "中性偏空",
+      "text": "AI資安攻擊風險被提及，但未見實際投資調整或資金流動。"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "AI投資進入重估階段，但無直接股息或穩定性支持。"
+      "text": "無相關財報或政策直接影響，無明顯資金流動跡象。"
     }
   ],
   "watchlist": [
-    "美對台晶片管制加碼，影響台灣半導體出口與成本結構。",
-    "輝達資金轉向博通，顯示客製化晶片需求上升趨勢。",
-    "台積電漲價風險與全球晶片管制升級形成雙重壓力。",
-    "AI資安攻擊威脅被重視，資安基金投資動向需觀察。",
-    "全球Edge AI市場商機擴大，推動半導體與邊緣運算需求。"
+    "台積電漲價風險與AI需求間的平衡點將影響資金流向。",
+    "美國晶片管制政策對中企AI進展的實際限制效果需觀察。",
+    "輝達資金轉向博通反映客製化晶片需求上升，持續關注。",
+    "AI資料中心建設資金動能受軟銀與得州併網進度影響。",
+    "全球Edge AI市場商機釋放，可能帶動邊緣運算相關技術成長。"
   ],
-  "market_updated_at": "2026-12-26 12:22",
-  "overview_updated_at": "2026-12-26 12:26",
+  "market_updated_at": "2026-12-26 13:49",
+  "overview_updated_at": "2026-12-26 13:53",
   "morning_report": {
     "date": "2026-12-26",
     "updated_at": "2026-12-26 07:45",
@@ -3525,7 +3527,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-26 12:22",
+    "updated_at": "2026-12-26 13:49",
     "date": "2026-12-24",
     "prev_days": 5,
     "history": [
@@ -4013,9 +4015,9 @@
     "verdict": "資金由半導體、電腦週邊、航運流出，轉向通信網路、生技醫療、電子零組件；通信網路成交占比升至 8.23%，較前5日平均增加 1.3 個百分點。",
     "source_label": "證交所類股成交量值（12/24 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-26 12:22",
+  "sector_rotation_updated_at": "2026-12-26 13:49",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-26 12:22",
+    "updated_at": "2026-12-26 13:49",
     "source_label": "12/24 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4140,7 +4142,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-26 12:22",
+  "tw_turnover_updated_at": "2026-12-26 13:49",
   "seen_events": [
     {
       "id": "rss-ptt-ed3e0a3a7ef2",
@@ -4234,14 +4236,20 @@
     },
     {
       "id": "rss-055499eb30f1",
-      "k": "從賣鏟子變包租公黃仁勳宣布VeraRubin只租",
-      "t": "從賣鏟子變包租公！黃仁勳宣布Vera Rubin只租不賣，會改寫AI財報規則嗎？",
+      "k": "黃仁勳宣布VeraRubin只租不賣改寫AI財報",
+      "t": "黃仁勳宣布Vera Rubin只租不賣改寫AI財報規則",
       "d": "2026-12-26"
     },
     {
       "id": "rss-0adfaac1a5f3",
       "k": "軟銀傳暫緩能源子公司IPO5000億美元俄州AI",
       "t": "軟銀傳暫緩能源子公司IPO 5000億美元俄州AI園區融資承壓",
+      "d": "2026-12-26"
+    },
+    {
+      "id": "rss-046d7c3eb8d1",
+      "k": "AI鬧錢荒AI股修正不只是漲多央行揭露3道壓力",
+      "t": "AI鬧錢荒》AI股修正不只是漲多 央行揭露3道壓力",
       "d": "2026-12-26"
     },
     {
@@ -4642,8 +4650,14 @@
     },
     {
       "id": "rss-ptt-6634bb80e0d0",
-      "k": "中國準備反擊川普晶片管制專家揭北京恐斷供AI命脈",
-      "t": "中國準備反擊川普晶片管制？專家揭北京恐斷供「AI命脈」原料：供應鏈緊",
+      "k": "中國反擊美國晶片管制供應鏈緊張",
+      "t": "中國反擊美國晶片管制供應鏈緊張",
+      "d": "2026-12-25"
+    },
+    {
+      "id": "rss-b71fe0107f3a",
+      "k": "得州擬推遲併網審查亞馬遜靠核電直供搶得數據中心用",
+      "t": "得州擬推遲併網審查，亞馬遜靠核電直供搶得數據中心用電先機",
       "d": "2026-12-25"
     },
     {
