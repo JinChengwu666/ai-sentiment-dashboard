@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 01:51",
+  "updated_at": "2026-12-27 02:22",
   "range": {
     "start": "2026/12/23",
     "end": "2026/12/27"
@@ -14,6 +14,21 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-6151646ed084",
+      "date": "2026-12-27",
+      "time": "01:18",
+      "added_at": "2026-12-27 02:21",
+      "title": "烏克蘭引進外資技術推動經濟轉型",
+      "summary": "烏克蘭戰後拚經濟轉型 專家倡議引進外資技術擺脫寡頭體制 商傳媒",
+      "rationale": "外資技術引進可能促進產業升級，但無直接AI相關內容，影響有限，未經證實。",
+      "category": "重大政治人物與政策",
+      "score": 0.1,
+      "companies": [],
+      "source": "SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxONU1fVlhTQWxwcm5NSmlPcHlhNzBlU3FHSkxVSXVGZWlQZEZDU1M2b2tGTTU5bFFQd2dGZC1TWmdoNUFtVklYZWhvN3ZBZDR2Zk1WeUtwWTBlR1A5enNGVkVxNURHVkRPRWs5SEZOT1daamFodllkb1lvNFpfaEFkcTkyR2F0Mld4RXRRVEZyZnhwTG9WOXpXY3BLN1FPVDVreGN3Rzd3TkgwYk8xbE1MbU1TQWhGZU1JcW0wQjNmQU1Sc2FWNElpZ2ZlR0dnN1ptOFh2MFJpdnlXVkFyWU9ZMFZaOG8wVFdzYmhhaUp6TVV3M2dzN2x2QkFVWjhWNzdvbFZDazMtcGVELUJDQVpVMnZWQnlFVS0xTmtIamh2dFNKVUFFcXVtUm5WRjJvU25TYnlmZlZSTjhqN0dMSTFUUXprclM2SzZWSUlMcnpNdlc1c2J2VHlNbmxqU3UwYWVVdy1HUUExLVFYWDJ1dzJ5M045LWxVRThtYnliM0cxMEdJclhjdHg2RDAwWExOVG9UMXo5YTZLb1paZzd6MzhHVnZPZ0c1VElTV1pVeQ?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-28594c87ed6b",
       "date": "2026-12-26",
@@ -46,21 +61,6 @@
       "source": "中央社",
       "url": "https://www.cna.com.tw/news/aopl/202612260010.aspx",
       "ptt_push": "6",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-7c2ca4ff14b1",
-      "date": "2026-12-26",
-      "time": "02:45",
-      "added_at": "2026-12-27 01:51",
-      "title": "伊朗助中國船隻通過荷莫茲海峽",
-      "summary": "伊朗：美伊戰爭期間曾助中國船隻安全通過荷莫茲海峽",
-      "rationale": "涉及國際航運與地緣政治，未直接影響AI產業或相關股票，屬中性",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9RRXJjTnNrdXd3MDB6YllERUlHdHNCeFN3ckxfYW8tejA5bWdMUDRHek1CTlY1UHdOMjlxNXJxa0NKa3c0RENLclVKOExad2FfTTFDQjJNQ3N6LUwwNEV1RjVBZ2ZVZ9IBa0FVX3lxTE5WQUtJMkIxMk1oQUYybklBVFBWUGFmRXI1QnNTNHZ4cXFCUmNYaDFHcDBzVlhnZDkwbEhabWdmZ3Ztakk4SFpCUnRKZ1FIWkZadWtSd2VLOUEtYmh4bHhOWE9KZDlvWW81T05v?oc=5",
       "judged_by": "model"
     },
     {
@@ -4090,6 +4090,12 @@
   "tw_turnover_updated_at": "2026-12-27 01:51",
   "seen_events": [
     {
+      "id": "rss-6151646ed084",
+      "k": "烏克蘭戰後拚經濟轉型專家倡議引進外資技術擺脫寡頭",
+      "t": "烏克蘭戰後拚經濟轉型 專家倡議引進外資技術擺脫寡頭體制 - 商傳媒",
+      "d": "2026-12-27"
+    },
+    {
       "id": "rss-ptt-ed3e0a3a7ef2",
       "k": "美晶片管制加劇中企AI追趕",
       "t": "美晶片管制加劇中企AI追趕",
@@ -4445,14 +4451,14 @@
     },
     {
       "id": "rss-28594c87ed6b",
-      "k": "鴻海與廣達遭外資連續賣超這波籌碼變化反映了什麼市",
-      "t": "鴻海與廣達遭外資連續賣超，這波籌碼變化反映了什麼市場觀點?",
+      "k": "鴻海廣達遭外資連續賣超",
+      "t": "鴻海廣達遭外資連續賣超",
       "d": "2026-12-26"
     },
     {
       "id": "rss-ptt-e5b192c7882c",
-      "k": "主管員工兩樣情研究揭多數Z世代批AI反增工作難度",
-      "t": "主管員工兩樣情　研究揭多數Z世代批AI反增工作難度",
+      "k": "Z世代批AI增工作難度計畫離職",
+      "t": "Z世代批AI增工作難度計畫離職",
       "d": "2026-12-26"
     },
     {
