@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 00:44",
+  "updated_at": "2026-12-27 01:17",
   "range": {
     "start": "2026/12/23",
     "end": "2026/12/27"
@@ -15,18 +15,98 @@
   },
   "events": [
     {
-      "id": "rss-8285a4468a85",
+      "id": "rss-ptt-91ea86633ee5",
       "date": "2026-12-26",
-      "time": "11:23",
-      "added_at": "2026-12-27 00:44",
-      "title": "瑞銀傳AI失靈引黃金大跌",
-      "summary": "黃金挫35%創13年最慘！瑞銀曝「AI失靈」劇本：有望破5500",
-      "rationale": "未經證實AI失靈劇本引發市場恐慌，可能影響投資信心",
-      "category": "各國金融體系",
-      "score": -0.8,
+      "time": "21:58",
+      "added_at": "2026-12-27 01:17",
+      "title": "中國車企營收增1700億利潤減1000億",
+      "summary": "2026年前10個月，中國汽車製造業營業收入比去年同期增加了1700億元（人民幣，下同），但是，利潤卻少了約1000億元。行業利潤率降至3.2%，10月份單月更是跌至1.9%。有業界人士認為，利潤大幅下滑是行業競爭及行業自身重複建設等多種原因造成的。消息登上了12月25日百度熱搜",
+      "rationale": "產業競爭與重複建設導致利潤下滑，未經證實",
+      "category": "財報與資金流",
+      "score": -0.5,
       "companies": [],
-      "source": "TVBS新聞",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8wUXdkTnlqN2M3LUF1ektCTnhnTWxhOTRSR3pfaFJIMExaQXVLLXRmeG9QMzMwa2JaVXRBZEI1TzY1OGdjU1RyYU9xaExGb0k?oc=5",
+      "source": "PTT股票板",
+      "url": "https://www.epochtimes.com/b5/26/12/24/n14913592.htm",
+      "ptt_push": "4",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-43c2cbd938b6",
+      "date": "2026-12-26",
+      "time": "17:38",
+      "added_at": "2026-12-27 01:16",
+      "title": "台積電受晶片法案影響層次擴大",
+      "summary": "2330 台積電 - 晶片法案影響層次：晶元、封測、ic設計、伺服器、設備廠務- 股市爆料同學會",
+      "rationale": "晶片法案影響封測與設計等關鍵環節，屬利空，未經證實。",
+      "category": "重大政治人物與政策",
+      "score": -0.8,
+      "companies": [
+        "台積電"
+      ],
+      "source": "CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XaVA4WURHSFRRbDh2bTNncmlIdEF5azVqVXktc2dHQWZzaHlfaHpjQ01fNUhLV0x1T1dHX25pRGVqSjUxWkJBMEgzVWxFZnRQZldYUnJpQ3Q?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-64cb9853d00f",
+      "date": "2026-12-26",
+      "time": "02:33",
+      "added_at": "2026-12-27 01:16",
+      "title": "日本航空ZIPAIR載客破500萬人次",
+      "summary": "日本航空旗下 ZIPAIR 載客破 500 萬人次 傳統航空搶攻低成本市場成轉型關鍵 商傳媒",
+      "rationale": "航空市場轉型與AI無直接關聯，屬中性，未經證實。",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMiywNBVV95cUxQMDR4YWFSSEQ5V2lYa2szX3RTeldNYW5meTVQRzZQZ01oWmpyYk13Uy1XUC1CbnlSajRhcWdzTXgtTXNmNXZmdXpBRFJTcW9uR3pKX25QbzhOM0EzNjY2THBETmhrY2NaNmw0T2ZoQ0J6RFhMcnNFTzZpWGJKbjdzVkhMMEhzazhUcVZLZ1RacU9hR2pkQUNqcnZ3RjR2dnNkeVR1Tk0zck5PSGhxUFR0YlFvcExsU3ZLN2tlYXZxLVlmVllPQ2ZUVno3dW11eWYwLVJTaUpuaDJ2aFlnYlprbjdhbm5NVzlEbklsWWZrNTFuaFBFUXNLODFlZ3pZamZRWTJ4cUJydUxDRmNOT25TdHhtRm5xRUVwY3E5S1kyZjQySGhDQnhiZ1EwTnBuM2NWTi1HRTlva0VqNk53TmdNdVVPUlVBOVhaOUpuWVU0ZUFNenFUTWdfTFNHSGxWR0ttWXF3ejB3ZXVTdFkzdzk3eVNjeXNzOEpLQnlWa0M3bWxydkc5Zk5EYkFBbWJPS2RjVlg5TGV4d08zU3FnR3BCbzhjSTdLVjJWMEpkWGpPR2ZfTmk0U2VtWkxZaENzWTZJaDhpNmI4X1ZGcVk?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-077145c5ab13",
+      "date": "2026-12-26",
+      "time": "15:13",
+      "added_at": "2026-12-27 01:16",
+      "title": "日月光11月營收月年雙增",
+      "summary": "日月光投控11月營收月、年雙增 分析師持續看好後市營運表現",
+      "rationale": "封測營收雙增反映產業需求擴張，利多",
+      "category": "財報與資金流",
+      "score": 0.6,
+      "companies": [
+        "日月光"
+      ],
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tNXZkZHNrVnJDQ3JIblFSWG5JRm5UMWwyS2Z2eHVIajF3eHctU3JZTXpZT21wN2Q1Q3ZLa3U3ODh3cXBJTVVhSFJpZS1ZRWo4Nm5aMUJHamRkQdIBX0FVX3lxTE52Rzc1bjhiOENZNWdoNkZwdnQ1SF9DUEQ0eEhLUEpWMW1nM2dIZkc3TGJlQzRFNWxHeFpyY3hqOUZ0NHIzWWNORlQ5THZGbnFmX2R3MEN5SkZUdHkwUHJz?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-1647cd4fb0be",
+      "date": "2026-12-26",
+      "time": "02:56",
+      "added_at": "2026-12-27 01:16",
+      "title": "美聲稱控荷莫茲海峽油價衝破97美元",
+      "summary": "川普「贏學」你信？說美控制荷莫茲海峽 油價卻衝破97美元",
+      "rationale": "油價上漲可能推升運算成本，但未直接影響AI產業",
+      "category": "重大政治人物與政策",
+      "score": 0.3,
+      "companies": [],
+      "source": "三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1PQ0VBYkx1NFFfRlg5RVFVSXBPWDBYRkNsNlYxMkVxemRqMEVQbmgtRkFVOVJMOUR1R3NUaUp0cHg1TzNLdkw5VtIBTEFVX3lxTFBCUHZBRW1vaGZQcEJZalVNU1h3bUY0dy0tMzNDdG5pQllVWjBlNlpWc2tjbk9FTVF4NjB2bDlPR0JnS2hRQkxXZ2VlUU0?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-7abec91af48f",
+      "date": "2026-12-26",
+      "time": "01:14",
+      "added_at": "2026-12-27 01:16",
+      "title": "ETN股價即時報價",
+      "summary": "Eaton Corporation, PLC | ETN 股價走勢與即時報價",
+      "rationale": "僅提供股價報價，無產業影響資訊",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [],
+      "source": "BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE05VGpWNHgwOTRhTjJETUkyb2RMT2ZfVHFsWjllbExHUldMazVJcUZhN0JLeG5JQjlxdFo0MTlDWE53SWRTRWtJQUw5RkoyS1k?oc=5",
       "judged_by": "model"
     },
     {
@@ -45,18 +125,18 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-ed392647f8e7",
+      "id": "rss-cba763618d49",
       "date": "2026-12-26",
-      "time": "11:56",
+      "time": "09:15",
       "added_at": "2026-12-27 00:44",
-      "title": "台灣半導體工時長優勢受麥肯錫肯定",
-      "summary": "標題 [新聞] 麥肯錫報告：台灣半導體優勢不只工時長，",
-      "rationale": "台灣半導體工時長優勢被專業機構認可，強化產業競爭力",
-      "category": "財報與資金流",
-      "score": 0.8,
+      "title": "Fed升息買債影響股市利多疑問",
+      "summary": "Fed 一邊升息、一邊買美債：年底這筆錢，能當成股市利多嗎？",
+      "rationale": "升息與買債政策衝突，對AI股影響不明，無實質產業連結",
+      "category": "各國金融體系",
+      "score": 0.0,
       "companies": [],
-      "source": "ptt.cc",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04Snh1RlBUTEpCMWtUa0dRMmhRYS0zd2VsZHJrT2M0Z2ZTck1JNE5vRkJmTVBsb2txVWIzQVJPRzVEZVcxSG92WDFhTFhlX1VSSVptY1VKd1Z6Ui01SFBweV9n?oc=5",
+      "source": "vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NNFF1Y0IwQmE3eDlNNWk1WmlmTFA1N0U4LWF2NVJYQms3QUFrMFBpdVNOOUtQMThOMHM2NlpRWUJRYnBtbG5LeVR2bm9xRW5Ddmk2TzBSM3dYdGM0eXfSAWNBVV95cUxOOWRjT25hQzI4cEhzNkoxSTE0VHd2SnMzUV9US1FrMmlwbHYyLTI1VEhZM21yc1lxejFPM3FmZFpoMjZhNi1aZ3JaMG5qb1hrR09BbUJLOVpJSFV2Tk1vbnZPdG8?oc=5",
       "judged_by": "model"
     },
     {
@@ -75,33 +155,18 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-cba763618d49",
+      "id": "rss-8285a4468a85",
       "date": "2026-12-26",
-      "time": "09:15",
+      "time": "11:23",
       "added_at": "2026-12-27 00:44",
-      "title": "Fed升息買債影響股市利多疑問",
-      "summary": "Fed 一邊升息、一邊買美債：年底這筆錢，能當成股市利多嗎？",
-      "rationale": "升息與買債政策衝突，對AI股影響不明，無實質產業連結",
+      "title": "瑞銀傳AI失靈引黃金大跌",
+      "summary": "黃金挫35%創13年最慘！瑞銀曝「AI失靈」劇本：有望破5500",
+      "rationale": "未經證實AI失靈劇本引發市場恐慌，可能影響投資信心",
       "category": "各國金融體系",
-      "score": 0.0,
+      "score": -0.8,
       "companies": [],
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NNFF1Y0IwQmE3eDlNNWk1WmlmTFA1N0U4LWF2NVJYQms3QUFrMFBpdVNOOUtQMThOMHM2NlpRWUJRYnBtbG5LeVR2bm9xRW5Ddmk2TzBSM3dYdGM0eXfSAWNBVV95cUxOOWRjT25hQzI4cEhzNkoxSTE0VHd2SnMzUV9US1FrMmlwbHYyLTI1VEhZM21yc1lxejFPM3FmZFpoMjZhNi1aZ3JaMG5qb1hrR09BbUJLOVpJSFV2Tk1vbnZPdG8?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-e8ea9afb6cb3",
-      "date": "2026-12-26",
-      "time": "15:42",
-      "added_at": "2026-12-27 00:44",
-      "title": "2026全球市場驚魂事件頻傳",
-      "summary": "2026全球市場十大驚魂：暴跌、逼空、熔斷、閃崩，反轉比漲跌更刺激！",
-      "rationale": "全球市場暴跌引發投資人恐慌，未經證實，影響AI產業資金流動與股價信心",
-      "category": "重大政治人物與政策",
-      "score": -1.0,
-      "companies": [],
-      "source": "富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaVF3N19qeDlFS2RKcHE1bEtTVWFyTTZ3OXlyc0UwZ0xieG50eVR3YnFqYy1TZy1qLUZmXzJNRkNIbm5CN25yUzRyMXRXS2l0UHRhTTdRSkFFLVRqU05kTG1VTy01dnluNERuSkxRNm05NEU0czhTSEJMQTZPRXM5SjB1WDZnRGEzcWJXUnR1eEpqVXRsd2NVbmNldkZTUTdvc1Jr?oc=5",
+      "source": "TVBS新聞",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8wUXdkTnlqN2M3LUF1ektCTnhnTWxhOTRSR3pfaFJIMExaQXVLLXRmeG9QMzMwa2JaVXRBZEI1TzY1OGdjU1RyYU9xaExGb0k?oc=5",
       "judged_by": "model"
     },
     {
@@ -117,6 +182,36 @@
       "companies": [],
       "source": "富聯網",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSnYtQ2Ita3dlYS1HQ3I1bXR1OElHRFFJUVAyUF9rank4c1R6WmlaS0FRV0RpWHplaHJtb1ppR1pkOHJiSzdOTUdjR21qUkFTMk9HU3VEUkpMUl8waHBjemlhUjB4Mm9kSmdlSkVGTjhjeVRlaUE1a3pMaENtdW5kYVJYRXRzUVI0?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ea4809085cd8",
+      "date": "2026-12-26",
+      "time": "15:07",
+      "added_at": "2026-12-27 00:44",
+      "title": "AI重塑IT服務業 馬辛德拉看好2027轉型",
+      "summary": "人工智慧重塑IT服務業 馬辛德拉集團主席看好2027年轉型契機",
+      "rationale": "AI應用擴展引領IT服務轉型，具長期利多潛力",
+      "category": "其他",
+      "score": 0.6,
+      "companies": [],
+      "source": "蕃新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYZmFHX1RjX0h0MFlrQzNfOUE1N1FLbEE2dHk3TEhxbjF5dmdBaWV5WExBb1VIZlRiUXpMMEpjR203ZkpIRXBsbXVrTENkT2ZEX0E?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-e8ea9afb6cb3",
+      "date": "2026-12-26",
+      "time": "15:42",
+      "added_at": "2026-12-27 00:44",
+      "title": "2026全球市場驚魂事件頻傳",
+      "summary": "2026全球市場十大驚魂：暴跌、逼空、熔斷、閃崩，反轉比漲跌更刺激！",
+      "rationale": "全球市場暴跌引發投資人恐慌，未經證實，影響AI產業資金流動與股價信心",
+      "category": "重大政治人物與政策",
+      "score": -1.0,
+      "companies": [],
+      "source": "富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaVF3N19qeDlFS2RKcHE1bEtTVWFyTTZ3OXlyc0UwZ0xieG50eVR3YnFqYy1TZy1qLUZmXzJNRkNIbm5CN25yUzRyMXRXS2l0UHRhTTdRSkFFLVRqU05kTG1VTy01dnluNERuSkxRNm05NEU0czhTSEJMQTZPRXM5SjB1WDZnRGEzcWJXUnR1eEpqVXRsd2NVbmNldkZTUTdvc1Jr?oc=5",
       "judged_by": "model"
     },
     {
@@ -147,21 +242,6 @@
       "companies": [],
       "source": "vocus.cc",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1iY1ZzWDFkVFhWX3lScFRaRGRqbzJhY0RZZXBBRjROTDAzOXhKdF9Vbm5IeFJaZVhKU3J0R25mYnFNdWlJUXdCS3FYZDJCVF9ydmNCY21sOUJiWlc3MnfSAWNBVV95cUxQTkNWNGZES1AwV0dPbDhIMG56M01TY0RuclVOZGRiTW5vMTRYNGlMeGxld3JVMlBsSzBmc1FiWjM4RnFQVFR6b0ZLc1lDaVA1WlpLNVFCR1AwOHh5LXZDdjNwVTA?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ea4809085cd8",
-      "date": "2026-12-26",
-      "time": "15:07",
-      "added_at": "2026-12-27 00:44",
-      "title": "AI重塑IT服務業 馬辛德拉看好2027轉型",
-      "summary": "人工智慧重塑IT服務業 馬辛德拉集團主席看好2027年轉型契機",
-      "rationale": "AI應用擴展引領IT服務轉型，具長期利多潛力",
-      "category": "其他",
-      "score": 0.6,
-      "companies": [],
-      "source": "蕃新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYZmFHX1RjX0h0MFlrQzNfOUE1N1FLbEE2dHk3TEhxbjF5dmdBaWV5WExBb1VIZlRiUXpMMEpjR203ZkpIRXBsbXVrTENkT2ZEX0E?oc=5",
       "judged_by": "model"
     },
     {
@@ -277,12 +357,13 @@
       "added_at": "2026-12-27 00:06",
       "title": "美海軍封鎖重創原油海運 伊朗轉向外海接駁求售成品油 - 商傳媒",
       "summary": "美海軍封鎖重創原油海運 伊朗轉向外海接駁求售成品油 商傳媒",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "rationale": "海運受阻可能提升能源成本，間接影響AI供應鏈，未經證實。",
       "category": "重大政治人物與政策",
-      "score": -0.7,
+      "score": 0.1,
       "companies": [],
       "source": "SUN MEDIA",
-      "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxPQVRwUEx4b2R6Q1pJX3VleUhTS3hXcHptSUppazRYeDM5eXl1ZEluemlEb0I4NmQ1MElWUE9jcmZNQ3lUdFZXV3FuZUZ5aS16YThIcXVMd2F3aEVtQm8teXRTWE5HbEx4TWotdzJ3SVIzWWxRMHNfTmxzWmNHcEJYRmtxcFZsX0xScGtONnM2b3BrWXgtY3dfRFZGcXo2OEN6UV9fV0VJV1NlMXltWnRVenBoWlgxNk4xbndGYWJnYUtIZlZ5RzliM2g4QzVvYTBkWG9PYTN0dG5HV3Nsb0luTGV3Y05OSWVWMXlJYmFQejJSRTZlbmRwS2MyVm5PZHpWWk1qTXR4WkRITF9yLUFnV3phUDByalk3c1B3V2pzVjRMdWJHUllLZGdPM0ZNZm9yaVdVNWxUY3NmeWZsU3pmNUVnLUNRT19GaE1TeF8wN216SThHTTdXYnRjQ3Q4TEk2WXJQT2VXUjNaN3ZoUk9PNndvdU9mckh2b3VYRmtJQ0NCNW4teW5SZHVuTlVTOV85Q0sxcA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxPQVRwUEx4b2R6Q1pJX3VleUhTS3hXcHptSUppazRYeDM5eXl1ZEluemlEb0I4NmQ1MElWUE9jcmZNQ3lUdFZXV3FuZUZ5aS16YThIcXVMd2F3aEVtQm8teXRTWE5HbEx4TWotdzJ3SVIzWWxRMHNfTmxzWmNHcEJYRmtxcFZsX0xScGtONnM2b3BrWXgtY3dfRFZGcXo2OEN6UV9fV0VJV1NlMXltWnRVenBoWlgxNk4xbndGYWJnYUtIZlZ5RzliM2g4QzVvYTBkWG9PYTN0dG5HV3Nsb0luTGV3Y05OSWVWMXlJYmFQejJSRTZlbmRwS2MyVm5PZHpWWk1qTXR4WkRITF9yLUFnV3phUDByalk3c1B3V2pzVjRMdWJHUllLZGdPM0ZNZm9yaVdVNWxUY3NmeWZsU3pmNUVnLUNRT19GaE1TeF8wN216SThHTTdXYnRjQ3Q4TEk2WXJQT2VXUjNaN3ZoUk9PNndvdU9mckh2b3VYRmtJQ0NCNW4teW5SZHVuTlVTOV85Q0sxcA?oc=5",
+      "judged_by": "model"
     },
     {
       "id": "rss-41b8a09d35c4",
@@ -4264,14 +4345,14 @@
     },
     {
       "id": "rss-8285a4468a85",
-      "k": "黃金挫35創13年最慘瑞銀曝AI失靈劇本有望破5",
-      "t": "黃金挫35%創13年最慘！瑞銀曝「AI失靈」劇本：有望破5500",
+      "k": "瑞銀傳AI失靈引黃金大跌",
+      "t": "瑞銀傳AI失靈引黃金大跌",
       "d": "2026-12-26"
     },
     {
       "id": "rss-70ca8e40693b",
-      "k": "預言記憶體通膨慘況資誠喊AI運算大洗牌半導體占比",
-      "t": "預言記憶體通膨慘況！資誠喊「AI運算大洗牌」半導體占比飆45%、GPU墜到26%...先進封裝市場飆794億美元",
+      "k": "記憶體通膨AI運算洗牌半導體占比飆升",
+      "t": "記憶體通膨AI運算洗牌半導體占比飆升",
       "d": "2026-12-26"
     },
     {
@@ -4282,44 +4363,80 @@
     },
     {
       "id": "rss-86e6a64d3a86",
-      "k": "新聞科技恐慌AI駭客多柯達全錄老牌廠逆看板Sto",
-      "t": "[新聞] 科技恐慌！AI駭客多柯達、全錄老牌廠逆- 看板 Stock",
+      "k": "AI駭客攻擊老廠引科技恐慌",
+      "t": "AI駭客攻擊老廠引科技恐慌",
       "d": "2026-12-26"
     },
     {
       "id": "rss-cba763618d49",
-      "k": "Fed一邊升息一邊買美債年底這筆錢能當成股市利多",
-      "t": "Fed 一邊升息、一邊買美債：年底這筆錢，能當成股市利多嗎？",
+      "k": "Fed升息買債影響股市利多疑問",
+      "t": "Fed升息買債影響股市利多疑問",
       "d": "2026-12-26"
     },
     {
       "id": "rss-e8ea9afb6cb3",
-      "k": "2026全球市場十大驚魂暴跌逼空熔斷閃崩反轉比漲",
-      "t": "2026全球市場十大驚魂：暴跌、逼空、熔斷、閃崩，反轉比漲跌更刺激！",
+      "k": "2026全球市場驚魂事件頻傳",
+      "t": "2026全球市場驚魂事件頻傳",
       "d": "2026-12-26"
     },
     {
       "id": "rss-39f835e64d23",
-      "k": "科技陳立白DRAM缺到2030年",
-      "t": "《科技》陳立白：DRAM缺到2030年",
+      "k": "DRAM短缺延至2030年影響AI供應",
+      "t": "DRAM短缺延至2030年影響AI供應",
       "d": "2026-12-26"
     },
     {
       "id": "rss-acf235b9fb09",
-      "k": "伊朗戰爭推升全球能源成本燃料進口國被迫多付7千億",
-      "t": "伊朗戰爭推升全球能源成本！燃料進口國被迫多付7千億美元，美俄受益最多 | 李靖棠 | 新聞",
+      "k": "伊朗戰爭推升能源成本美俄受益",
+      "t": "伊朗戰爭推升能源成本，美俄受益",
       "d": "2026-12-26"
     },
     {
       "id": "rss-0355b6e0ef80",
-      "k": "欸唉新跪的生存週報我還在算每月多幾百塊房貸新聞已",
-      "t": "【欸唉新跪的生存週報】我還在算每月多幾百塊房貸，新聞已經在聊第二戶放寬了",
+      "k": "第二戶放寬影響房貸與消費",
+      "t": "第二戶放寬影響房貸與消費",
       "d": "2026-12-26"
     },
     {
       "id": "rss-ea4809085cd8",
-      "k": "人工智慧重塑IT服務業馬辛德拉集團主席看好202",
-      "t": "人工智慧重塑IT服務業 馬辛德拉集團主席看好2027年轉型契機",
+      "k": "AI重塑IT服務業馬辛德拉看好2027轉型",
+      "t": "AI重塑IT服務業 馬辛德拉看好2027轉型",
+      "d": "2026-12-26"
+    },
+    {
+      "id": "rss-ptt-91ea86633ee5",
+      "k": "中國車企營收增加1700億利潤卻減少1000億",
+      "t": "中國車企營收增加1700億 利潤卻減少1000億",
+      "d": "2026-12-26"
+    },
+    {
+      "id": "rss-43c2cbd938b6",
+      "k": "2330台積電晶片法案影響層次晶元封測ic設計伺",
+      "t": "2330 台積電 - 晶片法案影響層次：晶元、封測、ic設計、伺服器、設備廠務- 股市爆料同學會",
+      "d": "2026-12-26"
+    },
+    {
+      "id": "rss-64cb9853d00f",
+      "k": "日本航空旗下ZIPAIR載客破500萬人次傳統航",
+      "t": "日本航空旗下 ZIPAIR 載客破 500 萬人次 傳統航空搶攻低成本市場成轉型關鍵 - 商傳媒",
+      "d": "2026-12-26"
+    },
+    {
+      "id": "rss-077145c5ab13",
+      "k": "日月光投控11月營收月年雙增分析師持續看好後市營",
+      "t": "日月光投控11月營收月、年雙增 分析師持續看好後市營運表現",
+      "d": "2026-12-26"
+    },
+    {
+      "id": "rss-1647cd4fb0be",
+      "k": "川普贏學你信說美控制荷莫茲海峽油價卻衝破97美元",
+      "t": "川普「贏學」你信？說美控制荷莫茲海峽　油價卻衝破97美元",
+      "d": "2026-12-26"
+    },
+    {
+      "id": "rss-7abec91af48f",
+      "k": "EatonCorporationPLCETN股價",
+      "t": "Eaton Corporation, PLC | ETN 股價走勢與即時報價",
       "d": "2026-12-26"
     },
     {
