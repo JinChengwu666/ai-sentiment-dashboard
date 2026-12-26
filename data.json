@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 09:08",
+  "updated_at": "2026-12-26 10:02",
   "range": {
     "start": "2026/12/22",
     "end": "2026/12/26"
@@ -14,6 +14,23 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-39c2ae4eb4d5",
+      "date": "2026-12-26",
+      "time": "00:24",
+      "added_at": "2026-12-26 10:01",
+      "title": "威剛董座批民主黨笨蛋美晶片管",
+      "summary": "[新聞] 「民主黨是一群笨蛋」威剛董座：美晶片管- 看板 Stock",
+      "rationale": "評論政治立場，無產業實質影響，未經證實",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "威剛"
+      ],
+      "source": "ptt.cc",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ENzhyNXVMQVNwZGhzbzBPT2t1YmpLTkFxM2ZWRzJacUNQWHcyZGlBcXJjajM3WTNFNU4wZkxQOUp6NkgtQ0dTdUFENTBFSmFfQWZ6VG5iR0hJMVlTa0dEek5n?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-f58248024e19",
       "date": "2026-12-26",
@@ -1102,21 +1119,6 @@
       ],
       "source": "CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbEdmMGFJYlc1bWphMXIyM2VpQ08wMnEzck84UnZIcWRwYldBUjRqdUhXQUdUaTBhNTl3S1laUmdqZ2kzdS1xaHpYUGoxdWNlelV4VDJ4aU55RUp4ZUgzNVlDaGxtUWF2aWdzSHAzTV9NQkJRdHJWSlFqbWY1bEl2RExIVVJoMVIwNnhVQlpZUGI?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-8f4ee411c86f",
-      "date": "2026-12-24",
-      "time": "23:26",
-      "added_at": "2026-12-25 00:12",
-      "title": "美國通膨升溫聯準會利率政策受考驗",
-      "summary": "美國通膨再度升溫！核心PCE創三年新高，聯準會利率政策面臨新考驗",
-      "rationale": "高通膨可能導致利率上調，壓縮AI企業融資與投資，利空",
-      "category": "統計數據",
-      "score": -0.5,
-      "companies": [],
-      "source": "vocus",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PVHgwdC1JZnRSaGhnam8tbFBIdnlhbGk3RWNFbXAwMlRiNTNTT3J1RUgtU0RZdGU0SHdJRVNqYUFDNlo5OEhEcWIyRy1uMmcydlZEWktoZktoaEFkRmfSAWNBVV95cUxQU091WXEwS1FPMzNUVGI1cVU0MVZPQTlkX2l4c3BLYURkSTBndlFDRDlZeDRQRE54bzg4UjUxV18tZ25iQ25SeUZvSEJtUzIxUTRJZGhTOXR6WHdOem5EeU9BbFk?oc=5",
       "judged_by": "model"
     },
     {
@@ -4196,8 +4198,14 @@
     },
     {
       "id": "rss-f58248024e19",
-      "k": "華碩250Hz曲面電競螢幕下殺269美元導入AI",
-      "t": "華碩250Hz曲面電競螢幕下殺269美元 導入AI瞄準點搶攻玩家市場 - 商傳媒",
+      "k": "華碩推出AI瞄準點電競螢幕",
+      "t": "華碩推出AI瞄準點電競螢幕",
+      "d": "2026-12-26"
+    },
+    {
+      "id": "rss-39c2ae4eb4d5",
+      "k": "新聞民主黨是一群笨蛋威剛董座美晶片管看板Stoc",
+      "t": "[新聞] 「民主黨是一群笨蛋」威剛董座：美晶片管- 看板 Stock",
       "d": "2026-12-26"
     },
     {
