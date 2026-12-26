@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 17:06",
+  "updated_at": "2026-12-26 17:45",
   "range": {
     "start": "2026/12/22",
     "end": "2026/12/26"
@@ -14,6 +14,22 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-ptt-56dab62d5eae",
+      "date": "2026-12-26",
+      "time": "17:21",
+      "added_at": "2026-12-26 17:45",
+      "title": "伊朗揚言摧毀美AI資料中心",
+      "summary": "伊朗揚言摧毀美國AI資料中心！航母、能源設施全列目標 油價再拉警報",
+      "rationale": "軍用需求曝光升高出口管制與政治壓力，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -1.1,
+      "companies": [],
+      "source": "工商時報",
+      "url": "https://www.ctee.com.tw/news/20261226700213-430701",
+      "ptt_push": "5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-d8cceef9b367",
       "date": "2026-12-26",
@@ -794,23 +810,6 @@
       "companies": [],
       "source": "CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMm1fNm5tWVNCSUpwLWI4VUxHYVoxT3lEMkxlY1lFQ0VvYUYwZ2lBQ3BLSjYyeDVVM05ZU0E1RDFhSHZMbXZPTFFVb1EwNmd1UElfYzRLWDdfanZJSFdwaGNyd1lfeWdIbkVhOW9pSmFwWEk3Z1NEMk9uQ19KUjBhcjQ1UGVQNnotZ19abXd3?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-92a333a5d4d1",
-      "date": "2026-12-25",
-      "time": "13:50",
-      "added_at": "2026-12-25 15:54",
-      "title": "空頭押注英偉達主導地位",
-      "summary": "一邊做空AI板塊，一邊買入博通！大空頭伯裏押注英偉達主導地位",
-      "rationale": "空頭買入博通反映對英偉達主導地位的質疑，但未提供實質產業影響，屬中性",
-      "category": "財報與資金流",
-      "score": 0.0,
-      "companies": [
-        "博通"
-      ],
-      "source": "群益期貨",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeFFkQ1FaRGczZFhCMFdLUE5PcE0wMGszRG83a1hGM2tiYmtQeFhPQ281cTF0RGRKZlk5SV95bHpBVUFZcllFUVNDeTZoZmRSeFRnZTQyUFRwWkl2a3NyMlNKR2h3YV9TdnNCdWpqeS1ucFR5STNmcWRVbEJMX0hLLWpldGlnN1h4ZTdocGEyYw?oc=5",
       "judged_by": "model"
     },
     {
@@ -4258,8 +4257,14 @@
     },
     {
       "id": "rss-d8cceef9b367",
-      "k": "輝達賺得多錢真的收回來了嗎1226拆開現金流的三",
-      "t": "輝達賺得多，錢真的收回來了嗎？12/26拆開現金流的三筆帳",
+      "k": "輝達現金流拆解三筆帳",
+      "t": "輝達現金流拆解三筆帳",
+      "d": "2026-12-26"
+    },
+    {
+      "id": "rss-ptt-56dab62d5eae",
+      "k": "伊朗揚言摧毀美國AI資料中心航母能源設施全列目標",
+      "t": "伊朗揚言摧毀美國AI資料中心！航母、能源設施全列目標 油價再拉警報",
       "d": "2026-12-26"
     },
     {
@@ -4672,8 +4677,8 @@
     },
     {
       "id": "rss-661d673b2872",
-      "k": "央行升息半碼第二戶解禁中壢屋主該趁這波賣房嗎",
-      "t": "央行升息半碼、第二戶解禁，中壢屋主該趁這波賣房嗎？",
+      "k": "央行升息第二戶解禁",
+      "t": "央行升息第二戶解禁",
       "d": "2026-12-25"
     },
     {
@@ -8934,12 +8939,6 @@
       "id": "rss-9d415d0800b1",
       "k": "央行升息鬆綁房貸引學者批評",
       "t": "央行升息鬆綁房貸引學者批評",
-      "d": "2026-12-20"
-    },
-    {
-      "id": "rss-e78e066e01af",
-      "k": "魯比奧稱伊朗戰爭難以結束",
-      "t": "魯比奧稱伊朗戰爭難以結束",
       "d": "2026-12-20"
     }
   ]
