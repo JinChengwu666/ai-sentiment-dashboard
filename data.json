@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 04:15",
+  "updated_at": "2026-12-27 04:55",
   "range": {
     "start": "2026/12/23",
     "end": "2026/12/27"
@@ -14,6 +14,21 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-35bb0814ed4e",
+      "date": "2026-12-27",
+      "time": "01:27",
+      "added_at": "2026-12-27 04:55",
+      "title": "Z世代批AI反對主管員工兩樣情",
+      "summary": "標題 [新聞] 主管員工兩樣情 研究揭多數Z世代批AI反",
+      "rationale": "意見調查反映員工對AI使用看法，無產業實質影響",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [],
+      "source": "ptt.cc",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Ka3ZKZlVmSTRISzN0V1NJc3A0UU84UVp1b2dXaHJfdG1LbHE4U3Y0dTR6YWZ2NnZVX1M5Z0U2R1ZRbGtQWXhKdWtNSUs2ZWFYWDV1SWtORnNpaG9oUHNxRHl3?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-bf91084663aa",
       "date": "2026-12-27",
@@ -171,21 +186,6 @@
       "companies": [],
       "source": "三立新聞",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1PQ0VBYkx1NFFfRlg5RVFVSXBPWDBYRkNsNlYxMkVxemRqMEVQbmgtRkFVOVJMOUR1R3NUaUp0cHg1TzNLdkw5VtIBTEFVX3lxTFBCUHZBRW1vaGZQcEJZalVNU1h3bUY0dy0tMzNDdG5pQllVWjBlNlpWc2tjbk9FTVF4NjB2bDlPR0JnS2hRQkxXZ2VlUU0?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-7abec91af48f",
-      "date": "2026-12-26",
-      "time": "01:14",
-      "added_at": "2026-12-27 01:16",
-      "title": "ETN股價即時報價",
-      "summary": "Eaton Corporation, PLC | ETN 股價走勢與即時報價",
-      "rationale": "僅提供股價報價，無產業影響資訊",
-      "category": "財報與資金流",
-      "score": 0.0,
-      "companies": [],
-      "source": "BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE05VGpWNHgwOTRhTjJETUkyb2RMT2ZfVHFsWjllbExHUldMazVJcUZhN0JLeG5JQjlxdFo0MTlDWE53SWRTRWtJQUw5RkoyS1k?oc=5",
       "judged_by": "model"
     },
     {
@@ -4102,6 +4102,12 @@
       "d": "2026-12-27"
     },
     {
+      "id": "rss-35bb0814ed4e",
+      "k": "標題新聞主管員工兩樣情研究揭多數Z世代批AI反",
+      "t": "標題 [新聞] 主管員工兩樣情 研究揭多數Z世代批AI反",
+      "d": "2026-12-27"
+    },
+    {
       "id": "rss-ptt-ed3e0a3a7ef2",
       "k": "美晶片管制加劇中企AI追趕",
       "t": "美晶片管制加劇中企AI追趕",
@@ -4475,8 +4481,8 @@
     },
     {
       "id": "rss-6c95d322be38",
-      "k": "AI助長駭客攻勢資安躍居明年美股頭號風險美十大銀",
-      "t": "AI助長駭客攻勢 資安躍居明年美股頭號風險 美十大銀行八家跌入熊市",
+      "k": "AI助長駭客攻勢資安成美股頭號風險",
+      "t": "AI助長駭客攻勢 資安成美股頭號風險",
       "d": "2026-12-26"
     },
     {
