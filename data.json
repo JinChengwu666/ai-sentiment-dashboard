@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 13:49",
+  "updated_at": "2026-12-26 14:24",
   "range": {
     "start": "2026/12/22",
     "end": "2026/12/26"
@@ -14,6 +14,21 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-90cc051fbd40",
+      "date": "2026-12-26",
+      "time": "14:05",
+      "added_at": "2026-12-26 14:24",
+      "title": "AI融資潮2027償債壓力升",
+      "summary": "AI融資潮面臨2027年償債大考，全球債券發行規模2026年創歷史新高",
+      "rationale": "AI企業面臨2027年大規模償債，資金壓力增加，屬利空",
+      "category": "財報與資金流",
+      "score": -0.8,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5OXJ6Sm1sbGswRnVXZGU3ZHl0LWVfWHJwQWtGNXh1al9kZUNhOS01YVhEWnVGR0Y0dGlaVU9wT29YSDZvZU9KVHVJVG4tMXc?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-046d7c3eb8d1",
       "date": "2026-12-26",
@@ -2173,23 +2188,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-7df4459896b7",
-      "date": "2026-12-23",
-      "time": "08:56",
-      "added_at": "2026-12-23 19:51",
-      "title": "輝達降評專家憂AI骨牌效應",
-      "summary": "輝達遭降評 專家憂AI產業骨牌效應 | NOWNEWS今日新聞",
-      "rationale": "輝達評級調降引發產業鏈擔憂，未經證實但影響擴大",
-      "category": "財報與資金流",
-      "score": -1.0,
-      "companies": [
-        "輝達"
-      ],
-      "source": "LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnSTYwSVNmSDIwcXBsNTR0N1V6SGpkTkwtTjZXbjdzZXp5M0FFQ2c4eUVtSW05a1Z6Um9iRHFDVE5RUmppYzRpR1J2LS1wczZhb19DTXlR?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-7a254efece05",
       "date": "2026-12-23",
       "time": "14:54",
@@ -4248,8 +4246,14 @@
     },
     {
       "id": "rss-046d7c3eb8d1",
-      "k": "AI鬧錢荒AI股修正不只是漲多央行揭露3道壓力",
-      "t": "AI鬧錢荒》AI股修正不只是漲多 央行揭露3道壓力",
+      "k": "AI錢荒央行揭3道壓力",
+      "t": "AI錢荒央行揭3道壓力",
+      "d": "2026-12-26"
+    },
+    {
+      "id": "rss-90cc051fbd40",
+      "k": "AI融資潮面臨2027年償債大考全球債券發行規模",
+      "t": "AI融資潮面臨2027年償債大考，全球債券發行規模2026年創歷史新高",
       "d": "2026-12-26"
     },
     {
@@ -4656,8 +4660,8 @@
     },
     {
       "id": "rss-b71fe0107f3a",
-      "k": "得州擬推遲併網審查亞馬遜靠核電直供搶得數據中心用",
-      "t": "得州擬推遲併網審查，亞馬遜靠核電直供搶得數據中心用電先機",
+      "k": "得州延遲併網亞馬遜核電直供搶先機",
+      "t": "得州延遲併網 亞馬遜核電直供搶先機",
       "d": "2026-12-25"
     },
     {
