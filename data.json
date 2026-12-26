@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 12:22",
+  "updated_at": "2026-12-26 13:06",
   "range": {
     "start": "2026/12/22",
     "end": "2026/12/26"
@@ -14,6 +14,36 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-055499eb30f1",
+      "date": "2026-12-26",
+      "time": "12:02",
+      "added_at": "2026-12-26 13:06",
+      "title": "黃仁勳宣布Vera Rubin只租不賣改寫AI財報規則",
+      "summary": "從賣鏟子變包租公！黃仁勳宣布Vera Rubin只租不賣，會改寫AI財報規則嗎？",
+      "rationale": "AI設備租賃模式將擴大收入流，提升財報穩定性，利多產業與股價",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [],
+      "source": "vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhVU9iQlpxYnllRlRPN053WVJhMVlDYWE0eVNmYThvRERzRjVTVTVjajBXYkU2YlBqUUt5X1Vidko5SU44cUZheEJzTk5YMXFWTGVnNjRHR1Y5WXQ4eWfSAWNBVV95cUxQZFU1TEJIcHJGcV9fQ0R6Y1cyRmtkUy1JMlNBTkk5bUlJeUF2eENTZzBLakFUZHRndlFnd2xLbE5tZ3Q3dzJKbzhWU1BsVmNpOGJ0VmVlNWZlcVYyZnFmaTROUUE?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-0adfaac1a5f3",
+      "date": "2026-12-26",
+      "time": "07:26",
+      "added_at": "2026-12-26 13:06",
+      "title": "軟銀暫緩俄州AI園區融資承壓",
+      "summary": "軟銀傳暫緩能源子公司IPO 5000億美元俄州AI園區融資承壓",
+      "rationale": "重大融資承壓顯示AI園區資金動能受挫，未經證實但影響投資信心",
+      "category": "財報與資金流",
+      "score": -0.6,
+      "companies": [],
+      "source": "PChome Online 新聞",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX21BUnlTcnlwU2c2dG01RFNtY1BGbXZ0SjFxcDUtTS1xVTV1SG4yWnNVbkRTcENuWlZLdFNjSG1YM0ZLa052OXJZZ3VCQWF1NWJZMzJxSGFscHhxNHdNLUxQZVh6ZVAwZ3ByTzhhWHJQYzB3SnFpM2JkWngtTktMMXhpX1FqZ1k?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-ptt-81a6e1fc1366",
       "date": "2026-12-26",
@@ -252,6 +282,22 @@
       "companies": [],
       "source": "vocus.cc",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96TFNaRjM3TmZRVUdhZUlJSVlRUmZKbmpyTFc0cWpHOVhpeWFqYXpDY0dSTXZDVk92dk1RYnA2emxuTzUzYmtfeXppZkc2QnV3MHBrS0hrVmMzNW12NnfSAWNBVV95cUxOQkRycHg2VWtMeEM4MEF3eHNNVjJCQjBBY01WeWtJZW14ZUFkbC1PZVJxYndTQ1ZXY2oyaHA2Q1J1U05zOXdGVVVxQXBLa3EzbzdJMllqTVM5eVc0WmlxcmV2ek0?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-6634bb80e0d0",
+      "date": "2026-12-25",
+      "time": "23:44",
+      "added_at": "2026-12-26 13:06",
+      "title": "中國反擊美國晶片管制供應鏈緊張",
+      "summary": "美國國會通過被稱為「史上最嚴格」的新版晶片出口管制法案，美國總統川普也證實他將簽署，進一步限制中國取得先進晶片技術。不過財經作家葉育碩指出，美國才剛通過晶片管制法案，「中國的反擊可能就要來了」，且這次瞄準的，可能是AI供應鏈重要命脈。. 葉育碩在臉書發文表示，中國商務部先前已經放",
+      "rationale": "AI供應鏈受斷供威脅，引發國際政治與技術對抗，利空產業發展",
+      "category": "重大政治人物與政策",
+      "score": -1.0,
+      "companies": [],
+      "source": "PTT股票板",
+      "url": "https://www.storm.mg/article/11194548",
+      "ptt_push": "19",
       "judged_by": "model"
     },
     {
@@ -1173,21 +1219,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-9fdd15b5f835",
-      "date": "2026-12-24",
-      "time": "05:36",
-      "added_at": "2026-12-24 23:22",
-      "title": "AI雲端算力全球金融戰升級",
-      "summary": "AI雲端「上天入地」：從SpaceX太空機房到Fed利率壓力，全球算力金融戰開打",
-      "rationale": "全球算力競爭加劇，金融環境壓力上升，反映產業戰略與資金動能變化",
-      "category": "AI 資料中心建設",
-      "score": 1.2,
-      "companies": [],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN1NEMlU3aEtHclh6Sk04V3BiT2hDbXFBMWtiSzFkUllILTdrV3RxX3UzQy1OTV9ON3NqTWRrSWU1QndfY3pWdU9uVzFKTHFJRlBBajRQcHV4ejhXQ3owMHJyZGhiMmlNaUNNVFVXZ3BVdFZVRkVCNmYwYTUyeDRuaU5LblowSTRNZlZocDVB?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-9821e8943950",
       "date": "2026-12-24",
       "time": "21:24",
@@ -1973,22 +2004,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-ptt-c9c4924f4a91",
-      "date": "2026-12-23",
-      "time": "17:10",
-      "added_at": "2026-12-24 00:24",
-      "title": "陳嘉偉放空台股13檔示警下跌",
-      "summary": "陳嘉偉喊「敢拉起來大逆不道」！今放空台股13檔全公開 示警無均線支撐最慘下場",
-      "rationale": "市場看跌導致AI相關股受連動拖累，未經證實",
-      "category": "財報與資金流",
-      "score": -0.8,
-      "companies": [],
-      "source": "PTT股票板",
-      "url": "https://www.pttweb.cc/bbs/Stock/M.1798038444.A.346",
-      "ptt_push": "37",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-a31766b610d2",
       "date": "2026-12-23",
       "time": "18:56",
@@ -2321,22 +2336,6 @@
       ],
       "source": "鉅亨號",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE82Vy13TmNsbWxUZzE4YUFsUFRGYUNrNnlFLW9pbjY4ZlB3RWZuYW9RcGNMeEdndS1oM2Y5eE1IUkdkajVDYTFadQ?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ptt-cc1d91f86b84",
-      "date": "2026-12-23",
-      "time": "16:23",
-      "added_at": "2026-12-23 17:29",
-      "title": "台股神似2008年金融海嘯",
-      "summary": "金融海嘯恐再現？台股走勢「神似2008年」專家曝真正危機：想都不敢想",
-      "rationale": "金融海嘯風險提升導致市場恐慌，未經證實，可能影響投資信心與AI相關股價",
-      "category": "財報與資金流",
-      "score": -0.8,
-      "companies": [],
-      "source": "三立新聞網",
-      "url": "https://inews.setn.com/news/1960366",
-      "ptt_push": "37",
       "judged_by": "model"
     },
     {
@@ -4229,8 +4228,20 @@
     },
     {
       "id": "rss-ptt-81a6e1fc1366",
-      "k": "麥肯錫報告台灣半導體優勢不只工時長關鍵因素是這幾",
-      "t": "麥肯錫報告：台灣半導體優勢不只工時長，關鍵因素是這幾點",
+      "k": "麥肯錫指台灣半導體因AI需求具優勢",
+      "t": "麥肯錫指台灣半導體因AI需求具優勢",
+      "d": "2026-12-26"
+    },
+    {
+      "id": "rss-055499eb30f1",
+      "k": "從賣鏟子變包租公黃仁勳宣布VeraRubin只租",
+      "t": "從賣鏟子變包租公！黃仁勳宣布Vera Rubin只租不賣，會改寫AI財報規則嗎？",
+      "d": "2026-12-26"
+    },
+    {
+      "id": "rss-0adfaac1a5f3",
+      "k": "軟銀傳暫緩能源子公司IPO5000億美元俄州AI",
+      "t": "軟銀傳暫緩能源子公司IPO 5000億美元俄州AI園區融資承壓",
       "d": "2026-12-26"
     },
     {
@@ -4627,6 +4638,12 @@
       "id": "rss-6c53421af20f",
       "k": "位元迪爾股價暴漲12AI轉型與融資風險",
       "t": "位元迪爾股價暴漲12%，AI轉型與融資風險",
+      "d": "2026-12-25"
+    },
+    {
+      "id": "rss-ptt-6634bb80e0d0",
+      "k": "中國準備反擊川普晶片管制專家揭北京恐斷供AI命脈",
+      "t": "中國準備反擊川普晶片管制？專家揭北京恐斷供「AI命脈」原料：供應鏈緊",
       "d": "2026-12-25"
     },
     {
