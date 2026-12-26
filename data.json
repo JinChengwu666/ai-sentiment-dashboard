@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 19:34",
+  "updated_at": "2026-12-26 20:03",
   "range": {
     "start": "2026/12/22",
     "end": "2026/12/26"
@@ -15,19 +15,20 @@
   },
   "events": [
     {
-      "id": "rss-ptt-2e3e0f370b5c",
+      "id": "rss-758e325e5a9b",
       "date": "2026-12-26",
-      "time": "11:46",
-      "added_at": "2026-12-26 19:33",
-      "title": "追覓科技擴張失敗延後上市",
-      "summary": "中國智慧家電品牌「追覓科技」（Dreame）在盲目跨界擴張後陷入財務困境，歷經大規模裁員與欠款爭議，原定在香港掛牌的計畫已暫時擱置，目前已由中國",
-      "rationale": "跨界擴張失敗導致財務困境，未經證實",
+      "time": "19:30",
+      "added_at": "2026-12-26 20:03",
+      "title": "國巨AI營收占比低卻貢獻半季增額",
+      "summary": "國巨（2327）財報圖解｜AI 占營收不到兩成，怎麼貢獻了約一半的季增額？",
+      "rationale": "AI產品雖營收占比不高，但推動季增額，顯示需求潛力與供應鏈彈性，利多產業發展",
       "category": "財報與資金流",
-      "score": -0.8,
-      "companies": [],
-      "source": "民視財經網",
-      "url": "https://finance.ftvnews.com.tw/news/detail/2026C24W0295",
-      "ptt_push": "46",
+      "score": 0.8,
+      "companies": [
+        "國巨"
+      ],
+      "source": "vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsa0hVaFRVLTh2SW5VczFEd2gtdWR5TnhMUHBLT3Y3b3M0clRyc1NRN29FREhCdzlLREg1ZW1fVlFpVzVOUDBSakJ1MnhsaXNWSHY4Z1ZHbEg4azNUanfSAWNBVV95cUxQbVNqYlYycmNVR19VLXFEc1l6R3pOQU43NVFYbFp1YmU0MF9hTWFld2JNWno3TnI4cTBCbUQ1eXA2bzg0RWo1QVBVM0FHcDV2eEd2dDR5Rzg1TmJZOVc5WkhuTHc?oc=5",
       "judged_by": "model"
     },
     {
@@ -4290,6 +4291,12 @@
       "id": "rss-ptt-2e3e0f370b5c",
       "k": "中國掃地機器人巨頭追覓擴張失利京東出手紓困延後上",
       "t": "中國掃地機器人巨頭追覓擴張失利　京東出手紓困延後上市",
+      "d": "2026-12-26"
+    },
+    {
+      "id": "rss-758e325e5a9b",
+      "k": "國巨2327財報圖解AI占營收不到兩成怎麼貢獻了",
+      "t": "國巨（2327）財報圖解｜AI 占營收不到兩成，怎麼貢獻了約一半的季增額？",
       "d": "2026-12-26"
     },
     {
@@ -8934,12 +8941,6 @@
       "id": "rss-051a7f14e01b",
       "k": "台積電純晶圓市占近七成2025營收破38兆元",
       "t": "台積電純晶圓市占近七成2025營收破3.8兆元",
-      "d": "2026-12-20"
-    },
-    {
-      "id": "rss-36679fdcc27a",
-      "k": "輝達AI大單助大廠獲利飆升5516",
-      "t": "輝達AI大單助大廠獲利飆升5516%",
       "d": "2026-12-20"
     }
   ]
