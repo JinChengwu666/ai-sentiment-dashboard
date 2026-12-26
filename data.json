@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 06:41",
+  "updated_at": "2026-12-27 07:13",
   "range": {
     "start": "2026/12/23",
     "end": "2026/12/27"
@@ -14,6 +14,21 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-910d5edb0d65",
+      "date": "2026-12-27",
+      "time": "07:02",
+      "added_at": "2026-12-27 07:13",
+      "title": "AI眼鏡零售額年增83.3% 市場擴張",
+      "summary": "AI眼鏡網路零售額年增83.3% 中國智慧穿戴市場加速擴張",
+      "rationale": "AI眼鏡網路零售大幅成長，顯示需求旺盛，利多產業發展",
+      "category": "其他",
+      "score": 1.5,
+      "companies": [],
+      "source": "ENN台灣電報",
+      "url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE5nTkQyZ05xTTJTaXpaR1gxQkpPdmdFcEp3Y0J4UnJNc3RGaTlkOGZ2c0liTGRpWkhza0E?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-8fee350aa6db",
       "date": "2026-12-27",
@@ -171,21 +186,6 @@
       ],
       "source": "經濟日報",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tNXZkZHNrVnJDQ3JIblFSWG5JRm5UMWwyS2Z2eHVIajF3eHctU3JZTXpZT21wN2Q1Q3ZLa3U3ODh3cXBJTVVhSFJpZS1ZRWo4Nm5aMUJHamRkQdIBX0FVX3lxTE52Rzc1bjhiOENZNWdoNkZwdnQ1SF9DUEQ0eEhLUEpWMW1nM2dIZkc3TGJlQzRFNWxHeFpyY3hqOUZ0NHIzWWNORlQ5THZGbnFmX2R3MEN5SkZUdHkwUHJz?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-1647cd4fb0be",
-      "date": "2026-12-26",
-      "time": "02:56",
-      "added_at": "2026-12-27 01:16",
-      "title": "美聲稱控荷莫茲海峽油價衝破97美元",
-      "summary": "川普「贏學」你信？說美控制荷莫茲海峽 油價卻衝破97美元",
-      "rationale": "油價上漲可能推升運算成本，但未直接影響AI產業",
-      "category": "重大政治人物與政策",
-      "score": 0.3,
-      "companies": [],
-      "source": "三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1PQ0VBYkx1NFFfRlg5RVFVSXBPWDBYRkNsNlYxMkVxemRqMEVQbmgtRkFVOVJMOUR1R3NUaUp0cHg1TzNLdkw5VtIBTEFVX3lxTFBCUHZBRW1vaGZQcEJZalVNU1h3bUY0dy0tMzNDdG5pQllVWjBlNlpWc2tjbk9FTVF4NjB2bDlPR0JnS2hRQkxXZ2VlUU0?oc=5",
       "judged_by": "model"
     },
     {
@@ -4111,6 +4111,12 @@
       "id": "rss-8fee350aa6db",
       "k": "LNG廠用AI測算需求保障供氣",
       "t": "LNG廠用AI測算需求保障供氣",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-910d5edb0d65",
+      "k": "AI眼鏡網路零售額年增833中國智慧穿戴市場加速",
+      "t": "AI眼鏡網路零售額年增83.3% 中國智慧穿戴市場加速擴張",
       "d": "2026-12-27"
     },
     {
