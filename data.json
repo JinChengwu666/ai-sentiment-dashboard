@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 02:23",
+  "updated_at": "2026-12-28 03:14",
   "range": {
     "start": "2026/12/24",
     "end": "2026/12/28"
@@ -14,6 +14,21 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-fbaf761ee398",
+      "date": "2026-12-28",
+      "time": "00:46",
+      "added_at": "2026-12-28 03:14",
+      "title": "聯準會升息 消息未經證實",
+      "summary": "聯準會再升息 新州卡債居全美之冠",
+      "rationale": "升息增加企業成本，但與AI產業無直接關聯，且資訊未經證實",
+      "category": "各國金融體系",
+      "score": -0.1,
+      "companies": [],
+      "source": "大紀元",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zT1o2ZlZIMy1Mam0zdW90OGwzR09FWmRLWEQwU1F5dXdkdE9INzcwTkZ1NWVWUWxGX21nR0Q3VmVKd01sX0tDcXRITTRMWXBrYll1OTZxUy1TdEdhaXNtdUZB0gFnQVVfeXFMUFJYOEZ6TGhQWHVKcU4wY2tVVk8yc3lPMFFXUFNVLXJpSWV2RlBuUXZOVnVqNXBVakRDN3Y0QmNKbEU4Nm1rS0hTNEdQQUlOb2hmREYtNGMyZjRvT29VQ2ZRY2dOSk1BYw?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-aff13852a06d",
       "date": "2026-12-28",
@@ -65,18 +80,63 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-233de3c6aa4f",
+      "id": "rss-f1d5770fbce8",
       "date": "2026-12-27",
-      "time": "06:42",
-      "added_at": "2026-12-28 02:23",
-      "title": "台海軍備升級引發戰備壓力",
-      "summary": "台海若開戰…解放軍這款武器成攻台先鋒！外媒點出：共軍上岸最大考驗",
-      "rationale": "軍用需求曝光升高出口管制與政治壓力，屬利空",
-      "category": "重大政治人物與政策",
-      "score": -1.1,
+      "time": "13:17",
+      "added_at": "2026-12-28 03:14",
+      "title": "台灣出口美國增66.8％超中國",
+      "summary": "AI改寫美中貿易版圖！台灣出口美國暴增66.8％ 34年來首超中國| 上報",
+      "rationale": "AI產品出口暴增，顯示美國需求旺盛，利多產業與股價",
+      "category": "財報與資金流",
+      "score": 1.5,
       "companies": [],
-      "source": "三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBBWnlwX0hEN25VdkQ1RXNrQldvUFluY2xQUFMxbUg3OENIalp1Y3RKMDhFU2YzSGdpcEI4alh6dEtEcHBVYVFKQdIBTEFVX3lxTE9lMVVYUG9aQzFSZzdzbFV3X2twWmpSNFNYcXFKSENNaFpzWTY1UW5rV29KVUt6REJSX3VpNHc3SEdWQzV3bGlrS0VmUmM?oc=5",
+      "source": "LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5bWdPYVd0MDkxRnBQWllYQXhfZjRXQkp2bEtqekc0NlBDeUg3cElkQ2g0aFRUSktjeTBKZGpWV2w1N1RHNU8tUGNsRXdPeWU0dVRNVkVuZ19zYWFva2I3aWJQamNTTVVwQTBraFJwZUdPcDN1?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-46ee6083846b",
+      "date": "2026-12-27",
+      "time": "22:43",
+      "added_at": "2026-12-28 03:14",
+      "title": "伊朗強化核子計畫拒移出濃縮鈾",
+      "summary": "伊朗誓言「更加強力」發展核子事業拒絕移出濃縮鈾| 國際焦點",
+      "rationale": "軍用需求曝光升高出口管制與政治壓力，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -1.5,
+      "companies": [],
+      "source": "太報 TaiSounds",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Vd3dveHpvR0dmVUJONTRnbUNiNnNGZjU1OFdqdU4zVU1NZ21Va1JUY3kwUUlUR1BKcHZadXpoRl9mb2J5dG9uOGZzblpYdjRLZHhjc0V5cEdOR25X?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-5abef8246b19",
+      "date": "2026-12-27",
+      "time": "14:13",
+      "added_at": "2026-12-28 03:14",
+      "title": "二信校園生態活動孩子收穫",
+      "summary": "二信校園生態探索體驗活動 孩子開心收穫滿行囊",
+      "rationale": "活動屬校園教育無關AI產業與股票",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "品傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5UHlKczd4QnNneHdydm8ycjh2VVpzNjFqUzlBR1IzRTlZdzRmdFlkZTV4dklZZmUyY01OZXdyYWFxLXpfUmh3b2NHUGU2eUE?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-aa176fe09d6f",
+      "date": "2026-12-27",
+      "time": "02:27",
+      "added_at": "2026-12-28 03:14",
+      "title": "新創轉攻寵物零食售罄",
+      "summary": "澳洲新創培養肉轉攻寵物零食 首批逾600包迅速售罄",
+      "rationale": "與AI產業無直接關聯，未經證實",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "品傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FcmNrS3dqb1JqNzRPS1J0U1FhdVRYQXd3ajZCSFpva3MzMkRZOS1zUElhZ0xhcWMxb2FqNy1HUXNtS0NsX1Y4VHZDeVBHU1k?oc=5",
       "judged_by": "model"
     },
     {
@@ -92,6 +152,21 @@
       "companies": [],
       "source": "經濟日報",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NdVVpMWRUU0RSTzh2T0ZDNm9kT1FDYmNBT1ZrSDhiWldNVVY2VkdBUmZLR2xaNmVObWxwc25VaFpqU1RhaFdiZEZtd1FwU18xY0tKQnNWZkZNd9IBX0FVX3lxTE85R2VCT1dZTzE4TmxwV0o2dlJQRXZzeFJLdWNMc01oM3diMEJLdElOM2dYMENCbEFqTFp2Q09KZGJpN3VpNVJudjN1Nk9xZ0F5ZEI3b2FmVWNvWnpoQ0lj?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-233de3c6aa4f",
+      "date": "2026-12-27",
+      "time": "06:42",
+      "added_at": "2026-12-28 02:23",
+      "title": "台海軍備升級引發戰備壓力",
+      "summary": "台海若開戰…解放軍這款武器成攻台先鋒！外媒點出：共軍上岸最大考驗",
+      "rationale": "軍用需求曝光升高出口管制與政治壓力，屬利空",
+      "category": "重大政治人物與政策",
+      "score": -1.1,
+      "companies": [],
+      "source": "三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBBWnlwX0hEN25VdkQ1RXNrQldvUFluY2xQUFMxbUg3OENIalp1Y3RKMDhFU2YzSGdpcEI4alh6dEtEcHBVYVFKQdIBTEFVX3lxTE9lMVVYUG9aQzFSZzdzbFV3X2twWmpSNFNYcXFKSENNaFpzWTY1UW5rV29KVUt6REJSX3VpNHc3SEdWQzV3bGlrS0VmUmM?oc=5",
       "judged_by": "model"
     },
     {
@@ -3717,6 +3792,12 @@
       "d": "2026-12-28"
     },
     {
+      "id": "rss-fbaf761ee398",
+      "k": "聯準會再升息新州卡債居全美之冠",
+      "t": "聯準會再升息 新州卡債居全美之冠",
+      "d": "2026-12-28"
+    },
+    {
       "id": "rss-6151646ed084",
       "k": "烏克蘭引進外資技術推動經濟轉型",
       "t": "烏克蘭引進外資技術推動經濟轉型",
@@ -4060,20 +4141,44 @@
     },
     {
       "id": "rss-233de3c6aa4f",
-      "k": "台海若開戰解放軍這款武器成攻台先鋒外媒點出共軍上",
-      "t": "台海若開戰…解放軍這款武器成攻台先鋒！外媒點出：共軍上岸最大考驗",
+      "k": "台海軍備升級引發戰備壓力",
+      "t": "台海軍備升級引發戰備壓力",
       "d": "2026-12-27"
     },
     {
       "id": "rss-0a1de1e8b068",
-      "k": "耶誕停火結束70分鐘俄軍飛彈無人機狂轟烏克蘭10",
-      "t": "耶誕停火結束70分鐘！俄軍飛彈無人機狂轟烏克蘭10地 元旦前恐大空襲",
+      "k": "俄烏衝突升級引發戰區空襲風險",
+      "t": "俄烏衝突升級引發戰區空襲風險",
       "d": "2026-12-27"
     },
     {
       "id": "rss-24bf25723f17",
-      "k": "全球實際房價連續16個季度下跌中國房價較2021",
-      "t": "全球實際房價連續16個季度下跌，中國房價較2021年峰值跌26%",
+      "k": "全球房價持續下跌影響經濟景氣",
+      "t": "全球房價持續下跌影響經濟景氣",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-f1d5770fbce8",
+      "k": "AI改寫美中貿易版圖台灣出口美國暴增66834年",
+      "t": "AI改寫美中貿易版圖！台灣出口美國暴增66.8％ 34年來首超中國| 上報",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-46ee6083846b",
+      "k": "伊朗誓言更加強力發展核子事業拒絕移出濃縮鈾國際焦",
+      "t": "伊朗誓言「更加強力」發展核子事業拒絕移出濃縮鈾| 國際焦點",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-5abef8246b19",
+      "k": "二信校園生態探索體驗活動孩子開心收穫滿行囊",
+      "t": "二信校園生態探索體驗活動 孩子開心收穫滿行囊",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-aa176fe09d6f",
+      "k": "澳洲新創培養肉轉攻寵物零食首批逾600包迅速售罄",
+      "t": "澳洲新創培養肉轉攻寵物零食 首批逾600包迅速售罄",
       "d": "2026-12-27"
     },
     {
