@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 17:54",
+  "updated_at": "2026-12-27 18:33",
   "range": {
     "start": "2026/12/23",
     "end": "2026/12/27"
@@ -14,6 +14,21 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-25650ae4df87",
+      "date": "2026-12-27",
+      "time": "12:31",
+      "added_at": "2026-12-27 18:33",
+      "title": "SpaceX傳20天訓練大模型",
+      "summary": "SpaceX 傳20天就能訓練更大模型，AI燒錢速度真的會變慢嗎？-下午先生",
+      "rationale": "未經證實，且訓練速度提升對AI產業影響有限",
+      "category": "財報與資金流",
+      "score": 0.1,
+      "companies": [],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5QRkxRUVIteUg0WEJ5bXBhYmM5UTcxaWxGN3lJT3hhOEVNUkcxb0k2YXVSeUVxX25UWEJEbFlaeEVTRHRVOHFwVUk2UncwUV9FNXlaSkJmWFVlZ1BVODZMYjFCLTQ3SGdjZWxTSXdFSUl0b1lmNWlqQmZ3SQ?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-9f8037d0da5a",
       "date": "2026-12-27",
@@ -308,21 +323,6 @@
       "companies": [],
       "source": "香港文匯報",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4NVJKaHh3TGo2QVFGQUttNGgyV2xTOVV3SWxJOVlCT3Qwc3RFbGZWODFsUmN2dnpfUU1jemRxUExlNzFqUEhSZTN6OGlIYzVyX1pqTU5LZmJXUkIzV0lVUzlrTGNmaUwyYzhlRGllRmlId3hzQ3Zv?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-35bb0814ed4e",
-      "date": "2026-12-27",
-      "time": "01:27",
-      "added_at": "2026-12-27 04:55",
-      "title": "Z世代批AI反對主管員工兩樣情",
-      "summary": "標題 [新聞] 主管員工兩樣情 研究揭多數Z世代批AI反",
-      "rationale": "意見調查反映員工對AI使用看法，無產業實質影響",
-      "category": "財報與資金流",
-      "score": 0.0,
-      "companies": [],
-      "source": "ptt.cc",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Ka3ZKZlVmSTRISzN0V1NJc3A0UU84UVp1b2dXaHJfdG1LbHE4U3Y0dTR6YWZ2NnZVX1M5Z0U2R1ZRbGtQWXhKdWtNSUs2ZWFYWDV1SWtORnNpaG9oUHNxRHl3?oc=5",
       "judged_by": "model"
     },
     {
@@ -3334,7 +3334,7 @@
         3651.5
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-27 17:13（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-27 18:33（台北時間）。"
     },
     "fx": {
       "value": 32.983,
@@ -3348,7 +3348,7 @@
         32.983
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-27 17:13（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-27 18:33（台北時間）。"
     }
   },
   "sectors": [
@@ -3400,7 +3400,7 @@
     "AI記憶體價格走跌與算力需求過熱形成供需拉動",
     "中國竊取晶片機密事件影響全球供應鏈安全與政策反應"
   ],
-  "market_updated_at": "2026-12-27 17:13",
+  "market_updated_at": "2026-12-27 18:33",
   "overview_updated_at": "2026-12-27 17:57",
   "morning_report": {
     "date": "2026-12-27",
@@ -3497,7 +3497,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-27 17:13",
+    "updated_at": "2026-12-27 18:33",
     "date": "2026-12-24",
     "prev_days": 5,
     "history": [
@@ -3985,9 +3985,9 @@
     "verdict": "資金由半導體、電腦週邊、航運流出，轉向通信網路、生技醫療、電子零組件；通信網路成交占比升至 8.23%，較前5日平均增加 1.3 個百分點。",
     "source_label": "證交所類股成交量值（12/24 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-27 17:13",
+  "sector_rotation_updated_at": "2026-12-27 18:33",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-27 17:13",
+    "updated_at": "2026-12-27 18:33",
     "source_label": "12/24 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4112,7 +4112,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-27 17:13",
+  "tw_turnover_updated_at": "2026-12-27 18:33",
   "seen_events": [
     {
       "id": "rss-6151646ed084",
@@ -4238,6 +4238,12 @@
       "id": "rss-9f8037d0da5a",
       "k": "AI題材轉為獲利兼具現金流優勢",
       "t": "AI題材轉為獲利 兼具現金流優勢",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-25650ae4df87",
+      "k": "SpaceX傳20天就能訓練更大模型AI燒錢速度",
+      "t": "SpaceX 傳20天就能訓練更大模型，AI燒錢速度真的會變慢嗎？-下午先生",
       "d": "2026-12-27"
     },
     {
