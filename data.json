@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 16:24",
+  "updated_at": "2026-12-27 17:13",
   "range": {
     "start": "2026/12/23",
     "end": "2026/12/27"
@@ -14,6 +14,21 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-9f8037d0da5a",
+      "date": "2026-12-27",
+      "time": "16:35",
+      "added_at": "2026-12-27 17:13",
+      "title": "AI題材轉為獲利 兼具現金流優勢",
+      "summary": "AI題材從故事走向獲利！這檔兼具現金流優勢 卡位雙成長趨勢",
+      "rationale": "現金流優勢與雙成長趨勢顯示商業化進展，利多AI產業獲利能力",
+      "category": "財報與資金流",
+      "score": 1.5,
+      "companies": [],
+      "source": "三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBydG5SOUJSY3QtODU4b25GRGNBUzJnWEx1cGdTM0I0S0VOU0tNVFE1bkVwVnVzNGNZdmVQWlZON2Z4OVN1SzExQkdFWQ?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-c876940a1e39",
       "date": "2026-12-27",
@@ -558,21 +573,6 @@
       "companies": [],
       "source": "民報",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hanJpNnVLV0hMZWMxYTBORXYtMVFzSEdNQ2M1bUVCTDFlVnVoT1BGTGRQamVOUDRob0NfZy1vYVlpaGU2MmZnRFZkTXdxYzVkXzRfYUFVNGx6ekgyVG9HOU5uRlY?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-739275ae147d",
-      "date": "2026-12-26",
-      "time": "08:14",
-      "added_at": "2026-12-27 00:06",
-      "title": "AI市場波動衝擊對沖基金",
-      "summary": "今年市場因AI波動劇烈，號稱「無懼風浪」的對沖基金也難逃衝擊",
-      "rationale": "AI市場劇烈波動導致對沖基金受創，反映市場不穩定",
-      "category": "財報與資金流",
-      "score": -0.5,
-      "companies": [],
-      "source": "华尔街日报中文网",
-      "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxOaXpyT19iaUVxTnZxVnlwUUxmTUhHLUQ4UDlFS1dzeGNFZG1vX0hISTJBR0hDLW5qeEZLeVp4MVBOZ3BWX0tXQ0ZpYkhZS3NGeTY4SlZyNmVIc0hKcm9MSk01X1ZkX0lWcnhmdVpBZUg3NjVOR2xwd0RMRUszMVdmbGRJdW1YWktfRk91UDViRENkX1pJZ2ZWWW82SExtcmJCbGlKRXFoS0tSN1NZNFVJbThLX1RoS0JjV1BadjZ0RS1Tb18xZS1NVi12ek1iZUg0SDlyM0JPd0QwV05PMU4xY2Q3Z1V0NmlDRFVHSnczTFhnSjdmWHpKWk9WNl9ONnM3Z3R2Wm5GNURqR2hQY09jLXBJUVJHWDFjaTB5S01GZHNxZE1EZS1QTkpkd1h5ZU1kWV9WbXhRM1R0ZzMxX29pYTJELTg0NS1XQ3l4clpnT0c4dmltZGNfLWF5NVBjYUlGUkZZSDdrRGxLMk5PdWlXRnRQMHJqMTVqM0F4VWIzUWMyQmVwZlFpWENR?oc=5",
       "judged_by": "model"
     },
     {
@@ -3334,7 +3334,7 @@
         3651.5
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-27 15:34（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-27 17:13（台北時間）。"
     },
     "fx": {
       "value": 32.983,
@@ -3348,7 +3348,7 @@
         32.983
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-27 15:34（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-27 17:13（台北時間）。"
     }
   },
   "sectors": [
@@ -3400,7 +3400,7 @@
     "記憶體價格下跌與通膨並存，AI運算成本結構出現變化。",
     "輝達高層醜聞未經證實，市場信心仍依賴財報與訂單表現。"
   ],
-  "market_updated_at": "2026-12-27 15:34",
+  "market_updated_at": "2026-12-27 17:13",
   "overview_updated_at": "2026-12-27 16:27",
   "morning_report": {
     "date": "2026-12-27",
@@ -3497,7 +3497,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-27 15:34",
+    "updated_at": "2026-12-27 17:13",
     "date": "2026-12-24",
     "prev_days": 5,
     "history": [
@@ -3985,9 +3985,9 @@
     "verdict": "資金由半導體、電腦週邊、航運流出，轉向通信網路、生技醫療、電子零組件；通信網路成交占比升至 8.23%，較前5日平均增加 1.3 個百分點。",
     "source_label": "證交所類股成交量值（12/24 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-27 15:34",
+  "sector_rotation_updated_at": "2026-12-27 17:13",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-27 15:34",
+    "updated_at": "2026-12-27 17:13",
     "source_label": "12/24 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4112,7 +4112,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-27 15:34",
+  "tw_turnover_updated_at": "2026-12-27 17:13",
   "seen_events": [
     {
       "id": "rss-6151646ed084",
@@ -4224,14 +4224,20 @@
     },
     {
       "id": "rss-c876940a1e39",
-      "k": "輝達AI晶片只租不賣法人詳解鴻海廣達緯創技嘉等9",
-      "t": "輝達AI晶片「只租不賣」！法人詳解鴻海、廣達、緯創、技嘉等9家伺服器廠誰受惠、誰受衝擊- 證券",
+      "k": "輝達只租不賣影響伺服器廠受惠格局",
+      "t": "輝達只租不賣影響伺服器廠受惠格局",
       "d": "2026-12-27"
     },
     {
       "id": "rss-03d67c30ce3e",
-      "k": "台股震盪AI伺服器照漲新平台放量長單鎖定產能法人",
-      "t": "台股震盪AI伺服器照漲！新平台放量、長單鎖定產能 法人點名「鴻海、廣達」基本面有撐",
+      "k": "AI伺服器放量長單鎖定產能鴻海廣達基本面穩",
+      "t": "AI伺服器放量長單鎖定產能 鴻海廣達基本面穩",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-9f8037d0da5a",
+      "k": "AI題材從故事走向獲利這檔兼具現金流優勢卡位雙成",
+      "t": "AI題材從故事走向獲利！這檔兼具現金流優勢 卡位雙成長趨勢",
       "d": "2026-12-27"
     },
     {
