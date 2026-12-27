@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-28 00:44",
+  "updated_at": "2026-12-28 01:17",
   "range": {
     "start": "2026/12/24",
     "end": "2026/12/28"
   },
-  "headline": "AI產業資金持續流入，台積電領先優勢強化，但部分供應鏈受資金與管制影響",
+  "headline": "AI算力需求強勁，半導體與資料中心股受惠，部分資金鏈與政策風險略顯壓力",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,133 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-9c717b80bffc",
+      "date": "2026-12-28",
+      "time": "01:08",
+      "added_at": "2026-12-28 01:17",
+      "title": "國安基金護盤富邦國泰金受關注",
+      "summary": "國安基金護盤核心股市場風向球 富邦金、國泰金等受關注 | 市場焦點 | 證券",
+      "rationale": "國安基金護盤屬市場情緒，未明確涉及AI產業，影響有限",
+      "category": "各國金融體系",
+      "score": 0.1,
+      "companies": [
+        "富邦金",
+        "國泰金"
+      ],
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SRHFCNmxPb180TnF5am92ZXc3NjZMR2VTUWpFVWQzWkpIOUlqd21zQnNSaWtpUmZLTGt1R3RNMDlheUt6R28tY0RRVldicmd4Y2JmUllWTl9xS25CMjdpRElFbTdxVXRxZUs4Q0NaTTh4anVxN3c?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-d10aece45735",
+      "date": "2026-12-28",
+      "time": "00:28",
+      "added_at": "2026-12-28 01:16",
+      "title": "大摩2027年展望提出11大主題",
+      "summary": "大摩2027年底展望：11大主題與1個交易",
+      "rationale": "大摩展望包含AI主題，顯示產業長期看好，利多AI發展",
+      "category": "AI 資料中心建設",
+      "score": 0.8,
+      "companies": [],
+      "source": "鉅聞天下",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5hcGZtWjhCMjNiTm8zRXFKbUYwbWZaMS00ZkR2V3YwQ0hPczB5SUNSdXpnNTM5SzU1MUNJaXR1WTNJR0hSMG1sVkNyak45UFlSYklfSm5zakZKT19uOEE?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-4a0e2338b8b2",
+      "date": "2026-12-27",
+      "time": "09:35",
+      "added_at": "2026-12-28 01:17",
+      "title": "AI股被錯殺分析師點名潛力股",
+      "summary": "AI股誰被錯殺？分析師點名8檔「骨折價」跨年潛力股欣興、高力、雙鴻等都入列- 證券",
+      "rationale": "分析師指出AI股被低估，具潛力，屬利多",
+      "category": "財報與資金流",
+      "score": 0.5,
+      "companies": [
+        "雙鴻",
+        "欣興"
+      ],
+      "source": "工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uRnRscnlidWJhNzJOWWU1RnprRjAxZGZBUXoyaTVENFFGUXM4VGtwdjlaeHlJbEMwalc3UGJNU2EzMnFHWDlPMFlGTHNnYkc2S0Z5ZkV2SmFqNlhzYkkw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-4f494c52cf93",
+      "date": "2026-12-27",
+      "time": "00:46",
+      "added_at": "2026-12-28 01:17",
+      "title": "美軟服務擴展加拿大面臨合規考驗",
+      "summary": "美軟體即服務拓展加拿大市場 面臨金融監管與隱私法合規考驗 商傳媒",
+      "rationale": "海外市場擴張但面臨合規挑戰，未經證實",
+      "category": "重大政治人物與政策",
+      "score": 0.1,
+      "companies": [],
+      "source": "SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxNNFM5QTRFbTZwellyUGNIMUpLWnQyUFVPZ0V6TnoweFo0R0hXdUhyd3dwUzhJYm8tM0NjMWloVnhTbHV4TjY0d1FKUVYyemhxVUc1QnE4ZnhhV1ItY0QwY1k0cUFsc3ZkTDNJOThURk1zTHhSYVBmcGhiV3RsNXpzT3VYQm5RQ1A1WlNTanZHNWx6emFUNnVRRlhpUmFOSWdoM3loWUxZLXJzUjdhU0lHWlpYQVlSNy1KSlNqOUtvN3lmNHFLTmVqYjRiNmpLMnl5aFkzUm9BS1d4RlJ2S0NPZWJ5VE1tWEoxeEpsVExtV2MtbXowcWZMYml3ek9MOEEzTVp2UFR6Zm4tc2pvQ3NvLVpmcGJwTVFEUDFlY0dOU25YUzRuVHd4V0xSSjJjcUpQWndKMEJ3ejAzTjRNazA1MTk3ZFNjZWpfMVo3N0l3SmVnVXZEa0EzY2c4Ml92OTVVTWlkdU1WTkRHT1VUS1dQeEJJNi1ucFlfZ182S1U4c3RHQlNIVENHXzNybG1RYU9WVWxUb3NySGRteGNFRnBDcXdoeVMta0NETXZ3ek13aU55NFdSdjh1Qg?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-c355d298fad8",
+      "date": "2026-12-27",
+      "time": "20:01",
+      "added_at": "2026-12-28 01:17",
+      "title": "外電預測2027年戰爭未了",
+      "summary": "外電：2027年，戰爭未了之年？",
+      "rationale": "戰爭風險升高引發政治與出口管制壓力，屬利空AI產業",
+      "category": "重大政治人物與政策",
+      "score": -1.0,
+      "companies": [],
+      "source": "中國評論新聞",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nNi0tR3I2WUJVWkV6U28wczFHNV83T3NyMTBDNU1wRVFlbTFvQmFnMkd5dnBQbVF4QVlEYncxZHNsTEVNc21NM2ZOeXM1OUMxdVlsZGhObF81VTdqa01PUkNB?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-7404efad47ff",
+      "date": "2026-12-27",
+      "time": "19:59",
+      "added_at": "2026-12-28 01:17",
+      "title": "俄羅斯LNG搶在年底前進歐洲",
+      "summary": "俄羅斯LNG趕搭禁令前末班車！2艘天然氣船搶在年底前駛入歐洲",
+      "rationale": "與AI產業無直接關聯，屬能源議題，中性",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "Newtalk新聞",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OUVI3Z3dDbFl2YkZpU0NjdFhBbWZCbG9BTm5fMy15dlVNenByNExvOFN5SnVicjF4Ml9SLV9CRkhyNnNTaV82d2V5Z1FSMkc2dGw4WmtJTVpBd1k?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-c6e42ad075fc",
+      "date": "2026-12-27",
+      "time": "13:08",
+      "added_at": "2026-12-28 01:17",
+      "title": "熊本震災居民需太陽曬水加熱",
+      "summary": "熊本震災》居民洗澡水「克難加熱」要等太陽曬過才有溫水",
+      "rationale": "民生災情，與AI產業無關，無實際影響",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [],
+      "source": "中時新聞網",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xeWdxYU5rdy1yTDZlRDNLUEdOUGM1c3dkWWl3T2J0MjNlN3JvLVBxNUtXSUp2WlFKV2Q5Ukt0MzVHTDF4MkdwY3hLSGZYYTByei1WQVZHb1llXzl5XzRpQXRNcDRUeFNpakc4ZGtB?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-c444894ab5b3",
+      "date": "2026-12-27",
+      "time": "13:34",
+      "added_at": "2026-12-28 00:44",
+      "title": "專家嘲諷AI投資失敗建議開雞排店",
+      "summary": "噴1.1萬點才能救哲哲！專家曝史詩級軋空劇本：直接開一間雞排店比較快",
+      "rationale": "新聞內容荒謬未經證實，將AI投資與雞排店連結，屬誇大誤導，反映市場信心崩塌。",
+      "category": "財報與資金流",
+      "score": -1.5,
+      "companies": [],
+      "source": "三立新聞網",
+      "url": "https://www.setn.com/ampnews/1962001",
+      "ptt_push": "8",
+      "judged_by": "model"
+    },
     {
       "id": "rss-dc0bd9aa0ef7",
       "date": "2026-12-27",
@@ -27,6 +154,21 @@
       "companies": [],
       "source": "LINE TODAY",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxbDRXN2ZOcnQ2WG5wdzZhU1FWWG9WVkhicFJwOG1IQ2h2TGJHMHQ0ZXpwYmxQSE5mbEZNUWlWdDVUX1dJMVQ1Tnd4ZVZ4SjYwWUs3WnJjRUYxZ2ZXcmE1TTJ3elpHYzVjSXpfMVhtb1l4VlBZ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-002dc7ad1538",
+      "date": "2026-12-27",
+      "time": "15:00",
+      "added_at": "2026-12-28 00:44",
+      "title": "晶片是國安關鍵物資產能撤出",
+      "summary": "專論》晶片是產品，更是國安關鍵物資——產能都撤了，還要賣？！ | Newtalk",
+      "rationale": "產能撤出反映供應調整，可能影響AI晶片穩定供應，未經證實",
+      "category": "重大政治人物與政策",
+      "score": 0.8,
+      "companies": [],
+      "source": "LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00cm5QTWc3LXU5LTVQWUdIQnV2UGtkNTN3SmxTV0ZtMHJQbXl1VUtuVV9qTEhYSDRSQnRLRlpucVpyb3lBRWUtS1NGU2hhMUdFSjUwd0RZLV9odUE4MzRuLWVhRTRfcG1LdmJ3UUM1cEM?oc=5",
       "judged_by": "model"
     },
     {
@@ -45,18 +187,18 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-002dc7ad1538",
+      "id": "rss-0e580cfa0af7",
       "date": "2026-12-27",
-      "time": "15:00",
+      "time": "09:35",
       "added_at": "2026-12-28 00:44",
-      "title": "晶片是國安關鍵物資產能撤出",
-      "summary": "專論》晶片是產品，更是國安關鍵物資——產能都撤了，還要賣？！ | Newtalk",
-      "rationale": "產能撤出反映供應調整，可能影響AI晶片穩定供應，未經證實",
-      "category": "重大政治人物與政策",
-      "score": 0.8,
+      "title": "槓桿投資者買股導致信貸循環終結",
+      "summary": "獨家／槓桿少年買股當財力信貸循環終結？主管機- 看板 Stock",
+      "rationale": "投資者買股形成信貸循環，反映資金流動風險，未經證實",
+      "category": "財報與資金流",
+      "score": -0.8,
       "companies": [],
-      "source": "LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00cm5QTWc3LXU5LTVQWUdIQnV2UGtkNTN3SmxTV0ZtMHJQbXl1VUtuVV9qTEhYSDRSQnRLRlpucVpyb3lBRWUtS1NGU2hhMUdFSjUwd0RZLV9odUE4MzRuLWVhRTRfcG1LdmJ3UUM1cEM?oc=5",
+      "source": "ptt.cc",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHRjR6OVVoMFpwQzZ4Unp3dU1YbEpCcGpqem9BWmlxNkdzWE42SnpHbzAxVm9DeW0xb09HVWxsZ0dfNDFtWFFXVkI1dW9Nclp5a0o5SllGMkRJVXE3ZHRnV1ZB?oc=5",
       "judged_by": "model"
     },
     {
@@ -87,37 +229,6 @@
       "companies": [],
       "source": "自由時報",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xTVlnQnNDQWVkV1dFQktsWDNVcEc1WHhJU01uMV9OS0FDYm1lMHhTalFuWnEwV2pwNkdLTjYtVDhDV0hEcVRrMTZDOWNlNlo0VmQ2MUpibnE?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-0e580cfa0af7",
-      "date": "2026-12-27",
-      "time": "09:35",
-      "added_at": "2026-12-28 00:44",
-      "title": "槓桿投資者買股導致信貸循環終結",
-      "summary": "獨家／槓桿少年買股當財力信貸循環終結？主管機- 看板 Stock",
-      "rationale": "投資者買股形成信貸循環，反映資金流動風險，未經證實",
-      "category": "財報與資金流",
-      "score": -0.8,
-      "companies": [],
-      "source": "ptt.cc",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHRjR6OVVoMFpwQzZ4Unp3dU1YbEpCcGpqem9BWmlxNkdzWE42SnpHbzAxVm9DeW0xb09HVWxsZ0dfNDFtWFFXVkI1dW9Nclp5a0o5SllGMkRJVXE3ZHRnV1ZB?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ptt-c444894ab5b3",
-      "date": "2026-12-27",
-      "time": "13:34",
-      "added_at": "2026-12-28 00:44",
-      "title": "專家嘲諷AI投資失敗建議開雞排店",
-      "summary": "噴1.1萬點才能救哲哲！專家曝史詩級軋空劇本：直接開一間雞排店比較快",
-      "rationale": "新聞內容荒謬未經證實，將AI投資與雞排店連結，屬誇大誤導，反映市場信心崩塌。",
-      "category": "財報與資金流",
-      "score": -1.5,
-      "companies": [],
-      "source": "三立新聞網",
-      "url": "https://www.setn.com/ampnews/1962001",
-      "ptt_push": "8",
       "judged_by": "model"
     },
     {
@@ -2647,11 +2758,11 @@
   "stance": {
     "tw": {
       "label": "利多",
-      "text": "台積電市占率與產能領先，資金持續流入AI相關產業，台股資金風險警示有限，基本面穩健"
+      "text": "台積電技術領先獲強力肯定，AI伺服器需求穩定，輝達與台灣科技基金受惠，資金流顯示基本面穩健"
     },
     "us": {
       "label": "利多",
-      "text": "輝達成長動能受看好，美國晶片封鎖下逆襲，AI資本支出預估高，長期需求強勁"
+      "text": "大摩提出AI主題展望，輝達成長動能被看好，晶片管制與應用落差引關注，但整體AI投資仍具擴張力"
     }
   },
   "market": {
@@ -2667,7 +2778,7 @@
         3651.5
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-28 00:07（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-28 01:17（台北時間）。"
     },
     "fx": {
       "value": 32.983,
@@ -2681,60 +2792,60 @@
         32.983
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-28 00:07（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-28 01:17（台北時間）。"
     }
   },
   "sectors": [
     {
       "name": "輝達",
       "stance": "相對偏多",
-      "text": "AI訂單與成長動能受看好，但資金鏈與賄賂醜聞影響信心，整體偏多"
+      "text": "AI伺服器放量與輝達成長動能被看好，雖有資金鏈風險，但整體需求強勁"
     },
     {
       "name": "台積電",
       "stance": "偏多",
-      "text": "市占率達72.3%，產能逼近97%，技術領先，資金與訂單持續強化"
+      "text": "全球市占率達72.3%，技術領先獲強力支持，基本面穩健"
     },
     {
       "name": "聯發科／博通",
       "stance": "中性",
-      "text": "無直接事件支持，AI領域擴張未明確反映在資金或訂單中"
+      "text": "無直接事件支持，未見資金流或政策明確影響"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "中性偏多",
-      "text": "AI題材擴展至多領域，但無直接訂單或資金流明確支持"
+      "text": "AI題材轉為獲利，但無具體事件強化其優勢"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "AI伺服器放量、資金擴展至四大領域，基本面穩健，資金流入明確"
+      "text": "AI伺服器放量、資料中心建設擴張，台灣科技結合應用受肯定"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性",
-      "text": "無相關事件支持，資金流向不明，缺乏具體數據佐證"
+      "text": "無直接事件支持，資金流與政策影響證據有限"
     },
     {
       "name": "資安基金／ETF",
-      "stance": "中性偏空",
-      "text": "AI駭客攻擊事件頻傳，但未造成供應鏈中斷，影響有限"
+      "stance": "中性",
+      "text": "AI威脅區塊鏈引關注，但無實際事件導致資安資金明顯轉向"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "蘋果低風險策略致本益比高，但無直接股息或資金流變化"
+      "text": "小資族避險存股，但無具體資金流或市場數據支持"
     }
   ],
   "watchlist": [
-    "輝達資金鏈緊張與賄賂醜聞持續影響市場信心",
-    "台積電產能逼近97%可能引發進階製程漲價風險",
-    "AI伺服器訂單放量但股價下跌，反映市場對時機判斷分歧",
-    "AI駭客攻擊頻傳，老廠回歸傳統生產，資安風險受關注",
-    "美中關稅凍結延長，可能影響AI供應鏈成本結構"
+    "輝達資金鏈緊張與伺服器廠產能鎖定關係需持續觀察",
+    "台積電技術領先與全球市占率持續擴張動能",
+    "AI伺服器放量與輝達成長動能是否能支撐長期價位",
+    "晶片管制與中美應用落差對台灣半導體產業影響",
+    "AI題材資金流轉向與實際獲利能力是否匹配"
   ],
-  "market_updated_at": "2026-12-28 00:07",
-  "overview_updated_at": "2026-12-27 23:35",
+  "market_updated_at": "2026-12-28 01:17",
+  "overview_updated_at": "2026-12-28 01:21",
   "morning_report": {
     "date": "2026-12-27",
     "updated_at": "2026-12-27 07:44",
@@ -2830,7 +2941,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-28 00:07",
+    "updated_at": "2026-12-28 01:17",
     "date": "2026-12-24",
     "prev_days": 5,
     "history": [
@@ -3318,9 +3429,9 @@
     "verdict": "資金由半導體、電腦週邊、航運流出，轉向通信網路、生技醫療、電子零組件；通信網路成交占比升至 8.23%，較前5日平均增加 1.3 個百分點。",
     "source_label": "證交所類股成交量值（12/24 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-28 00:07",
+  "sector_rotation_updated_at": "2026-12-28 01:17",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-28 00:07",
+    "updated_at": "2026-12-28 01:17",
     "source_label": "12/24 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -3445,8 +3556,20 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-28 00:07",
+  "tw_turnover_updated_at": "2026-12-28 01:17",
   "seen_events": [
+    {
+      "id": "rss-9c717b80bffc",
+      "k": "國安基金護盤核心股市場風向球富邦金國泰金等受關注",
+      "t": "國安基金護盤核心股市場風向球 富邦金、國泰金等受關注 | 市場焦點 | 證券",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-d10aece45735",
+      "k": "大摩2027年底展望11大主題與1個交易",
+      "t": "大摩2027年底展望：11大主題與1個交易",
+      "d": "2026-12-28"
+    },
     {
       "id": "rss-6151646ed084",
       "k": "烏克蘭引進外資技術推動經濟轉型",
@@ -3689,26 +3812,26 @@
     },
     {
       "id": "rss-dc0bd9aa0ef7",
-      "k": "晶片股血洗拋售潮這兩檔逆勢上漲成AI避風港",
-      "t": "晶片股血洗拋售潮 「這兩檔」逆勢上漲成AI避風港",
+      "k": "晶片股拋售逆勢上漲成AI避風港",
+      "t": "晶片股拋售逆勢上漲成AI避風港",
       "d": "2026-12-27"
     },
     {
       "id": "rss-11f598d5fcdd",
-      "k": "南方視角兩岸養老照護如何相互借鏡席震國台灣的人情",
-      "t": "《南方視角》兩岸養老照護如何相互借鏡？ 席震國：台灣的人情溫度結合智慧科技，開創在地安老新契機",
+      "k": "兩岸養老照護互借鏡台灣科技結合人情",
+      "t": "兩岸養老照護互借鏡 台灣科技結合人情",
       "d": "2026-12-27"
     },
     {
       "id": "rss-002dc7ad1538",
-      "k": "專論晶片是產品更是國安關鍵物資產能都撤了還要賣N",
-      "t": "專論》晶片是產品，更是國安關鍵物資——產能都撤了，還要賣？！ | Newtalk",
+      "k": "晶片是國安關鍵物資產能撤出",
+      "t": "晶片是國安關鍵物資產能撤出",
       "d": "2026-12-27"
     },
     {
       "id": "rss-9da54b896254",
-      "k": "沙烏地空襲葉門市場釀11死21傷青年運動媒體控訴",
-      "t": "沙烏地空襲葉門市場釀11死21傷 青年運動媒體控訴聯軍 | 民視新聞網",
+      "k": "沙烏地空襲葉門致11死21傷",
+      "t": "沙烏地空襲葉門致11死21傷",
       "d": "2026-12-27"
     },
     {
@@ -3719,14 +3842,44 @@
     },
     {
       "id": "rss-0e580cfa0af7",
-      "k": "獨家槓桿少年買股當財力信貸循環終結主管機看板St",
-      "t": "獨家／槓桿少年買股當財力信貸循環終結？主管機- 看板 Stock",
+      "k": "槓桿投資者買股導致信貸循環終結",
+      "t": "槓桿投資者買股導致信貸循環終結",
       "d": "2026-12-27"
     },
     {
       "id": "rss-ptt-c444894ab5b3",
-      "k": "噴11萬點才能救哲哲專家曝史詩級軋空劇本直接開一",
-      "t": "噴1.1萬點才能救哲哲！專家曝史詩級軋空劇本：直接開一間雞排店比較快",
+      "k": "專家嘲諷AI投資失敗建議開雞排店",
+      "t": "專家嘲諷AI投資失敗建議開雞排店",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-4a0e2338b8b2",
+      "k": "AI股誰被錯殺分析師點名8檔骨折價跨年潛力股欣興",
+      "t": "AI股誰被錯殺？分析師點名8檔「骨折價」跨年潛力股欣興、高力、雙鴻等都入列- 證券",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-4f494c52cf93",
+      "k": "美軟體即服務拓展加拿大市場面臨金融監管與隱私法合",
+      "t": "美軟體即服務拓展加拿大市場 面臨金融監管與隱私法合規考驗 - 商傳媒",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-c355d298fad8",
+      "k": "外電2027年戰爭未了之年",
+      "t": "外電：2027年，戰爭未了之年？",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-7404efad47ff",
+      "k": "俄羅斯LNG趕搭禁令前末班車2艘天然氣船搶在年底",
+      "t": "俄羅斯LNG趕搭禁令前末班車！2艘天然氣船搶在年底前駛入歐洲",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-c6e42ad075fc",
+      "k": "熊本震災居民洗澡水克難加熱要等太陽曬過才有溫水",
+      "t": "熊本震災》居民洗澡水「克難加熱」要等太陽曬過才有溫水",
       "d": "2026-12-27"
     },
     {
