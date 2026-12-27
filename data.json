@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-28 03:14",
+  "updated_at": "2026-12-28 03:54",
   "range": {
     "start": "2026/12/24",
     "end": "2026/12/28"
   },
-  "headline": "AI伺服器需求強勁，台積電與輝達獲力挺，晶片股逆勢上漲，資金流動偏多。",
+  "headline": "AI伺服器需求增強，台積電與輝達獲力挺，晶片股逆勢上漲，部分AI投資策略受質疑",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,23 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-d79c83497989",
+      "date": "2026-12-28",
+      "time": "01:30",
+      "added_at": "2026-12-28 03:54",
+      "title": "法人力挺三大AI廠商 輝達大單加持",
+      "summary": "手握輝達Vera Rubin大單！法人力挺「這3檔老AI」 目標價一次看",
+      "rationale": "法國大單訂單顯示市場需求強勁，利多AI產業發展",
+      "category": "財報與資金流",
+      "score": 1.0,
+      "companies": [
+        "輝達"
+      ],
+      "source": "三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBwUEJxQUxSVGdCanVkekV3ZHNZNXJhR1h6NHB3Y0J1dnlXMWpkLXZjVWEzZUhPLUVEY19JYWlZS29fWmttRXFTTdIBTEFVX3lxTE01YVJqNTBqdTllU2VLcjNWUGptRDAxMU5tNEI5YmhUS295MnhMRlNKdmlaXzVOMS05ZnJwTzBPaGNWZ2lRTUJBVWNCZmo?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-fbaf761ee398",
       "date": "2026-12-28",
@@ -77,6 +94,66 @@
       "companies": [],
       "source": "鉅聞天下",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5hcGZtWjhCMjNiTm8zRXFKbUYwbWZaMS00ZkR2V3YwQ0hPczB5SUNSdXpnNTM5SzU1MUNJaXR1WTNJR0hSMG1sVkNyak45UFlSYklfSm5zakZKT19uOEE?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-1933113bbd1f",
+      "date": "2026-12-27",
+      "time": "03:20",
+      "added_at": "2026-12-28 03:54",
+      "title": "美企漲價壓力加劇通膨",
+      "summary": "美企漲價成常態！明年估再調高4.4% 聯準會抗通膨添難題",
+      "rationale": "高漲價增加企業成本，不利AI產業營運，屬利空",
+      "category": "各國金融體系",
+      "score": -0.5,
+      "companies": [],
+      "source": "享新聞",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KQ2lsemdYSGRjTXhrNEdOVXJURE1lQk5EdWdBaWpXYmlBVHB2Qmp6Q2JuYXZONEl1T2s2OHBHSDdEdUU2VkVRN1M5X3AzUQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-a001981a1520",
+      "date": "2026-12-27",
+      "time": "14:22",
+      "added_at": "2026-12-28 03:54",
+      "title": "股市恐慌拋售風險警示",
+      "summary": "理財百科／股市震撼教育 避免因恐慌拋售",
+      "rationale": "市場恐慌拋售可能導致AI股資金流出，屬信用擴張風險",
+      "category": "重大政治人物與政策",
+      "score": -0.2,
+      "companies": [],
+      "source": "世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1pTE1mRnBuSjFodE5lVnNWM2ttanNYa0JYSFJQZnNEQ2xDX2V5d0EwMGp5UTNRcHRRaG5DMTFyeDZ0MDBUNGdEVm02X3VUa3dpX1JSMnVzVnFUekp5X3JJV1dB0gFnQVVfeXFMTXpZbU04TW1FaDBfY2VhamRNX2RYdkJQTkFaMjRjSzZOaVBfTVdTNHVNUUN0Rk5IOGpvVWpISktRMEtTd0tMSkhBWWg2WU1rOU9tbmQxcTZCUHItZUF2alpvUTgtV180VQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-e870cc24ac65",
+      "date": "2026-12-27",
+      "time": "00:14",
+      "added_at": "2026-12-28 03:54",
+      "title": "俄烏戰事再爆飛彈襲擊",
+      "summary": "俄烏耶誕停火結束 俄羅斯發射飛彈襲基輔釀1死",
+      "rationale": "衝突持續升級，軍用需求擴張，政治與出口管制壓力增加",
+      "category": "重大政治人物與政策",
+      "score": -0.8,
+      "companies": [],
+      "source": "三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9EMEp6ZEVzVk12a2pfX3RTOVBTdkRIZUxIX2NHSGZCa24ycDVfYzhNVmQ1V3pQbm5PWWREZlE5UF9MUUxmTzg4M9IBTEFVX3lxTFBmWGVCQWlSWHZab0FaZkRJVEtFc0xWcF9sTko0STRTM3F6NldxNDR3QXlNZ2F0MTAzTmNZc1YtLW54VTRyVzNTNlM2Wnk?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-86ceddf65ab2",
+      "date": "2026-12-27",
+      "time": "10:44",
+      "added_at": "2026-12-28 03:54",
+      "title": "俄烏衝突升級軍用需求曝光",
+      "summary": "俄軍動用北韓飛彈轟基輔！澤倫斯基曝普丁盤算：根本不想讓人民喘息| 國際",
+      "rationale": "軍用需求曝光升高出口管制與政治壓力，屬利空",
+      "category": "重大政治人物與政策",
+      "score": -0.8,
+      "companies": [],
+      "source": "三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9nZzBMbHBVMzlfVUxoa3RSRHVTSlg1dHJkMDRwMEk0X0w2aWRDWUwwWklQNDhublBid2M1OUZqMktUUEJadFdVVg?oc=5",
       "judged_by": "model"
     },
     {
@@ -2973,11 +3050,11 @@
   "stance": {
     "tw": {
       "label": "利多",
-      "text": "台積電市占率領先、AI伺服器訂單滿手，台灣科技基本面穩健，資金持續流入。"
+      "text": "台積電市占率領先、AI伺服器放量、晶片股逆勢上漲，顯示台灣半導體基本面穩健。"
     },
     "us": {
       "label": "利多",
-      "text": "輝達獲大單訂單，AI伺服器需求強勁，2027年成長動能被看好，產業鏈受惠。"
+      "text": "輝達大單支持AI廠商，AI資料中心建設受關注，伺服器產能穩健，資金流向AI領域。"
     }
   },
   "market": {
@@ -2993,7 +3070,7 @@
         3651.5
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-28 02:23（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-28 03:54（台北時間）。"
     },
     "fx": {
       "value": 33.018,
@@ -3007,60 +3084,60 @@
         33.018
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-28 02:23（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-28 03:54（台北時間）。"
     }
   },
   "sectors": [
     {
       "name": "輝達",
       "stance": "偏多",
-      "text": "獲AI廠商大單訂單，伺服器需求強勁，市占與成長動能受肯定。"
+      "text": "獲法力支持與大單訂單，AI伺服器需求強勁。"
     },
     {
       "name": "台積電",
       "stance": "偏多",
-      "text": "全球技術領先，市占率達72.3%，AI與半導體需求持續擴張。"
+      "text": "全球市占率達72.3%，技術領先，基本面穩健。"
     },
     {
       "name": "聯發科／博通",
-      "stance": "中性偏多",
-      "text": "AI資料中心建設擴張，但融資與電力瓶頸限制擴張速度。"
+      "stance": "中性偏空",
+      "text": "無直接事件支持，未見資金流或政策利多。"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "中性",
-      "text": "AI資料中心建設受關注，但資金流動與電力瓶頸限制發展。"
+      "text": "AI資料中心建設受關注，但無明確資金或訂單支持。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "AI題材轉為獲利，伺服器訂單與產能鎖定，基本面穩健。"
+      "text": "AI伺服器放量、資金流入，半導體景氣持續。"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性",
-      "text": "資金流動偏多，但缺乏明確成長訊號，投資信心有限。"
+      "text": "無直接事件，資金流與政策支持有限。"
     },
     {
       "name": "資安基金／ETF",
-      "stance": "偏多",
-      "text": "晶片管制與資安風險上升，資安相關投資受關注與支持。"
+      "stance": "中性偏多",
+      "text": "晶片管制與資安議題提升關注，但無明確資金動向。"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "市場避險情緒上升，但無明確高股息股種受強力推動。"
+      "text": "無相關事件，避險需求未顯著提升。"
     }
   ],
   "watchlist": [
-    "輝達伺服器訂單擴張持續，將影響台灣半導體供應鏈。",
-    "台積電技術領先地位穩固，AI產能擴張與市占率維持。",
-    "AI資料中心融資瓶頸仍存，電力成本與資金流動成關鍵。",
-    "晶片管制與資安議題加劇，相關產業受政策支持。",
-    "AI投資失敗案例浮現，市場對AI題材獲利能力存疑。"
+    "輝達大單持續挹注AI伺服器需求，強化半導體供應鏈穩定。",
+    "台積電技術領先地位確立，市占率與產能持續受市場重視。",
+    "AI伺服器放量與資金鏈穩定，反映AI應用端需求擴張。",
+    "晶片管制與資安議題加劇，可能影響國際供應鏈動態。",
+    "AI投資策略受質疑，需觀察實際回報與現金流表現。"
   ],
-  "market_updated_at": "2026-12-28 02:23",
-  "overview_updated_at": "2026-12-28 02:26",
+  "market_updated_at": "2026-12-28 03:54",
+  "overview_updated_at": "2026-12-28 03:59",
   "morning_report": {
     "date": "2026-12-27",
     "updated_at": "2026-12-27 07:44",
@@ -3156,7 +3233,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-28 02:23",
+    "updated_at": "2026-12-28 03:54",
     "date": "2026-12-24",
     "prev_days": 5,
     "history": [
@@ -3644,9 +3721,9 @@
     "verdict": "資金由半導體、電腦週邊、航運流出，轉向通信網路、生技醫療、電子零組件；通信網路成交占比升至 8.23%，較前5日平均增加 1.3 個百分點。",
     "source_label": "證交所類股成交量值（12/24 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-28 02:23",
+  "sector_rotation_updated_at": "2026-12-28 03:54",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-28 02:23",
+    "updated_at": "2026-12-28 03:54",
     "source_label": "12/24 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -3771,7 +3848,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-28 02:23",
+  "tw_turnover_updated_at": "2026-12-28 03:54",
   "seen_events": [
     {
       "id": "rss-9c717b80bffc",
@@ -3793,8 +3870,14 @@
     },
     {
       "id": "rss-fbaf761ee398",
-      "k": "聯準會再升息新州卡債居全美之冠",
-      "t": "聯準會再升息 新州卡債居全美之冠",
+      "k": "聯準會升息消息未經證實",
+      "t": "聯準會升息 消息未經證實",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-d79c83497989",
+      "k": "手握輝達VeraRubin大單法人力挺這3檔老A",
+      "t": "手握輝達Vera Rubin大單！法人力挺「這3檔老AI」　目標價一次看",
       "d": "2026-12-28"
     },
     {
@@ -4159,26 +4242,50 @@
     },
     {
       "id": "rss-f1d5770fbce8",
-      "k": "AI改寫美中貿易版圖台灣出口美國暴增66834年",
-      "t": "AI改寫美中貿易版圖！台灣出口美國暴增66.8％ 34年來首超中國| 上報",
+      "k": "台灣出口美國增668超中國",
+      "t": "台灣出口美國增66.8％超中國",
       "d": "2026-12-27"
     },
     {
       "id": "rss-46ee6083846b",
-      "k": "伊朗誓言更加強力發展核子事業拒絕移出濃縮鈾國際焦",
-      "t": "伊朗誓言「更加強力」發展核子事業拒絕移出濃縮鈾| 國際焦點",
+      "k": "伊朗強化核子計畫拒移出濃縮鈾",
+      "t": "伊朗強化核子計畫拒移出濃縮鈾",
       "d": "2026-12-27"
     },
     {
       "id": "rss-5abef8246b19",
-      "k": "二信校園生態探索體驗活動孩子開心收穫滿行囊",
-      "t": "二信校園生態探索體驗活動 孩子開心收穫滿行囊",
+      "k": "二信校園生態活動孩子收穫",
+      "t": "二信校園生態活動孩子收穫",
       "d": "2026-12-27"
     },
     {
       "id": "rss-aa176fe09d6f",
-      "k": "澳洲新創培養肉轉攻寵物零食首批逾600包迅速售罄",
-      "t": "澳洲新創培養肉轉攻寵物零食 首批逾600包迅速售罄",
+      "k": "新創轉攻寵物零食售罄",
+      "t": "新創轉攻寵物零食售罄",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-1933113bbd1f",
+      "k": "美企漲價成常態明年估再調高44聯準會抗通膨添難題",
+      "t": "美企漲價成常態！明年估再調高4.4% 聯準會抗通膨添難題",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-a001981a1520",
+      "k": "理財百科股市震撼教育避免因恐慌拋售",
+      "t": "理財百科／股市震撼教育 避免因恐慌拋售",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-e870cc24ac65",
+      "k": "俄烏耶誕停火結束俄羅斯發射飛彈襲基輔釀1死",
+      "t": "俄烏耶誕停火結束　俄羅斯發射飛彈襲基輔釀1死",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-86ceddf65ab2",
+      "k": "俄軍動用北韓飛彈轟基輔澤倫斯基曝普丁盤算根本不想",
+      "t": "俄軍動用北韓飛彈轟基輔！澤倫斯基曝普丁盤算：根本不想讓人民喘息| 國際",
       "d": "2026-12-27"
     },
     {
