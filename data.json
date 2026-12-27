@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-27 19:55",
+  "updated_at": "2026-12-27 20:46",
   "range": {
     "start": "2026/12/23",
     "end": "2026/12/27"
   },
-  "headline": "AI伺服器需求放量、資金流穩健，輝達與台積電基本面強勁，部分風險如資金壓力與出口管制仍存。",
+  "headline": "AI伺服器與產能擴張強勁，輝達台積電受惠，資金流與訂單穩健，部分風險如資金鏈與管制持續關注",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,38 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-fc99b700f6c2",
+      "date": "2026-12-27",
+      "time": "20:39",
+      "added_at": "2026-12-27 20:46",
+      "title": "AI下一匹大黑馬浮現2027卡位這檔",
+      "summary": "別只盯輝達！AI下一匹大黑馬浮現 華爾街點名2027卡位「這檔」",
+      "rationale": "華爾街點名2027卡位新技術，顯示市場看好AI新動能",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [
+        "輝達"
+      ],
+      "source": "三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBFX1dnSVhncEhXSWdRWEEza1ZfeTU5X3A5b0pnUG4zSFdfVEhlYzgwRnFZbmEzZ0t3R1E3UlZlaVRtMUFIblNaNDNSYw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-fe20ee14e115",
+      "date": "2026-12-27",
+      "time": "19:15",
+      "added_at": "2026-12-27 20:46",
+      "title": "軟銀叫停IPO資金鏈告急",
+      "summary": "全球最巨量資料中心要黃？軟銀叫停IPO，\"星際之門\"資金鏈告急| 美股",
+      "rationale": "資金鏈告急且叫停IPO，反映資料中心項目嚴重失敗，屬重大利空",
+      "category": "AI 資料中心建設",
+      "score": -1.0,
+      "companies": [],
+      "source": "鉅亨號",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5tUWd3ZEdlUnh3ZktxVzF2a0tnX3k0ZHBBNDdGTlI3Q0otLWpEa1FoX0xWWGJGMlB0bFI5X0JJazBoa1FjbFJ4Qg?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-264125c8ebfd",
       "date": "2026-12-27",
@@ -1842,23 +1874,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-19b27a633307",
-      "date": "2026-12-24",
-      "time": "22:06",
-      "added_at": "2026-12-24 22:30",
-      "title": "輝達市值跌1.2兆美元 AI熱潮下美股震盪",
-      "summary": "【即時新聞】輝達(NVDA)市值跌1.2兆美元！AI熱潮下的美股震盪與這檔大飆股",
-      "rationale": "輝達為AI核心企業，市值大幅下跌反映市場對AI熱潮後續信心減退，未經證實",
-      "category": "財報與資金流",
-      "score": -0.8,
-      "companies": [
-        "輝達"
-      ],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQX3B5ZFUxYW5tcWtENllIVWp0NHZtUWQwWnJUWW9wZjhETldLeVk1NzAxR3lYQzBBdlpCX2E2bS0zdjBCbEtYRi1RcXRVN2dhU0lWc18wdGd4bXNkZkRTNGlBNHIxamtCRlB4aUtUV3hPSzJmN3gyeXhPWVZFWVRxTklIQzNRNUE5UnNHcDdGMEs?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-038885ad46b6",
       "date": "2026-12-24",
       "time": "21:00",
@@ -2042,23 +2057,6 @@
       "companies": [],
       "source": "鉅亨號",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBsVHdXWFhrZTFGSlp4M2Y0VG9DR2JHWHVrNEl3OEYxMTNuUEJWZjVPcFlCWVd0Tl9wOVAyUDd5djlhYUFuSnJxaA?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-0d159d47ced9",
-      "date": "2026-12-24",
-      "time": "14:06",
-      "added_at": "2026-12-24 14:09",
-      "title": "台積電漲幅支撐台股收復關卡",
-      "summary": "台積電上漲55元支撐！台股終場大漲769點收復整數關卡-財經焦點情報站",
-      "rationale": "台積電上漲支撐台股，反映AI半導體需求強勁",
-      "category": "財報與資金流",
-      "score": 0.8,
-      "companies": [
-        "台積電"
-      ],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQjdhbU1xZGFMdDBUV2F2b1BBZmZZSGVDeFBaanZvUURrcHdHcUd3d2o3UWV5RGZZaGdFYXY3Qk5kc1dFRGo5WV9aUWJybVg3cHFQSE9xY0tIekdjTUhXY3lRUkpacVVpaVRublRZSV9XTThSZnJiMFJ3a3U2cmJ0aGhR?oc=5",
       "judged_by": "model"
     },
     {
@@ -3314,11 +3312,11 @@
   "stance": {
     "tw": {
       "label": "利多",
-      "text": "台積電產能逼近飽和、AI需求擴張，資金流與訂單穩健，雖有資金風險警示，但整體基本面強勁。"
+      "text": "台積電產能逼近97%且技術領先，財報顯示AI題材獲利佳，法人積極調高目標價，資金流與訂單穩定"
     },
     "us": {
       "label": "利多",
-      "text": "輝達伺服器訂單放量、2027成長動能受肯定，美國政策與晶片管制下仍具競爭優勢，現金流穩健。"
+      "text": "輝達產能與訂單動能強，雖有出口管制與資金鏈風險，但美國政策支持與AI需求擴張持續推動股價"
     }
   },
   "market": {
@@ -3355,53 +3353,53 @@
     {
       "name": "輝達",
       "stance": "偏多",
-      "text": "伺服器訂單放量、現金流穩健，2027成長動能被看好，雖有管制與賄賂醜聞疑慮，但整體受惠明顯。"
+      "text": "AI伺服器訂單穩健，2027成長動能強，現金流與訂單支持基本面"
     },
     {
       "name": "台積電",
       "stance": "偏多",
-      "text": "產能逼近97%，先進製程傳漲價，AI需求強勁，受政策與資本支出動能支持。"
+      "text": "市占率領先，產能逼近97%，技術優勢與AI訂單強勁"
     },
     {
       "name": "聯發科／博通",
       "stance": "中性偏空",
-      "text": "無直接訂單或政策支持，AI伺服器與晶片需求未明顯受惠，資訊有限。"
+      "text": "無直接AI訂單或財報支持，缺乏明確動能與市場關注"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "中性",
-      "text": "AI應用擴張，但未見明確訂單或資金動向，影響力有限。"
+      "text": "AI應用擴張，但未見明確訂單或財報數據支持其成長動能"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "AI伺服器與資料中心需求強勁，資金流與訂單持續擴張，投資動能明顯。"
+      "text": "AI伺服器放量、資料中心建設擴張，產業基本面強勁"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性",
-      "text": "無具體事件支持，AI領域資金配置仍偏保守，資訊不足。"
+      "text": "無具體事件支持，資金流與訂單未見明顯轉向"
     },
     {
       "name": "資安基金／ETF",
       "stance": "中性偏空",
-      "text": "AI駭客事件頻傳，但未造成系統性供應鏈中斷，風險屬局部，非全面性危機。"
+      "text": "AI駭客事件頻傳，但未造成系統性供應鏈中斷，影響有限"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "AI融資潮導致償債壓力上升，股息穩定性受部分資金環境影響，但無直接衝擊。"
+      "text": "AI主題資金流轉向成長，高股息配置受壓，缺乏明確利多支撐"
     }
   ],
   "watchlist": [
-    "輝達伺服器訂單持續放量，支持長期成長動能，需觀察現金流與訂單結構。",
-    "台積電產能逼近飽和，先進製程漲價風險與供應鏈壓力需持續監控。",
-    "AI駭客事件頻傳，雖未造成中斷，但老廠回歸微縮膠片反映技術憂慮。",
-    "美國晶片封鎖與出口管制對中國市場影響，可能縮減全球AI供應鏈彈性。",
-    "2027年AI資本支出預估達9250億美元，反映長期需求擴張與投資動能。"
+    "輝達2027年成長動能與訂單穩定性持續觀察",
+    "台積電產能逼近97%是否引發漲價與成本壓力",
+    "AI伺服器長單鎖定產能對供應鏈的穩定性影響",
+    "輝達資金鏈與出口管制風險對全球訂單的影響",
+    "AI駭客事件對傳統廠營運與轉型的實際衝擊"
   ],
   "market_updated_at": "2026-12-27 19:55",
-  "overview_updated_at": "2026-12-27 19:18",
+  "overview_updated_at": "2026-12-27 20:50",
   "morning_report": {
     "date": "2026-12-27",
     "updated_at": "2026-12-27 07:44",
@@ -4248,8 +4246,20 @@
     },
     {
       "id": "rss-264125c8ebfd",
-      "k": "台積電全球市占率衝723A16Q4量產A14鎖定",
-      "t": "台積電全球市占率衝72.3%！A16 Q4量產、A14鎖定2028年接棒 技術領先三星、英特爾",
+      "k": "台積電市占率達723全球技術領先",
+      "t": "台積電市占率達72.3% 全球技術領先",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-fc99b700f6c2",
+      "k": "別只盯輝達AI下一匹大黑馬浮現華爾街點名2027",
+      "t": "別只盯輝達！AI下一匹大黑馬浮現 華爾街點名2027卡位「這檔」",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-fe20ee14e115",
+      "k": "全球最巨量資料中心要黃軟銀叫停IPO星際之門資金",
+      "t": "全球最巨量資料中心要黃？軟銀叫停IPO，\"星際之門\"資金鏈告急| 美股",
       "d": "2026-12-27"
     },
     {
