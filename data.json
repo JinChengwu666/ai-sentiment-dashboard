@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 01:17",
+  "updated_at": "2026-12-28 01:51",
   "range": {
     "start": "2026/12/24",
     "end": "2026/12/28"
@@ -14,6 +14,23 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-aff13852a06d",
+      "date": "2026-12-28",
+      "time": "01:34",
+      "added_at": "2026-12-28 01:51",
+      "title": "法人力挺三大AI廠商獲輝達大單",
+      "summary": "手握輝達Vera Rubin大單！法人力挺「這3檔老AI」 目標價一次看",
+      "rationale": "獲輝達大單顯示訂單擴產，利多AI產業",
+      "category": "財報與資金流",
+      "score": 1.5,
+      "companies": [
+        "輝達"
+      ],
+      "source": "三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE13cmE1dC12NDY0QkcyVS1WNHV5VUt0VkZDRVY1ZllkbUZxU21qVHdkQmpXWDFBLXRnVHpWUDlJdUc2WDhMOXl3ZHNRWQ?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-9c717b80bffc",
       "date": "2026-12-28",
@@ -45,6 +62,84 @@
       "companies": [],
       "source": "鉅聞天下",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5hcGZtWjhCMjNiTm8zRXFKbUYwbWZaMS00ZkR2V3YwQ0hPczB5SUNSdXpnNTM5SzU1MUNJaXR1WTNJR0hSMG1sVkNyak45UFlSYklfSm5zakZKT19uOEE?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-583f9a197d32",
+      "date": "2026-12-27",
+      "time": "23:01",
+      "added_at": "2026-12-28 01:51",
+      "title": "韓報告揭Anthropic焚書坑儒手法",
+      "summary": "Anthropic如何「焚書坑儒」？韓報告揭手法",
+      "rationale": "揭露AI公司內部問題，未經證實，可能影響市場信心",
+      "category": "財報與資金流",
+      "score": -0.8,
+      "companies": [
+        "Anthropic"
+      ],
+      "source": "Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQakpISjN5WFlHbjdrZWp0a3FfWGdxTFlpVE1ndVJhMVJFRkkxdndTaHFvQW9QSDV5VDRMbTZNX2Y4MUc0WGF6dzZrbFMycWR3a2hhNWFRM2F0dmZFWTRNNk9XMmhUTW90ckpNbzRpbzctZW0yMkNkVUhJbVo5c3RaVGVvRXNzdlAwUzZ6dVNBTExFa0Jxd3dGYmlQQW9lOGpKcV9SM1ExdmIzX0xZX1pCdWc3THU2dXRFWVVXeVVuMGlFSmt4V0liUmJtdHFxODlRb2l0S1lwTjdtNnhzSC1XcWJuSlZFV2N6RVdoSVp3NmRXdw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-fb91c896d795",
+      "date": "2026-12-27",
+      "time": "22:13",
+      "added_at": "2026-12-28 01:51",
+      "title": "中國外資使用降擴大至4.6%",
+      "summary": "中國實際使用外資同比降幅擴大。今年前11個月實際使用外資同比下降4.6%。. 根據中共商務部12月25日公布的數據，2026年前11個月實際使用外資為6,616.3億元（人民幣，下同），同比下降4.6%。降幅較前10個月擴大了2.2個百分點。. 同期新設外商投資企業59,851家",
+      "rationale": "外資減少反映投資環境惡化，利空AI相關產業",
+      "category": "財報與資金流",
+      "score": -0.8,
+      "companies": [],
+      "source": "PTT股票板",
+      "url": "https://www.epochtimes.com/b5/26/12/26/n14914353.htm",
+      "ptt_push": "0",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-8cf4a2b6a6fa",
+      "date": "2026-12-27",
+      "time": "22:22",
+      "added_at": "2026-12-28 01:51",
+      "title": "以色列央行總裁請辭留任至明年3月底",
+      "summary": "以色列央行總裁亞龍請辭 必要時留任至明年3月底",
+      "rationale": "與AI產業無直接關聯，無實質影響",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "享新聞",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE43MG5OM0QyRzFfS0lUVDVYVGpJUjVabFd5dHNLcTRDdTJmbjhndDNuOWpqSFpPTWs2T3pHSUVZdG9aeDZEenZnRXBBRGUzQQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-2a645f0e1333",
+      "date": "2026-12-27",
+      "time": "14:53",
+      "added_at": "2026-12-28 01:51",
+      "title": "幣安遭北韓入侵含高層電腦",
+      "summary": "幣安遭北韓駭客入侵5名員工電腦含2名高層 WSJ：與十月竊案分屬不同集團",
+      "rationale": "涉及金融安全，可能引發資安風險，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -0.5,
+      "companies": [],
+      "source": "品傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Mc3p6ZmQtMGNLQi1peS1hdk5sV3IxMjg0cDhYMVJuWkY2dGdJLVhmRllCTWxqR25HTkF6VWltbDhzYkQyQ29rcmVMRDR1dFk?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-6aef84e6ef88",
+      "date": "2026-12-27",
+      "time": "22:10",
+      "added_at": "2026-12-28 01:51",
+      "title": "日本若台海開戰將介入",
+      "summary": "「高市早苗會硬起來！」矢板明夫：一旦台海開戰，日本一定會介入",
+      "rationale": "軍用需求曝光升高政治與出口管制壓力，偏利空",
+      "category": "重大政治人物與政策",
+      "score": -1.0,
+      "companies": [],
+      "source": "Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNRG8zR1RBaE5oUXE5QWlQa2lab0VDYlpUTmhnbEllSGs2TjZIZGpoVDBrRFJUYnhvc1I4VGxIVVJ2WVIyRFJhUHdUTlZUYlFLRmxDVVVlb09GcUxHekdueEZ0MHhkX3djSUtvRG9OYWJtMXEwMEhsdUJzTDQ0c2d1YkRDd3l1THZtYjg0cFI1eDZjNlhHRjltZWtrajFTQzNMTDRlOU5jYWlaMllkY2x3RnNoVG8xUHYxYnVmUEMwUEtaSmlCZ1NvQjVPc01LZXRnYmJfUW1PTU5xZERhQklPM1c5dWN3YTZtY3RjOXdpdk52RmthOHJzTnA3aVJCSFprTEZIdm91MVFzdTBLTWhLNFZUMExucjRKSW1seFZYLWs3TDg0NndjZVZ5YjdhZk5KTFJHRXY2Qk5reU5DMlpOZk9fUDBHanV1N0haX1UtcjU1WFh2VGlFTm1NS1o3X0FJT0xyNEpQR3pzQ3BW?oc=5",
       "judged_by": "model"
     },
     {
@@ -3560,14 +3655,20 @@
   "seen_events": [
     {
       "id": "rss-9c717b80bffc",
-      "k": "國安基金護盤核心股市場風向球富邦金國泰金等受關注",
-      "t": "國安基金護盤核心股市場風向球 富邦金、國泰金等受關注 | 市場焦點 | 證券",
+      "k": "國安基金護盤富邦國泰金受關注",
+      "t": "國安基金護盤富邦國泰金受關注",
       "d": "2026-12-28"
     },
     {
       "id": "rss-d10aece45735",
-      "k": "大摩2027年底展望11大主題與1個交易",
-      "t": "大摩2027年底展望：11大主題與1個交易",
+      "k": "大摩2027年展望提出11大主題",
+      "t": "大摩2027年展望提出11大主題",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-aff13852a06d",
+      "k": "手握輝達VeraRubin大單法人力挺這3檔老A",
+      "t": "手握輝達Vera Rubin大單！法人力挺「這3檔老AI」 目標價一次看",
       "d": "2026-12-28"
     },
     {
@@ -3854,32 +3955,62 @@
     },
     {
       "id": "rss-4a0e2338b8b2",
-      "k": "AI股誰被錯殺分析師點名8檔骨折價跨年潛力股欣興",
-      "t": "AI股誰被錯殺？分析師點名8檔「骨折價」跨年潛力股欣興、高力、雙鴻等都入列- 證券",
+      "k": "AI股被錯殺分析師點名潛力股",
+      "t": "AI股被錯殺分析師點名潛力股",
       "d": "2026-12-27"
     },
     {
       "id": "rss-4f494c52cf93",
-      "k": "美軟體即服務拓展加拿大市場面臨金融監管與隱私法合",
-      "t": "美軟體即服務拓展加拿大市場 面臨金融監管與隱私法合規考驗 - 商傳媒",
+      "k": "美軟服務擴展加拿大面臨合規考驗",
+      "t": "美軟服務擴展加拿大面臨合規考驗",
       "d": "2026-12-27"
     },
     {
       "id": "rss-c355d298fad8",
-      "k": "外電2027年戰爭未了之年",
-      "t": "外電：2027年，戰爭未了之年？",
+      "k": "外電預測2027年戰爭未了",
+      "t": "外電預測2027年戰爭未了",
       "d": "2026-12-27"
     },
     {
       "id": "rss-7404efad47ff",
-      "k": "俄羅斯LNG趕搭禁令前末班車2艘天然氣船搶在年底",
-      "t": "俄羅斯LNG趕搭禁令前末班車！2艘天然氣船搶在年底前駛入歐洲",
+      "k": "俄羅斯LNG搶在年底前進歐洲",
+      "t": "俄羅斯LNG搶在年底前進歐洲",
       "d": "2026-12-27"
     },
     {
       "id": "rss-c6e42ad075fc",
-      "k": "熊本震災居民洗澡水克難加熱要等太陽曬過才有溫水",
-      "t": "熊本震災》居民洗澡水「克難加熱」要等太陽曬過才有溫水",
+      "k": "熊本震災居民需太陽曬水加熱",
+      "t": "熊本震災居民需太陽曬水加熱",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-583f9a197d32",
+      "k": "Anthropic如何焚書坑儒韓報告揭手法",
+      "t": "Anthropic如何「焚書坑儒」？韓報告揭手法",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-ptt-fb91c896d795",
+      "k": "中國前11個月實際使用外資的降幅擴大",
+      "t": "中國前11個月實際使用外資的降幅擴大",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-8cf4a2b6a6fa",
+      "k": "以色列央行總裁亞龍請辭必要時留任至明年3月底",
+      "t": "以色列央行總裁亞龍請辭 必要時留任至明年3月底",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-2a645f0e1333",
+      "k": "幣安遭北韓駭客入侵5名員工電腦含2名高層WSJ與",
+      "t": "幣安遭北韓駭客入侵5名員工電腦含2名高層 WSJ：與十月竊案分屬不同集團",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-6aef84e6ef88",
+      "k": "高市早苗會硬起來矢板明夫一旦台海開戰日本一定會介",
+      "t": "「高市早苗會硬起來！」矢板明夫：一旦台海開戰，日本一定會介入",
       "d": "2026-12-27"
     },
     {
