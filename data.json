@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 13:10",
+  "updated_at": "2026-12-27 13:52",
   "range": {
     "start": "2026/12/23",
     "end": "2026/12/27"
@@ -14,6 +14,23 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-89ebd14c3735",
+      "date": "2026-12-27",
+      "time": "13:13",
+      "added_at": "2026-12-27 13:51",
+      "title": "輝達2027年成長動能看好股價衝65",
+      "summary": "輝達2027年還能漲？外媒看好2大成長動能 股價有望再衝65%",
+      "rationale": "外媒看好成長動能，股價目標明確，屬利多",
+      "category": "財報與資金流",
+      "score": 1.5,
+      "companies": [
+        "輝達"
+      ],
+      "source": "TVBS新聞",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5oZWpNeWREeERyTTR2bGUxRXhkQVlxam9vUEoyRVMtNkd2UGV6UERhWlRwNXBnUXdHNkpPSjFlY1N1b2xaZkxlUlljbUNQVEU?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-1a9890dab1cf",
       "date": "2026-12-27",
@@ -30,21 +47,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-690aaa8e1a52",
-      "date": "2026-12-27",
-      "time": "10:37",
-      "added_at": "2026-12-27 12:15",
-      "title": "台股最後交易週 法人提醒留意兩大訊號",
-      "summary": "台股2026年最後交易週 法人：留意兩大訊號",
-      "rationale": "未提及具體產業訊號，影響有限，屬中性偏利多",
-      "category": "財報與資金流",
-      "score": 0.1,
-      "companies": [],
-      "source": "Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQdEw3TFkxTGxDc2xhTk5vOXlxaHFWemdqbkJUeTh5eVJzc3FLaGZ3MU1FWmdueWVFVzBWSmV3T1VYZzA2VHp3dFZsNjRIZ1hMSFBXb2pnRENmNURsSmdjSGlCd0dJOXJIWEllNDY3OWpUWXlFMzFneHRtNDR5TFRJdDA3U2FLZTVfclNneTBIMnVnVnNzUXV2S3BaTXR0WDlyakw5STFDZlptcjhvUkZOQmNOUEh1cXpvek1xTGJFbFg2S2tZRXBfSVVCb0dybExlM1NVbjFCTVltLVh3TkZORTBYVGlFSGdoTzlmbmJEVlBGUmZ2TFBoTzViaFV4eHROZklTdnZTc3EyTERqdmh1SDhpMUlYaWpQUUc4?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-19f95cc7b794",
       "date": "2026-12-27",
       "time": "05:30",
@@ -57,6 +59,21 @@
       "companies": [],
       "source": "自由財經",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tUVBEbUhOXzA0VGJ5YlJIMWhGTHlLN1hDZEw5LWFOU1JUWDhOZW5MVjJIRlQtejNtMGlpNVBTRFo4RWtaRDBtZmtGcS10WGY4bXdOYzFn0gFbQVVfeXFMTjBhc0NTeFNJcXFaN1YzckVvVmJHb09LLU1XOFg4RkJnVGpSbkgxTlk1ZmN1MzJRSFBFcEk1QVd3NF9TUEx6bGpMN1FjUVRaX3ZuT0RheUwyaUNrNA?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-690aaa8e1a52",
+      "date": "2026-12-27",
+      "time": "10:37",
+      "added_at": "2026-12-27 12:15",
+      "title": "台股最後交易週 法人提醒留意兩大訊號",
+      "summary": "台股2026年最後交易週 法人：留意兩大訊號",
+      "rationale": "未提及具體產業訊號，影響有限，屬中性偏利多",
+      "category": "財報與資金流",
+      "score": 0.1,
+      "companies": [],
+      "source": "Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQdEw3TFkxTGxDc2xhTk5vOXlxaHFWemdqbkJUeTh5eVJzc3FLaGZ3MU1FWmdueWVFVzBWSmV3T1VYZzA2VHp3dFZsNjRIZ1hMSFBXb2pnRENmNURsSmdjSGlCd0dJOXJIWEllNDY3OWpUWXlFMzFneHRtNDR5TFRJdDA3U2FLZTVfclNneTBIMnVnVnNzUXV2S3BaTXR0WDlyakw5STFDZlptcjhvUkZOQmNOUEh1cXpvek1xTGJFbFg2S2tZRXBfSVVCb0dybExlM1NVbjFCTVltLVh3TkZORTBYVGlFSGdoTzlmbmJEVlBGUmZ2TFBoTzViaFV4eHROZklTdnZTc3EyTERqdmh1SDhpMUlYaWpQUUc4?oc=5",
       "judged_by": "model"
     },
     {
@@ -218,6 +235,24 @@
       "companies": [],
       "source": "UDN",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5lVlZjWko5UHlrakpKazNrSklEMVJDMnMxTW9Mc2NXdEJaYkJYSmM3UUtFNmlucUhQSlNFZnVHcmpIMlVKV0FCTWh2VHlFYjhD?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-c59ac050e999",
+      "date": "2026-12-26",
+      "time": "18:32",
+      "added_at": "2026-12-27 13:51",
+      "title": "央行示警台灣AI廠商資金風險",
+      "summary": "3231 緯創 - 中央銀行示警，台灣12家主要AI廠商，含電子五哥，鴻海，聯發... - 股市爆料同學會",
+      "rationale": "央行示警資金風險，反映產業信用擴張壓力，屬利空，未經證實。",
+      "category": "財報與資金流",
+      "score": -1.0,
+      "companies": [
+        "鴻海",
+        "緯創"
+      ],
+      "source": "CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwbHJ1OExUVXJxNktLSEo1WmU4R1FIWFdPZ0ViZjRBNUlKV0hTTGpWdVRSZGZ0OTZ3RGNlbG1tWXJxVEM5bFBEeTlyMWk1UWVGZ0p0dGNBTnk?oc=5",
       "judged_by": "model"
     },
     {
@@ -1643,21 +1678,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-3d5c0b7577ac",
-      "date": "2026-12-24",
-      "time": "21:04",
-      "added_at": "2026-12-25 10:12",
-      "title": "HBM供需缺口50% 毛利率87% 2027年全數賣光",
-      "summary": "毛利率87%、2027年HBM全數賣光！供需缺口50%，AI戰爭打到記憶體與封裝的物理極限",
-      "rationale": "AI記憶體供應緊張，需求旺盛且毛利率高，顯示產業擴張與利潤強勁",
-      "category": "重大政治人物與政策",
-      "score": 1.5,
-      "companies": [],
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9YTHdRZHp5TGtyZVc2bXlHa0lJNlVMNEpZNlNLZzRvTk9obUUwcE1IaERyaWtMWmtqLTBUQnBTQ29XbmgwVFFseHhmVkJNeThXVmdLLWdXRm1pak1rTmfSAWNBVV95cUxOTEJ1TVdQVk1jZE1KOTl5Y0ItNk5UemV6MWRBVHBtb3A0TExwZHFxNjJNYzVoaGVuWUNIbjJJd3YtaFRYemg1eXRGVjdaSUZsTjNpaGd6b01iQ3oxRERlcXAtY0U?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-54d8c0e99ecb",
       "date": "2026-12-24",
       "time": "14:00",
@@ -1942,21 +1962,6 @@
       "companies": [],
       "source": "BigGo 財經",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBGd1pUekgyMi16RlFvdmhBSWJfUDBuRHg4MmdCVzdfUzVBLTFGbnl2Q0xmSlBEdjBWQUZKZVlLWDRjb2NPRk9hM2xSc1RsaHExYWVvejJ0OWZtSHJlU1V3Ym95aVlIVUl3Qzl3WFY0dkV6eC1kdnpWY09B?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-3921be820eb4",
-      "date": "2026-12-24",
-      "time": "13:40",
-      "added_at": "2026-12-24 15:17",
-      "title": "日本公債標售平穩 投資人關注升息節奏",
-      "summary": "日本2年期公債標售平穩過關 投資人關注央行後續升息節奏",
-      "rationale": "利率環境變化可能間接影響科技資金成本，但無直接AI產業影響",
-      "category": "各國金融體系",
-      "score": 0.1,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVTDFwR0xCb1JhT29POXFvdWxQQk5ENnBBNFJ3VXBrTUcySTJISkpwaGVfVldMeWVFWXNGRk9DdDFJbXJxenFqNkhYYW5WLUk?oc=5",
       "judged_by": "model"
     },
     {
@@ -4170,14 +4175,20 @@
     },
     {
       "id": "rss-19f95cc7b794",
-      "k": "中竊台晶片機密威脅全球安全紐時揭中國透過間諜挖角",
-      "t": "中竊台晶片機密 威脅全球安全 紐時揭中國透過間諜、挖角與走私 竭力竊密",
+      "k": "中國竊台晶片機密威脅全球安全",
+      "t": "中國竊台晶片機密 威脅全球安全",
       "d": "2026-12-27"
     },
     {
       "id": "rss-1a9890dab1cf",
-      "k": "躲民主黨新國會調查阿聯王室退出川普家族加密公司投",
-      "t": "躲民主黨新國會調查？阿聯王室退出川普家族加密公司、投資疑與AI晶片交易有關",
+      "k": "阿聯王室退出加密公司被疑涉AI晶片交易",
+      "t": "阿聯王室退出加密公司 被疑涉AI晶片交易",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-89ebd14c3735",
+      "k": "輝達2027年還能漲外媒看好2大成長動能股價有望",
+      "t": "輝達2027年還能漲？外媒看好2大成長動能 股價有望再衝65%",
       "d": "2026-12-27"
     },
     {
@@ -4568,6 +4579,12 @@
       "id": "rss-77aea635cb8f",
       "k": "達發AI資料中心商機年增52",
       "t": "達發AI資料中心商機年增52%",
+      "d": "2026-12-26"
+    },
+    {
+      "id": "rss-c59ac050e999",
+      "k": "3231緯創中央銀行示警台灣12家主要AI廠商含",
+      "t": "3231 緯創 - 中央銀行示警，台灣12家主要AI廠商，含電子五哥，鴻海，聯發... - 股市爆料同學會",
       "d": "2026-12-26"
     },
     {
