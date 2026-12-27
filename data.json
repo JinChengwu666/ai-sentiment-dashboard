@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 09:36",
+  "updated_at": "2026-12-27 10:24",
   "range": {
     "start": "2026/12/23",
     "end": "2026/12/27"
@@ -14,6 +14,40 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-154b7aeca5ff",
+      "date": "2026-12-27",
+      "time": "10:20",
+      "added_at": "2026-12-27 10:24",
+      "title": "SpaceX若買下原要賣到中國的晶片，能補上輝達少掉的訂單嗎？-下午先生",
+      "summary": "SpaceX若買下原要賣到中國的晶片，能補上輝達少掉的訂單嗎？-下午先生",
+      "rationale": "未經證實，市場假設缺乏數據支持",
+      "category": "財報與資金流",
+      "score": 0.1,
+      "companies": [
+        "輝達"
+      ],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZSW9mck5EcFlrZDcxeFRUbXh0bTZFTVlXUnQwaU9hY0dvOEhPOTNBM1FWWU5CQkFyLTB2YTBsX1JjVmVzWGg3b29iYlBNVUpuMExMMF9XZDVnd255S3dhTzhyTWE3Y1o4Q3VpOEZGdWsybzRvTDRKRWNjRQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-92c81f7fcc92",
+      "date": "2026-12-27",
+      "time": "10:06",
+      "added_at": "2026-12-27 10:24",
+      "title": "美國晶片封鎖下輝達2027逆襲理由",
+      "summary": "美國晶片封鎖反而不用怕？外媒點出輝達2027年「逆襲2大理由」",
+      "rationale": "晶片封鎖未阻擋輝達逆襲，顯示技術優勢與韌性",
+      "category": "重大政治人物與政策",
+      "score": 0.8,
+      "companies": [
+        "輝達"
+      ],
+      "source": "自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2MGoweXp5YzA1b0F6dkFSZVlMQkxHc25rY1d2S0xDY3hXV3R6UGRJaXcwRUg0X0dmVlBDRmM0ZXI1WEtGWHR3aklNaVVHbWZSRUI0SnkxMEc?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-365f283cdc16",
       "date": "2026-12-27",
@@ -138,22 +172,6 @@
       "source": "中央社",
       "url": "https://www.cna.com.tw/news/aopl/202612260010.aspx",
       "ptt_push": "6",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ptt-91ea86633ee5",
-      "date": "2026-12-26",
-      "time": "21:58",
-      "added_at": "2026-12-27 01:17",
-      "title": "中國車企營收增1700億利潤減1000億",
-      "summary": "2026年前10個月，中國汽車製造業營業收入比去年同期增加了1700億元（人民幣，下同），但是，利潤卻少了約1000億元。行業利潤率降至3.2%，10月份單月更是跌至1.9%。有業界人士認為，利潤大幅下滑是行業競爭及行業自身重複建設等多種原因造成的。消息登上了12月25日百度熱搜",
-      "rationale": "產業競爭與重複建設導致利潤下滑，未經證實",
-      "category": "財報與資金流",
-      "score": -0.5,
-      "companies": [],
-      "source": "PTT股票板",
-      "url": "https://www.epochtimes.com/b5/26/12/24/n14913592.htm",
-      "ptt_push": "4",
       "judged_by": "model"
     },
     {
@@ -399,21 +417,6 @@
       "companies": [],
       "source": "vocus.cc",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IM3NFS052cHktWUdGWUlPWXNLQ19feDVvS1dON2d1dEx3Vi1oZVBZZzRzdkdCN2xGWGMzU1ZtR1R5cnVWcWtlUGVkMnA0dEs4TVdhY212SmpmdDZxT2fSAWNBVV95cUxQS0gxb3lCanNOa1MyZktHSDJwMDVrcWZWc3FUc0VjQnVBLVBpQTlRWjRsX1VZZ2RxbmszeENWenNMNkszbUVOMld3NzZqRm8zV2E4SEFjWjV6RDFQVERWa09mbmM?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-4331e4fb79d3",
-      "date": "2026-12-26",
-      "time": "15:52",
-      "added_at": "2026-12-27 00:06",
-      "title": "美海軍封鎖重創原油海運 伊朗轉向外海接駁求售成品油 - 商傳媒",
-      "summary": "美海軍封鎖重創原油海運 伊朗轉向外海接駁求售成品油 商傳媒",
-      "rationale": "海運受阻可能提升能源成本，間接影響AI供應鏈，未經證實。",
-      "category": "重大政治人物與政策",
-      "score": 0.1,
-      "companies": [],
-      "source": "SUN MEDIA",
-      "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxPQVRwUEx4b2R6Q1pJX3VleUhTS3hXcHptSUppazRYeDM5eXl1ZEluemlEb0I4NmQ1MElWUE9jcmZNQ3lUdFZXV3FuZUZ5aS16YThIcXVMd2F3aEVtQm8teXRTWE5HbEx4TWotdzJ3SVIzWWxRMHNfTmxzWmNHcEJYRmtxcFZsX0xScGtONnM2b3BrWXgtY3dfRFZGcXo2OEN6UV9fV0VJV1NlMXltWnRVenBoWlgxNk4xbndGYWJnYUtIZlZ5RzliM2g4QzVvYTBkWG9PYTN0dG5HV3Nsb0luTGV3Y05OSWVWMXlJYmFQejJSRTZlbmRwS2MyVm5PZHpWWk1qTXR4WkRITF9yLUFnV3phUDByalk3c1B3V2pzVjRMdWJHUllLZGdPM0ZNZm9yaVdVNWxUY3NmeWZsU3pmNUVnLUNRT19GaE1TeF8wN216SThHTTdXYnRjQ3Q4TEk2WXJQT2VXUjNaN3ZoUk9PNndvdU9mckh2b3VYRmtJQ0NCNW4teW5SZHVuTlVTOV85Q0sxcA?oc=5",
       "judged_by": "model"
     },
     {
@@ -4125,6 +4128,18 @@
       "id": "rss-365f283cdc16",
       "k": "美中關稅凍結延長至2027年影響AI供應鏈",
       "t": "美中關稅凍結延長至2027年影響AI供應鏈",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-154b7aeca5ff",
+      "k": "SpaceX若買下原要賣到中國的晶片能補上輝達少",
+      "t": "SpaceX若買下原要賣到中國的晶片，能補上輝達少掉的訂單嗎？-下午先生",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-92c81f7fcc92",
+      "k": "美國晶片封鎖反而不用怕外媒點出輝達2027年逆襲",
+      "t": "美國晶片封鎖反而不用怕？外媒點出輝達2027年「逆襲2大理由」",
       "d": "2026-12-27"
     },
     {
