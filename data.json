@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 03:54",
+  "updated_at": "2026-12-28 04:32",
   "range": {
     "start": "2026/12/24",
     "end": "2026/12/28"
@@ -15,20 +15,35 @@
   },
   "events": [
     {
-      "id": "rss-d79c83497989",
+      "id": "rss-896cc05e1785",
       "date": "2026-12-28",
-      "time": "01:30",
-      "added_at": "2026-12-28 03:54",
-      "title": "法人力挺三大AI廠商 輝達大單加持",
-      "summary": "手握輝達Vera Rubin大單！法人力挺「這3檔老AI」 目標價一次看",
-      "rationale": "法國大單訂單顯示市場需求強勁，利多AI產業發展",
-      "category": "財報與資金流",
+      "time": "04:00",
+      "added_at": "2026-12-28 04:31",
+      "title": "華爾街看好超大型雲端業者！ 分析師預期明年主導美股AI行情",
+      "summary": "華爾街看好超大型雲端業者！ 分析師預期明年主導美股AI行情",
+      "rationale": "超大型雲端業者被看好，反映AI投資熱潮與成長預期",
+      "category": "其他",
       "score": 1.0,
+      "companies": [],
+      "source": "VOCO News",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5mRjN6SG5FMWpBSmFyMHN5VXUxOTlNRGNnc1BvdWpMT3JpcVNKb0tvOGlYeklTUmFVZ2xURVR3cEVEczFLU0w5bEJ2bk1nUjg1NGZtcGJETGFvLVNaSW5JaEh6blp4UzhFS2QxY1owSk9EWHNZUTBj?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-3a1c1b0ae5bf",
+      "date": "2026-12-28",
+      "time": "04:13",
+      "added_at": "2026-12-28 04:31",
+      "title": "SK海力士量產32GB HBM4E記憶體",
+      "summary": "【凌雲趨勢】SK海力士量產32GB HBM4E 同樣96GB，比48GB款多用一顆",
+      "rationale": "HBM4E量產提升AI晶片記憶體供應，利多產業供應鏈",
+      "category": "AI 資料中心建設",
+      "score": 0.8,
       "companies": [
-        "輝達"
+        "SK海力士"
       ],
-      "source": "三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBwUEJxQUxSVGdCanVkekV3ZHNZNXJhR1h6NHB3Y0J1dnlXMWpkLXZjVWEzZUhPLUVEY19JYWlZS29fWmttRXFTTdIBTEFVX3lxTE01YVJqNTBqdTllU2VLcjNWUGptRDAxMU5tNEI5YmhUS295MnhMRlNKdmlaXzVOMS05ZnJwTzBPaGNWZ2lRTUJBVWNCZmo?oc=5",
+      "source": "鉅聞天下",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1MWjcySDFqR2xNa0VheThiZDgyWVYyMGhUeUZBNHlLRHVjSEtVUG5vUk91ak9UWGI5MUJkbE41b3doVFJsWjg1VjRMSEFjLVlEOFg4b1JuVEJFTkZKOHc?oc=5",
       "judged_by": "model"
     },
     {
@@ -112,6 +127,21 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-86ceddf65ab2",
+      "date": "2026-12-27",
+      "time": "10:44",
+      "added_at": "2026-12-28 03:54",
+      "title": "俄烏衝突升級軍用需求曝光",
+      "summary": "俄軍動用北韓飛彈轟基輔！澤倫斯基曝普丁盤算：根本不想讓人民喘息| 國際",
+      "rationale": "軍用需求曝光升高出口管制與政治壓力，屬利空",
+      "category": "重大政治人物與政策",
+      "score": -0.8,
+      "companies": [],
+      "source": "三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9nZzBMbHBVMzlfVUxoa3RSRHVTSlg1dHJkMDRwMEk0X0w2aWRDWUwwWklQNDhublBid2M1OUZqMktUUEJadFdVVg?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-a001981a1520",
       "date": "2026-12-27",
       "time": "14:22",
@@ -139,21 +169,6 @@
       "companies": [],
       "source": "三立新聞",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9EMEp6ZEVzVk12a2pfX3RTOVBTdkRIZUxIX2NHSGZCa24ycDVfYzhNVmQ1V3pQbm5PWWREZlE5UF9MUUxmTzg4M9IBTEFVX3lxTFBmWGVCQWlSWHZab0FaZkRJVEtFc0xWcF9sTko0STRTM3F6NldxNDR3QXlNZ2F0MTAzTmNZc1YtLW54VTRyVzNTNlM2Wnk?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-86ceddf65ab2",
-      "date": "2026-12-27",
-      "time": "10:44",
-      "added_at": "2026-12-28 03:54",
-      "title": "俄烏衝突升級軍用需求曝光",
-      "summary": "俄軍動用北韓飛彈轟基輔！澤倫斯基曝普丁盤算：根本不想讓人民喘息| 國際",
-      "rationale": "軍用需求曝光升高出口管制與政治壓力，屬利空",
-      "category": "重大政治人物與政策",
-      "score": -0.8,
-      "companies": [],
-      "source": "三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9nZzBMbHBVMzlfVUxoa3RSRHVTSlg1dHJkMDRwMEk0X0w2aWRDWUwwWklQNDhublBid2M1OUZqMktUUEJadFdVVg?oc=5",
       "judged_by": "model"
     },
     {
@@ -214,21 +229,6 @@
       "companies": [],
       "source": "品傳媒",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FcmNrS3dqb1JqNzRPS1J0U1FhdVRYQXd3ajZCSFpva3MzMkRZOS1zUElhZ0xhcWMxb2FqNy1HUXNtS0NsX1Y4VHZDeVBHU1k?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-0a1de1e8b068",
-      "date": "2026-12-27",
-      "time": "08:20",
-      "added_at": "2026-12-28 02:23",
-      "title": "俄烏衝突升級引發戰區空襲風險",
-      "summary": "耶誕停火結束70分鐘！俄軍飛彈無人機狂轟烏克蘭10地 元旦前恐大空襲",
-      "rationale": "戰區衝突未直接影響AI產業，屬未經證實之風險傳聞",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NdVVpMWRUU0RSTzh2T0ZDNm9kT1FDYmNBT1ZrSDhiWldNVVY2VkdBUmZLR2xaNmVObWxwc25VaFpqU1RhaFdiZEZtd1FwU18xY0tKQnNWZkZNd9IBX0FVX3lxTE85R2VCT1dZTzE4TmxwV0o2dlJQRXZzeFJLdWNMc01oM3diMEJLdElOM2dYMENCbEFqTFp2Q09KZGJpN3VpNVJudjN1Nk9xZ0F5ZEI3b2FmVWNvWnpoQ0lj?oc=5",
       "judged_by": "model"
     },
     {
@@ -3881,6 +3881,18 @@
       "d": "2026-12-28"
     },
     {
+      "id": "rss-896cc05e1785",
+      "k": "華爾街看好超大型雲端業者分析師預期明年主導美股A",
+      "t": "華爾街看好超大型雲端業者！ 分析師預期明年主導美股AI行情",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-3a1c1b0ae5bf",
+      "k": "凌雲趨勢SK海力士量產32GBHBM4E同樣96",
+      "t": "【凌雲趨勢】SK海力士量產32GB HBM4E 同樣96GB，比48GB款多用一顆",
+      "d": "2026-12-28"
+    },
+    {
       "id": "rss-6151646ed084",
       "k": "烏克蘭引進外資技術推動經濟轉型",
       "t": "烏克蘭引進外資技術推動經濟轉型",
@@ -4266,26 +4278,26 @@
     },
     {
       "id": "rss-1933113bbd1f",
-      "k": "美企漲價成常態明年估再調高44聯準會抗通膨添難題",
-      "t": "美企漲價成常態！明年估再調高4.4% 聯準會抗通膨添難題",
+      "k": "美企漲價壓力加劇通膨",
+      "t": "美企漲價壓力加劇通膨",
       "d": "2026-12-27"
     },
     {
       "id": "rss-a001981a1520",
-      "k": "理財百科股市震撼教育避免因恐慌拋售",
-      "t": "理財百科／股市震撼教育 避免因恐慌拋售",
+      "k": "股市恐慌拋售風險警示",
+      "t": "股市恐慌拋售風險警示",
       "d": "2026-12-27"
     },
     {
       "id": "rss-e870cc24ac65",
-      "k": "俄烏耶誕停火結束俄羅斯發射飛彈襲基輔釀1死",
-      "t": "俄烏耶誕停火結束　俄羅斯發射飛彈襲基輔釀1死",
+      "k": "俄烏戰事再爆飛彈襲擊",
+      "t": "俄烏戰事再爆飛彈襲擊",
       "d": "2026-12-27"
     },
     {
       "id": "rss-86ceddf65ab2",
-      "k": "俄軍動用北韓飛彈轟基輔澤倫斯基曝普丁盤算根本不想",
-      "t": "俄軍動用北韓飛彈轟基輔！澤倫斯基曝普丁盤算：根本不想讓人民喘息| 國際",
+      "k": "俄烏衝突升級軍用需求曝光",
+      "t": "俄烏衝突升級軍用需求曝光",
       "d": "2026-12-27"
     },
     {
