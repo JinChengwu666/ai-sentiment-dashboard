@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 05:08",
+  "updated_at": "2026-12-28 05:40",
   "range": {
     "start": "2026/12/24",
     "end": "2026/12/28"
@@ -14,6 +14,21 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-e204187d03f5",
+      "date": "2026-12-28",
+      "time": "05:20",
+      "added_at": "2026-12-28 05:40",
+      "title": "台海運輸受阻影響天然氣進口需借鏡日韓",
+      "summary": "台灣有事就是東亞有事！若台海運輸受阻，進口天然氣有問題怎麼辦？該借鏡日韓兩國做的這兩件事了| 劉煥彥 | 新聞",
+      "rationale": "台海運輸受阻影響能源供應，未經證實，可能波及AI供應鏈穩定性",
+      "category": "重大政治人物與政策",
+      "score": -0.8,
+      "companies": [],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTTGZRS2VzS0gzalBvbk80dVV6MjNMd0lQU3FFQ3hFd0RKUG40S0hUYWFqeEJpdVA1NkUzWXpQYmJpV2c0d1oyd2JIQWtuUQ?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-fe7f3c25ef94",
       "date": "2026-12-28",
@@ -141,6 +156,51 @@
       "companies": [],
       "source": "鉅聞天下",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5hcGZtWjhCMjNiTm8zRXFKbUYwbWZaMS00ZkR2V3YwQ0hPczB5SUNSdXpnNTM5SzU1MUNJaXR1WTNJR0hSMG1sVkNyak45UFlSYklfSm5zakZKT19uOEE?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-7acde7eda118",
+      "date": "2026-12-27",
+      "time": "14:50",
+      "added_at": "2026-12-28 05:40",
+      "title": "韓國半導體生源減少影響AI晶片產業",
+      "summary": "AI晶片再熱也難敵醫學系 南韓兩間頂大半導體科系6成錄取生放棄入學 | 李靖棠 | 新聞",
+      "rationale": "半導體人才流失不利AI晶片長期發展，屬產業人力風險",
+      "category": "財報與資金流",
+      "score": -0.5,
+      "companies": [],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE16LUUzeVBTYllFdE9MY3JYTkktVUhCWmM1QWdadW82NnFnNnBxNjVudHlHdnVYMEhNTnBqdzdrODVIYmkzakNnQjRuTFNPQQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-5cfd53fd8e84",
+      "date": "2026-12-27",
+      "time": "12:47",
+      "added_at": "2026-12-28 05:40",
+      "title": "金管會擬規範借錢買股限制",
+      "summary": "借錢買股恐更難 金管會擬祭信貸新規防堵",
+      "rationale": "融資限制可能壓縮投資資金，影響AI產業資金流動性",
+      "category": "各國金融體系",
+      "score": -0.2,
+      "companies": [],
+      "source": "公視新聞",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4wY2RTOHRYT0NpQ0pNX3dUeldGd3ZKMER0dUZhblF4RVl2YURrMlZNWmhkM2Y3Njh3N18tNUhVU0xXZVR1dzkyaXVGbURWTlU?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-e938468de93e",
+      "date": "2026-12-27",
+      "time": "11:48",
+      "added_at": "2026-12-28 05:40",
+      "title": "金管會調整ETF風險控管算法",
+      "summary": "金管會：ETF算入DBR 22倍不妥 盼統一風險控管算法",
+      "rationale": "風險控管調整無直接影響AI產業資金或營運",
+      "category": "各國金融體系",
+      "score": 0.0,
+      "companies": [],
+      "source": "信吉衛視+",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE94c0MwZVpiR1NDTkU0aTlQVXAzMnhqWmVCSGVkdk1kT09wWVZnOEVBZWdzT3VmMG5ob28wcWVOLWFvbzZ5S2RXYmk2djU3QUps?oc=5",
       "judged_by": "model"
     },
     {
@@ -3926,14 +3986,20 @@
     },
     {
       "id": "rss-fe7f3c25ef94",
-      "k": "TWA00加權指數AI伺服器出貨強勁緯創11月營",
-      "t": "TWA00 加權指數- AI伺服器出貨強勁緯創11月營收創歷史新高- 股市爆料同學會",
+      "k": "AI伺服器出貨強勁緯創營收創歷史新高",
+      "t": "AI伺服器出貨強勁緯創營收創歷史新高",
       "d": "2026-12-28"
     },
     {
       "id": "rss-2c44d66826dc",
-      "k": "戰爭油價與僵屍投資全球能源市場陷入高價新常態CM",
-      "t": "戰爭、油價與「僵屍投資」：全球能源市場陷入高價新常態？-CMoney 研究員",
+      "k": "全球能源市場因戰爭油價高企陷入新常態",
+      "t": "全球能源市場因戰爭油價高企陷入新常態",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-e204187d03f5",
+      "k": "台灣有事就是東亞有事若台海運輸受阻進口天然氣有問",
+      "t": "台灣有事就是東亞有事！若台海運輸受阻，進口天然氣有問題怎麼辦？該借鏡日韓兩國做的這兩件事了| 劉煥彥 | 新聞",
       "d": "2026-12-28"
     },
     {
@@ -4342,6 +4408,24 @@
       "id": "rss-86ceddf65ab2",
       "k": "俄烏衝突升級軍用需求曝光",
       "t": "俄烏衝突升級軍用需求曝光",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-7acde7eda118",
+      "k": "AI晶片再熱也難敵醫學系南韓兩間頂大半導體科系6",
+      "t": "AI晶片再熱也難敵醫學系 南韓兩間頂大半導體科系6成錄取生放棄入學 | 李靖棠 | 新聞",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-5cfd53fd8e84",
+      "k": "借錢買股恐更難金管會擬祭信貸新規防堵",
+      "t": "借錢買股恐更難 金管會擬祭信貸新規防堵",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-e938468de93e",
+      "k": "金管會ETF算入DBR22倍不妥盼統一風險控管算",
+      "t": "金管會：ETF算入DBR 22倍不妥 盼統一風險控管算法",
       "d": "2026-12-27"
     },
     {
