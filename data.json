@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 22:16",
+  "updated_at": "2026-12-27 22:55",
   "range": {
     "start": "2026/12/23",
     "end": "2026/12/27"
@@ -14,6 +14,21 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-162c8913540b",
+      "date": "2026-12-27",
+      "time": "21:55",
+      "added_at": "2026-12-27 22:54",
+      "title": "AI投資擴展至四大領域2027年",
+      "summary": "AI投資不再只有晶片！外媒曝2027年四大投資領域順序",
+      "rationale": "投資領域多元化顯示產業擴張，利多AI生態發展",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [],
+      "source": "自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1QnlOeVd2TXhlR21xOGtPT0dkSEFBeUpDTXpuU0RfcUczSjhqZ1h0YjQzdDBsZ1dza1Y5NVBPeHFfeG9XYjg2VWUwcGx5dEZucTZ3Wi1DNWNHQjU4U0lB0gFkQVVfeXFMT3BzNVJLU0NSVm50cWtBRl9YOWVGU3RVNzVzZGV1V0JLNmdlbUhDZXp1U1NONldwRlF3OUs1Y25wQ1BoUlltX1VlMW9qbTRTaHlCUGtXSl9qVjE3bklfNk5TMnFWSQ?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-04eaeb60a396",
       "date": "2026-12-27",
@@ -437,6 +452,23 @@
       "companies": [],
       "source": "UDN",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5lVlZjWko5UHlrakpKazNrSklEMVJDMnMxTW9Mc2NXdEJaYkJYSmM3UUtFNmlucUhQSlNFZnVHcmpIMlVKV0FCTWh2VHlFYjhD?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-0ec1443d0e15",
+      "date": "2026-12-26",
+      "time": "17:12",
+      "added_at": "2026-12-27 22:54",
+      "title": "英特爾委外代工台積電迎反攻契機",
+      "summary": "英特爾擴大委外代工，外資持股降至低檔，台積電是否迎來反攻契機？高盛及葛拉漢的成長股估值公式合理股價為何?",
+      "rationale": "英特爾轉移代工削弱競爭壓力，台積電獲利與市占率望提升",
+      "category": "財報與資金流",
+      "score": 1.0,
+      "companies": [
+        "台積電"
+      ],
+      "source": "vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rOUVmUEtBREpGVnQxSURNWWJ5bE5zcWlYREZiV0RhQ2VKMEU5b09oUXBSdnM4WGFZd0l3N3JRYlRqT25QVUZBb0NrTERxWWR1dm1LN3NEY0Q3bWNBQUHSAWNBVV95cUxOOW9ENXZWbHV1WWREUEFnYjBJNWxEZG9RV1lSOFdmSDA1bHc1aWNYUURFR0dkY1djRDE2OUQ3SVFDbjRQLVd6cDY4aDRsRklaemRoRDlZeFoyV09DTHhhaVZoY2M?oc=5",
       "judged_by": "model"
     },
     {
@@ -1112,21 +1144,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-661d673b2872",
-      "date": "2026-12-25",
-      "time": "13:41",
-      "added_at": "2026-12-26 17:06",
-      "title": "央行升息第二戶解禁",
-      "summary": "央行升息半碼、第二戶解禁，中壢屋主該趁這波賣房嗎？",
-      "rationale": "房貸成本上升，影響科技業資金流動性，未經證實對AI產業直接衝擊",
-      "category": "各國金融體系",
-      "score": -0.5,
-      "companies": [],
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85ZUxmMktZbGZhZWhsTy1oeHM4ckR4XzRfcXozdGRzcVJSOERQOVBId3Z6a3JzQnhmc0lDS1RlWXRjRzBHYjBDYVpjb1JZQ1ZNNUdBRU8tTTcxUzBqSWfSAWNBVV95cUxNdkp2TmJPc2VtR0dQeTJhb3d0VV9hTXowbHRBZXhjQ0Q1RTZYcjRKZUFjQTJ3WWNDRXQ2RklwdHlwN3BycExZcXJBX2tkOW9VVEhKejhzdFpTWGdkWGMwNjdQS3M?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-b71fe0107f3a",
       "date": "2026-12-25",
       "time": "22:52",
@@ -1317,21 +1334,6 @@
       "source": "PTT股票板",
       "url": "https://www.epochtimes.com/b5/26/12/22/n14912318.htm",
       "ptt_push": "1",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-1a0b33939158",
-      "date": "2026-12-25",
-      "time": "07:00",
-      "added_at": "2026-12-25 19:13",
-      "title": "川普批聯準會升息市場押注再升",
-      "summary": "川普痛批聯準會升息荒謬 市場押注明年1月再升息機率逾86% 商傳媒",
-      "rationale": "升息預期增加企業負債成本，利空AI產業與相關股票，未經證實。",
-      "category": "重大政治人物與政策",
-      "score": -0.5,
-      "companies": [],
-      "source": "SUN MEDIA",
-      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxONXlwNTlSQWx0b20zRXZNR3d0N2R4SUhYempreFN1U2VSSEJMU0xSWF90VXM4aE1nYWlPc0l4N2thR3M4cU9KYjNReENpQU9iM0lvWXlJaG5tNXdiNE05eGFNVzAzcE96UE5pMEhWYV8waUp1Qm9QcDBTMVJKU0FWaDNvWXBZUmdkVmEtbDQtdTRyMFVqcEtEV0NaN29wYVhta2s0WWpOMW45YmNTZnMwQjhGLWc2bGd3em0weDM5eUlsTkhVOEdjZ3VtZ0VBN0FJcFN3cDRIcWFTUmZBd01JTTJQaUhJZlBycEozLU5yNnlCck1YV0F6V29hQXFtVUdXSktXcUluREVmaTRRbTZUM1N6MjJDY2hzSDRWb3p1eTNyNjlRMDF6YlF2Z2lzTW5XTnVjYUhsM25ySlliX3lsbllhcm1oR0lwVHZpcFp6dFNxSEtmeWp4aUhNZFYzZ2hWMjN1OEE0RHIyMGRNeVgtUENSNzRhcDc5dGl2UlNrRUtodHgyanlPV1psbw?oc=5",
       "judged_by": "model"
     },
     {
@@ -3333,7 +3335,7 @@
         3651.5
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-27 21:35（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-27 22:55（台北時間）。"
     },
     "fx": {
       "value": 32.983,
@@ -3347,7 +3349,7 @@
         32.983
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-27 21:35（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-27 22:55（台北時間）。"
     }
   },
   "sectors": [
@@ -3399,7 +3401,7 @@
     "AI駭客事件頻傳，企業回歸傳統製程反映技術風險意識提升。",
     "外資預估2027年AI資本支出達9250億美元，顯示長期需求擴張。"
   ],
-  "market_updated_at": "2026-12-27 21:35",
+  "market_updated_at": "2026-12-27 22:55",
   "overview_updated_at": "2026-12-27 22:18",
   "morning_report": {
     "date": "2026-12-27",
@@ -3496,7 +3498,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-27 21:35",
+    "updated_at": "2026-12-27 22:55",
     "date": "2026-12-24",
     "prev_days": 5,
     "history": [
@@ -3984,9 +3986,9 @@
     "verdict": "資金由半導體、電腦週邊、航運流出，轉向通信網路、生技醫療、電子零組件；通信網路成交占比升至 8.23%，較前5日平均增加 1.3 個百分點。",
     "source_label": "證交所類股成交量值（12/24 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-27 21:35",
+  "sector_rotation_updated_at": "2026-12-27 22:55",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-27 21:35",
+    "updated_at": "2026-12-27 22:55",
     "source_label": "12/24 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4111,7 +4113,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-27 21:35",
+  "tw_turnover_updated_at": "2026-12-27 22:55",
   "seen_events": [
     {
       "id": "rss-6151646ed084",
@@ -4279,6 +4281,12 @@
       "id": "rss-04eaeb60a396",
       "k": "奇鋐擴產散熱PCB迎合AI算力需求",
       "t": "奇鋐擴產散熱PCB迎合AI算力需求",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-162c8913540b",
+      "k": "AI投資不再只有晶片外媒曝2027年四大投資領域",
+      "t": "AI投資不再只有晶片！外媒曝2027年四大投資領域順序",
       "d": "2026-12-27"
     },
     {
@@ -4681,6 +4689,12 @@
       "id": "rss-4db76e5d3c09",
       "k": "外資預估2027AI資本支出達9250億美元",
       "t": "外資預估2027AI資本支出達9250億美元",
+      "d": "2026-12-26"
+    },
+    {
+      "id": "rss-0ec1443d0e15",
+      "k": "英特爾擴大委外代工外資持股降至低檔台積電是否迎來",
+      "t": "英特爾擴大委外代工，外資持股降至低檔，台積電是否迎來反攻契機？高盛及葛拉漢的成長股估值公式合理股價為何?",
       "d": "2026-12-26"
     },
     {
@@ -8899,18 +8913,6 @@
       "id": "rss-2d483415d3a0",
       "k": "情報OpenAI發佈會設計ASIC的新模型ADA",
       "t": "[情報] OpenAI 發佈會設計ASIC的新模型：ADA - 看板 Stock - 批踢踢實業坊",
-      "d": "2026-12-21"
-    },
-    {
-      "id": "rss-ebaa49f5aa98",
-      "k": "影音台股躍亞洲基金首選淨加碼50居冠35看好AI",
-      "t": "影音／台股躍亞洲基金首選！淨加碼50%居冠 35%看好AI最受惠",
-      "d": "2026-12-21"
-    },
-    {
-      "id": "rss-c262cef56f47",
-      "k": "輝達提供甲骨文融資引循環投資疑慮",
-      "t": "輝達提供甲骨文融資引循環投資疑慮",
       "d": "2026-12-21"
     }
   ]
