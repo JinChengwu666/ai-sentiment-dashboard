@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 06:15",
+  "updated_at": "2026-12-28 06:55",
   "range": {
     "start": "2026/12/24",
     "end": "2026/12/28"
@@ -14,6 +14,67 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-02becf118678",
+      "date": "2026-12-28",
+      "time": "06:49",
+      "added_at": "2026-12-28 06:55",
+      "title": "川普不簽禁中AI晶片法案 放行自動生效",
+      "summary": "川普不簽署禁中AI晶片法案 擬放行讓其自動生效",
+      "rationale": "出口管制未強化，利多AI晶片自由流通與供應",
+      "category": "重大政治人物與政策",
+      "score": 0.8,
+      "companies": [],
+      "source": "民視財經網",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GT3BIR2t1NlFsbE1xTU5BMkw3RTRUZlQtUmhONFQ3Qk11aGl5NzdDdV9qWjJ6NHotN09SNllER21wWjNjam9vX1Q3YTg1bjBqZmYxM0ZtdGlDaWRxZ2tqWUJnNVVldw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-6f14de819091",
+      "date": "2026-12-28",
+      "time": "06:01",
+      "added_at": "2026-12-28 06:55",
+      "title": "川普不簽出口管制法案",
+      "summary": "Dec 27 (Reuters) - US President Donald Trump said on Sunday he w",
+      "rationale": "出口管制放寬，利多AI技術與設備國際流通",
+      "category": "重大政治人物與政策",
+      "score": 0.8,
+      "companies": [],
+      "source": "PTT股票板",
+      "url": "https://reurl.cc/bqkGbE",
+      "ptt_push": "35",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-21f19acfcde5",
+      "date": "2026-12-28",
+      "time": "06:40",
+      "added_at": "2026-12-28 06:55",
+      "title": "SpaceX電力需求升 2027年增10GW",
+      "summary": "美國2027電力市場關鍵看SpaceX！Jefferies：明年新增10GW用電、占全美新增需求37%",
+      "rationale": "電力需求與AI相關設施連結，屬間接利多",
+      "category": "AI 資料中心建設",
+      "score": 0.1,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NaGw1NkJ2ejZLMkhiX1ZURkEtSXB6M3ZJazFTUV84VHItOElHd1RBRF9Ma1BUOThLckZjRF9FRDZyQlMwR0dXTlQtYWRXTTQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-5eca928dd053",
+      "date": "2026-12-28",
+      "time": "03:15",
+      "added_at": "2026-12-28 06:55",
+      "title": "沙國油輪遭擊中 海灣股市走跌",
+      "summary": "沙國外海油輪遭不明物體擊中海灣股市多數走跌- 寵物新聞",
+      "rationale": "未經證實事件，引發市場波動，屬信用擴張風險",
+      "category": "重大政治人物與政策",
+      "score": -0.2,
+      "companies": [],
+      "source": "PChome Online 新聞",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQb3F6RC1qRmJDVjEtR3R1MGhUczY3bnAzR3NucWZMSWwwYmRrZ0hyZGR3RWdjYmhONVhkczJxN3ZPUEdqUE5QZzNFOW96WDFTSTRYdXlLd3ZIYnZPWDZNelo3Ml94bWZGdkRsdGYtTlRPcXJFRHlKcjNzTUs1VzhES3pmMXE5Qm8?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-9d25ba576a6f",
       "date": "2026-12-28",
@@ -189,6 +250,66 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-a1558ff39b89",
+      "date": "2026-12-27",
+      "time": "15:31",
+      "added_at": "2026-12-28 06:55",
+      "title": "2027年AI晶片分流與融資風險考驗",
+      "summary": "2027 估值與現金流的真正考驗：核心通膨 3.4%、AI 自研晶片分流與「新雲」融資風險",
+      "rationale": "AI自研晶片分流與融資風險增加，顯示營運壓力與現金流危機，屬利空",
+      "category": "財報與資金流",
+      "score": -0.8,
+      "companies": [],
+      "source": "vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52Qks2OG1iTjltejA1OWNDbU9CS2tSb3AzMnBkTVkxM2pVTkxOMlhRQWJZRXVmX09YR015SDJ2elF3T3h3UlBCZWhqT3VmWnpQWUtJMXRFZHNiOVZPQ2fSAWNBVV95cUxPOHI3ZEE1R3RoOFdScUE0Qk5UQWRLaTVDQ3h5ejFMbFRqNWJMYW9vSWkya0hhb2xUck1OZnkwOWhOUHFQbFEwalRYam1ldndOUEpGRzA4YkJ0Wks3X1V0ekVEb1E?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-5300dcb6a06a",
+      "date": "2026-12-27",
+      "time": "19:34",
+      "added_at": "2026-12-28 06:55",
+      "title": "瑞銀主張AI發展主線為電力與數據中心",
+      "summary": "瑞銀給出AI交易下一主線：電力、數據中心與關鍵資源",
+      "rationale": "明確指出關鍵資源與基礎設施，強化產業投資方向",
+      "category": "AI 資料中心建設",
+      "score": 1.0,
+      "companies": [],
+      "source": "富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQTFwYUYyRDVIblZ1b3Q4MnRRWVNUVXFKZzhJSkJ5RlB3UFVxNDhGblgxVEdVWDNzblBfdWc4THVoeEdyQk9qdXZXcVNJZ1poS3VwQ2Y4WnF2NjJvVWtTckZMbkJQRUZocnJNcjNJdWw1Z1hrZzRPdHlHVHcxZjkwSC1wa055LXhLYm9uSTJUcFdEUTNyMGs0eVR1bGcxQm8?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-e2c10b60ec7c",
+      "date": "2026-12-27",
+      "time": "16:47",
+      "added_at": "2026-12-28 06:55",
+      "title": "台股封關前站回4萬 量縮震盪",
+      "summary": "台股封關前站回4萬？分析師：量縮震盪居多 | NOWNEWS今日新聞",
+      "rationale": "無直接AI產業影響，屬市場情緒波動",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [],
+      "source": "LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tWXRJSWlzLUdRdl94UXJKY1RwcWVMdkRXb29XMjVsRHBxQ2JCb2hxamROSmNEZWNCeVhhRExMbjg0WFBvb2JPZmtPUlQtNU8ycm1ESXJB?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-6933347fd751",
+      "date": "2026-12-27",
+      "time": "14:29",
+      "added_at": "2026-12-28 06:55",
+      "title": "美對中AI領先優勢延長至8個月",
+      "summary": "紐時：美對中AI領先優勢 可望擴至8個月",
+      "rationale": "美對中AI領先優勢擴大，可能加劇技術與市場競爭，屬利空",
+      "category": "其他",
+      "score": -0.5,
+      "companies": [],
+      "source": "UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92elVwRzB2VFZLdFlGcnprOEFTbkJuSndrNE14UXg3UVRjcnRtQVBYZnJ0VjlTMWhGeFc0TE9vNWxUT3I1dFVHVWZIVXJReS1v0gFWQVVfeXFMUFdSQ1VpVl9Id01kTEtyUU1mRXdzTld2dHVDR0FqOHJsbzhNREhkVmZPcDZub2wxbXFWOEhlZllfMGQxODRsUVRWMFV1eXlQQUx1bGJSTnc?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-7acde7eda118",
       "date": "2026-12-27",
       "time": "14:50",
@@ -276,21 +397,6 @@
       "companies": [],
       "source": "世界新聞網",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1pTE1mRnBuSjFodE5lVnNWM2ttanNYa0JYSFJQZnNEQ2xDX2V5d0EwMGp5UTNRcHRRaG5DMTFyeDZ0MDBUNGdEVm02X3VUa3dpX1JSMnVzVnFUekp5X3JJV1dB0gFnQVVfeXFMTXpZbU04TW1FaDBfY2VhamRNX2RYdkJQTkFaMjRjSzZOaVBfTVdTNHVNUUN0Rk5IOGpvVWpISktRMEtTd0tMSkhBWWg2WU1rOU9tbmQxcTZCUHItZUF2alpvUTgtV180VQ?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-e870cc24ac65",
-      "date": "2026-12-27",
-      "time": "00:14",
-      "added_at": "2026-12-28 03:54",
-      "title": "俄烏戰事再爆飛彈襲擊",
-      "summary": "俄烏耶誕停火結束 俄羅斯發射飛彈襲基輔釀1死",
-      "rationale": "衝突持續升級，軍用需求擴張，政治與出口管制壓力增加",
-      "category": "重大政治人物與政策",
-      "score": -0.8,
-      "companies": [],
-      "source": "三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9EMEp6ZEVzVk12a2pfX3RTOVBTdkRIZUxIX2NHSGZCa24ycDVfYzhNVmQ1V3pQbm5PWWREZlE5UF9MUUxmTzg4M9IBTEFVX3lxTFBmWGVCQWlSWHZab0FaZkRJVEtFc0xWcF9sTko0STRTM3F6NldxNDR3QXlNZ2F0MTAzTmNZc1YtLW54VTRyVzNTNlM2Wnk?oc=5",
       "judged_by": "model"
     },
     {
@@ -507,36 +613,6 @@
       "companies": [],
       "source": "中國評論新聞",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nNi0tR3I2WUJVWkV6U28wczFHNV83T3NyMTBDNU1wRVFlbTFvQmFnMkd5dnBQbVF4QVlEYncxZHNsTEVNc21NM2ZOeXM1OUMxdVlsZGhObF81VTdqa01PUkNB?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-7404efad47ff",
-      "date": "2026-12-27",
-      "time": "19:59",
-      "added_at": "2026-12-28 01:17",
-      "title": "俄羅斯LNG搶在年底前進歐洲",
-      "summary": "俄羅斯LNG趕搭禁令前末班車！2艘天然氣船搶在年底前駛入歐洲",
-      "rationale": "與AI產業無直接關聯，屬能源議題，中性",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "Newtalk新聞",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OUVI3Z3dDbFl2YkZpU0NjdFhBbWZCbG9BTm5fMy15dlVNenByNExvOFN5SnVicjF4Ml9SLV9CRkhyNnNTaV82d2V5Z1FSMkc2dGw4WmtJTVpBd1k?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-c6e42ad075fc",
-      "date": "2026-12-27",
-      "time": "13:08",
-      "added_at": "2026-12-28 01:17",
-      "title": "熊本震災居民需太陽曬水加熱",
-      "summary": "熊本震災》居民洗澡水「克難加熱」要等太陽曬過才有溫水",
-      "rationale": "民生災情，與AI產業無關，無實際影響",
-      "category": "財報與資金流",
-      "score": 0.0,
-      "companies": [],
-      "source": "中時新聞網",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xeWdxYU5rdy1yTDZlRDNLUEdOUGM1c3dkWWl3T2J0MjNlN3JvLVBxNUtXSUp2WlFKV2Q5Ukt0MzVHTDF4MkdwY3hLSGZYYTByei1WQVZHb1llXzl5XzRpQXRNcDRUeFNpakc4ZGtB?oc=5",
       "judged_by": "model"
     },
     {
@@ -4034,14 +4110,38 @@
     },
     {
       "id": "rss-9d25ba576a6f",
-      "k": "AI搶購記憶體產能消費電子漲勢難逆轉平板四年漲2",
-      "t": "AI搶購記憶體產能！消費電子漲勢難逆轉 平板四年漲28% 遊戲機也將由降轉漲？",
+      "k": "AI搶購記憶體產能平板遊戲機漲勢轉向",
+      "t": "AI搶購記憶體產能 平板遊戲機漲勢轉向",
       "d": "2026-12-28"
     },
     {
       "id": "rss-9d5a909f3abb",
-      "k": "1228國際早報白宮晶片法案讓中國攻台不可避免美",
-      "t": "12/28國際早報｜白宮：晶片法案讓中國攻台「不可避免」、美空軍報告：對中彈藥須5至10年補齊、台灣前10月輸美貨品超越中國| 國際中心| 新聞",
+      "k": "美強化對中晶片與彈藥管制台灣輸美貨品超中國",
+      "t": "美強化對中晶片與彈藥管制 台灣輸美貨品超中國",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-02becf118678",
+      "k": "川普不簽署禁中AI晶片法案擬放行讓其自動生效",
+      "t": "川普不簽署禁中AI晶片法案 擬放行讓其自動生效",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-ptt-6f14de819091",
+      "k": "美國總統川普表示不簽出口管制法案",
+      "t": "美國總統川普表示不簽出口管制法案",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-21f19acfcde5",
+      "k": "美國2027電力市場關鍵看SpaceXJeffe",
+      "t": "美國2027電力市場關鍵看SpaceX！Jefferies：明年新增10GW用電、占全美新增需求37%",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-5eca928dd053",
+      "k": "沙國外海油輪遭不明物體擊中海灣股市多數走跌寵物新",
+      "t": "沙國外海油輪遭不明物體擊中海灣股市多數走跌- 寵物新聞",
       "d": "2026-12-28"
     },
     {
@@ -4468,6 +4568,30 @@
       "id": "rss-e938468de93e",
       "k": "金管會調整ETF風險控管算法",
       "t": "金管會調整ETF風險控管算法",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-a1558ff39b89",
+      "k": "2027估值與現金流的真正考驗核心通膨34AI自",
+      "t": "2027 估值與現金流的真正考驗：核心通膨 3.4%、AI 自研晶片分流與「新雲」融資風險",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-5300dcb6a06a",
+      "k": "瑞銀給出AI交易下一主線電力數據中心與關鍵資源",
+      "t": "瑞銀給出AI交易下一主線：電力、數據中心與關鍵資源",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-e2c10b60ec7c",
+      "k": "台股封關前站回4萬分析師量縮震盪居多NOWNEW",
+      "t": "台股封關前站回4萬？分析師：量縮震盪居多 | NOWNEWS今日新聞",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-6933347fd751",
+      "k": "紐時美對中AI領先優勢可望擴至8個月",
+      "t": "紐時：美對中AI領先優勢 可望擴至8個月",
       "d": "2026-12-27"
     },
     {
