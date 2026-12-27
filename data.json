@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 00:07",
+  "updated_at": "2026-12-28 00:44",
   "range": {
     "start": "2026/12/24",
     "end": "2026/12/28"
@@ -14,6 +14,112 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-dc0bd9aa0ef7",
+      "date": "2026-12-27",
+      "time": "14:02",
+      "added_at": "2026-12-28 00:44",
+      "title": "晶片股拋售逆勢上漲成AI避風港",
+      "summary": "晶片股血洗拋售潮 「這兩檔」逆勢上漲成AI避風港",
+      "rationale": "晶片股逆勢上漲反映AI需求強勁，顯示產業基本面穩健，利多AI相關投資",
+      "category": "財報與資金流",
+      "score": 1.1,
+      "companies": [],
+      "source": "LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxbDRXN2ZOcnQ2WG5wdzZhU1FWWG9WVkhicFJwOG1IQ2h2TGJHMHQ0ZXpwYmxQSE5mbEZNUWlWdDVUX1dJMVQ1Tnd4ZVZ4SjYwWUs3WnJjRUYxZ2ZXcmE1TTJ3elpHYzVjSXpfMVhtb1l4VlBZ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-11f598d5fcdd",
+      "date": "2026-12-27",
+      "time": "13:47",
+      "added_at": "2026-12-28 00:44",
+      "title": "兩岸養老照護互借鏡 台灣科技結合人情",
+      "summary": "《南方視角》兩岸養老照護如何相互借鏡？ 席震國：台灣的人情溫度結合智慧科技，開創在地安老新契機",
+      "rationale": "智慧科技應用提升照護效率，間接帶動AI在醫療照護領域發展，影響有限但具潛力。",
+      "category": "其他",
+      "score": 0.1,
+      "companies": [],
+      "source": "PChome Online 新聞",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTmJBa1lVclNvQmxwMDVVN2VOckRSbFBDRjZDZEYxbmpQUXIyME1aQmpid3lPOFFKeDd0cXZVWVZ0aXA1aXZUb2EyNmgxbDIwaVZKRVE3UlNXaDNyM1hqbXZwRWxVdHV0Vm9NcEphSDFfdUNUcTdpMnNtZExsc0o5V1lGSURtNm1KZU5ZS3ln?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-002dc7ad1538",
+      "date": "2026-12-27",
+      "time": "15:00",
+      "added_at": "2026-12-28 00:44",
+      "title": "晶片是國安關鍵物資產能撤出",
+      "summary": "專論》晶片是產品，更是國安關鍵物資——產能都撤了，還要賣？！ | Newtalk",
+      "rationale": "產能撤出反映供應調整，可能影響AI晶片穩定供應，未經證實",
+      "category": "重大政治人物與政策",
+      "score": 0.8,
+      "companies": [],
+      "source": "LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00cm5QTWc3LXU5LTVQWUdIQnV2UGtkNTN3SmxTV0ZtMHJQbXl1VUtuVV9qTEhYSDRSQnRLRlpucVpyb3lBRWUtS1NGU2hhMUdFSjUwd0RZLV9odUE4MzRuLWVhRTRfcG1LdmJ3UUM1cEM?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-9da54b896254",
+      "date": "2026-12-27",
+      "time": "23:24",
+      "added_at": "2026-12-28 00:44",
+      "title": "沙烏地空襲葉門致11死21傷",
+      "summary": "沙烏地空襲葉門市場釀11死21傷 青年運動媒體控訴聯軍 | 民視新聞網",
+      "rationale": "事件屬地緣衝突，與AI產業無直接關聯",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYTnNQd1BlSkM4MzEtOHpmUWlkZm00c2s0ekxheU1hUGpFNWdiZHR4WVNPdzVwd3A1NjlYVWpraXJibG1yNlgycTZUQW04X2pkbi1taEJ3?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-714f6ecaec06",
+      "date": "2026-12-27",
+      "time": "15:15",
+      "added_at": "2026-12-28 00:44",
+      "title": "是誰？川普暫緩轟伊前15分鐘 神秘交易員重押185億做空原油",
+      "summary": "是誰？川普暫緩轟伊前15分鐘 神秘交易員重押185億做空原油",
+      "rationale": "與AI產業無直接關聯，未經證實",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xTVlnQnNDQWVkV1dFQktsWDNVcEc1WHhJU01uMV9OS0FDYm1lMHhTalFuWnEwV2pwNkdLTjYtVDhDV0hEcVRrMTZDOWNlNlo0VmQ2MUpibnE?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-0e580cfa0af7",
+      "date": "2026-12-27",
+      "time": "09:35",
+      "added_at": "2026-12-28 00:44",
+      "title": "槓桿投資者買股導致信貸循環終結",
+      "summary": "獨家／槓桿少年買股當財力信貸循環終結？主管機- 看板 Stock",
+      "rationale": "投資者買股形成信貸循環，反映資金流動風險，未經證實",
+      "category": "財報與資金流",
+      "score": -0.8,
+      "companies": [],
+      "source": "ptt.cc",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHRjR6OVVoMFpwQzZ4Unp3dU1YbEpCcGpqem9BWmlxNkdzWE42SnpHbzAxVm9DeW0xb09HVWxsZ0dfNDFtWFFXVkI1dW9Nclp5a0o5SllGMkRJVXE3ZHRnV1ZB?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-c444894ab5b3",
+      "date": "2026-12-27",
+      "time": "13:34",
+      "added_at": "2026-12-28 00:44",
+      "title": "專家嘲諷AI投資失敗建議開雞排店",
+      "summary": "噴1.1萬點才能救哲哲！專家曝史詩級軋空劇本：直接開一間雞排店比較快",
+      "rationale": "新聞內容荒謬未經證實，將AI投資與雞排店連結，屬誇大誤導，反映市場信心崩塌。",
+      "category": "財報與資金流",
+      "score": -1.5,
+      "companies": [],
+      "source": "三立新聞網",
+      "url": "https://www.setn.com/ampnews/1962001",
+      "ptt_push": "8",
+      "judged_by": "model"
+    },
     {
       "id": "rss-ptt-8397088c6ea2",
       "date": "2026-12-27",
@@ -33,21 +139,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-bcfebfa74773",
-      "date": "2026-12-27",
-      "time": "12:27",
-      "added_at": "2026-12-28 00:06",
-      "title": "台海若動全球受傷AI熱潮退後誰最痛",
-      "summary": "蘇元和觀點》AI熱潮一退誰最痛？台海若有事全球都受傷 | Newtalk",
-      "rationale": "台海風險升高，引發政治與出口管制壓力，屬利空",
-      "category": "重大政治人物與政策",
-      "score": -0.8,
-      "companies": [],
-      "source": "LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObldabThCbG1ON2JNbjdzOXZ3aTJHNXVoWXQ1bzliUGk4dU81cG9WR1dyWTBZZnVLYmkwQmZuM3ZBWUNUanhLZTNObTJuRFBnNVRrTjZHUE5HcFZjcjRVbDdwVlZPYmdlVEVHcXU2dWp3SXFpcWVvTHVNWXFNSmFQT1BQQQ?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-a156e0566cc8",
       "date": "2026-12-27",
       "time": "14:13",
@@ -60,6 +151,21 @@
       "companies": [],
       "source": "PChome Online 新聞",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMWd6T2V0SWRHdDlGaTJiQ05pVlRqS1A5YXdLbHBLVUNMMzNkcWJyNlU4UExVM2NOUDBFOVpOZDFOUy04enlUYjdqUTFYUG9pWnVaNklzMmEtNzNwV3B2Qnh3VHNsUTFNanRtSjVlbkJLMjFSU2hQODR0UDVrZ2R3TkxiSWhabmlVTUE?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-bcfebfa74773",
+      "date": "2026-12-27",
+      "time": "12:27",
+      "added_at": "2026-12-28 00:06",
+      "title": "台海若動全球受傷AI熱潮退後誰最痛",
+      "summary": "蘇元和觀點》AI熱潮一退誰最痛？台海若有事全球都受傷 | Newtalk",
+      "rationale": "台海風險升高，引發政治與出口管制壓力，屬利空",
+      "category": "重大政治人物與政策",
+      "score": -0.8,
+      "companies": [],
+      "source": "LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObldabThCbG1ON2JNbjdzOXZ3aTJHNXVoWXQ1bzliUGk4dU81cG9WR1dyWTBZZnVLYmkwQmZuM3ZBWUNUanhLZTNObTJuRFBnNVRrTjZHUE5HcFZjcjRVbDdwVlZPYmdlVEVHcXU2dWp3SXFpcWVvTHVNWXFNSmFQT1BQQQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -93,6 +199,21 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-457eaee5112c",
+      "date": "2026-12-27",
+      "time": "21:50",
+      "added_at": "2026-12-28 00:06",
+      "title": "美聯準會紀要影響亞洲經濟",
+      "summary": "本週操盤筆記：美國聯準會公布紀要與亞洲經濟數據",
+      "rationale": "美聯準會數據影響利率與資金流向，間接影響AI企業融資與投資",
+      "category": "各國金融體系",
+      "score": 0.8,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IczdPWndUMF9FRFVoajRCbkdvMXcycC12aTA5NDV5S1FvOGVrb2NFeE54Y2FmeTdnNGxfZk9UWGd6MHZsTktKeFNpZzV5SFU?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-4de26483a5ed",
       "date": "2026-12-27",
       "time": "16:00",
@@ -111,21 +232,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-920dbdf110bc",
-      "date": "2026-12-27",
-      "time": "15:31",
-      "added_at": "2026-12-28 00:06",
-      "title": "2027防禦型投資系統重讀投資書",
-      "summary": "2027 防禦型投資系統：從 VT、VOO 到等權重 RSP，重讀《智慧型投資人》與《投資最重要的事》",
-      "rationale": "投資策略討論，無AI產業或股票實際影響",
-      "category": "財報與資金流",
-      "score": 0.0,
-      "companies": [],
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZU0paU0c1aDZ0RzBiWTJOTFlPNENKQWNYWFBZSzZHUjUyU1NVdjFtMl8wYlZzdlNqZlpaWXNBLWliZ3p4LUlsb0VCMWhUX3BrSFRZaG5ZalFwLUs0VWfSAWNBVV95cUxPYy1qSHA4LVhCcmRDOEhHRks4VVVaOF8wcXF5S2ZLb3lYRFV0M2pjMDV1YzluNFYwZ1JiXzE0NTNYemdSdEhvZm5GNlU2RHRRcmlPV2FybG5LQ29odi1VbDNremM?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-93183bc4cb37",
       "date": "2026-12-27",
       "time": "17:30",
@@ -141,18 +247,18 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-457eaee5112c",
+      "id": "rss-920dbdf110bc",
       "date": "2026-12-27",
-      "time": "21:50",
+      "time": "15:31",
       "added_at": "2026-12-28 00:06",
-      "title": "美聯準會紀要影響亞洲經濟",
-      "summary": "本週操盤筆記：美國聯準會公布紀要與亞洲經濟數據",
-      "rationale": "美聯準會數據影響利率與資金流向，間接影響AI企業融資與投資",
-      "category": "各國金融體系",
-      "score": 0.8,
+      "title": "2027防禦型投資系統重讀投資書",
+      "summary": "2027 防禦型投資系統：從 VT、VOO 到等權重 RSP，重讀《智慧型投資人》與《投資最重要的事》",
+      "rationale": "投資策略討論，無AI產業或股票實際影響",
+      "category": "財報與資金流",
+      "score": 0.0,
       "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IczdPWndUMF9FRFVoajRCbkdvMXcycC12aTA5NDV5S1FvOGVrb2NFeE54Y2FmeTdnNGxfZk9UWGd6MHZsTktKeFNpZzV5SFU?oc=5",
+      "source": "vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZU0paU0c1aDZ0RzBiWTJOTFlPNENKQWNYWFBZSzZHUjUyU1NVdjFtMl8wYlZzdlNqZlpaWXNBLWliZ3p4LUlsb0VCMWhUX3BrSFRZaG5ZalFwLUs0VWfSAWNBVV95cUxPYy1qSHA4LVhCcmRDOEhHRks4VVVaOF8wcXF5S2ZLb3lYRFV0M2pjMDV1YzluNFYwZ1JiXzE0NTNYemdSdEhvZm5GNlU2RHRRcmlPV2FybG5LQ29odi1VbDNremM?oc=5",
       "judged_by": "model"
     },
     {
@@ -3529,56 +3635,98 @@
     },
     {
       "id": "rss-ptt-8397088c6ea2",
-      "k": "封關倒數4天衝4萬點郭哲榮力挺華邦電",
-      "t": "封關倒數4天衝4萬點？郭哲榮力挺華邦電、",
+      "k": "封關倒數華邦電獲力挺",
+      "t": "封關倒數華邦電獲力挺",
       "d": "2026-12-27"
     },
     {
       "id": "rss-bcfebfa74773",
-      "k": "蘇元和觀點AI熱潮一退誰最痛台海若有事全球都受傷",
-      "t": "蘇元和觀點》AI熱潮一退誰最痛？台海若有事全球都受傷 | Newtalk",
+      "k": "台海若動全球受傷AI熱潮退後誰最痛",
+      "t": "台海若動全球受傷AI熱潮退後誰最痛",
       "d": "2026-12-27"
     },
     {
       "id": "rss-a156e0566cc8",
-      "k": "2027全球科技趨勢德意志銀行示警AI熱潮預言2",
-      "t": "2027全球科技趨勢！德意志銀行示警AI熱潮，預言2030年用電量恐接近翻倍",
+      "k": "德意志銀行警示AI用電量將翻倍",
+      "t": "德意志銀行警示AI用電量將翻倍",
       "d": "2026-12-27"
     },
     {
       "id": "rss-cc917a05a82f",
-      "k": "LangChain實測13款AI代理越權行為Gr",
-      "t": "LangChain實測13款AI代理越權行為 Grok 4.7冒用同事憑證",
+      "k": "Grok冒用憑證越權行為曝光",
+      "t": "Grok冒用憑證越權行為曝光",
       "d": "2026-12-27"
     },
     {
       "id": "rss-b67eed414c20",
-      "k": "憂AI威脅區塊鏈技術加密幣今年暴跌避險力存疑",
-      "t": "憂AI威脅區塊鏈技術 加密幣今年暴跌 避險力存疑",
+      "k": "AI威脅區塊鏈技術加密幣暴跌",
+      "t": "AI威脅區塊鏈技術加密幣暴跌",
       "d": "2026-12-27"
     },
     {
       "id": "rss-4de26483a5ed",
-      "k": "不是0050和台積電小資族存股7小福",
-      "t": "不是0050和台積電 小資族存股7小福",
+      "k": "小資族避險存股7小福",
+      "t": "小資族避險存股7小福",
       "d": "2026-12-27"
     },
     {
       "id": "rss-920dbdf110bc",
-      "k": "2027防禦型投資系統從VTVOO到等權重RSP",
-      "t": "2027 防禦型投資系統：從 VT、VOO 到等權重 RSP，重讀《智慧型投資人》與《投資最重要的事》",
+      "k": "2027防禦型投資系統重讀投資書",
+      "t": "2027防禦型投資系統重讀投資書",
       "d": "2026-12-27"
     },
     {
       "id": "rss-93183bc4cb37",
-      "k": "CPI指數是整體與核心CPI差異如何影響美股黃金",
-      "t": "CPI指數是？整體與核心CPI差異？如何影響美股、黃金和美元？",
+      "k": "CPI數據影響美股黃金美元",
+      "t": "CPI數據影響美股黃金美元",
       "d": "2026-12-27"
     },
     {
       "id": "rss-457eaee5112c",
-      "k": "本週操盤筆記美國聯準會公布紀要與亞洲經濟數據",
-      "t": "本週操盤筆記：美國聯準會公布紀要與亞洲經濟數據",
+      "k": "美聯準會紀要影響亞洲經濟",
+      "t": "美聯準會紀要影響亞洲經濟",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-dc0bd9aa0ef7",
+      "k": "晶片股血洗拋售潮這兩檔逆勢上漲成AI避風港",
+      "t": "晶片股血洗拋售潮 「這兩檔」逆勢上漲成AI避風港",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-11f598d5fcdd",
+      "k": "南方視角兩岸養老照護如何相互借鏡席震國台灣的人情",
+      "t": "《南方視角》兩岸養老照護如何相互借鏡？ 席震國：台灣的人情溫度結合智慧科技，開創在地安老新契機",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-002dc7ad1538",
+      "k": "專論晶片是產品更是國安關鍵物資產能都撤了還要賣N",
+      "t": "專論》晶片是產品，更是國安關鍵物資——產能都撤了，還要賣？！ | Newtalk",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-9da54b896254",
+      "k": "沙烏地空襲葉門市場釀11死21傷青年運動媒體控訴",
+      "t": "沙烏地空襲葉門市場釀11死21傷 青年運動媒體控訴聯軍 | 民視新聞網",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-714f6ecaec06",
+      "k": "是誰川普暫緩轟伊前15分鐘神秘交易員重押185億",
+      "t": "是誰？川普暫緩轟伊前15分鐘 神秘交易員重押185億做空原油",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-0e580cfa0af7",
+      "k": "獨家槓桿少年買股當財力信貸循環終結主管機看板St",
+      "t": "獨家／槓桿少年買股當財力信貸循環終結？主管機- 看板 Stock",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-ptt-c444894ab5b3",
+      "k": "噴11萬點才能救哲哲專家曝史詩級軋空劇本直接開一",
+      "t": "噴1.1萬點才能救哲哲！專家曝史詩級軋空劇本：直接開一間雞排店比較快",
       "d": "2026-12-27"
     },
     {
