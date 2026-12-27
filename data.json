@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 11:20",
+  "updated_at": "2026-12-27 12:15",
   "range": {
     "start": "2026/12/23",
     "end": "2026/12/27"
@@ -14,6 +14,35 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-690aaa8e1a52",
+      "date": "2026-12-27",
+      "time": "10:37",
+      "added_at": "2026-12-27 12:15",
+      "title": "台股最後交易週 法人提醒留意兩大訊號",
+      "summary": "台股2026年最後交易週 法人：留意兩大訊號",
+      "rationale": "未提及具體產業訊號，影響有限，屬中性偏利多",
+      "category": "財報與資金流",
+      "score": 0.1,
+      "companies": [],
+      "source": "Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQdEw3TFkxTGxDc2xhTk5vOXlxaHFWemdqbkJUeTh5eVJzc3FLaGZ3MU1FWmdueWVFVzBWSmV3T1VYZzA2VHp3dFZsNjRIZ1hMSFBXb2pnRENmNURsSmdjSGlCd0dJOXJIWEllNDY3OWpUWXlFMzFneHRtNDR5TFRJdDA3U2FLZTVfclNneTBIMnVnVnNzUXV2S3BaTXR0WDlyakw5STFDZlptcjhvUkZOQmNOUEh1cXpvek1xTGJFbFg2S2tZRXBfSVVCb0dybExlM1NVbjFCTVltLVh3TkZORTBYVGlFSGdoTzlmbmJEVlBGUmZ2TFBoTzViaFV4eHROZklTdnZTc3EyTERqdmh1SDhpMUlYaWpQUUc4?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-19f95cc7b794",
+      "date": "2026-12-27",
+      "time": "05:30",
+      "added_at": "2026-12-27 12:15",
+      "title": "中竊台晶片機密 威脅全球安全 紐時揭中國透過間諜、挖角與走私 竭力竊密",
+      "summary": "中竊台晶片機密 威脅全球安全 紐時揭中國透過間諜、挖角與走私 竭力竊密",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "其他",
+      "score": 0.0,
+      "companies": [],
+      "source": "自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tUVBEbUhOXzA0VGJ5YlJIMWhGTHlLN1hDZEw5LWFOU1JUWDhOZW5MVjJIRlQtejNtMGlpNVBTRFo4RWtaRDBtZmtGcS10WGY4bXdOYzFn0gFbQVVfeXFMTjBhc0NTeFNJcXFaN1YzckVvVmJHb09LLU1XOFg4RkJnVGpSbkgxTlk1ZmN1MzJRSFBFcEk1QVd3NF9TUEx6bGpMN1FjUVRaX3ZuT0RheUwyaUNrNA?oc=5"
+    },
     {
       "id": "rss-ptt-77bd1bcbbf2a",
       "date": "2026-12-27",
@@ -872,21 +901,6 @@
       "source": "聯合新聞網",
       "url": "https://udn.com/news/story/6809/9962886",
       "ptt_push": "5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-4817356fca94",
-      "date": "2026-12-26",
-      "time": "00:03",
-      "added_at": "2026-12-26 00:42",
-      "title": "AI數據分析推動智能交易發展",
-      "summary": "SFI高頻通科技投資新趨勢：AI數據分析與智能交易的市場發展",
-      "rationale": "AI在金融數據分析與交易應用擴展，反映市場需求成長",
-      "category": "財報與資金流",
-      "score": 0.4,
-      "companies": [],
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96TFNaRjM3TmZRVUdhZUlJSVlRUmZKbmpyTFc0cWpHOVhpeWFqYXpDY0dSTXZDVk92dk1RYnA2emxuTzUzYmtfeXppZkc2QnV3MHBrS0hrVmMzNW12NnfSAWNBVV95cUxOQkRycHg2VWtMeEM4MEF3eHNNVjJCQjBBY01WeWtJZW14ZUFkbC1PZVJxYndTQ1ZXY2oyaHA2Q1J1U05zOXdGVVVxQXBLa3EzbzdJMllqTVM5eVc0WmlxcmV2ek0?oc=5",
       "judged_by": "model"
     },
     {
@@ -2187,21 +2201,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-36c87357c44a",
-      "date": "2026-12-24",
-      "time": "10:03",
-      "added_at": "2026-12-24 10:24",
-      "title": "美中休戰延半年 晶片管制未鬆",
-      "summary": "《台股瞭望台》美中休戰延半年 晶片管制未鬆等5則",
-      "rationale": "晶片管制未鬆緊繫AI供應鏈受阻，未經證實",
-      "category": "重大政治人物與政策",
-      "score": -0.8,
-      "companies": [],
-      "source": "台視全球資訊網",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb1MxRWR6Zk9vQzZnV3VxcEpZOG9WbUpxeHUtYmt4R2s5WHdkN0tlMFJzRnB1NGxmM2xVM0txSnp3TmRmTUVMX0lYcHRxTWJjR2VWNnk1bEZvcUpJSFZrNmJEZVZtZUZZaHpXNWYyVzcxRlI2dDhZaUEyU1liMXlUTWgxdzR0MjhvaFdhRGtMN0JSUQ?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-d809e983ee62",
       "date": "2026-12-24",
       "time": "08:51",
@@ -3317,7 +3316,7 @@
         3646.7
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-27 11:20（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-27 12:15（台北時間）。"
     },
     "fx": {
       "value": 32.983,
@@ -3331,7 +3330,7 @@
         32.983
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-27 11:20（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-27 12:15（台北時間）。"
     }
   },
   "sectors": [
@@ -3383,7 +3382,7 @@
     "AI算力短缺延至2027年，產業供應鏈緊張將影響整體成本結構",
     "Z世代對AI工作難度憂慮，可能影響企業人力策略與長期發展"
   ],
-  "market_updated_at": "2026-12-27 11:20",
+  "market_updated_at": "2026-12-27 12:15",
   "overview_updated_at": "2026-12-27 11:24",
   "morning_report": {
     "date": "2026-12-27",
@@ -3480,7 +3479,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-27 11:20",
+    "updated_at": "2026-12-27 12:15",
     "date": "2026-12-24",
     "prev_days": 5,
     "history": [
@@ -3968,9 +3967,9 @@
     "verdict": "資金由半導體、電腦週邊、航運流出，轉向通信網路、生技醫療、電子零組件；通信網路成交占比升至 8.23%，較前5日平均增加 1.3 個百分點。",
     "source_label": "證交所類股成交量值（12/24 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-27 11:20",
+  "sector_rotation_updated_at": "2026-12-27 12:15",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-27 11:20",
+    "updated_at": "2026-12-27 12:15",
     "source_label": "12/24 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4095,7 +4094,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-27 11:20",
+  "tw_turnover_updated_at": "2026-12-27 12:15",
   "seen_events": [
     {
       "id": "rss-6151646ed084",
@@ -4147,20 +4146,32 @@
     },
     {
       "id": "rss-ptt-77bd1bcbbf2a",
-      "k": "國際大毒梟滲透輝達高層疑收賄給晶片外媒爆最新內幕",
-      "t": "國際大毒梟滲透輝達！高層疑收賄給晶片 外媒爆最新內幕",
+      "k": "輝達高層遭賄賂醜聞未經證實",
+      "t": "輝達高層遭賄賂醜聞未經證實",
       "d": "2026-12-27"
     },
     {
       "id": "rss-f88219239be1",
-      "k": "輝達是2027年半導體黑馬外媒揭2看好理由",
-      "t": "輝達是2027年半導體黑馬？外媒揭2看好理由",
+      "k": "輝達成2027年半導體黑马",
+      "t": "輝達成2027年半導體黑马",
       "d": "2026-12-27"
     },
     {
       "id": "rss-529358c8b768",
-      "k": "不砸錢搞AI的蘋果本益比為何高出標普一倍華爾街日",
-      "t": "不砸錢搞AI的蘋果，本益比為何高出標普一倍？《華爾街日報》歸功庫克的「低風險紀律」 | 李忠謙 | 新聞",
+      "k": "蘋果低風險策略致本益比高",
+      "t": "蘋果低風險策略致本益比高",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-690aaa8e1a52",
+      "k": "台股2026年最後交易週法人留意兩大訊號",
+      "t": "台股2026年最後交易週 法人：留意兩大訊號",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-19f95cc7b794",
+      "k": "中竊台晶片機密威脅全球安全紐時揭中國透過間諜挖角",
+      "t": "中竊台晶片機密 威脅全球安全 紐時揭中國透過間諜、挖角與走私 竭力竊密",
       "d": "2026-12-27"
     },
     {
@@ -4543,14 +4554,14 @@
     },
     {
       "id": "rss-ec8539051e34",
-      "k": "富國銀行AI算力缺口要到2027年三季度才見頂最",
-      "t": "富國銀行：AI算力缺口要到2027年三季度才見頂，最高86%——短缺還沒結束| 科技",
+      "k": "AI算力短缺延至2027年三季度",
+      "t": "AI算力短缺延至2027年三季度",
       "d": "2026-12-26"
     },
     {
       "id": "rss-77aea635cb8f",
-      "k": "達發連兩日漲停創新高法人看好AI資料中心商機年複",
-      "t": "達發連兩日漲停創新高 法人看好 AI 資料中心商機年複合成長率達52%",
+      "k": "達發AI資料中心商機年增52",
+      "t": "達發AI資料中心商機年增52%",
       "d": "2026-12-26"
     },
     {
