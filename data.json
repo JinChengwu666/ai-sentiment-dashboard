@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 14:31",
+  "updated_at": "2026-12-27 15:34",
   "range": {
     "start": "2026/12/23",
     "end": "2026/12/27"
@@ -14,6 +14,55 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-ptt-9afd20a25e58",
+      "date": "2026-12-27",
+      "time": "14:57",
+      "added_at": "2026-12-27 15:34",
+      "title": "晶片管制美AI領先中國應用落後",
+      "summary": "晶片管制可讓美AI領先中國8個月 專家:問題是中國應用勝於美國",
+      "rationale": "晶片管制引發技術競爭，但中國應用優勢凸顯，不利美AI長期領先，利空產業信心",
+      "category": "財報與資金流",
+      "score": -0.5,
+      "companies": [],
+      "source": "PTT股票板",
+      "url": "https://www.pttweb.cc/bbs/Stock/M.1798354631.A.065",
+      "ptt_push": "9",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-268442e9dc8d",
+      "date": "2026-12-27",
+      "time": "12:49",
+      "added_at": "2026-12-27 15:33",
+      "title": "AI訂單滿手股價卻跌進場時機",
+      "summary": "AI訂單滿手、股價卻跌了 台光電、台燿、緯穎進場時機到了？",
+      "rationale": "訂單滿手卻股價下跌，反映市場資金風險擴張，未經證實是否為基本面惡化",
+      "category": "財報與資金流",
+      "score": -0.2,
+      "companies": [
+        "台光電",
+        "緯穎"
+      ],
+      "source": "LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QTm4xb2U0WlFCVDROTDFaS2tQS2xLTXotdVZUUVQ2eThJVVRSTTBDMWZnaVZoMmh4bVhsM2xrN0wtQmVZcS1nSlhfYlJxYVRfcnZjc3ZhbkU4cWJQNHNRd1ROdEpRUHBCSEV3X0NxVzJvT1h1?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-7faf537d4ea5",
+      "date": "2026-12-27",
+      "time": "15:10",
+      "added_at": "2026-12-27 15:33",
+      "title": "CES 2027聚焦AI機器人智慧汽車",
+      "summary": "2027年科技圈「第一場大戲」將上演！CES 2027 AI、機器人與智慧汽車成主軸",
+      "rationale": "國際大展聚焦AI應用，反映市場需求成長，利多產業發展",
+      "category": "其他",
+      "score": 0.8,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NNHdpbVZuRW5qS2p3aHV1RkdrQ0dnLXlFbk1ZNmIzc1BSa3doaVZVR3R1cFlGNnhnaTlsa2t6bzZycGJjVmdGTmFNWVI5MXM?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-89ebd14c3735",
       "date": "2026-12-27",
@@ -518,21 +567,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-74dc2c2b3ed9",
-      "date": "2026-12-26",
-      "time": "16:06",
-      "added_at": "2026-12-27 00:06",
-      "title": "北韓駭客用美國AI竊取人臉資料",
-      "summary": "美媒：北韓駭客利用美國AI 竊取人臉資料、檔案及加密貨幣",
-      "rationale": "AI被濫用於竊取資料，暴露安全風險，未經證實",
-      "category": "重大政治人物與政策",
-      "score": -0.5,
-      "companies": [],
-      "source": "自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83WEg5UkR2ZlNpRWcxUEtrWDJEUjRsQXZZT0dSSXZTclcwQnZtd1VVWEVxVjAyeF9CaGlJc1NQLVRrT1A5aUFsczlqcW9VQXZXblllU1RCSmJJN2M2OVhtNnR6SWctUdIBa0FVX3lxTE9rOU9ZbkxXeDJqM3EtellTTFNzTkUzUjJMWUpKX2E3ZVRsQ1AwTzBkdHI3T1J0R1h6VGRVS2tFOXUwQnFDS0lSMi0yeGtuajdVeVdFeEU0NThqUjc5U1Rid19tZlRxOXZWajVF?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ptt-71e9c1599460",
       "date": "2026-12-26",
       "time": "17:27",
@@ -1018,21 +1052,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-cb06fae73e3c",
-      "date": "2026-12-25",
-      "time": "09:40",
-      "added_at": "2026-12-26 02:05",
-      "title": "特朗普批AI晶片法案損美經濟",
-      "summary": "特朗普：AI晶片法案恐損美經濟 特朗普2.0時代政經動向 - 專題",
-      "rationale": "美國政策反對AI晶片法案，可能影響全球供應鏈與投資，未經證實",
-      "category": "重大政治人物與政策",
-      "score": -1.0,
-      "companies": [],
-      "source": "信報網站",
-      "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxOUTdLc1pmTjNYc3BVd3JHUWRFRTFRRkg3dGRHODUwNUJGTFZTaU5wX0p0OU11QnJhOFhEcGpXWHQyMDNWUGZoM1VyVUkzMmVNUldsSURNZC04VHp0Mk5jMEx3eU1UelNTQWdVQklhSW9wT0wzcmZvRURkZlk3T1ZraUFkaDM2MWEzWHMzRXhPUFl0OG5zZHBmWlQwSVU0aV9GR1o3STNncDBZSVhGQ0dGRjdxRWJWbDc1a2JpSzVwaXh2Q3ZrRzZaV3dsRjB0amtkbHQ1WnI3ZkE0SEVFOUN0N0ZYQ3FLMHA0amU5NVo4N2MzTGlaMGNlMHFfRkpEVHdPeTR1bFZhWVhob1lZUU50MWQ2b3B5RmVLc2FWM3FqTWJjMGRDYkVEV01kbmFLWFI1My1XdGtZZEp5bjZpWlpJVGFLNEFGay1WcHZGUlBBVmY3dUZSRi1BX1I3QThBYmRPa1ZTWXpJYjAydGwzV2VV?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-28761ec14971",
       "date": "2026-12-25",
       "time": "19:59",
@@ -1063,21 +1082,6 @@
       "source": "聯合新聞網",
       "url": "https://money.udn.com/money/story/5612/9961297",
       "ptt_push": "4",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-8abd280dca83",
-      "date": "2026-12-25",
-      "time": "22:03",
-      "added_at": "2026-12-26 00:42",
-      "title": "全球Edge AI市場釋279億商機",
-      "summary": "全球Edge AI市場釋279億鎂商機 台28廠受惠",
-      "rationale": "Edge AI市場規模擴大，台28廠受惠，具重大產業商機",
-      "category": "財報與資金流",
-      "score": 1.0,
-      "companies": [],
-      "source": "三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxNUpVU0dyNkM1SDA3SHo1MDc5aDR3Q05xMU9XZnpEeWtQRUpma2w0bXFFdXBvODVNY285R05yNFBVeFNtVGczc2x5NA?oc=5",
       "judged_by": "model"
     },
     {
@@ -3310,18 +3314,18 @@
   },
   "market": {
     "gold": {
-      "value": 3646.7,
+      "value": 3651.5,
       "unit": "美元／盎司",
-      "change7d": -0.85,
+      "change7d": -0.72,
       "series": [
         3677.9,
         3635.9,
         3607.3,
         3618.6,
-        3646.7
+        3651.5
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-27 14:31（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-27 15:34（台北時間）。"
     },
     "fx": {
       "value": 32.983,
@@ -3335,7 +3339,7 @@
         32.983
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-27 14:31（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-27 15:34（台北時間）。"
     }
   },
   "sectors": [
@@ -3387,7 +3391,7 @@
     "AI駭客事件頻傳，資安基金需評估實際風險程度",
     "美國晶片封鎖持續，對輝達中國市場影響仍待觀察"
   ],
-  "market_updated_at": "2026-12-27 14:31",
+  "market_updated_at": "2026-12-27 15:34",
   "overview_updated_at": "2026-12-27 14:34",
   "morning_report": {
     "date": "2026-12-27",
@@ -3484,7 +3488,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-27 14:31",
+    "updated_at": "2026-12-27 15:34",
     "date": "2026-12-24",
     "prev_days": 5,
     "history": [
@@ -3972,9 +3976,9 @@
     "verdict": "資金由半導體、電腦週邊、航運流出，轉向通信網路、生技醫療、電子零組件；通信網路成交占比升至 8.23%，較前5日平均增加 1.3 個百分點。",
     "source_label": "證交所類股成交量值（12/24 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-27 14:31",
+  "sector_rotation_updated_at": "2026-12-27 15:34",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-27 14:31",
+    "updated_at": "2026-12-27 15:34",
     "source_label": "12/24 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4099,7 +4103,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-27 14:31",
+  "tw_turnover_updated_at": "2026-12-27 15:34",
   "seen_events": [
     {
       "id": "rss-6151646ed084",
@@ -4189,6 +4193,24 @@
       "id": "rss-89ebd14c3735",
       "k": "輝達2027年成長動能看好股價衝65",
       "t": "輝達2027年成長動能看好股價衝65",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-ptt-9afd20a25e58",
+      "k": "晶片管制可讓美AI領先中國8個月專家問題是中國應",
+      "t": "晶片管制可讓美AI領先中國8個月 專家:問題是中國應用勝於美國",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-268442e9dc8d",
+      "k": "AI訂單滿手股價卻跌了台光電台燿緯穎進場時機到了",
+      "t": "AI訂單滿手、股價卻跌了 台光電、台燿、緯穎進場時機到了？",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-7faf537d4ea5",
+      "k": "2027年科技圈第一場大戲將上演CES2027A",
+      "t": "2027年科技圈「第一場大戲」將上演！CES 2027 AI、機器人與智慧汽車成主軸",
       "d": "2026-12-27"
     },
     {
