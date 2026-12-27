@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-27 22:55",
+  "updated_at": "2026-12-27 23:31",
   "range": {
     "start": "2026/12/23",
     "end": "2026/12/27"
   },
-  "headline": "AI伺服器放量與台積電技術領先帶動基本面穩健，但資金鏈與管制風險仍存。",
+  "headline": "AI產業資金持續流入，台積電領先優勢強化，但部分供應鏈受資金與管制影響",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,41 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-ptt-9fd88cefa5ea",
+      "date": "2026-12-27",
+      "time": "22:57",
+      "added_at": "2026-12-27 23:31",
+      "title": "陸媒批Anthropic知識壟斷引反制",
+      "summary": "美國AI公司Anthropic限制外部用戶利用Claude進行大模型預訓練研究，又被指大量收購實體書籍掃描後銷毀，引發知識壟斷爭議，包括螞蟻集團旗下InclusionAI、原點星輝等大陸企業相繼反制。大陸官媒環球時報27日發表快評，直指Anthropic是「科技為惡的典型」，批評",
+      "rationale": "知識壟斷引發爭議，可能影響國際合作與技術交流，未經證實",
+      "category": "財報與資金流",
+      "score": -0.5,
+      "companies": [
+        "Anthropic"
+      ],
+      "source": "聯合新聞網",
+      "url": "https://udn.com/news/story/7333/9965071",
+      "ptt_push": "21",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-98fd780ee600",
+      "date": "2026-12-27",
+      "time": "10:38",
+      "added_at": "2026-12-27 23:31",
+      "title": "毒梟滲透輝達高層疑收賄",
+      "summary": "[新聞] 國際大毒梟滲透輝達！高層疑收賄給晶片- 看板 Stock",
+      "rationale": "涉賄疑雲升高，觸發倫理與安全風險，屬重大利空",
+      "category": "財報與資金流",
+      "score": -1.5,
+      "companies": [
+        "輝達"
+      ],
+      "source": "ptt.cc",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iUzZrY1MyMVltdE1FbkpMNUF3M1VzcjNmRFdlZURDS1BqMnF1alVKb1R3SXpaNTBUd3hfcmE3N1d2b2N1a1QyWFNPLUxITkticVZXeDRGMFZheXJ0WFVqeHhR?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-162c8913540b",
       "date": "2026-12-27",
@@ -440,21 +475,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-bf91084663aa",
-      "date": "2026-12-27",
-      "time": "02:24",
-      "added_at": "2026-12-27 03:11",
-      "title": "人工智慧重塑企業營運五大趨勢",
-      "summary": "人工智慧加速重塑企業營運明年AI 五大趨勢先看先贏| 全球財經| 全球",
-      "rationale": "AI趨勢普及提升企業應用需求，但無具體數據支持，影響有限",
-      "category": "財報與資金流",
-      "score": 0.1,
-      "companies": [],
-      "source": "UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5lVlZjWko5UHlrakpKazNrSklEMVJDMnMxTW9Mc2NXdEJaYkJYSmM3UUtFNmlucUhQSlNFZnVHcmpIMlVKV0FCTWh2VHlFYjhD?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-0ec1443d0e15",
       "date": "2026-12-26",
       "time": "17:12",
@@ -673,21 +693,6 @@
       "companies": [],
       "source": "富聯網",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSnYtQ2Ita3dlYS1HQ3I1bXR1OElHRFFJUVAyUF9rank4c1R6WmlaS0FRV0RpWHplaHJtb1ppR1pkOHJiSzdOTUdjR21qUkFTMk9HU3VEUkpMUl8waHBjemlhUjB4Mm9kSmdlSkVGTjhjeVRlaUE1a3pMaENtdW5kYVJYRXRzUVI0?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ea4809085cd8",
-      "date": "2026-12-26",
-      "time": "15:07",
-      "added_at": "2026-12-27 00:44",
-      "title": "AI重塑IT服務業 馬辛德拉看好2027轉型",
-      "summary": "人工智慧重塑IT服務業 馬辛德拉集團主席看好2027年轉型契機",
-      "rationale": "AI應用擴展引領IT服務轉型，具長期利多潛力",
-      "category": "其他",
-      "score": 0.6,
-      "companies": [],
-      "source": "蕃新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYZmFHX1RjX0h0MFlrQzNfOUE1N1FLbEE2dHk3TEhxbjF5dmdBaWV5WExBb1VIZlRiUXpMMEpjR203ZkpIRXBsbXVrTENkT2ZEX0E?oc=5",
       "judged_by": "model"
     },
     {
@@ -3315,11 +3320,11 @@
   "stance": {
     "tw": {
       "label": "利多",
-      "text": "台積電市占率與產能逼近飽和，AI伺服器訂單穩健，資金流與技術領先獲強力支持。"
+      "text": "台積電市占率與產能領先，資金持續流入AI相關產業，台股資金風險警示有限，基本面穩健"
     },
     "us": {
       "label": "利多",
-      "text": "輝達產能與訂單動能受肯定，雖有管制與信評降，但2027成長預期仍被市場看好。"
+      "text": "輝達成長動能受看好，美國晶片封鎖下逆襲，AI資本支出預估高，長期需求強勁"
     }
   },
   "market": {
@@ -3356,53 +3361,53 @@
     {
       "name": "輝達",
       "stance": "相對偏多",
-      "text": "AI伺服器訂單穩定，2027成長動能被看好，但資金鏈與出口管制風險仍存。"
+      "text": "AI訂單與成長動能受看好，但資金鏈與賄賂醜聞影響信心，整體偏多"
     },
     {
       "name": "台積電",
       "stance": "偏多",
-      "text": "全球技術領先，產能逼近97%，先進製程可能漲價，基本面強勁。"
+      "text": "市占率達72.3%，產能逼近97%，技術領先，資金與訂單持續強化"
     },
     {
       "name": "聯發科／博通",
-      "stance": "中性偏空",
-      "text": "無直接AI訂單或技術突破，市場關注度較低，缺乏明確利多支撐。"
+      "stance": "中性",
+      "text": "無直接事件支持，AI領域擴張未明確反映在資金或訂單中"
     },
     {
       "name": "甲骨文／CoreWeave",
-      "stance": "中性",
-      "text": "AI應用擴張，但未見具體訂單或營收數據，影響力有限。"
+      "stance": "中性偏多",
+      "text": "AI題材擴展至多領域，但無直接訂單或資金流明確支持"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "AI伺服器放量與台積電領先，資金流與訂單穩健，基金配置受正面影響。"
+      "text": "AI伺服器放量、資金擴展至四大領域，基本面穩健，資金流入明確"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性",
-      "text": "部分企業如國巨展現AI營收成長，但整體缺乏系統性利多。"
+      "text": "無相關事件支持，資金流向不明，缺乏具體數據佐證"
     },
     {
       "name": "資安基金／ETF",
       "stance": "中性偏空",
-      "text": "AI駭客事件頻傳，但未造成供應鏈中斷，風險屬局部，非系統性。"
+      "text": "AI駭客攻擊事件頻傳，但未造成供應鏈中斷，影響有限"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "蘋果低風險策略致本益比高，但無直接股息成長動能支撐。"
+      "text": "蘋果低風險策略致本益比高，但無直接股息或資金流變化"
     }
   ],
   "watchlist": [
-    "輝達資金鏈緊張與出口管制加嚴可能影響後續訂單穩定性。",
-    "台積電產能逼近飽和，先進製程漲價風險需持續觀察。",
-    "AI伺服器長單鎖定產能，顯示產業需求持續強勁。",
-    "AI駭客事件頻傳，企業回歸傳統製程反映技術風險意識提升。",
-    "外資預估2027年AI資本支出達9250億美元，顯示長期需求擴張。"
+    "輝達資金鏈緊張與賄賂醜聞持續影響市場信心",
+    "台積電產能逼近97%可能引發進階製程漲價風險",
+    "AI伺服器訂單放量但股價下跌，反映市場對時機判斷分歧",
+    "AI駭客攻擊頻傳，老廠回歸傳統生產，資安風險受關注",
+    "美中關稅凍結延長，可能影響AI供應鏈成本結構"
   ],
   "market_updated_at": "2026-12-27 22:55",
-  "overview_updated_at": "2026-12-27 22:18",
+  "overview_updated_at": "2026-12-27 23:35",
   "morning_report": {
     "date": "2026-12-27",
     "updated_at": "2026-12-27 07:44",
@@ -4285,8 +4290,20 @@
     },
     {
       "id": "rss-162c8913540b",
-      "k": "AI投資不再只有晶片外媒曝2027年四大投資領域",
-      "t": "AI投資不再只有晶片！外媒曝2027年四大投資領域順序",
+      "k": "AI投資擴展至四大領域2027年",
+      "t": "AI投資擴展至四大領域2027年",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-ptt-9fd88cefa5ea",
+      "k": "陸官媒批Anthropic是科技為惡典型",
+      "t": "陸官媒批Anthropic是「科技為惡典型」",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-98fd780ee600",
+      "k": "新聞國際大毒梟滲透輝達高層疑收賄給晶片看板Sto",
+      "t": "[新聞] 國際大毒梟滲透輝達！高層疑收賄給晶片- 看板 Stock",
       "d": "2026-12-27"
     },
     {
@@ -4693,8 +4710,8 @@
     },
     {
       "id": "rss-0ec1443d0e15",
-      "k": "英特爾擴大委外代工外資持股降至低檔台積電是否迎來",
-      "t": "英特爾擴大委外代工，外資持股降至低檔，台積電是否迎來反攻契機？高盛及葛拉漢的成長股估值公式合理股價為何?",
+      "k": "英特爾委外代工台積電迎反攻契機",
+      "t": "英特爾委外代工台積電迎反攻契機",
       "d": "2026-12-26"
     },
     {
@@ -8901,18 +8918,6 @@
       "id": "rss-8dc5e4d4def7",
       "k": "聖誕休市前超級星期三前瞻美國PCEGDP與日本1",
       "t": "聖誕休市前「超級星期三」前瞻：美國PCE、GDP與日本1.5%利率如何牽動美股與黃金走勢？",
-      "d": "2026-12-21"
-    },
-    {
-      "id": "rss-e681548e3ad6",
-      "k": "台股擁8利多拚返4萬點",
-      "t": "台股擁8利多拚返4萬點",
-      "d": "2026-12-21"
-    },
-    {
-      "id": "rss-2d483415d3a0",
-      "k": "情報OpenAI發佈會設計ASIC的新模型ADA",
-      "t": "[情報] OpenAI 發佈會設計ASIC的新模型：ADA - 看板 Stock - 批踢踢實業坊",
       "d": "2026-12-21"
     }
   ]
