@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 19:14",
+  "updated_at": "2026-12-27 19:55",
   "range": {
     "start": "2026/12/23",
     "end": "2026/12/27"
@@ -14,6 +14,23 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-264125c8ebfd",
+      "date": "2026-12-27",
+      "time": "19:50",
+      "added_at": "2026-12-27 19:55",
+      "title": "台積電市占率達72.3% 全球技術領先",
+      "summary": "台積電全球市占率衝72.3%！A16 Q4量產、A14鎖定2028年接棒 技術領先三星、英特爾",
+      "rationale": "技術領先與市占率提升顯示製程優勢，利多AI芯片供應",
+      "category": "財報與資金流",
+      "score": 1.5,
+      "companies": [
+        "台積電"
+      ],
+      "source": "FTNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9feVhyeFI4SXFObVBTSXlnYlJkVzFqY1Z1aVBub0dRbm1wY01rRzNVaWVIanNlMC04WWt0ZktnWHJKdm5oeU1aY3Rkbw?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-25650ae4df87",
       "date": "2026-12-27",
@@ -2062,23 +2079,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-410da05396d5",
-      "date": "2026-12-24",
-      "time": "11:15",
-      "added_at": "2026-12-24 12:19",
-      "title": "輝達Blackwell恐過時 川普喊可賣大陸",
-      "summary": "「輝達Blackwell恐15分鐘後過時」川普喊話低一階晶片可賣大陸- 財經",
-      "rationale": "低階晶片銷售至大陸引發技術外流疑慮，升高出口管制與地緣風險，未經證實",
-      "category": "重大政治人物與政策",
-      "score": -0.8,
-      "companies": [
-        "輝達"
-      ],
-      "source": "中時新聞網",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JdXZ5NUdiY3p3Nkw4NmtkV3JZV0VrR2R5N1l0VFQtNHd3Q0VHemw4a3lUUG56VE1XQ3oxVFFDSTY1Yk83NVFuUTJ2cnQtX18xWkIzVlZBRWdlRkdqWUVpQndXQVo5WUI4VjgtbkZR?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ptt-d79d99395ed9",
       "date": "2026-12-24",
       "time": "09:47",
@@ -3334,7 +3334,7 @@
         3651.5
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-27 18:33（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-27 19:55（台北時間）。"
     },
     "fx": {
       "value": 32.983,
@@ -3348,7 +3348,7 @@
         32.983
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-27 18:33（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-27 19:55（台北時間）。"
     }
   },
   "sectors": [
@@ -3400,7 +3400,7 @@
     "美國晶片封鎖與出口管制對中國市場影響，可能縮減全球AI供應鏈彈性。",
     "2027年AI資本支出預估達9250億美元，反映長期需求擴張與投資動能。"
   ],
-  "market_updated_at": "2026-12-27 18:33",
+  "market_updated_at": "2026-12-27 19:55",
   "overview_updated_at": "2026-12-27 19:18",
   "morning_report": {
     "date": "2026-12-27",
@@ -3497,7 +3497,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-27 18:33",
+    "updated_at": "2026-12-27 19:55",
     "date": "2026-12-24",
     "prev_days": 5,
     "history": [
@@ -3985,10 +3985,10 @@
     "verdict": "資金由半導體、電腦週邊、航運流出，轉向通信網路、生技醫療、電子零組件；通信網路成交占比升至 8.23%，較前5日平均增加 1.3 個百分點。",
     "source_label": "證交所類股成交量值（12/24 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-27 18:33",
+  "sector_rotation_updated_at": "2026-12-27 19:55",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-27 18:33",
-    "source_label": "12/24 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
+    "updated_at": "2026-12-27 19:55",
+    "source_label": "12/24 盤後成交金額排名（上市，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
         "code": "2330",
@@ -4000,18 +4000,6 @@
         "change": 55.0,
         "chg_pct": 2.66,
         "volume_lots": 14879,
-        "industry": "半導體"
-      },
-      {
-        "code": "3105",
-        "name": "穩懋",
-        "market": "上櫃",
-        "is_etf": false,
-        "value_yi": 205.3,
-        "close": 537.0,
-        "change": 19.0,
-        "chg_pct": 3.67,
-        "volume_lots": 38866,
         "industry": "半導體"
       },
       {
@@ -4109,10 +4097,22 @@
         "chg_pct": 2.17,
         "volume_lots": 200266,
         "industry": "金融保險"
+      },
+      {
+        "code": "3443",
+        "name": "創意",
+        "market": "上市",
+        "is_etf": false,
+        "value_yi": 108.6,
+        "close": 6445.0,
+        "change": 415.0,
+        "chg_pct": 6.88,
+        "volume_lots": 1713,
+        "industry": "半導體"
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-27 18:33",
+  "tw_turnover_updated_at": "2026-12-27 19:55",
   "seen_events": [
     {
       "id": "rss-6151646ed084",
@@ -4244,6 +4244,12 @@
       "id": "rss-25650ae4df87",
       "k": "SpaceX傳20天訓練大模型",
       "t": "SpaceX傳20天訓練大模型",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-264125c8ebfd",
+      "k": "台積電全球市占率衝723A16Q4量產A14鎖定",
+      "t": "台積電全球市占率衝72.3%！A16 Q4量產、A14鎖定2028年接棒 技術領先三星、英特爾",
       "d": "2026-12-27"
     },
     {
@@ -4644,8 +4650,8 @@
     },
     {
       "id": "rss-4db76e5d3c09",
-      "k": "外資2027年展望通膨壓力未退美股多空分歧AI資",
-      "t": "外資2027年展望！通膨壓力未退、美股多空分歧 AI資本支出飆至9250億美元",
+      "k": "外資預估2027AI資本支出達9250億美元",
+      "t": "外資預估2027AI資本支出達9250億美元",
       "d": "2026-12-26"
     },
     {
