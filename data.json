@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-27 21:35",
+  "updated_at": "2026-12-27 22:16",
   "range": {
     "start": "2026/12/23",
     "end": "2026/12/27"
   },
-  "headline": "AI伺服器與產能擴張強勁，輝達台積電受惠，資金流與訂單穩健，部分風險如資金鏈與管制持續關注",
+  "headline": "AI伺服器放量與台積電技術領先帶動基本面穩健，但資金鏈與管制風險仍存。",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -15,18 +15,21 @@
   },
   "events": [
     {
-      "id": "rss-cd83e561851a",
+      "id": "rss-04eaeb60a396",
       "date": "2026-12-27",
-      "time": "21:10",
+      "time": "11:48",
       "added_at": "2026-12-27 21:34",
-      "title": "亞洲投資人悲觀 融資電力成瓶頸",
-      "summary": "Bernstein 50場路演揭AI產業分歧！亞洲投資人偏悲觀、電力與融資成新瓶頸",
-      "rationale": "投資人悲觀且融資電力成瓶頸，顯示產業擴張受阻，未經證實",
+      "title": "奇鋐擴產散熱PCB迎合AI算力需求",
+      "summary": "3017 奇鋐- 散熱PCB台廠大進補！AI算力上太空奇鋐雙鴻等台鏈法人看好- 股市爆料同學會",
+      "rationale": "AI算力需求上升，台廠擴產散熱PCB，符合產業趨勢，具利多效果，未經證實。",
       "category": "AI 資料中心建設",
-      "score": -0.8,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvN0NGT0FrZGc5eXNBX0wtU3hhMjllLTNVdk5POU82allGMk01bkdxT3dxaGxodHl5OVJkLVBIRXRfYUpyNFo4anVDeTl2MDA?oc=5",
+      "score": 0.8,
+      "companies": [
+        "奇鋐",
+        "雙鴻"
+      ],
+      "source": "CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5PbGhqSDliYVd1RjUtUDdxSER6TElFV25sLXc4WThfZlNyWEE4S3FfVkxXdUZjQmFreElqUno5LTRQZWlyWUJjS3dsX2lxZ0FZUzh3QlpoM0w?oc=5",
       "judged_by": "model"
     },
     {
@@ -47,21 +50,18 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-04eaeb60a396",
+      "id": "rss-cd83e561851a",
       "date": "2026-12-27",
-      "time": "11:48",
+      "time": "21:10",
       "added_at": "2026-12-27 21:34",
-      "title": "奇鋐擴產散熱PCB迎合AI算力需求",
-      "summary": "3017 奇鋐- 散熱PCB台廠大進補！AI算力上太空奇鋐雙鴻等台鏈法人看好- 股市爆料同學會",
-      "rationale": "AI算力需求上升，台廠擴產散熱PCB，符合產業趨勢，具利多效果，未經證實。",
+      "title": "亞洲投資人悲觀 融資電力成瓶頸",
+      "summary": "Bernstein 50場路演揭AI產業分歧！亞洲投資人偏悲觀、電力與融資成新瓶頸",
+      "rationale": "投資人悲觀且融資電力成瓶頸，顯示產業擴張受阻，未經證實",
       "category": "AI 資料中心建設",
-      "score": 0.8,
-      "companies": [
-        "奇鋐",
-        "雙鴻"
-      ],
-      "source": "CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5PbGhqSDliYVd1RjUtUDdxSER6TElFV25sLXc4WThfZlNyWEE4S3FfVkxXdUZjQmFreElqUno5LTRQZWlyWUJjS3dsX2lxZ0FZUzh3QlpoM0w?oc=5",
+      "score": -0.8,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvN0NGT0FrZGc5eXNBX0wtU3hhMjllLTNVdk5POU82allGMk01bkdxT3dxaGxodHl5OVJkLVBIRXRfYUpyNFo4anVDeTl2MDA?oc=5",
       "judged_by": "model"
     },
     {
@@ -3313,11 +3313,11 @@
   "stance": {
     "tw": {
       "label": "利多",
-      "text": "台積電產能逼近97%且技術領先，財報顯示AI題材獲利佳，法人積極調高目標價，資金流與訂單穩定"
+      "text": "台積電市占率與產能逼近飽和，AI伺服器訂單穩健，資金流與技術領先獲強力支持。"
     },
     "us": {
       "label": "利多",
-      "text": "輝達產能與訂單動能強，雖有出口管制與資金鏈風險，但美國政策支持與AI需求擴張持續推動股價"
+      "text": "輝達產能與訂單動能受肯定，雖有管制與信評降，但2027成長預期仍被市場看好。"
     }
   },
   "market": {
@@ -3353,54 +3353,54 @@
   "sectors": [
     {
       "name": "輝達",
-      "stance": "偏多",
-      "text": "AI伺服器訂單穩健，2027成長動能強，現金流與訂單支持基本面"
+      "stance": "相對偏多",
+      "text": "AI伺服器訂單穩定，2027成長動能被看好，但資金鏈與出口管制風險仍存。"
     },
     {
       "name": "台積電",
       "stance": "偏多",
-      "text": "市占率領先，產能逼近97%，技術優勢與AI訂單強勁"
+      "text": "全球技術領先，產能逼近97%，先進製程可能漲價，基本面強勁。"
     },
     {
       "name": "聯發科／博通",
       "stance": "中性偏空",
-      "text": "無直接AI訂單或財報支持，缺乏明確動能與市場關注"
+      "text": "無直接AI訂單或技術突破，市場關注度較低，缺乏明確利多支撐。"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "中性",
-      "text": "AI應用擴張，但未見明確訂單或財報數據支持其成長動能"
+      "text": "AI應用擴張，但未見具體訂單或營收數據，影響力有限。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "AI伺服器放量、資料中心建設擴張，產業基本面強勁"
+      "text": "AI伺服器放量與台積電領先，資金流與訂單穩健，基金配置受正面影響。"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性",
-      "text": "無具體事件支持，資金流與訂單未見明顯轉向"
+      "text": "部分企業如國巨展現AI營收成長，但整體缺乏系統性利多。"
     },
     {
       "name": "資安基金／ETF",
       "stance": "中性偏空",
-      "text": "AI駭客事件頻傳，但未造成系統性供應鏈中斷，影響有限"
+      "text": "AI駭客事件頻傳，但未造成供應鏈中斷，風險屬局部，非系統性。"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "AI主題資金流轉向成長，高股息配置受壓，缺乏明確利多支撐"
+      "text": "蘋果低風險策略致本益比高，但無直接股息成長動能支撐。"
     }
   ],
   "watchlist": [
-    "輝達2027年成長動能與訂單穩定性持續觀察",
-    "台積電產能逼近97%是否引發漲價與成本壓力",
-    "AI伺服器長單鎖定產能對供應鏈的穩定性影響",
-    "輝達資金鏈與出口管制風險對全球訂單的影響",
-    "AI駭客事件對傳統廠營運與轉型的實際衝擊"
+    "輝達資金鏈緊張與出口管制加嚴可能影響後續訂單穩定性。",
+    "台積電產能逼近飽和，先進製程漲價風險需持續觀察。",
+    "AI伺服器長單鎖定產能，顯示產業需求持續強勁。",
+    "AI駭客事件頻傳，企業回歸傳統製程反映技術風險意識提升。",
+    "外資預估2027年AI資本支出達9250億美元，顯示長期需求擴張。"
   ],
   "market_updated_at": "2026-12-27 21:35",
-  "overview_updated_at": "2026-12-27 20:50",
+  "overview_updated_at": "2026-12-27 22:18",
   "morning_report": {
     "date": "2026-12-27",
     "updated_at": "2026-12-27 07:44",
@@ -4265,20 +4265,20 @@
     },
     {
       "id": "rss-cd83e561851a",
-      "k": "Bernstein50場路演揭AI產業分歧亞洲投",
-      "t": "Bernstein 50場路演揭AI產業分歧！亞洲投資人偏悲觀、電力與融資成新瓶頸",
+      "k": "亞洲投資人悲觀融資電力成瓶頸",
+      "t": "亞洲投資人悲觀 融資電力成瓶頸",
       "d": "2026-12-27"
     },
     {
       "id": "rss-648f342cb133",
-      "k": "AI冰河期要來了輝達信評被降美國最嚴晶片管制陳鳳",
-      "t": "AI冰河期要來了？輝達信評被降、美國最嚴晶片管制陳鳳馨：這供應鏈已開出第一槍| 徐莉雯 | 新聞",
+      "k": "輝達信評降台灣晶片管制加嚴",
+      "t": "輝達信評降 台灣晶片管制加嚴",
       "d": "2026-12-27"
     },
     {
       "id": "rss-04eaeb60a396",
-      "k": "3017奇鋐散熱PCB台廠大進補AI算力上太空奇",
-      "t": "3017 奇鋐- 散熱PCB台廠大進補！AI算力上太空奇鋐雙鴻等台鏈法人看好- 股市爆料同學會",
+      "k": "奇鋐擴產散熱PCB迎合AI算力需求",
+      "t": "奇鋐擴產散熱PCB迎合AI算力需求",
       "d": "2026-12-27"
     },
     {
