@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-28 21:42",
+  "updated_at": "2026-12-28 22:34",
   "range": {
     "start": "2026/12/24",
     "end": "2026/12/28"
   },
-  "headline": "半導體與AI產業受資金與政策雙重推動，部分科技鏈條因管制風險顯現調整。",
+  "headline": "AI擴產帶動半導體需求，美政策管制加劇供應鏈風險",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,68 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-4307b4735b7d",
+      "date": "2026-12-28",
+      "time": "15:44",
+      "added_at": "2026-12-28 22:34",
+      "title": "Anthropic創上市新高 AI美股機會多",
+      "summary": "BiyaPay美股觀察｜Anthropic創上市新高，AI美股還有那些值得關注的機會？",
+      "rationale": "Anthropic創新高反映市場對AI美股信心強化，屬重大利多",
+      "category": "財報與資金流",
+      "score": 1.0,
+      "companies": [
+        "Anthropic"
+      ],
+      "source": "鉅亨號",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9WNVJ4SzhaTVdObEhramprQzd1RnJGdlRjVkdsX28tNEVKcDdYZTJkRTdycHcxaWNONC03UGNsUlo0Rk9WU1RacA?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ff11fab3f28c",
+      "date": "2026-12-28",
+      "time": "22:00",
+      "added_at": "2026-12-28 22:34",
+      "title": "AI通膨消退聯準會降息 美經濟衰退風險升",
+      "summary": "高盛2027年美國經濟十大判斷：AI通膨壓力消退、聯準會11月轉向降息、衰退風險升至20%",
+      "rationale": "AI通膨壓力消退利多降息環境，衰退風險升仍具影響，綜合偏利多",
+      "category": "各國金融體系",
+      "score": 0.8,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE92ajYzR29oYm52cUpoNmlaeHgtN1dVTXBncVlpblJqWU1kLS1fX0c5c21HbktzWW11d2xQMmx3ZnVEMjRLemYzdlc3TGtfUmc?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-21e5415bc1cc",
+      "date": "2026-12-28",
+      "time": "04:19",
+      "added_at": "2026-12-28 22:34",
+      "title": "昇騰晶片出貨破100萬顆 華為營收破1兆",
+      "summary": "今年昇騰晶片出貨突破100萬顆！華為全年營收將破1兆人民幣創新高 | 中央社 | 新聞",
+      "rationale": "昇騰晶片出貨突破關鍵數字，顯示AI硬體需求擴張，屬重大利多",
+      "category": "財報與資金流",
+      "score": 1.5,
+      "companies": [],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE00UU9INUJNN3I1T284MDBFN1hSTnlPZHdlRWZYcnBZLTFPWVdiZmc4eGQwYXB1cE5Mb0pQOWliLVRjbjhWbGNlX1BxRGJmUQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-3704e69bafe4",
+      "date": "2026-12-28",
+      "time": "06:50",
+      "added_at": "2026-12-28 22:34",
+      "title": "外資狂砸15億傳產股爆量",
+      "summary": "成交量狂增300％、外資砸15億搶進！「這檔傳產股」爆量稱冠 12檔權值股迎作帳行情",
+      "rationale": "資金流入傳產股非AI產業，屬信用擴張風險，未明確指向AI，利空，未經證實。",
+      "category": "財報與資金流",
+      "score": -0.5,
+      "companies": [],
+      "source": "FTNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFByd3VVLW5jMWNtd05QX0tPYW5mMHlhR001aXNPcW51ZmZ2Nks1cVRxRmlKSU1EVlRQLTVPM3dZYm5MN0tvZWJOcE96VQ?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-ae5a2ccc7936",
       "date": "2026-12-28",
@@ -1294,21 +1356,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-66d65d0e4ee0",
-      "date": "2026-12-27",
-      "time": "18:38",
-      "added_at": "2026-12-28 08:03",
-      "title": "川普願簽晶片法案 郭明錤析股市變數",
-      "summary": "川普願簽晶片法案 郭明錤分析股市2變數",
-      "rationale": "晶片法案可能促進AI產業投資，政策支持利多，未經證實",
-      "category": "重大政治人物與政策",
-      "score": 0.8,
-      "companies": [],
-      "source": "Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQYmdUVkFQNGZ0SGkxbjg3TnN2OGFvYngxVDRyX1JJdXZwMjJnR1pFb2VYVzFfaGxKMkZGbUNnY20zb2FGaEZvTklreHcwODV3WU5UQzREbWhrcHpoWF9EZ3hHUlpick9ZOWQ0dTlUdjU3VW9vei12T1pxTjk5bG92aGh5UzNCWGZrLXYwb3ZaRmE0c3NNOUdIakswQ0U0SjBndXFxNlNudnNBUG9Ccm5pQVdVZHZCYk0wWVY2OHVQc185Z1kxeEtzQkpkNVRMQWY2QldPUm1NX2RCcy0wT20zMGFCWFk5ekQtZncwemtBRHc1eG8tMDJabXpMNGFqTmNrUHIwN3VkS3MwR20xT2NJYkNuNzVmSEZVa0hLNE95c3o5QQ?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-a1558ff39b89",
       "date": "2026-12-27",
       "time": "15:31",
@@ -1371,22 +1418,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-ptt-fb91c896d795",
-      "date": "2026-12-27",
-      "time": "22:13",
-      "added_at": "2026-12-28 01:51",
-      "title": "中國外資使用降擴大至4.6%",
-      "summary": "中國實際使用外資同比降幅擴大。今年前11個月實際使用外資同比下降4.6%。. 根據中共商務部12月25日公布的數據，2026年前11個月實際使用外資為6,616.3億元（人民幣，下同），同比下降4.6%。降幅較前10個月擴大了2.2個百分點。. 同期新設外商投資企業59,851家",
-      "rationale": "外資減少反映投資環境惡化，利空AI相關產業",
-      "category": "財報與資金流",
-      "score": -0.8,
-      "companies": [],
-      "source": "PTT股票板",
-      "url": "https://www.epochtimes.com/b5/26/12/26/n14914353.htm",
-      "ptt_push": "0",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-4a0e2338b8b2",
       "date": "2026-12-27",
       "time": "09:35",
@@ -1436,21 +1467,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-002dc7ad1538",
-      "date": "2026-12-27",
-      "time": "15:00",
-      "added_at": "2026-12-28 00:44",
-      "title": "晶片是國安關鍵物資產能撤出",
-      "summary": "專論》晶片是產品，更是國安關鍵物資——產能都撤了，還要賣？！ | Newtalk",
-      "rationale": "產能撤出反映供應調整，可能影響AI晶片穩定供應，未經證實",
-      "category": "重大政治人物與政策",
-      "score": 0.8,
-      "companies": [],
-      "source": "LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00cm5QTWc3LXU5LTVQWUdIQnV2UGtkNTN3SmxTV0ZtMHJQbXl1VUtuVV9qTEhYSDRSQnRLRlpucVpyb3lBRWUtS1NGU2hhMUdFSjUwd0RZLV9odUE4MzRuLWVhRTRfcG1LdmJ3UUM1cEM?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-a156e0566cc8",
       "date": "2026-12-27",
       "time": "14:13",
@@ -1463,21 +1479,6 @@
       "companies": [],
       "source": "PChome Online 新聞",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMWd6T2V0SWRHdDlGaTJiQ05pVlRqS1A5YXdLbHBLVUNMMzNkcWJyNlU4UExVM2NOUDBFOVpOZDFOUy04enlUYjdqUTFYUG9pWnVaNklzMmEtNzNwV3B2Qnh3VHNsUTFNanRtSjVlbkJLMjFSU2hQODR0UDVrZ2R3TkxiSWhabmlVTUE?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-bcfebfa74773",
-      "date": "2026-12-27",
-      "time": "12:27",
-      "added_at": "2026-12-28 00:06",
-      "title": "台海若動全球受傷AI熱潮退後誰最痛",
-      "summary": "蘇元和觀點》AI熱潮一退誰最痛？台海若有事全球都受傷 | Newtalk",
-      "rationale": "台海風險升高，引發政治與出口管制壓力，屬利空",
-      "category": "重大政治人物與政策",
-      "score": -0.8,
-      "companies": [],
-      "source": "LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObldabThCbG1ON2JNbjdzOXZ3aTJHNXVoWXQ1bzliUGk4dU81cG9WR1dyWTBZZnVLYmkwQmZuM3ZBWUNUanhLZTNObTJuRFBnNVRrTjZHUE5HcFZjcjRVbDdwVlZPYmdlVEVHcXU2dWp3SXFpcWVvTHVNWXFNSmFQT1BQQQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -3267,12 +3268,12 @@
   ],
   "stance": {
     "tw": {
-      "label": "利多",
-      "text": "台積電產能飽和與AI伺服器需求強勁，資金持續流入台灣科技鏈。"
+      "label": "中性偏多",
+      "text": "輝達轉租台積電獲利增、AI伺服器訂單成長，台積電先進製程產能飽和，顯示需求強勁。"
     },
     "us": {
-      "label": "利多",
-      "text": "輝達量產出貨與機器人AI布局強化，美國晶片政策雖有管制，但技術需求仍強。"
+      "label": "利空",
+      "text": "美對中晶片管制明年生效，台積電被列為供應鏈盡頭，引發美中科技戰風險與市場擔憂。"
     }
   },
   "market": {
@@ -3309,53 +3310,53 @@
     {
       "name": "輝達",
       "stance": "偏多",
-      "text": "CPO與Vera Rubin量產出貨，機器人與自駕AI布局具實質進展。"
+      "text": "獲利增厚、CPO量產出貨，AI擴產帶動需求。"
     },
     {
       "name": "台積電",
       "stance": "偏多",
-      "text": "先進製程產能塞爆，報價上漲反映供應鏈緊張與需求強勁。"
+      "text": "先進製程產能塞爆，報價上漲，AI供應鏈需求強勁。"
     },
     {
       "name": "聯發科／博通",
       "stance": "中性偏多",
-      "text": "客製化晶片帶動AI伺服器需求，但無新訂單或產能數據支撐。"
+      "text": "無直接財報，但AI伺服器需求擴張，間接受惠。"
     },
     {
       "name": "甲骨文／CoreWeave",
-      "stance": "中性",
-      "text": "AI應用擴張，但ChatGPT用戶量未獲市場認可，需求仍存疑。"
+      "stance": "偏多",
+      "text": "AI美股表現強勁，Anthropic上市新高，顯示AI應用擴張。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "多項財報與政策顯示AI伺服器與晶片需求持續成長。"
+      "text": "多項財報顯示AI擴產與伺服器需求成長，資金持續流入。"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性",
-      "text": "資金流動受大廠動能影響，缺乏獨立成長訊號。"
+      "text": "無明確事件，資金流動未顯著變化。"
     },
     {
       "name": "資安基金／ETF",
-      "stance": "偏多",
-      "text": "AI駭客事件與監管趨勢推動資安投資需求上升。"
+      "stance": "中性",
+      "text": "無直接相關事件，未見明顯資金動向。"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "市場資金偏移至成長股，高股息股表現平穩無顯著動能。"
+      "text": "市場整體偏多，但無特定高股息資金流入資訊。"
     }
   ],
   "watchlist": [
-    "台積電先進製程產能飽和與報價上漲，反映供應鏈緊張持續。",
-    "輝達CPO與Vera Rubin量產出貨，機器人與自駕AI需求具實質動能。",
-    "中美晶片管制政策生效，對台灣供應鏈影響仍待觀察。",
-    "AI駭客事件頻傳，資安投資需求與監管動向將持續受關注。",
-    "台股資金流動與外資補倉，反映市場對科技股的風險偏好變化。"
+    "美對中晶片管制明年生效，可能影響台積電供應鏈安全。",
+    "輝達CPO與Vera Rubin量產出貨，顯示AI硬體供應鏈實際落地。",
+    "台積電先進製程產能飽和，報價上漲反映市場對需求信心。",
+    "AI伺服器訂單成長，客製化晶片與MLCC擴產持續推升半導體需求。",
+    "台股外資補倉，顯示資金對台灣科技股仍具信心。"
   ],
   "market_updated_at": "2026-12-28 21:42",
-  "overview_updated_at": "2026-12-28 19:46",
+  "overview_updated_at": "2026-12-28 22:37",
   "morning_report": {
     "date": "2026-12-28",
     "updated_at": "2026-12-28 07:44",
@@ -4640,20 +4641,44 @@
     },
     {
       "id": "rss-ae5a2ccc7936",
-      "k": "輝達由賣轉租台積電反而受惠汎銓柳紀綸看Googl",
-      "t": "輝達由賣轉租，台積電反而受惠？汎銓柳紀綸看Google、Apple自研ASIC，投片案有望增加| 魏鑫陽 | 財經",
+      "k": "輝達轉租台積電獲利增投片案增",
+      "t": "輝達轉租台積電獲利增投片案增",
       "d": "2026-12-28"
     },
     {
       "id": "rss-c61e39c27753",
-      "k": "美國AI算力管制衝擊矽光子汎銓柳紀綸預告12月業",
-      "t": "美國AI算力管制衝擊矽光子？汎銓柳紀綸預告12月業績亮眼、才是起點，看好明後年營運| 魏鑫陽 | 財經",
+      "k": "美國管制衝擊矽光子技術面受壓",
+      "t": "美國管制衝擊矽光子技術面受壓",
       "d": "2026-12-28"
     },
     {
       "id": "rss-b86058938970",
-      "k": "今年只剩4個交易日郭哲榮曝8檔股價太委屈補漲名單",
-      "t": "今年只剩4個交易日！郭哲榮曝8檔「股價太委屈」補漲名單 喊台股V轉衝42000點",
+      "k": "台股剩4日補漲喊V轉衝42000點",
+      "t": "台股剩4日補漲喊V轉衝42000點",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-4307b4735b7d",
+      "k": "BiyaPay美股觀察Anthropic創上市新",
+      "t": "BiyaPay美股觀察｜Anthropic創上市新高，AI美股還有那些值得關注的機會？",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-ff11fab3f28c",
+      "k": "高盛2027年美國經濟十大判斷AI通膨壓力消退聯",
+      "t": "高盛2027年美國經濟十大判斷：AI通膨壓力消退、聯準會11月轉向降息、衰退風險升至20%",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-21e5415bc1cc",
+      "k": "今年昇騰晶片出貨突破100萬顆華為全年營收將破1",
+      "t": "今年昇騰晶片出貨突破100萬顆！華為全年營收將破1兆人民幣創新高 | 中央社 | 新聞",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-3704e69bafe4",
+      "k": "成交量狂增300外資砸15億搶進這檔傳產股爆量稱",
+      "t": "成交量狂增300％、外資砸15億搶進！「這檔傳產股」爆量稱冠 12檔權值股迎作帳行情",
       "d": "2026-12-28"
     },
     {
