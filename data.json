@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-29 07:03",
+  "updated_at": "2026-12-29 07:43",
   "range": {
     "start": "2026/12/25",
     "end": "2026/12/29"
   },
-  "headline": "AI算力需求強勁，台積電與輝達獲利擴張，地緣風險與政策管制帶來部分利空。",
+  "headline": "台股資金回流與AI算力需求強勁，但地緣衝突與政策管制帶來風險",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -15,18 +15,20 @@
   },
   "events": [
     {
-      "id": "rss-edeccc2a260d",
+      "id": "rss-43126985f09b",
       "date": "2026-12-29",
-      "time": "05:02",
-      "added_at": "2026-12-29 07:03",
-      "title": "美國貿易赤字創紀錄抑制AI需求",
-      "summary": "川普關稅擋不住AI狂買！美國11月商品貿易赤字衝1627億美元創紀錄 第4季成長恐剩0.8%",
-      "rationale": "貿易赤字擴大反映需求疲軟，不利AI產業擴產",
-      "category": "重大政治人物與政策",
-      "score": -0.8,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RLUtCc3AtTXZOUk05Z1dxWUFGUEN0REZ0b1FCdkRaYk9NWlI1WGNaSWlTZlRfN3lVWEZFMzRrLVJQSkpKOEVNYzVrWDNLQlE?oc=5",
+      "time": "07:15",
+      "added_at": "2026-12-29 07:43",
+      "title": "台指期漲費半上漲家登漲停",
+      "summary": "台指期夜盤漲644點、費半上漲0.84%，家登(3680)漲停-CMoney研究員發文",
+      "rationale": "台指期漲幅顯著，反映市場對AI相關股信心回升",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [
+        "家登"
+      ],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSEJhdjlUM0FVS0hZR0t1WjNIWlFiOVNpSDY5RElfY1JzT2ZWS043Ym01TGladHRlcWR0YWVmWFV5MU9ueVV6X0FFRXRxa1JPUEVsSTFDb010YXFLbzVWQ3B6V2d3akd6eWM0S25WcWFvejdXd0s4ZEtjbnR1WU01SUlvc1BvM0x6RlE?oc=5",
       "judged_by": "model"
     },
     {
@@ -45,6 +47,21 @@
       "source": "PTT股票板",
       "url": "https://tinyurl.com/2etysyt6",
       "ptt_push": "5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-edeccc2a260d",
+      "date": "2026-12-29",
+      "time": "05:02",
+      "added_at": "2026-12-29 07:03",
+      "title": "美國貿易赤字創紀錄抑制AI需求",
+      "summary": "川普關稅擋不住AI狂買！美國11月商品貿易赤字衝1627億美元創紀錄 第4季成長恐剩0.8%",
+      "rationale": "貿易赤字擴大反映需求疲軟，不利AI產業擴產",
+      "category": "重大政治人物與政策",
+      "score": -0.8,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RLUtCc3AtTXZOUk05Z1dxWUFGUEN0REZ0b1FCdkRaYk9NWlI1WGNaSWlTZlRfN3lVWEZFMzRrLVJQSkpKOEVNYzVrWDNLQlE?oc=5",
       "judged_by": "model"
     },
     {
@@ -2666,21 +2683,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-70ca8e40693b",
-      "date": "2026-12-26",
-      "time": "12:27",
-      "added_at": "2026-12-27 00:44",
-      "title": "記憶體通膨AI運算洗牌半導體占比飆升",
-      "summary": "預言記憶體通膨慘況！資誠喊「AI運算大洗牌」半導體占比飆45%、GPU墜到26%...先進封裝市場飆794億美元",
-      "rationale": "AI運算需求拉升半導體占比，先進封裝市場大幅成長，顯示產業結構轉向",
-      "category": "財報與資金流",
-      "score": 1.5,
-      "companies": [],
-      "source": "Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxOd0Z0QmRhWXZLU3hsZXlVcjhKbzhleDVQTEhDTTZQUFNFRnhCUm80WUxqaFRzdEdvNW5FSDl1b1BNWC1FWUJ1eXNwUy1CY05qYTdlRW00NXBzQWlJNGQxem9wdGNPQlJHQTZ0VExXMkNZTUtPS09OX3pPYWRxRFBXeE9TMlBRd2dZRlduTkN5WURhbVhPTmdkcGE0ZkpZT1cwSG1Jbk1fVndRSnUxYTMxb3BDd3NPclpqNmVudzBsLUNRMk9zOWNPVVVsc3lmTkpLd01mdmloZWRTMFhtaDloWmdoLXNzQmJvQTlXQXRRSk1iYVFod2xWWjVmcldXMnVFQlFOSHh4aUZhREVhV0RMYWhFRW9lOGRtd0JUX2hLZURhQTljalBVMnJxQXcxTXNjbkFwUGs4S0g1aTRxWWhpSmNETU10N1RBcWQzLXJVR0JIM3JMQVdkbG16NjJwY084TEwydnBDT25nOWtKVEg2WWJsYjFnV2t0UGlHanBYaGx3U2NGMk9fcHZlTlhRcHk4NVhKZ2IwSmo?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ptt-71e9c1599460",
       "date": "2026-12-26",
       "time": "17:27",
@@ -3234,11 +3236,11 @@
   "stance": {
     "tw": {
       "label": "中性偏多",
-      "text": "台積電擴產與晶片優勢受肯定，外資買超顯示資金流入，但地緣與政策風險仍存。"
+      "text": "台股資金回流與AI伺服器需求成長，但地緣風險與政策管制限制產業擴張，整體趨勢偏穩。"
     },
     "us": {
-      "label": "中性偏多",
-      "text": "輝達AI伺服器與租賃轉型帶動成長，美國資金配置轉向AI，技術趨勢明確支持。"
+      "label": "中性偏空",
+      "text": "美貿易赤字擴大與地緣衝突加劇，AI投資受壓，金融體系風險上升，科技政策面偏負。"
     }
   },
   "market": {
@@ -3275,53 +3277,53 @@
     {
       "name": "輝達",
       "stance": "偏多",
-      "text": "AI伺服器出貨與租賃轉型帶動獲利與市值成長。"
+      "text": "AI租賃轉型與伺服器訂單增長帶動需求，技術趨勢明確。"
     },
     {
       "name": "台積電",
-      "stance": "偏多",
-      "text": "晶片優勢與國際設備訂單支持，擴產需求穩健。"
+      "stance": "相對偏多",
+      "text": "台積電美廠設備需北京點頭，但全球算力需求強勁，獲利受支撐。"
     },
     {
       "name": "聯發科／博通",
       "stance": "中性",
-      "text": "無直接事件，僅有晶片管制提及，缺乏具體影響數據。"
+      "text": "無直接事件支持，市場關注度未顯著提升。"
     },
     {
       "name": "甲骨文／CoreWeave",
-      "stance": "中性偏空",
-      "text": "違約保障上升，顯示金融風險增加，無明確利多支撐。"
+      "stance": "偏空",
+      "text": "輝達違約保障升溫，甲骨文金融風險上升，受制於資本市場動能。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "AI伺服器擴產與算力需求強勁，帶動相關產業成長。"
+      "text": "AI伺服器出貨與算力需求強勁，推動相關基金表現。"
     },
     {
       "name": "台灣中小型基金",
-      "stance": "中性",
-      "text": "無直接事件，資金流動與產業動能未明確反映。"
+      "stance": "中性偏多",
+      "text": "外資掃貨台股ETF，資金流入反映市場信心回穩。"
     },
     {
       "name": "資安基金／ETF",
       "stance": "偏多",
-      "text": "AI資安威脅引發投資關注，兆豐掌握新商機。"
+      "text": "AI資安威脅成焦點，兆豐掌握新商機，資安需求上升。"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "台股量縮與資金流動不明，缺乏明確股息支持訊號。"
+      "text": "市場關注AI成長，但高股息基金未見明顯資金流入。"
     }
   ],
   "watchlist": [
-    "輝達AI租賃轉型與2030市值目標持續獲得市場認可。",
-    "台積電美廠設備購置需北京點頭，反映國際供應鏈協調壓力。",
-    "AI伺服器擴產帶動工業不動產需求，產業鏈邏輯強化。",
-    "中國企業搶算力引發債務風險，需關注財務負債結構。",
-    "台股外資買超與成交量縮減，資金動能仍待觀察。"
+    "輝達AI租賃轉型與2030市值目標具體推動力仍待觀察。",
+    "台積電美廠設備進度受北京點頭影響，供應鏈風險持續。",
+    "美國地緣衝突加劇對晶片禁令與全球供應鏈造成實際壓力。",
+    "中國企業搶算力引發債務風險，需關注產業資金負債結構。",
+    "AI伺服器擴產帶動工業不動產需求，相關產業鏈具備成長潛力。"
   ],
   "market_updated_at": "2026-12-29 07:03",
-  "overview_updated_at": "2026-12-29 06:26",
+  "overview_updated_at": "2026-12-29 07:45",
   "morning_report": {
     "date": "2026-12-28",
     "updated_at": "2026-12-28 07:44",
@@ -4078,14 +4080,20 @@
     },
     {
       "id": "rss-edeccc2a260d",
-      "k": "川普關稅擋不住AI狂買美國11月商品貿易赤字衝1",
-      "t": "川普關稅擋不住AI狂買！美國11月商品貿易赤字衝1627億美元創紀錄 第4季成長恐剩0.8%",
+      "k": "美國貿易赤字創紀錄抑制AI需求",
+      "t": "美國貿易赤字創紀錄抑制AI需求",
       "d": "2026-12-29"
     },
     {
       "id": "rss-ptt-435280be16af",
-      "k": "美國國防部將長鑫儲存移出1260H清單",
-      "t": "美國國防部將長鑫儲存移出1260H清單",
+      "k": "美國移除長鑫儲存軍事名單",
+      "t": "美國移除長鑫儲存軍事名單",
+      "d": "2026-12-29"
+    },
+    {
+      "id": "rss-43126985f09b",
+      "k": "台指期夜盤漲644點費半上漲084家登3680漲",
+      "t": "台指期夜盤漲644點、費半上漲0.84%，家登(3680)漲停-CMoney研究員發文",
       "d": "2026-12-29"
     },
     {
@@ -5020,8 +5028,8 @@
     },
     {
       "id": "rss-8e700af29bd8",
-      "k": "VeraRubin只租不賣鴻海廣達緯創何去何從法",
-      "t": "Vera Rubin「只租不賣」！鴻海、廣達、緯創何去何從…法人超詳解曝光：1類ODM逆勢利多",
+      "k": "VeraRubin只租不賣引ODM逆勢利多",
+      "t": "Vera Rubin只租不賣引ODM逆勢利多",
       "d": "2026-12-28"
     },
     {
