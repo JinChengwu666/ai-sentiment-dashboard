@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 22:34",
+  "updated_at": "2026-12-28 23:27",
   "range": {
     "start": "2026/12/24",
     "end": "2026/12/28"
@@ -14,6 +14,69 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-613aef8b9842",
+      "date": "2026-12-28",
+      "time": "23:06",
+      "added_at": "2026-12-28 23:27",
+      "title": "美空襲古巴加劇地緣緊張全球股市重挫晶片禁令添憂",
+      "summary": "美空襲古巴加劇地緣緊張 全球股市重挫晶片禁令添憂",
+      "rationale": "地緣緊張加劇晶片禁令憂慮，影響產業供應鏈，利空",
+      "category": "重大政治人物與政策",
+      "score": -1.5,
+      "companies": [],
+      "source": "民視新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yWVRReS1zcWc0VG1UOF91X09tNXFaNUNPMFUwZXhTS3REakM2aDM5SmhBdFpCS1ZlYVV6LTFkT2RaeGRaN0lRT0ZFY0lOUnlQUG9BRW05NFdZcDgtNDVoMA?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ff1aaaa395b2",
+      "date": "2026-12-28",
+      "time": "23:15",
+      "added_at": "2026-12-28 23:27",
+      "title": "AI伺服器大廠EPS上看24元追加訂單帶動出貨",
+      "summary": "目標價290元！「AI伺服器大廠」EPS上看24元 一線CSP追加訂單帶動出貨大增",
+      "rationale": "一線CSP追加訂單帶動出貨大增，顯示需求強勁，利多",
+      "category": "財報與資金流",
+      "score": 1.5,
+      "companies": [],
+      "source": "FTNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZS1ZVUWlUWjNQd0VaYVkycHZrVC1idkk4VXFQc2UtbUZOQjJqNGhzWWl6S2x1dkY0LXJzMjY2MC15Yk9NS2JXZnpYYw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-54f6b4bc2259",
+      "date": "2026-12-28",
+      "time": "23:00",
+      "added_at": "2026-12-28 23:27",
+      "title": "Nvidia因地緣風暴財報黑箱前景慘賠",
+      "summary": "AI晶片龍頭Nvidia遇上「地緣風暴＋財報黑箱」：2027年前景從20兆美金夢到72%慘賠全看這五大變數",
+      "rationale": "地緣風暴與財報黑箱導致前景大幅惡化，未經證實影響程度，利空",
+      "category": "財報與資金流",
+      "score": -1.2,
+      "companies": [],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOGRKTW1ZZENmMXVXb3REb0FlMDV5WXpTQnFBU0tPeVNzT21uRWppMVhWVWRJSHg3ME81UTdxRUtIeEU0Vzg0V2hlR3loOXljMzZzakhMemdocmtnVzlzdGJDRUF2VzFuUk9ZcW5rOW1uaHdGNVJqdXFWY081NzRIdm9JS3dzdGJtLXd4OWh3?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-0afd9a26f939",
+      "date": "2026-12-28",
+      "time": "22:33",
+      "added_at": "2026-12-28 23:27",
+      "title": "微軟納德拉懷疑AI能否讓人過得更好",
+      "summary": "AI 真能讓人過得更好？微軟執行長納德拉發長文坦言「時常懷疑」",
+      "rationale": "對AI價值的個人疑慮，無實質產業影響，屬中性",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "微軟"
+      ],
+      "source": "PTT股票板",
+      "url": "https://www.pttweb.cc/bbs/Stock/M.1798468437.A.198",
+      "ptt_push": "11",
+      "judged_by": "model"
+    },
     {
       "id": "rss-4307b4735b7d",
       "date": "2026-12-28",
@@ -1736,21 +1799,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-1a9890dab1cf",
-      "date": "2026-12-27",
-      "time": "11:10",
-      "added_at": "2026-12-27 13:09",
-      "title": "阿聯王室退出加密公司 被疑涉AI晶片交易",
-      "summary": "躲民主黨新國會調查？阿聯王室退出川普家族加密公司、投資疑與AI晶片交易有關",
-      "rationale": "投資疑與AI晶片交易有關，但無證據，未經證實",
-      "category": "重大政治人物與政策",
-      "score": 0.1,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBUM3BHZG41YmJURmo0UmdpajZXRG5VVjNwMDRLTjR1aEFiTjZudHRndFQ4Z01VQ0pWMzNkZDdFa2pZMW4xM3dNRklFSTR3YjA?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-19f95cc7b794",
       "date": "2026-12-27",
       "time": "05:30",
@@ -2010,22 +2058,6 @@
       "companies": [],
       "source": "Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxOd0Z0QmRhWXZLU3hsZXlVcjhKbzhleDVQTEhDTTZQUFNFRnhCUm80WUxqaFRzdEdvNW5FSDl1b1BNWC1FWUJ1eXNwUy1CY05qYTdlRW00NXBzQWlJNGQxem9wdGNPQlJHQTZ0VExXMkNZTUtPS09OX3pPYWRxRFBXeE9TMlBRd2dZRlduTkN5WURhbVhPTmdkcGE0ZkpZT1cwSG1Jbk1fVndRSnUxYTMxb3BDd3NPclpqNmVudzBsLUNRMk9zOWNPVVVsc3lmTkpLd01mdmloZWRTMFhtaDloWmdoLXNzQmJvQTlXQXRRSk1iYVFod2xWWjVmcldXMnVFQlFOSHh4aUZhREVhV0RMYWhFRW9lOGRtd0JUX2hLZURhQTljalBVMnJxQXcxTXNjbkFwUGs4S0g1aTRxWWhpSmNETU10N1RBcWQzLXJVR0JIM3JMQVdkbG16NjJwY084TEwydnBDT25nOWtKVEg2WWJsYjFnV2t0UGlHanBYaGx3U2NGMk9fcHZlTlhRcHk4NVhKZ2IwSmo?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ptt-510676cb48fa",
-      "date": "2026-12-26",
-      "time": "23:24",
-      "added_at": "2026-12-27 00:06",
-      "title": "NVIDIA成前沿AI模型公司黃仁勳點名語言未登頂",
-      "summary": "NVIDIA 行政總裁黃仁勳在 12 月 22 日播出的 No Priors 訪談中表明，NVIDIA 將會成為一家前沿 AI 模型公司（frontier AI mo",
-      "rationale": "NVIDIA強調前沿AI模型地位，顯示技術領先，利多產業發展",
-      "category": "財報與資金流",
-      "score": 0.8,
-      "companies": [],
-      "source": "PTT股票板",
-      "url": "https://www.pttweb.cc/bbs/Stock/M.1798298678.A.65C",
-      "ptt_push": "22",
       "judged_by": "model"
     },
     {
@@ -2420,23 +2452,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-4e2b449d4da9",
-      "date": "2026-12-25",
-      "time": "14:15",
-      "added_at": "2026-12-25 20:48",
-      "title": "Meta千億押注AI 市場看漲破千元",
-      "summary": "Meta豪砸千億美元押注AI 選擇權市場看好長期漲破千元 商傳媒",
-      "rationale": "Meta大筆投入AI顯示產業信心，長期看漲反映市場對AI技術發展與應用的樂觀預期，未經證實。",
-      "category": "重大政治人物與政策",
-      "score": 1.1,
-      "companies": [
-        "Meta"
-      ],
-      "source": "SUN MEDIA",
-      "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQWXZnNEJqQUlOWVVWMkVhTjFLc2V4a1FkNmlsVlBDMUVRTUNYemZBc19PQzVacTQ4ZjV2MElpQkhVaXVWYjlRNm1id1Q1T3J5anRYZXRQa3htVTZFeEF6X1pWNFduczBqZjJ2eFlaZGszbC1NNjBuSEpHODdmMUJtTnRaeHR3dUJZWkpJMVlZbUsxYVNXRTg2YUxieHZFOXM3SWMySktiX1Ftc21XM2pDcnZKZVNOajg2aml1LS1VNVp6OEVuTEpfQ2lYVTR1ZDlxVzlTNEhGbTZvVkRaOF9DcFVpcENjS2VRZGQzR3pYQVlsNjl0TnBTTlF6a2NIeEtISVdDX2JXcG1IbmJXSGFWLXRNWW1nWm5XRFY5TC1aUkh3RVJlOEVKR2RGVkMxcEl2V1psOFhnbHlIa3FiZ3RNc1pvTERHVHc1LWlNUFNvQk5hSnpiV1ZFcDdxc1U0TWNJX0tsU3ltMA?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-f84953a9b5af",
       "date": "2026-12-25",
       "time": "13:20",
@@ -2811,21 +2826,6 @@
       ],
       "source": "CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbEdmMGFJYlc1bWphMXIyM2VpQ08wMnEzck84UnZIcWRwYldBUjRqdUhXQUdUaTBhNTl3S1laUmdqZ2kzdS1xaHpYUGoxdWNlelV4VDJ4aU55RUp4ZUgzNVlDaGxtUWF2aWdzSHAzTV9NQkJRdHJWSlFqbWY1bEl2RExIVVJoMVIwNnhVQlpZUGI?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-9821e8943950",
-      "date": "2026-12-24",
-      "time": "21:24",
-      "added_at": "2026-12-24 22:30",
-      "title": "國安基金護盤台股仍跌 金管會觀點",
-      "summary": "國安基金護盤逾1個月 台股仍跌6.12％ 金管會這樣看 | 太報",
-      "rationale": "台股持續下跌顯示市場資金壓力，國安基金護盤效果有限，屬信用擴張風險",
-      "category": "各國金融體系",
-      "score": -0.1,
-      "companies": [],
-      "source": "LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51ZXNfZmp2UC1iNUFNUXRsOGVicHVKcnQ3X1BLdUVsOVFnejg0WkpwUk5MbE9CWE0wMng2UjFuODR2S2dIWE5BUGxyOTcxTk55Zk96bGZR?oc=5",
       "judged_by": "model"
     },
     {
@@ -3278,21 +3278,21 @@
   },
   "market": {
     "gold": {
-      "value": 3599.0,
+      "value": 3608.7,
       "unit": "美元／盎司",
-      "change7d": -1.01,
+      "change7d": -0.75,
       "series": [
         3635.9,
         3607.3,
         3618.6,
         3646.7,
-        3599.0
+        3608.7
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-28 21:42（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-28 23:27（台北時間）。"
     },
     "fx": {
-      "value": 33.051,
+      "value": 33.05,
       "unit": "新台幣／美元",
       "change7d": -0.16,
       "series": [
@@ -3300,10 +3300,10 @@
         33.016,
         33.078,
         33.054,
-        33.051
+        33.05
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-28 21:42（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-28 23:27（台北時間）。"
     }
   },
   "sectors": [
@@ -3355,7 +3355,7 @@
     "AI伺服器訂單成長，客製化晶片與MLCC擴產持續推升半導體需求。",
     "台股外資補倉，顯示資金對台灣科技股仍具信心。"
   ],
-  "market_updated_at": "2026-12-28 21:42",
+  "market_updated_at": "2026-12-28 23:27",
   "overview_updated_at": "2026-12-28 22:37",
   "morning_report": {
     "date": "2026-12-28",
@@ -3452,7 +3452,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-28 21:42",
+    "updated_at": "2026-12-28 23:27",
     "date": "2026-12-28",
     "prev_days": 5,
     "history": [
@@ -3940,9 +3940,9 @@
     "verdict": "資金由半導體、金融保險、塑膠流出，轉向其他電子、電子通路、光電；其他電子成交占比升至 6.86%，較前5日平均增加 2.28 個百分點。",
     "source_label": "證交所類股成交量值（12/28 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-28 21:42",
+  "sector_rotation_updated_at": "2026-12-28 23:27",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-28 21:42",
+    "updated_at": "2026-12-28 23:27",
     "source_label": "12/28 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4067,7 +4067,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-28 21:42",
+  "tw_turnover_updated_at": "2026-12-28 23:27",
   "seen_events": [
     {
       "id": "rss-9c717b80bffc",
@@ -4659,26 +4659,50 @@
     },
     {
       "id": "rss-4307b4735b7d",
-      "k": "BiyaPay美股觀察Anthropic創上市新",
-      "t": "BiyaPay美股觀察｜Anthropic創上市新高，AI美股還有那些值得關注的機會？",
+      "k": "Anthropic創上市新高AI美股機會多",
+      "t": "Anthropic創上市新高 AI美股機會多",
       "d": "2026-12-28"
     },
     {
       "id": "rss-ff11fab3f28c",
-      "k": "高盛2027年美國經濟十大判斷AI通膨壓力消退聯",
-      "t": "高盛2027年美國經濟十大判斷：AI通膨壓力消退、聯準會11月轉向降息、衰退風險升至20%",
+      "k": "AI通膨消退聯準會降息美經濟衰退風險升",
+      "t": "AI通膨消退聯準會降息 美經濟衰退風險升",
       "d": "2026-12-28"
     },
     {
       "id": "rss-21e5415bc1cc",
-      "k": "今年昇騰晶片出貨突破100萬顆華為全年營收將破1",
-      "t": "今年昇騰晶片出貨突破100萬顆！華為全年營收將破1兆人民幣創新高 | 中央社 | 新聞",
+      "k": "昇騰晶片出貨破100萬顆華為營收破1兆",
+      "t": "昇騰晶片出貨破100萬顆 華為營收破1兆",
       "d": "2026-12-28"
     },
     {
       "id": "rss-3704e69bafe4",
-      "k": "成交量狂增300外資砸15億搶進這檔傳產股爆量稱",
-      "t": "成交量狂增300％、外資砸15億搶進！「這檔傳產股」爆量稱冠 12檔權值股迎作帳行情",
+      "k": "外資狂砸15億傳產股爆量",
+      "t": "外資狂砸15億傳產股爆量",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-613aef8b9842",
+      "k": "美空襲古巴加劇地緣緊張全球股市重挫晶片禁令添憂",
+      "t": "美空襲古巴加劇地緣緊張 全球股市重挫晶片禁令添憂",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-ff1aaaa395b2",
+      "k": "目標價290元AI伺服器大廠EPS上看24元一線",
+      "t": "目標價290元！「AI伺服器大廠」EPS上看24元 一線CSP追加訂單帶動出貨大增",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-54f6b4bc2259",
+      "k": "AI晶片龍頭Nvidia遇上地緣風暴財報黑箱20",
+      "t": "AI晶片龍頭Nvidia遇上「地緣風暴＋財報黑箱」：2027年前景從20兆美金夢到72%慘賠全看這五大變數",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-ptt-0afd9a26f939",
+      "k": "AI真能讓人過得更好微軟執行長納德拉發長文坦言時",
+      "t": "AI 真能讓人過得更好？微軟執行長納德拉發長文坦言「時常懷疑」",
       "d": "2026-12-28"
     },
     {
