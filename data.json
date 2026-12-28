@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 07:30",
+  "updated_at": "2026-12-28 08:03",
   "range": {
     "start": "2026/12/24",
     "end": "2026/12/28"
@@ -14,6 +14,69 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-ptt-97e1d619172a",
+      "date": "2026-12-28",
+      "time": "07:19",
+      "added_at": "2026-12-28 08:03",
+      "title": "Anthropic購台日韓書籍當燃料曝光",
+      "summary": "美國AI科技巨頭Anthropic為訓練其大型語言模型，在全球秘密進行大量購買實體書的工作，跨海運送後，切下書頁逐一掃描，並將這些書全數銷毀。台日韓竟有850噸書籍被收購，其中台灣更佔了當中的66%。韓國出版文化協會近日將Anthropic這項「巴拿馬計畫」針對韓國書商的",
+      "rationale": "未經證實，書籍焚燒疑為訓練數據來源，可能引發出版業與出口管制關注，且涉及跨國書籍交易，存在政治與倫理風險。",
+      "category": "財報與資金流",
+      "score": -1.5,
+      "companies": [
+        "Anthropic"
+      ],
+      "source": "NOWnews",
+      "url": "https://www.nownews.com/news/6904097",
+      "ptt_push": "42",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-dec51cde1ee1",
+      "date": "2026-12-28",
+      "time": "07:06",
+      "added_at": "2026-12-28 08:03",
+      "title": "AI股獲華爾街35師全數喊買",
+      "summary": "這檔AI股獲華爾街看好 35名分析師全數喊買",
+      "rationale": "35名分析師全數推薦買入，顯示強烈買盤信心",
+      "category": "財報與資金流",
+      "score": 2.2,
+      "companies": [],
+      "source": "Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNVWRoUTRaODdPM25OSnFiTGdGZXhpNjJYTG5WdmRBeWlSRFNvUGJzdWJwSHliVWtpcG11UlJYRlRwRklZZFVFZm9Id1VOX2JzMTVIa0hpYmlyaE03MUx6bG4zZTd3MExjaHVDNlBMeHBTQjZjSmE4MllaQ3hUNVFxdlhGSl9ybTRzejNMOFRDcnFudlY4NXNzT1RWTWxhVktQemdCajRJb01oWjBGVkpTTE9MTU51MHJHWXQ1TnplYlVlZlNXbVliTVFQTm9MeWhxak44WmlzVjNCdHAzb1djck9WYlhmVEdQLUs5ZzMtTHA5dnUyUjRRVGg1X0hSZHN6ZDY4alRST0J0Vmd3SEU4QkdlRjhMdUFsZ1ZQV2IyR1ljeHUwUHc?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-197a13a9d93b",
+      "date": "2026-12-28",
+      "time": "07:35",
+      "added_at": "2026-12-28 08:03",
+      "title": "美股回歸正常收官",
+      "summary": "巴隆：市場回歸「正常」美股將圓滿收官",
+      "rationale": "無直接提及AI產業或相關股票，影響中性",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [],
+      "source": "世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fVTVfN0Fubm9EOVNfVEV3U0NLRURSblhid2N0U19QRWlFdVVKQTM5Rl9EUFFGUXJkcmNZdkRCV3AwcFBveUdWRmtpb0RPR041V295SXJCeTd2V3c0YXFxdTk1N3l5NzlidFowN0tsdzAyRmRhSUhkWVdFeU1MWEHSAWdBVV95cUxNX3pKTEh3X2cyRlcyX2xSd1R3TEE2QlVKUXExQ0RwcmR5UWFHRWpRdEpSanhfQjlJV0RFN0h6VEhzQW9GWk9Zd2EwRnBsSUh2R1Nfb2NxcjJyLUNHTUhxSm9Ic19sejRZ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-d32ef7bd00eb",
+      "date": "2026-12-28",
+      "time": "05:57",
+      "added_at": "2026-12-28 08:03",
+      "title": "華爾街看好雲端業者主導明年股市",
+      "summary": "忘了科技7雄 華爾街看好明年股市由超大型雲端業者占鰲頭",
+      "rationale": "超大型雲端業者為AI核心基礎設施，需求成長可望帶動AI產業發展",
+      "category": "其他",
+      "score": 0.8,
+      "companies": [],
+      "source": "Rti 中央廣播電臺",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BUHlXNkdpZXdJU1hXMG80c2NBVEFXdVp5UGppR2pYOS1NYmN3OWgzS1RBY0tuSEJnMWk4NWxWOTlFZTQ1U1llN1J2TG1jYVByRlVoMVhXZGE?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-ptt-709617baa305",
       "date": "2026-12-28",
@@ -33,21 +96,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-fb56bc02c04c",
-      "date": "2026-12-28",
-      "time": "06:54",
-      "added_at": "2026-12-28 07:30",
-      "title": "川普拒絕簽署晶片管制法案但放行部分項目",
-      "summary": "川普發長文：我不會簽署晶片管制法案 但會放行",
-      "rationale": "晶片法案放行部分項目，緩和管制壓力，未經證實具體影響",
-      "category": "重大政治人物與政策",
-      "score": 0.1,
-      "companies": [],
-      "source": "世界新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1HSEk4SzNsWkdPQVlBUWZhb3BSajIxV1dyV2NwVGhFeGVlWjJwMU0zVGNiNmdzRzhmVWgtWnBPdTZrb1pXOHBBeHB0c3RwcFFZcThFa25QSmQwTWthei1OM3hR0gFnQVVfeXFMT3RuTkZ1b1FkYnducEIxcHU5Rk1XbXNnaTE0U3ZiVkkzRU1hbWtlY1I2dDFsQWRIVWo3NnZ5bkw4dFlZeHpIVEVFS1hSOVpJdDNGQ2ptczJteW5IWUhmVEx3VlpiT29MTQ?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-72439307aa03",
       "date": "2026-12-28",
       "time": "06:55",
@@ -60,6 +108,21 @@
       "companies": [],
       "source": "上報Up Media",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ndnpRWmpuNk5EaDlYQ1ZqYnNTXzdoMTNfbi1XM1RST2t1cW9YcFZzUUxTa2YtT09MY3plV01hLWtEUjdNWDJWakpqQlZlelJHUUtnZ0hXTVQ4RVdrS1Y4aDEyNTBYb1U?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-fb56bc02c04c",
+      "date": "2026-12-28",
+      "time": "06:54",
+      "added_at": "2026-12-28 07:30",
+      "title": "川普拒絕簽署晶片管制法案但放行部分項目",
+      "summary": "川普發長文：我不會簽署晶片管制法案 但會放行",
+      "rationale": "晶片法案放行部分項目，緩和管制壓力，未經證實具體影響",
+      "category": "重大政治人物與政策",
+      "score": 0.1,
+      "companies": [],
+      "source": "世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1HSEk4SzNsWkdPQVlBUWZhb3BSajIxV1dyV2NwVGhFeGVlWjJwMU0zVGNiNmdzRzhmVWgtWnBPdTZrb1pXOHBBeHB0c3RwcFFZcThFa25QSmQwTWthei1OM3hR0gFnQVVfeXFMT3RuTkZ1b1FkYnducEIxcHU5Rk1XbXNnaTE0U3ZiVkkzRU1hbWtlY1I2dDFsQWRIVWo3NnZ5bkw4dFlZeHpIVEVFS1hSOVpJdDNGQ2ptczJteW5IWUhmVEx3VlpiT29MTQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -267,18 +330,18 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-d10aece45735",
-      "date": "2026-12-28",
-      "time": "00:28",
-      "added_at": "2026-12-28 01:16",
-      "title": "大摩2027年展望提出11大主題",
-      "summary": "大摩2027年底展望：11大主題與1個交易",
-      "rationale": "大摩展望包含AI主題，顯示產業長期看好，利多AI發展",
-      "category": "AI 資料中心建設",
+      "id": "rss-66d65d0e4ee0",
+      "date": "2026-12-27",
+      "time": "18:38",
+      "added_at": "2026-12-28 08:03",
+      "title": "川普願簽晶片法案 郭明錤析股市變數",
+      "summary": "川普願簽晶片法案 郭明錤分析股市2變數",
+      "rationale": "晶片法案可能促進AI產業投資，政策支持利多，未經證實",
+      "category": "重大政治人物與政策",
       "score": 0.8,
       "companies": [],
-      "source": "鉅聞天下",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5hcGZtWjhCMjNiTm8zRXFKbUYwbWZaMS00ZkR2V3YwQ0hPczB5SUNSdXpnNTM5SzU1MUNJaXR1WTNJR0hSMG1sVkNyak45UFlSYklfSm5zakZKT19uOEE?oc=5",
+      "source": "Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQYmdUVkFQNGZ0SGkxbjg3TnN2OGFvYngxVDRyX1JJdXZwMjJnR1pFb2VYVzFfaGxKMkZGbUNnY20zb2FGaEZvTklreHcwODV3WU5UQzREbWhrcHpoWF9EZ3hHUlpick9ZOWQ0dTlUdjU3VW9vei12T1pxTjk5bG92aGh5UzNCWGZrLXYwb3ZaRmE0c3NNOUdIakswQ0U0SjBndXFxNlNudnNBUG9Ccm5pQVdVZHZCYk0wWVY2OHVQc185Z1kxeEtzQkpkNVRMQWY2QldPUm1NX2RCcy0wT20zMGFCWFk5ekQtZncwemtBRHc1eG8tMDJabXpMNGFqTmNrUHIwN3VkS3MwR20xT2NJYkNuNzVmSEZVa0hLNE95c3o5QQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -417,21 +480,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-86ceddf65ab2",
-      "date": "2026-12-27",
-      "time": "10:44",
-      "added_at": "2026-12-28 03:54",
-      "title": "俄烏衝突升級軍用需求曝光",
-      "summary": "俄軍動用北韓飛彈轟基輔！澤倫斯基曝普丁盤算：根本不想讓人民喘息| 國際",
-      "rationale": "軍用需求曝光升高出口管制與政治壓力，屬利空",
-      "category": "重大政治人物與政策",
-      "score": -0.8,
-      "companies": [],
-      "source": "三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9nZzBMbHBVMzlfVUxoa3RSRHVTSlg1dHJkMDRwMEk0X0w2aWRDWUwwWklQNDhublBid2M1OUZqMktUUEJadFdVVg?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-f1d5770fbce8",
       "date": "2026-12-27",
       "time": "13:17",
@@ -459,36 +507,6 @@
       "companies": [],
       "source": "太報 TaiSounds",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Vd3dveHpvR0dmVUJONTRnbUNiNnNGZjU1OFdqdU4zVU1NZ21Va1JUY3kwUUlUR1BKcHZadXpoRl9mb2J5dG9uOGZzblpYdjRLZHhjc0V5cEdOR25X?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-233de3c6aa4f",
-      "date": "2026-12-27",
-      "time": "06:42",
-      "added_at": "2026-12-28 02:23",
-      "title": "台海軍備升級引發戰備壓力",
-      "summary": "台海若開戰…解放軍這款武器成攻台先鋒！外媒點出：共軍上岸最大考驗",
-      "rationale": "軍用需求曝光升高出口管制與政治壓力，屬利空",
-      "category": "重大政治人物與政策",
-      "score": -1.1,
-      "companies": [],
-      "source": "三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBBWnlwX0hEN25VdkQ1RXNrQldvUFluY2xQUFMxbUg3OENIalp1Y3RKMDhFU2YzSGdpcEI4alh6dEtEcHBVYVFKQdIBTEFVX3lxTE9lMVVYUG9aQzFSZzdzbFV3X2twWmpSNFNYcXFKSENNaFpzWTY1UW5rV29KVUt6REJSX3VpNHc3SEdWQzV3bGlrS0VmUmM?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-24bf25723f17",
-      "date": "2026-12-27",
-      "time": "02:39",
-      "added_at": "2026-12-28 02:23",
-      "title": "全球房價持續下跌影響經濟景氣",
-      "summary": "全球實際房價連續16個季度下跌，中國房價較2021年峰值跌26%",
-      "rationale": "房價下跌反映經濟疲弱，可能壓縮科技投資，屬利空",
-      "category": "重大政治人物與政策",
-      "score": -0.5,
-      "companies": [],
-      "source": "RFI",
-      "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQMjhLNTl3R3haYkxvU2oxWlNiSWFwM1FnaHNzTS1FZ1NRdWsyM2Z2eVktZDZuVXVjLUtsdUtpNkZNOVpvTWgwYWpWMUY0d1AyYnpYNGlMZkxvdExKZmxvT3BKWkZmUkljWEJrWFNVX2RMUUl4N2o4QnBXTjIxeFU0VGs5bDl6cHpISF9Bb3FmYndhbWJIaE9wSDk4MV95NXFQSWEtWWVDbGRWdHU1WHdWbDNvbEFTNmthenVfZXUycExwYUR4MEhsNlRxSUVQeHBlX0hodUxHWWhvYUh2UEJMZWtvQWRRZjFscUpqalFZV3dIQ081ODVydkF4UTBRdVJSNWZ4QzdrREk4RGhoQlRZWE1wbVhleFNXWHFmVkNZU3I1X056UUNvRzB3UHdNT19CV2hFS3JnTzlaUnFHYldfT1poMGtUTHNOcTA1YjB6N2E4YVprdWN5VDAydDVMTzY0VUlpVXBfbWtMS3ltdzg2a253dW1Jc2VtNER1cDhB?oc=5",
       "judged_by": "model"
     },
     {
@@ -552,21 +570,6 @@
       "companies": [],
       "source": "Yahoo新聞",
       "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNRG8zR1RBaE5oUXE5QWlQa2lab0VDYlpUTmhnbEllSGs2TjZIZGpoVDBrRFJUYnhvc1I4VGxIVVJ2WVIyRFJhUHdUTlZUYlFLRmxDVVVlb09GcUxHekdueEZ0MHhkX3djSUtvRG9OYWJtMXEwMEhsdUJzTDQ0c2d1YkRDd3l1THZtYjg0cFI1eDZjNlhHRjltZWtrajFTQzNMTDRlOU5jYWlaMllkY2x3RnNoVG8xUHYxYnVmUEMwUEtaSmlCZ1NvQjVPc01LZXRnYmJfUW1PTU5xZERhQklPM1c5dWN3YTZtY3RjOXdpdk52RmthOHJzTnA3aVJCSFprTEZIdm91MVFzdTBLTWhLNFZUMExucjRKSW1seFZYLWs3TDg0NndjZVZ5YjdhZk5KTFJHRXY2Qk5reU5DMlpOZk9fUDBHanV1N0haX1UtcjU1WFh2VGlFTm1NS1o3X0FJT0xyNEpQR3pzQ3BW?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-2a645f0e1333",
-      "date": "2026-12-27",
-      "time": "14:53",
-      "added_at": "2026-12-28 01:51",
-      "title": "幣安遭北韓入侵含高層電腦",
-      "summary": "幣安遭北韓駭客入侵5名員工電腦含2名高層 WSJ：與十月竊案分屬不同集團",
-      "rationale": "涉及金融安全，可能引發資安風險，未經證實",
-      "category": "重大政治人物與政策",
-      "score": -0.5,
-      "companies": [],
-      "source": "品傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Mc3p6ZmQtMGNLQi1peS1hdk5sV3IxMjg0cDhYMVJuWkY2dGdJLVhmRllCTWxqR25HTkF6VWltbDhzYkQyQ29rcmVMRDR1dFk?oc=5",
       "judged_by": "model"
     },
     {
@@ -4148,20 +4151,44 @@
     },
     {
       "id": "rss-ptt-709617baa305",
-      "k": "DeepSeek等中國AI加速轉向華為晶片減輕輝",
-      "t": "DeepSeek等中國AI加速轉向華為晶片　減輕輝達依賴",
+      "k": "中國AI轉向華為晶片減輕輝達依賴",
+      "t": "中國AI轉向華為晶片減輕輝達依賴",
       "d": "2026-12-28"
     },
     {
       "id": "rss-fb56bc02c04c",
-      "k": "川普發長文我不會簽署晶片管制法案但會放行",
-      "t": "川普發長文：我不會簽署晶片管制法案 但會放行",
+      "k": "川普拒絕簽署晶片管制法案但放行部分項目",
+      "t": "川普拒絕簽署晶片管制法案但放行部分項目",
       "d": "2026-12-28"
     },
     {
       "id": "rss-72439307aa03",
-      "k": "川普稱台灣不具主權是中國一部分警告晶片法案恐讓中",
-      "t": "川普稱台灣不具主權、是中國一部分 警告晶片法案恐讓中國攻台「不可避免」",
+      "k": "川普稱台灣屬中國警告晶片法案引發攻台風險",
+      "t": "川普稱台灣屬中國警告晶片法案引發攻台風險",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-ptt-97e1d619172a",
+      "k": "Anthropic把台日韓853噸書當燃料巴拿馬",
+      "t": "Anthropic把台日韓853噸書當燃料！「巴拿馬計畫」流程全曝光",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-dec51cde1ee1",
+      "k": "這檔AI股獲華爾街看好35名分析師全數喊買",
+      "t": "這檔AI股獲華爾街看好 35名分析師全數喊買",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-197a13a9d93b",
+      "k": "巴隆市場回歸正常美股將圓滿收官",
+      "t": "巴隆：市場回歸「正常」美股將圓滿收官",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-d32ef7bd00eb",
+      "k": "忘了科技7雄華爾街看好明年股市由超大型雲端業者占",
+      "t": "忘了科技7雄 華爾街看好明年股市由超大型雲端業者占鰲頭",
       "d": "2026-12-28"
     },
     {
@@ -4616,8 +4643,14 @@
     },
     {
       "id": "rss-82432514ae31",
-      "k": "聯儲局下週是否加息今晚2030美國8月CPI出爐",
-      "t": "聯儲局下週是否加息？今晚20:30美國8月CPI出爐！市場迎來「終極一戰」",
+      "k": "聯儲局加息與CPI數據引發市場焦慮",
+      "t": "聯儲局加息與CPI數據引發市場焦慮",
+      "d": "2026-12-27"
+    },
+    {
+      "id": "rss-66d65d0e4ee0",
+      "k": "川普願簽晶片法案郭明錤分析股市2變數",
+      "t": "川普願簽晶片法案 郭明錤分析股市2變數",
       "d": "2026-12-27"
     },
     {
