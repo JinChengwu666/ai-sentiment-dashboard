@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-28 14:23",
+  "updated_at": "2026-12-28 15:58",
   "range": {
     "start": "2026/12/24",
     "end": "2026/12/28"
   },
-  "headline": "台積電先進製程產能緊張帶動半導體利多，AI晶片管制議題持續影響市場情緒",
+  "headline": "台積電先進製程產能緊張，AI相關股受資金流動影響，市場呈現分化格局",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,101 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-cd3baa04bc73",
+      "date": "2026-12-28",
+      "time": "07:51",
+      "added_at": "2026-12-28 15:58",
+      "title": "國安基金擴大公股銀成本價放款",
+      "summary": "《金融》國安基金擴大 公股銀成本價放款",
+      "rationale": "政策支持科技產業融資，有助AI相關企業獲資，屬輕度利多",
+      "category": "各國金融體系",
+      "score": 0.3,
+      "companies": [],
+      "source": "富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc1NfYktLOEdFZzBTQ0NGMTYyelFsMGdRVWdLOVotbG83eTM4LTJ0NWJxT3V3TWtmd21Xa08wZkpTTUVrU05LeWs3NTQzdXByOVE0ekVjU1o0QjY2SWNVTWFMYkdoLTVyNERwY1U5SU4tc0lrYlNRTXBVQlhCcWdOM3F0azdBZXZL?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-b1e005817c58",
+      "date": "2026-12-28",
+      "time": "14:45",
+      "added_at": "2026-12-28 15:58",
+      "title": "台韓AI股投資人清倉致市場重挫",
+      "summary": "全球AI投資熱潮降溫，台股自10月以來重挫逾20%，韓股更從6月高點暴跌逾40%。美聯社訪問台、韓兩地投資人，發現有退休族投資慘賠四成，也有人索性出清所有AI股，直言年近70歲，等不起了。. 亞洲許多投資人拿辛苦攢下的老本押寶人工智慧（AI）前景，歷經今年股價劇烈震盪，如今開始為",
+      "rationale": "投資人清倉導致AI股重挫，反映資金流出與市場信心崩塌，屬重大利空",
+      "category": "財報與資金流",
+      "score": -1.5,
+      "companies": [],
+      "source": "聯合新聞網",
+      "url": "https://money.udn.com/money/story/5599/9966378",
+      "ptt_push": "19",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-7de82b134179",
+      "date": "2026-12-28",
+      "time": "15:52",
+      "added_at": "2026-12-28 15:57",
+      "title": "CES 2027 六大賽道台積電鴻海名單解析",
+      "summary": "CES 2027 概念股有哪些？六大核心賽道一次看，台積電、鴻海等台美股名單全解析｜股市話題｜豐雲學堂2026 年 12 月",
+      "rationale": "提及台積電、鴻海等AI相關企業，具概念性利多，但屬預測性內容",
+      "category": "財報與資金流",
+      "score": 0.5,
+      "companies": [
+        "台積電",
+        "永豐金",
+        "鴻海"
+      ],
+      "source": "永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMimgRBVV95cUxORGhHNFU3TUR4M1F2UlhoR21XNzV0V2Q3TXl6TGtMRzRtMFI2SUpkenJSNEJlVGpxMGp5dGc1c1l1bTVKWEE2SnprU2FCOWctWnJiZ0hjZjk4eHRHMWQtSDdaMkR4RUo0ZDQzdm0zTHR0TENPcUdRZ2NSR1FtUDFCZXhUdVFueTcwSmlvby1zSVJFRlhhT185VXlCanFRemVSM0MzNWZLSHRTVVB0TnJQN0RUUGo4RWd1Q3h1djhBOGEzYlhPeG8xWW9Zb1Q4UEpIdUI2QWpuSXA1NU1UUFphdzhSZVRHajY5VU9OU2lkcFBsd1k1R25RNy10RTZtNEhrdUd0cFpmTWlKbm5mSjBWbEh5T0FzUEo3R28zSFV5bHlwbnNhTVRKbkdQb1FzX0ZPZmdFX0o0RjdCT1huLWlIcjN2cXA2MF9DLVZtNFpLZ1ZzWVdadUprcVFmeFFaTXUzc0FKN19JOHBqdnpQM29WcUYtbUxUVkcxY1I4UHJjLW1VcFdwTkpDdTg1Z3lzMGVkcjFhaVNGZ3BlUTZJb1RhNV9saWtidjJISlMtYTN4UUgxZmVBTTZteUFtZUdYRGMxV0lCVG1wMWtRR0NpUVQzU2ZXR3RQMUtrSGFZMlBTN3k0TndLdlU4TjltdGVwX2FLc1J2TUdsci0zRXBJX2tGVTNDcjVmZUN6QV9QVGxPcHpLdUpua2M0N0VR?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-5696b4a8c77b",
+      "date": "2026-12-28",
+      "time": "14:06",
+      "added_at": "2026-12-28 15:57",
+      "title": "升息提振美元黃金走弱",
+      "summary": "隨著聯準會升息押注和美國殖利率堅挺提振美元，黃金走弱",
+      "rationale": "與AI產業無直接關聯，屬金融市場現象，無產業影響",
+      "category": "各國金融體系",
+      "score": 0.0,
+      "companies": [],
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZnNRUE9YcGpHSDQ2WHpNWXREb2phSGVjaldhb1JfSXhzTjZnOEJQOEVKYTE2ZHhvVkdoZm1OSjBVbk80RlFOWlVEUl9MMElzYnhzUENGMDU4UGlsTHJZTHMyNUlDZEZhZ3JqdVBSQ0tkTWZRV2tVRFpYaXVIdzZfaVFGMGFBMGxUOWZCUm0wUGlTN1ExcXk4d2s4WnZya0VZWGV3QzJFUFBXdTREUEh6RzRQSzRPWDh2WHhKc05TeC1xZ0xoVUs0bTdzc1diWHNCQ3A2VVhvUVI4VkN6N19mSFhOLUtZbkRxdWZQUldPWHdpUHIzcVE?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-c77564a7eb86",
+      "date": "2026-12-28",
+      "time": "09:04",
+      "added_at": "2026-12-28 15:57",
+      "title": "美AI晶片禁令引中報復疑慮",
+      "summary": "美AI晶片禁令引中報復疑慮 全球股市年終走勢轉趨震盪",
+      "rationale": "出口管制升級引發報復風險，增加產業地緣政治壓力與供應鏈不穩，屬利空",
+      "category": "重大政治人物與政策",
+      "score": -1.2,
+      "companies": [],
+      "source": "民視財經網",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83aDdPMTdqQVNrcnFCVm94NzZ4NGxCSm53T2trTEZWNkdVRjd5d1NMSXlKZDd6TGpHRmUxR0l3bkhYVVZ6SnFyQThabmVqR3B5SkZ0cjlRa0RKQVlmVEJpQjR5UXBHUQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-598976c4c1e6",
+      "date": "2026-12-28",
+      "time": "13:40",
+      "added_at": "2026-12-28 15:57",
+      "title": "AI技術推動中國微短劇產量暴增",
+      "summary": "AI技術重塑影音產業 中國微短劇產量暴增1600%",
+      "rationale": "AI技術應用於影音產業，顯示技術擴張，具潛在市場成長空間",
+      "category": "其他",
+      "score": 0.6,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5YMzh4ZVN0c2xNeThtQUVfbHEwbzRibnBlcERNdVZ3N09IdjUxQkY2UHBlRmlMSEJFajY4NmI0elN5a1YzMDdDTV9URjlHbE0?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-ptt-0088af6a85ff",
       "date": "2026-12-28",
@@ -28,51 +123,6 @@
       "source": "中央社",
       "url": "https://www.cna.com.tw/news/ait/202612280065.aspx",
       "ptt_push": "爆",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-bfc2799fdd75",
-      "date": "2026-12-28",
-      "time": "13:39",
-      "added_at": "2026-12-28 14:23",
-      "title": "川普稱晶片在中國（台灣）製造 台方重申主權",
-      "summary": "川普稱晶片在「中國（台灣）」製造 台外交部重申主權立場",
-      "rationale": "川普言論混淆主權，引發出口管制升級疑慮，未經證實",
-      "category": "重大政治人物與政策",
-      "score": -0.8,
-      "companies": [],
-      "source": "VOCO News",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DcTNESm1yS2g3MnFZT18xd25FRm13bmoyOGk1cFNveGM5TlFKYmppbUx2MzdneXRSTWxHcTVDeW5zMnF5QXRYcWEtM0NKcEJlUlBLMFlqeUk1M1A5ajlONFpSa09sbVN1SWJxQnp0cWwxT1BIbXM0?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-e60ae4130d0e",
-      "date": "2026-12-28",
-      "time": "13:47",
-      "added_at": "2026-12-28 14:23",
-      "title": "華爾街看好2027年AI雲端巨頭",
-      "summary": "七巨頭光環褪去，華爾街 2027 年看好「AI 超大規模雲端業者」 TechNews",
-      "rationale": "華爾街轉向看好AI超大規模雲端業者，顯示產業趨勢轉向，具利多影響",
-      "category": "財報與資金流",
-      "score": 0.8,
-      "companies": [],
-      "source": "TechNews 科技新報",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaDhsdzloN2Z4TDN6dkR1ZVZZdXo0d1ZvNDl6WWREbF9HNTVuZzhrd1BPbjlGM2JSQ1FaMVVOYlZ1dmsyOFRZSl9aczVtWmQ1a0d4VUdWNS1rOGZrWmZ5VnJ3NXZDTVdvSUdycnlvVF9pWDFVR2tMVkZjZlgwNTB2ME85aGt0bUxHM2dqWkpOc3JWNWc?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-72a29e1de794",
-      "date": "2026-12-28",
-      "time": "08:30",
-      "added_at": "2026-12-28 14:23",
-      "title": "台股盤前早報",
-      "summary": "📊 2026-12-28 台股盤前早報",
-      "rationale": "僅為盤前報道，無具體AI產業資訊",
-      "category": "財報與資金流",
-      "score": 0.0,
-      "companies": [],
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zd3dxYlZHZE9hNHpDRVl5bnFJZVlSNjhIRlNndW9oU1gybFVFZW91Z1E4YVByZVU2RjIyaV9CRnhGSHp5WkJCNHJsbTBxZnBhOFgtX1o0VlQydWJGT0HSAWNBVV95cUxOTjlDZjlPdWFnRUhsd3NaZXdyaGdCMmU2SVJpMlk4a0tia2p1cWVIY29LUGxTVmROOFFqcW8zOXJpdnAzSWV2LUVHZjNJZVRhclNldktBd2hEN184TmZsSWNRNDQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -106,6 +156,21 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-bfc2799fdd75",
+      "date": "2026-12-28",
+      "time": "13:39",
+      "added_at": "2026-12-28 14:23",
+      "title": "川普稱晶片在中國（台灣）製造 台方重申主權",
+      "summary": "川普稱晶片在「中國（台灣）」製造 台外交部重申主權立場",
+      "rationale": "川普言論混淆主權，引發出口管制升級疑慮，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -0.8,
+      "companies": [],
+      "source": "VOCO News",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DcTNESm1yS2g3MnFZT18xd25FRm13bmoyOGk1cFNveGM5TlFKYmppbUx2MzdneXRSTWxHcTVDeW5zMnF5QXRYcWEtM0NKcEJlUlBLMFlqeUk1M1A5ajlONFpSa09sbVN1SWJxQnp0cWwxT1BIbXM0?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-7ef6bc179107",
       "date": "2026-12-28",
       "time": "09:28",
@@ -118,6 +183,21 @@
       "companies": [],
       "source": "TechNews 科技新報",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VS0VJRnhvc0s3ZzR3bE5DcG9IVy1IcWgwN04zVUJoZzFEbmxHWWRsck1fNUltLXE4Yy1heHhyeTd2M1BJaUQ4SVJUWjJzaVBJZDNtUUU2RXdzMGJoc28wOWtWYnA?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-72a29e1de794",
+      "date": "2026-12-28",
+      "time": "08:30",
+      "added_at": "2026-12-28 14:23",
+      "title": "台股盤前早報",
+      "summary": "📊 2026-12-28 台股盤前早報",
+      "rationale": "僅為盤前報道，無具體AI產業資訊",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [],
+      "source": "vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zd3dxYlZHZE9hNHpDRVl5bnFJZVlSNjhIRlNndW9oU1gybFVFZW91Z1E4YVByZVU2RjIyaV9CRnhGSHp5WkJCNHJsbTBxZnBhOFgtX1o0VlQydWJGT0HSAWNBVV95cUxOTjlDZjlPdWFnRUhsd3NaZXdyaGdCMmU2SVJpMlk4a0tia2p1cWVIY29LUGxTVmROOFFqcW8zOXJpdnAzSWV2LUVHZjNJZVRhclNldktBd2hEN184TmZsSWNRNDQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -2112,21 +2192,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-6c53421af20f",
-      "date": "2026-12-25",
-      "time": "03:17",
-      "added_at": "2026-12-26 10:48",
-      "title": "位元迪爾股價暴漲12%，AI轉型與融資風險",
-      "summary": "位元迪爾（BTDR）股價暴漲近12%，高波動下AI轉型與融資風險成焦點",
-      "rationale": "股價暴漲反映市場對AI轉型樂觀，雖有融資風險，但整體為利多",
-      "category": "財報與資金流",
-      "score": 0.8,
-      "companies": [],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVnJaT3laSFRTaG5DSmRRSEYxRFEtdW42MFJ1VUhlTV9EWWF6Q1BuMzNjZUhzY0ZPV0ZxQURmRUNHdUZpa3RRX2prVUo0c29hMTg0NlZJWlhyUTF1S0ZyTUNHc1pPS3ZkLWpZdkp3QVA0T0dFMWRISURTQmFNdEF1aVZCTHNNb0hHSGdzSV9B?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-28761ec14971",
       "date": "2026-12-25",
       "time": "19:59",
@@ -2226,21 +2291,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-ec5637972a5c",
-      "date": "2026-12-25",
-      "time": "20:40",
-      "added_at": "2026-12-25 20:48",
-      "title": "俄版星鏈投入戰場 美提案封殺供應鏈",
-      "summary": "俄版星鏈系統投入侵烏戰場 美國會提案跨國封殺供應鏈 商傳媒",
-      "rationale": "軍用需求曝光升高出口管制與政治壓力，未經證實",
-      "category": "重大政治人物與政策",
-      "score": -1.5,
-      "companies": [],
-      "source": "SUN MEDIA",
-      "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNQllJcnJHWlpxdE9iVGlzUTNjaldGaE40MF9PU1BEM3BRNjd2cEh0TUh4VWJTTHFwR09ocHR0RG1PbFBXT0Qtc05raTlPNHlrNFUySHk2elcxQ1MwU3BGTXVtdzNwYWhnOXpEM3FCdjFoZ3QyOGU2ZVFiVzJCRzNMMlh3X1VtTDNxSWh4SEQyM0pwVlM2ck5IR2NPcTdXa01NZHJWZElvZXVlbHkwWjlvdEZaSW1mYzlxVnA1TW1PZUlxUkJyM2NpT0JKVzMybEVrSy1pdW9lR2ZnWXQyWHdwQVNuZ2h0angxRHduLTQ4ZlJ2SkJOT01QUXc3bzFabUdtbUt4b0FuNURFU2FwbEx5NDBOQVd3WWpOZUl4T3NtZDJHU0pNa1pQYVlPbGFzZXA3QV8tUDROMXYweHR6UGw1VEFxRXRVR3Y2Y0xqRkdGUDd4cUFaRWU5Zm9yNmk0Ul9ucWRJVUdjakVfMEZiMVVLRThrOHAtRkpjV3QxNUtaVFA2czUtU0Fz?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-f84953a9b5af",
       "date": "2026-12-25",
       "time": "13:20",
@@ -2286,22 +2336,6 @@
       ],
       "source": "TradingKey",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMjY3aFAtS2RfR2hsaFZWSWtmMVlHbDgybVJvMkhLWUQya25MT00wLWxIN2lzbWg2SXBxUGVZdkx1UFpqZmhvZHR1dlA0SHBGTUVTd3RXQjlHX05RQjF5REkzSjN0clR1U3F2UTNzRExiMFdqSldDaWdZQm5GbDBIN2UzZk1DYXh4dXZodWZxTXlrOVkyVHVlSGJTVU9pZ3g4blVtRjdkTjN2dWIxOXNtal9DQXd0Z2lucmJfVHFB?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ptt-09127e9dbb11",
-      "date": "2026-12-25",
-      "time": "17:42",
-      "added_at": "2026-12-25 18:26",
-      "title": "ASML爭取中國設備維修許可",
-      "summary": "美國國會近日壓倒性通過《2026年出口管制現代化法案》（ECMA），進一步收緊AI晶片相關設備對中國出口限制，荷蘭半導體設備大廠艾司摩爾（ASML）亦被納入管制範圍。知情人士透露，ASML正計劃遊說美國國會，要求調整法案執行方式，避免影響已經在中國部署的設備及後續維修服務。. E",
-      "rationale": "出口管制升級影響設備維修，加劇中國AI產業供應鏈斷裂，未經證實",
-      "category": "重大政治人物與政策",
-      "score": -1.1,
-      "companies": [],
-      "source": "工商時報",
-      "url": "https://www.ctee.com.tw/news/20261225700066-439901",
-      "ptt_push": "15",
       "judged_by": "model"
     },
     {
@@ -2491,21 +2525,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-7850a933583b",
-      "date": "2026-12-25",
-      "time": "08:33",
-      "added_at": "2026-12-25 09:10",
-      "title": "AI資料中心推升美電需求至3%",
-      "summary": "AI資料中心推升美國用電需求成長至3%，引爆電網投資潮",
-      "rationale": "AI資料中心大幅增加電力需求，刺激電網投資，反映產業擴張與基礎建設需求上升",
-      "category": "AI 資料中心建設",
-      "score": 1.5,
-      "companies": [],
-      "source": "BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BN0h4ajZncEhWV3c4dGQ4bFNQbXZXZUJxRHlQRWRPUGxVcTRCZnEzdzBBbVExeDNhV2pNcTBuSnA5czZmeGRqanZZQWl4cGFxa3NGQ1BpUzI4UXotaC1feDh4YzB1MFZ4d3lXdjJYaF9rMnNrbDVadU1n?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ptt-5487003f4ebc",
       "date": "2026-12-25",
       "time": "02:45",
@@ -2534,21 +2553,6 @@
       "companies": [],
       "source": "大公文匯網",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtUndSb2VCTFFOVEEtdjRSbS1aUHBRZnRxeWo3MjB6bXNDSzkwcjFLZDJaNGw4ajVEcjdWSi1xQXVrb1VBcENESzgxd2lhaHlTVFJwTDNXanJPZE9oN1ZoUXZIOVNjT2doaVQyWnRIajRseFZ6?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-dc75809d84b4",
-      "date": "2026-12-25",
-      "time": "03:52",
-      "added_at": "2026-12-25 04:38",
-      "title": "Bitdeer擴展德州AI基礎設施股價飆漲",
-      "summary": "【即時新聞】Bitdeer(BTDR)擴展德州AI基礎設施，股價飆漲逾11%甩開融資陰霾-川爺講美股",
-      "rationale": "擴展AI基礎設施且股價飆漲，顯示市場對其發展與需求認可，屬重大利多。",
-      "category": "財報與資金流",
-      "score": 1.5,
-      "companies": [],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZWNLREg5Smltc1ZkLUt0SXNYSFNfMUZGMlJrX2RXV1lDRi1ZSm9Yc0FkSm1zc25LWGc0bnJaYV9EN1A0NzZrSm50U0RwWjFEbFVlRWpKS3RtRjVxOUF5QW9FaG5OQV9mMXVMV3NDYmMzbVo3QjhVWks3TVk4bTM2WDJfNA?oc=5",
       "judged_by": "model"
     },
     {
@@ -3261,94 +3265,94 @@
   "stance": {
     "tw": {
       "label": "中性偏多",
-      "text": "台積電產能報價上漲反映需求強勁，但政治議題如晶片歸屬與管制引發市場不確定性，整體偏多但有制約。"
+      "text": "台積電產能報價上漲反映供應緊張，但政治與資金流動引發市場擔憂，整體仍具利多基礎。"
     },
     "us": {
       "label": "利多",
-      "text": "美對華晶片管制生效與AI技術布局強化，推動AI雲端與半導體需求，資金持續流入相關科技股。"
+      "text": "美國晶片管制政策加碼，強化對AI供應鏈的影響，推升半導體與資安投資需求。"
     }
   },
   "market": {
     "gold": {
-      "value": 3619.3,
+      "value": 3604.5,
       "unit": "美元／盎司",
-      "change7d": -0.46,
+      "change7d": -0.86,
       "series": [
         3635.9,
         3607.3,
         3618.6,
         3646.7,
-        3619.3
+        3604.5
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-28 14:23（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-28 15:58（台北時間）。"
     },
     "fx": {
-      "value": 33.03,
+      "value": 33.041,
       "unit": "新台幣／美元",
-      "change7d": -0.22,
+      "change7d": -0.19,
       "series": [
         33.104,
         33.016,
         33.078,
         33.054,
-        33.03
+        33.041
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-28 14:23（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-28 15:58（台北時間）。"
     }
   },
   "sectors": [
     {
       "name": "輝達",
       "stance": "偏多",
-      "text": "黃仁勳強調機器人與自駕AI，出貨受關注，雖HBM份額下降，但應用擴張帶動需求。"
+      "text": "黃仁勳宣佈布局機器人與自駕AI，強化長期技術優勢。"
     },
     {
       "name": "台積電",
       "stance": "偏多",
-      "text": "先進製程產能塞爆，報價上漲，AI供應鏈盡頭受關注，產能緊張帶動利多。"
+      "text": "先進製程產能塞爆，報價上漲反映市場對技術領導地位的信心。"
     },
     {
       "name": "聯發科／博通",
       "stance": "中性",
-      "text": "無直接事件支持，未見產能或財報動能，市場關注度有限。"
+      "text": "無直接事件支持，AI題材擴散但未見明確財報或政策動向。"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "偏多",
-      "text": "甲骨文優先投入AI，人力精簡與技術布局強化，符合AI長期趨勢。"
+      "text": "甲骨文精簡人力投入AI，顯示業務轉向與技術投入趨勢。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
-      "stance": "偏多",
-      "text": "台積電產能與AI應用擴張，資金持續流入相關科技基金，形成正向循環。"
+      "stance": "分化",
+      "text": "資金流動與政策風險導致部分資金撤出，但技術進展仍具潛力。"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性偏空",
-      "text": "無具體事件支持，微短劇與創投風暴未顯著帶動，資金動能不足。"
+      "text": "AI題材擴散與投資人清倉導致資金流出，缺乏明確成長支撐。"
     },
     {
       "name": "資安基金／ETF",
       "stance": "偏多",
-      "text": "AI網攻風險上升，資安監管與入侵事件增加，投資者積極配置資安資產。"
+      "text": "AI網攻風險上升，資安投資需求因實際事件受動力支持。"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "股債雙收環境穩息，但無重大事件驅動，資金動能有限。"
+      "text": "市場資金流入高股息類別，但無重大政策或財報驅動。"
     }
   ],
   "watchlist": [
-    "台積電先進製程產能持續緊張，報價上漲反映市場對AI供應鏈需求信心。",
-    "川普拒簽晶片法案引發對台海供應鏈的政策擔憂，需觀察後續實際影響。",
-    "輝達機器人與自駕AI布局擴張，可能帶動相關產業鏈投資。",
-    "AI網攻事件頻傳，資安基金配置需求上升，需留意實際風險與應對。",
-    "中國推動AI與6G自主，可能影響全球技術競爭格局，觀察對台影響。"
+    "台積電先進製程產能緊張，報價上漲反映供應鏈實際壓力。",
+    "美國晶片管制政策生效，引發中報復與台海供應鏈風險。",
+    "AI技術應用擴張，微短劇產量暴增但業者虧損，顯示商業化挑戰。",
+    "資安風險事件頻傳，投資人對AI網攻與個人資料外洩關注上升。",
+    "輝達機器人與自駕布局，可能引發半導體與AI應用新輪動能。"
   ],
-  "market_updated_at": "2026-12-28 14:23",
-  "overview_updated_at": "2026-12-28 14:31",
+  "market_updated_at": "2026-12-28 15:58",
+  "overview_updated_at": "2026-12-28 16:04",
   "morning_report": {
     "date": "2026-12-28",
     "updated_at": "2026-12-28 07:44",
@@ -3444,47 +3448,10 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-28 14:23",
-    "date": "2026-12-24",
+    "updated_at": "2026-12-28 15:58",
+    "date": "2026-12-28",
     "prev_days": 5,
     "history": [
-      {
-        "date": "2026-12-17",
-        "shares": {
-          "水泥": 0.09,
-          "食品": 0.193,
-          "塑膠": 2.523,
-          "紡織": 0.384,
-          "電機": 2.258,
-          "電器電纜": 0.1,
-          "化學": 0.179,
-          "生技醫療": 1.048,
-          "玻璃陶瓷": 0.48,
-          "造紙": 0.009,
-          "鋼鐵": 0.287,
-          "橡膠": 0.028,
-          "汽車": 0.175,
-          "半導體": 38.149,
-          "電腦週邊": 7.831,
-          "光電": 2.98,
-          "通信網路": 4.921,
-          "電子零組件": 23.374,
-          "電子通路": 1.707,
-          "資訊服務": 1.921,
-          "其他電子": 3.169,
-          "建材營造": 0.237,
-          "航運": 1.097,
-          "觀光餐旅": 0.015,
-          "金融保險": 4.015,
-          "貿易百貨": 0.234,
-          "油電燃氣": 0.257,
-          "其他": 0.437,
-          "綠能環保": 0.187,
-          "數位雲端": 1.539,
-          "運動休閒": 0.15,
-          "居家生活": 0.024
-        }
-      },
       {
         "date": "2026-12-18",
         "shares": {
@@ -3669,144 +3636,173 @@
           "運動休閒": 0.193,
           "居家生活": 0.029
         }
+      },
+      {
+        "date": "2026-12-28",
+        "shares": {
+          "水泥": 0.096,
+          "食品": 0.18,
+          "塑膠": 2.018,
+          "紡織": 0.295,
+          "電機": 4.459,
+          "電器電纜": 0.059,
+          "化學": 0.202,
+          "生技醫療": 1.983,
+          "玻璃陶瓷": 0.913,
+          "造紙": 0.007,
+          "鋼鐵": 0.288,
+          "橡膠": 0.176,
+          "汽車": 0.258,
+          "半導體": 29.311,
+          "電腦週邊": 8.613,
+          "光電": 3.899,
+          "通信網路": 7.509,
+          "電子零組件": 19.69,
+          "電子通路": 2.758,
+          "資訊服務": 0.855,
+          "其他電子": 6.861,
+          "建材營造": 0.335,
+          "航運": 1.233,
+          "觀光餐旅": 0.021,
+          "金融保險": 4.66,
+          "貿易百貨": 0.103,
+          "油電燃氣": 0.327,
+          "其他": 0.385,
+          "綠能環保": 0.232,
+          "數位雲端": 2.073,
+          "運動休閒": 0.17,
+          "居家生活": 0.033
+        }
       }
     ],
     "items": [
       {
-        "name": "通信網路",
-        "share": 8.23,
-        "avg_share": 6.93,
-        "delta_pp": 1.3,
-        "value_yi": 448.1,
-        "chg_pct": 1.52
-      },
-      {
-        "name": "生技醫療",
-        "share": 2.27,
-        "avg_share": 1.28,
-        "delta_pp": 0.99,
-        "value_yi": 123.2,
-        "chg_pct": 0.1
-      },
-      {
-        "name": "電子零組件",
-        "share": 20.47,
-        "avg_share": 19.65,
-        "delta_pp": 0.82,
-        "value_yi": 1112.2,
-        "chg_pct": 4.15
-      },
-      {
-        "name": "金融保險",
-        "share": 6.57,
-        "avg_share": 5.8,
-        "delta_pp": 0.77,
-        "value_yi": 356.9,
-        "chg_pct": 0.83
-      },
-      {
-        "name": "數位雲端",
-        "share": 1.99,
-        "avg_share": 1.26,
-        "delta_pp": 0.74,
-        "value_yi": 108.3,
-        "chg_pct": -0.21
-      },
-      {
-        "name": "電機",
-        "share": 4.76,
-        "avg_share": 4.13,
-        "delta_pp": 0.63,
-        "value_yi": 259.7,
-        "chg_pct": 1.89
+        "name": "其他電子",
+        "share": 6.86,
+        "avg_share": 4.58,
+        "delta_pp": 2.28,
+        "value_yi": 337.4,
+        "chg_pct": -0.61
       },
       {
         "name": "電子通路",
-        "share": 1.88,
-        "avg_share": 1.34,
-        "delta_pp": 0.54,
-        "value_yi": 102.2,
-        "chg_pct": 4.62
-      },
-      {
-        "name": "塑膠",
-        "share": 3.44,
-        "avg_share": 2.96,
-        "delta_pp": 0.48,
-        "value_yi": 187.0,
-        "chg_pct": 0.47
-      },
-      {
-        "name": "其他電子",
-        "share": 4.65,
-        "avg_share": 4.29,
-        "delta_pp": 0.36,
-        "value_yi": 252.6,
-        "chg_pct": 2.27
+        "share": 2.76,
+        "avg_share": 1.37,
+        "delta_pp": 1.39,
+        "value_yi": 135.6,
+        "chg_pct": 1.58
       },
       {
         "name": "光電",
-        "share": 2.97,
-        "avg_share": 2.82,
-        "delta_pp": 0.15,
-        "value_yi": 161.6,
-        "chg_pct": 0.21
+        "share": 3.9,
+        "avg_share": 2.81,
+        "delta_pp": 1.08,
+        "value_yi": 191.7,
+        "chg_pct": 0.97
       },
       {
-        "name": "油電燃氣",
-        "share": 0.61,
-        "avg_share": 0.46,
-        "delta_pp": 0.15,
-        "value_yi": 33.4,
-        "chg_pct": 1.96
+        "name": "數位雲端",
+        "share": 2.07,
+        "avg_share": 1.35,
+        "delta_pp": 0.72,
+        "value_yi": 101.9,
+        "chg_pct": -5.12
       },
       {
-        "name": "橡膠",
-        "share": 0.28,
-        "avg_share": 0.14,
-        "delta_pp": 0.14,
-        "value_yi": 15.2,
-        "chg_pct": 4.62
+        "name": "電子零組件",
+        "share": 19.69,
+        "avg_share": 19.07,
+        "delta_pp": 0.62,
+        "value_yi": 968.2,
+        "chg_pct": 0.27
       },
       {
-        "name": "水泥",
-        "share": 0.12,
-        "avg_share": 0.08,
-        "delta_pp": 0.04,
-        "value_yi": 6.7,
-        "chg_pct": 1.93
-      },
-      {
-        "name": "化學",
-        "share": 0.18,
-        "avg_share": 0.16,
-        "delta_pp": 0.02,
-        "value_yi": 10.5,
-        "chg_pct": 0.88
+        "name": "生技醫療",
+        "share": 1.98,
+        "avg_share": 1.53,
+        "delta_pp": 0.46,
+        "value_yi": 97.5,
+        "chg_pct": -1.74
       },
       {
         "name": "綠能環保",
-        "share": 0.17,
-        "avg_share": 0.15,
-        "delta_pp": 0.02,
-        "value_yi": 9.3,
-        "chg_pct": 0.72
-      },
-      {
-        "name": "運動休閒",
-        "share": 0.19,
-        "avg_share": 0.18,
-        "delta_pp": 0.02,
-        "value_yi": 10.5,
-        "chg_pct": 0.17
+        "share": 0.23,
+        "avg_share": 0.14,
+        "delta_pp": 0.09,
+        "value_yi": 11.4,
+        "chg_pct": 0.57
       },
       {
         "name": "紡織",
-        "share": 0.28,
-        "avg_share": 0.27,
+        "share": 0.29,
+        "avg_share": 0.25,
+        "delta_pp": 0.04,
+        "value_yi": 14.5,
+        "chg_pct": -0.99
+      },
+      {
+        "name": "化學",
+        "share": 0.2,
+        "avg_share": 0.16,
+        "delta_pp": 0.04,
+        "value_yi": 9.9,
+        "chg_pct": -1.13
+      },
+      {
+        "name": "鋼鐵",
+        "share": 0.29,
+        "avg_share": 0.25,
+        "delta_pp": 0.04,
+        "value_yi": 14.2,
+        "chg_pct": -0.75
+      },
+      {
+        "name": "汽車",
+        "share": 0.26,
+        "avg_share": 0.24,
+        "delta_pp": 0.02,
+        "value_yi": 12.7,
+        "chg_pct": -0.13
+      },
+      {
+        "name": "貿易百貨",
+        "share": 0.1,
+        "avg_share": 0.09,
+        "delta_pp": 0.02,
+        "value_yi": 5.1,
+        "chg_pct": -0.37
+      },
+      {
+        "name": "水泥",
+        "share": 0.1,
+        "avg_share": 0.09,
         "delta_pp": 0.01,
-        "value_yi": 15.4,
-        "chg_pct": 0.28
+        "value_yi": 4.7,
+        "chg_pct": -0.37
+      },
+      {
+        "name": "玻璃陶瓷",
+        "share": 0.91,
+        "avg_share": 0.9,
+        "delta_pp": 0.01,
+        "value_yi": 44.9,
+        "chg_pct": -0.55
+      },
+      {
+        "name": "觀光餐旅",
+        "share": 0.02,
+        "avg_share": 0.02,
+        "delta_pp": 0.01,
+        "value_yi": 1.0,
+        "chg_pct": -0.63
+      },
+      {
+        "name": "電器電纜",
+        "share": 0.06,
+        "avg_share": 0.06,
+        "delta_pp": 0.0,
+        "value_yi": 2.9,
+        "chg_pct": -1.68
       },
       {
         "name": "造紙",
@@ -3814,15 +3810,7 @@
         "avg_share": 0.01,
         "delta_pp": -0.0,
         "value_yi": 0.4,
-        "chg_pct": 0.56
-      },
-      {
-        "name": "觀光餐旅",
-        "share": 0.01,
-        "avg_share": 0.02,
-        "delta_pp": -0.0,
-        "value_yi": 0.8,
-        "chg_pct": 0.39
+        "chg_pct": -0.35
       },
       {
         "name": "居家生活",
@@ -3830,111 +3818,127 @@
         "avg_share": 0.03,
         "delta_pp": 0.0,
         "value_yi": 1.6,
-        "chg_pct": 1.79
+        "chg_pct": -0.95
       },
       {
         "name": "食品",
-        "share": 0.19,
+        "share": 0.18,
         "avg_share": 0.2,
-        "delta_pp": -0.01,
-        "value_yi": 10.4,
-        "chg_pct": 0.03
-      },
-      {
-        "name": "玻璃陶瓷",
-        "share": 0.82,
-        "avg_share": 0.83,
-        "delta_pp": -0.01,
-        "value_yi": 44.6,
-        "chg_pct": 0.04
-      },
-      {
-        "name": "鋼鐵",
-        "share": 0.24,
-        "avg_share": 0.26,
-        "delta_pp": -0.01,
-        "value_yi": 14.8,
-        "chg_pct": 0.13
-      },
-      {
-        "name": "電器電纜",
-        "share": 0.04,
-        "avg_share": 0.07,
         "delta_pp": -0.02,
-        "value_yi": 2.4,
-        "chg_pct": 0.81
+        "value_yi": 8.9,
+        "chg_pct": -0.13
       },
       {
-        "name": "貿易百貨",
-        "share": 0.08,
-        "avg_share": 0.12,
-        "delta_pp": -0.03,
-        "value_yi": 4.5,
-        "chg_pct": 0.67
+        "name": "橡膠",
+        "share": 0.18,
+        "avg_share": 0.2,
+        "delta_pp": -0.02,
+        "value_yi": 8.6,
+        "chg_pct": -3.64
       },
       {
-        "name": "汽車",
-        "share": 0.2,
-        "avg_share": 0.24,
-        "delta_pp": -0.04,
-        "value_yi": 10.8,
-        "chg_pct": 0.37
-      },
-      {
-        "name": "建材營造",
-        "share": 0.35,
-        "avg_share": 0.44,
-        "delta_pp": -0.09,
-        "value_yi": 19.1,
-        "chg_pct": 0.96
+        "name": "運動休閒",
+        "share": 0.17,
+        "avg_share": 0.19,
+        "delta_pp": -0.02,
+        "value_yi": 8.4,
+        "chg_pct": -0.56
       },
       {
         "name": "其他",
-        "share": 0.35,
-        "avg_share": 0.48,
-        "delta_pp": -0.13,
-        "value_yi": 18.8,
-        "chg_pct": 0.58
+        "share": 0.39,
+        "avg_share": 0.46,
+        "delta_pp": -0.08,
+        "value_yi": 18.9,
+        "chg_pct": -0.79
       },
       {
-        "name": "資訊服務",
-        "share": 1.4,
-        "avg_share": 1.6,
-        "delta_pp": -0.2,
-        "value_yi": 76.0,
-        "chg_pct": -1.48
+        "name": "通信網路",
+        "share": 7.51,
+        "avg_share": 7.59,
+        "delta_pp": -0.09,
+        "value_yi": 369.3,
+        "chg_pct": 0.14
       },
       {
         "name": "航運",
-        "share": 1.11,
+        "share": 1.23,
         "avg_share": 1.33,
-        "delta_pp": -0.21,
-        "value_yi": 60.5,
-        "chg_pct": null
+        "delta_pp": -0.1,
+        "value_yi": 60.6,
+        "chg_pct": -0.48
       },
       {
         "name": "電腦週邊",
-        "share": 8.41,
-        "avg_share": 8.63,
-        "delta_pp": -0.22,
-        "value_yi": 459.9,
-        "chg_pct": 3.5
+        "share": 8.61,
+        "avg_share": 8.75,
+        "delta_pp": -0.13,
+        "value_yi": 423.5,
+        "chg_pct": -0.12
+      },
+      {
+        "name": "建材營造",
+        "share": 0.34,
+        "avg_share": 0.46,
+        "delta_pp": -0.13,
+        "value_yi": 16.5,
+        "chg_pct": -0.83
+      },
+      {
+        "name": "電機",
+        "share": 4.46,
+        "avg_share": 4.63,
+        "delta_pp": -0.18,
+        "value_yi": 219.2,
+        "chg_pct": -1.37
+      },
+      {
+        "name": "油電燃氣",
+        "share": 0.33,
+        "avg_share": 0.53,
+        "delta_pp": -0.2,
+        "value_yi": 16.1,
+        "chg_pct": -3.66
+      },
+      {
+        "name": "資訊服務",
+        "share": 0.85,
+        "avg_share": 1.5,
+        "delta_pp": -0.64,
+        "value_yi": 42.1,
+        "chg_pct": -4.94
+      },
+      {
+        "name": "塑膠",
+        "share": 2.02,
+        "avg_share": 3.14,
+        "delta_pp": -1.12,
+        "value_yi": 99.2,
+        "chg_pct": -1.38
+      },
+      {
+        "name": "金融保險",
+        "share": 4.66,
+        "avg_share": 6.32,
+        "delta_pp": -1.66,
+        "value_yi": 229.2,
+        "chg_pct": -1.49
       },
       {
         "name": "半導體",
-        "share": 27.66,
-        "avg_share": 33.86,
-        "delta_pp": -6.2,
-        "value_yi": 1511.8,
-        "chg_pct": 2.17
+        "share": 29.31,
+        "avg_share": 31.76,
+        "delta_pp": -2.45,
+        "value_yi": 1441.3,
+        "chg_pct": -0.34
       }
     ],
-    "verdict": "資金由半導體、電腦週邊、航運流出，轉向通信網路、生技醫療、電子零組件；通信網路成交占比升至 8.23%，較前5日平均增加 1.3 個百分點。",
-    "source_label": "證交所類股成交量值（12/24 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
+    "verdict": "資金由半導體、金融保險、塑膠流出，轉向其他電子、電子通路、光電；其他電子成交占比升至 6.86%，較前5日平均增加 2.28 個百分點。",
+    "source_label": "證交所類股成交量值（12/28 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-28 14:23",
+  "sector_rotation_updated_at": "2026-12-28 15:58",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-28 14:23",
+    "updated_at": "2026-12-28 15:58",
     "source_label": "12/28 盤後成交金額排名（上市，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -3942,11 +3946,11 @@
         "name": "台積電",
         "market": "上市",
         "is_etf": false,
-        "value_yi": 376.1,
+        "value_yi": 391.0,
         "close": 2120.0,
         "change": 0.0,
         "chg_pct": 0.0,
-        "volume_lots": 17762,
+        "volume_lots": 18464,
         "industry": "半導體"
       },
       {
@@ -3954,11 +3958,11 @@
         "name": "聯發科",
         "market": "上市",
         "is_etf": false,
-        "value_yi": 184.8,
+        "value_yi": 197.5,
         "close": 3475.0,
         "change": -40.0,
         "chg_pct": -1.14,
-        "volume_lots": 5290,
+        "volume_lots": 5652,
         "industry": "半導體"
       },
       {
@@ -3966,35 +3970,47 @@
         "name": "盟立",
         "market": "上市",
         "is_etf": false,
-        "value_yi": 146.8,
+        "value_yi": 148.2,
         "close": 193.0,
         "change": 4.5,
         "chg_pct": 2.39,
-        "volume_lots": 74429,
+        "volume_lots": 75137,
         "industry": "其他電子"
-      },
-      {
-        "code": "3037",
-        "name": "欣興",
-        "market": "上市",
-        "is_etf": false,
-        "value_yi": 127.5,
-        "close": 553.0,
-        "change": -8.0,
-        "chg_pct": -1.43,
-        "volume_lots": 23078,
-        "industry": "電子零組件"
       },
       {
         "code": "3661",
         "name": "世芯-KY",
         "market": "上市",
         "is_etf": false,
-        "value_yi": 124.6,
+        "value_yi": 133.8,
         "close": 3810.0,
         "change": -315.0,
         "chg_pct": -7.64,
-        "volume_lots": 3201,
+        "volume_lots": 3438,
+        "industry": "半導體"
+      },
+      {
+        "code": "3037",
+        "name": "欣興",
+        "market": "上市",
+        "is_etf": false,
+        "value_yi": 129.2,
+        "close": 553.0,
+        "change": -8.0,
+        "chg_pct": -1.43,
+        "volume_lots": 23393,
+        "industry": "電子零組件"
+      },
+      {
+        "code": "3443",
+        "name": "創意",
+        "market": "上市",
+        "is_etf": false,
+        "value_yi": 106.9,
+        "close": 6025.0,
+        "change": -420.0,
+        "chg_pct": -6.52,
+        "volume_lots": 1729,
         "industry": "半導體"
       },
       {
@@ -4002,23 +4018,11 @@
         "name": "瑞昱",
         "market": "上市",
         "is_etf": false,
-        "value_yi": 102.9,
+        "value_yi": 105.5,
         "close": 890.0,
         "change": 60.0,
         "chg_pct": 7.23,
-        "volume_lots": 11722,
-        "industry": "半導體"
-      },
-      {
-        "code": "3443",
-        "name": "創意",
-        "market": "上市",
-        "is_etf": false,
-        "value_yi": 102.4,
-        "close": 6025.0,
-        "change": -420.0,
-        "chg_pct": -6.52,
-        "volume_lots": 1655,
+        "volume_lots": 12019,
         "industry": "半導體"
       },
       {
@@ -4026,40 +4030,40 @@
         "name": "奇鋐",
         "market": "上市",
         "is_etf": false,
-        "value_yi": 99.2,
+        "value_yi": 102.7,
         "close": 2435.0,
         "change": 110.0,
         "chg_pct": 4.73,
-        "volume_lots": 4166,
+        "volume_lots": 4310,
         "industry": "電腦及週邊設備"
-      },
-      {
-        "code": "2308",
-        "name": "台達電",
-        "market": "上市",
-        "is_etf": false,
-        "value_yi": 93.7,
-        "close": 1045.0,
-        "change": 10.0,
-        "chg_pct": 0.97,
-        "volume_lots": 9020,
-        "industry": "電子零組件"
       },
       {
         "code": "2383",
         "name": "台光電",
         "market": "上市",
         "is_etf": false,
-        "value_yi": 92.1,
+        "value_yi": 95.9,
         "close": 3185.0,
         "change": -65.0,
         "chg_pct": -2.0,
-        "volume_lots": 2922,
+        "volume_lots": 3043,
+        "industry": "電子零組件"
+      },
+      {
+        "code": "2308",
+        "name": "台達電",
+        "market": "上市",
+        "is_etf": false,
+        "value_yi": 95.8,
+        "close": 1045.0,
+        "change": 10.0,
+        "chg_pct": 0.97,
+        "volume_lots": 9218,
         "industry": "電子零組件"
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-28 14:23",
+  "tw_turnover_updated_at": "2026-12-28 15:58",
   "seen_events": [
     {
       "id": "rss-9c717b80bffc",
@@ -4411,14 +4415,14 @@
     },
     {
       "id": "rss-ptt-0088af6a85ff",
-      "k": "川崎重工社長人形機器人難取代專用設備量產效益有限",
-      "t": "川崎重工社長：人形機器人難取代專用設備量產效益有限",
+      "k": "川崎重工警示人形機器人量產效益有限",
+      "t": "川崎重工警示人形機器人量產效益有限",
       "d": "2026-12-28"
     },
     {
       "id": "rss-bfc2799fdd75",
-      "k": "川普稱晶片在中國台灣製造台外交部重申主權立場",
-      "t": "川普稱晶片在「中國（台灣）」製造 台外交部重申主權立場",
+      "k": "川普稱晶片在中國台灣製造台方重申主權",
+      "t": "川普稱晶片在中國（台灣）製造 台方重申主權",
       "d": "2026-12-28"
     },
     {
@@ -4429,26 +4433,62 @@
     },
     {
       "id": "rss-72a29e1de794",
-      "k": "20261228台股盤前早報",
-      "t": "📊 2026-12-28 台股盤前早報",
+      "k": "台股盤前早報",
+      "t": "台股盤前早報",
       "d": "2026-12-28"
     },
     {
       "id": "rss-677f5c3dafa1",
-      "k": "台股震盪收跌169點高低相差1012點法人齊聲A",
-      "t": "台股震盪收跌169點！高低相差1012點 法人齊聲AI題材擴散",
+      "k": "台股跌169點AI題材擴散",
+      "t": "台股跌169點 AI題材擴散",
       "d": "2026-12-28"
     },
     {
       "id": "rss-bbc91b4cace9",
-      "k": "川普喊台灣就是中國郭明錤曝3企圖轉移晶片焦點",
-      "t": "川普喊「台灣就是中國」！郭明錤曝3企圖　轉移晶片焦點",
+      "k": "川普稱台屬中郭明錤揭晶片策略",
+      "t": "川普稱台屬中 郭明錤揭晶片策略",
       "d": "2026-12-28"
     },
     {
       "id": "rss-7ef6bc179107",
-      "k": "AI駭客量子威脅雙重夾擊台股四大類20檔資安PQ",
-      "t": "AI 駭客、量子威脅雙重夾擊！台股四大類 20 檔資安 PQC 概念股一次看",
+      "k": "AI與量子威脅逼迫資安股擴增",
+      "t": "AI與量子威脅逼迫資安股擴增",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-cd3baa04bc73",
+      "k": "金融國安基金擴大公股銀成本價放款",
+      "t": "《金融》國安基金擴大 公股銀成本價放款",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-ptt-b1e005817c58",
+      "k": "AI致富夢碎美聯社曝台灣散戶清倉心聲",
+      "t": "AI 致富夢碎？美聯社曝台灣散戶清倉心聲",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-7de82b134179",
+      "k": "CES2027概念股有哪些六大核心賽道一次看台積",
+      "t": "CES 2027 概念股有哪些？六大核心賽道一次看，台積電、鴻海等台美股名單全解析｜股市話題｜豐雲學堂2026 年 12 月",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-5696b4a8c77b",
+      "k": "隨著聯準會升息押注和美國殖利率堅挺提振美元黃金走",
+      "t": "隨著聯準會升息押注和美國殖利率堅挺提振美元，黃金走弱",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-c77564a7eb86",
+      "k": "美AI晶片禁令引中報復疑慮全球股市年終走勢轉趨震",
+      "t": "美AI晶片禁令引中報復疑慮 全球股市年終走勢轉趨震盪",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-598976c4c1e6",
+      "k": "AI技術重塑影音產業中國微短劇產量暴增1600",
+      "t": "AI技術重塑影音產業 中國微短劇產量暴增1600%",
       "d": "2026-12-28"
     },
     {
