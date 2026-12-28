@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 17:57",
+  "updated_at": "2026-12-28 18:51",
   "range": {
     "start": "2026/12/24",
     "end": "2026/12/28"
@@ -15,34 +15,92 @@
   },
   "events": [
     {
-      "id": "rss-c93290f158f1",
+      "id": "rss-81ca27b687d6",
       "date": "2026-12-28",
-      "time": "16:07",
-      "added_at": "2026-12-28 17:57",
-      "title": "美軍空襲引發半導體科技戰風險",
-      "summary": "戰火燒在古巴，痛點卻在半導體？美軍空襲背後的「美中科技戰」與元月兩顆倒數地雷",
-      "rationale": "美中科技戰升級，引發半導體管制風險，屬利空",
+      "time": "18:00",
+      "added_at": "2026-12-28 18:51",
+      "title": "12/28國際晚報｜台海封鎖台灣天然氣僅撐11天恐波及半導體、川普稱美軍F-35空襲古巴投32枚炸彈、新千歲機場暴雪3900人過夜| 國際中心| 新聞",
+      "summary": "12/28國際晚報｜台海封鎖台灣天然氣僅撐11天恐波及半導體、川普稱美軍F-35空襲古巴投32枚炸彈、新千歲機場暴雪3900人過夜| 國際中心| 新聞",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
       "category": "重大政治人物與政策",
-      "score": -1.0,
+      "score": -1.4,
       "companies": [],
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WR2VZZzU2V0lMVERuTzc3aEVvVWR0RUNnVFdtSHotRWc4ZnhwSTNRb3RlcDBicmZlVUpkVzNGYmxEeUc4WDVKTzV1c29DTzMyRlVaUHpQWXpMZUNpWXfSAWNBVV95cUxPU2ZRTVlsRzRQQi0yQWt1dGlNNkRlbGFBeW1LUk9SeGNqNTNlZlFNSklyX1NKcWhnMkstRU40WWVxYlJMVWlydmo4amJ2cDFlSTRTeHQ0ZXhRU01wbUdVVl9rVFk?oc=5",
-      "judged_by": "model"
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5QTDlBWnVPZ2Jiejc3b3J6Z2hEN3lDcmNWMlBhSDEwSmRkVUpLY21nbnpjZkg5MkRVeHFoWlozdS1zWGJTLVFMVlhmZUlCdw?oc=5"
     },
     {
-      "id": "rss-a13d6160b8d2",
+      "id": "rss-18c8d775026a",
       "date": "2026-12-28",
-      "time": "11:29",
-      "added_at": "2026-12-28 17:57",
-      "title": "封關倒數內資力抗晶片管制",
-      "summary": "封關倒數4天能「衝4萬點」嗎？盤中震盪逾千點 1.3兆內資力抗晶片管制",
-      "rationale": "晶片管制風險升，市場憂慮資金動能受壓，屬利空",
-      "category": "各國金融體系",
-      "score": -0.8,
+      "time": "16:24",
+      "added_at": "2026-12-28 18:51",
+      "title": "華新科迎AI轉單潮 MLCC漲價、擴產成焦點",
+      "summary": "華新科迎AI轉單潮 MLCC漲價、擴產成焦點",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.7,
+      "companies": [
+        "華新科"
+      ],
+      "source": "Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQQjB2UmRhWUpmTEtJMHVONmlKNldvWFdEVU9DX2xZVmU2dTF0enliV2RjQmxHVDBNN0dOOWxQSEtGbVdMeDFoeHZFUkR4Sms4SE95LURLb2M0ejdKVS1JYm56NkFhWFV0ODBjU09udEhBdnN2SWhxcXdrNVE4Skl1SzJGWG1OSGZnRTY3OFNnNUFUUGJFcFVia1dTZ1hndVQtUlloY2JSQ214UGE4ZDVwZnBfdUY1cmwwRTN6dGxNVDJPU3hMQmF5WTFyU0FqUlVNX3hlRnh1elc0YzlaLUhrRm9MdHVVdUdhNnZEOTRVeGZYSWd6d3E1dVM5N3hURVZhNFVua0Z3?oc=5"
+    },
+    {
+      "id": "rss-9aae521ed5d6",
+      "date": "2026-12-28",
+      "time": "17:49",
+      "added_at": "2026-12-28 18:51",
+      "title": "7610 聯友金屬晶片管制法案受惠股多- 看板 Stock",
+      "summary": "7610 聯友金屬晶片管制法案受惠股多- 看板 Stock",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": -0.7,
       "companies": [],
-      "source": "三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAyYnUyWHhrcFgwYUF5ZmlIQkx4dlEyVHpBZUFDQnZCN1VXTm45Rlh6ekF1NWRtUkMxM2JWNFVXTjhTQzMtQXk2eDk0TQ?oc=5",
-      "judged_by": "model"
+      "source": "ptt.cc",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8yMElSWERyOHNlNGxYcjRBbW1VYzNhTktRZEpLdW1RaGwwT1BWLUNjcFBIbHlpRjVybHlSUlF0RmlXdDNvemNRU0ItU05TNTB6SzNzcWhEOGhzQUdleVlMUldB?oc=5"
+    },
+    {
+      "id": "rss-1fd4b84e3aea",
+      "date": "2026-12-28",
+      "time": "18:07",
+      "added_at": "2026-12-28 18:51",
+      "title": "家登11月營收創新高 明年先進封裝訂單放量",
+      "summary": "家登11月營收創新高 明年先進封裝訂單放量",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 1.4,
+      "companies": [
+        "家登"
+      ],
+      "source": "Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQc0dKNVoxUGY3dUVWa3J0MmF6ZThfbmlVbnYtbmJnblpSa0YzNUhXdTI0NEVLbjdfamNza2xlSFppeFJ6dDIyOVg2TkFueWdKYnRZMWhxal8zYWF1bkhXckVLLU5rSXR3TkZOeHhWR2ktaGJsSkI2V2lfM3RsVHgxdmZKd18ydjBEbjZXek8tYklZZ0o1cHRFVHdHNVd6R2FVZHhuN1BpS2wtcU16NXF3Mm10TTBKa241Zkphd3RIbEdOdjFMWWVYTzJTc2JiSGc0MG81dDNKbXVEMU1KZ3Q0dnRlWGFMUDJMMnhrNVp4LU1CcGZ4ME9GRjNndy0zMlUyT00yUTRhWjlSVmZJSTNhSWk2d016NHEzV3pTX3ZMTjVrZFVEbDNsVEFVdHdGaGc?oc=5"
+    },
+    {
+      "id": "rss-97196346fcb0",
+      "date": "2026-12-28",
+      "time": "10:25",
+      "added_at": "2026-12-28 18:51",
+      "title": "川普關稅吸金有副作用！歐洲築貿易高牆恐擋美企海外財路| 全球財經| 全球",
+      "summary": "川普關稅吸金有副作用！歐洲築貿易高牆恐擋美企海外財路| 全球財經| 全球",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "聯合新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZamtqMXVueEpqS0hBdGFQbGFodzc4VDluejdkQ1Qwd0NHaUFrSzZFVS1qbklyUVMwVkYzaC1VSlpRWGx2Q1FKbksxcFQxVHhm?oc=5"
+    },
+    {
+      "id": "rss-29c0b3d4daf3",
+      "date": "2026-12-28",
+      "time": "07:53",
+      "added_at": "2026-12-28 18:51",
+      "title": "台股封關倒數1／台股跌25％、融資大減34％！專家揭反彈3關卡 趁機淘汰「做夢股」",
+      "summary": "台股封關倒數1／台股跌25％、融資大減34％！專家揭反彈3關卡 趁機淘汰「做夢股」",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [],
+      "source": "LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYUg3aFpYQ2xGdUtodDJFX3JFMGhXTGdQSGVBaHZIeUYyY2RBTzk0eXplQVB0Z3UzQ1RiU1hZTHc2MmRTbEUzdmp6Z0dnTEpNWnY2ZUZCSGs1MWloWHBTUE5vT2hzMzE3ZV8wbUxaSW5xQWR3bXB4cmNUWVl2ZDJyTw?oc=5"
     },
     {
       "id": "rss-e98f0462a5f6",
@@ -62,18 +120,48 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-912282305595",
+      "id": "rss-c93290f158f1",
       "date": "2026-12-28",
-      "time": "16:08",
+      "time": "16:07",
       "added_at": "2026-12-28 17:57",
-      "title": "股市債市台股週報",
-      "summary": "【街口投信】股市及債市、台股週報",
-      "rationale": "無產業具體資訊，屬中性報導",
-      "category": "各國金融體系",
-      "score": 0.0,
+      "title": "美軍空襲引發半導體科技戰風險",
+      "summary": "戰火燒在古巴，痛點卻在半導體？美軍空襲背後的「美中科技戰」與元月兩顆倒數地雷",
+      "rationale": "美中科技戰升級，引發半導體管制風險，屬利空",
+      "category": "重大政治人物與政策",
+      "score": -1.0,
       "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE04bk1GTWlLdTBXeGoxVG90NUJWdUUya2xaNUZQelM2TXg2THZUeEdvQ0VFUjNpOXo3enQ1SmZWTWx0Z3NIWXBIQ2xlRll3VkU?oc=5",
+      "source": "vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WR2VZZzU2V0lMVERuTzc3aEVvVWR0RUNnVFdtSHotRWc4ZnhwSTNRb3RlcDBicmZlVUpkVzNGYmxEeUc4WDVKTzV1c29DTzMyRlVaUHpQWXpMZUNpWXfSAWNBVV95cUxPU2ZRTVlsRzRQQi0yQWt1dGlNNkRlbGFBeW1LUk9SeGNqNTNlZlFNSklyX1NKcWhnMkstRU40WWVxYlJMVWlydmo4amJ2cDFlSTRTeHQ0ZXhRU01wbUdVVl9rVFk?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-896099e80929",
+      "date": "2026-12-28",
+      "time": "08:00",
+      "added_at": "2026-12-28 17:57",
+      "title": "川普不簽出口新法引科技業擔憂",
+      "summary": "川普不簽也不否決：美國晶片出口新法，為何讓全球科技業繃緊神經？",
+      "rationale": "出口管制升級未經證實，可能加劇國際科技業壓力",
+      "category": "重大政治人物與政策",
+      "score": -1.5,
+      "companies": [],
+      "source": "vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ENzhhVGdVMWNPQkRPNWNuUEFvVWNGaWRzM2luZ2FuMm15WnFxZlZaSVNoelJRWGN6cC1OX1J1M3dITDJsdklMaTZnZTBLWENNNjE3NnFQRzMyWTJWU0HSAWNBVV95cUxNeE0yOEpSTjZkZUNrMVJNQU5zMEFCbnRTMGEtYjJCU3plNGFFTVI3ZHZaMXFieXRzLVJTVFF4MzR0TEUzTzdwZ1BFazV3RzdKTFV6dHJRamRXNUw1MFQtVDZyN0E?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-a13d6160b8d2",
+      "date": "2026-12-28",
+      "time": "11:29",
+      "added_at": "2026-12-28 17:57",
+      "title": "封關倒數內資力抗晶片管制",
+      "summary": "封關倒數4天能「衝4萬點」嗎？盤中震盪逾千點 1.3兆內資力抗晶片管制",
+      "rationale": "晶片管制風險升，市場憂慮資金動能受壓，屬利空",
+      "category": "各國金融體系",
+      "score": -0.8,
+      "companies": [],
+      "source": "三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAyYnUyWHhrcFgwYUF5ZmlIQkx4dlEyVHpBZUFDQnZCN1VXTm45Rlh6ekF1NWRtUkMxM2JWNFVXTjhTQzMtQXk2eDk0TQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -107,18 +195,18 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-896099e80929",
+      "id": "rss-912282305595",
       "date": "2026-12-28",
-      "time": "08:00",
+      "time": "16:08",
       "added_at": "2026-12-28 17:57",
-      "title": "川普不簽出口新法引科技業擔憂",
-      "summary": "川普不簽也不否決：美國晶片出口新法，為何讓全球科技業繃緊神經？",
-      "rationale": "出口管制升級未經證實，可能加劇國際科技業壓力",
-      "category": "重大政治人物與政策",
-      "score": -1.5,
+      "title": "股市債市台股週報",
+      "summary": "【街口投信】股市及債市、台股週報",
+      "rationale": "無產業具體資訊，屬中性報導",
+      "category": "各國金融體系",
+      "score": 0.0,
       "companies": [],
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ENzhhVGdVMWNPQkRPNWNuUEFvVWNGaWRzM2luZ2FuMm15WnFxZlZaSVNoelJRWGN6cC1OX1J1M3dITDJsdklMaTZnZTBLWENNNjE3NnFQRzMyWTJWU0HSAWNBVV95cUxNeE0yOEpSTjZkZUNrMVJNQU5zMEFCbnRTMGEtYjJCU3plNGFFTVI3ZHZaMXFieXRzLVJTVFF4MzR0TEUzTzdwZ1BFazV3RzdKTFV6dHJRamRXNUw1MFQtVDZyN0E?oc=5",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE04bk1GTWlLdTBXeGoxVG90NUJWdUUya2xaNUZQelM2TXg2THZUeEdvQ0VFUjNpOXo3enQ1SmZWTWx0Z3NIWXBIQ2xlRll3VkU?oc=5",
       "judged_by": "model"
     },
     {
@@ -540,21 +628,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-286b367a4b81",
-      "date": "2026-12-28",
-      "time": "11:48",
-      "added_at": "2026-12-28 12:11",
-      "title": "AI博士生以人機協作描繪新竹百景",
-      "summary": "亞大AI博士生以人機協作描繪新竹百景 勇奪青年城市徵圖競賽第1名",
-      "rationale": "應用層面展示AI技術落地，但無產業擴張或訂單訊號",
-      "category": "其他",
-      "score": 0.1,
-      "companies": [],
-      "source": "PChome Online 新聞",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNWVPMTRZNHV1MkhSc25kdnhZZmZwOFdaV1dBZjVfYm5KNGQyaEdreDZsc2huYjRhOGw2em5IclJ4NHBndk5hQkRTaWRsUURMaFhmbUx4T1RIcHRtV2Rockg2U2hnTER5TElrMVVIZnBRV01QRVd2dlJpVHRPQ3czRk8xay0?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ptt-e0d92d800dca",
       "date": "2026-12-28",
       "time": "09:03",
@@ -647,21 +720,6 @@
       "companies": [],
       "source": "優分析 UAnalyze",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45Tkp1bjh4OVFoTnNzNWtKQ1JQbHo2amdQV2o5cXV2QkgyU09HZ215NXNQVmlQOHZ6UC1kX04zTFBkdjU2MUo5WFc2bk5XaDVPTFY4WDJR?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-1346967c3133",
-      "date": "2026-12-28",
-      "time": "10:32",
-      "added_at": "2026-12-28 11:11",
-      "title": "川普拒簽晶片新法仍上路台股反應",
-      "summary": "工程師拆解｜川普拒簽卻不否決，晶片新法照樣上路，台股怎麼看？",
-      "rationale": "法規上路未變，影響有限，屬微幅利多",
-      "category": "重大政治人物與政策",
-      "score": 0.1,
-      "companies": [],
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aS1cwT183OGtpcVVRRUQwVTgxZ0dDd2cxekVTTDZiTGZXS1g2NEtQUjBVdnBsNkpESF9qbXBteGdNQWJ3YzhaSlI3VzNObFA5VXdHVFhnV2NMX2VlOXfSAWNBVV95cUxOVnp4UW01NTg3MWJqdWFBbVg2T2gyOUR5MkZTdnN2S1ZkamhRSGdhb05zcXRvd3V6LWRBTEJCdkx6WTZpZWp4UVJZZHpnd3ZFVzBwWTBSbHJxSU1pUHl2TmgzLW8?oc=5",
       "judged_by": "model"
     },
     {
@@ -1855,21 +1913,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-cba763618d49",
-      "date": "2026-12-26",
-      "time": "09:15",
-      "added_at": "2026-12-27 00:44",
-      "title": "Fed升息買債影響股市利多疑問",
-      "summary": "Fed 一邊升息、一邊買美債：年底這筆錢，能當成股市利多嗎？",
-      "rationale": "升息與買債政策衝突，對AI股影響不明，無實質產業連結",
-      "category": "各國金融體系",
-      "score": 0.0,
-      "companies": [],
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NNFF1Y0IwQmE3eDlNNWk1WmlmTFA1N0U4LWF2NVJYQms3QUFrMFBpdVNOOUtQMThOMHM2NlpRWUJRYnBtbG5LeVR2bm9xRW5Ddmk2TzBSM3dYdGM0eXfSAWNBVV95cUxOOWRjT25hQzI4cEhzNkoxSTE0VHd2SnMzUV9US1FrMmlwbHYyLTI1VEhZM21yc1lxejFPM3FmZFpoMjZhNi1aZ3JaMG5qb1hrR09BbUJLOVpJSFV2Tk1vbnZPdG8?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ptt-510676cb48fa",
       "date": "2026-12-26",
       "time": "23:24",
@@ -2166,21 +2209,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-37784ccafbca",
-      "date": "2026-12-26",
-      "time": "00:42",
-      "added_at": "2026-12-26 06:55",
-      "title": "AI資安攻擊成2027最大威脅擔憂度55%",
-      "summary": "華爾街示警AI資安攻擊成2027年最大威脅 擔憂度飆升至55% 商傳媒",
-      "rationale": "AI資安攻擊威脅升級，引發產業安全憂慮，未經證實",
-      "category": "重大政治人物與政策",
-      "score": -1.2,
-      "companies": [],
-      "source": "SUN MEDIA",
-      "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxPNWRlcTRWajJFTG44eEJmZFhkS0VqanJCa0ZtcVlKT0h3RHU2Z0tXcWI2WFMtZTh4VnJJWnpVcUxvdWg2ZzN4UEJ0TS1KVHduZ2VxR2Njb1lXS3djbHdsMHZRN2NDS3RLUGJ1c2k3U1lCaS1CREY3Y2hYU1k0dER5MHVObDJmUU02bGJPZHVNcWlMaEg1UU5ZNWJSdGpIMXdrUkd4Y2VVQzBFVlA4QjVzb3Bmd0J4aFZ0YXFPV3NaZU9GNllhVUJxWDJ4ekVXLW1odjdmSmtNdE1Bc0JxNDFKXzJpX1BPM0pub1JuSDdmSURnN1piNm02NjdCdV9KLWpIU2pza2NYUGxaR2JJSi1SOUZaM2dkUXZWRDc0ZnBVN0k3SzZwM0VJODFTQ3QtVlQtN3pPNWF0VEdNdEU3aVFWdEJJekxxRlJldW80R3hPVDg2Zmp6emlLa0N5R2IzaldNVmFaRjRQQlczaUQyeFE?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ad2a858632ab",
       "date": "2026-12-26",
       "time": "06:05",
@@ -2257,24 +2285,6 @@
       "companies": [],
       "source": "堅料網",
       "url": "https://news.google.com/rss/articles/CBMiigRBVV95cUxPVHdXSTdXX21walVQa0ZzQkR5UWYtVFpiOUJ0bTc0QVpuMjZpdlROUzBCMnhJSnNUQWZSLXIxN1BRdEhmVGxqQV9BMFlrN2RTbzlMblpxcVNoVUhELUpPR1hSSVg1NnRHc01vLW5zZnJhUDI2bmNnQkVUN2dRSEVXQ19PbFVyQlNxN3BJMGVldjlHSUg1N3V4dDItSmFkZndZOHQ0NHpfQzE4ZU5wNVctY2tqZ3lpc3pIR0g1SzN4dG0tVEZMUHBIcFUzVXA0RlY1NlpvR3ZMdk1oR2I4UFc0bFFuZlNFVlRHaDIwNTFlSC1vNjlPUXp3dUxHYWZQR0VuM2lDeFdoWUswYVN3NFBjUmxhUnl2OTAzSHhqUHNjM2VUUFZQd1lya0FBa2cxVHE0UmN1TE54TmljQm42eEUtZ1ZSUlpPY0dqSm5TVl9HdUIzeVBxd2N6cC1BNG9qOUJHRHd5Mks4enVWWFNoOE5Kd2t2aDhjUXhjNDNzelBZMkZtYUs1TE1CeTVqaDdjN1VuY05RWTdib1A4aW83cG0taTdqR3Bpd2hnVFNlTnphV0U2aXZoei1Mc2lVcWEzajZTY3gwVk5aWXkzQTdyeVQ2T183ajN1R3NYa0lTMFNHbm53ajNqSzBSb3JDdVZTYVpJblp0Ui03OTZ2WkdMR1ZIMWNLdWZTdWppemc?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ptt-d82fa8bdb576",
-      "date": "2026-12-25",
-      "time": "03:58",
-      "added_at": "2026-12-26 00:43",
-      "title": "美擬納入外國電網設備國安審查",
-      "summary": "美中貿易戰休兵，科技角力未歇。美國能源部23日端出規則草案，擬將外國製變壓器、逆變器等電網設備納入國安審查，劍指中俄。市場看好，華城（1519）、士電、台達電等台廠可望迎來轉單商機。. 這份草案旨在落實美國總統川普8月26日簽署的緊急行政命令，凡在該日後啟動的外國電網設備交易，一",
-      "rationale": "電網設備審查可能引發出口管制升級，增加供應鏈風險，未經證實",
-      "category": "AI 資料中心建設",
-      "score": -0.8,
-      "companies": [
-        "台達電"
-      ],
-      "source": "聯合新聞網",
-      "url": "https://money.udn.com/money/story/5612/9961297",
-      "ptt_push": "4",
       "judged_by": "model"
     },
     {
@@ -3091,21 +3101,6 @@
       ],
       "source": "华尔街日报中文网",
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNVVhqMUwtNDVSZDhMYlk1M3BmWExMaGxLOW9nRFhzSGxvU1B3bUE3d0hiZ04yUW53aGl0VVJOekdmWlNUQnpHeERDWmZhRlFxU0p3VXJac3F1bTJJalpzR3NvcnVLNHZLVTVGM0lWXy1fM0RoN1FKM0xBVTdXMms0ZG5nbG5jM3pBSGlHczIzeVpXWWZKdWRxN2VkUVNTUkNXQjVmUm5mUDZ5dEVLVmM0SnVEVFdlWGF0eUhONVFYd3pNSl9NdTYzcmw4LXhObFZCczNIYkphODk4ZExtSU93WGs0cEpzYjhBZWJCdGUtRDZnbDg?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-7b553ed3fe8b",
-      "date": "2026-12-24",
-      "time": "10:10",
-      "added_at": "2026-12-24 10:24",
-      "title": "ASML擬游說修改晶片設備管制",
-      "summary": "據報ASML(ASML.US)擬游說美國會修改晶片製造設備管制法案執行機制",
-      "rationale": "未經證實，可能加劇出口管制與政治壓力，利空AI產業供應鏈",
-      "category": "重大政治人物與政策",
-      "score": -1.1,
-      "companies": [],
-      "source": "AASTOCKS.com",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVjhSTDRSbGNLOWJaYlpIUmpGN3NoNjg5eFZWeUc0YWlZOWlDQ0o4X1R2d0phYUR2LXNUSnZHNjFrN0ludDg2aF95dGJKZHFpYkJKQ1RHZjRiUnF4NVQwOGNQTHR0Ti1HclBvVFNTLUZvdnRYTTNvOEtVeWIzQUlyYUpTYkhTOV9HTWtj?oc=5",
       "judged_by": "model"
     },
     {
@@ -4527,44 +4522,80 @@
     },
     {
       "id": "rss-c93290f158f1",
-      "k": "戰火燒在古巴痛點卻在半導體美軍空襲背後的美中科技",
-      "t": "戰火燒在古巴，痛點卻在半導體？美軍空襲背後的「美中科技戰」與元月兩顆倒數地雷",
+      "k": "美軍空襲引發半導體科技戰風險",
+      "t": "美軍空襲引發半導體科技戰風險",
       "d": "2026-12-28"
     },
     {
       "id": "rss-a13d6160b8d2",
-      "k": "封關倒數4天能衝4萬點嗎盤中震盪逾千點13兆內資",
-      "t": "封關倒數4天能「衝4萬點」嗎？盤中震盪逾千點 1.3兆內資力抗晶片管制",
+      "k": "封關倒數內資力抗晶片管制",
+      "t": "封關倒數內資力抗晶片管制",
       "d": "2026-12-28"
     },
     {
       "id": "rss-e98f0462a5f6",
-      "k": "輝達CPO與VeraRubin量產光網路AI運算",
-      "t": "輝達CPO與Vera Rubin量產｜光網路、AI運算及實際出貨",
+      "k": "輝達CPO與VeraRubin量產實際出貨",
+      "t": "輝達CPO與Vera Rubin量產實際出貨",
       "d": "2026-12-28"
     },
     {
       "id": "rss-912282305595",
-      "k": "街口投信股市及債市台股週報",
-      "t": "【街口投信】股市及債市、台股週報",
+      "k": "股市債市台股週報",
+      "t": "股市債市台股週報",
       "d": "2026-12-28"
     },
     {
       "id": "rss-7f494c012675",
-      "k": "VeraRubin與客製化晶片帶動台灣AI伺服器",
-      "t": "Vera Rubin與客製化晶片 帶動台灣AI伺服器大廠2027年成長",
+      "k": "客製化晶片帶動AI伺服器2027成長",
+      "t": "客製化晶片帶動AI伺服器2027成長",
       "d": "2026-12-28"
     },
     {
       "id": "rss-a8bea76a1113",
-      "k": "即時新聞和大受惠機器人題材攻上漲停台股震盪下殺逾",
-      "t": "【即時新聞】和大受惠機器人題材攻上漲停！台股震盪下殺逾800點逆勢突圍",
+      "k": "機器人題材攻上漲停逆勢上漲",
+      "t": "機器人題材攻上漲停逆勢上漲",
       "d": "2026-12-28"
     },
     {
       "id": "rss-896099e80929",
-      "k": "川普不簽也不否決美國晶片出口新法為何讓全球科技業",
-      "t": "川普不簽也不否決：美國晶片出口新法，為何讓全球科技業繃緊神經？",
+      "k": "川普不簽出口新法引科技業擔憂",
+      "t": "川普不簽出口新法引科技業擔憂",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-81ca27b687d6",
+      "k": "1228國際晚報台海封鎖台灣天然氣僅撐11天恐波",
+      "t": "12/28國際晚報｜台海封鎖台灣天然氣僅撐11天恐波及半導體、川普稱美軍F-35空襲古巴投32枚炸彈、新千歲機場暴雪3900人過夜| 國際中心| 新聞",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-18c8d775026a",
+      "k": "華新科迎AI轉單潮MLCC漲價擴產成焦點",
+      "t": "華新科迎AI轉單潮 MLCC漲價、擴產成焦點",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-9aae521ed5d6",
+      "k": "7610聯友金屬晶片管制法案受惠股多看板Stoc",
+      "t": "7610 聯友金屬晶片管制法案受惠股多- 看板 Stock",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-1fd4b84e3aea",
+      "k": "家登11月營收創新高明年先進封裝訂單放量",
+      "t": "家登11月營收創新高 明年先進封裝訂單放量",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-97196346fcb0",
+      "k": "川普關稅吸金有副作用歐洲築貿易高牆恐擋美企海外財",
+      "t": "川普關稅吸金有副作用！歐洲築貿易高牆恐擋美企海外財路| 全球財經| 全球",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-29c0b3d4daf3",
+      "k": "台股封關倒數1台股跌25融資大減34專家揭反彈3",
+      "t": "台股封關倒數1／台股跌25％、融資大減34％！專家揭反彈3關卡 趁機淘汰「做夢股」",
       "d": "2026-12-28"
     },
     {
