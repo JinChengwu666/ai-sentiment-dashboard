@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 03:36",
+  "updated_at": "2026-12-29 04:19",
   "range": {
     "start": "2026/12/25",
     "end": "2026/12/29"
@@ -14,6 +14,39 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-5280efef2838",
+      "date": "2026-12-29",
+      "time": "03:53",
+      "added_at": "2026-12-29 04:19",
+      "title": "輝達技術推升主權AI 2027科技趨勢",
+      "summary": "【即時新聞】輝達(NVDA)技術推升主權AI，研調曝2027科技業趨勢與微軟等巨頭商機-川爺講美股",
+      "rationale": "輝達技術推動主權AI發展，反映產業關鍵技術進展，利多AI生態",
+      "category": "重大政治人物與政策",
+      "score": 1.5,
+      "companies": [
+        "輝達",
+        "微軟"
+      ],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYUVLdGJESmk0MV90SlBPbWVRQkpJRkI3azZUZUtFT2pMOEJ1Y0llcUFSSUdQdGxyb2w1NWlwN1lMRDl2UHFnaTdDSDJaTy1BdThOUWtvSnZuSkRtZERucjNqR21OcWJ1Qmk4RFQ2TGRpeWloMk1uUmZpUmNFdFRxeGoxUQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-eecbb997cf79",
+      "date": "2026-12-29",
+      "time": "03:12",
+      "added_at": "2026-12-29 04:19",
+      "title": "iPhone 20週年大改版 AI資安威脅成焦點",
+      "summary": "2027科技前瞻 iPhone迎20週年大改版與AI資安威脅成焦點",
+      "rationale": "AI資安威脅暴露安全風險，可能引發出口管制與政策壓力，未經證實",
+      "category": "其他",
+      "score": -0.8,
+      "companies": [],
+      "source": "LIFE 生活網",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNLUNUVi0tY1NVUVh6NGtIUFgwV0J2bDRWWkpxaUFZblRGN21rZXlzZEpaUkptc2NWY0xSNlV0aFphem5meU5JQ3RnZjN2clhjcUt0d294eGl1VC02ZU03bi1rMXcyell0OEI2Vlc2OE11X2FkZlJzUE95dUZ3clVBZU9nVnB4dExieDRVaFBCTUtWSGwzY2pBRnhlYzRpMnhaaEtUa2ZmeHR6dDlrWnQ2UG1MZV8xTWhkRVczWVYtdjhDREh6aGtqWklOVDVfNTdHcXJaZHVMb3VPZlBTN0Zkbldzb0RfQzdtS3BPWDY2MC1qY3RzNndoN3VkOERrdmRWWDYwRFNHUUtPdTV0M3dZ?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-870361d495ca",
       "date": "2026-12-29",
@@ -32,18 +65,18 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-7f6eaddaae87",
+      "id": "rss-875a56f4e12a",
       "date": "2026-12-28",
-      "time": "16:24",
+      "time": "00:14",
       "added_at": "2026-12-29 03:36",
-      "title": "台股量縮收跌外資僅加碼14億",
-      "summary": "台股量縮至5,290億、收跌170點 外資「連3買」僅加碼14.66億",
-      "rationale": "量縮且收跌，外資加碼有限，顯示市場信心不足",
-      "category": "財報與資金流",
-      "score": -0.5,
+      "title": "美官員接管AI產業因失控走私",
+      "summary": "【2026-12-28】《商傳媒｜AI產業一週大事》失控與走私引爆美官方全面接管",
+      "rationale": "美官方全面接管引發出口管制升級與政治壓力，未經證實。",
+      "category": "其他",
+      "score": -1.5,
       "companies": [],
-      "source": "LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbHNJMzdpbU5CT1lrUFhzM0pPV2o3UFFlSzl6M2QzOVVJclM0dnVzMnlFY1ExQnF3aGhQR0tZMkI1UVhtWlk3cFpYWE5wR0hOVG8yR1Z2WVJyY3JvWW5Ld251RjFNOFdMd3Nhd1JKOUNZVEQ3eHhhNWpNcEVGNDl5eA?oc=5",
+      "source": "PChome Online 新聞",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNenRxc0hjSDlYSnk2NFNuZGl1X1BHTm4teVN6ZzlNS1o1STVRUDZyQWhRR0VJMVpxTjlxSnJpLTR6dDBnRTZaMUhSMFVaN0NZb0Y1NHdkQ2ZrY195bU94enREWldxYUNnbUs5SW1VanEtNjdrVGw1RDQ0N3o3U29kWE5DRlFVWHZ6aDBTUg?oc=5",
       "judged_by": "model"
     },
     {
@@ -62,6 +95,21 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-7f6eaddaae87",
+      "date": "2026-12-28",
+      "time": "16:24",
+      "added_at": "2026-12-29 03:36",
+      "title": "台股量縮收跌外資僅加碼14億",
+      "summary": "台股量縮至5,290億、收跌170點 外資「連3買」僅加碼14.66億",
+      "rationale": "量縮且收跌，外資加碼有限，顯示市場信心不足",
+      "category": "財報與資金流",
+      "score": -0.5,
+      "companies": [],
+      "source": "LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbHNJMzdpbU5CT1lrUFhzM0pPV2o3UFFlSzl6M2QzOVVJclM0dnVzMnlFY1ExQnF3aGhQR0tZMkI1UVhtWlk3cFpYWE5wR0hOVG8yR1Z2WVJyY3JvWW5Ld251RjFNOFdMd3Nhd1JKOUNZVEQ3eHhhNWpNcEVGNDl5eA?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-40ded53b692d",
       "date": "2026-12-28",
       "time": "15:05",
@@ -74,21 +122,6 @@
       "companies": [],
       "source": "UDN",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBIa1ZWUnBReDY5TDlaQVhNdTRxRU9oVkRuVm5oYnFJME5ONEtYRkcxLTFpZm92a2ZJWmU5eG9YQ1RPWjJqZ2d2QVdtZE52S25f0gFWQVVfeXFMTmRHc3E0WWp5RnJqY0pVUk9kdUhQQUYwcW1Ga3ZHbEZEQW5qdnJyQU1VQ0pFb3ZtTU1nQ0p5YnRCVVFDLWpscnhHUnhIV3IxQXhhRTRYOEE?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-875a56f4e12a",
-      "date": "2026-12-28",
-      "time": "00:14",
-      "added_at": "2026-12-29 03:36",
-      "title": "美官員接管AI產業因失控走私",
-      "summary": "【2026-12-28】《商傳媒｜AI產業一週大事》失控與走私引爆美官方全面接管",
-      "rationale": "美官方全面接管引發出口管制升級與政治壓力，未經證實。",
-      "category": "其他",
-      "score": -1.5,
-      "companies": [],
-      "source": "PChome Online 新聞",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNenRxc0hjSDlYSnk2NFNuZGl1X1BHTm4teVN6ZzlNS1o1STVRUDZyQWhRR0VJMVpxTjlxSnJpLTR6dDBnRTZaMUhSMFVaN0NZb0Y1NHdkQ2ZrY195bU94enREWldxYUNnbUs5SW1VanEtNjdrVGw1RDQ0N3o3U29kWE5DRlFVWHZ6aDBTUg?oc=5",
       "judged_by": "model"
     },
     {
@@ -509,36 +542,6 @@
       "companies": [],
       "source": "vocus.cc",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yX2ZPOEZZRy11VUtPaDNuTlBBR2FreVJWR2ptSHhMazNfcF9UcTdhWHBoZk15YXBNLVFOWW5jUTlsakZSWnVudkoxM0pBeGFPek91QWNyeHRDZGwwZXfSAWNBVV95cUxQT3pvVTVTdERjVmEzb0RGV2RPVG1DYXpzV0hWS0tGREV2dW82NzN1LVBQNnRyVEcybnhRVWxCNW9IeEhhbjhxdEFaUVBQcnpuVWg2blpZS0szQlZrY3Zad1NCcFU?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-fa71a0dd1c24",
-      "date": "2026-12-28",
-      "time": "20:30",
-      "added_at": "2026-12-29 00:21",
-      "title": "聯準會會議紀錄與美國市場統計",
-      "summary": "聯準會會議紀錄、失業救濟申請與美國市場：2026年最後一週 - 新聞與統計",
-      "rationale": "美國經濟數據影響全球資金流向，間接影響AI產業投資",
-      "category": "統計數據",
-      "score": 0.1,
-      "companies": [],
-      "source": "IndexBox",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUG5BYmp4SDZqT3BIQ3U1aTdmOFRRaDR1MGl5dHJGZTZkcVh4QTJtcUJMMGNYOGRMdmhUNzYxSXVTR216eVJ3M1NiM2oySFFaYnZPTl9abUk0a2RoeGJPS0Rkb29peU82bEZCWWNPV2poSTVzM0U2LVhLUFRGTmZobFo3NjI4QXJoTzhhV3NQa3lNT2ot?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-c8db137009b9",
-      "date": "2026-12-28",
-      "time": "08:02",
-      "added_at": "2026-12-29 00:21",
-      "title": "馬斯克AI資料中心電力瓶頸成新關卡",
-      "summary": "馬斯克砸重本蓋AI資料中心「電力」成新瓶頸 凱基00430A鎖定AI生態鏈源頭 | 觀傳媒",
-      "rationale": "電力瓶頸限制AI資料中心擴張，未經證實",
-      "category": "AI 資料中心建設",
-      "score": 0.1,
-      "companies": [],
-      "source": "LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RaTJwRW5aSkRYQ3V3ZDAyX1ltb2NGYnhTSEJtQzJacVVWUHkySmxoRzNKVnhsV2xwWFQ5VHlyUHFnY1dTSXVoYlVpcl8yOXBMNGN5VFhB?oc=5",
       "judged_by": "model"
     },
     {
@@ -3226,32 +3229,32 @@
   },
   "market": {
     "gold": {
-      "value": 3599.0,
+      "value": 3603.6,
       "unit": "美元／盎司",
-      "change7d": -1.01,
+      "change7d": -0.89,
       "series": [
         3635.9,
         3607.3,
         3618.6,
         3646.7,
-        3599.0
+        3603.6
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-29 02:51（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-29 04:19（台北時間）。"
     },
     "fx": {
-      "value": 33.051,
+      "value": 33.053,
       "unit": "新台幣／美元",
-      "change7d": -0.16,
+      "change7d": -0.15,
       "series": [
         33.104,
         33.016,
         33.078,
         33.054,
-        33.051
+        33.053
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-29 02:51（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-29 04:19（台北時間）。"
     }
   },
   "sectors": [
@@ -3303,7 +3306,7 @@
     "外資掃貨台股ETF，反映資金配置轉向台灣科技。",
     "矽光子技術受美國管制，台廠擴產受制於外部規範。"
   ],
-  "market_updated_at": "2026-12-29 02:51",
+  "market_updated_at": "2026-12-29 04:19",
   "overview_updated_at": "2026-12-29 03:39",
   "morning_report": {
     "date": "2026-12-28",
@@ -3400,7 +3403,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-29 02:51",
+    "updated_at": "2026-12-29 04:19",
     "date": "2026-12-28",
     "prev_days": 5,
     "history": [
@@ -3888,9 +3891,9 @@
     "verdict": "資金由半導體、金融保險、塑膠流出，轉向其他電子、電子通路、光電；其他電子成交占比升至 6.86%，較前5日平均增加 2.28 個百分點。",
     "source_label": "證交所類股成交量值（12/28 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-29 02:51",
+  "sector_rotation_updated_at": "2026-12-29 04:19",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-29 02:51",
+    "updated_at": "2026-12-29 04:19",
     "source_label": "12/28 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4015,7 +4018,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-29 02:51",
+  "tw_turnover_updated_at": "2026-12-29 04:19",
   "seen_events": [
     {
       "id": "rss-870361d495ca",
@@ -4027,6 +4030,18 @@
       "id": "rss-bd13cf06e62f",
       "k": "全球經濟指標",
       "t": "全球經濟指標",
+      "d": "2026-12-29"
+    },
+    {
+      "id": "rss-5280efef2838",
+      "k": "即時新聞輝達NVDA技術推升主權AI研調曝202",
+      "t": "【即時新聞】輝達(NVDA)技術推升主權AI，研調曝2027科技業趨勢與微軟等巨頭商機-川爺講美股",
+      "d": "2026-12-29"
+    },
+    {
+      "id": "rss-eecbb997cf79",
+      "k": "2027科技前瞻iPhone迎20週年大改版與A",
+      "t": "2027科技前瞻 iPhone迎20週年大改版與AI資安威脅成焦點",
       "d": "2026-12-29"
     },
     {
@@ -4907,26 +4922,26 @@
     },
     {
       "id": "rss-7f6eaddaae87",
-      "k": "台股量縮至5290億收跌170點外資連3買僅加碼",
-      "t": "台股量縮至5,290億、收跌170點 外資「連3買」僅加碼14.66億",
+      "k": "台股量縮收跌外資僅加碼14億",
+      "t": "台股量縮收跌外資僅加碼14億",
       "d": "2026-12-28"
     },
     {
       "id": "rss-e1bfcd1a3371",
-      "k": "要嘛畢業要嘛套牢成交量急凍台股V轉收黑丟3萬8Y",
-      "t": "「要嘛畢業，要嘛套牢」成交量急凍！台股V轉收黑丟3萬8｜Yahoo財經掃描",
+      "k": "台股成交量急凍收黑失3萬8",
+      "t": "台股成交量急凍收黑失3萬8",
       "d": "2026-12-28"
     },
     {
       "id": "rss-40ded53b692d",
-      "k": "台股快要沒人玩量能再探低三大法人買超26億元",
-      "t": "台股快要沒人玩？量能再探低 三大法人買超26億元",
+      "k": "台股量能探低三大法人買超26億",
+      "t": "台股量能探低三大法人買超26億",
       "d": "2026-12-28"
     },
     {
       "id": "rss-875a56f4e12a",
-      "k": "20261228商傳媒AI產業一週大事失控與走私",
-      "t": "【2026-12-28】《商傳媒｜AI產業一週大事》失控與走私引爆美官方全面接管",
+      "k": "美官員接管AI產業因失控走私",
+      "t": "美官員接管AI產業因失控走私",
       "d": "2026-12-28"
     },
     {
