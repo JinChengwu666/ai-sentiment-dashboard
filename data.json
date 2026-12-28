@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-29 01:15",
+  "updated_at": "2026-12-29 02:02",
   "range": {
     "start": "2026/12/25",
     "end": "2026/12/29"
   },
-  "headline": "地緣衝擊與AI財報雙重影響市場，科技股受資金流動與政策風險拉動",
+  "headline": "地緣衝擊與AI財報雙重影響，半導體鏈動能強但政策風險上升",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,21 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-bd13cf06e62f",
+      "date": "2026-12-29",
+      "time": "00:00",
+      "added_at": "2026-12-29 02:01",
+      "title": "全球經濟指標變動",
+      "summary": "全球經濟指標",
+      "rationale": "經濟指標變動可能影響AI產業資金流向，但資訊不足，未經證實",
+      "category": "統計數據",
+      "score": 0.1,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MWDczb0VIbE5YVlR6aDRlcDBqNlhFWUNZVndjczlpX2xNUmt3WTVsQXhEbmFEUGVGVUR4YjNLUTdlUUl4a3ZmTnNRWk1hSjFf?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-870361d495ca",
       "date": "2026-12-29",
@@ -29,6 +44,146 @@
       ],
       "source": "Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxNUU1IN0NZa2trYlEzWnV4UkMyZUd4N1AtQkp6RnBUVlVmN0p6NWQySllna0ZlWVMyU0gzb0g1ai1mVXpNMU11dFZYQXhGNmE3MFBQOEhaMjVXbllYTEkzTWRyZ3NjTTBfTVA0bklYTkpYZl84U3BrSHQ1TG9GUmVQMVZvX3g5aDRXTEVYbVBoQjhMQ1J2d1V0eldsV0NReW9tY29waU5JeG9BZFVRZnF1OHpmRDZsTlR4amY0TjA0WG5SempIVUxNUlhBNzY3TlpNZUNqRmJBWTkzcWN6clpqNDFqeFVDX2lMbFZlaXdNTF9qdWVLdEotekJjSm1TUFVWQkZRcFZWNTNhUmV4d2pVTXhzV2ZkS1Q5ZEhlYkFjcDNrUjFOczZ2d2I0azZJaW5lTWxaa3NROFFBVDZoeWpmeE5VdFMwMHNrT243ZWZfbWpyZU1yVjExTE0zcFM4Zk1iRGIzTzJHSHFlbzlrMEpjNHViWVlfLXdfbzRRbmVod3ZxaXIyWlN2RlNLbk8zSzFtUDJJVHJvSFVsY3U2QU01MDB3?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-ad5da757461d",
+      "date": "2026-12-28",
+      "time": "22:57",
+      "added_at": "2026-12-29 02:01",
+      "title": "古巴斷美關係　外交衝突升級",
+      "summary": "受到美國進攻首都的哈瓦那港軍事設施，古巴外交部長羅德里格斯（Bruno Rodríguez）28日宣布，古巴將斷絕與美國外交關係，並要求美國外交官離境。. 綜合外電報導，古巴國家電視台28日宣讀1份政府聲明，內容指出，襲擊發生在當地",
+      "rationale": "無直接影響AI產業或相關股票，未經證實",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "PTT股票板",
+      "url": "https://www.pttweb.cc/bbs/Stock/M.1798469852.A.5A9",
+      "ptt_push": "爆",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-3595d7fbc598",
+      "date": "2026-12-28",
+      "time": "16:13",
+      "added_at": "2026-12-29 02:01",
+      "title": "聯電砸1389億擴產成熟製程與矽光子",
+      "summary": "聯電（2303）做什麼？砸1,389億擴充產能，股價能否順利表態？成熟製程到矽光子，資本支出與擴產計畫一次掌握",
+      "rationale": "擴產計畫顯示長期投資意圖，強化AI相關製程供應能力",
+      "category": "財報與資金流",
+      "score": 1.5,
+      "companies": [
+        "永豐金",
+        "聯電"
+      ],
+      "source": "永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMi8gRBVV95cUxQVWROekZCTEM4bnJfNnFsRGV6Rm84UkFsNDhqNkRMaUZITVdaQ1JDaWVlci0zT3V4djgzeGJMaU9USHNGRWh3S2l6eTA5SEVZS1lSSldxbS03eUlYRGdheXNtZC1BakFqNkdkN1J4N0pRbVI5bnFIZzZPcjJoeFdoVE1oQm9sQzRvQThBQkpvaHpnWXo5NDI0Z1VRMUJQQmRoWUpyd3AtU1JEQm9QV24zT1h1VWZNUnZLdjRKOFhGV0VySjRrNDljUFNIcEgyaVIwcVBUZ2hKZ25xVnVHQ2FTSXFmdjN1WEFrZUNDUFM1UG0tMkdwcWdqQTRkeU9ZWUVuX2owOGI5SktYLXFrZE9QcjVoR1A0dkpRSnctU3V0Y3ZjSTV3ZkRLQWRmY1ZfdmhzYlNBbkVLM3Z4Q2l6YXUyZjEwSi1ady0wMlFCQUVNN0dxWkZ3VHA3MVVKZ1o1NGtpY1FCOG5qMWJSdHRsTUpRSFlNS2trWTBQRUJLSFZ3b19TS21rYXpmZkoxZi1penBnLW1OT1dmbEhHOERUT1dEQV90V1dKVW5Bcl9CaTVXYTExbTF2NUhRVGczalFmRjdFR25FQ1lBQm9URk9SaDl1b1RfN1hxeE15NU55bXVxQmJJUnptSTg3djVpY3IweGQzUzR6eHpnQjVjd2o2SWRrRzFETHFjZnN3dVdFNzNjdzNmN3R0VnFxbWltVURaYktETUFRYmc4OVFxSWdVbHBaX0lTdGFTM3hwanZpNkpQOG5feXdvR1h4bHBnWE1mS1BqQllzOHZKVEcwenRaYm4zVDY5YjE4Q25GbmMtb3lCOUFQZw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-a32e378f1044",
+      "date": "2026-12-28",
+      "time": "17:48",
+      "added_at": "2026-12-29 02:01",
+      "title": "AI需求強勁但產業展望分歧",
+      "summary": "11 月景氣燈號續亮紅燈，AI 需求仍強勁，但產業展望分歧| 財經Ｍ平方短評",
+      "rationale": "AI需求強勁為利多，但產業展望分歧反映風險，未經證實",
+      "category": "財報與資金流",
+      "score": 0.1,
+      "companies": [],
+      "source": "LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOemwyVDMwNXg3WjdCbmY0TDBDM05UODJhc040amRpSVV5RXV5Z2pNYnRaZGh5UFpicU5ubmVPMVRVVU5UazcwLWIxWlpjX0w2U2txTDhZT01pTm9ydkFRTlF2c1kzdGw1ZENFT2ZTS3NCVlhjOEtVQS1TTnRwYmVnYnNlWWtDQW1JclE?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-38e74e2996f2",
+      "date": "2026-12-28",
+      "time": "14:54",
+      "added_at": "2026-12-29 02:01",
+      "title": "台灣散戶清倉AI致富夢碎",
+      "summary": "[新聞] AI 致富夢碎？美聯社曝台灣散戶清倉心聲- 看板 Stock",
+      "rationale": "散戶清倉反映市場信心受挫，未經證實",
+      "category": "財報與資金流",
+      "score": -0.8,
+      "companies": [],
+      "source": "ptt.cc",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41Zk9DUmFxZk1nUm82RzdrcXJod1k2U3RlZzlZaG5ucW4xYmM3dktLMWhoQVJnY2RYY0QyRWtqQ1d6akktMTZ3TG1WUkZrTTlTWllfZVBjcEJ4TFhFUXBjUkdR?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-44b6c892488e",
+      "date": "2026-12-28",
+      "time": "09:49",
+      "added_at": "2026-12-29 02:01",
+      "title": "白宮示警台海風險衝擊科技股供應鏈",
+      "summary": "白宮示警台海風險衝擊美股 科技權值股面臨供應鏈斷鏈考驗",
+      "rationale": "供應鏈斷鏈風險升高，引發政治與出口管制壓力",
+      "category": "重大政治人物與政策",
+      "score": -1.2,
+      "companies": [],
+      "source": "Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxPRnAtQXhRQ0JXSmxTMTRHZlU4QU5jbXBjU3FWZ0lzQjZBTDU4Q1I1b2Y1VXFqYWY5T2cwdm04T3FrVlp0SmFyNHVwelV5WDlRakFHczR6RDFsb0hhZU5OOWhqY0xkRXpMMjhiYVFZMnFUUGZfZnhPTTBGdTMwWlRvSXZsRU42NkxnZ0lreU9acHN0eHlyY2ZraW5JeHpqcjZGVVE3dENwcjdwbjlaUmdxREJtOHdmQkt0cVk2VEJXQUljRmREM3FHNVVZeWJ0TW5DN2lDVmVHRVpFbmxlQjNSNWhaeDRHNnlCMzNWM1lfRE9MMVVpbFEwTDQyVnJPa29rSGo2bGNvZzZVZm0zSnNfZm5hRlpMNnJ1ZURSSlhlc0pEejFkNnpqdHZHWXBtM0FTY0Vua2dNMWRHV1RSeUZRdUpYZXRsVnVsVjA2U1BNUkN6X0RfdHVXTFk3Mlo5akFKUlhSdWphaTdWV1NHQlBnNWl2T1lGTVZaN0tlUUVQeEltNTRSbEdFY3FWWF9uNl9DaW9nNA?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-19d048177e31",
+      "date": "2026-12-28",
+      "time": "21:55",
+      "added_at": "2026-12-29 02:01",
+      "title": "地緣與利率影響大宗金屬供需",
+      "summary": "年終盤點之大宗商品：地緣衝突、美聯儲轉鷹與AI熱潮交織！能源與貴金屬“一喜一悲”，工業金屬上演“鋅強銅弱” Investing.com 香港",
+      "rationale": "鋅強銅弱反映工業需求變化，AI相關材料受間接影響，未經證實",
+      "category": "重大政治人物與政策",
+      "score": 0.1,
+      "companies": [],
+      "source": "股市報價& 財經新聞",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qbTlaODRoTlpaRmlJQjFjVkdfcnB0ZmJhR3R4M0VwdUV5bzg5TGZrREV5TkRtTl9DdWtvWDNhYTF3V182NHdWZGxxdlYtcGdGWUFxMTUwdERrc1oyRHZmZG1vT0N4VGRmMVNPNXFVbXc?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-f0d60520529a",
+      "date": "2026-12-28",
+      "time": "22:54",
+      "added_at": "2026-12-29 02:01",
+      "title": "金管會整頓銀行文化 打破業績特權",
+      "summary": "理專A錢、行員勾詐團頻傳，金管會出手打破銀行姑息文化，問題行員不能再靠離職「洗白」，業績王也不能有違規特權。據了解，金管會已收到銀行公會報送的「銀行業行為與文化管理指引」，將力拚明年1月底前上路。.",
+      "rationale": "銀行行為文化改革間接影響金融環境，但對AI產業無直接關聯，未經證實",
+      "category": "各國金融體系",
+      "score": 0.1,
+      "companies": [],
+      "source": "聯合新聞網",
+      "url": "https://money.udn.com/money/amp/story/5613/9967170?dark_mode=1",
+      "ptt_push": "10",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-f908f27f3249",
+      "date": "2026-12-28",
+      "time": "13:41",
+      "added_at": "2026-12-29 02:01",
+      "title": "創見宜鼎至上殖利率穩定度比較",
+      "summary": "明年高殖利率怎麼找？創見、宜鼎、至上近十年配發率誰最穩",
+      "rationale": "聚焦股息穩定性，與AI產業直接關聯弱",
+      "category": "各國金融體系",
+      "score": 0.0,
+      "companies": [],
+      "source": "vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WbGcwX2ktRXhjSXBYTFE3YW1VcmphT0dRRzk2STYybjNRQnhLczJCamtxa2lHZXJvRnVSeFE1STBvTTZMYWZJeVA1NmdLQjhQYVRWT2wyNm5CRGZQdHfSAWNBVV95cUxQVnl0SVBjWm9WT0c3Z0NpMzRHOTZVTEF0UktqLWFUcmF4bjhHUmQ3SkNHOVFRb1lIcHpaWjdmNk9HNVBObjdsdFhkMXdXYXJleDVpNlE2XzNPWWRMSkdCeHFNazA?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-639b192f4d79",
+      "date": "2026-12-28",
+      "time": "23:31",
+      "added_at": "2026-12-29 02:01",
+      "title": "金管會強化銀行舞弊防堵",
+      "summary": "分行經理不能只盯業績 金管會揭銀行防堵舞弊關鍵",
+      "rationale": "銀行內部控管強化，與AI產業無直接關聯",
+      "category": "各國金融體系",
+      "score": 0.0,
+      "companies": [],
+      "source": "UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16TEIzZGdURkRGVmxnZXJQbDFHbTFXd2VxdkJLak92Zno5STN6OHJYZlRCOUJ1LVJmZ2tWLVplcGRkQXFCNXdsYndLdjQwOGRC0gFWQVVfeXFMT2pPMGltY29ONXdfQzExSTE3YnpISG1JOTBXYzdOV0RHcHRlQ1FBUmltTzdXUzlKZ2tzUHRScEtwQ3Q0X1Z2TVF0ZEdQcHRlOXZaUmxwR2c?oc=5",
       "judged_by": "model"
     },
     {
@@ -49,21 +204,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-9d72fd3a2c55",
-      "date": "2026-12-28",
-      "time": "17:23",
-      "added_at": "2026-12-29 01:15",
-      "title": "全球2027投資生存指南揭示錢荒風險",
-      "summary": "你以為只有台灣有錢荒？來看看其他國家吧！2027投資生存指南。",
-      "rationale": "未經證實，僅為投資指南，無實質產業影響",
-      "category": "財報與資金流",
-      "score": 0.1,
-      "companies": [],
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aNzd3THZ2UVFjZDliWHExNFlwV2hiTmpDSUZXLWFRd0hNZVRyT0RGSnNTTUhjMjU1aXpRQkxhNV9IVVVaeXc0ekY4bTA4S0ZJUWN2OWZYeDBFWVZvUnfSAWNBVV95cUxPSU5jOVVxaHROakVVd2VFQkxfVDVIRUJXVGlfNU4yQW44QWpHc0Rrb0IzYkp0TEpOOHEwbF9EVDVTRDJ3VlVuNkt4OWZiTEtDZTE4TlhxV0gwR3phblpDQklScDQ?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ptt-dc189a17667c",
       "date": "2026-12-28",
       "time": "19:57",
@@ -77,6 +217,66 @@
       "source": "聯合新聞網",
       "url": "https://udn.com/news/story/12806/9966469",
       "ptt_push": "16",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-c32e500ccd59",
+      "date": "2026-12-28",
+      "time": "20:51",
+      "added_at": "2026-12-29 01:15",
+      "title": "美股資產配置轉變影響AI投資",
+      "summary": "美股躺著賺的時代到頭了？《巴隆》揭2027年資產配置策略",
+      "rationale": "資產配置調整可能間接影響AI股，但無直接產業訊號，屬輕微利多",
+      "category": "各國金融體系",
+      "score": 0.1,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hdnRWWjdzZGU3dkpTZ3VFTmlRRzRvR1JYcG45dk5ac2Zmbm1jN3Vub2Z1ajg5Z2lsa3FEX2c4UWp5TngwUlNSRUZKckMtVFE?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-c225f9125f43",
+      "date": "2026-12-28",
+      "time": "17:03",
+      "added_at": "2026-12-29 01:15",
+      "title": "中國首推AI專法草案規範內容權屬",
+      "summary": "中國首部AI專法草案送審！解決生成內容權屬、演算法歧視問題",
+      "rationale": "政策規範可能限制AI發展，屬利空",
+      "category": "重大政治人物與政策",
+      "score": -0.8,
+      "companies": [],
+      "source": "TVBS新聞",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzSkMzN3BXTEFhOGxLZksxbi1NZDBWM19jeGRITzF0dXNvcThxbTJ4YkRFNTRXaHBoUzN0ZE5wdDZYcWFMZFVOby1ocEQ5NHM?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-042cec04e31e",
+      "date": "2026-12-28",
+      "time": "14:15",
+      "added_at": "2026-12-29 01:15",
+      "title": "美國通脹超預期影響AI資金成本",
+      "summary": "通脹全面超預期！美國9月PPI同比上漲6.3%，核心漲幅擴大至5%",
+      "rationale": "高通脹升息壓力增加企業融資成本，利空AI產業",
+      "category": "統計數據",
+      "score": -0.5,
+      "companies": [],
+      "source": "富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVTAzeEtsTFh4VVZvM2ZMTTlLMktCUUFtVE5LUzJUZTRHdVY3TnhTT1c3Wm5wSTZ5MVMxc2ZlN2haM1hRSUlzYzFKSFgzR0Fxc3ZPVGwyellIVzd5NXhURlR0TXdzRjRiTTUtSjNGM0hFSXNyTjZKRzFsRFFuVDVtUzVrbC1jd2hOSDJ5YU15OXJuTGs3SXZoRW9WSW5TNHFYdjZyS1dfeExISUEzOVkw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-9d72fd3a2c55",
+      "date": "2026-12-28",
+      "time": "17:23",
+      "added_at": "2026-12-29 01:15",
+      "title": "全球2027投資生存指南揭示錢荒風險",
+      "summary": "你以為只有台灣有錢荒？來看看其他國家吧！2027投資生存指南。",
+      "rationale": "未經證實，僅為投資指南，無實質產業影響",
+      "category": "財報與資金流",
+      "score": 0.1,
+      "companies": [],
+      "source": "vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aNzd3THZ2UVFjZDliWHExNFlwV2hiTmpDSUZXLWFRd0hNZVRyT0RGSnNTTUhjMjU1aXpRQkxhNV9IVVVaeXc0ekY4bTA4S0ZJUWN2OWZYeDBFWVZvUnfSAWNBVV95cUxPSU5jOVVxaHROakVVd2VFQkxfVDVIRUJXVGlfNU4yQW44QWpHc0Rrb0IzYkp0TEpOOHEwbF9EVDVTRDJ3VlVuNkt4OWZiTEtDZTE4TlhxV0gwR3phblpDQklScDQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -95,18 +295,20 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-c225f9125f43",
+      "id": "rss-aeaed13e7457",
       "date": "2026-12-28",
-      "time": "17:03",
+      "time": "12:51",
       "added_at": "2026-12-29 01:15",
-      "title": "中國首推AI專法草案規範內容權屬",
-      "summary": "中國首部AI專法草案送審！解決生成內容權屬、演算法歧視問題",
-      "rationale": "政策規範可能限制AI發展，屬利空",
-      "category": "重大政治人物與政策",
-      "score": -0.8,
-      "companies": [],
-      "source": "TVBS新聞",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzSkMzN3BXTEFhOGxLZksxbi1NZDBWM19jeGRITzF0dXNvcThxbTJ4YkRFNTRXaHBoUzN0ZE5wdDZYcWFMZFVOby1ocEQ5NHM?oc=5",
+      "title": "金管會出手防過度槓桿限制股票計入收入",
+      "summary": "金管會再出手防過度槓桿！統一DBR 22倍算法 股票、ETF市值「不宜」折算計入月收入 | 太報",
+      "rationale": "融資疑慮升，企業資金壓力增加，屬利空",
+      "category": "各國金融體系",
+      "score": -0.5,
+      "companies": [
+        "統一"
+      ],
+      "source": "LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5nX1MyWFRYWkpmQVFBa0V0MnRBMzhHbmFNT1ZfQ3lmM1d4b081cU9mZmRxMEFoOXpKVFNlSC0taUJlcGFLOVNUQ1RnenFtZ25STTVSTmNjTDF2WjdybHhLOUJVaFliYmFPV0F5R19xazRxbU9aSDdFZEdCemtldw?oc=5",
       "judged_by": "model"
     },
     {
@@ -140,38 +342,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-aeaed13e7457",
-      "date": "2026-12-28",
-      "time": "12:51",
-      "added_at": "2026-12-29 01:15",
-      "title": "金管會出手防過度槓桿限制股票計入收入",
-      "summary": "金管會再出手防過度槓桿！統一DBR 22倍算法 股票、ETF市值「不宜」折算計入月收入 | 太報",
-      "rationale": "融資疑慮升，企業資金壓力增加，屬利空",
-      "category": "各國金融體系",
-      "score": -0.5,
-      "companies": [
-        "統一"
-      ],
-      "source": "LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5nX1MyWFRYWkpmQVFBa0V0MnRBMzhHbmFNT1ZfQ3lmM1d4b081cU9mZmRxMEFoOXpKVFNlSC0taUJlcGFLOVNUQ1RnenFtZ25STTVSTmNjTDF2WjdybHhLOUJVaFliYmFPV0F5R19xazRxbU9aSDdFZEdCemtldw?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-c32e500ccd59",
-      "date": "2026-12-28",
-      "time": "20:51",
-      "added_at": "2026-12-29 01:15",
-      "title": "美股資產配置轉變影響AI投資",
-      "summary": "美股躺著賺的時代到頭了？《巴隆》揭2027年資產配置策略",
-      "rationale": "資產配置調整可能間接影響AI股，但無直接產業訊號，屬輕微利多",
-      "category": "各國金融體系",
-      "score": 0.1,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hdnRWWjdzZGU3dkpTZ3VFTmlRRzRvR1JYcG45dk5ac2Zmbm1jN3Vub2Z1ajg5Z2lsa3FEX2c4UWp5TngwUlNSRUZKckMtVFE?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-a51eb4b48970",
       "date": "2026-12-28",
       "time": "08:31",
@@ -184,21 +354,6 @@
       "companies": [],
       "source": "加密城市 CryptoCity",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WcFV2OGRQd3NWaWdTRnk0R1hxa1FhblU2ZzNaVkZfRFIwVWlWSG5hNzFsZHh6VHdQQ0pTOTVrOWx1ZXpQbkRfZUZwRXhCeE1WZGtIcVAzZ09ONzdSXzBzbGZXLXV0VW40bjF5ejFOUE8?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-042cec04e31e",
-      "date": "2026-12-28",
-      "time": "14:15",
-      "added_at": "2026-12-29 01:15",
-      "title": "美國通脹超預期影響AI資金成本",
-      "summary": "通脹全面超預期！美國9月PPI同比上漲6.3%，核心漲幅擴大至5%",
-      "rationale": "高通脹升息壓力增加企業融資成本，利空AI產業",
-      "category": "統計數據",
-      "score": -0.5,
-      "companies": [],
-      "source": "富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVTAzeEtsTFh4VVZvM2ZMTTlLMktCUUFtVE5LUzJUZTRHdVY3TnhTT1c3Wm5wSTZ5MVMxc2ZlN2haM1hRSUlzYzFKSFgzR0Fxc3ZPVGwyellIVzd5NXhURlR0TXdzRjRiTTUtSjNGM0hFSXNyTjZKRzFsRFFuVDVtUzVrbC1jd2hOSDJ5YU15OXJuTGs3SXZoRW9WSW5TNHFYdjZyS1dfeExISUEzOVkw?oc=5",
       "judged_by": "model"
     },
     {
@@ -270,6 +425,21 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-da7a32aabf9a",
+      "date": "2026-12-28",
+      "time": "23:40",
+      "added_at": "2026-12-29 00:21",
+      "title": "加密業者減少，金管會廢止登記",
+      "summary": "台灣加密業者再少一家！跨鏈科技遭金管會廢止登記，僅剩9家正常營業",
+      "rationale": "加密業者減少反映監管加嚴，可能影響相關科技投資與創新，未經證實",
+      "category": "各國金融體系",
+      "score": -0.8,
+      "companies": [],
+      "source": "加密城市 CryptoCity",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa3Vqb29yZ3Zld1ZPOHVtRVpNMmJmdTZpWkxwWmNLNGZYaDllYVprNTZOWnVzMmw3NFJYZTFDVnhiYUF2Um1kN1o4THYwbUd3NHhEeVNkY1ltVkJZSlpJVTktOUY5a3BDbVhrV3E5eVY1bmpVYU4zNjlRZldtWW9OSjFqMGxpdw?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-6dbbdc36f5d4",
       "date": "2026-12-28",
       "time": "14:55",
@@ -327,21 +497,6 @@
       "companies": [],
       "source": "vocus.cc",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yX2ZPOEZZRy11VUtPaDNuTlBBR2FreVJWR2ptSHhMazNfcF9UcTdhWHBoZk15YXBNLVFOWW5jUTlsakZSWnVudkoxM0pBeGFPek91QWNyeHRDZGwwZXfSAWNBVV95cUxQT3pvVTVTdERjVmEzb0RGV2RPVG1DYXpzV0hWS0tGREV2dW82NzN1LVBQNnRyVEcybnhRVWxCNW9IeEhhbjhxdEFaUVBQcnpuVWg2blpZS0szQlZrY3Zad1NCcFU?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-da7a32aabf9a",
-      "date": "2026-12-28",
-      "time": "23:40",
-      "added_at": "2026-12-29 00:21",
-      "title": "加密業者減少，金管會廢止登記",
-      "summary": "台灣加密業者再少一家！跨鏈科技遭金管會廢止登記，僅剩9家正常營業",
-      "rationale": "加密業者減少反映監管加嚴，可能影響相關科技投資與創新，未經證實",
-      "category": "各國金融體系",
-      "score": -0.8,
-      "companies": [],
-      "source": "加密城市 CryptoCity",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa3Vqb29yZ3Zld1ZPOHVtRVpNMmJmdTZpWkxwWmNLNGZYaDllYVprNTZOWnVzMmw3NFJYZTFDVnhiYUF2Um1kN1o4THYwbUd3NHhEeVNkY1ltVkJZSlpJVTktOUY5a3BDbVhrV3E5eVY1bmpVYU4zNjlRZldtWW9OSjFqMGxpdw?oc=5",
       "judged_by": "model"
     },
     {
@@ -3049,12 +3204,12 @@
   ],
   "stance": {
     "tw": {
-      "label": "中性偏空",
-      "text": "台海與晶片管制政策持續受政治壓力，三面夾殺風險增加，但AI財報與訂單支撐部分產業。"
+      "label": "中性偏多",
+      "text": "台積電獲利受制於美中協調，聯電擴產帶動成熟製程，AI伺服器需求穩健，但地緣政策風險仍存。"
     },
     "us": {
       "label": "利空",
-      "text": "美軍空襲古巴引發科技戰風險，地緣緊張與禁令擴張壓縮投資信心，財報受風暴影響顯著。"
+      "text": "美空襲古巴引發地緣緊張，晶片禁令擴大，AI產業受制於地緣與管制，財報前景黯淡。"
     }
   },
   "market": {
@@ -3091,53 +3246,53 @@
     {
       "name": "輝達",
       "stance": "偏多",
-      "text": "AI伺服器訂單與CPO量產出貨帶動需求，財報表現正面。"
+      "text": "AI伺服器需求強勁，轉租台積電帶動獲利與擴產。"
     },
     {
       "name": "台積電",
-      "stance": "中性",
-      "text": "AI擴產帶動需求，但台股下跌與地緣風險影響整體表現。"
+      "stance": "分化",
+      "text": "美廠購設備需北京點頭，地緣風險高，但獲利與訂單仍具動能。"
     },
     {
       "name": "聯發科／博通",
-      "stance": "中性偏多",
-      "text": "無直接事件，但AI轉單潮與客戶訂單成長提供潛力支撐。"
+      "stance": "中性",
+      "text": "無直接財報或政策支持，市場關注度偏低。"
     },
     {
       "name": "甲骨文／CoreWeave",
-      "stance": "中性",
-      "text": "AI應用擴張，但大廠現金短缺與市場審查風險限制成長空間。"
+      "stance": "中性偏多",
+      "text": "AI擴產帶動需求，但未見明確財報或訂單支持。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "多項財報顯示AI伺服器與晶片訂單成長，技術擴產具實質動能。"
+      "text": "AI伺服器與客製化晶片需求成長，產業展望正面。"
     },
     {
       "name": "台灣中小型基金",
-      "stance": "分化",
-      "text": "部分受AI題材帶動，但台股下跌與資金流出導致整體表現不穩。"
+      "stance": "中性",
+      "text": "無具體事件支持，資金流動未顯著變化。"
     },
     {
       "name": "資安基金／ETF",
-      "stance": "中性偏多",
-      "text": "AI駭客事件引發關注，但未形成系統性風險，資安需求仍穩。"
+      "stance": "偏多",
+      "text": "銀企直連遭入侵，資安風險上升，引發投資者關注。"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "市場整體波動，高股息受資金流動影響，缺乏明確利多支撐。"
+      "text": "無明確利潤或市場變化，資金配置未顯著調整。"
     }
   ],
   "watchlist": [
-    "輝達CPO量產出貨與訂單擴張持續觀察，反映AI伺服器需求實質成長。",
-    "台海半導體政策與三面夾殺風險，需關注實際供應鏈受阻程度。",
-    "美國地緣行動對晶片供應鏈的實質影響，如航運或製造中斷。",
-    "AI伺服器訂單與客戶訂單創新高，反映產業擴張動能與資金信心。",
-    "台灣中小型基金資金流出，需留意AI題材擴散對投資人情緒的影響。"
+    "美空襲古巴引發地緣風險，半導體供應鏈受影響，需觀察實際供應中斷情況。",
+    "台積電美廠設備購置受制於北京點頭，政策協調進度影響產能擴張。",
+    "AI伺服器大廠EPS成長，顯示AI需求強勁，但產業擴產速度與成本需持續觀察。",
+    "聯電擴產成熟製程與矽光子，技術路線受市場驗證，需關注實際產能與訂單。",
+    "中國首推AI專法草案，可能影響全球AI內容權屬與商業模式發展。"
   ],
   "market_updated_at": "2026-12-29 01:15",
-  "overview_updated_at": "2026-12-29 00:29",
+  "overview_updated_at": "2026-12-29 02:06",
   "morning_report": {
     "date": "2026-12-28",
     "updated_at": "2026-12-28 07:44",
@@ -3852,8 +4007,14 @@
   "seen_events": [
     {
       "id": "rss-870361d495ca",
-      "k": "台積電美國廠買設備也要北京點頭美中晶片戰4大極端",
-      "t": "台積電美國廠買設備也要北京點頭？美中晶片戰4大極端情境曝光",
+      "k": "台積電美廠購設備需北京點頭",
+      "t": "台積電美廠購設備需北京點頭",
+      "d": "2026-12-29"
+    },
+    {
+      "id": "rss-bd13cf06e62f",
+      "k": "全球經濟指標",
+      "t": "全球經濟指標",
       "d": "2026-12-29"
     },
     {
@@ -4524,8 +4685,8 @@
     },
     {
       "id": "rss-da7a32aabf9a",
-      "k": "台灣加密業者再少一家跨鏈科技遭金管會廢止登記僅剩",
-      "t": "台灣加密業者再少一家！跨鏈科技遭金管會廢止登記，僅剩9家正常營業",
+      "k": "加密業者減少金管會廢止登記",
+      "t": "加密業者減少，金管會廢止登記",
       "d": "2026-12-28"
     },
     {
@@ -4566,68 +4727,122 @@
     },
     {
       "id": "rss-fe5158b20865",
-      "k": "輝達蘋果將被踢出七巨頭華爾街改押2算力新星施俊吉",
-      "t": "輝達、蘋果將被踢出七巨頭？華爾街改押2算力新星施俊吉示警台廠分水嶺：榮枯得看人臉色| 張庭維 | 新聞",
+      "k": "華爾街押注新算力星台廠榮枯看人臉色",
+      "t": "華爾街押注新算力星，台廠榮枯看人臉色",
       "d": "2026-12-28"
     },
     {
       "id": "rss-9d72fd3a2c55",
-      "k": "你以為只有台灣有錢荒來看看其他國家吧2027投資",
-      "t": "你以為只有台灣有錢荒？來看看其他國家吧！2027投資生存指南。",
+      "k": "全球2027投資生存指南揭示錢荒風險",
+      "t": "全球2027投資生存指南揭示錢荒風險",
       "d": "2026-12-28"
     },
     {
       "id": "rss-ptt-dc189a17667c",
-      "k": "陳嘉偉翻多空單全回補喊抄底仍嗆台股5萬點假議題暴",
-      "t": "陳嘉偉翻多？空單全回補喊抄底 仍嗆台股5萬點假議題 暴跌股難解套",
+      "k": "台股暴跌陳嘉偉喊抄底利空",
+      "t": "台股暴跌陳嘉偉喊抄底利空",
       "d": "2026-12-28"
     },
     {
       "id": "rss-8947be330d9f",
-      "k": "慈大增設MBA在職專班AI結合醫管培育永續人才生",
-      "t": "慈大增設MBA在職專班AI結合醫管培育永續人才- 生活新聞",
+      "k": "慈大增設AI結合醫管職業培訓",
+      "t": "慈大增設AI結合醫管職業培訓",
       "d": "2026-12-28"
     },
     {
       "id": "rss-c225f9125f43",
-      "k": "中國首部AI專法草案送審解決生成內容權屬演算法歧",
-      "t": "中國首部AI專法草案送審！解決生成內容權屬、演算法歧視問題",
+      "k": "中國首推AI專法草案規範內容權屬",
+      "t": "中國首推AI專法草案規範內容權屬",
       "d": "2026-12-28"
     },
     {
       "id": "rss-fbf66c212b9b",
-      "k": "川普一句中國台灣引爆台海危機台灣3張王牌在手美國",
-      "t": "川普一句「中國（台灣）」引爆台海危機！台灣3張王牌在手 美國棄台恐付出恐怖代價",
+      "k": "川普言論引爆台海危機美國棄台恐遭反噬",
+      "t": "川普言論引爆台海危機美國棄台恐遭反噬",
       "d": "2026-12-28"
     },
     {
       "id": "rss-4b1f5a9ed7af",
-      "k": "強美元並非經濟韌性反而可能倒逼聯準會停止升息",
-      "t": "強美元並非經濟韌性：反而可能倒逼聯準會停止升息",
+      "k": "強美元倒逼聯準會停息",
+      "t": "強美元倒逼聯準會停息",
       "d": "2026-12-28"
     },
     {
       "id": "rss-aeaed13e7457",
-      "k": "金管會再出手防過度槓桿統一DBR22倍算法股票E",
-      "t": "金管會再出手防過度槓桿！統一DBR 22倍算法 股票、ETF市值「不宜」折算計入月收入 | 太報",
+      "k": "金管會出手防過度槓桿限制股票計入收入",
+      "t": "金管會出手防過度槓桿限制股票計入收入",
       "d": "2026-12-28"
     },
     {
       "id": "rss-c32e500ccd59",
-      "k": "美股躺著賺的時代到頭了巴隆揭2027年資產配置策",
-      "t": "美股躺著賺的時代到頭了？《巴隆》揭2027年資產配置策略",
+      "k": "美股資產配置轉變影響AI投資",
+      "t": "美股資產配置轉變影響AI投資",
       "d": "2026-12-28"
     },
     {
       "id": "rss-a51eb4b48970",
-      "k": "美國人花得更多存得更少美國第三季GDP增43勞工",
-      "t": "美國人花得更多存得更少！美國第三季GDP增4.3%，勞工實質週薪反降近2%",
+      "k": "美國GDP增43實質薪資下降",
+      "t": "美國GDP增4.3%實質薪資下降",
       "d": "2026-12-28"
     },
     {
       "id": "rss-042cec04e31e",
-      "k": "通脹全面超預期美國9月PPI同比上漲63核心漲幅",
-      "t": "通脹全面超預期！美國9月PPI同比上漲6.3%，核心漲幅擴大至5%",
+      "k": "美國通脹超預期影響AI資金成本",
+      "t": "美國通脹超預期影響AI資金成本",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-ptt-ad5da757461d",
+      "k": "古巴外長與美國斷交驅逐美外交官離境",
+      "t": "古巴外長：與美國斷交　驅逐美外交官離境",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-3595d7fbc598",
+      "k": "聯電2303做什麼砸1389億擴充產能股價能否順",
+      "t": "聯電（2303）做什麼？砸1,389億擴充產能，股價能否順利表態？成熟製程到矽光子，資本支出與擴產計畫一次掌握",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-a32e378f1044",
+      "k": "11月景氣燈號續亮紅燈AI需求仍強勁但產業展望分",
+      "t": "11 月景氣燈號續亮紅燈，AI 需求仍強勁，但產業展望分歧| 財經Ｍ平方短評",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-38e74e2996f2",
+      "k": "新聞AI致富夢碎美聯社曝台灣散戶清倉心聲看板St",
+      "t": "[新聞] AI 致富夢碎？美聯社曝台灣散戶清倉心聲- 看板 Stock",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-44b6c892488e",
+      "k": "白宮示警台海風險衝擊美股科技權值股面臨供應鏈斷鏈",
+      "t": "白宮示警台海風險衝擊美股 科技權值股面臨供應鏈斷鏈考驗",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-19d048177e31",
+      "k": "年終盤點之大宗商品地緣衝突美聯儲轉鷹與AI熱潮交",
+      "t": "年終盤點之大宗商品：地緣衝突、美聯儲轉鷹與AI熱潮交織！能源與貴金屬“一喜一悲”，工業金屬上演“鋅強銅弱” - Investing.com 香港",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-ptt-f0d60520529a",
+      "k": "獨家金管會出手整頓銀行姑息文化防壞蘋果亂竄業績王",
+      "t": "獨家／金管會出手整頓銀行姑息文化！防「壞蘋果」亂竄 業績王也沒特權",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-f908f27f3249",
+      "k": "明年高殖利率怎麼找創見宜鼎至上近十年配發率誰最穩",
+      "t": "明年高殖利率怎麼找？創見、宜鼎、至上近十年配發率誰最穩",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-639b192f4d79",
+      "k": "分行經理不能只盯業績金管會揭銀行防堵舞弊關鍵",
+      "t": "分行經理不能只盯業績 金管會揭銀行防堵舞弊關鍵",
       "d": "2026-12-28"
     },
     {
