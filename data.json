@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-29 02:51",
+  "updated_at": "2026-12-29 03:36",
   "range": {
     "start": "2026/12/25",
     "end": "2026/12/29"
   },
-  "headline": "地緣衝擊與AI財報雙重影響，半導體鏈動能強但政策風險上升",
+  "headline": "地緣衝擊與財報分歧影響市場，AI相關產業表現分化，台股量縮但外資買超。",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -29,6 +29,66 @@
       ],
       "source": "Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxNUU1IN0NZa2trYlEzWnV4UkMyZUd4N1AtQkp6RnBUVlVmN0p6NWQySllna0ZlWVMyU0gzb0g1ai1mVXpNMU11dFZYQXhGNmE3MFBQOEhaMjVXbllYTEkzTWRyZ3NjTTBfTVA0bklYTkpYZl84U3BrSHQ1TG9GUmVQMVZvX3g5aDRXTEVYbVBoQjhMQ1J2d1V0eldsV0NReW9tY29waU5JeG9BZFVRZnF1OHpmRDZsTlR4amY0TjA0WG5SempIVUxNUlhBNzY3TlpNZUNqRmJBWTkzcWN6clpqNDFqeFVDX2lMbFZlaXdNTF9qdWVLdEotekJjSm1TUFVWQkZRcFZWNTNhUmV4d2pVTXhzV2ZkS1Q5ZEhlYkFjcDNrUjFOczZ2d2I0azZJaW5lTWxaa3NROFFBVDZoeWpmeE5VdFMwMHNrT243ZWZfbWpyZU1yVjExTE0zcFM4Zk1iRGIzTzJHSHFlbzlrMEpjNHViWVlfLXdfbzRRbmVod3ZxaXIyWlN2RlNLbk8zSzFtUDJJVHJvSFVsY3U2QU01MDB3?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-7f6eaddaae87",
+      "date": "2026-12-28",
+      "time": "16:24",
+      "added_at": "2026-12-29 03:36",
+      "title": "台股量縮收跌外資僅加碼14億",
+      "summary": "台股量縮至5,290億、收跌170點 外資「連3買」僅加碼14.66億",
+      "rationale": "量縮且收跌，外資加碼有限，顯示市場信心不足",
+      "category": "財報與資金流",
+      "score": -0.5,
+      "companies": [],
+      "source": "LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbHNJMzdpbU5CT1lrUFhzM0pPV2o3UFFlSzl6M2QzOVVJclM0dnVzMnlFY1ExQnF3aGhQR0tZMkI1UVhtWlk3cFpYWE5wR0hOVG8yR1Z2WVJyY3JvWW5Ld251RjFNOFdMd3Nhd1JKOUNZVEQ3eHhhNWpNcEVGNDl5eA?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-e1bfcd1a3371",
+      "date": "2026-12-28",
+      "time": "17:22",
+      "added_at": "2026-12-29 03:36",
+      "title": "台股成交量急凍收黑失3萬8",
+      "summary": "「要嘛畢業，要嘛套牢」成交量急凍！台股V轉收黑丟3萬8｜Yahoo財經掃描",
+      "rationale": "市場成交量急凍且股價下跌，反映資金流出，未經證實",
+      "category": "財報與資金流",
+      "score": -0.8,
+      "companies": [],
+      "source": "Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxPMUhKcXVHZ0ZMaE1YY1lCdHUzM1lLT21fTWpJR0ItV2pVSmZFdFc3NV9jYTQ0Zm9yNlZuek9hOVJFMGJaZzdoWDRqU21uclBZSTAxNjdDRFpyaEZpYzQzZGlGVFZqWmMyX0UwV1hra21NQUxNNV8tY0lNVU4xTmdhaHE4V0MxZDhtbkJxUmx0MXdSbkNlOFcwSFcxMTZ5NV9HTjI2SVFfTjU0MVZDcl85ZVB0R2hFOFlfV2lzSVhXS3hNSUtmcmRrNHlfZkp0cGlISmdxanF4eTh4OWgzZjVkVHVGOHlhVkppRldGN3ZUZ0dJZklXV2RvdFU5UERtYkdMLTRDLUxMVkFzeTIxU2NJT1VTRTh3a3hOM0w0SC1xN1lNaVBsRS13b3VCTXBVYUs4cG9DNXdsYXY5VjRXN0hsaHlkX2N3VWFwTzVHNEw5cnVfYWFYZmFvUlRBS2l1cGs4RHNydnl5alozeFdkSjlSOC1sR1M4T3hWUkF4M1JoQ25KMkhqeG5QeUdndGppdE9acnpPQ3VFVm9QdmwtbmtsR0l2Sm42ZjBBbmZfX1lSenVwNFA3blRlVHZBNGtudkx1WUE?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-40ded53b692d",
+      "date": "2026-12-28",
+      "time": "15:05",
+      "added_at": "2026-12-29 03:36",
+      "title": "台股量能探低三大法人買超26億",
+      "summary": "台股快要沒人玩？量能再探低 三大法人買超26億元",
+      "rationale": "量能持續低迷，買超雖有但市場動能不足",
+      "category": "財報與資金流",
+      "score": -0.2,
+      "companies": [],
+      "source": "UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBIa1ZWUnBReDY5TDlaQVhNdTRxRU9oVkRuVm5oYnFJME5ONEtYRkcxLTFpZm92a2ZJWmU5eG9YQ1RPWjJqZ2d2QVdtZE52S25f0gFWQVVfeXFMTmRHc3E0WWp5RnJqY0pVUk9kdUhQQUYwcW1Ga3ZHbEZEQW5qdnJyQU1VQ0pFb3ZtTU1nQ0p5YnRCVVFDLWpscnhHUnhIV3IxQXhhRTRYOEE?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-875a56f4e12a",
+      "date": "2026-12-28",
+      "time": "00:14",
+      "added_at": "2026-12-29 03:36",
+      "title": "美官員接管AI產業因失控走私",
+      "summary": "【2026-12-28】《商傳媒｜AI產業一週大事》失控與走私引爆美官方全面接管",
+      "rationale": "美官方全面接管引發出口管制升級與政治壓力，未經證實。",
+      "category": "其他",
+      "score": -1.5,
+      "companies": [],
+      "source": "PChome Online 新聞",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNenRxc0hjSDlYSnk2NFNuZGl1X1BHTm4teVN6ZzlNS1o1STVRUDZyQWhRR0VJMVpxTjlxSnJpLTR6dDBnRTZaMUhSMFVaN0NZb0Y1NHdkQ2ZrY195bU94enREWldxYUNnbUs5SW1VanEtNjdrVGw1RDQ0N3o3U29kWE5DRlFVWHZ6aDBTUg?oc=5",
       "judged_by": "model"
     },
     {
@@ -62,18 +122,18 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-03f8ed9b6cab",
+      "id": "rss-6270d47284d2",
       "date": "2026-12-28",
-      "time": "19:45",
+      "time": "14:17",
       "added_at": "2026-12-29 02:51",
-      "title": "台股震盪外資買超法人積極",
-      "summary": "台股量縮震盪逾千點 外資小買14億、三大法人買超26.31億元",
-      "rationale": "三大法人買超顯示資金介入，雖量縮但買盤積極，反映市場信心未失",
-      "category": "財報與資金流",
-      "score": 0.5,
+      "title": "美科技戰擴及東南亞 挑戰AI供應鏈",
+      "summary": "美科技戰延伸至東南亞 學者點出AI供應鏈3大挑戰 | 中央廣播電臺",
+      "rationale": "美科技戰擴及東南亞，升高出口管制與政治壓力，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -1.0,
       "companies": [],
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KZTFTcFhab1ZURTVsRElZU1VDVW9VbW9OX1hrWjFFaEpwYnNYSmVycDRVTFFEVGRVS0ZUOWpQU0NBTWV3dVhHQ2UxZWRwN1J4cTVhcHpLV01pTHVPblM1dmt6WWE?oc=5",
+      "source": "LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kdTBmaTR1ZlpqblR4Z29jNWs3M0hFWUJsYnlCdUtIWWR3aWlaWFo2VTQ2SmgyRjBkeHNIcTR4TzdJdjVMWTJxZ2trWHg1SU9GaGtpWnJR?oc=5",
       "judged_by": "model"
     },
     {
@@ -92,63 +152,18 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-6270d47284d2",
+      "id": "rss-03f8ed9b6cab",
       "date": "2026-12-28",
-      "time": "14:17",
+      "time": "19:45",
       "added_at": "2026-12-29 02:51",
-      "title": "美科技戰擴及東南亞 挑戰AI供應鏈",
-      "summary": "美科技戰延伸至東南亞 學者點出AI供應鏈3大挑戰 | 中央廣播電臺",
-      "rationale": "美科技戰擴及東南亞，升高出口管制與政治壓力，未經證實",
-      "category": "重大政治人物與政策",
-      "score": -1.0,
+      "title": "台股震盪外資買超法人積極",
+      "summary": "台股量縮震盪逾千點 外資小買14億、三大法人買超26.31億元",
+      "rationale": "三大法人買超顯示資金介入，雖量縮但買盤積極，反映市場信心未失",
+      "category": "財報與資金流",
+      "score": 0.5,
       "companies": [],
-      "source": "LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kdTBmaTR1ZlpqblR4Z29jNWs3M0hFWUJsYnlCdUtIWWR3aWlaWFo2VTQ2SmgyRjBkeHNIcTR4TzdJdjVMWTJxZ2trWHg1SU9GaGtpWnJR?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-5ccc12085353",
-      "date": "2026-12-28",
-      "time": "10:50",
-      "added_at": "2026-12-29 02:51",
-      "title": "荷莫茲海峽襲擊與港口封鎖之際，WTI 原油攀升至近 81.00 美元",
-      "summary": "荷莫茲海峽襲擊與港口封鎖之際，WTI 原油攀升至近 81.00 美元",
-      "rationale": "能源價格上漲增加企業運營成本，屬利空",
-      "category": "重大政治人物與政策",
-      "score": -0.8,
-      "companies": [],
-      "source": "www.tmgm.com",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS3h5c3FrSndDNGlxYTZETHY3ZXoxVENwOTE4TVdtZFY2cDU2bHVPRE53U2pfbWFNN1lZd3B2QVU5dDBVYktkdmZGQUFwSkdKTHhXZnhJdTdDRTdkTjJ6UlBxM2t5dWpFYXJEQWtpNGlUaGFEZDhaQ3N4VjE2Ulc3SDJLRGdVZDJHSVJkYlZ3U1Y0WXdiZll0RXBJOFJqcnFIc0M1YVRabUZOOE8xZUM1YndPVVBKb0xxelc4aGc3QlI4S1c3U1FBYllfcUdLaWM?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-d97aa21c98c7",
-      "date": "2026-12-28",
-      "time": "20:10",
-      "added_at": "2026-12-29 02:51",
-      "title": "美軍封鎖逼伊朗改用海上駁運轉移油品",
-      "summary": "美軍海上封鎖重創出口 伊朗改靠海上駁運轉移千萬桶油品 商傳媒",
-      "rationale": "軍用封鎖引發出口管制升級，增加全球能源供應不穩，未經證實",
-      "category": "重大政治人物與政策",
-      "score": -1.0,
-      "companies": [],
-      "source": "SUN MEDIA",
-      "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxOaXF0ODFEdk9BWWh1bHFqZng5clBpYXNidUVfMFhrVUwzNDJoenA4eUhTcThLZzdxSDR3NGpsTE5RM1lCSUhvbTRyeF92OTZUNV9CWHhjWWRnbEZEMllDVnIxMWJkbjZCLUdRVGUwQ2NPZFFsNHJSSmdFaERSTUhVMHl1V2dNR3hlS0lDR05HYWh0QTNYLTZCOVZnSzd6OV83QThFbE5WTFRPVzBGY0dVS0FOTE9KaFItWFpXMnpYaVYzWlA2V2p5ajl0RHBLUV9qWkF1cmVac3BkYzVYZjhRT3J0ZWRhVDlEamJHa1hOVjBSMWRHOHRzbFl4TE1xQTVtUDVLenFxaHkxRXYzSkxRSkpmV0lTT2Q0MloxOU1ubkJXTllfb3pnR2VtakFMXzhuNGt5ZkJQMDRld2JoR3ZPTVVMcXNRQzV4al9hdlFKanp4blBHQTdzZzNpYk9wTlVXNzhuQ25LWW9IaDM3NlZ3LWVZZ0pmMVp1cDNfSVVJNkdLMUhGOTNrd0xFR2IyTU01V0Rsd3BWd0tuWS04R0ZMMg?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-84eef73a3ca5",
-      "date": "2026-12-28",
-      "time": "11:10",
-      "added_at": "2026-12-29 02:51",
-      "title": "神秘資金押注美債殖利率跌破4%",
-      "summary": "910萬賭11.6億！神秘資金押注十年期美債殖利率跌破4% 尾部風險對沖還是豪賭？",
-      "rationale": "未經證實，與AI產業無直接關聯",
-      "category": "各國金融體系",
-      "score": 0.0,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBNakZTSHVxS2xmbGt3eVR4QTNFMzhOU1IzMVVERWZ3ODhkX3BuQlBHRl9UUXNZcC1iWkhXbWFaX0lvZjI1VTRvaGVKeVgwbmM?oc=5",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KZTFTcFhab1ZURTVsRElZU1VDVW9VbW9OX1hrWjFFaEpwYnNYSmVycDRVTFFEVGRVS0ZUOWpQU0NBTWV3dVhHQ2UxZWRwN1J4cTVhcHpLV01pTHVPblM1dmt6WWE?oc=5",
       "judged_by": "model"
     },
     {
@@ -351,23 +366,6 @@
       "companies": [],
       "source": "PChome Online 新聞",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNmhVMmJEYUxkcnNZUTl5ZHpRdlBzb0hkbERCSmQ4Skd0bXNucDV3RnBRMUlsaDZFbGZYaDRXRncyZHZJSV9VUlpjamo2ZVZuWDlORUpQS1VRZWJJX184TlVzcE5IQmNaMXlCTUpvWXM0QlJhZVNwQmdnd2dXZzBCR1VmUGV2eXJI?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-aeaed13e7457",
-      "date": "2026-12-28",
-      "time": "12:51",
-      "added_at": "2026-12-29 01:15",
-      "title": "金管會出手防過度槓桿限制股票計入收入",
-      "summary": "金管會再出手防過度槓桿！統一DBR 22倍算法 股票、ETF市值「不宜」折算計入月收入 | 太報",
-      "rationale": "融資疑慮升，企業資金壓力增加，屬利空",
-      "category": "各國金融體系",
-      "score": -0.5,
-      "companies": [
-        "統一"
-      ],
-      "source": "LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5nX1MyWFRYWkpmQVFBa0V0MnRBMzhHbmFNT1ZfQ3lmM1d4b081cU9mZmRxMEFoOXpKVFNlSC0taUJlcGFLOVNUQ1RnenFtZ25STTVSTmNjTDF2WjdybHhLOUJVaFliYmFPV0F5R19xazRxbU9aSDdFZEdCemtldw?oc=5",
       "judged_by": "model"
     },
     {
@@ -3218,12 +3216,12 @@
   ],
   "stance": {
     "tw": {
-      "label": "中性偏多",
-      "text": "台積電獲利受制於美中協調，聯電擴產帶動成熟製程，AI伺服器需求穩健，但地緣政策風險仍存。"
+      "label": "中性偏空",
+      "text": "台股成交量縮減、外資買超有限，地緣風險與政策摩擦加劇，但AI財報利多仍存，整體偏空。"
     },
     "us": {
-      "label": "利空",
-      "text": "美空襲古巴引發地緣緊張，晶片禁令擴大，AI產業受制於地緣與管制，財報前景黯淡。"
+      "label": "中性偏多",
+      "text": "聯準會降息與AI產業資金流入帶動市場，但地緣風暴與財報黑箱抑制成長預期，整體中性偏多。"
     }
   },
   "market": {
@@ -3259,54 +3257,54 @@
   "sectors": [
     {
       "name": "輝達",
-      "stance": "偏多",
-      "text": "AI伺服器需求強勁，轉租台積電帶動獲利與擴產。"
+      "stance": "分化",
+      "text": "AI伺服器需求強勁，但地緣風險與財報黑箱拖累表現，市場看法分歧。"
     },
     {
       "name": "台積電",
-      "stance": "分化",
-      "text": "美廠購設備需北京點頭，地緣風險高，但獲利與訂單仍具動能。"
+      "stance": "偏多",
+      "text": "設備購置需北京點頭，但擴產與訂單穩定，基本面仍具撐力。"
     },
     {
       "name": "聯發科／博通",
       "stance": "中性",
-      "text": "無直接財報或政策支持，市場關注度偏低。"
+      "text": "無直接財報或政策事件，市場關注度有限，未顯著動能。"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "中性偏多",
-      "text": "AI擴產帶動需求，但未見明確財報或訂單支持。"
+      "text": "AI需求強勁，但無具體財報或政策支持，影響有限。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "AI伺服器與客製化晶片需求成長，產業展望正面。"
+      "text": "多個財報顯示AI伺服器與算力需求成長，帶動相關產業。"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性",
-      "text": "無具體事件支持，資金流動未顯著變化。"
+      "text": "無明確事件支持，資金流動與市場情緒偏穩。"
     },
     {
       "name": "資安基金／ETF",
       "stance": "偏多",
-      "text": "銀企直連遭入侵，資安風險上升，引發投資者關注。"
+      "text": "兆豐掌握資安新商機，AI防禦需求上升，帶動資安投資。"
     },
     {
       "name": "高股息基金／ETF",
-      "stance": "中性",
-      "text": "無明確利潤或市場變化，資金配置未顯著調整。"
+      "stance": "中性偏空",
+      "text": "台股量縮與市場震盪，高股息資金配置趨保守，無明顯動能。"
     }
   ],
   "watchlist": [
-    "美空襲古巴引發地緣風險，半導體供應鏈受影響，需觀察實際供應中斷情況。",
-    "台積電美廠設備購置受制於北京點頭，政策協調進度影響產能擴張。",
-    "AI伺服器大廠EPS成長，顯示AI需求強勁，但產業擴產速度與成本需持續觀察。",
-    "聯電擴產成熟製程與矽光子，技術路線受市場驗證，需關注實際產能與訂單。",
-    "中國首推AI專法草案，可能影響全球AI內容權屬與商業模式發展。"
+    "台積電設備購置需北京點頭，影響產能擴張進度。",
+    "輝達財報受地緣風暴衝擊，未來出貨與獲利存疑。",
+    "中國企業搶算力引發債務風險，需關注產業資金壓力。",
+    "外資掃貨台股ETF，反映資金配置轉向台灣科技。",
+    "矽光子技術受美國管制，台廠擴產受制於外部規範。"
   ],
   "market_updated_at": "2026-12-29 02:51",
-  "overview_updated_at": "2026-12-29 02:06",
+  "overview_updated_at": "2026-12-29 03:39",
   "morning_report": {
     "date": "2026-12-28",
     "updated_at": "2026-12-28 07:44",
@@ -4861,32 +4859,32 @@
     },
     {
       "id": "rss-de1bd2fb2fb7",
-      "k": "2026封關秀太狂股債ETF雙破天荒外資回頭掃貨",
-      "t": "2026封關秀太狂！股債ETF雙破天荒 外資回頭掃貨台股21.33億美元",
+      "k": "外資掃貨台股ETF破天荒",
+      "t": "外資掃貨台股 ETF破天荒",
       "d": "2026-12-28"
     },
     {
       "id": "rss-948a9bcb367c",
-      "k": "從玩具到味精商皆瘋算力中國AI淘金熱恐引爆債務危",
-      "t": "從玩具到味精商皆瘋算力 中國AI淘金熱恐引爆債務危機",
+      "k": "中國企業瘋搶算力恐引債務危機",
+      "t": "中國企業瘋搶算力恐引債務危機",
       "d": "2026-12-28"
     },
     {
       "id": "rss-03f8ed9b6cab",
-      "k": "台股量縮震盪逾千點外資小買14億三大法人買超26",
-      "t": "台股量縮震盪逾千點 外資小買14億、三大法人買超26.31億元",
+      "k": "台股震盪外資買超法人積極",
+      "t": "台股震盪外資買超法人積極",
       "d": "2026-12-28"
     },
     {
       "id": "rss-836972770bb9",
-      "k": "AI更需要防禦力兆豐00943掌握資安新商機財經",
-      "t": "AI更需要防禦力兆豐00943掌握資安新商機- 財經新聞",
+      "k": "AI需防禦力兆豐掌握資安新商機",
+      "t": "AI需防禦力 兆豐掌握資安新商機",
       "d": "2026-12-28"
     },
     {
       "id": "rss-6270d47284d2",
-      "k": "美科技戰延伸至東南亞學者點出AI供應鏈3大挑戰中",
-      "t": "美科技戰延伸至東南亞 學者點出AI供應鏈3大挑戰 | 中央廣播電臺",
+      "k": "美科技戰擴及東南亞挑戰AI供應鏈",
+      "t": "美科技戰擴及東南亞 挑戰AI供應鏈",
       "d": "2026-12-28"
     },
     {
@@ -4905,6 +4903,30 @@
       "id": "rss-84eef73a3ca5",
       "k": "910萬賭116億神秘資金押注十年期美債殖利率跌",
       "t": "910萬賭11.6億！神秘資金押注十年期美債殖利率跌破4% 尾部風險對沖還是豪賭？",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-7f6eaddaae87",
+      "k": "台股量縮至5290億收跌170點外資連3買僅加碼",
+      "t": "台股量縮至5,290億、收跌170點 外資「連3買」僅加碼14.66億",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-e1bfcd1a3371",
+      "k": "要嘛畢業要嘛套牢成交量急凍台股V轉收黑丟3萬8Y",
+      "t": "「要嘛畢業，要嘛套牢」成交量急凍！台股V轉收黑丟3萬8｜Yahoo財經掃描",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-40ded53b692d",
+      "k": "台股快要沒人玩量能再探低三大法人買超26億元",
+      "t": "台股快要沒人玩？量能再探低 三大法人買超26億元",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-875a56f4e12a",
+      "k": "20261228商傳媒AI產業一週大事失控與走私",
+      "t": "【2026-12-28】《商傳媒｜AI產業一週大事》失控與走私引爆美官方全面接管",
       "d": "2026-12-28"
     },
     {
