@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-29 05:40",
+  "updated_at": "2026-12-29 06:22",
   "range": {
     "start": "2026/12/25",
     "end": "2026/12/29"
   },
-  "headline": "AI算力需求強勁，地緣衝突與政策管制帶來風險，台廠擴產獲利受惠",
+  "headline": "AI算力需求強勁，台積電與輝達獲利擴張，地緣風險與政策管制帶來部分利空。",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,21 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-6c9a6ddb1ca3",
+      "date": "2026-12-29",
+      "time": "05:46",
+      "added_at": "2026-12-29 06:21",
+      "title": "2027台海拉警報 美可能出兵 台握晶片優勢",
+      "summary": "2027台海拉警報！台握晶片、島鏈優勢 美會出兵？專家曝最大變數",
+      "rationale": "軍用需求曝光升高出口管制與政治壓力，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -1.5,
+      "companies": [],
+      "source": "三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA3MUR0bkZQRWMzRGE1cjFKSktINzhDM0FnQm9Td1FURHo4S0VDdjR5NHJ1NWNXbkU1OW95OFNRMkR5WTlTeWxLMNIBTEFVX3lxTFB6Q3RXOTVsSlNxQzk1UHFGZ3lmQ0JJNkxMWnFQdmtleHVudXh2SVowY2pyMmN6aXNYOVFBdDI4VE9jSFdmTHplM0JranI?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-cb57ca9c8d8d",
       "date": "2026-12-29",
@@ -99,18 +114,52 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-141238f09532",
+      "id": "rss-3e08e5a7e7d4",
       "date": "2026-12-28",
-      "time": "16:42",
-      "added_at": "2026-12-29 05:40",
-      "title": "訊聯生技領漲台股避險",
-      "summary": "【即時新聞】訊聯生技族群領漲強攻漲停，台股震盪千點資金避險首選",
-      "rationale": "生技族群漲停屬資金避險，與AI產業無直接關聯",
+      "time": "23:10",
+      "added_at": "2026-12-29 06:21",
+      "title": "輝達AI租賃轉型 2030市值上看5.5兆美元",
+      "summary": "【即時新聞】輝達(NVDA)AI租賃轉型引發市場關注，法人推演2030年市值上看5.5兆美元！",
+      "rationale": "AI租賃轉型帶動長期需求，預期市值大幅成長",
       "category": "財報與資金流",
-      "score": 0.1,
-      "companies": [],
+      "score": 2.2,
+      "companies": [
+        "輝達"
+      ],
       "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN2R5NnludlpRSWV5RUJOdGtfa2FGeWVYSW1tMFppQ1lpaFpZMHkwSFhPbUpJV3V0RWFzWWxka2JlZ3VRak5feUJJNzhjYTZaLVJfVjBBN1RGcEk4RlhiOXd1c1pGbjh6TVM1bHNSbWh6ckZ4dGJuQXo5VF8yN00wNWZGbV8yVGJNcHRHMDBScmw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWmQ2bTR4RDd6U2lfWlJhNjhGSzU3OVpScjhGbXZqQVM0TFVKNlZJcUR2UVN5eHpLekdqcXlPcF9hUm1DUU5xaUduQnRPNnpCM1BaSDRBdVNNb2VDNW1USERlT2tDOGZyZ3VtckdtbVBpam02RklwWFZUU240ZG54eC16azVnQXVZcW5LRFo1SUo?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-7b4cedc08ca3",
+      "date": "2026-12-28",
+      "time": "14:25",
+      "added_at": "2026-12-29 06:21",
+      "title": "台股急殺失守3.8萬 熱門股瑞祺電營收年增40%",
+      "summary": "台股急殺 832 點收跌 169 點失守 3.8 萬！12/28 盤後整理＋熱門股瑞祺電營收年增 40% 漲停創高",
+      "rationale": "股價重挫反映市場風險，顯示資金流出",
+      "category": "財報與資金流",
+      "score": -0.8,
+      "companies": [],
+      "source": "vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tVmRtcmxNbDVPY2hWdE5hRHlZc3laOTBORXdKOU9adExJaG5IUUVSZmZjY3diRUJBZEZHcGdJWmpnWGRRLTgwSUlNOWM5ZjlHVTJEeDZhd0pzLUdfMWfSAWNBVV95cUxPXzF6S29QTVhfb2QxcG9JS0Z2TmVuSWo1VTFFam8ySmNzM29pRnBLd190UEozZFFhNnJQMkl5NFJUT3hrVHVNNWVtQVNRVlM5M3h2UzZTTGVfNWdhOVpURDBUeTQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-2132b9932605",
+      "date": "2026-12-28",
+      "time": "10:00",
+      "added_at": "2026-12-29 06:21",
+      "title": "台積電預估本益比14倍 2027迎震盪市",
+      "summary": "台積電預估本益比14倍甜了？ 2027迎震盪「猴市」股海老牛點名4大避風港",
+      "rationale": "本益比預估反映市場估值，屬中性偏利多",
+      "category": "財報與資金流",
+      "score": 0.5,
+      "companies": [
+        "台積電"
+      ],
+      "source": "今周刊",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRGJ4eS1TLVByQ2p4azlSY3c4dm5td2pYNk5DVUNySDR1WjRKNjU5dzYxM0ZYaVd6ODU0NTlDbVFweUM2Y0x6TDNlYVlsX3pNU3MtWmpmbGNicFU4Z19lU1dqVzFxMUxhWGFHTHdoYjlNR3dRV2pFTkRmdGMxQW50dg?oc=5",
       "judged_by": "model"
     },
     {
@@ -171,21 +220,6 @@
       "companies": [],
       "source": "LINE TODAY",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbHNJMzdpbU5CT1lrUFhzM0pPV2o3UFFlSzl6M2QzOVVJclM0dnVzMnlFY1ExQnF3aGhQR0tZMkI1UVhtWlk3cFpYWE5wR0hOVG8yR1Z2WVJyY3JvWW5Ld251RjFNOFdMd3Nhd1JKOUNZVEQ3eHhhNWpNcEVGNDl5eA?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-40ded53b692d",
-      "date": "2026-12-28",
-      "time": "15:05",
-      "added_at": "2026-12-29 03:36",
-      "title": "台股量能探低三大法人買超26億",
-      "summary": "台股快要沒人玩？量能再探低 三大法人買超26億元",
-      "rationale": "量能持續低迷，買超雖有但市場動能不足",
-      "category": "財報與資金流",
-      "score": -0.2,
-      "companies": [],
-      "source": "UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBIa1ZWUnBReDY5TDlaQVhNdTRxRU9oVkRuVm5oYnFJME5ONEtYRkcxLTFpZm92a2ZJWmU5eG9YQ1RPWjJqZ2d2QVdtZE52S25f0gFWQVVfeXFMTmRHc3E0WWp5RnJqY0pVUk9kdUhQQUYwcW1Ga3ZHbEZEQW5qdnJyQU1VQ0pFb3ZtTU1nQ0p5YnRCVVFDLWpscnhHUnhIV3IxQXhhRTRYOEE?oc=5",
       "judged_by": "model"
     },
     {
@@ -2777,21 +2811,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-055499eb30f1",
-      "date": "2026-12-26",
-      "time": "12:02",
-      "added_at": "2026-12-26 13:06",
-      "title": "黃仁勳宣布Vera Rubin只租不賣改寫AI財報規則",
-      "summary": "從賣鏟子變包租公！黃仁勳宣布Vera Rubin只租不賣，會改寫AI財報規則嗎？",
-      "rationale": "AI設備租賃模式將擴大收入流，提升財報穩定性，利多產業與股價",
-      "category": "財報與資金流",
-      "score": 0.8,
-      "companies": [],
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhVU9iQlpxYnllRlRPN053WVJhMVlDYWE0eVNmYThvRERzRjVTVTVjajBXYkU2YlBqUUt5X1Vidko5SU44cUZheEJzTk5YMXFWTGVnNjRHR1Y5WXQ4eWfSAWNBVV95cUxQZFU1TEJIcHJGcV9fQ0R6Y1cyRmtkUy1JMlNBTkk5bUlJeUF2eENTZzBLakFUZHRndlFnd2xLbE5tZ3Q3dzJKbzhWU1BsVmNpOGJ0VmVlNWZlcVYyZnFmaTROUUE?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ptt-81a6e1fc1366",
       "date": "2026-12-26",
       "time": "11:56",
@@ -2870,21 +2889,6 @@
       "companies": [],
       "source": "ETtoday財經雲",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HZy1kTGVRT1Utbzk4czg2cEI0Z2Vpbjc2SGFzWkIzby1wSDgyWG9OVS1neHpfYjVsM3ZCSDBwdUNaMklZdTJFM09HNkhtZjVfaGfSAVBBVV95cUxQQ1ZRZnFfRGxSSDM2UFlLUHpUNEVna09nbGYyeGNad0pjX0lSZEJTQ2lMZWU3RVUxeW4xckVCUzBqWmR1OTZ3S1RCRi16elZFMQ?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-b38711695009",
-      "date": "2026-12-26",
-      "time": "04:02",
-      "added_at": "2026-12-26 04:17",
-      "title": "軟銀俄亥俄AI園區融資斷鏈風險攀升",
-      "summary": "軟銀押注5千億美元俄亥俄AI園區遇考驗：SB Energy暫緩上市，融資斷鏈風險攀升",
-      "rationale": "融資斷鏈風險攀升，資金問題影響AI園區發展，未經證實",
-      "category": "財報與資金流",
-      "score": -0.8,
-      "companies": [],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWVkxLUF0MXJtOXNaTVJ5cVN6c3hTbFpZMzVSVVZMQVQ3V2d2NGsyZ0daREFsQzRmUklBTVZFTjN3Mjg5b1Z5UUtrdFI5bHVmVE5JTG51bjJZTFctUzVmSlh0NWpHSXlxNHU1amZMdU9XM1E5SXBBX0Q0bmdiYUhPSktnWkQtZWJYdzJ1aExn?oc=5",
       "judged_by": "model"
     },
     {
@@ -3224,11 +3228,11 @@
   "stance": {
     "tw": {
       "label": "中性偏多",
-      "text": "台積電擴產與輝達轉租獲利增，AI伺服器訂單成長，台廠積極擴產帶動需求。"
+      "text": "台積電擴產與晶片優勢受肯定，外資買超顯示資金流入，但地緣與政策風險仍存。"
     },
     "us": {
-      "label": "中性偏空",
-      "text": "美地緣行動與管制加劇，矽光子技術受壓，財報黑箱與資金壓力增加風險。"
+      "label": "中性偏多",
+      "text": "輝達AI伺服器與租賃轉型帶動成長，美國資金配置轉向AI，技術趨勢明確支持。"
     }
   },
   "market": {
@@ -3265,53 +3269,53 @@
     {
       "name": "輝達",
       "stance": "偏多",
-      "text": "AI伺服器訂單增加，擴產與模型開放帶動出貨與獲利。"
+      "text": "AI伺服器出貨與租賃轉型帶動獲利與市值成長。"
     },
     {
       "name": "台積電",
       "stance": "偏多",
-      "text": "美廠購設備需北京點頭，但擴產與晶片管制受惠，獲利穩定。"
+      "text": "晶片優勢與國際設備訂單支持，擴產需求穩健。"
     },
     {
       "name": "聯發科／博通",
       "stance": "中性",
-      "text": "無直接事件，未見訂單或政策明確支持，資訊有限。"
+      "text": "無直接事件，僅有晶片管制提及，缺乏具體影響數據。"
     },
     {
       "name": "甲骨文／CoreWeave",
-      "stance": "中性偏多",
-      "text": "AI模型討論與算力需求上升，但無具體訂單或政策支持。"
+      "stance": "中性偏空",
+      "text": "違約保障上升，顯示金融風險增加，無明確利多支撐。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "AI伺服器需求強勁，台廠擴產與訂單成長帶動整體表現。"
+      "text": "AI伺服器擴產與算力需求強勁，帶動相關產業成長。"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性",
-      "text": "無明確事件，僅有資安與AI題材零星觸及，資訊不足。"
+      "text": "無直接事件，資金流動與產業動能未明確反映。"
     },
     {
       "name": "資安基金／ETF",
       "stance": "偏多",
-      "text": "AI資安威脅與盜竊事件增加，資安投資需求上升。"
+      "text": "AI資安威脅引發投資關注，兆豐掌握新商機。"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "外資掃貨台股，但市場震盪與量縮顯示資金流動性不穩。"
+      "text": "台股量縮與資金流動不明，缺乏明確股息支持訊號。"
     }
   ],
   "watchlist": [
-    "輝達擴產與台積電設備合作推動AI伺服器需求持續成長。",
-    "台股外資買超與成交量縮減，資金動能仍待觀察。",
-    "中國企業搶算力引發債務風險，需關注產業資金流動。",
-    "矽光子技術受美國管制，台廠擴產與技術替代進度待確認。",
-    "AI專法草案推動，內容權屬規範可能影響產業發展方向。"
+    "輝達AI租賃轉型與2030市值目標持續獲得市場認可。",
+    "台積電美廠設備購置需北京點頭，反映國際供應鏈協調壓力。",
+    "AI伺服器擴產帶動工業不動產需求，產業鏈邏輯強化。",
+    "中國企業搶算力引發債務風險，需關注財務負債結構。",
+    "台股外資買超與成交量縮減，資金動能仍待觀察。"
   ],
   "market_updated_at": "2026-12-29 05:40",
-  "overview_updated_at": "2026-12-29 05:05",
+  "overview_updated_at": "2026-12-29 06:26",
   "morning_report": {
     "date": "2026-12-28",
     "updated_at": "2026-12-28 07:44",
@@ -4050,14 +4054,20 @@
     },
     {
       "id": "rss-cb57ca9c8d8d",
-      "k": "債市先喊怕輝達Meta違約保障創新高甲骨文首破4",
-      "t": "債市先喊怕！輝達 Meta違約保障創新高、甲骨文首破420基點、軟銀衝上2009年來最高",
+      "k": "輝達甲骨文軟銀違約保障創新高",
+      "t": "輝達甲骨文軟銀違約保障創新高",
       "d": "2026-12-29"
     },
     {
       "id": "rss-932f77a3b509",
-      "k": "比中國俄羅斯更危險川普痛批Fed是美國頭號敵人市",
-      "t": "比中國、俄羅斯更危險！川普痛批Fed是美國頭號敵人 市場估1月升息機率達85%",
+      "k": "川普批Fed升息機率升至85",
+      "t": "川普批Fed升息機率升至85%",
+      "d": "2026-12-29"
+    },
+    {
+      "id": "rss-6c9a6ddb1ca3",
+      "k": "2027台海拉警報台握晶片島鏈優勢美會出兵專家曝",
+      "t": "2027台海拉警報！台握晶片、島鏈優勢 美會出兵？專家曝最大變數",
       "d": "2026-12-29"
     },
     {
@@ -4970,6 +4980,24 @@
       "id": "rss-141238f09532",
       "k": "即時新聞訊聯生技族群領漲強攻漲停台股震盪千點資金",
       "t": "【即時新聞】訊聯生技族群領漲強攻漲停，台股震盪千點資金避險首選",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-3e08e5a7e7d4",
+      "k": "即時新聞輝達NVDAAI租賃轉型引發市場關注法人",
+      "t": "【即時新聞】輝達(NVDA)AI租賃轉型引發市場關注，法人推演2030年市值上看5.5兆美元！",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-7b4cedc08ca3",
+      "k": "台股急殺832點收跌169點失守38萬1228盤",
+      "t": "台股急殺 832 點收跌 169 點失守 3.8 萬！12/28 盤後整理＋熱門股瑞祺電營收年增 40% 漲停創高",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-2132b9932605",
+      "k": "台積電預估本益比14倍甜了2027迎震盪猴市股海",
+      "t": "台積電預估本益比14倍甜了？ 2027迎震盪「猴市」股海老牛點名4大避風港",
       "d": "2026-12-28"
     },
     {
