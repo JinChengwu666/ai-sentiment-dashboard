@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 19:36",
+  "updated_at": "2026-12-28 20:30",
   "range": {
     "start": "2026/12/24",
     "end": "2026/12/28"
@@ -14,6 +14,21 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-3cc2c9bf5f93",
+      "date": "2026-12-28",
+      "time": "18:59",
+      "added_at": "2026-12-28 20:30",
+      "title": "美國開兩場戰爭預計指數見20000",
+      "summary": "TWA00 加權指數- 美國同時開兩場戰爭：古巴+伊朗，準備20000見！送分題，空 - 股市爆料同學會",
+      "rationale": "戰爭風險升級導致市場恐慌，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -1.4,
+      "companies": [],
+      "source": "CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rRXJHcDYxNlJUbEUwV3hMaFFOMllLdWs4dDJ5OXpaVWRFNGZRYXJDZGpvX0dOZXJTRjlXWXBCdHhMU001dmZpYUFsT09udVFwa1BGSlZ6V3I?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-6ec667dd3132",
       "date": "2026-12-28",
@@ -34,28 +49,15 @@
       "date": "2026-12-28",
       "time": "17:50",
       "added_at": "2026-12-28 19:36",
-      "title": "勤業眾信：AI與科技擴產帶動台灣工業不動產需求| 太報",
+      "title": "AI擴產帶動工業不動產需求",
       "summary": "勤業眾信：AI與科技擴產帶動台灣工業不動產需求| 太報",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "rationale": "AI擴產推動產業設施需求成長",
       "category": "財報與資金流",
-      "score": 0.7,
+      "score": 0.8,
       "companies": [],
       "source": "LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PbzNDcjhLVDJhcFZ0Rkx1bUJseU5Lb0RGV2lUX1czMTdGOVVab3UtWUUxZ0g1SUI2UURlSjFoalprckFoRElzcl9kY1hxajlJZkpYdzB6eHA1a3E1Zm95a19iT0UtVzRJMGN0dG52b00xR3Zn?oc=5"
-    },
-    {
-      "id": "rss-a7086e995aa9",
-      "date": "2026-12-28",
-      "time": "14:04",
-      "added_at": "2026-12-28 19:36",
-      "title": "川普警告稱，晶片法案將使中國進攻台灣「不可避免」",
-      "summary": "川普警告稱，晶片法案將使中國進攻台灣「不可避免」",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
-      "category": "重大政治人物與政策",
-      "score": -0.7,
-      "companies": [],
-      "source": "华尔街日报中文网",
-      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOZ0NTMGZhcGlnQUQ5RUdvcVN4ZkJyUzhfMkczajdwOURzRVloZ0g3NnpYWFVsNy1iYkpHN1NhSEp6QUtmVHBUbkhJUGFsd3ZkTjlnbjFVZjB0eVk4NnROS1dMUTNrT1NsTG5LYkFFdkZld0JOTU5MVzJJR3ZhYi15aHRSSmM1UDJhVnJ4ZGV4OU00YVF4ZW5FR3RWVUtCUU5qQjhncmJpNzdGSXhlc1lEZXotQXBRa05GY2xPM2J6MUx0X0otUnRSYmV4OVhxYTRCd09sbjJ3UXcyNUE2THJNNHAxLWRxRDBlXzd4cDllUFR3T2RXOE5mTHBWZmpETGE3MFc0R2ZUZDNkdnE2ODY4LS1FTjcyTmFoRlFzNmZRYTFXVXZvUEFHV2JPSWM0NUFTM09fUE84RnU4UnhodXBWbkROdU8wek1DQWhXVg?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PbzNDcjhLVDJhcFZ0Rkx1bUJseU5Lb0RGV2lUX1czMTdGOVVab3UtWUUxZ0g1SUI2UURlSjFoalprckFoRElzcl9kY1hxajlJZkpYdzB6eHA1a3E1Zm95a19iT0UtVzRJMGN0dG52b00xR3Zn?oc=5",
+      "judged_by": "model"
     },
     {
       "id": "rss-9ae2764695c0",
@@ -70,6 +72,21 @@
       "companies": [],
       "source": "自由財經",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CNHREMWdGTkhOQklLS3Q2Snd4bXFucXhGUVlSUThTVW5idWh4bHdfMVdCdzF0ZzRRemNGWnZFX19SV25IUkl1cnNRTjc2U29WRHNEZEdB0gFbQVVfeXFMT2FkdnIwdzdJeXRpWlVUNE1NT1ZnTGhYcmhxT1lCYlc3X19TMnYzVmI4ZTA3OHBWdTNkanV3dERud19aR0lMMFdlQTJPX1FRLTdBZU5QUnM3UnFPYw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-a7086e995aa9",
+      "date": "2026-12-28",
+      "time": "14:04",
+      "added_at": "2026-12-28 19:36",
+      "title": "川普警告晶片法案引發中國進攻台灣",
+      "summary": "川普警告稱，晶片法案將使中國進攻台灣「不可避免」",
+      "rationale": "政策威脅升高出口管制與地緣風險",
+      "category": "重大政治人物與政策",
+      "score": -1.2,
+      "companies": [],
+      "source": "华尔街日报中文网",
+      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOZ0NTMGZhcGlnQUQ5RUdvcVN4ZkJyUzhfMkczajdwOURzRVloZ0g3NnpYWFVsNy1iYkpHN1NhSEp6QUtmVHBUbkhJUGFsd3ZkTjlnbjFVZjB0eVk4NnROS1dMUTNrT1NsTG5LYkFFdkZld0JOTU5MVzJJR3ZhYi15aHRSSmM1UDJhVnJ4ZGV4OU00YVF4ZW5FR3RWVUtCUU5qQjhncmJpNzdGSXhlc1lEZXotQXBRa05GY2xPM2J6MUx0X0otUnRSYmV4OVhxYTRCd09sbjJ3UXcyNUE2THJNNHAxLWRxRDBlXzd4cDllUFR3T2RXOE5mTHBWZmpETGE3MFc0R2ZUZDNkdnE2ODY4LS1FTjcyTmFoRlFzNmZRYTFXVXZvUEFHV2JPSWM0NUFTM09fUE84RnU4UnhodXBWbkROdU8wek1DQWhXVg?oc=5",
       "judged_by": "model"
     },
     {
@@ -92,30 +109,47 @@
       "date": "2026-12-28",
       "time": "18:00",
       "added_at": "2026-12-28 18:51",
-      "title": "12/28國際晚報｜台海封鎖台灣天然氣僅撐11天恐波及半導體、川普稱美軍F-35空襲古巴投32枚炸彈、新千歲機場暴雪3900人過夜| 國際中心| 新聞",
+      "title": "台海封鎖恐波及半導體F-35空襲古巴",
       "summary": "12/28國際晚報｜台海封鎖台灣天然氣僅撐11天恐波及半導體、川普稱美軍F-35空襲古巴投32枚炸彈、新千歲機場暴雪3900人過夜| 國際中心| 新聞",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "rationale": "地緣衝突升級影響半導體供應鏈穩定",
       "category": "重大政治人物與政策",
-      "score": -1.4,
+      "score": -1.5,
       "companies": [],
       "source": "風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5QTDlBWnVPZ2Jiejc3b3J6Z2hEN3lDcmNWMlBhSDEwSmRkVUpLY21nbnpjZkg5MkRVeHFoWlozdS1zWGJTLVFMVlhmZUlCdw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5QTDlBWnVPZ2Jiejc3b3J6Z2hEN3lDcmNWMlBhSDEwSmRkVUpLY21nbnpjZkg5MkRVeHFoWlozdS1zWGJTLVFMVlhmZUlCdw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-29c0b3d4daf3",
+      "date": "2026-12-28",
+      "time": "07:53",
+      "added_at": "2026-12-28 18:51",
+      "title": "台股跌25％融資減34％",
+      "summary": "台股封關倒數1／台股跌25％、融資大減34％！專家揭反彈3關卡 趁機淘汰「做夢股」",
+      "rationale": "股價重挫且融資大減，反映市場資金緊縮，屬利空",
+      "category": "財報與資金流",
+      "score": -1.5,
+      "companies": [],
+      "source": "LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYUg3aFpYQ2xGdUtodDJFX3JFMGhXTGdQSGVBaHZIeUYyY2RBTzk0eXplQVB0Z3UzQ1RiU1hZTHc2MmRTbEUzdmp6Z0dnTEpNWnY2ZUZCSGs1MWloWHBTUE5vT2hzMzE3ZV8wbUxaSW5xQWR3bXB4cmNUWVl2ZDJyTw?oc=5",
+      "judged_by": "model"
     },
     {
       "id": "rss-18c8d775026a",
       "date": "2026-12-28",
       "time": "16:24",
       "added_at": "2026-12-28 18:51",
-      "title": "華新科迎AI轉單潮 MLCC漲價、擴產成焦點",
+      "title": "華新科迎AI轉單潮MLCC漲價擴產",
       "summary": "華新科迎AI轉單潮 MLCC漲價、擴產成焦點",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "rationale": "AI轉單與漲價顯示需求旺盛",
       "category": "財報與資金流",
-      "score": 0.7,
+      "score": 1.5,
       "companies": [
         "華新科"
       ],
       "source": "Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQQjB2UmRhWUpmTEtJMHVONmlKNldvWFdEVU9DX2xZVmU2dTF0enliV2RjQmxHVDBNN0dOOWxQSEtGbVdMeDFoeHZFUkR4Sms4SE95LURLb2M0ejdKVS1JYm56NkFhWFV0ODBjU09udEhBdnN2SWhxcXdrNVE4Skl1SzJGWG1OSGZnRTY3OFNnNUFUUGJFcFVia1dTZ1hndVQtUlloY2JSQ214UGE4ZDVwZnBfdUY1cmwwRTN6dGxNVDJPU3hMQmF5WTFyU0FqUlVNX3hlRnh1elc0YzlaLUhrRm9MdHVVdUdhNnZEOTRVeGZYSWd6d3E1dVM5N3hURVZhNFVua0Z3?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQQjB2UmRhWUpmTEtJMHVONmlKNldvWFdEVU9DX2xZVmU2dTF0enliV2RjQmxHVDBNN0dOOWxQSEtGbVdMeDFoeHZFUkR4Sms4SE95LURLb2M0ejdKVS1JYm56NkFhWFV0ODBjU09udEhBdnN2SWhxcXdrNVE4Skl1SzJGWG1OSGZnRTY3OFNnNUFUUGJFcFVia1dTZ1hndVQtUlloY2JSQ214UGE4ZDVwZnBfdUY1cmwwRTN6dGxNVDJPU3hMQmF5WTFyU0FqUlVNX3hlRnh1elc0YzlaLUhrRm9MdHVVdUdhNnZEOTRVeGZYSWd6d3E1dVM5N3hURVZhNFVua0Z3?oc=5",
+      "judged_by": "model"
     },
     {
       "id": "rss-9aae521ed5d6",
@@ -137,16 +171,17 @@
       "date": "2026-12-28",
       "time": "18:07",
       "added_at": "2026-12-28 18:51",
-      "title": "家登11月營收創新高 明年先進封裝訂單放量",
+      "title": "家登11月營收創新高明年訂單放量",
       "summary": "家登11月營收創新高 明年先進封裝訂單放量",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "rationale": "營收創新高且訂單放量反映強勁需求",
       "category": "財報與資金流",
-      "score": 1.4,
+      "score": 1.5,
       "companies": [
         "家登"
       ],
       "source": "Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQc0dKNVoxUGY3dUVWa3J0MmF6ZThfbmlVbnYtbmJnblpSa0YzNUhXdTI0NEVLbjdfamNza2xlSFppeFJ6dDIyOVg2TkFueWdKYnRZMWhxal8zYWF1bkhXckVLLU5rSXR3TkZOeHhWR2ktaGJsSkI2V2lfM3RsVHgxdmZKd18ydjBEbjZXek8tYklZZ0o1cHRFVHdHNVd6R2FVZHhuN1BpS2wtcU16NXF3Mm10TTBKa241Zkphd3RIbEdOdjFMWWVYTzJTc2JiSGc0MG81dDNKbXVEMU1KZ3Q0dnRlWGFMUDJMMnhrNVp4LU1CcGZ4ME9GRjNndy0zMlUyT00yUTRhWjlSVmZJSTNhSWk2d016NHEzV3pTX3ZMTjVrZFVEbDNsVEFVdHdGaGc?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQc0dKNVoxUGY3dUVWa3J0MmF6ZThfbmlVbnYtbmJnblpSa0YzNUhXdTI0NEVLbjdfamNza2xlSFppeFJ6dDIyOVg2TkFueWdKYnRZMWhxal8zYWF1bkhXckVLLU5rSXR3TkZOeHhWR2ktaGJsSkI2V2lfM3RsVHgxdmZKd18ydjBEbjZXek8tYklZZ0o1cHRFVHdHNVd6R2FVZHhuN1BpS2wtcU16NXF3Mm10TTBKa241Zkphd3RIbEdOdjFMWWVYTzJTc2JiSGc0MG81dDNKbXVEMU1KZ3Q0dnRlWGFMUDJMMnhrNVp4LU1CcGZ4ME9GRjNndy0zMlUyT00yUTRhWjlSVmZJSTNhSWk2d016NHEzV3pTX3ZMTjVrZFVEbDNsVEFVdHdGaGc?oc=5",
+      "judged_by": "model"
     },
     {
       "id": "rss-97196346fcb0",
@@ -161,21 +196,6 @@
       "companies": [],
       "source": "聯合新聞網",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZamtqMXVueEpqS0hBdGFQbGFodzc4VDluejdkQ1Qwd0NHaUFrSzZFVS1qbklyUVMwVkYzaC1VSlpRWGx2Q1FKbksxcFQxVHhm?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-29c0b3d4daf3",
-      "date": "2026-12-28",
-      "time": "07:53",
-      "added_at": "2026-12-28 18:51",
-      "title": "台股跌25％融資減34％",
-      "summary": "台股封關倒數1／台股跌25％、融資大減34％！專家揭反彈3關卡 趁機淘汰「做夢股」",
-      "rationale": "股價重挫且融資大減，反映市場資金緊縮，屬利空",
-      "category": "財報與資金流",
-      "score": -1.5,
-      "companies": [],
-      "source": "LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYUg3aFpYQ2xGdUtodDJFX3JFMGhXTGdQSGVBaHZIeUYyY2RBTzk0eXplQVB0Z3UzQ1RiU1hZTHc2MmRTbEUzdmp6Z0dnTEpNWnY2ZUZCSGs1MWloWHBTUE5vT2hzMzE3ZV8wbUxaSW5xQWR3bXB4cmNUWVl2ZDJyTw?oc=5",
       "judged_by": "model"
     },
     {
@@ -2630,24 +2650,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-ptt-645ee6a2dad1",
-      "date": "2026-12-25",
-      "time": "02:04",
-      "added_at": "2026-12-25 03:12",
-      "title": "莫德納飆漲輝達崩盤2026年市況劇烈",
-      "summary": "〔編譯魏國金／台北報導〕雅虎財經24日報導，2026是市場劇烈動盪的一年，截至23日收盤，標普50",
-      "rationale": "輝達股價急崩反映市場對AI相關產業信心受挫，未經證實",
-      "category": "財報與資金流",
-      "score": -1.0,
-      "companies": [
-        "輝達"
-      ],
-      "source": "自由財經",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5683234",
-      "ptt_push": "1",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-83b60ed75ed3",
       "date": "2026-12-25",
       "time": "00:46",
@@ -4586,20 +4588,20 @@
     },
     {
       "id": "rss-97196346fcb0",
-      "k": "川普關稅吸金有副作用歐洲築貿易高牆恐擋美企海外財",
-      "t": "川普關稅吸金有副作用！歐洲築貿易高牆恐擋美企海外財路| 全球財經| 全球",
+      "k": "歐洲貿易高牆恐阻美企海外擴張",
+      "t": "歐洲貿易高牆恐阻美企海外擴張",
       "d": "2026-12-28"
     },
     {
       "id": "rss-29c0b3d4daf3",
-      "k": "台股封關倒數1台股跌25融資大減34專家揭反彈3",
-      "t": "台股封關倒數1／台股跌25％、融資大減34％！專家揭反彈3關卡 趁機淘汰「做夢股」",
+      "k": "台股跌25融資減34",
+      "t": "台股跌25％融資減34％",
       "d": "2026-12-28"
     },
     {
       "id": "rss-6ec667dd3132",
-      "k": "川普不簽也不否決美對中晶片管制新法明年1月生效",
-      "t": "川普不簽也不否決！ 美對中晶片管制新法明年1月生效",
+      "k": "美對中晶片管制明年1月生效",
+      "t": "美對中晶片管制明年1月生效",
       "d": "2026-12-28"
     },
     {
@@ -4616,14 +4618,20 @@
     },
     {
       "id": "rss-9ae2764695c0",
-      "k": "財經週報投資趨勢AI應用深化資安與加密技術升級需",
-      "t": "〈財經週報-投資趨勢〉AI應用深化 資安與加密技術升級需求升溫",
+      "k": "AI應用深化資安加密需求升溫",
+      "t": "AI應用深化 資安加密需求升溫",
       "d": "2026-12-28"
     },
     {
       "id": "rss-3ca857908696",
-      "k": "調查揭玩家反感生成式AI五成青年拒絕接觸相關內容",
-      "t": "調查揭玩家反感生成式AI 五成青年拒絕接觸相關內容- 科技新聞",
+      "k": "五成青年拒接觸生成式AI",
+      "t": "五成青年拒接觸生成式AI",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-3cc2c9bf5f93",
+      "k": "TWA00加權指數美國同時開兩場戰爭古巴伊朗準備",
+      "t": "TWA00 加權指數- 美國同時開兩場戰爭：古巴+伊朗，準備20000見！送分題，空 - 股市爆料同學會",
       "d": "2026-12-28"
     },
     {
