@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-29 04:19",
+  "updated_at": "2026-12-29 05:01",
   "range": {
     "start": "2026/12/25",
     "end": "2026/12/29"
   },
-  "headline": "地緣衝擊與財報分歧影響市場，AI相關產業表現分化，台股量縮但外資買超。",
+  "headline": "AI算力需求強勁，地緣衝突與政策管制帶來風險，台廠擴產獲利受惠",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -62,6 +62,21 @@
       ],
       "source": "Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxNUU1IN0NZa2trYlEzWnV4UkMyZUd4N1AtQkp6RnBUVlVmN0p6NWQySllna0ZlWVMyU0gzb0g1ai1mVXpNMU11dFZYQXhGNmE3MFBQOEhaMjVXbllYTEkzTWRyZ3NjTTBfTVA0bklYTkpYZl84U3BrSHQ1TG9GUmVQMVZvX3g5aDRXTEVYbVBoQjhMQ1J2d1V0eldsV0NReW9tY29waU5JeG9BZFVRZnF1OHpmRDZsTlR4amY0TjA0WG5SempIVUxNUlhBNzY3TlpNZUNqRmJBWTkzcWN6clpqNDFqeFVDX2lMbFZlaXdNTF9qdWVLdEotekJjSm1TUFVWQkZRcFZWNTNhUmV4d2pVTXhzV2ZkS1Q5ZEhlYkFjcDNrUjFOczZ2d2I0azZJaW5lTWxaa3NROFFBVDZoeWpmeE5VdFMwMHNrT243ZWZfbWpyZU1yVjExTE0zcFM4Zk1iRGIzTzJHSHFlbzlrMEpjNHViWVlfLXdfbzRRbmVod3ZxaXIyWlN2RlNLbk8zSzFtUDJJVHJvSFVsY3U2QU01MDB3?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-c016fc0b8486",
+      "date": "2026-12-28",
+      "time": "12:02",
+      "added_at": "2026-12-29 05:00",
+      "title": "市場押注2027年升息聯準會訊號",
+      "summary": "市場押注2027年第一季連續升息，聯準會會議紀錄將釋放哪些訊號？",
+      "rationale": "利率政策影響資金成本，但未直接涉及AI產業核心動能，屬中性",
+      "category": "各國金融體系",
+      "score": 0.0,
+      "companies": [],
+      "source": "TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNFIxdUxGSkxlZTZ1NUdZN2Rwd0U5OTVDMklLbU1MaDd2dFpFNl9JREh2N2k0VkttS2w4cTFiWTVzekNuaXVXRVh4RGZzME82cGVKdW9DMm5rcGp3b3MyS0plLW5wa0hKNERCUGl3c1BaZzJhdVp1ZVpTdHUtSTZqRTFtcUNycDAxOVhQcm5WVjY0WkxkeC10QVNjRXlpWUZ0OFl3enFXZjhhNlFfV2Z3MVlFRFhFcFotRkgzQ2p5R2VONUN2dTJZUA?oc=5",
       "judged_by": "model"
     },
     {
@@ -384,21 +399,6 @@
       "companies": [],
       "source": "vocus.cc",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aNzd3THZ2UVFjZDliWHExNFlwV2hiTmpDSUZXLWFRd0hNZVRyT0RGSnNTTUhjMjU1aXpRQkxhNV9IVVVaeXc0ekY4bTA4S0ZJUWN2OWZYeDBFWVZvUnfSAWNBVV95cUxPSU5jOVVxaHROakVVd2VFQkxfVDVIRUJXVGlfNU4yQW44QWpHc0Rrb0IzYkp0TEpOOHEwbF9EVDVTRDJ3VlVuNkt4OWZiTEtDZTE4TlhxV0gwR3phblpDQklScDQ?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-8947be330d9f",
-      "date": "2026-12-28",
-      "time": "11:56",
-      "added_at": "2026-12-29 01:15",
-      "title": "慈大增設AI結合醫管職業培訓",
-      "summary": "慈大增設MBA在職專班AI結合醫管培育永續人才- 生活新聞",
-      "rationale": "人才培育無直接產業擴張，影響微小",
-      "category": "其他",
-      "score": 0.1,
-      "companies": [],
-      "source": "PChome Online 新聞",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNmhVMmJEYUxkcnNZUTl5ZHpRdlBzb0hkbERCSmQ4Skd0bXNucDV3RnBRMUlsaDZFbGZYaDRXRncyZHZJSV9VUlpjamo2ZVZuWDlORUpQS1VRZWJJX184TlVzcE5IQmNaMXlCTUpvWXM0QlJhZVNwQmdnd2dXZzBCR1VmUGV2eXJI?oc=5",
       "judged_by": "model"
     },
     {
@@ -3219,12 +3219,12 @@
   ],
   "stance": {
     "tw": {
-      "label": "中性偏空",
-      "text": "台股成交量縮減、外資買超有限，地緣風險與政策摩擦加劇，但AI財報利多仍存，整體偏空。"
+      "label": "中性偏多",
+      "text": "台積電擴產與輝達轉租獲利增，AI伺服器訂單成長，台廠積極擴產帶動需求。"
     },
     "us": {
-      "label": "中性偏多",
-      "text": "聯準會降息與AI產業資金流入帶動市場，但地緣風暴與財報黑箱抑制成長預期，整體中性偏多。"
+      "label": "中性偏空",
+      "text": "美地緣行動與管制加劇，矽光子技術受壓，財報黑箱與資金壓力增加風險。"
     }
   },
   "market": {
@@ -3260,54 +3260,54 @@
   "sectors": [
     {
       "name": "輝達",
-      "stance": "分化",
-      "text": "AI伺服器需求強勁，但地緣風險與財報黑箱拖累表現，市場看法分歧。"
+      "stance": "偏多",
+      "text": "AI伺服器訂單增加，擴產與模型開放帶動出貨與獲利。"
     },
     {
       "name": "台積電",
       "stance": "偏多",
-      "text": "設備購置需北京點頭，但擴產與訂單穩定，基本面仍具撐力。"
+      "text": "美廠購設備需北京點頭，但擴產與晶片管制受惠，獲利穩定。"
     },
     {
       "name": "聯發科／博通",
       "stance": "中性",
-      "text": "無直接財報或政策事件，市場關注度有限，未顯著動能。"
+      "text": "無直接事件，未見訂單或政策明確支持，資訊有限。"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "中性偏多",
-      "text": "AI需求強勁，但無具體財報或政策支持，影響有限。"
+      "text": "AI模型討論與算力需求上升，但無具體訂單或政策支持。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "多個財報顯示AI伺服器與算力需求成長，帶動相關產業。"
+      "text": "AI伺服器需求強勁，台廠擴產與訂單成長帶動整體表現。"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性",
-      "text": "無明確事件支持，資金流動與市場情緒偏穩。"
+      "text": "無明確事件，僅有資安與AI題材零星觸及，資訊不足。"
     },
     {
       "name": "資安基金／ETF",
       "stance": "偏多",
-      "text": "兆豐掌握資安新商機，AI防禦需求上升，帶動資安投資。"
+      "text": "AI資安威脅與盜竊事件增加，資安投資需求上升。"
     },
     {
       "name": "高股息基金／ETF",
-      "stance": "中性偏空",
-      "text": "台股量縮與市場震盪，高股息資金配置趨保守，無明顯動能。"
+      "stance": "中性",
+      "text": "外資掃貨台股，但市場震盪與量縮顯示資金流動性不穩。"
     }
   ],
   "watchlist": [
-    "台積電設備購置需北京點頭，影響產能擴張進度。",
-    "輝達財報受地緣風暴衝擊，未來出貨與獲利存疑。",
-    "中國企業搶算力引發債務風險，需關注產業資金壓力。",
-    "外資掃貨台股ETF，反映資金配置轉向台灣科技。",
-    "矽光子技術受美國管制，台廠擴產受制於外部規範。"
+    "輝達擴產與台積電設備合作推動AI伺服器需求持續成長。",
+    "台股外資買超與成交量縮減，資金動能仍待觀察。",
+    "中國企業搶算力引發債務風險，需關注產業資金流動。",
+    "矽光子技術受美國管制，台廠擴產與技術替代進度待確認。",
+    "AI專法草案推動，內容權屬規範可能影響產業發展方向。"
   ],
   "market_updated_at": "2026-12-29 04:19",
-  "overview_updated_at": "2026-12-29 03:39",
+  "overview_updated_at": "2026-12-29 05:05",
   "morning_report": {
     "date": "2026-12-28",
     "updated_at": "2026-12-28 07:44",
@@ -4034,14 +4034,14 @@
     },
     {
       "id": "rss-5280efef2838",
-      "k": "即時新聞輝達NVDA技術推升主權AI研調曝202",
-      "t": "【即時新聞】輝達(NVDA)技術推升主權AI，研調曝2027科技業趨勢與微軟等巨頭商機-川爺講美股",
+      "k": "輝達技術推升主權AI2027科技趨勢",
+      "t": "輝達技術推升主權AI 2027科技趨勢",
       "d": "2026-12-29"
     },
     {
       "id": "rss-eecbb997cf79",
-      "k": "2027科技前瞻iPhone迎20週年大改版與A",
-      "t": "2027科技前瞻 iPhone迎20週年大改版與AI資安威脅成焦點",
+      "k": "iPhone20週年大改版AI資安威脅成焦點",
+      "t": "iPhone 20週年大改版 AI資安威脅成焦點",
       "d": "2026-12-29"
     },
     {
@@ -4942,6 +4942,12 @@
       "id": "rss-875a56f4e12a",
       "k": "美官員接管AI產業因失控走私",
       "t": "美官員接管AI產業因失控走私",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-c016fc0b8486",
+      "k": "市場押注2027年第一季連續升息聯準會會議紀錄將",
+      "t": "市場押注2027年第一季連續升息，聯準會會議紀錄將釋放哪些訊號？",
       "d": "2026-12-28"
     },
     {
