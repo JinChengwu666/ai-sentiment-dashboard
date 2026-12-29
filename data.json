@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 00:00",
+  "updated_at": "2026-12-30 00:50",
   "range": {
     "start": "2026/12/26",
     "end": "2026/12/30"
@@ -15,6 +15,71 @@
   },
   "events": [
     {
+      "id": "rss-e3e4a95b30b3",
+      "date": "2026-12-30",
+      "time": "00:11",
+      "added_at": "2026-12-30 00:49",
+      "title": "TD Cowen示警「水門2.0」！輝達風波恐撕裂共和黨、盧特尼克面臨彈劾危機",
+      "summary": "TD Cowen示警「水門2.0」！輝達風波恐撕裂共和黨、盧特尼克面臨彈劾危機",
+      "rationale": "政治風波升級引發政策不穩，未經證實，影響AI產業投資信心",
+      "category": "重大政治人物與政策",
+      "score": -1.0,
+      "companies": [
+        "輝達"
+      ],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE41NHhsQlowS05OUGppM3hzRUdIODdHQ3pnTnpyd1p2VHJiclRIdjNJVkNEN2ptNWZqTEtLWU5oR3daV3YxSHdWWlYxVUxjaTg?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ab21456bcb91",
+      "date": "2026-12-30",
+      "time": "00:27",
+      "added_at": "2026-12-30 00:49",
+      "title": "特朗普言控晶片恐釀台海衝突",
+      "summary": "特朗普稱控晶片恐釀台海衝突 黃齊元：他只在意台積電",
+      "rationale": "軍用需求曝光升高出口管制與政治壓力，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -1.1,
+      "companies": [
+        "台積電"
+      ],
+      "source": "www.crntt.tw",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KYzV3UWdSYlNHakhMZ0JtOFV1VHNsT1JtcXR5M1ZvRnlIeEdjV25ndjBlNUdqSjM4NFl2TjJvRDNaUEZlampkNGZtUElsdFJZNEt6RnY3czc?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-6ec7e5f2ea3d",
+      "date": "2026-12-29",
+      "time": "22:11",
+      "added_at": "2026-12-30 00:50",
+      "title": "台股漲904點點名11檔飆股",
+      "summary": "台股今（29）日強勢反攻，加權指數終場大漲904.10點，收在38,774.44點，漲幅2.39%，成交金額5,271",
+      "rationale": "台股大幅上漲反映市場熱情，AI相關飆股受利多推升，顯示投資者對科技產業信心強化。",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [],
+      "source": "三立新聞網",
+      "url": "https://inews.setn.com/news/1963438",
+      "ptt_push": "8",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-277e00e9aaeb",
+      "date": "2026-12-29",
+      "time": "14:19",
+      "added_at": "2026-12-30 00:49",
+      "title": "代工廠營收大增 股價僅微漲",
+      "summary": "AI股封關成績單！5家代工廠營收大增，股價「全漲不到1成」",
+      "rationale": "營收大增反映需求成長，雖股價漲幅有限，仍屬利多",
+      "category": "財報與資金流",
+      "score": 0.5,
+      "companies": [],
+      "source": "TEEPR 亮新聞",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5od0NsanMyQmdZajdrNGdtV1g1RkI2UTllWXJ2YXNGOTBKTjhBNVZwc29uVXhXYmx2Qjc3MEQ3U1c4YWtTYVowMXBmN1ItWEQ2UmIyeDl1VmdGc004S3F2SUJQcDBKaFpIOFFmcGhmWms?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-1dfd2ad1f69e",
       "date": "2026-12-29",
       "time": "22:37",
@@ -28,50 +93,6 @@
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB2SUlJR3VSNTBzZ3pFelRqUFFwem5teWhZQVkxZVpmVExmcER6RWprOEhhcEY2SkdCdWI2SDhYay1Vc21jZXp2a2tFZw?oc=5",
       "judged_by": "model"
-    },
-    {
-      "id": "rss-76be72b52200",
-      "date": "2026-12-29",
-      "time": "20:10",
-      "added_at": "2026-12-30 00:00",
-      "title": "2027年美股五大考驗AI投資關鍵",
-      "summary": "2027年美股面臨五大考驗！高利率與AI投資成關鍵",
-      "rationale": "高利率環境下AI投資仍具成長潛力，反映市場對技術長期信心",
-      "category": "財報與資金流",
-      "score": 0.6,
-      "companies": [],
-      "source": "群益期貨",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNjF3ZUFqbzJhLTBwTXZ3dTZ6X2ZGb3UyR1dpc3JtU0FPdExESmdkd3dHMWVsSzV1Z1gxXzdIWHdlQ3ZESnJuSEdVcVFkVnNpQkE1UkE3a2p6aXItTTkwZ2RpcWtyVkNhc3VMTVZZT2lhZnNPRTBIbHdZR3NiTWVGakZvYy1UVE92cnVHblVsbw?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-633a22a3818b",
-      "date": "2026-12-29",
-      "time": "11:40",
-      "added_at": "2026-12-30 00:00",
-      "title": "AI投資慘賠逾3成 只靠某策略小賺",
-      "summary": "金融熱議》把3萬元交給AI投資，結果慘賠逾3成！只靠「這個」賺了點小錢……",
-      "rationale": "反映市場對AI投資風險擔憂，屬未經證實的負面案例",
-      "category": "財報與資金流",
-      "score": -0.5,
-      "companies": [],
-      "source": "風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwa2dPa3h4Nmx0OGxHbnZfdXlReXdIcENoSllna0lSMnRqd2pVMlVzVzBfNk5mMUdyN3RVWFBRdk9OeGFGMDRWUFVOc3lWQQ?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-107fe1fdce1c",
-      "date": "2026-12-29",
-      "time": "17:43",
-      "added_at": "2026-12-30 00:00",
-      "title": "【即時新聞】川湖強勢攻上漲停板！台股大漲帶動高價股齊揚，最新技術面解析",
-      "summary": "【即時新聞】川湖強勢攻上漲停板！台股大漲帶動高價股齊揚，最新技術面解析",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
-      "category": "財報與資金流",
-      "score": 0.7,
-      "companies": [],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU0lsendIcW5zbVFSbkxPUnNBRFpFVzUtblQ5dXNJbFFPUzJPMDA0azFGYnBjTUdsNnhwQjhOQklrWWNQb3ExU19sdzZuRVhBeUFELVVhNkEwcHBNSFc4V0NxWnpVMU4ySEZZM190dlAtbXBjVFMydzJpWVNTdG50c0d3Ui1Hb0MwWTNxNU1NWks?oc=5"
     },
     {
       "id": "rss-ptt-6ece01ed55fc",
@@ -90,21 +111,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-30fc0278e3aa",
-      "date": "2026-12-29",
-      "time": "09:47",
-      "added_at": "2026-12-30 00:00",
-      "title": "川普稱Fed為最大敵人 仍無法阻止升息",
-      "summary": "川普稱Fed是美國最大敵人 為何他仍無法阻止升息？",
-      "rationale": "利率政策主導因素未變，對AI產業影響有限",
-      "category": "重大政治人物與政策",
-      "score": 0.1,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0emYxSE1HWXdFWHJ0N25ZT0c5YTFnRjlkbDdERWdmMFg5YmY4T0xrYXJvWHowX0p2WEh2RUNmQnlBRFJoUEVkTHJaT2YxNWc?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-43115c4d3862",
       "date": "2026-12-29",
       "time": "16:55",
@@ -117,6 +123,21 @@
       "companies": [],
       "source": "BigGo 財經",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RLV9OQ1NmNUdFaUlUWlNfQUJkRjFxNXJRQ0o3STE2bHFvNnJGSF9iaDhzSnNJMHJTZTE4WGtTa1FEcVlYbmtHMFpXQjJSVXV0OS1ZQmlMUDJBTFduX01UM0lUYVd1N2VJSWhLeGJEOEd1VlpuNkljb1N3?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-6b4cddfd9330",
+      "date": "2026-12-29",
+      "time": "12:24",
+      "added_at": "2026-12-30 00:00",
+      "title": "上海目標2028年AI產業規模超8500億人幣",
+      "summary": "《大陸經濟》上海強攻智能經濟 目標2028年AI產業規模逾8500億人幣",
+      "rationale": "重大政策支持AI產業發展，具備強烈利多效果",
+      "category": "其他",
+      "score": 1.2,
+      "companies": [],
+      "source": "富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSWd0eVFJWGxpb0VrOWRxdmlPLTA2eFl5NlZOVUFyRnI5RUlTQ1FMZHVXV3RxOHZpTmFjdUd5aG1DRnNNcWc1M3NVamFHSGVRM1VhMkVRdUg2ekNOVWwwSER2OFlpNkdGdnkyeFFFQ1VjbUlxMV85QVhEVlZ4STZLVjRaN2JMTFA2?oc=5",
       "judged_by": "model"
     },
     {
@@ -150,6 +171,50 @@
       "judged_by": "model"
     },
     {
+      "id": "rss-107fe1fdce1c",
+      "date": "2026-12-29",
+      "time": "17:43",
+      "added_at": "2026-12-30 00:00",
+      "title": "【即時新聞】川湖強勢攻上漲停板！台股大漲帶動高價股齊揚，最新技術面解析",
+      "summary": "【即時新聞】川湖強勢攻上漲停板！台股大漲帶動高價股齊揚，最新技術面解析",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.7,
+      "companies": [],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU0lsendIcW5zbVFSbkxPUnNBRFpFVzUtblQ5dXNJbFFPUzJPMDA0azFGYnBjTUdsNnhwQjhOQklrWWNQb3ExU19sdzZuRVhBeUFELVVhNkEwcHBNSFc4V0NxWnpVMU4ySEZZM190dlAtbXBjVFMydzJpWVNTdG50c0d3Ui1Hb0MwWTNxNU1NWks?oc=5"
+    },
+    {
+      "id": "rss-76be72b52200",
+      "date": "2026-12-29",
+      "time": "20:10",
+      "added_at": "2026-12-30 00:00",
+      "title": "2027年美股五大考驗AI投資關鍵",
+      "summary": "2027年美股面臨五大考驗！高利率與AI投資成關鍵",
+      "rationale": "高利率環境下AI投資仍具成長潛力，反映市場對技術長期信心",
+      "category": "財報與資金流",
+      "score": 0.6,
+      "companies": [],
+      "source": "群益期貨",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNjF3ZUFqbzJhLTBwTXZ3dTZ6X2ZGb3UyR1dpc3JtU0FPdExESmdkd3dHMWVsSzV1Z1gxXzdIWHdlQ3ZESnJuSEdVcVFkVnNpQkE1UkE3a2p6aXItTTkwZ2RpcWtyVkNhc3VMTVZZT2lhZnNPRTBIbHdZR3NiTWVGakZvYy1UVE92cnVHblVsbw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-633a22a3818b",
+      "date": "2026-12-29",
+      "time": "11:40",
+      "added_at": "2026-12-30 00:00",
+      "title": "AI投資慘賠逾3成 只靠某策略小賺",
+      "summary": "金融熱議》把3萬元交給AI投資，結果慘賠逾3成！只靠「這個」賺了點小錢……",
+      "rationale": "反映市場對AI投資風險擔憂，屬未經證實的負面案例",
+      "category": "財報與資金流",
+      "score": -0.5,
+      "companies": [],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwa2dPa3h4Nmx0OGxHbnZfdXlReXdIcENoSllna0lSMnRqd2pVMlVzVzBfNk5mMUdyN3RVWFBRdk9OeGFGMDRWUFVOc3lWQQ?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-6e0e39b7277d",
       "date": "2026-12-29",
       "time": "01:09",
@@ -162,36 +227,6 @@
       "companies": [],
       "source": "vocus.cc",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nTVJiN0xjSTJSakh0Ry1JamVtWE1admNLMjlhWUl1eTJWeUlWUEVBWEJWWHptQXIxV3c2c2FYZUJpazlLNkFZcDhNUGp4dk5td2dfYnlvVEswaVdHNWfSAWNBVV95cUxORXYtLWMyWWFDS00xazBPT2ctTUpPMFhrREZsUkJMN1pNZFlCQW5SZE51dGlXT3pXWWNVNkVWVkdYUGVSQTJfWi1VRFAteXlMemNRbkM3RDBPUXliSks3VkFMazQ?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-6b4cddfd9330",
-      "date": "2026-12-29",
-      "time": "12:24",
-      "added_at": "2026-12-30 00:00",
-      "title": "上海目標2028年AI產業規模超8500億人幣",
-      "summary": "《大陸經濟》上海強攻智能經濟 目標2028年AI產業規模逾8500億人幣",
-      "rationale": "重大政策支持AI產業發展，具備強烈利多效果",
-      "category": "其他",
-      "score": 1.2,
-      "companies": [],
-      "source": "富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSWd0eVFJWGxpb0VrOWRxdmlPLTA2eFl5NlZOVUFyRnI5RUlTQ1FMZHVXV3RxOHZpTmFjdUd5aG1DRnNNcWc1M3NVamFHSGVRM1VhMkVRdUg2ekNOVWwwSER2OFlpNkdGdnkyeFFFQ1VjbUlxMV85QVhEVlZ4STZLVjRaN2JMTFA2?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-7ac50129298f",
-      "date": "2026-12-29",
-      "time": "14:48",
-      "added_at": "2026-12-30 00:00",
-      "title": "高盛上修Fed明年升息兩次 首升1月11月轉降息",
-      "summary": "高盛上修Fed明年升息至兩次 首升1月、11月轉降息",
-      "rationale": "利率政策變動影響資金成本，對AI投資具中性偏利空",
-      "category": "各國金融體系",
-      "score": 0.1,
-      "companies": [],
-      "source": "VOCO News",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBqOEpqZUFjZTFNWFY3c1ZJeEJQZmZhc1hZUmR5aFJONWlnMEpPY3BBQ1V0bmRXZ0FoRzQwWDdJZENFc1FGZVJwemNxblVCMldnZ3E1NmtrTnlZcWhRRGxTcTdvYU9OQ0JjQlNBbFB4ZHF2SmZuU04w?oc=5",
       "judged_by": "model"
     },
     {
@@ -4029,6 +4064,18 @@
   "tw_turnover_updated_at": "2026-12-30 00:00",
   "seen_events": [
     {
+      "id": "rss-e3e4a95b30b3",
+      "k": "TDCowen示警水門20輝達風波恐撕裂共和黨盧",
+      "t": "TD Cowen示警「水門2.0」！輝達風波恐撕裂共和黨、盧特尼克面臨彈劾危機",
+      "d": "2026-12-30"
+    },
+    {
+      "id": "rss-ab21456bcb91",
+      "k": "特朗普稱控晶片恐釀台海衝突黃齊元他只在意台積電",
+      "t": "特朗普稱控晶片恐釀台海衝突 黃齊元：他只在意台積電",
+      "d": "2026-12-30"
+    },
+    {
       "id": "rss-870361d495ca",
       "k": "台積電美廠購設備需北京點頭",
       "t": "台積電美廠購設備需北京點頭",
@@ -4492,20 +4539,20 @@
     },
     {
       "id": "rss-1dfd2ad1f69e",
-      "k": "美股早盤聖誕行情再遇逆風美債殖利率攀升晶片戰陰影",
-      "t": "〈美股早盤〉聖誕行情再遇逆風！美債殖利率攀升、晶片戰陰影籠罩 主要指數開低",
+      "k": "美債上漲晶片戰壓抑AI股",
+      "t": "美債上漲晶片戰壓抑AI股",
       "d": "2026-12-29"
     },
     {
       "id": "rss-76be72b52200",
-      "k": "2027年美股面臨五大考驗高利率與AI投資成關鍵",
-      "t": "2027年美股面臨五大考驗！高利率與AI投資成關鍵",
+      "k": "2027年美股五大考驗AI投資關鍵",
+      "t": "2027年美股五大考驗AI投資關鍵",
       "d": "2026-12-29"
     },
     {
       "id": "rss-633a22a3818b",
-      "k": "金融熱議把3萬元交給AI投資結果慘賠逾3成只靠這",
-      "t": "金融熱議》把3萬元交給AI投資，結果慘賠逾3成！只靠「這個」賺了點小錢……",
+      "k": "AI投資慘賠逾3成只靠某策略小賺",
+      "t": "AI投資慘賠逾3成 只靠某策略小賺",
       "d": "2026-12-29"
     },
     {
@@ -4516,8 +4563,8 @@
     },
     {
       "id": "rss-ptt-6ece01ed55fc",
-      "k": "AI變局衝擊波1美國晶片法案受害者",
-      "t": "AI 變局衝擊波 1／美國晶片法案受害者：",
+      "k": "美國晶片法案受AI變局衝擊",
+      "t": "美國晶片法案受AI變局衝擊",
       "d": "2026-12-29"
     },
     {
@@ -4528,38 +4575,50 @@
     },
     {
       "id": "rss-43115c4d3862",
-      "k": "阿波羅預測美國AI算力兩年增逾5倍2028年達7",
-      "t": "阿波羅預測：美國AI算力兩年增逾5倍，2028年達7420萬H100等效年",
+      "k": "美國AI算力兩年增逾5倍達7420萬",
+      "t": "美國AI算力兩年增逾5倍達7420萬",
       "d": "2026-12-29"
     },
     {
       "id": "rss-f789cb884e59",
-      "k": "蔡鎤銘專欄AI盛宴轉冷2027財富保衛戰",
-      "t": "【蔡鎤銘專欄】AI盛宴轉冷 2027財富保衛戰",
+      "k": "AI盛宴轉冷2027財富保衛戰",
+      "t": "AI盛宴轉冷 2027財富保衛戰",
       "d": "2026-12-29"
     },
     {
       "id": "rss-b03d3e720de0",
-      "k": "美AI晶片新法即將成形中國學者示警面臨生死存亡商",
-      "t": "美AI晶片新法即將成形 中國學者示警面臨生死存亡 - 商傳媒",
+      "k": "美AI晶片新法將成形中國學者示警面臨生死存亡",
+      "t": "美AI晶片新法將成形 中國學者示警面臨生死存亡",
       "d": "2026-12-29"
     },
     {
       "id": "rss-6e0e39b7277d",
-      "k": "台灣GDP公布時間20271月底先看概估2月中下",
-      "t": "台灣GDP公布時間2027：1月底先看概估、2月中下旬初步統計，新手看什麼",
+      "k": "台灣GDP公布時間2027年1月底先看概估",
+      "t": "台灣GDP公布時間2027年1月底先看概估",
       "d": "2026-12-29"
     },
     {
       "id": "rss-6b4cddfd9330",
-      "k": "大陸經濟上海強攻智能經濟目標2028年AI產業規",
-      "t": "《大陸經濟》上海強攻智能經濟 目標2028年AI產業規模逾8500億人幣",
+      "k": "上海目標2028年AI產業規模超8500億人幣",
+      "t": "上海目標2028年AI產業規模超8500億人幣",
       "d": "2026-12-29"
     },
     {
       "id": "rss-7ac50129298f",
       "k": "高盛上修Fed明年升息至兩次首升1月11月轉降息",
       "t": "高盛上修Fed明年升息至兩次 首升1月、11月轉降息",
+      "d": "2026-12-29"
+    },
+    {
+      "id": "rss-ptt-6ec7e5f2ea3d",
+      "k": "台股狂飆904點郭哲榮揭元月行情點名11檔飆股補",
+      "t": "台股狂飆904點！郭哲榮揭元月行情「點名11檔飆股」：補漲才剛開始",
+      "d": "2026-12-29"
+    },
+    {
+      "id": "rss-277e00e9aaeb",
+      "k": "AI股封關成績單5家代工廠營收大增股價全漲不到1",
+      "t": "AI股封關成績單！5家代工廠營收大增，股價「全漲不到1成」",
       "d": "2026-12-29"
     },
     {
