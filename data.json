@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-30 04:11",
+  "updated_at": "2026-12-30 04:55",
   "range": {
     "start": "2026/12/26",
     "end": "2026/12/30"
   },
-  "headline": "地緣政治與晶片管制加劇市場擔憂，台股與AI相關產業受壓，部分財報表現強勁。",
+  "headline": "地緣與政策風險壓制市場，晶片戰與AI資金流動呈現分化",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -61,6 +61,42 @@
       ],
       "source": "www.crntt.tw",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KYzV3UWdSYlNHakhMZ0JtOFV1VHNsT1JtcXR5M1ZvRnlIeEdjV25ndjBlNUdqSjM4NFl2TjJvRDNaUEZlampkNGZtUElsdFJZNEt6RnY3czc?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-67bad599fef6",
+      "date": "2026-12-29",
+      "time": "16:45",
+      "added_at": "2026-12-30 04:55",
+      "title": "法人買超聯發科鴻海群聯健策",
+      "summary": "三大法人買賣超 – 外資買超(2454)聯發科、(2317)鴻海，投信買超(8299)群聯、(3653)健策，法人合計買超378.42億元",
+      "rationale": "外資與投信買超關鍵AI相關元件股，反映資金積極佈局",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [
+        "聯發科",
+        "永豐金",
+        "鴻海",
+        "健策",
+        "群聯"
+      ],
+      "source": "永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxOSDNpckkzLXpnUU0wNzVmVG1oSm9ET0dBYmVzR0hNNnJrZ2hLcmJ4NDk1ekEwcDJEWGJfQWRCdjdtdE5idmhoYUtWbVVSYWw4RGpwWnZDQ1VTa2tMdnlRb0FTai0tSjYwZzAyZWcyMFlfQ2xGUENXSFJNVHhBM29ETUVja1dlSXR2eEx1blAwcXdkSUwzN3dROHhORGk3eVR0a1RUUFpiRmFlYmt1ZE5tTkJYbFI3U1MzN3d4LWZyb3BoRE9vM25wdXZiOHZIcHVaczY0SGNWOTZLRmh0c20tTEdkOWhVdkhMVER4T19UMVRGUjNtbERCUHF3TTZ5WTNaT3pNaHREd0ViXzNISWhqQ25rU20tdF9mN0dESjZXUHNxQ0V0cE5NZzFPY1F6V280dlBrMlFUZnNOOWtRLWRSNnV1dGtMSnhnLXdQcnlaTHp4WGZ5OUwtazkyUUJqcXFwTkM0cGFoeUU0d29aTGhaM0xaVDI3bDMwWVB0N2x4WW84Tk9YT2pqRk9aa0FTUmw0alM2ZmVGV3hYb0d3VEluaUEtdkdVSUFuMXpqbGlpbnJfN05yVTZoUDRvU3plOEUySzVsWmNZZ2h1UXdraDhJUHEybkFUY25IWVdRU3JISm1Pb3hDRXY5M295dWticmVFcDU2TW53YUtzZldtZEs4TjN4ZFROODRLenBNQS10NVBrMy0weS1MU01hcWRPeEN0ZktzTi1iZ1l3clZSQnpFMnBxdzRrMVYtNk5ta2x3RFZBMHBWbE9r?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-4c93573a9333",
+      "date": "2026-12-29",
+      "time": "23:46",
+      "added_at": "2026-12-30 04:55",
+      "title": "上海攻關三大晶片",
+      "summary": "上海官宣！重點攻關三大晶片！",
+      "rationale": "重點攻關晶片技術，具備產業政策支持與技術突破潛力",
+      "category": "其他",
+      "score": 1.0,
+      "companies": [],
+      "source": "鉅亨號",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5kWjFMeTBDM2I0WVRsRF9tVWJPVHdxLUFYT1g2LWNhbUdieEhnVFh1alNzSHpwRWl1R2NseU1EdVBpQnI0ekEtLQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -1979,21 +2015,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-b86058938970",
-      "date": "2026-12-28",
-      "time": "11:20",
-      "added_at": "2026-12-28 21:41",
-      "title": "台股剩4日補漲喊V轉衝42000點",
-      "summary": "今年只剩4個交易日！郭哲榮曝8檔「股價太委屈」補漲名單 喊台股V轉衝42000點",
-      "rationale": "股價補漲預期屬市場情緒，無實質AI產業影響，偏利多但有限",
-      "category": "財報與資金流",
-      "score": 0.1,
-      "companies": [],
-      "source": "FTNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBEbGxvMm04QUJvaThPNGtWZnJ1T2JuQVdzUXhmaFdKcUxJbzJzR0JUT0c1S0VKYmJKTndkTy1OU2dhRXlBeFR6NmIxOA?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-3cc2c9bf5f93",
       "date": "2026-12-28",
       "time": "18:59",
@@ -2320,21 +2341,6 @@
       "source": "中央社",
       "url": "https://www.cna.com.tw/news/ait/202612280065.aspx",
       "ptt_push": "爆",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-677f5c3dafa1",
-      "date": "2026-12-28",
-      "time": "13:51",
-      "added_at": "2026-12-28 14:23",
-      "title": "台股跌169點 AI題材擴散",
-      "summary": "台股震盪收跌169點！高低相差1012點 法人齊聲AI題材擴散",
-      "rationale": "股價重挫反映市場對AI題材擴散的擔憂，未經證實",
-      "category": "其他",
-      "score": -1.1,
-      "companies": [],
-      "source": "品觀點",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRNEpQcm5oZUhEaWNhWDF3SGE4VWhIbndHbjBKWmU4RzJnLVN2cVlocnlBb3hiQy12QnExY0R5REZJaWU5T1UwS25ZQ1BhM1ZsWHRJeQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -3263,94 +3269,94 @@
   "stance": {
     "tw": {
       "label": "中性偏空",
-      "text": "台股受地緣政治與晶片管制影響，雖有財報正面訊號，但整體仍受外部風險壓制。"
+      "text": "台股受外銷與地緣政策衝擊，部分資金流出，但創意營收增長提供短期支撐，整體偏空。"
     },
     "us": {
       "label": "中性偏空",
-      "text": "美國晶片政策與出口管制升溫，抑制AI股表現，但部分企業財報仍具成長動能。"
+      "text": "美股受晶片戰與AI債務壓力影響，輝達等科技股受壓，雖有升級與股息支撐，但整體風險偏空。"
     }
   },
   "market": {
     "gold": {
-      "value": 3557.6,
+      "value": 3558.2,
       "unit": "美元／盎司",
-      "change7d": -1.38,
+      "change7d": -1.36,
       "series": [
         3607.3,
         3618.6,
         3646.7,
         3603.1,
-        3557.6
+        3558.2
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-30 03:21（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-30 04:55（台北時間）。"
     },
     "fx": {
-      "value": 33.003,
+      "value": 32.989,
       "unit": "新台幣／美元",
-      "change7d": -0.04,
+      "change7d": -0.08,
       "series": [
         33.016,
         33.078,
         33.054,
         32.985,
-        33.003
+        32.989
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-30 03:21（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-30 04:55（台北時間）。"
     }
   },
   "sectors": [
     {
       "name": "輝達",
-      "stance": "中性偏空",
-      "text": "晶片轉運中國遭追查，地緣風險加劇，但財報與訂單仍具支撐。"
+      "stance": "偏空",
+      "text": "晶片轉運中國遭追查，地緣風險加劇，市場憂慮供應鏈受制。"
     },
     {
       "name": "台積電",
-      "stance": "偏多",
-      "text": "台股漲幅強勁，營收與市場表現優於預期，受資金流入支撐。"
+      "stance": "中性",
+      "text": "無直接事件，但晶片戰升溫與HBM技術威脅顯示外部壓力，影響未明確。"
     },
     {
       "name": "聯發科／博通",
-      "stance": "中性",
-      "text": "無重大事件，市場關注度有限，未見明顯利多或利空訊號。"
+      "stance": "偏多",
+      "text": "法人買超，博通股價回升，顯示資金對升級與股息有信心。"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "中性偏空",
-      "text": "AI債務與供應鏈風險上升，影響雲端與算力相關投資決策。"
+      "text": "AI資料中心建設冷卻，缺乏明確利多，風險與需求同步降溫。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "分化",
-      "text": "部分財報強勁，但晶片管制與地緣風險導致整體情緒偏空。"
+      "text": "部分晶片進展與訂單增加，但地緣與泡沫憂慮導致資金分流。"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性",
-      "text": "台股漲幅有限，資金流動未顯著轉向中小型基金。"
+      "text": "無直接事件，台股漲幅與創意營收增長提供有限支持。"
     },
     {
       "name": "資安基金／ETF",
       "stance": "中性",
-      "text": "個資外洩事件引發關注，但無明確資金流入或政策支持。"
+      "text": "個資外洩事件出現，但未形成系統性風險，影響有限。"
     },
     {
       "name": "高股息基金／ETF",
-      "stance": "中性偏多",
-      "text": "市場資金尋求穩健配置，高股息標的受部分資金偏好支撐。"
+      "stance": "偏多",
+      "text": "博通、聯發科等股息支撐，資金持續流入高股息配置。"
     }
   ],
   "watchlist": [
-    "輝達晶片轉運中國遭追查，地緣風險持續影響全球供應鏈。",
-    "台積電營收與台股漲幅強勁，反映代工需求仍穩健。",
-    "美國晶片出口管制升溫，對台灣半導體產業形成持續壓力。",
-    "外資掃覽AI訂單與電子材料股，顯示資金流向仍具動能。",
-    "AI債務壓力測試揭示風險，需關注金融體系穩定性。"
+    "輝達晶片轉運中國遭追查，地緣風險持續加碼，需觀察後續調查結果。",
+    "美中晶片出口戰升溫，精準管控可能影響全球供應鏈穩定。",
+    "AI資料中心專案喊停，資本支出降溫反映市場對AI擴張信心減退。",
+    "台股創意營收年增118%，顯示內需動能仍具潛力，但受外在環境壓制。",
+    "長鑫存儲脫黑名單，顯示晶片管制鬆動，可能改善台灣供應鏈壓力。"
   ],
-  "market_updated_at": "2026-12-30 03:21",
-  "overview_updated_at": "2026-12-30 03:26",
+  "market_updated_at": "2026-12-30 04:55",
+  "overview_updated_at": "2026-12-30 05:00",
   "morning_report": {
     "date": "2026-12-29",
     "updated_at": "2026-12-29 07:52",
@@ -3446,7 +3452,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-30 03:21",
+    "updated_at": "2026-12-30 04:55",
     "date": "2026-12-29",
     "prev_days": 5,
     "history": [
@@ -3934,9 +3940,9 @@
     "verdict": "資金由金融保險、半導體、生技醫療流出，轉向電子零組件、其他電子、光電；電子零組件成交占比升至 22.25%，較前5日平均增加 3.23 個百分點。",
     "source_label": "證交所類股成交量值（12/29 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-30 03:21",
+  "sector_rotation_updated_at": "2026-12-30 04:55",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-30 03:21",
+    "updated_at": "2026-12-30 04:55",
     "source_label": "12/29 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4061,7 +4067,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-30 03:21",
+  "tw_turnover_updated_at": "2026-12-30 04:55",
   "seen_events": [
     {
       "id": "rss-e3e4a95b30b3",
@@ -4653,14 +4659,26 @@
     },
     {
       "id": "rss-c44bdd2059ce",
-      "k": "博通股價重回400美元Erste升級與股息",
-      "t": "博通股價重回400美元：Erste升級與股息",
+      "k": "博通股價回升因升級與股息",
+      "t": "博通股價回升因升級與股息",
       "d": "2026-12-29"
     },
     {
       "id": "rss-efd06f7f013d",
-      "k": "新聞大賣空MichaelBurryAI泡沫已破看",
-      "t": "[新聞] 大賣空Michael Burry：AI泡沫已破- 看板 Stock",
+      "k": "賣空者指AI泡沫破裂",
+      "t": "賣空者指AI泡沫破裂",
+      "d": "2026-12-29"
+    },
+    {
+      "id": "rss-67bad599fef6",
+      "k": "三大法人買賣超外資買超2454聯發科2317鴻海",
+      "t": "三大法人買賣超 – 外資買超(2454)聯發科、(2317)鴻海，投信買超(8299)群聯、(3653)健策，法人合計買超378.42億元",
+      "d": "2026-12-29"
+    },
+    {
+      "id": "rss-4c93573a9333",
+      "k": "上海官宣重點攻關三大晶片",
+      "t": "上海官宣！重點攻關三大晶片！",
       "d": "2026-12-29"
     },
     {
