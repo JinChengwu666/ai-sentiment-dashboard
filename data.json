@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 03:21",
+  "updated_at": "2026-12-30 04:11",
   "range": {
     "start": "2026/12/26",
     "end": "2026/12/30"
@@ -61,6 +61,38 @@
       ],
       "source": "www.crntt.tw",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KYzV3UWdSYlNHakhMZ0JtOFV1VHNsT1JtcXR5M1ZvRnlIeEdjV25ndjBlNUdqSjM4NFl2TjJvRDNaUEZlampkNGZtUElsdFJZNEt6RnY3czc?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-c44bdd2059ce",
+      "date": "2026-12-29",
+      "time": "21:36",
+      "added_at": "2026-12-30 04:10",
+      "title": "博通股價回升因升級與股息",
+      "summary": "博通股價重回400美元：Erste升級與股息",
+      "rationale": "股價回升反映市場對博通基本面與股息的正面評價",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [
+        "博通"
+      ],
+      "source": "FinanceFeeds",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qcE5uRkFSS2dYcks1ZklTQkZrZzFMU3JfRWZTQWpfamNaZnhOZnJGRzR6YVd1NXV6dU5hc1BKdWx6WnRhVDRIRjFCZFpBNURITmw4UzZyVDBNRk1WTFc4VGVscmE0Vl9hN2JkbkY5WERUM25TdkREdXd1Z1hRWjQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-efd06f7f013d",
+      "date": "2026-12-29",
+      "time": "21:20",
+      "added_at": "2026-12-30 04:10",
+      "title": "賣空者指AI泡沫破裂",
+      "summary": "[新聞] 大賣空Michael Burry：AI泡沫已破- 看板 Stock",
+      "rationale": "賣空者斷言AI泡沫破滅，未經證實，引發市場利空擔憂",
+      "category": "財報與資金流",
+      "score": -1.0,
+      "companies": [],
+      "source": "ptt.cc",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1aVUk0YUY3cG1GX1o4Q2lnb3JvQ1ZyUlY1ak9oV09ubnRiTjZwSzhwU1hDVWYyZFRodHNxcmJuUktkVE45T3NoWFRyZ25LQ2F0MU83ZHZ0SE5LTzdNRi1TMGFn?oc=5",
       "judged_by": "model"
     },
     {
@@ -2765,23 +2797,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-583f9a197d32",
-      "date": "2026-12-27",
-      "time": "23:01",
-      "added_at": "2026-12-28 01:51",
-      "title": "韓報告揭Anthropic焚書坑儒手法",
-      "summary": "Anthropic如何「焚書坑儒」？韓報告揭手法",
-      "rationale": "揭露AI公司內部問題，未經證實，可能影響市場信心",
-      "category": "財報與資金流",
-      "score": -0.8,
-      "companies": [
-        "Anthropic"
-      ],
-      "source": "Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQakpISjN5WFlHbjdrZWp0a3FfWGdxTFlpVE1ndVJhMVJFRkkxdndTaHFvQW9QSDV5VDRMbTZNX2Y4MUc0WGF6dzZrbFMycWR3a2hhNWFRM2F0dmZFWTRNNk9XMmhUTW90ckpNbzRpbzctZW0yMkNkVUhJbVo5c3RaVGVvRXNzdlAwUzZ6dVNBTExFa0Jxd3dGYmlQQW9lOGpKcV9SM1ExdmIzX0xZX1pCdWc3THU2dXRFWVVXeVVuMGlFSmt4V0liUmJtdHFxODlRb2l0S1lwTjdtNnhzSC1XcWJuSlZFV2N6RVdoSVp3NmRXdw?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-4a0e2338b8b2",
       "date": "2026-12-27",
       "time": "09:35",
@@ -2913,23 +2928,6 @@
       "companies": [],
       "source": "鉅亨號",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5tUWd3ZEdlUnh3ZktxVzF2a0tnX3k0ZHBBNDdGTlI3Q0otLWpEa1FoX0xWWGJGMlB0bFI5X0JJazBoa1FjbFJ4Qg?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-fc99b700f6c2",
-      "date": "2026-12-27",
-      "time": "20:39",
-      "added_at": "2026-12-27 20:46",
-      "title": "AI下一匹大黑馬浮現2027卡位這檔",
-      "summary": "別只盯輝達！AI下一匹大黑馬浮現 華爾街點名2027卡位「這檔」",
-      "rationale": "華爾街點名2027卡位新技術，顯示市場看好AI新動能",
-      "category": "財報與資金流",
-      "score": 0.8,
-      "companies": [
-        "輝達"
-      ],
-      "source": "三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBFX1dnSVhncEhXSWdRWEEza1ZfeTU5X3A5b0pnUG4zSFdfVEhlYzgwRnFZbmEzZ0t3R1E3UlZlaVRtMUFIblNaNDNSYw?oc=5",
       "judged_by": "model"
     },
     {
@@ -4643,14 +4641,26 @@
     },
     {
       "id": "rss-a0bb4494cef1",
-      "k": "別只盯欣興漲停外資連掃這檔電子材料股11萬張目標",
-      "t": "別只盯欣興漲停！外資連掃「這檔電子材料股」11萬張 目標價喊250元",
+      "k": "外資掃電子材料股目標250元",
+      "t": "外資掃電子材料股目標250元",
       "d": "2026-12-29"
     },
     {
       "id": "rss-66925e53fd9b",
-      "k": "美轟古巴台股狂飆千點暗藏危機下波黑馬曝光",
-      "t": "美轟古巴，台股狂飆千點暗藏危機？下波黑馬曝光!",
+      "k": "美轟古巴台股飆千點暗藏危機",
+      "t": "美轟古巴台股飆千點暗藏危機",
+      "d": "2026-12-29"
+    },
+    {
+      "id": "rss-c44bdd2059ce",
+      "k": "博通股價重回400美元Erste升級與股息",
+      "t": "博通股價重回400美元：Erste升級與股息",
+      "d": "2026-12-29"
+    },
+    {
+      "id": "rss-efd06f7f013d",
+      "k": "新聞大賣空MichaelBurryAI泡沫已破看",
+      "t": "[新聞] 大賣空Michael Burry：AI泡沫已破- 看板 Stock",
       "d": "2026-12-29"
     },
     {
