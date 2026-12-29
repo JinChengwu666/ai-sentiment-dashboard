@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 04:55",
+  "updated_at": "2026-12-30 05:38",
   "range": {
     "start": "2026/12/26",
     "end": "2026/12/30"
@@ -14,6 +14,23 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-0e97ad2429bb",
+      "date": "2026-12-30",
+      "time": "05:13",
+      "added_at": "2026-12-30 05:38",
+      "title": "國家隊加碼1.3億外資買超0050",
+      "summary": "【盤前】國家隊1.3億加碼！外資自營商同步買超 0050正2漲逾5%",
+      "rationale": "資金流入台灣股市，但未明確指向AI產業，影響有限",
+      "category": "財報與資金流",
+      "score": 0.1,
+      "companies": [
+        "元大台灣50"
+      ],
+      "source": "三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1iblBiN1BWOUR1R1pwVUQ0WTNEN2UwcnVwUDBFMG5kZnJncEN5TkdsMmFCQmo1Y0FCNEpReE44WXFua185amw2QjJCOA?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-1ac4327a1851",
       "date": "2026-12-30",
@@ -1997,21 +2014,6 @@
       ],
       "source": "風傳媒",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBZ05rV0VuVDVHdXFGOFVBY2JnSWpISVI3d3FWdW92WjVLdTVnS0hmN0xTemN4QnhVLUp5MlN6alZneXJrVU9NeTV1czlTZw?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-c61e39c27753",
-      "date": "2026-12-28",
-      "time": "20:48",
-      "added_at": "2026-12-28 21:41",
-      "title": "美國管制衝擊矽光子技術面受壓",
-      "summary": "美國AI算力管制衝擊矽光子？汎銓柳紀綸預告12月業績亮眼、才是起點，看好明後年營運| 魏鑫陽 | 財經",
-      "rationale": "美國AI算力管制影響矽光子發展，產業面受衝擊，未經證實",
-      "category": "財報與資金流",
-      "score": -0.5,
-      "companies": [],
-      "source": "風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE83dmJZYnZpalp5WTF5QU5felp5SUc3ZHVHY3U5M2xPRkRwWHFxOTNtYVJ4UVlPV1hzZWpIX3cxdDg0c1BxQXRtaHBaV1owUQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -4088,6 +4090,12 @@
       "d": "2026-12-30"
     },
     {
+      "id": "rss-0e97ad2429bb",
+      "k": "盤前國家隊13億加碼外資自營商同步買超0050正",
+      "t": "【盤前】國家隊1.3億加碼！外資自營商同步買超 0050正2漲逾5%",
+      "d": "2026-12-30"
+    },
+    {
       "id": "rss-870361d495ca",
       "k": "台積電美廠購設備需北京點頭",
       "t": "台積電美廠購設備需北京點頭",
@@ -4671,14 +4679,14 @@
     },
     {
       "id": "rss-67bad599fef6",
-      "k": "三大法人買賣超外資買超2454聯發科2317鴻海",
-      "t": "三大法人買賣超 – 外資買超(2454)聯發科、(2317)鴻海，投信買超(8299)群聯、(3653)健策，法人合計買超378.42億元",
+      "k": "法人買超聯發科鴻海群聯健策",
+      "t": "法人買超聯發科鴻海群聯健策",
       "d": "2026-12-29"
     },
     {
       "id": "rss-4c93573a9333",
-      "k": "上海官宣重點攻關三大晶片",
-      "t": "上海官宣！重點攻關三大晶片！",
+      "k": "上海攻關三大晶片",
+      "t": "上海攻關三大晶片",
       "d": "2026-12-29"
     },
     {
