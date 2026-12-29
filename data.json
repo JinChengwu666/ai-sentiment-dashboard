@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-29 18:31",
+  "updated_at": "2026-12-29 19:25",
   "range": {
     "start": "2026/12/25",
     "end": "2026/12/29"
   },
-  "headline": "AI投資熱絡但晶片管制與融資壓力製造風險，台股資金流入科技主題",
+  "headline": "AI供應鏈管制加碼，資金流動分化，半導體與資本支出受壓",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -15,18 +15,69 @@
   },
   "events": [
     {
-      "id": "rss-ac4a22f82086",
+      "id": "rss-ptt-f8ba0e31957d",
       "date": "2026-12-29",
-      "time": "17:52",
-      "added_at": "2026-12-29 18:31",
-      "title": "AI 伺服器訂單滿手，為什麼股價還會跌？2027 年台股 AI 供應鏈獲利能力與估值重新檢驗",
-      "summary": "AI 伺服器訂單滿手，為什麼股價還會跌？2027 年台股 AI 供應鏈獲利能力與估值重新檢驗",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "time": "16:52",
+      "added_at": "2026-12-29 19:25",
+      "title": "長鑫存儲脫黑名單 晶片管制鬆動",
+      "summary": "美國國防部已將中國記憶體半導體大廠長鑫存儲技術（CXMT），從涉嫌支援中國軍方企業的黑名單中移除。在美中圍繞AI半導體管制問題持續對峙之際，這項決定出乎外界意料。. 美國國防部表示，已決定將長鑫存儲從「1260H名單」中除名，並援引今年8月的一項法院裁決作為依據。該裁決認定，國防",
+      "rationale": "美國解除長鑫存儲黑名單，緩和半導體管制，利多AI產業供應鏈穩定",
       "category": "財報與資金流",
-      "score": 1.4,
+      "score": 0.8,
       "companies": [],
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NMW54REk1VkhhYzVuVl8wTXA5blNCMTlEU1IzdE8xeTdvaTNqS3lfQ2RZZUZYWW5TSTdIV203WXlSVUlubFlYV3BzNWhrQXZ6aUdpOGtqaU5zWFZUVmfSAWNBVV95cUxOT3FiT2EwZ1hjdHg2aVl4RURPM1dsNndNNG1GQ244WmFkMVA5SE1vUWljUHNtNDhJZ0xZUmJWQjNFX2E3VXZzLXNSMzhoT09WaXYyRWN0RklETDF2aDBxOHg5LXM?oc=5"
+      "source": "自由財經",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5687051",
+      "ptt_push": "10",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-38dfd73f5dac",
+      "date": "2026-12-29",
+      "time": "12:35",
+      "added_at": "2026-12-29 19:24",
+      "title": "台股喊衝5萬7 台積電半導體最夯",
+      "summary": "喊台股明年衝5萬7！12大投顧推「22檔抱過年」名單一次看 台積電半導體大軍最夯",
+      "rationale": "台積電為AI關鍵供應商，半導體需求強勁，反映AI產業成長利多",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [
+        "台積電"
+      ],
+      "source": "FTNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9LcUtsTXY2MFg4bmx4bTZIZ2ZVeU1nOWR4Vk5oNlFPeFcwS1M3dEJaRUpWMklTVWljaE1PMkc0b0RJT0xrLU5iU1JDQQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-b16d97a96bde",
+      "date": "2026-12-29",
+      "time": "18:47",
+      "added_at": "2026-12-29 19:24",
+      "title": "AI資料中心專案喊停 資本支出降溫",
+      "summary": "AI資料中心傳出專案喊停，科技巨頭資本支出會提前降溫嗎？-柏宇 KD 獲利模式",
+      "rationale": "專案喊停暗示投資縮減，未經證實，可能反映市場信心受挫",
+      "category": "AI 資料中心建設",
+      "score": -0.8,
+      "companies": [],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUHlyQkVUWWVwcTQwSVdCQmNab0tKbFZQTzhsdFN4QjRaOURSOEUzcWJNNi0xTm43MjhGRldFeVZFckVBQllrY2lULXlKdnQ0YmFEUlBRblMyU3oyUTF1Ym9WYUpKRFB0SjA1Y0lOR0ZWQ0tsVEt4Qm43dGRyVmFYbA?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-d932f5d2520c",
+      "date": "2026-12-29",
+      "time": "14:23",
+      "added_at": "2026-12-29 19:24",
+      "title": "台股漲904點 創意營收年增118%",
+      "summary": "台股大漲 904 點站回 3.8 萬！12/29 盤後整理＋熱門股創意 11 月營收年增 118% 漲停奪回股后",
+      "rationale": "創意營收年增118%顯示AI產品需求強勁，屬重大利多",
+      "category": "財報與資金流",
+      "score": 1.5,
+      "companies": [
+        "創意"
+      ],
+      "source": "vocus",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03bW9qUXlIUjIwS2VSaVBMdTBkQzV2MmRKVWxQV2pjemJXM2dZdHFWb1hXVHVUMk5vajEtSWJaNkV1TzR2V3B3elVyeE9LWk1TR1gwejByYl9Kd0xMVGfSAWNBVV95cUxOdzYwWFJreF9YdzJxV2dMdk9LcFU4MjlVaXNKSjljMmhmdVlaRjZLdk5OdWdQT19iN1RJcWRDOXpINF9wbEM0eWlvVGZaendPbFVkenJNMXJCSXRDQlo2a3N4dFk?oc=5",
+      "judged_by": "model"
     },
     {
       "id": "rss-ptt-e56e5ba2b08b",
@@ -42,6 +93,21 @@
       "source": "PTT股票板",
       "url": "https://www.taisounds.com/news/content/76/317886",
       "ptt_push": "51",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ac4a22f82086",
+      "date": "2026-12-29",
+      "time": "17:52",
+      "added_at": "2026-12-29 18:31",
+      "title": "AI伺服器訂單滿手股價卻下跌",
+      "summary": "AI 伺服器訂單滿手，為什麼股價還會跌？2027 年台股 AI 供應鏈獲利能力與估值重新檢驗",
+      "rationale": "訂單滿手卻股價下跌，反映市場對獲利與估值擔憂，未經證實",
+      "category": "財報與資金流",
+      "score": -0.6,
+      "companies": [],
+      "source": "vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NMW54REk1VkhhYzVuVl8wTXA5blNCMTlEU1IzdE8xeTdvaTNqS3lfQ2RZZUZYWW5TSTdIV203WXlSVUlubFlYV3BzNWhrQXZ6aUdpOGtqaU5zWFZUVmfSAWNBVV95cUxOT3FiT2EwZ1hjdHg2aVl4RURPM1dsNndNNG1GQ244WmFkMVA5SE1vUWljUHNtNDhJZ0xZUmJWQjNFX2E3VXZzLXNSMzhoT09WaXYyRWN0RklETDF2aDBxOHg5LXM?oc=5",
       "judged_by": "model"
     },
     {
@@ -1123,21 +1189,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-c32e500ccd59",
-      "date": "2026-12-28",
-      "time": "20:51",
-      "added_at": "2026-12-29 01:15",
-      "title": "美股資產配置轉變影響AI投資",
-      "summary": "美股躺著賺的時代到頭了？《巴隆》揭2027年資產配置策略",
-      "rationale": "資產配置調整可能間接影響AI股，但無直接產業訊號，屬輕微利多",
-      "category": "各國金融體系",
-      "score": 0.1,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hdnRWWjdzZGU3dkpTZ3VFTmlRRzRvR1JYcG45dk5ac2Zmbm1jN3Vub2Z1ajg5Z2lsa3FEX2c4UWp5TngwUlNSRUZKckMtVFE?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-889ddd549a0b",
       "date": "2026-12-28",
       "time": "14:30",
@@ -1717,23 +1768,6 @@
       "companies": [],
       "source": "vocus.cc",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4weFJPSGtEVUdPS1VXZnlrWVF4c2g4NlExTXRmajU4RDFBMEx4ak5XeTNqSlRpQ01aUW5MVnBCU3JHZGs0SXN5bDk3U3JLWVRqWGc1T19VWW1kYkd0SHfSAWNBVV95cUxQakl1VlFwcHpCNjZ5VFJHR2JhREhkX3hFMXNxb3RrNldsWFRFakhZaGZiM3puN3VGMzBTbzAtUG81TS10aFUyVlRudE43QXhCVFllbGJ5MUdyengwdDJpb3RhdTA?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-9f7ab7eef21e",
-      "date": "2026-12-28",
-      "time": "13:39",
-      "added_at": "2026-12-28 16:58",
-      "title": "ChatGPT用戶超12億估值仍難獲認可",
-      "summary": "ChatGPT用戶超過12億，為何OpenAI仍難說服投資人接受1.25兆美元估值？ | 林彥呈 | 財經",
-      "rationale": "用戶量大但估值不被接受，顯示市場對AI商業化仍存疑，中性偏利空",
-      "category": "財報與資金流",
-      "score": 0.1,
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBKQnFxN2E0aHZHNm93U0F5dXZ5elZSd1NrRl9GXzFoUkdRWG41MVQ5RDE4c3U3Y19KM3FzSFd2X0dRVHIzVnMxbWhqdm5wdw?oc=5",
       "judged_by": "model"
     },
     {
@@ -2349,21 +2383,6 @@
       "companies": [],
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1rTFVXXzdyVWI0bHNuajNnRTlkZVBCMU05dUhOaHpWUEIwbFVhSXdtYmEzYWVqNUwzM0p6SmpuR3hISTFKcmNOc3JkdGJ2SlE?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-a1558ff39b89",
-      "date": "2026-12-27",
-      "time": "15:31",
-      "added_at": "2026-12-28 06:55",
-      "title": "2027年AI晶片分流與融資風險考驗",
-      "summary": "2027 估值與現金流的真正考驗：核心通膨 3.4%、AI 自研晶片分流與「新雲」融資風險",
-      "rationale": "AI自研晶片分流與融資風險增加，顯示營運壓力與現金流危機，屬利空",
-      "category": "財報與資金流",
-      "score": -0.8,
-      "companies": [],
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52Qks2OG1iTjltejA1OWNDbU9CS2tSb3AzMnBkTVkxM2pVTkxOMlhRQWJZRXVmX09YR015SDJ2elF3T3h3UlBCZWhqT3VmWnpQWUtJMXRFZHNiOVZPQ2fSAWNBVV95cUxPOHI3ZEE1R3RoOFdScUE0Qk5UQWRLaTVDQ3h5ejFMbFRqNWJMYW9vSWkya0hhb2xUck1OZnkwOWhOUHFQbFEwalRYam1ldndOUEpGRzA4YkJ0Wks3X1V0ekVEb1E?oc=5",
       "judged_by": "model"
     },
     {
@@ -3212,22 +3231,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-ptt-5487003f4ebc",
-      "date": "2026-12-25",
-      "time": "02:45",
-      "added_at": "2026-12-25 07:23",
-      "title": "美國嚴管晶片技術擬納台組防走私聯盟",
-      "summary": "美國國會鐵了心嚴管晶片技術 擬納台灣組「防走私聯盟」",
-      "rationale": "出口管制升級引發政治壓力與技術限制，未經證實",
-      "category": "財報與資金流",
-      "score": -1.5,
-      "companies": [],
-      "source": "中時新聞網",
-      "url": "https://www.chinatimes.com/realtimenews/20261224005251-260408?chdtv",
-      "ptt_push": "16",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-d2770665f212",
       "date": "2026-12-25",
       "time": "04:15",
@@ -3262,12 +3265,12 @@
   ],
   "stance": {
     "tw": {
-      "label": "中性偏多",
-      "text": "台股受資金流入科技主題與外銷訂單成長帶動，但散戶撤出與融資焦慮顯示風險，整體偏多但具變數。"
+      "label": "中性偏空",
+      "text": "散戶撤出與融資焦慮增加，資金流向不明，雖有政策支持但市場信心受挫"
     },
     "us": {
       "label": "利空",
-      "text": "美出台AI晶片出口管制與關稅政策，壓縮供應鏈彈性，影響美股相關產業表現與投資信心。"
+      "text": "AI晶片出口管制加碼，美國對華技術限制擴大，影響全球供應鏈穩定"
     }
   },
   "market": {
@@ -3303,54 +3306,54 @@
   "sectors": [
     {
       "name": "輝達",
-      "stance": "中性偏多",
-      "text": "獲投資與技術動能支持，但晶片管制與分潤降壓縮台灣廠商利潤。"
+      "stance": "偏空",
+      "text": "晶片轉運遭追查，分潤降台灣支出，營收依賴外部訂單受壓"
     },
     {
       "name": "台積電",
       "stance": "偏多",
-      "text": "被低估營運比對受關注，產業地位強，資金持續流入。"
+      "text": "台股漲幅領先，被低估營運比對受關注，半導體需求仍強"
     },
     {
       "name": "聯發科／博通",
       "stance": "相對偏多",
-      "text": "博通ASIC出貨成長，顯示替代GPU動能，聯發科受AI需求支撐。"
+      "text": "博通獲輝達投資，ASIC出貨成長，顯示AI基礎建設動能強"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "中性",
-      "text": "AI議題受關注，但無具體政策或財報支持，影響力有限。"
+      "text": "無直接事件支持，AI議題未具體反映在資金流動中"
     },
     {
       "name": "AI／半導體、台灣科技基金",
-      "stance": "偏多",
-      "text": "資金流入科技主題，外銷訂單成長與投資人熱絡帶動表現。"
+      "stance": "分化",
+      "text": "資料中心建設喊停，但外銷訂單成長，資金流向不一"
     },
     {
       "name": "台灣中小型基金",
-      "stance": "中性偏多",
-      "text": "賴瑞隆布局AI轉型與訂單，顯示部分中小企業獲關注。"
+      "stance": "中性偏空",
+      "text": "資金撤出與融資焦慮上升，投資人風險偏好降低"
     },
     {
       "name": "資安基金／ETF",
-      "stance": "中性",
-      "text": "無直接事件支持，資金流向未明顯偏移。"
+      "stance": "偏多",
+      "text": "台股ETF受益人增加，科技主題受資金追捧"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "無相關財報或政策影響，表現受市場整體情緒帶動。"
+      "text": "無相關事件支持，資金流動未明顯偏移"
     }
   ],
   "watchlist": [
-    "輝達晶片管制與分潤調整對台灣供應鏈影響持續觀察",
-    "台積電被低估營運比對是否引發資金重估",
-    "博通ASIC出貨超越GPU是否代表AI需求轉型",
-    "AI基礎建設股融資壓力擴大與資金流出風險",
-    "美出台AI晶片出口管制對台灣半導體產業實際影響"
+    "輝達分潤調整影響台灣廠商支出，需觀察後續訂單變化",
+    "晶片出口管制加碼，對台灣半導體供應鏈的實際影響程度",
+    "外銷訂單成長8成，反映AI動能是否具備持續性",
+    "資料中心建設喊停，資金支出降溫，長期投資動能受質疑",
+    "博通ASIC出貨超越GPU，顯示AI基礎建設技術轉向"
   ],
   "market_updated_at": "2026-12-29 18:31",
-  "overview_updated_at": "2026-12-29 17:44",
+  "overview_updated_at": "2026-12-29 19:30",
   "morning_report": {
     "date": "2026-12-29",
     "updated_at": "2026-12-29 07:52",
@@ -4377,8 +4380,32 @@
     },
     {
       "id": "rss-ptt-e56e5ba2b08b",
-      "k": "普發現金改發消費券許舒博轉述卓揆認可行未來每年領",
-      "t": "普發現金改發消費券？許舒博轉述卓揆認可行　未來每年領將成常態",
+      "k": "消費券政策擬推動AI經濟共享",
+      "t": "消費券政策擬推動 AI經濟共享",
+      "d": "2026-12-29"
+    },
+    {
+      "id": "rss-ptt-f8ba0e31957d",
+      "k": "晶片管制解套中國半導體巨頭突獲美黑名單除名外界超",
+      "t": "晶片管制解套？中國半導體巨頭突獲美黑名單除名 外界超乎意外",
+      "d": "2026-12-29"
+    },
+    {
+      "id": "rss-38dfd73f5dac",
+      "k": "喊台股明年衝5萬712大投顧推22檔抱過年名單一",
+      "t": "喊台股明年衝5萬7！12大投顧推「22檔抱過年」名單一次看 台積電半導體大軍最夯",
+      "d": "2026-12-29"
+    },
+    {
+      "id": "rss-b16d97a96bde",
+      "k": "AI資料中心傳出專案喊停科技巨頭資本支出會提前降",
+      "t": "AI資料中心傳出專案喊停，科技巨頭資本支出會提前降溫嗎？-柏宇 KD 獲利模式",
+      "d": "2026-12-29"
+    },
+    {
+      "id": "rss-d932f5d2520c",
+      "k": "台股大漲904點站回38萬1229盤後整理熱門股",
+      "t": "台股大漲 904 點站回 3.8 萬！12/29 盤後整理＋熱門股創意 11 月營收年增 118% 漲停奪回股后",
       "d": "2026-12-29"
     },
     {
@@ -5343,8 +5370,8 @@
     },
     {
       "id": "rss-2f9283a4e47a",
-      "k": "輝達AI伺服器暫停出貨華碩與仁寶回應了產業熱點產",
-      "t": "輝達 AI 伺服器暫停出貨？華碩與仁寶回應了 | 產業熱點 | 產業",
+      "k": "輝達暫停出貨華碩仁寶回應",
+      "t": "輝達暫停出貨 華碩仁寶回應",
       "d": "2026-12-28"
     },
     {
