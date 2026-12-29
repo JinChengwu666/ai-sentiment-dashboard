@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 19:25",
+  "updated_at": "2026-12-29 20:16",
   "range": {
     "start": "2026/12/25",
     "end": "2026/12/29"
@@ -15,6 +15,56 @@
   },
   "events": [
     {
+      "id": "rss-ptt-6b2ce4f968ec",
+      "date": "2026-12-29",
+      "time": "19:03",
+      "added_at": "2026-12-29 20:16",
+      "title": "外資南韓股市獲利超77兆韓元",
+      "summary": "南韓《每日經濟》今(29)日引述企業分析研究所Leader\"s Index最新研報指出，在今年反覆劇烈波動的南韓股市中，外資與本土散戶今年1月2日至12月21日期間的盈虧差距估計高達77兆韓元。. 數據顯示，在南韓綜合股指(KOSPI)市場上，外資估算收益達48.31兆韓元(約1",
+      "rationale": "外資獲利反映市場波動，未直接涉及AI產業，影響有限",
+      "category": "財報與資金流",
+      "score": 0.1,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6707746",
+      "ptt_push": "18",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-af88dd37c235",
+      "date": "2026-12-29",
+      "time": "16:55",
+      "added_at": "2026-12-29 20:15",
+      "title": "美股機器人概念股靠特斯拉與輝達賺錢",
+      "summary": "美股機器人概念股有哪些？從特斯拉 Optimus 到輝達，13 家公司靠什麼賺錢？",
+      "rationale": "機器人概念與AI相關，特斯拉與輝達具備AI技術基礎，屬利多",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [
+        "輝達"
+      ],
+      "source": "口袋證券",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sWjFwZGZQakZ2dUR6THJibkY5X2FHa0d6a0VERzhpaFpMakctUXcybWlWTmp6X3c3VlRPWnJkTUhxTHIwcm5Obm1Semh6Q0dicEVncGFFSTZ3WEk5LWpBeXpKMlU5dw?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-d5dc256f8b34",
+      "date": "2026-12-29",
+      "time": "04:05",
+      "added_at": "2026-12-29 20:15",
+      "title": "Dan Niles：AI行情不需要輝達",
+      "summary": "Dan Niles：AI 行情不需要輝達｜RiskReversal Media",
+      "rationale": "直接質疑輝達AI主導地位，未經證實，可能引發市場重估，屬利空",
+      "category": "財報與資金流",
+      "score": -1.0,
+      "companies": [
+        "輝達"
+      ],
+      "source": "BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE41Y2tqY0ltam13WkNzNUxmcnI0dnpXR0R2bXYxZ0ZUb0RueVZGbDBoQTc0SmVsVmpQd0VSN0kyOWFSXzlNZE55Njl3N3pjTUJYNDZpZ0RPYkxBZmhBbTRCNmE5MA?oc=5",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-ptt-f8ba0e31957d",
       "date": "2026-12-29",
       "time": "16:52",
@@ -28,6 +78,23 @@
       "source": "自由財經",
       "url": "https://ec.ltn.com.tw/article/breakingnews/5687051",
       "ptt_push": "10",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-d932f5d2520c",
+      "date": "2026-12-29",
+      "time": "14:23",
+      "added_at": "2026-12-29 19:24",
+      "title": "台股漲904點 創意營收年增118%",
+      "summary": "台股大漲 904 點站回 3.8 萬！12/29 盤後整理＋熱門股創意 11 月營收年增 118% 漲停奪回股后",
+      "rationale": "創意營收年增118%顯示AI產品需求強勁，屬重大利多",
+      "category": "財報與資金流",
+      "score": 1.5,
+      "companies": [
+        "創意"
+      ],
+      "source": "vocus",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03bW9qUXlIUjIwS2VSaVBMdTBkQzV2MmRKVWxQV2pjemJXM2dZdHFWb1hXVHVUMk5vajEtSWJaNkV1TzR2V3B3elVyeE9LWk1TR1gwejByYl9Kd0xMVGfSAWNBVV95cUxOdzYwWFJreF9YdzJxV2dMdk9LcFU4MjlVaXNKSjljMmhmdVlaRjZLdk5OdWdQT19iN1RJcWRDOXpINF9wbEM0eWlvVGZaendPbFVkenJNMXJCSXRDQlo2a3N4dFk?oc=5",
       "judged_by": "model"
     },
     {
@@ -63,23 +130,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-d932f5d2520c",
-      "date": "2026-12-29",
-      "time": "14:23",
-      "added_at": "2026-12-29 19:24",
-      "title": "台股漲904點 創意營收年增118%",
-      "summary": "台股大漲 904 點站回 3.8 萬！12/29 盤後整理＋熱門股創意 11 月營收年增 118% 漲停奪回股后",
-      "rationale": "創意營收年增118%顯示AI產品需求強勁，屬重大利多",
-      "category": "財報與資金流",
-      "score": 1.5,
-      "companies": [
-        "創意"
-      ],
-      "source": "vocus",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03bW9qUXlIUjIwS2VSaVBMdTBkQzV2MmRKVWxQV2pjemJXM2dZdHFWb1hXVHVUMk5vajEtSWJaNkV1TzR2V3B3elVyeE9LWk1TR1gwejByYl9Kd0xMVGfSAWNBVV95cUxOdzYwWFJreF9YdzJxV2dMdk9LcFU4MjlVaXNKSjljMmhmdVlaRjZLdk5OdWdQT19iN1RJcWRDOXpINF9wbEM0eWlvVGZaendPbFVkenJNMXJCSXRDQlo2a3N4dFk?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ptt-e56e5ba2b08b",
       "date": "2026-12-29",
       "time": "17:09",
@@ -93,21 +143,6 @@
       "source": "PTT股票板",
       "url": "https://www.taisounds.com/news/content/76/317886",
       "ptt_push": "51",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ac4a22f82086",
-      "date": "2026-12-29",
-      "time": "17:52",
-      "added_at": "2026-12-29 18:31",
-      "title": "AI伺服器訂單滿手股價卻下跌",
-      "summary": "AI 伺服器訂單滿手，為什麼股價還會跌？2027 年台股 AI 供應鏈獲利能力與估值重新檢驗",
-      "rationale": "訂單滿手卻股價下跌，反映市場對獲利與估值擔憂，未經證實",
-      "category": "財報與資金流",
-      "score": -0.6,
-      "companies": [],
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NMW54REk1VkhhYzVuVl8wTXA5blNCMTlEU1IzdE8xeTdvaTNqS3lfQ2RZZUZYWW5TSTdIV203WXlSVUlubFlYV3BzNWhrQXZ6aUdpOGtqaU5zWFZUVmfSAWNBVV95cUxOT3FiT2EwZ1hjdHg2aVl4RURPM1dsNndNNG1GQ244WmFkMVA5SE1vUWljUHNtNDhJZ0xZUmJWQjNFX2E3VXZzLXNSMzhoT09WaXYyRWN0RklETDF2aDBxOHg5LXM?oc=5",
       "judged_by": "model"
     },
     {
@@ -1787,21 +1822,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-cd3baa04bc73",
-      "date": "2026-12-28",
-      "time": "07:51",
-      "added_at": "2026-12-28 15:58",
-      "title": "國安基金擴大公股銀成本價放款",
-      "summary": "《金融》國安基金擴大 公股銀成本價放款",
-      "rationale": "政策支持科技產業融資，有助AI相關企業獲資，屬輕度利多",
-      "category": "各國金融體系",
-      "score": 0.3,
-      "companies": [],
-      "source": "富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc1NfYktLOEdFZzBTQ0NGMTYyelFsMGdRVWdLOVotbG83eTM4LTJ0NWJxT3V3TWtmd21Xa08wZkpTTUVrU05LeWs3NTQzdXByOVE0ekVjU1o0QjY2SWNVTWFMYkdoLTVyNERwY1U5SU4tc0lrYlNRTXBVQlhCcWdOM3F0azdBZXZL?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-7de82b134179",
       "date": "2026-12-28",
       "time": "15:52",
@@ -1928,21 +1948,6 @@
       ],
       "source": "PChome Online 新聞",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYjJaNnJqT3pXWkR4aUV4eGhsVnhQdWdiWEdzYmRfbzdDUUh4ZkdPYTJkaExWbmpnSXcyX2U5dlBUS1BDa3NIUUlKeGZyZHdvRFJqTi1iX3lQMTBOT0VzdXNGYTBTMTB6RnhlVndTblJzX3VWaUM0My1VOXNfdThxeUdfZ2pTVGU1NkRQRjAyV3E?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-e1efdd690027",
-      "date": "2026-12-28",
-      "time": "10:50",
-      "added_at": "2026-12-28 13:21",
-      "title": "中國提請AI全面監管立法",
-      "summary": "大陸財經：中國人工智慧法草案首度提請人大審議，AI全面監管立法邁出關鍵一步",
-      "rationale": "全面監管立法提高AI產業營運風險，屬利空",
-      "category": "重大政治人物與政策",
-      "score": -0.9,
-      "companies": [],
-      "source": "富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa1hqZlNZX1VPcHRVMi1YaXRrZ20wc0ZjWkVvY1VWQTBMbWlfTjF1QWFlR3A1c0NXcXNLMmJFQUtuNVZSYTAyRVQtZlBUdXlKaUhES1VZM1BmR0l2SUkxRGRFMVpXXy1Nekstc1JSRHNmc000ZmNPQzNuaVJldjhSdXJUa0k0T25V?oc=5",
       "judged_by": "model"
     },
     {
@@ -3275,32 +3280,32 @@
   },
   "market": {
     "gold": {
-      "value": 3618.8,
+      "value": 3603.1,
       "unit": "美元／盎司",
-      "change7d": 0.32,
+      "change7d": -0.12,
       "series": [
         3607.3,
         3618.6,
         3646.7,
         3603.1,
-        3618.8
+        3603.1
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-29 18:31（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-29 20:16（台北時間）。"
     },
     "fx": {
-      "value": 33.028,
+      "value": 33.036,
       "unit": "新台幣／美元",
-      "change7d": 0.04,
+      "change7d": 0.06,
       "series": [
         33.016,
         33.078,
         33.054,
         32.985,
-        33.028
+        33.036
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-29 18:31（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-29 20:16（台北時間）。"
     }
   },
   "sectors": [
@@ -3352,7 +3357,7 @@
     "資料中心建設喊停，資金支出降溫，長期投資動能受質疑",
     "博通ASIC出貨超越GPU，顯示AI基礎建設技術轉向"
   ],
-  "market_updated_at": "2026-12-29 18:31",
+  "market_updated_at": "2026-12-29 20:16",
   "overview_updated_at": "2026-12-29 19:30",
   "morning_report": {
     "date": "2026-12-29",
@@ -3449,7 +3454,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-29 18:31",
+    "updated_at": "2026-12-29 20:16",
     "date": "2026-12-29",
     "prev_days": 5,
     "history": [
@@ -3937,9 +3942,9 @@
     "verdict": "資金由金融保險、半導體、生技醫療流出，轉向電子零組件、其他電子、光電；電子零組件成交占比升至 22.25%，較前5日平均增加 3.23 個百分點。",
     "source_label": "證交所類股成交量值（12/29 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-29 18:31",
+  "sector_rotation_updated_at": "2026-12-29 20:16",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-29 18:31",
+    "updated_at": "2026-12-29 20:16",
     "source_label": "12/29 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4064,7 +4069,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-29 18:31",
+  "tw_turnover_updated_at": "2026-12-29 20:16",
   "seen_events": [
     {
       "id": "rss-870361d495ca",
@@ -4386,26 +4391,44 @@
     },
     {
       "id": "rss-ptt-f8ba0e31957d",
-      "k": "晶片管制解套中國半導體巨頭突獲美黑名單除名外界超",
-      "t": "晶片管制解套？中國半導體巨頭突獲美黑名單除名 外界超乎意外",
+      "k": "長鑫存儲脫黑名單晶片管制鬆動",
+      "t": "長鑫存儲脫黑名單 晶片管制鬆動",
       "d": "2026-12-29"
     },
     {
       "id": "rss-38dfd73f5dac",
-      "k": "喊台股明年衝5萬712大投顧推22檔抱過年名單一",
-      "t": "喊台股明年衝5萬7！12大投顧推「22檔抱過年」名單一次看 台積電半導體大軍最夯",
+      "k": "台股喊衝5萬7台積電半導體最夯",
+      "t": "台股喊衝5萬7 台積電半導體最夯",
       "d": "2026-12-29"
     },
     {
       "id": "rss-b16d97a96bde",
-      "k": "AI資料中心傳出專案喊停科技巨頭資本支出會提前降",
-      "t": "AI資料中心傳出專案喊停，科技巨頭資本支出會提前降溫嗎？-柏宇 KD 獲利模式",
+      "k": "AI資料中心專案喊停資本支出降溫",
+      "t": "AI資料中心專案喊停 資本支出降溫",
       "d": "2026-12-29"
     },
     {
       "id": "rss-d932f5d2520c",
-      "k": "台股大漲904點站回38萬1229盤後整理熱門股",
-      "t": "台股大漲 904 點站回 3.8 萬！12/29 盤後整理＋熱門股創意 11 月營收年增 118% 漲停奪回股后",
+      "k": "台股漲904點創意營收年增118",
+      "t": "台股漲904點 創意營收年增118%",
+      "d": "2026-12-29"
+    },
+    {
+      "id": "rss-ptt-6b2ce4f968ec",
+      "k": "兩樣情今年外資精準低買高賣韓股大賺11兆",
+      "t": "兩樣情！今年外資精準低買高賣韓股大賺1.1兆",
+      "d": "2026-12-29"
+    },
+    {
+      "id": "rss-af88dd37c235",
+      "k": "美股機器人概念股有哪些從特斯拉Optimus到輝",
+      "t": "美股機器人概念股有哪些？從特斯拉 Optimus 到輝達，13 家公司靠什麼賺錢？",
+      "d": "2026-12-29"
+    },
+    {
+      "id": "rss-d5dc256f8b34",
+      "k": "DanNilesAI行情不需要輝達RiskRev",
+      "t": "Dan Niles：AI 行情不需要輝達｜RiskReversal Media",
       "d": "2026-12-29"
     },
     {
