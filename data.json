@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 07:43",
+  "updated_at": "2026-12-29 08:34",
   "range": {
     "start": "2026/12/25",
     "end": "2026/12/29"
@@ -14,6 +14,53 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-08ee284f1986",
+      "date": "2026-12-29",
+      "time": "07:46",
+      "added_at": "2026-12-29 08:33",
+      "title": "川普放行晶片管制法案引發關注",
+      "summary": "【1229盤前新聞】川普放行晶片管制法案、美軍空襲古巴；台股景氣燈號連 12 紅",
+      "rationale": "晶片管制放行可能升級出口管制風險，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -0.9,
+      "companies": [],
+      "source": "vocus",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44T3BSU3ZaZFJaMkZ3VkFTek9ONUJxTW1RcVM3OXVZaXB5cmxNend1Wmh1THlTVlZTeXltOUNDX0V2LXFncUhtLUU2YUxkS1VESnhhVGRIdVVSVkhZX0HSAWNBVV95cUxNbkFqOEJYMklQMDA3UlBXZm8xanFPN1FPZk14MkVvMXF1cE1TOWtlRDdFSlBNUjVhYXIwWk5PVmVEdm1aS2N6bEo0ZzJ6aHNUaU93WGg0dlR2RmtJOWxsNEFIaVU?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-bc36ade57e33",
+      "date": "2026-12-29",
+      "time": "08:24",
+      "added_at": "2026-12-29 08:33",
+      "title": "地緣政治與晶片管制干擾美股表現",
+      "summary": "美股盤後｜地緣政治、晶片科技管制雙重干擾，美股四大指數漲跌互見1229｜豐雲學堂2026 年 12 月",
+      "rationale": "地緣政治與晶片管制升級增加產業風險，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -0.8,
+      "companies": [
+        "永豐金"
+      ],
+      "source": "永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxPZzB0dDVrOERJVFBlVnptdzVmOHJLWkZlem5pWEx4NHg5OWE2Mld2bml4aDZfdzUxWjVjQXQtdWVkNnJYZE9PSXNLNnRqZTEydTIxdGhVUVVoTV9zcjBfZHItRFFVR0lNNEkyU2MwYnpTRWs4RnVHbjRENFJnZ3BGbkxwYWhYdXBEOFJBb1BoU2R3emlXa2htZ2dta0QxNXBrWjhRclg1SVhZdGRpZGhuUWNjX0VhRm5lQW5ORnd6REh1VmhjSWdwb3dIaW42Z3h0enAxYXU0MXByQnRJa0Z0eGFjZVVyeG0yTjZVSVV2aWFVdjFUTGR3SUgzeEZtaTE3YkZRTEZaeHhaUGJKNW1ZcXZiWFZPRWYwU3d2ajBMNW9hY1FuQVlNc0U0Z1dGRmMxWnVBVFBrOTExa1JESUx4WDJoaWhPN2lDOGlHOEtDU0poYnRYdzZ3N3o4d0pYQ3h2RTV3ZlpFcEM3SzdVLWR1UUY1SGNDOEdlS2ZMSmVTUXZZekZJb19PNFppeU9JR0ZURTIxVk83ak5NTk5GRmNRUzl6ZHhuQTN1VEljVFBkUXFXb01iUWlVc1gzVzZVcnNmNWN0clo5alZGSE9ta2MzWTI5SVd4Yy1uSXJlakZQOA?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-d28158659af8",
+      "date": "2026-12-29",
+      "time": "08:19",
+      "added_at": "2026-12-29 08:33",
+      "title": "Fed升息壓力導致AI巨頭現金流緊張",
+      "summary": "法人觀點：大摩揭明年美股兩關卡，Fed春季前恐連升息，AI巨頭面臨現金流大考",
+      "rationale": "利率上行加劇AI企業現金流壓力，屬重大利空",
+      "category": "各國金融體系",
+      "score": -1.0,
+      "companies": [],
+      "source": "富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMWZPc3RUTWRyek5MMjlGTm11ZTVzWUxZREdKOEJSZUl1Tk5hSnFoak5xN01IYUx2b0MyM2lRRk9GQ3F0Z2QtNXo5M0o3NGFrSDA1cENkcnE3dHpHSUJJQ2lfM01Pdng2R2ZmcEpoVVZDS0M5SkNYQThpd2dXVnpqTjdEeTdLZjJj?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-43126985f09b",
       "date": "2026-12-29",
@@ -2167,21 +2214,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-a156e0566cc8",
-      "date": "2026-12-27",
-      "time": "14:13",
-      "added_at": "2026-12-28 00:06",
-      "title": "德意志銀行警示AI用電量將翻倍",
-      "summary": "2027全球科技趨勢！德意志銀行示警AI熱潮，預言2030年用電量恐接近翻倍",
-      "rationale": "AI用電量預測翻倍，帶來能源與成本壓力，屬利空",
-      "category": "其他",
-      "score": -1.0,
-      "companies": [],
-      "source": "PChome Online 新聞",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMWd6T2V0SWRHdDlGaTJiQ05pVlRqS1A5YXdLbHBLVUNMMzNkcWJyNlU4UExVM2NOUDBFOVpOZDFOUy04enlUYjdqUTFYUG9pWnVaNklzMmEtNzNwV3B2Qnh3VHNsUTFNanRtSjVlbkJLMjFSU2hQODR0UDVrZ2R3TkxiSWhabmlVTUE?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-98fd780ee600",
       "date": "2026-12-27",
       "time": "10:38",
@@ -2436,21 +2468,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-19f95cc7b794",
-      "date": "2026-12-27",
-      "time": "05:30",
-      "added_at": "2026-12-27 12:15",
-      "title": "中國竊台晶片機密 威脅全球安全",
-      "summary": "中竊台晶片機密 威脅全球安全 紐時揭中國透過間諜、挖角與走私 竭力竊密",
-      "rationale": "軍用需求曝光，升高出口管制與政治壓力，屬利空",
-      "category": "其他",
-      "score": -1.0,
-      "companies": [],
-      "source": "自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tUVBEbUhOXzA0VGJ5YlJIMWhGTHlLN1hDZEw5LWFOU1JUWDhOZW5MVjJIRlQtejNtMGlpNVBTRFo4RWtaRDBtZmtGcS10WGY4bXdOYzFn0gFbQVVfeXFMTjBhc0NTeFNJcXFaN1YzckVvVmJHb09LLU1XOFg4RkJnVGpSbkgxTlk1ZmN1MzJRSFBFcEk1QVd3NF9TUEx6bGpMN1FjUVRaX3ZuT0RheUwyaUNrNA?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ptt-77bd1bcbbf2a",
       "date": "2026-12-27",
       "time": "09:09",
@@ -2614,21 +2631,6 @@
       "companies": [],
       "source": "鉅亨號",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1tTFMza3RtMGR0ekJLWTFGUXRmQ05GdzZRM05JZER1NGVsLXdlelN0Qm9IVlk0N1FaWmhZVU1PdUJvTEl3QkpxQg?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-77aea635cb8f",
-      "date": "2026-12-26",
-      "time": "16:00",
-      "added_at": "2026-12-27 11:20",
-      "title": "達發AI資料中心商機年增52%",
-      "summary": "達發連兩日漲停創新高 法人看好 AI 資料中心商機年複合成長率達52%",
-      "rationale": "法人明確看好AI資料中心商機，年複合成長率達52%，具強利多信號",
-      "category": "AI 資料中心建設",
-      "score": 1.5,
-      "companies": [],
-      "source": "經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iT2ljeFNpdDNDb19xSVNBcWw1cjIyNDJHdUVZclJVVXdsTWw1Zm5Tb2RvSWVVYmx1LXRsQWNtRUpUTm1WVGN4Uk93eFp4dUx2MGdROTJmQlcwd9IBX0FVX3lxTFBGaWxiNFF3MDVCTXVLQmVoX1NBTTFqUzNVcmdmc09wSTlpSWFNUXd3dnZpZUs2bldXZHNHdkJscDhoQjVlQ0VrWkwzYkt5SHlCajF5WG5FUXJlaVpsMkNr?oc=5",
       "judged_by": "model"
     },
     {
@@ -3245,32 +3247,32 @@
   },
   "market": {
     "gold": {
-      "value": 3607.0,
+      "value": 3615.6,
       "unit": "美元／盎司",
-      "change7d": -0.79,
+      "change7d": -0.56,
       "series": [
         3635.9,
         3607.3,
         3618.6,
         3646.7,
-        3607.0
+        3615.6
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-29 07:03（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-29 08:34（台北時間）。"
     },
     "fx": {
-      "value": 33.06,
+      "value": 33.085,
       "unit": "新台幣／美元",
-      "change7d": -0.13,
+      "change7d": 0.21,
       "series": [
-        33.104,
         33.016,
         33.078,
         33.054,
-        33.06
+        32.985,
+        33.085
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-29 07:03（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-29 08:34（台北時間）。"
     }
   },
   "sectors": [
@@ -3322,7 +3324,7 @@
     "中國企業搶算力引發債務風險，需關注產業資金負債結構。",
     "AI伺服器擴產帶動工業不動產需求，相關產業鏈具備成長潛力。"
   ],
-  "market_updated_at": "2026-12-29 07:03",
+  "market_updated_at": "2026-12-29 08:34",
   "overview_updated_at": "2026-12-29 07:45",
   "morning_report": {
     "date": "2026-12-29",
@@ -3419,7 +3421,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-29 07:03",
+    "updated_at": "2026-12-29 08:34",
     "date": "2026-12-28",
     "prev_days": 5,
     "history": [
@@ -3907,9 +3909,9 @@
     "verdict": "資金由半導體、金融保險、塑膠流出，轉向其他電子、電子通路、光電；其他電子成交占比升至 6.86%，較前5日平均增加 2.28 個百分點。",
     "source_label": "證交所類股成交量值（12/28 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-29 07:03",
+  "sector_rotation_updated_at": "2026-12-29 08:34",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-29 07:03",
+    "updated_at": "2026-12-29 08:34",
     "source_label": "12/28 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4034,7 +4036,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-29 07:03",
+  "tw_turnover_updated_at": "2026-12-29 08:34",
   "seen_events": [
     {
       "id": "rss-870361d495ca",
@@ -4092,8 +4094,26 @@
     },
     {
       "id": "rss-43126985f09b",
-      "k": "台指期夜盤漲644點費半上漲084家登3680漲",
-      "t": "台指期夜盤漲644點、費半上漲0.84%，家登(3680)漲停-CMoney研究員發文",
+      "k": "台指期漲費半上漲家登漲停",
+      "t": "台指期漲費半上漲家登漲停",
+      "d": "2026-12-29"
+    },
+    {
+      "id": "rss-08ee284f1986",
+      "k": "1229盤前新聞川普放行晶片管制法案美軍空襲古巴",
+      "t": "【1229盤前新聞】川普放行晶片管制法案、美軍空襲古巴；台股景氣燈號連 12 紅",
+      "d": "2026-12-29"
+    },
+    {
+      "id": "rss-bc36ade57e33",
+      "k": "美股盤後地緣政治晶片科技管制雙重干擾美股四大指數",
+      "t": "美股盤後｜地緣政治、晶片科技管制雙重干擾，美股四大指數漲跌互見1229｜豐雲學堂2026 年 12 月",
+      "d": "2026-12-29"
+    },
+    {
+      "id": "rss-d28158659af8",
+      "k": "法人觀點大摩揭明年美股兩關卡Fed春季前恐連升息",
+      "t": "法人觀點：大摩揭明年美股兩關卡，Fed春季前恐連升息，AI巨頭面臨現金流大考",
       "d": "2026-12-29"
     },
     {
