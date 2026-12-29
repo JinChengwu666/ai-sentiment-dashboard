@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 01:34",
+  "updated_at": "2026-12-30 02:20",
   "range": {
     "start": "2026/12/26",
     "end": "2026/12/30"
@@ -14,6 +14,21 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-1ac4327a1851",
+      "date": "2026-12-30",
+      "time": "01:20",
+      "added_at": "2026-12-30 02:14",
+      "title": "中國可能入侵台灣撼動全球市場",
+      "summary": "中國可能入侵台灣將如何撼動全球市場",
+      "rationale": "軍用需求曝光升高出口管制與政治壓力，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -1.5,
+      "companies": [],
+      "source": "Business Insider Taiwan",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9keGpxSnhsSmZ1V28tRjJPTG5sbU9hWWNGYllNaWQwNVhVWkptSkZHYXF5V2hmeFBVTkVYS3g3RlpTeUw1dTBILVlhQTM4aUVRZ3N0UGMyMA?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-e3e4a95b30b3",
       "date": "2026-12-30",
@@ -49,19 +64,18 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-ptt-c931993abef5",
+      "id": "rss-11ba674dbbb1",
       "date": "2026-12-29",
-      "time": "17:21",
-      "added_at": "2026-12-30 01:34",
-      "title": "00406A配息延遲因資料量增系統慢",
-      "summary": "主動式ETF主動中信台灣收益00406A今（29）日發放每單位0.138元配息，但部分投資人一早發現股息未入帳。針對外界傳聞保管銀行合作金庫銀行與台灣票據交換所連線異常、須改採人工補匯，合庫今日回應《三立新聞網》記者證實這項消息，因本次處理資料量較上月成長逾5成、系統處理速度較慢",
-      "rationale": "配息延遲反映系統處理壓力，顯示客戶資金管理風險，屬利空，未經證實。",
+      "time": "21:04",
+      "added_at": "2026-12-30 02:14",
+      "title": "美債升幅擴大AI泡沫破滅憂慮",
+      "summary": "美股前瞻| 美債收益率逼近九連升，聖誕行情面臨考驗；「大空頭」稱AI泡沫已破，英偉達仍可能創新高；AI網安危機催熱紙質備份，施樂成另類贏家",
+      "rationale": "「大空頭」稱AI泡沫已破，反映市場對AI估值擔憂，未經證實",
       "category": "財報與資金流",
-      "score": -0.5,
+      "score": -0.8,
       "companies": [],
-      "source": "三立新聞網",
-      "url": "https://inews.setn.com/news/1963493",
-      "ptt_push": "33",
+      "source": "富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbU44TlhSYkhvN2VlM1hqU0N1RWdpdVIyOUNFempaNFJBeVBUdkpZZURDZUV1bXAtX0o2X21WQVRYMXUtWnVWemVaN2FGMUNVT0U0bjNkSUQ0NnNWbWNXVzZtLXplVUNJT3dpNlQ0LWwwa1lPWGo3cl9MRlZfcUdGY1RUeTBrdU1pcGdKTlhERVc5dnFra0tiUEFzOA?oc=5",
       "judged_by": "model"
     },
     {
@@ -213,21 +227,6 @@
       "companies": [],
       "source": "風傳媒",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwa2dPa3h4Nmx0OGxHbnZfdXlReXdIcENoSllna0lSMnRqd2pVMlVzVzBfNk5mMUdyN3RVWFBRdk9OeGFGMDRWUFVOc3lWQQ?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-6e0e39b7277d",
-      "date": "2026-12-29",
-      "time": "01:09",
-      "added_at": "2026-12-30 00:00",
-      "title": "台灣GDP公布時間2027年1月底先看概估",
-      "summary": "台灣GDP公布時間2027：1月底先看概估、2月中下旬初步統計，新手看什麼",
-      "rationale": "經濟數據發布時間調整，無直接產業影響",
-      "category": "統計數據",
-      "score": 0.0,
-      "companies": [],
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nTVJiN0xjSTJSakh0Ry1JamVtWE1admNLMjlhWUl1eTJWeUlWUEVBWEJWWHptQXIxV3c2c2FYZUJpazlLNkFZcDhNUGp4dk5td2dfYnlvVEswaVdHNWfSAWNBVV95cUxORXYtLWMyWWFDS00xazBPT2ctTUpPMFhrREZsUkJMN1pNZFlCQW5SZE51dGlXT3pXWWNVNkVWVkdYUGVSQTJfWi1VRFAteXlMemNRbkM3RDBPUXliSks3VkFMazQ?oc=5",
       "judged_by": "model"
     },
     {
@@ -4077,6 +4076,12 @@
       "d": "2026-12-30"
     },
     {
+      "id": "rss-1ac4327a1851",
+      "k": "中國可能入侵台灣將如何撼動全球市場",
+      "t": "中國可能入侵台灣將如何撼動全球市場",
+      "d": "2026-12-30"
+    },
+    {
       "id": "rss-870361d495ca",
       "k": "台積電美廠購設備需北京點頭",
       "t": "台積電美廠購設備需北京點頭",
@@ -4558,8 +4563,8 @@
     },
     {
       "id": "rss-107fe1fdce1c",
-      "k": "即時新聞川湖強勢攻上漲停板台股大漲帶動高價股齊揚",
-      "t": "【即時新聞】川湖強勢攻上漲停板！台股大漲帶動高價股齊揚，最新技術面解析",
+      "k": "川湖攻上漲停板帶動台股高價股上揚",
+      "t": "川湖攻上漲停板帶動台股高價股上揚",
       "d": "2026-12-29"
     },
     {
@@ -4626,6 +4631,12 @@
       "id": "rss-ptt-c931993abef5",
       "k": "獨家78萬人苦等00406A領息卡關配息延遲合庫",
       "t": "獨家／78萬人苦等?00406A領息卡關配息延遲 合庫證實:因1事延誤",
+      "d": "2026-12-29"
+    },
+    {
+      "id": "rss-11ba674dbbb1",
+      "k": "美股前瞻美債收益率逼近九連升聖誕行情面臨考驗大空",
+      "t": "美股前瞻| 美債收益率逼近九連升，聖誕行情面臨考驗；「大空頭」稱AI泡沫已破，英偉達仍可能創新高；AI網安危機催熱紙質備份，施樂成另類贏家",
       "d": "2026-12-29"
     },
     {
