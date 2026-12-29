@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 17:36",
+  "updated_at": "2026-12-29 18:31",
   "range": {
     "start": "2026/12/25",
     "end": "2026/12/29"
@@ -15,37 +15,33 @@
   },
   "events": [
     {
-      "id": "rss-9765b6a0ae06",
+      "id": "rss-ac4a22f82086",
       "date": "2026-12-29",
-      "time": "17:14",
-      "added_at": "2026-12-29 17:36",
-      "title": "2027年AI概念股投資趨勢圖表",
-      "summary": "2027 年AI概念股有哪些公司？還值得投資嗎？4圖表帶你看懂上中下游產業趨勢！｜豐雲學堂2026 年 12 月",
-      "rationale": "提供產業趨勢圖表，內容未經證實，僅為分析建議",
+      "time": "17:52",
+      "added_at": "2026-12-29 18:31",
+      "title": "AI 伺服器訂單滿手，為什麼股價還會跌？2027 年台股 AI 供應鏈獲利能力與估值重新檢驗",
+      "summary": "AI 伺服器訂單滿手，為什麼股價還會跌？2027 年台股 AI 供應鏈獲利能力與估值重新檢驗",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
       "category": "財報與資金流",
-      "score": 0.1,
-      "companies": [
-        "永豐金"
-      ],
-      "source": "永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxNbEdiZGxoNUVwNkxZdVNQeENsLW5rSU9xOVRsZjZKdm5TQ0pQUUNRNmZCMnFMUUhfX3JqdmtjTkkyYnkzNlRudHpvdWs0cTlFZ3RfQ1FEc0hSb0MwR1k5UXpObzhOWFJUczNwLXhmM2hYVGE4bW5fckJGNTQ2aFdEcUlTNnE1NDJKZDZLU3N6eEstdFV0d05nSkd4eGxyRzYzYTlXWTJXSFRqc3dXZXY1bWZnSU12OEFYMWlxd3lXWHBHWFdZYzN4QVJCSmN3MUktdEJsZnd6RGFmYlBnSmg1S1VZekxMYlZHQks5ZDdlRGxNUXRBZy1mTDF3MnJyQk9RTzk3WjMwRXNlN0x2MjdwdEJkZXR2bHRDNno5NFI0X3hZZmhwbENxc2Y3SUZ3elNGTF9SU3JnekJmRDFDWkpOOWhMUmtpS1JwMHhmd0JNUlpHRmN0TWxQOUxhQ051RGlLcjlVbmVuLXVLU2J4cTB0ZW9sUXByOXk2amVVY1dDUWlzaWIta2ZxZGx4czFFcmhqUVdoZXNiX25xbDN3WEdaMzFHOC1yUjVUVUZ2MUNucDg3UmxPbDdIS2JIeVZ2OE1kWWpHWkNUVFdzMmFaQlllZXBFLW8zVVhsc2ZqM0YxWEZFbWpJelY0?oc=5",
-      "judged_by": "model"
+      "score": 1.4,
+      "companies": [],
+      "source": "vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NMW54REk1VkhhYzVuVl8wTXA5blNCMTlEU1IzdE8xeTdvaTNqS3lfQ2RZZUZYWW5TSTdIV203WXlSVUlubFlYV3BzNWhrQXZ6aUdpOGtqaU5zWFZUVmfSAWNBVV95cUxOT3FiT2EwZ1hjdHg2aVl4RURPM1dsNndNNG1GQ244WmFkMVA5SE1vUWljUHNtNDhJZ0xZUmJWQjNFX2E3VXZzLXNSMzhoT09WaXYyRWN0RklETDF2aDBxOHg5LXM?oc=5"
     },
     {
-      "id": "rss-ff5e4f65b52f",
+      "id": "rss-ptt-e56e5ba2b08b",
       "date": "2026-12-29",
-      "time": "12:43",
-      "added_at": "2026-12-29 17:36",
-      "title": "微軟提出2027AI七大關鍵議題",
-      "summary": "微軟揭2027七大關鍵議題 聚焦AI信任與轉型 | NOWNEWS今日新聞",
-      "rationale": "揭示AI信任與轉型方向，反映產業長期趨勢，具利多潛力",
+      "time": "17:09",
+      "added_at": "2026-12-29 18:31",
+      "title": "消費券政策擬推動 AI經濟共享",
+      "summary": "AI帶動台灣經濟強勁成長，如何讓全民共享AI紅利，成為工商界關注議題。全國商業總會理事長許舒博今（12/29）日出席「與院長有約」座談會後受訪透露，他向行政院長卓榮泰建議，未來若有稅收超徵、普發現金的機會，可考慮改以消費券方式發放，讓資金直接流入市場，提振國內消費及經濟成長，卓榮",
+      "rationale": "消費券提振內需，有助AI產業需求擴張，屬利多",
       "category": "財報與資金流",
-      "score": 0.5,
-      "companies": [
-        "微軟"
-      ],
-      "source": "LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMU05QVR4Y0pXUExTX2U2VXd2R18teUdWWnVPSDlrSkRrUWlrek4yMU1veDVQcEQzbWVZWmJkRk5PSnVvLVZoQmtZM1N0NFZmVkVMNEsxSmZ6YVNyVDFiWWhKNmdYR1gxSndOVVRGc3h0Q1BWQkRxdTBCdFBmWjlFZ3lPWQ?oc=5",
+      "score": 0.6,
+      "companies": [],
+      "source": "PTT股票板",
+      "url": "https://www.taisounds.com/news/content/76/317886",
+      "ptt_push": "51",
       "judged_by": "model"
     },
     {
@@ -78,6 +74,40 @@
       "companies": [],
       "source": "CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNekZ5Z2plczMtS3BpbWN1T1BuWGtOc2haRk5GWjM3dkpIeGZ4UHRwTXlybVEyeDI1V1lMRXhnNldlZDdfcmNubF9iVDFtYkc3OF83dTE1cGc2VUZZNFpkeTY2M3RHYXhvWi0yMm16a1lJWXkzRHlyazY1SV9oMDhNWEhkQUJvbWZfOWhGMmhOS1Y?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ff5e4f65b52f",
+      "date": "2026-12-29",
+      "time": "12:43",
+      "added_at": "2026-12-29 17:36",
+      "title": "微軟提出2027AI七大關鍵議題",
+      "summary": "微軟揭2027七大關鍵議題 聚焦AI信任與轉型 | NOWNEWS今日新聞",
+      "rationale": "揭示AI信任與轉型方向，反映產業長期趨勢，具利多潛力",
+      "category": "財報與資金流",
+      "score": 0.5,
+      "companies": [
+        "微軟"
+      ],
+      "source": "LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMU05QVR4Y0pXUExTX2U2VXd2R18teUdWWnVPSDlrSkRrUWlrek4yMU1veDVQcEQzbWVZWmJkRk5PSnVvLVZoQmtZM1N0NFZmVkVMNEsxSmZ6YVNyVDFiWWhKNmdYR1gxSndOVVRGc3h0Q1BWQkRxdTBCdFBmWjlFZ3lPWQ?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-9765b6a0ae06",
+      "date": "2026-12-29",
+      "time": "17:14",
+      "added_at": "2026-12-29 17:36",
+      "title": "2027年AI概念股投資趨勢圖表",
+      "summary": "2027 年AI概念股有哪些公司？還值得投資嗎？4圖表帶你看懂上中下游產業趨勢！｜豐雲學堂2026 年 12 月",
+      "rationale": "提供產業趨勢圖表，內容未經證實，僅為分析建議",
+      "category": "財報與資金流",
+      "score": 0.1,
+      "companies": [
+        "永豐金"
+      ],
+      "source": "永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxNbEdiZGxoNUVwNkxZdVNQeENsLW5rSU9xOVRsZjZKdm5TQ0pQUUNRNmZCMnFMUUhfX3JqdmtjTkkyYnkzNlRudHpvdWs0cTlFZ3RfQ1FEc0hSb0MwR1k5UXpObzhOWFJUczNwLXhmM2hYVGE4bW5fckJGNTQ2aFdEcUlTNnE1NDJKZDZLU3N6eEstdFV0d05nSkd4eGxyRzYzYTlXWTJXSFRqc3dXZXY1bWZnSU12OEFYMWlxd3lXWHBHWFdZYzN4QVJCSmN3MUktdEJsZnd6RGFmYlBnSmg1S1VZekxMYlZHQks5ZDdlRGxNUXRBZy1mTDF3MnJyQk9RTzk3WjMwRXNlN0x2MjdwdEJkZXR2bHRDNno5NFI0X3hZZmhwbENxc2Y3SUZ3elNGTF9SU3JnekJmRDFDWkpOOWhMUmtpS1JwMHhmd0JNUlpHRmN0TWxQOUxhQ051RGlLcjlVbmVuLXVLU2J4cTB0ZW9sUXByOXk2amVVY1dDUWlzaWIta2ZxZGx4czFFcmhqUVdoZXNiX25xbDN3WEdaMzFHOC1yUjVUVUZ2MUNucDg3UmxPbDdIS2JIeVZ2OE1kWWpHWkNUVFdzMmFaQlllZXBFLW8zVVhsc2ZqM0YxWEZFbWpJelY0?oc=5",
       "judged_by": "model"
     },
     {
@@ -794,6 +824,25 @@
       ],
       "source": "Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxNUU1IN0NZa2trYlEzWnV4UkMyZUd4N1AtQkp6RnBUVlVmN0p6NWQySllna0ZlWVMyU0gzb0g1ai1mVXpNMU11dFZYQXhGNmE3MFBQOEhaMjVXbllYTEkzTWRyZ3NjTTBfTVA0bklYTkpYZl84U3BrSHQ1TG9GUmVQMVZvX3g5aDRXTEVYbVBoQjhMQ1J2d1V0eldsV0NReW9tY29waU5JeG9BZFVRZnF1OHpmRDZsTlR4amY0TjA0WG5SempIVUxNUlhBNzY3TlpNZUNqRmJBWTkzcWN6clpqNDFqeFVDX2lMbFZlaXdNTF9qdWVLdEotekJjSm1TUFVWQkZRcFZWNTNhUmV4d2pVTXhzV2ZkS1Q5ZEhlYkFjcDNrUjFOczZ2d2I0azZJaW5lTWxaa3NROFFBVDZoeWpmeE5VdFMwMHNrT243ZWZfbWpyZU1yVjExTE0zcFM4Zk1iRGIzTzJHSHFlbzlrMEpjNHViWVlfLXdfbzRRbmVod3ZxaXIyWlN2RlNLbk8zSzFtUDJJVHJvSFVsY3U2QU01MDB3?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-2f9283a4e47a",
+      "date": "2026-12-28",
+      "time": "16:00",
+      "added_at": "2026-12-29 18:31",
+      "title": "輝達暫停出貨 華碩仁寶回應",
+      "summary": "輝達 AI 伺服器暫停出貨？華碩與仁寶回應了 | 產業熱點 | 產業",
+      "rationale": "出貨中斷影響供應鏈穩定，屬重大利空，未經證實",
+      "category": "財報與資金流",
+      "score": -1.0,
+      "companies": [
+        "輝達",
+        "華碩",
+        "仁寶"
+      ],
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwTmtNMlVwUHcybUFTVC1qVk9ULW1iSE1tUTMxRXJIUmJ0cFBEb05sUUZKM3k0bnRrcFQ0cklsR1lYNVJsZXNHd1N3ZTJ0aUJwRndYM2pkWEc1Zw?oc=5",
       "judged_by": "model"
     },
     {
@@ -1982,21 +2031,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-c9ee36573d93",
-      "date": "2026-12-28",
-      "time": "09:40",
-      "added_at": "2026-12-28 11:11",
-      "title": "高股息股債雙收穩息搶反彈",
-      "summary": "高股息逾7成靠價差！台股回檔怎麼辦？00983T股債雙收 穩息兼搶反彈",
-      "rationale": "聚焦高股息策略與債券收益，未提及AI產業具體動向，影響有限",
-      "category": "各國金融體系",
-      "score": 0.1,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyVFdveDJQRFdEcVRxS3FrUC1BTnpvdmx2aWx5UEtZbm55TlRSWVFEb1VnOElEY2haM25LbVExLWNNVFFKLVBEYTk0cnZUUGM?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-375c86681962",
       "date": "2026-12-28",
       "time": "08:00",
@@ -2587,22 +2621,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-ptt-9afd20a25e58",
-      "date": "2026-12-27",
-      "time": "14:57",
-      "added_at": "2026-12-27 15:34",
-      "title": "晶片管制美AI領先中國應用落後",
-      "summary": "晶片管制可讓美AI領先中國8個月 專家:問題是中國應用勝於美國",
-      "rationale": "晶片管制引發技術競爭，但中國應用優勢凸顯，不利美AI長期領先，利空產業信心",
-      "category": "財報與資金流",
-      "score": -0.5,
-      "companies": [],
-      "source": "PTT股票板",
-      "url": "https://www.pttweb.cc/bbs/Stock/M.1798354631.A.065",
-      "ptt_push": "9",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-268442e9dc8d",
       "date": "2026-12-27",
       "time": "12:49",
@@ -2904,22 +2922,6 @@
       ],
       "source": "CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNd0hTc09HLS1lVWxBbDhMdTBsMDRESmYxdzVEemN4bm9YaFl0bHF2LUpiQ0o3MER3a1B6cVVhVHdSX3o5OWRvcjJYRE1DUWhVVzdXbGtLd3JPZ1NZT0NVajFSV3A0RHpkYTZHREk4Y29JNlctUUNwMElGeEpqeFk0cw?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ptt-56dab62d5eae",
-      "date": "2026-12-26",
-      "time": "17:21",
-      "added_at": "2026-12-26 17:45",
-      "title": "伊朗揚言摧毀美AI資料中心",
-      "summary": "伊朗揚言摧毀美國AI資料中心！航母、能源設施全列目標 油價再拉警報",
-      "rationale": "軍用需求曝光升高出口管制與政治壓力，未經證實",
-      "category": "重大政治人物與政策",
-      "score": -1.1,
-      "companies": [],
-      "source": "工商時報",
-      "url": "https://www.ctee.com.tw/news/20261226700213-430701",
-      "ptt_push": "5",
       "judged_by": "model"
     },
     {
@@ -3270,32 +3272,32 @@
   },
   "market": {
     "gold": {
-      "value": 3627.4,
+      "value": 3618.8,
       "unit": "美元／盎司",
-      "change7d": 0.56,
+      "change7d": 0.32,
       "series": [
         3607.3,
         3618.6,
         3646.7,
         3603.1,
-        3627.4
+        3618.8
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-29 17:36（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-29 18:31（台北時間）。"
     },
     "fx": {
-      "value": 33.022,
+      "value": 33.028,
       "unit": "新台幣／美元",
-      "change7d": 0.02,
+      "change7d": 0.04,
       "series": [
         33.016,
         33.078,
         33.054,
         32.985,
-        33.022
+        33.028
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-29 17:36（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-29 18:31（台北時間）。"
     }
   },
   "sectors": [
@@ -3347,7 +3349,7 @@
     "AI基礎建設股融資壓力擴大與資金流出風險",
     "美出台AI晶片出口管制對台灣半導體產業實際影響"
   ],
-  "market_updated_at": "2026-12-29 17:36",
+  "market_updated_at": "2026-12-29 18:31",
   "overview_updated_at": "2026-12-29 17:44",
   "morning_report": {
     "date": "2026-12-29",
@@ -3444,7 +3446,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-29 17:36",
+    "updated_at": "2026-12-29 18:31",
     "date": "2026-12-29",
     "prev_days": 5,
     "history": [
@@ -3932,9 +3934,9 @@
     "verdict": "資金由金融保險、半導體、生技醫療流出，轉向電子零組件、其他電子、光電；電子零組件成交占比升至 22.25%，較前5日平均增加 3.23 個百分點。",
     "source_label": "證交所類股成交量值（12/29 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-29 17:36",
+  "sector_rotation_updated_at": "2026-12-29 18:31",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-29 17:36",
+    "updated_at": "2026-12-29 18:31",
     "source_label": "12/29 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4059,7 +4061,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-29 17:36",
+  "tw_turnover_updated_at": "2026-12-29 18:31",
   "seen_events": [
     {
       "id": "rss-870361d495ca",
@@ -4345,26 +4347,38 @@
     },
     {
       "id": "rss-9765b6a0ae06",
-      "k": "2027年AI概念股有哪些公司還值得投資嗎4圖表",
-      "t": "2027 年AI概念股有哪些公司？還值得投資嗎？4圖表帶你看懂上中下游產業趨勢！｜豐雲學堂2026 年 12 月",
+      "k": "2027年AI概念股投資趨勢圖表",
+      "t": "2027年AI概念股投資趨勢圖表",
       "d": "2026-12-29"
     },
     {
       "id": "rss-ff5e4f65b52f",
-      "k": "微軟揭2027七大關鍵議題聚焦AI信任與轉型NO",
-      "t": "微軟揭2027七大關鍵議題 聚焦AI信任與轉型 | NOWNEWS今日新聞",
+      "k": "微軟提出2027AI七大關鍵議題",
+      "t": "微軟提出2027AI七大關鍵議題",
       "d": "2026-12-29"
     },
     {
       "id": "rss-6b7e0e8654e6",
-      "k": "輝達晶片疑遭轉運中國美參議員追查海外稅務補貼是否",
-      "t": "輝達晶片疑遭轉運中國 美參議員追查海外稅務補貼是否涉入",
+      "k": "輝達晶片轉運中國遭追查",
+      "t": "輝達晶片轉運中國遭追查",
       "d": "2026-12-29"
     },
     {
       "id": "rss-c5ace3625aeb",
-      "k": "即時新聞晶片禁令掀轉單潮穩懋逼近漲停這4檔概念股",
-      "t": "【即時新聞】晶片禁令掀轉單潮！穩懋逼近漲停，這「4檔概念股」大戶爆量卡位！",
+      "k": "晶片禁令推概念股暴漲",
+      "t": "晶片禁令推概念股暴漲",
+      "d": "2026-12-29"
+    },
+    {
+      "id": "rss-ac4a22f82086",
+      "k": "AI伺服器訂單滿手為什麼股價還會跌2027年台股",
+      "t": "AI 伺服器訂單滿手，為什麼股價還會跌？2027 年台股 AI 供應鏈獲利能力與估值重新檢驗",
+      "d": "2026-12-29"
+    },
+    {
+      "id": "rss-ptt-e56e5ba2b08b",
+      "k": "普發現金改發消費券許舒博轉述卓揆認可行未來每年領",
+      "t": "普發現金改發消費券？許舒博轉述卓揆認可行　未來每年領將成常態",
       "d": "2026-12-29"
     },
     {
@@ -5323,8 +5337,14 @@
     },
     {
       "id": "rss-00caad18a90e",
-      "k": "OpenAI最強機器人代理模型GPTAda問世鴻",
-      "t": "OpenAI 最強機器人代理模型 GPT-Ada 問世 鴻海、廣達、緯創可望受惠",
+      "k": "OpenAI推出GPTAda帶動鴻海等受惠",
+      "t": "OpenAI 推出 GPT-Ada 帶動鴻海等受惠",
+      "d": "2026-12-28"
+    },
+    {
+      "id": "rss-2f9283a4e47a",
+      "k": "輝達AI伺服器暫停出貨華碩與仁寶回應了產業熱點產",
+      "t": "輝達 AI 伺服器暫停出貨？華碩與仁寶回應了 | 產業熱點 | 產業",
       "d": "2026-12-28"
     },
     {
