@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 01:09",
+  "updated_at": "2026-12-31 01:52",
   "range": {
     "start": "2026/12/27",
     "end": "2026/12/31"
@@ -14,6 +14,77 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-ptt-255b86576bc8",
+      "date": "2026-12-31",
+      "time": "01:04",
+      "added_at": "2026-12-31 01:52",
+      "title": "馬斯克SpaceX偷用Claude訓練Grok遭停權",
+      "summary": "據《彭博》周三(30日)引述《紐約時報》報導，美國科技富豪馬斯克(Elon Musk)旗下. SpaceX(SPCX-US)遭爆料，工程師私下利用人工智慧(AI)巨頭Anthropic(ANT-US)旗下模型，訓練自家競爭產品Grok，遭對方發現後失去模型使用權，甚至連同為馬斯克",
+      "rationale": "AI模型被偷用且遭停權，暴露技術安全風險，影響供應鏈信任，未經證實。",
+      "category": "財報與資金流",
+      "score": -0.8,
+      "companies": [
+        "Anthropic"
+      ],
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6709668",
+      "ptt_push": "5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "技術安全風險影響AI供應鏈實質運作"
+    },
+    {
+      "id": "rss-a90ce4737e97",
+      "date": "2026-12-31",
+      "time": "01:07",
+      "added_at": "2026-12-31 01:52",
+      "title": "油價暴跌AI資安受挫全球股市震盪",
+      "summary": "標題 : 油價暴跌、AI資安再挫！聯準會紀要前全球股市震盪、美元走強風險上升",
+      "rationale": "AI資安受挫且全球股市震盪，顯示產業風險上升，屬利空",
+      "category": "重大政治人物與政策",
+      "score": -0.6,
+      "companies": [],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMl9qWEpyVU9WODFaZEFkN0NWZ1F3RjVpV0E0WEJtZUExWllvbXdMVGFEZElOZmdkUlhvelBvOC12QWxkV3B4Q25uZFVqdkdwaHFiWmRER2laN3djdmFINERQeUw1MGNxNE1Jbk5LRS1kbDM1dHU4WDFzOC11eUZUZUdXdVB1QzlsUUtvcGtn?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "油價與AI資安無直接實質衝擊"
+    },
+    {
+      "id": "rss-c9dc4200e45d",
+      "date": "2026-12-31",
+      "time": "01:09",
+      "added_at": "2026-12-31 01:52",
+      "title": "AI投資熱潮波動加劇法人示警守紀律",
+      "summary": "AI投資熱潮未退但波動加劇…法人示警明年布局AI股要「守紀律」",
+      "rationale": "投資波動加劇反映市場風險上升，未經證實的警示屬負面訊號",
+      "category": "財報與資金流",
+      "score": -0.5,
+      "companies": [],
+      "source": "udn",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lNzAwaklwTDI3V1o0TDc4cXlSeWJjVi1GdUotOW9xelBxNlNEODlRRy1WUWtWSF9meC1XTnc4djMxdm12RS1mM2dyNmRmQ2loX1HSAVdBVV95cUxNUzRjWmxvZmVQZlpaRmN6N2NLQXN5d3hUUDkxTnR0eUEyTWdaSXBZZEtxTkxJdEgzdEVSQjBBbDFMeTZqUy05OU5LdmdUZVJrbTFmMV9GY2c?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "專家意見未經證實且無實質產業衝擊"
+    },
+    {
+      "id": "rss-b45667ce83be",
+      "date": "2026-12-31",
+      "time": "01:00",
+      "added_at": "2026-12-31 01:52",
+      "title": "28家機構看好台股AI藏黑天鵝",
+      "summary": "28家投資機構看2027！台股更受青睞 AI藏最大黑天鵝",
+      "rationale": "投資機構看好台股，但黑天鵝屬懸念，未具體事實，風險未明確",
+      "category": "財報與資金流",
+      "score": 0.1,
+      "companies": [],
+      "source": "壹蘋新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeU56Q3R6SWpVanNnZGFqbGJSMU9UVnNiTU1jUndRYmZvLVAyd2diRWdyNEtFdUVzVTV1ekpQZGtSWTM0bmNySzMzN3d1NWRPeXZJbmt4X3hjTjM0ZElmemd5RWM2NlR0d1FLVDBUMnhMQUhDNFc3aFVhbFZCd1NjanJB?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "懸疑推測無實質產業衝擊"
+    },
     {
       "id": "rss-d7757cfae580",
       "date": "2026-12-30",
@@ -111,6 +182,23 @@
       "shadow_reason": "選股教學，無實質產業影響"
     },
     {
+      "id": "rss-6157f8f3a5d6",
+      "date": "2026-12-30",
+      "time": "14:18",
+      "added_at": "2026-12-31 00:20",
+      "title": "外資買超台股仍下跌隱形賣壓",
+      "summary": "外資買超，台股為何還在跌？揭開三大法人之外的隱形賣壓",
+      "rationale": "外資買超卻股價下跌，顯示隱形賣壓存在，反映市場信心不足。",
+      "category": "財報與資金流",
+      "score": -0.6,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FZ05ucGl5bkRRWnZaVm9palRmMFJwaUtSeldHUzNqeEo3OGhIS2RYbVJMaXlSQ2J2ZnYzMmw3aUlCVHdnUVBPU0JtY1hHWG8?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "揭露隱形賣壓，具實質市場動能"
+    },
+    {
       "id": "rss-164ea89efe07",
       "date": "2026-12-30",
       "time": "20:46",
@@ -143,74 +231,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "具名大咖發言具政策影響"
-    },
-    {
-      "id": "rss-6157f8f3a5d6",
-      "date": "2026-12-30",
-      "time": "14:18",
-      "added_at": "2026-12-31 00:20",
-      "title": "外資買超台股仍下跌隱形賣壓",
-      "summary": "外資買超，台股為何還在跌？揭開三大法人之外的隱形賣壓",
-      "rationale": "外資買超卻股價下跌，顯示隱形賣壓存在，反映市場信心不足。",
-      "category": "財報與資金流",
-      "score": -0.6,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FZ05ucGl5bkRRWnZaVm9palRmMFJwaUtSeldHUzNqeEo3OGhIS2RYbVJMaXlSQ2J2ZnYzMmw3aUlCVHdnUVBPU0JtY1hHWG8?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "揭露隱形賣壓，具實質市場動能"
-    },
-    {
-      "id": "rss-54d5505d7794",
-      "date": "2026-12-30",
-      "time": "22:29",
-      "added_at": "2026-12-31 00:20",
-      "title": "黑石押注AI資料中心簽長約",
-      "summary": "黑石押注AI資料中心 鎖定科技巨擘簽長約降風險",
-      "rationale": "黑石鎖定科技巨擘長約，顯示AI資料中心需求強勁",
-      "category": "AI 資料中心建設",
-      "score": 0.5,
-      "companies": [],
-      "source": "蕃新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DcDhZNlZKVW0xb1NzVVcwMGxaZGdSVzdSc05OVmg5UXNia2h6Y01Ba3p6dWl5QldwVFh1U21TRTNnNk9adlFUbWJZaWtkaHRCOVE?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "實際訂單與投資決策，影響供應鏈"
-    },
-    {
-      "id": "rss-adabc96a109c",
-      "date": "2026-12-30",
-      "time": "05:28",
-      "added_at": "2026-12-31 00:20",
-      "title": "AI疑慮美債走升美股收跌",
-      "summary": "AI疑慮與美債殖利率走升 美股主要指數全面收跌",
-      "rationale": "AI疑慮與美債走升導致美股全面收跌，反映資金流出",
-      "category": "各國金融體系",
-      "score": -0.5,
-      "companies": [],
-      "source": "民視財經網",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3QUJIZXVoLWZFLVBPV2Y0MUZRQ1FoV1JmajAwZXRqNmxJM0twdEwxUVhfSGxhV3p0aDk4YlhYX01NWTZiYkdQbHRMQ09QdW5SNWtiODVsNmlzcy16V2wxMjVPc1NUUQ?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "市場對AI前景擔憂，影響供應鏈信心"
-    },
-    {
-      "id": "rss-a2e68bb6a921",
-      "date": "2026-12-30",
-      "time": "05:34",
-      "added_at": "2026-12-31 00:20",
-      "title": "美股AI概念股承壓美債攀升",
-      "summary": "美股S&P與那指收黑！AI概念股承壓與美債殖利率攀升引發謹慎 | 民視新聞網",
-      "rationale": "AI概念股承壓，美債殖利率攀升引發市場謹慎",
-      "category": "各國金融體系",
-      "score": -0.5,
-      "companies": [],
-      "source": "LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DUFZVbjVpUW1PaHhJLUhLX0w0c00yOEpnTlotUl9Gc1Z1U0ZxWm8wR1czV3BPSHNxRFRUWWxpRnhwNkRQOFNLckZUY0RFMkNsYTBkMldR?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "市場情緒轉淡，影響AI股表現"
     },
     {
       "id": "rss-1438d5646ed0",
@@ -267,23 +287,6 @@
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "無名專家意見，無實質事實"
-    },
-    {
-      "id": "rss-242eea1eff09",
-      "date": "2026-12-30",
-      "time": "02:34",
-      "added_at": "2026-12-30 23:23",
-      "title": "Michael Burry警示AI泡沫破滅",
-      "summary": "Re: [新聞] 大賣空Michael Burry：AI泡沫已破- 看板 Stock",
-      "rationale": "重複新聞內容，為同一批賣空觀點的討論版，未提供新事實",
-      "category": "財報與資金流",
-      "score": -0.5,
-      "companies": [],
-      "source": "ptt.cc",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9MZE9jZ1k0amdpZ3BGbzFnQ1o1eUpOeTBLZHcxeVhGYWNYMXBhdnAtdlpqa3VfMlBIamN4YzBjbldiMW9kdEhqWWFDMFctdVRNVDZ2SERCdEJwcHZGTDczcFJB?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "重複報導"
     },
     {
       "id": "rss-1c747b39ed5f",
@@ -3725,32 +3728,32 @@
   },
   "market": {
     "gold": {
-      "value": 3543.7,
+      "value": 3529.5,
       "unit": "美元／盎司",
-      "change7d": -2.07,
+      "change7d": -2.46,
       "series": [
         3618.6,
         3646.7,
         3603.1,
         3564.2,
-        3543.7
+        3529.5
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-31 00:22（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-31 01:52（台北時間）。"
     },
     "fx": {
-      "value": 33.066,
+      "value": 33.047,
       "unit": "新台幣／美元",
-      "change7d": -0.04,
+      "change7d": -0.09,
       "series": [
         33.078,
         33.054,
         32.985,
         33.061,
-        33.066
+        33.047
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-31 00:22（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-31 01:52（台北時間）。"
     }
   },
   "sectors": [
@@ -3802,7 +3805,7 @@
     "外資買超台股但股價下跌，顯示隱性賣壓仍存在，需持續監控。",
     "全球半導體冰河期預測引憂，但實際產能與需求仍具動能。"
   ],
-  "market_updated_at": "2026-12-31 00:22",
+  "market_updated_at": "2026-12-31 01:52",
   "overview_updated_at": "2026-12-31 01:17",
   "morning_report": {
     "date": "2026-12-30",
@@ -3899,7 +3902,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-31 00:22",
+    "updated_at": "2026-12-31 01:52",
     "date": "2026-12-30",
     "prev_days": 5,
     "history": [
@@ -4387,9 +4390,9 @@
     "verdict": "資金由金融保險、數位雲端、電機流出，轉向電子零組件、資訊服務、航運；電子零組件成交占比升至 23.34%，較前5日平均增加 3.46 個百分點。",
     "source_label": "證交所類股成交量值（12/30 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-31 00:22",
+  "sector_rotation_updated_at": "2026-12-31 01:52",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-31 00:22",
+    "updated_at": "2026-12-31 01:52",
     "source_label": "12/30 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4514,8 +4517,32 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-31 00:22",
+  "tw_turnover_updated_at": "2026-12-31 01:52",
   "seen_events": [
+    {
+      "id": "rss-ptt-255b86576bc8",
+      "k": "馬斯克踢鐵板SpaceX遭爆偷偷用Claude訓",
+      "t": "馬斯克踢鐵板！SpaceX遭爆偷偷用Claude訓練Grok 特斯拉也遭停權",
+      "d": "2026-12-31"
+    },
+    {
+      "id": "rss-a90ce4737e97",
+      "k": "標題油價暴跌AI資安再挫聯準會紀要前全球股市震盪",
+      "t": "標題 : 油價暴跌、AI資安再挫！聯準會紀要前全球股市震盪、美元走強風險上升",
+      "d": "2026-12-31"
+    },
+    {
+      "id": "rss-c9dc4200e45d",
+      "k": "AI投資熱潮未退但波動加劇法人示警明年布局AI股",
+      "t": "AI投資熱潮未退但波動加劇…法人示警明年布局AI股要「守紀律」",
+      "d": "2026-12-31"
+    },
+    {
+      "id": "rss-b45667ce83be",
+      "k": "28家投資機構看2027台股更受青睞AI藏最大黑",
+      "t": "28家投資機構看2027！台股更受青睞 AI藏最大黑天鵝",
+      "d": "2026-12-31"
+    },
     {
       "id": "rss-e3e4a95b30b3",
       "k": "TDCowen示警水門20輝達風波恐撕裂共和黨盧",
@@ -4920,8 +4947,8 @@
     },
     {
       "id": "rss-6157f8f3a5d6",
-      "k": "外資買超台股為何還在跌揭開三大法人之外的隱形賣壓",
-      "t": "外資買超，台股為何還在跌？揭開三大法人之外的隱形賣壓",
+      "k": "外資買超台股仍下跌隱形賣壓",
+      "t": "外資買超台股仍下跌隱形賣壓",
       "d": "2026-12-30"
     },
     {
@@ -4962,20 +4989,20 @@
     },
     {
       "id": "rss-d7757cfae580",
-      "k": "20261230台積電2330外資摩根士丹利資本",
-      "t": "2026.12.30 台積電（2330）｜外資摩根士丹利｜資本支出上看850億美元，為何仍維持3,088元？",
+      "k": "台積電資本支出上看850億美元",
+      "t": "台積電資本支出上看850億美元",
       "d": "2026-12-30"
     },
     {
       "id": "rss-733493eade0b",
-      "k": "標題新聞輝達霸權鬆動客戶考慮變心傳Googl",
-      "t": "標題 [新聞] 輝達霸權鬆動！客戶考慮「變心」傳 Googl",
+      "k": "輝達霸權鬆動客戶考慮轉向谷歌",
+      "t": "輝達霸權鬆動客戶考慮轉向谷歌",
       "d": "2026-12-30"
     },
     {
       "id": "rss-6678a71ce5bf",
-      "k": "高盛上修明年美國AI投資至14兆美元科技巨頭讓步",
-      "t": "高盛上修明年美國AI投資至1.4兆美元 科技巨頭讓步換取蓋資料中心",
+      "k": "高盛上修美AI投資至14兆美元",
+      "t": "高盛上修美AI投資至1.4兆美元",
       "d": "2026-12-30"
     },
     {
