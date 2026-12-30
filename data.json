@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 07:34",
+  "updated_at": "2026-12-30 08:14",
   "range": {
     "start": "2026/12/26",
     "end": "2026/12/30"
@@ -14,6 +14,21 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-0b0f14d38b73",
+      "date": "2026-12-30",
+      "time": "07:56",
+      "added_at": "2026-12-30 08:14",
+      "title": "美禁令升台風險戰局美股暴跌",
+      "summary": "美晶片禁令升高陸攻台風險？美機構示警：若開戰美股暴跌 GDP估損6.6%",
+      "rationale": "軍用需求曝光升高出口管制與政治壓力，未經證實",
+      "category": "統計數據",
+      "score": -2.0,
+      "companies": [],
+      "source": "UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54SDRTNE9Pa3RYN3BBemZ0R0I0d3VXdjJrc0Y0WFNqWXdrdmd2S1dGeXFxZ0J3NTVyOVdyYXFfamdtOE81eFZpd2pKcEdIcE5K?oc=5",
+      "judged_by": "model"
+    },
     {
       "id": "rss-0e97ad2429bb",
       "date": "2026-12-30",
@@ -1754,24 +1769,6 @@
       "companies": [],
       "source": "Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxPRnAtQXhRQ0JXSmxTMTRHZlU4QU5jbXBjU3FWZ0lzQjZBTDU4Q1I1b2Y1VXFqYWY5T2cwdm04T3FrVlp0SmFyNHVwelV5WDlRakFHczR6RDFsb0hhZU5OOWhqY0xkRXpMMjhiYVFZMnFUUGZfZnhPTTBGdTMwWlRvSXZsRU42NkxnZ0lreU9acHN0eHlyY2ZraW5JeHpqcjZGVVE3dENwcjdwbjlaUmdxREJtOHdmQkt0cVk2VEJXQUljRmREM3FHNVVZeWJ0TW5DN2lDVmVHRVpFbmxlQjNSNWhaeDRHNnlCMzNWM1lfRE9MMVVpbFEwTDQyVnJPa29rSGo2bGNvZzZVZm0zSnNfZm5hRlpMNnJ1ZURSSlhlc0pEejFkNnpqdHZHWXBtM0FTY0Vua2dNMWRHV1RSeUZRdUpYZXRsVnVsVjA2U1BNUkN6X0RfdHVXTFk3Mlo5akFKUlhSdWphaTdWV1NHQlBnNWl2T1lGTVZaN0tlUUVQeEltNTRSbEdFY3FWWF9uNl9DaW9nNA?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-3595d7fbc598",
-      "date": "2026-12-28",
-      "time": "16:13",
-      "added_at": "2026-12-29 02:01",
-      "title": "聯電砸1389億擴產成熟製程與矽光子",
-      "summary": "聯電（2303）做什麼？砸1,389億擴充產能，股價能否順利表態？成熟製程到矽光子，資本支出與擴產計畫一次掌握",
-      "rationale": "擴產計畫顯示長期投資意圖，強化AI相關製程供應能力",
-      "category": "財報與資金流",
-      "score": 1.5,
-      "companies": [
-        "永豐金",
-        "聯電"
-      ],
-      "source": "永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMi8gRBVV95cUxQVWROekZCTEM4bnJfNnFsRGV6Rm84UkFsNDhqNkRMaUZITVdaQ1JDaWVlci0zT3V4djgzeGJMaU9USHNGRWh3S2l6eTA5SEVZS1lSSldxbS03eUlYRGdheXNtZC1BakFqNkdkN1J4N0pRbVI5bnFIZzZPcjJoeFdoVE1oQm9sQzRvQThBQkpvaHpnWXo5NDI0Z1VRMUJQQmRoWUpyd3AtU1JEQm9QV24zT1h1VWZNUnZLdjRKOFhGV0VySjRrNDljUFNIcEgyaVIwcVBUZ2hKZ25xVnVHQ2FTSXFmdjN1WEFrZUNDUFM1UG0tMkdwcWdqQTRkeU9ZWUVuX2owOGI5SktYLXFrZE9QcjVoR1A0dkpRSnctU3V0Y3ZjSTV3ZkRLQWRmY1ZfdmhzYlNBbkVLM3Z4Q2l6YXUyZjEwSi1ady0wMlFCQUVNN0dxWkZ3VHA3MVVKZ1o1NGtpY1FCOG5qMWJSdHRsTUpRSFlNS2trWTBQRUJLSFZ3b19TS21rYXpmZkoxZi1penBnLW1OT1dmbEhHOERUT1dEQV90V1dKVW5Bcl9CaTVXYTExbTF2NUhRVGczalFmRjdFR25FQ1lBQm9URk9SaDl1b1RfN1hxeE15NU55bXVxQmJJUnptSTg3djVpY3IweGQzUzR6eHpnQjVjd2o2SWRrRzFETHFjZnN3dVdFNzNjdzNmN3R0VnFxbWltVURaYktETUFRYmc4OVFxSWdVbHBaX0lTdGFTM3hwanZpNkpQOG5feXdvR1h4bHBnWE1mS1BqQllzOHZKVEcwenRaYm4zVDY5YjE4Q25GbmMtb3lCOUFQZw?oc=5",
       "judged_by": "model"
     },
     {
@@ -4096,6 +4093,12 @@
       "d": "2026-12-30"
     },
     {
+      "id": "rss-0b0f14d38b73",
+      "k": "美晶片禁令升高陸攻台風險美機構示警若開戰美股暴跌",
+      "t": "美晶片禁令升高陸攻台風險？美機構示警：若開戰美股暴跌 GDP估損6.6%",
+      "d": "2026-12-30"
+    },
+    {
       "id": "rss-870361d495ca",
       "k": "台積電美廠購設備需北京點頭",
       "t": "台積電美廠購設備需北京點頭",
@@ -4691,8 +4694,8 @@
     },
     {
       "id": "rss-5595a59ec852",
-      "k": "2027年各國銀行第一要務是它發展AI改善效率同",
-      "t": "2027年各國銀行第一要務是它！發展AI改善效率同時，還得砸大錢防機器人入侵竊取機密| 李靖棠| 新聞",
+      "k": "銀行2027年重視AI安全防機器人入侵",
+      "t": "銀行2027年重視AI安全防機器人入侵",
       "d": "2026-12-29"
     },
     {
