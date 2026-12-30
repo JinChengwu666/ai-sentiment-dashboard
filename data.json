@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 02:33",
+  "updated_at": "2026-12-31 03:29",
   "range": {
     "start": "2026/12/27",
     "end": "2026/12/31"
@@ -14,6 +14,23 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-be4f4b7cf6b0",
+      "date": "2026-12-31",
+      "time": "03:00",
+      "added_at": "2026-12-31 03:29",
+      "title": "AI投資聚焦三大瓶頸與兩大風險",
+      "summary": "AI投資聚焦三大瓶頸與兩大風險- 日報",
+      "rationale": "未經證實，僅為投資焦點分析，無實質產業衝擊",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [],
+      "source": "工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kdGxSVm5qVEpnWHlZT0hZUzRSYy1UYnJBZWZCTlFWaHgtOEhwYU1MZnJLUWh0Zmo2R043LVJaZl9YSEtLeTZDQlRTZm1sQzFCRF90bEtEbzF6TkVWQmhz?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "未經證實"
+    },
     {
       "id": "rss-ptt-255b86576bc8",
       "date": "2026-12-31",
@@ -69,21 +86,21 @@
       "shadow_reason": "專家意見未經證實且無實質產業衝擊"
     },
     {
-      "id": "rss-b45667ce83be",
-      "date": "2026-12-31",
-      "time": "01:00",
-      "added_at": "2026-12-31 01:52",
-      "title": "28家機構看好台股AI藏黑天鵝",
-      "summary": "28家投資機構看2027！台股更受青睞 AI藏最大黑天鵝",
-      "rationale": "投資機構看好台股，但黑天鵝屬懸念，未具體事實，風險未明確",
-      "category": "財報與資金流",
-      "score": 0.1,
+      "id": "rss-63f429be6964",
+      "date": "2026-12-30",
+      "time": "21:25",
+      "added_at": "2026-12-31 03:29",
+      "title": "美國點名電力投資商機 台股電力五雄出列",
+      "summary": "美國商務部長點名電力投資商機 2027年台股電力五雄出列 中興電合理價上看這裡",
+      "rationale": "電力投資與AI供應鏈無直接關聯，屬中性",
+      "category": "AI 資料中心建設",
+      "score": 0.0,
       "companies": [],
-      "source": "壹蘋新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeU56Q3R6SWpVanNnZGFqbGJSMU9UVnNiTU1jUndRYmZvLVAyd2diRWdyNEtFdUVzVTV1ekpQZGtSWTM0bmNySzMzN3d1NWRPeXZJbmt4X3hjTjM0ZElmemd5RWM2NlR0d1FLVDBUMnhMQUhDNFc3aFVhbFZCd1NjanJB?oc=5",
+      "source": "ENN台灣電報",
+      "url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE9ZWmdETVBKTGlSaWwxREF3NEpyUnhnUUxQdHBwMlJlcllwU0VCdjhXUk1hR1JiXzZENWc?oc=5",
       "judged_by": "model",
       "shadow_keep": false,
-      "shadow_reason": "懸疑推測無實質產業衝擊"
+      "shadow_reason": "與AI產業無實質關聯"
     },
     {
       "id": "rss-39e65a6e2a38",
@@ -1096,23 +1113,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "模型規模擴大，提升台灣相關產業需求"
-    },
-    {
-      "id": "rss-b70b83f4968d",
-      "date": "2026-12-30",
-      "time": "11:31",
-      "added_at": "2026-12-30 12:23",
-      "title": "晶片禁令上路 台海會變危險嗎",
-      "summary": "晶片禁令上路後 台海真的會變危險嗎？ | NOWNEWS今日新聞",
-      "rationale": "問題性質為懸念推測，未提供具體事實或影響，未經證實。",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYXZCZUxxdDVzeHlJUm9SYXlTZHpvemx1RFRLdk9BdWNIM2s0UnlRTExzN214aXVVZ2FBMGpTVm96Vk12dnc1QjJ3Z18tQ1dCeTVVdXVQX21JeFNNeEgweXFBWktRalI2cVdzOGtGdGdTQ082QnF4Q0ZlczhnY0wtVGRYYw?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "重複報導"
     },
     {
       "id": "rss-87986059d026",
@@ -3732,21 +3732,21 @@
   },
   "market": {
     "gold": {
-      "value": 3529.5,
+      "value": 3539.8,
       "unit": "美元／盎司",
-      "change7d": -2.46,
+      "change7d": -2.18,
       "series": [
         3618.6,
         3646.7,
         3603.1,
         3564.2,
-        3529.5
+        3539.8
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-31 01:52（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-31 03:29（台北時間）。"
     },
     "fx": {
-      "value": 33.047,
+      "value": 33.048,
       "unit": "新台幣／美元",
       "change7d": -0.09,
       "series": [
@@ -3754,10 +3754,10 @@
         33.054,
         32.985,
         33.061,
-        33.047
+        33.048
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-31 01:52（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-31 03:29（台北時間）。"
     }
   },
   "sectors": [
@@ -3809,7 +3809,7 @@
     "輝達與Google產能競爭，將影響台灣代工廠的訂單結構",
     "外資買超仍下跌，顯示市場存在隱性賣壓與資金結構不穩"
   ],
-  "market_updated_at": "2026-12-31 01:52",
+  "market_updated_at": "2026-12-31 03:29",
   "overview_updated_at": "2026-12-31 02:38",
   "morning_report": {
     "date": "2026-12-30",
@@ -3906,7 +3906,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-31 01:52",
+    "updated_at": "2026-12-31 03:29",
     "date": "2026-12-30",
     "prev_days": 5,
     "history": [
@@ -4394,9 +4394,9 @@
     "verdict": "資金由金融保險、數位雲端、電機流出，轉向電子零組件、資訊服務、航運；電子零組件成交占比升至 23.34%，較前5日平均增加 3.46 個百分點。",
     "source_label": "證交所類股成交量值（12/30 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-31 01:52",
+  "sector_rotation_updated_at": "2026-12-31 03:29",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-31 01:52",
+    "updated_at": "2026-12-31 03:29",
     "source_label": "12/30 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4521,7 +4521,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-31 01:52",
+  "tw_turnover_updated_at": "2026-12-31 03:29",
   "seen_events": [
     {
       "id": "rss-ptt-255b86576bc8",
@@ -4545,6 +4545,12 @@
       "id": "rss-b45667ce83be",
       "k": "28家機構看好台股AI藏黑天鵝",
       "t": "28家機構看好台股AI藏黑天鵝",
+      "d": "2026-12-31"
+    },
+    {
+      "id": "rss-be4f4b7cf6b0",
+      "k": "AI投資聚焦三大瓶頸與兩大風險日報",
+      "t": "AI投資聚焦三大瓶頸與兩大風險- 日報",
       "d": "2026-12-31"
     },
     {
@@ -5011,20 +5017,26 @@
     },
     {
       "id": "rss-39e65a6e2a38",
-      "k": "台積電資本支出的傳導鏈廠務與設備供應商誰能把營收",
-      "t": "台積電資本支出的傳導鏈：廠務與設備供應商，誰能把營收變成獲利",
+      "k": "台積電資本支出傳導鏈廠務設備商獲利潛力",
+      "t": "台積電資本支出傳導鏈 廠務設備商獲利潛力",
       "d": "2026-12-30"
     },
     {
       "id": "rss-43650856f2d6",
-      "k": "輝達重組AI晶片測試部門外界看好京元電拿11億鎂",
-      "t": "輝達重組AI晶片測試部門！外界看好京元電，拿11億鎂預付款先吃香？",
+      "k": "輝達重組測試部門京元電獲11億鎂預付款",
+      "t": "輝達重組測試部門 京元電獲11億鎂預付款",
       "d": "2026-12-30"
     },
     {
       "id": "rss-b254c817af67",
-      "k": "台股封關藏玄機元月行情誰領軍",
-      "t": "台股封關藏玄機！元月行情誰領軍？",
+      "k": "台股封關行情誰領軍",
+      "t": "台股封關行情誰領軍",
+      "d": "2026-12-30"
+    },
+    {
+      "id": "rss-63f429be6964",
+      "k": "美國商務部長點名電力投資商機2027年台股電力五",
+      "t": "美國商務部長點名電力投資商機 2027年台股電力五雄出列 中興電合理價上看這裡",
       "d": "2026-12-30"
     },
     {
