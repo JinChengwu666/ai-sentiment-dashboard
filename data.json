@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 07:09",
+  "updated_at": "2026-12-31 07:45",
   "range": {
     "start": "2026/12/27",
     "end": "2026/12/31"
@@ -14,6 +14,23 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-c8bb250db6c0",
+      "date": "2026-12-31",
+      "time": "07:21",
+      "added_at": "2026-12-31 07:44",
+      "title": "AI變現卡關升息夾擊多頭告別",
+      "summary": "AI變現卡關、升息再起夾擊 告別一路多頭 2027投資過冬指南",
+      "rationale": "AI變現卡關且升息夾擊，顯示產業成長受阻，未經證實",
+      "category": "各國金融體系",
+      "score": -0.8,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1yWWNtNXZQZU84dTRVM0FIblJNTGpMZGp3dk5aZ0EtMWFjNVFWTkJMYXZPMlpBTFZSYktCVzlUcGZCVV9hcWgxRlgtTUVXNmM?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "懸疑推測未經證實"
+    },
     {
       "id": "rss-cc0bf00773e6",
       "date": "2026-12-31",
@@ -38,14 +55,17 @@
       "date": "2026-12-31",
       "time": "06:00",
       "added_at": "2026-12-31 07:08",
-      "title": "2026財經十大關鍵事件 台股曾逼近5萬點 11月AI夢醒失守4萬大關 | 產業動態 | 財經",
+      "title": "台股失守4萬點AI夢醒失守",
       "summary": "2026財經十大關鍵事件 台股曾逼近5萬點 11月AI夢醒失守4萬大關 | 產業動態 | 財經",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "rationale": "台股失守4萬點反映市場信心受挫，AI相關需求減弱",
       "category": "財報與資金流",
-      "score": 0.0,
+      "score": -0.8,
       "companies": [],
       "source": "NOWnews今日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBvVktia3JGdmNfc3NIYlJmc1hfTDhpQkpPZUJWdExXWEtGZ0xMTEhzTlBNdExXd3NjcE9ZUTkzY1ZxZmdCV2lULWh4dFY?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBvVktia3JGdmNfc3NIYlJmc1hfTDhpQkpPZUJWdExXWEtGZ0xMTEhzTlBNdExXd3NjcE9ZUTkzY1ZxZmdCV2lULWh4dFY?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "具體股價失守影響台股AI供應鏈"
     },
     {
       "id": "rss-e89b2089bef4",
@@ -1291,26 +1311,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "對台股供應鏈有實質衝擊"
-    },
-    {
-      "id": "rss-ptt-026c36dc70fb",
-      "date": "2026-12-30",
-      "time": "08:08",
-      "added_at": "2026-12-30 10:24",
-      "title": "Google證實Gemini模型遭駭",
-      "summary": "Google證實耶誕節遭駭 兩款Gemini模型程",
-      "rationale": "軍用或商業系統遭駭，升高安全與政治壓力",
-      "category": "財報與資金流",
-      "score": -0.5,
-      "companies": [
-        "Google"
-      ],
-      "source": "PTT股票板",
-      "url": "https://www.pttweb.cc/bbs/Stock/M.1798589312.A.67D",
-      "ptt_push": "79",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "懸疑推測無實質衝擊"
     },
     {
       "id": "rss-26ff1b6be95a",
@@ -3731,32 +3731,32 @@
   },
   "market": {
     "gold": {
-      "value": 3537.0,
+      "value": 3534.5,
       "unit": "美元／盎司",
-      "change7d": -2.26,
+      "change7d": -2.32,
       "series": [
         3618.6,
         3646.7,
         3603.1,
         3564.2,
-        3537.0
+        3534.5
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-31 06:24（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-31 07:45（台北時間）。"
     },
     "fx": {
-      "value": 33.043,
+      "value": 33.066,
       "unit": "新台幣／美元",
-      "change7d": -0.11,
+      "change7d": -0.04,
       "series": [
         33.078,
         33.054,
         32.985,
         33.061,
-        33.043
+        33.066
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-31 06:24（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-31 07:45（台北時間）。"
     }
   },
   "sectors": [
@@ -3808,7 +3808,7 @@
     "外資買超台股但股價下跌，顯示隱性賣壓仍存，需關注資金結構變化",
     "高盛上修美AI投資規模，反映全球AI資本投入持續擴張"
   ],
-  "market_updated_at": "2026-12-31 06:24",
+  "market_updated_at": "2026-12-31 07:45",
   "overview_updated_at": "2026-12-31 07:13",
   "morning_report": {
     "date": "2026-12-30",
@@ -3905,7 +3905,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-31 06:24",
+    "updated_at": "2026-12-31 07:45",
     "date": "2026-12-30",
     "prev_days": 5,
     "history": [
@@ -4393,9 +4393,9 @@
     "verdict": "資金由金融保險、數位雲端、電機流出，轉向電子零組件、資訊服務、航運；電子零組件成交占比升至 23.34%，較前5日平均增加 3.46 個百分點。",
     "source_label": "證交所類股成交量值（12/30 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-31 06:24",
+  "sector_rotation_updated_at": "2026-12-31 07:45",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-31 06:24",
+    "updated_at": "2026-12-31 07:45",
     "source_label": "12/30 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4520,7 +4520,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-31 06:24",
+  "tw_turnover_updated_at": "2026-12-31 07:45",
   "seen_events": [
     {
       "id": "rss-ptt-255b86576bc8",
@@ -4572,14 +4572,20 @@
     },
     {
       "id": "rss-cc0bf00773e6",
-      "k": "Fed再升息陰影罩美股道瓊跌近500點輝達跌25",
-      "t": "Fed再升息陰影罩美股…道瓊跌近500點、輝達跌2.5% 資安股逆勢大漲| 全球財經| 全球",
+      "k": "Fed升息美股跌輝達跌資安股逆漲",
+      "t": "Fed升息美股跌輝達跌資安股逆漲",
       "d": "2026-12-31"
     },
     {
       "id": "rss-6437f3ac40e1",
       "k": "2026財經十大關鍵事件台股曾逼近5萬點11月A",
       "t": "2026財經十大關鍵事件 台股曾逼近5萬點 11月AI夢醒失守4萬大關 | 產業動態 | 財經",
+      "d": "2026-12-31"
+    },
+    {
+      "id": "rss-c8bb250db6c0",
+      "k": "AI變現卡關升息再起夾擊告別一路多頭2027投資",
+      "t": "AI變現卡關、升息再起夾擊 告別一路多頭 2027投資過冬指南",
       "d": "2026-12-31"
     },
     {
@@ -5082,8 +5088,8 @@
     },
     {
       "id": "rss-fdc419c53963",
-      "k": "美國連晶片製造能力都要封鎖逾40年科技老將為何仍",
-      "t": "美國連晶片製造能力都要封鎖！逾40年科技老將為何仍不看好禁令成效？",
+      "k": "美國封鎖晶片製造能力老將不看好",
+      "t": "美國封鎖晶片製造能力老將不看好",
       "d": "2026-12-30"
     },
     {
