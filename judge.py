@@ -20,6 +20,7 @@ DATA = ROOT / "data.json"
 LLAMA_CLI = os.environ.get("LLAMA_CLI", "./llama/llama-cli")
 MODEL_PATH = os.environ.get("MODEL_PATH", "./model.gguf")
 MAX_PER_RUN = 36          # 每輪最多判讀件數（批次判讀後提高）
+SHADOW_MAX_PER_RUN = 24   # 影子把關回填：已判讀但尚無 shadow_keep 者每輪補標件數
 BATCH_SIZE = 6            # 一次 prompt 判讀幾則（省重複載入模型與 prompt 處理）
 OVERVIEW_INTERVAL_MIN = 55  # 總覽（headline/stance/sectors/watchlist）重寫節流
 TAIPEI = timezone(timedelta(hours=8))          # 每輪最多判讀件數，避免 Actions 跑太久
@@ -30,7 +31,9 @@ SYS = (
     "你是 AI 產業新聞判讀員。只輸出一個 JSON 物件，不要任何其他文字，不要 markdown 圍欄。\n"
     "欄位：title（簡化標題，繁體中文，25字內，掉贅字與媒體尾綴，保留主體、關鍵數字與方向）、"
     "score（影響分 -5 到 +5，一位小數的數字，正數利多、負數利空、0 中性）、"
-    "rationale（一句判讀，繁體中文，40字內，說明利多或利空的理由，必須與 score 方向一致）。\n"
+    "rationale（一句判讀，繁體中文，40字內，說明利多或利空的理由，必須與 score 方向一致）、"
+    "keep（布林值，是否合收錄標準）、keep_reason（繁體中文，20字內，keep 的理由）。\n"
+    "收錄標準：只收對台股或 AI 供應鏈有實質衝擊或改變的事實型新聞。keep=false 的情況：無名專家或分析師意見、懸疑「恐」字推測、選股教學或甜甜價、ETF 換股配息、外匯走勢、物流航空簽署、地方 AI 獲獎或應用、單純油價漲跌、與台股無關的事件、北韓飛彈試射或中共繞台等例行動作（確實開戰、空襲、封鎖或供應鏈實質受影響才 keep=true）。具名大咖（川普、黃仁勳、鮑爾等）的具體政策或發言 keep=true。同一批新聞若與編號較小者是同一事件的重複報導、沒有新事實，keep=false，keep_reason 寫「重複報導」。\n"
     "全部使用繁體中文，禁止簡體字。不要編造標題與摘要沒有的數字。\n"
     "評分錨點：提前交付、簽署貿易協議、財報優於預期、訂單擴產、政策支持＝利多；"
     "股價重挫、法人大賣、出口管制升級、融資疑慮＝利空；"
@@ -105,7 +108,7 @@ def judge_batch(events):
     for i, e in enumerate(events, 1):
         parts.append(f"[{i}] 標題：{e.get('title', '')}\n    摘要：{e.get('summary', '')}")
     prompt = ("以下 " + str(len(events)) + " 則新聞，逐則判讀對 AI 產業與相關股票的影響，"
-              "輸出 JSON 陣列，每項含 n（編號）、title、score、rationale，"
+              "輸出 JSON 陣列，每項含 n（編號）、title、score、rationale、keep、keep_reason，"
               "編號不可缺漏或重複：\n\n" + "\n\n".join(parts))
     r = subprocess.run(
         [LLAMA_CLI, "-m", MODEL_PATH, "-t", "4", "-c", "6144",
@@ -166,6 +169,13 @@ def apply_judgement(event, obj):
     event["score"] = score
     event["rationale"] = rationale
     event["judged_by"] = "model"
+    # 影子把關（2026-12-30 使用者核准影子測試）：只標記不刪除、不影響顯示與統計
+    keep = obj.get("keep")
+    if isinstance(keep, bool):
+        event["shadow_keep"] = keep
+        reason = (obj.get("keep_reason") or "").strip()
+        if reason and len(reason) <= 40 and not any(ch in SIMPLIFIED for ch in reason):
+            event["shadow_reason"] = reason
     return True
 
 
@@ -186,6 +196,57 @@ OVERVIEW_SYS = (
 STANCE_LABELS = {"利多", "利空", "中性偏多", "中性偏空", "中性"}
 SECTOR_STANCES = {"偏多", "偏空", "中性", "分化", "相對偏多", "相對偏空", "中性偏多", "中性偏空"}
 LABEL_ALIAS = {"偏多": "中性偏多", "偏空": "中性偏空"}  # 模型常這樣寫，正規化後再驗證
+
+
+
+SHADOW_SYS = (
+    "你是新聞收錄把關員。使用者會給多則編號新聞，逐則判斷是否合收錄標準。"
+    "只輸出一個 JSON 陣列，不要任何其他文字，不要 markdown 圍欄。\n"
+    "陣列每項欄位：n（新聞編號，整數，照抄）、keep（布林值）、keep_reason（繁體中文，20字內）。\n"
+    "收錄標準：只收對台股或 AI 供應鏈有實質衝擊或改變的事實型新聞。keep=false：無名專家或分析師意見、"
+    "懸疑「恐」字推測、選股教學或甜甜價、ETF 換股配息、外匯走勢、物流航空簽署、地方 AI 獲獎或應用、"
+    "單純油價漲跌、與台股無關的事件、北韓飛彈試射或中共繞台等例行動作（確實開戰、空襲、封鎖或供應鏈實質受影響才 keep=true）。"
+    "具名大咖（川普、黃仁勳、鮑爾等）的具體政策或發言 keep=true。"
+    "同一批若與編號較小者是同一事件的重複報導、沒有新事實，keep=false，keep_reason 寫「重複報導」。全部繁體中文，禁止簡體字。"
+)
+
+
+def shadow_batch(events):
+    """影子把關回填一批：只標 shadow_keep/shadow_reason，不刪、不改判讀。回成功標記件數。"""
+    parts = []
+    for i, e in enumerate(events, 1):
+        parts.append(f"[{i}] 標題：{e.get('title', '')}\n    摘要：{e.get('summary', '')}")
+    prompt = ("以下 " + str(len(events)) + " 則新聞，逐則判斷是否合收錄標準，"
+              "輸出 JSON 陣列，每項含 n（編號）、keep、keep_reason，編號不可缺漏或重複：\n\n"
+              + "\n\n".join(parts))
+    r = subprocess.run(
+        [LLAMA_CLI, "-m", MODEL_PATH, "-t", "4", "-c", "6144",
+         "--temp", "0.2", "-n", "900", "--no-display-prompt", "--single-turn",
+         "-sys", SHADOW_SYS, "-p", prompt],
+        capture_output=True, text=True, errors="replace", timeout=900,
+        stdin=subprocess.DEVNULL)
+    arr = parse_model_array(r.stdout)
+    done = 0
+    if arr:
+        seen = set()
+        for item in arr:
+            try:
+                n = int(item.get("n"))
+            except (TypeError, ValueError):
+                continue
+            if not (1 <= n <= len(events)) or n in seen:
+                continue
+            keep = item.get("keep")
+            if not isinstance(keep, bool):
+                continue
+            seen.add(n)
+            e = events[n - 1]
+            e["shadow_keep"] = keep
+            reason = (item.get("keep_reason") or "").strip()
+            if reason and len(reason) <= 40 and not any(ch in SIMPLIFIED for ch in reason):
+                e["shadow_reason"] = reason
+            done += 1
+    return done
 
 
 def overview_due(data):
@@ -275,10 +336,12 @@ def rewrite_overview(data):
 def main():
     data = json.loads(DATA.read_text(encoding="utf-8"))
     pending = [e for e in data.get("events", []) if is_pending(e)]
+    shadow_todo_all = [e for e in data.get("events", [])
+                       if not is_pending(e) and not isinstance(e.get("shadow_keep"), bool)]
     due = overview_due(data)
     if "--check" in sys.argv:
-        # workflow 以非 0 決定是否還原模型：未判讀件數 + 總覽到期(1)
-        print(len(pending) + (1 if due else 0))
+        # workflow 以非 0 決定是否還原模型：未判讀 + 影子回填待標 + 總覽到期(1)
+        print(len(pending) + len(shadow_todo_all) + (1 if due else 0))
         return 0
     # 新聞時間新到舊優先判讀（最新新聞對看板最重要；舊的下一輪補）
     pending.sort(key=lambda e: (e.get("date", ""), e.get("time", "")), reverse=True)
@@ -306,6 +369,18 @@ def main():
             else:
                 kept += 1
                 print(f"judge: 把關未過保留未判讀《{e.get('title', '')[:30]}》")
+    # 影子把關回填：已判讀但尚無 shadow_keep 者補標（只標記不刪除）
+    shadow_todo_all.sort(key=lambda e: (e.get("date", ""), e.get("time", "")), reverse=True)
+    shadow_done = 0
+    for start in range(0, min(len(shadow_todo_all), SHADOW_MAX_PER_RUN), BATCH_SIZE):
+        batch = shadow_todo_all[start:start + BATCH_SIZE]
+        try:
+            shadow_done += shadow_batch(batch)
+        except Exception as exc:
+            print(f"judge: 影子把關回填失敗，本輪跳過 {exc}")
+            break
+    if shadow_done:
+        print(f"judge: 影子把關本輪標記 {shadow_done} 件（只標記不刪除）")
     overview_done = False
     if due:
         try:
@@ -313,7 +388,7 @@ def main():
         except Exception as exc:  # 總覽失敗不影響事件判讀結果
             print(f"judge: 總覽重寫失敗保留舊內容 {exc}")
         print("judge: 總覽已重寫" if overview_done else "judge: 總覽把關未過保留舊內容")
-    if judged or overview_done:
+    if judged or overview_done or shadow_done:
         DATA.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n",
                         encoding="utf-8")
     print(f"judge: 本輪判讀 {judged} 件、保留未判讀 {kept} 件、"
