@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-30 19:49",
+  "updated_at": "2026-12-30 20:34",
   "range": {
     "start": "2026/12/26",
     "end": "2026/12/30"
   },
-  "headline": "AI供應鏈動能強，台積電與輝達訂單穩健，部分政策風險小幅拖累市場",
+  "headline": "台股科技股反攻，AI與半導體訂單強勁，資金流動偏多",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,78 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-e90f1cdf9165",
+      "date": "2026-12-30",
+      "time": "19:50",
+      "added_at": "2026-12-30 20:28",
+      "title": "台股反攻3萬9成交量急凍有錢人無信心",
+      "summary": "台股反攻3萬9、成交量急凍剩4591億！葉育碩揭封關前「超尬真相」：有錢的沒信心",
+      "rationale": "市場信心不足導致成交量縮減，反映資金緊張，屬信用擴張風險",
+      "category": "財報與資金流",
+      "score": -0.6,
+      "companies": [],
+      "source": "FTNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BTnhFZi1yTUZINDlOWGp5ak9QaC15SndmUmRTMThDM2s1TGxReFlRWUc4WENHQTJFMjB0TDVGcW50S2IyVDZqWERqdw?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "台股成交量急凍反映資金動能變化"
+    },
+    {
+      "id": "rss-3d16872c34ed",
+      "date": "2026-12-30",
+      "time": "12:24",
+      "added_at": "2026-12-30 20:28",
+      "title": "台積電發放1815億股息外資樂觀看3720元",
+      "summary": "台積電1815億股息下周入帳！334萬股東迎紅包，美系外資喊目標價樂觀上看3720元 | 下班經濟學 | 財經",
+      "rationale": "大筆股息回饋提升股東信心，外資樂觀看漲，利多AI供應鏈",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [
+        "台積電"
+      ],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1UNDgyNm45eS03TGoxS1JjUUFJNVFjNlpDbWQ3WnFPLUhTT1M2MzhyeHgwWmRZcENsOHZhR0tlT2FiV3ZuWnZxc1hsY3N2QQ?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "股息與目標價反映市場樂觀"
+    },
+    {
+      "id": "rss-f30bc4e1c303",
+      "date": "2026-12-30",
+      "time": "09:28",
+      "added_at": "2026-12-30 20:28",
+      "title": "台股開低跌55點台積電跌5元報2135元",
+      "summary": "台股開低跌55點！台積電跌5元報2135元",
+      "rationale": "台積電股價下跌反映市場風險偏好降低，具負面影響",
+      "category": "財報與資金流",
+      "score": -0.5,
+      "companies": [
+        "台積電"
+      ],
+      "source": "Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQTjBxNVhUZEstWl85Q3FTN0hGYU9DYU5maUdHSExjcS1HYmZ3WXFGX0FkVjktcXphcUJObkJ4QmNhZzduRm0tWHZmRHMxaTA5M3NTVXRJOVR6U2I2dmN3c2FSR3A2UTlRMGFjQ0pUTllZcVR4cHBDWHZycGFpSHVlNWRSWHhCYWpCcmlhTUY4d2tMb1RGQ0w1bHMtUlhwNE5OMHhRVnFwN2hjT05KNlpRQzN5Rzk3NWUwQTk5WDM2MDlQdE9hT002dnJrRjVUX09pVzhUa0lwbEFkR0VGcFpsQ21CV1pvUHRSdjFoaDdVSlJBdFRMZnY1dGVn?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "台積電價格下挫顯示市場擔憂"
+    },
+    {
+      "id": "rss-e4a7a1cef16a",
+      "date": "2026-12-30",
+      "time": "18:54",
+      "added_at": "2026-12-30 19:48",
+      "title": "86%鉅亨看好AI領航2027科技股",
+      "summary": "鉅亨買基金調查出爐！ 86%認同AI續領2027年投資 看好美、台科技股表現",
+      "rationale": "鉅亨認同AI領先投資，反映市場對科技股信心提升",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56RjVxS3ZVMXNzaDV3SXg1VW5rV2ZZR0NkRS05Y3k5UU54R21KYm9adVZOYnluTFdRV0QtczMyTjJWOWxlaW91M3VNM09LVlU?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "具體投資認同數據，影響台股科技股風向"
+    },
     {
       "id": "rss-fb3a022cbce4",
       "date": "2026-12-30",
@@ -32,23 +104,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "具體指向台積電，與AI供應鏈直接相關"
-    },
-    {
-      "id": "rss-e4a7a1cef16a",
-      "date": "2026-12-30",
-      "time": "18:54",
-      "added_at": "2026-12-30 19:48",
-      "title": "86%鉅亨看好AI領航2027科技股",
-      "summary": "鉅亨買基金調查出爐！ 86%認同AI續領2027年投資 看好美、台科技股表現",
-      "rationale": "鉅亨認同AI領先投資，反映市場對科技股信心提升",
-      "category": "財報與資金流",
-      "score": 0.8,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56RjVxS3ZVMXNzaDV3SXg1VW5rV2ZZR0NkRS05Y3k5UU54R21KYm9adVZOYnluTFdRV0QtczMyTjJWOWxlaW91M3VNM09LVlU?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "具體投資認同數據，影響台股科技股風向"
     },
     {
       "id": "rss-3026eb01fa52",
@@ -975,23 +1030,6 @@
       "shadow_reason": "股價回升因股息升級"
     },
     {
-      "id": "rss-efd06f7f013d",
-      "date": "2026-12-29",
-      "time": "21:20",
-      "added_at": "2026-12-30 04:10",
-      "title": "賣空者指AI泡沫破裂",
-      "summary": "[新聞] 大賣空Michael Burry：AI泡沫已破- 看板 Stock",
-      "rationale": "賣空者斷言AI泡沫破滅，未經證實，引發市場利空擔憂",
-      "category": "財報與資金流",
-      "score": -1.0,
-      "companies": [],
-      "source": "ptt.cc",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1aVUk0YUY3cG1GX1o4Q2lnb3JvQ1ZyUlY1ak9oV09ubnRiTjZwSzhwU1hDVWYyZFRodHNxcmJuUktkVE45T3NoWFRyZ25LQ2F0MU83ZHZ0SE5LTzdNRi1TMGFn?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "無名專家意見推測"
-    },
-    {
       "id": "rss-a0bb4494cef1",
       "date": "2026-12-29",
       "time": "18:57",
@@ -1112,23 +1150,6 @@
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "專家專欄選股教學"
-    },
-    {
-      "id": "rss-b03d3e720de0",
-      "date": "2026-12-29",
-      "time": "10:51",
-      "added_at": "2026-12-30 00:00",
-      "title": "美AI晶片新法將成形 中國學者示警面臨生死存亡",
-      "summary": "美AI晶片新法即將成形 中國學者示警面臨生死存亡 商傳媒",
-      "rationale": "出口管制升級將加劇技術與產業壓力，屬利空，未經證實。",
-      "category": "重大政治人物與政策",
-      "score": -1.0,
-      "companies": [],
-      "source": "SUN MEDIA",
-      "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNV1E3STRKVlVMYWxDRkttVzQwMm1aSEVXZ3hWbXFmdF92N2FmT1dsUnpYRFUwSWwwWWRGQnVVU0tSRW41T25raS1rZUF6cGZwWjhLUVF1SHZqQjBGbXByVy15VzIwenBYWnNhTVBveXJWeU5EeFVhSUtJYVFSWlhkVnNwUVhfVE5PdU5NVXpMNGloVDZoWWpvNFFhVkVXcDd0N09xWDg2MU5mQkY5bzFLTm9VVFEzRW5QZHpQZU5kY1l6WlpnanNZSXRDLUgwY2J4YkN3QjNtbEVLVmVLa281Qnd0ZW81LVFJTmMzQVZtTGxpNUxrWGpLX2F2dG1Fdk1nbUdvb1hCTTYyd0Q1UXJLa1dzZFROclNRS202cUtBSHN2QWh6WTZPZ1F6ZzZRQ29KSmhaNnpNM2I0ZWhxQXNnb3gwOVpJbkNmNlVsWkRiS0phUnR1RDgwdTdPS3hoMTdRdWRmR3Rn?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "美AI晶片管制影響台股供應鏈"
     },
     {
       "id": "rss-c5c2c0bf2023",
@@ -1703,23 +1724,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "黃仁勳具名捐股具體行動"
-    },
-    {
-      "id": "rss-50791859627b",
-      "date": "2026-12-29",
-      "time": "15:23",
-      "added_at": "2026-12-29 15:51",
-      "title": "李叢禎剖析地緣政治與AI供應鏈風險",
-      "summary": "永續所李叢禎教授剖析地緣政治風險與AI供應鏈 聚焦臺灣產業布局與經濟展望",
-      "rationale": "聚焦產業布局與風險分析，無實質政策或行動，影響中性",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "中央社 CNA",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlNXYzNlBtTEE1Zjc2T2xfdUhOZmtTUFZWeTkycHNRQ1piYV9Gb2U0d1ZSbXdVV3VrSk50cTQ5dnFUekl3d1Jma3JKMEo5UllCVWFfdmN3?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "地緣政治影響AI供應鏈"
     },
     {
       "id": "rss-ptt-000aa09f714d",
@@ -3723,11 +3727,11 @@
   "stance": {
     "tw": {
       "label": "利多",
-      "text": "台積電訂單持續旺盛，AI相關訂單與ETF資金流入，顯示台灣科技產業受市場肯定"
+      "text": "台積電訂單滿手、股息發放及ETF資金流入，顯示資金對台灣科技股信心強化"
     },
     "us": {
-      "label": "中性偏多",
-      "text": "美國晶片法與禁令增加成本，但AI股需求仍強，市場對技術發展保持信心"
+      "label": "利多",
+      "text": "輝達產能鬆動、雲端訂單擴張，AI產業鏈供應鏈壓力緩和，市場對技術發展持正面看法"
     }
   },
   "market": {
@@ -3764,53 +3768,53 @@
     {
       "name": "輝達",
       "stance": "相對偏多",
-      "text": "AI模型推進與雲端租賃價位下修，顯示需求穩定且供應鏈優勢強"
+      "text": "市場鬆動、雲端租賃價跌破生死線，顯示供應壓力緩和，訂單擴張"
     },
     {
       "name": "台積電",
       "stance": "偏多",
-      "text": "AI訂單續旺，年度訂單滿手，技術與產能受市場高度肯定"
+      "text": "訂單持續旺、股息發放、AI訂單強勁，獲資金積極關注"
     },
     {
       "name": "聯發科／博通",
       "stance": "中性偏多",
-      "text": "博通買OpenAI晶片擴張訂單，顯示對AI基礎設施需求上升"
+      "text": "博通買OpenAI晶片擴張訂單，顯示AI應用需求增加"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "中性偏空",
-      "text": "OpenAI營收落後目標，市場對其AI業務成長性存疑"
+      "text": "OpenAI營收落後目標，市場對其AI發展信心略減"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "台積電與輝達訂單強勁，科技基金資金持續流入"
+      "text": "多項財報顯示AI訂單與產能擴張，資金持續流入科技基金"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性",
-      "text": "無明顯資金流動或財報事件，資訊不足無法判斷方向"
+      "text": "無直接事件支持，資金流動未顯著偏移"
     },
     {
       "name": "資安基金／ETF",
       "stance": "偏多",
-      "text": "資安族群逆風漲停，顯示資金對資安需求轉向積極"
+      "text": "資安股逆風漲停，反映市場對資安需求上升"
     },
     {
       "name": "高股息基金／ETF",
-      "stance": "中性",
-      "text": "無相關財報或資金流動事件，缺乏明確支持或負面訊號"
+      "stance": "偏多",
+      "text": "台積電發放大額股息，吸引外資關注高股息配置"
     }
   ],
   "watchlist": [
-    "台積電AI訂單持續擴張，2027年EPS預估達151元，顯示長期需求穩健",
-    "輝達雲端租賃價跌破8美元，反映市場對成本敏感度提升",
-    "中國禁令升級導致大客戶自研ASIC，對輝達構成替代壓力",
-    "美國晶片法上路，廠商成本上升，可能影響半導體產業利潤",
-    "台積電製程漲價與毛利率受關注，反映供應鏈成本壓力"
+    "台積電訂單持續擴張，2027年EPS預估達151元，顯示長期成長動能強",
+    "輝達雲端租賃價跌破8美元，反映市場對算力成本敏感度提升",
+    "AI巨頭負債達4.3兆美元，顯示產業資金需求與風險並存",
+    "中國禁令升級導致輝達客戶自研ASIC，可能影響供應鏈結構",
+    "台股資金流動回穩，科技股ETF反彈逾1成，資金配置趨向科技"
   ],
   "market_updated_at": "2026-12-30 19:49",
-  "overview_updated_at": "2026-12-30 19:13",
+  "overview_updated_at": "2026-12-30 20:39",
   "morning_report": {
     "date": "2026-12-30",
     "updated_at": "2026-12-30 07:48",
@@ -4789,20 +4793,38 @@
     },
     {
       "id": "rss-fb3a022cbce4",
-      "k": "看好台積電還會漲外媒曝現在是絕佳進場時機原因",
-      "t": "看好台積電還會漲！外媒曝現在是「絕佳進場時機」原因",
+      "k": "外媒看好台積電進場時機",
+      "t": "外媒看好台積電進場時機",
       "d": "2026-12-30"
     },
     {
       "id": "rss-e4a7a1cef16a",
-      "k": "鉅亨買基金調查出爐86認同AI續領2027年投資",
-      "t": "鉅亨買基金調查出爐！ 86%認同AI續領2027年投資 看好美、台科技股表現",
+      "k": "86鉅亨看好AI領航2027科技股",
+      "t": "86%鉅亨看好AI領航2027科技股",
       "d": "2026-12-30"
     },
     {
       "id": "rss-3026eb01fa52",
-      "k": "Meta首席AI官驚人預言曝29歲天才嗆人類太愚",
-      "t": "Meta首席AI官驚人預言曝！29歲天才嗆「人類太愚蠢」 未來AI取代工作、科技巨頭掏空全球",
+      "k": "MetaAI官預言AI取代人類工作",
+      "t": "MetaAI官預言AI取代人類工作",
+      "d": "2026-12-30"
+    },
+    {
+      "id": "rss-e90f1cdf9165",
+      "k": "台股反攻3萬9成交量急凍剩4591億葉育碩揭封關",
+      "t": "台股反攻3萬9、成交量急凍剩4591億！葉育碩揭封關前「超尬真相」：有錢的沒信心",
+      "d": "2026-12-30"
+    },
+    {
+      "id": "rss-3d16872c34ed",
+      "k": "台積電1815億股息下周入帳334萬股東迎紅包美",
+      "t": "台積電1815億股息下周入帳！334萬股東迎紅包，美系外資喊目標價樂觀上看3720元 | 下班經濟學 | 財經",
+      "d": "2026-12-30"
+    },
+    {
+      "id": "rss-f30bc4e1c303",
+      "k": "台股開低跌55點台積電跌5元報2135元",
+      "t": "台股開低跌55點！台積電跌5元報2135元",
       "d": "2026-12-30"
     },
     {
@@ -5413,8 +5435,8 @@
     },
     {
       "id": "rss-4a600d6adf55",
-      "k": "記憶體要降價了中國DRAM龍頭獲美軍方除名美光還",
-      "t": "記憶體要降價了？中國DRAM龍頭獲美軍方除名 美光還握有兩張王牌",
+      "k": "中國DRAM龍頭被美軍除名記憶體降價",
+      "t": "中國DRAM龍頭被美軍除名記憶體降價",
       "d": "2026-12-29"
     },
     {
