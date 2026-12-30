@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 19:05",
+  "updated_at": "2026-12-30 19:49",
   "range": {
     "start": "2026/12/26",
     "end": "2026/12/30"
@@ -14,6 +14,61 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-fb3a022cbce4",
+      "date": "2026-12-30",
+      "time": "14:37",
+      "added_at": "2026-12-30 19:48",
+      "title": "外媒看好台積電進場時機",
+      "summary": "看好台積電還會漲！外媒曝現在是「絕佳進場時機」原因",
+      "rationale": "外媒看好台積電表現，反映市場對其技術地位認可",
+      "category": "財報與資金流",
+      "score": 0.5,
+      "companies": [
+        "台積電"
+      ],
+      "source": "自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0xSG9COTgtTHhDR05CSGhpdC1SZXBIeUxHNklldEZMejNBcmxkU2o3NFZKOWlraVJNWE1HbjhJMmhyLXgyVVpMN0R3aXBsZ1N5SFlNYkhXc0w?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "具體指向台積電，與AI供應鏈直接相關"
+    },
+    {
+      "id": "rss-e4a7a1cef16a",
+      "date": "2026-12-30",
+      "time": "18:54",
+      "added_at": "2026-12-30 19:48",
+      "title": "86%鉅亨看好AI領航2027科技股",
+      "summary": "鉅亨買基金調查出爐！ 86%認同AI續領2027年投資 看好美、台科技股表現",
+      "rationale": "鉅亨認同AI領先投資，反映市場對科技股信心提升",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56RjVxS3ZVMXNzaDV3SXg1VW5rV2ZZR0NkRS05Y3k5UU54R21KYm9adVZOYnluTFdRV0QtczMyTjJWOWxlaW91M3VNM09LVlU?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "具體投資認同數據，影響台股科技股風向"
+    },
+    {
+      "id": "rss-3026eb01fa52",
+      "date": "2026-12-30",
+      "time": "16:08",
+      "added_at": "2026-12-30 19:48",
+      "title": "MetaAI官預言AI取代人類工作",
+      "summary": "Meta首席AI官驚人預言曝！29歲天才嗆「人類太愚蠢」 未來AI取代工作、科技巨頭掏空全球",
+      "rationale": "預言屬推測，未經證實，對產業實質影響不明",
+      "category": "其他",
+      "score": 0.0,
+      "companies": [
+        "Meta"
+      ],
+      "source": "鏡報",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PVlVPQ1ZUOTBFT3JGQldkdGxsYTVjMDFvb0s3aklGMzhtSTVHUkhhTVpNbGJoM3lkUFdrLXlDcFNQampsR19qX1Zlb0tUSjFqblZz?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "未經證實推測，無實質產業衝擊"
+    },
     {
       "id": "rss-ptt-d060b3391a8d",
       "date": "2026-12-30",
@@ -37,23 +92,6 @@
       "shadow_reason": "產量追平具實質產業衝擊"
     },
     {
-      "id": "rss-55673f829629",
-      "date": "2026-12-30",
-      "time": "10:54",
-      "added_at": "2026-12-30 19:05",
-      "title": "台股12月反彈科技ETF漲逾1成",
-      "summary": "台股12月低點反彈逾7% 科技高息ETF漲逾1成跑第一 | 股匯投資 | 財經",
-      "rationale": "科技股反彈反映資金流入，利多AI供應鏈",
-      "category": "財報與資金流",
-      "score": 0.5,
-      "companies": [],
-      "source": "NOWnews今日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE15ampRTXFvTTk3ZzlyRDRUaGt4SHpDcnNCYXFEYTB3TDlNUGUydGdEUlUzV0J2TThSc215Q2s3QTNSTk1KUmlTYlZiWG0?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "科技股反彈影響AI供應鏈資金流"
-    },
-    {
       "id": "rss-b0b5e796b1bb",
       "date": "2026-12-30",
       "time": "18:32",
@@ -71,6 +109,23 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "涉及AI供應鏈實質受影響"
+    },
+    {
+      "id": "rss-55673f829629",
+      "date": "2026-12-30",
+      "time": "10:54",
+      "added_at": "2026-12-30 19:05",
+      "title": "台股12月反彈科技ETF漲逾1成",
+      "summary": "台股12月低點反彈逾7% 科技高息ETF漲逾1成跑第一 | 股匯投資 | 財經",
+      "rationale": "科技股反彈反映資金流入，利多AI供應鏈",
+      "category": "財報與資金流",
+      "score": 0.5,
+      "companies": [],
+      "source": "NOWnews今日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE15ampRTXFvTTk3ZzlyRDRUaGt4SHpDcnNCYXFEYTB3TDlNUGUydGdEUlUzV0J2TThSc215Q2s3QTNSTk1KUmlTYlZiWG0?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "科技股反彈影響AI供應鏈資金流"
     },
     {
       "id": "rss-5fc3da2d83b6",
@@ -806,6 +861,25 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "具名大咖言論具實質影響"
+    },
+    {
+      "id": "rss-4a600d6adf55",
+      "date": "2026-12-29",
+      "time": "22:15",
+      "added_at": "2026-12-30 19:48",
+      "title": "中國DRAM龍頭被美軍除名記憶體降價",
+      "summary": "記憶體要降價了？中國DRAM龍頭獲美軍方除名 美光還握有兩張王牌",
+      "rationale": "美軍除名影響供應鏈穩定，引發記憶體價格調整與產業重組",
+      "category": "財報與資金流",
+      "score": 1.0,
+      "companies": [
+        "美光"
+      ],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tYlRhZFV4UTlsSDgyQ1hvd1BKLVZnT001cUVvZVVuUnZ3ejVOaWZ2YkFId0dNdmpMdTllb2diRUJ2RUNuUUtsU2RFTTV1QldSQnU0?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "供應鏈受管制，實質影響AI記憶體供應"
     },
     {
       "id": "rss-f647aed3b590",
@@ -1877,23 +1951,6 @@
       "shadow_reason": "關稅影響歐美資本流向無台股連結"
     },
     {
-      "id": "rss-6a688ade4937",
-      "date": "2026-12-29",
-      "time": "09:53",
-      "added_at": "2026-12-29 12:59",
-      "title": "台股ETF受益人增近4萬人 科技主題吸睛",
-      "summary": "台股ETF受益人周增近4萬人新高 主動科技、高息、半導體主題吸睛 | 股匯投資 | 財經",
-      "rationale": "科技主題ETF受熱捧反映投資者對AI相關產業信心上升",
-      "category": "財報與資金流",
-      "score": 0.5,
-      "companies": [],
-      "source": "NOWnews今日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5kVVlaeG05R0ljdWdLWlhTVFNzd3hIa0N5MG1MdkZ5SnZrZXhzZEE3ZjQ0eVhiQnRWdVAwUDNmSmp3eUtBZEFzVmE5eUU?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "選股教學或甜甜價"
-    },
-    {
       "id": "rss-ptt-d374dfbf6d78",
       "date": "2026-12-29",
       "time": "08:49",
@@ -2323,23 +2380,6 @@
       "shadow_reason": "輝達AI租賃轉型影響供應鏈"
     },
     {
-      "id": "rss-875a56f4e12a",
-      "date": "2026-12-28",
-      "time": "00:14",
-      "added_at": "2026-12-29 03:36",
-      "title": "美官員接管AI產業因失控走私",
-      "summary": "【2026-12-28】《商傳媒｜AI產業一週大事》失控與走私引爆美官方全面接管",
-      "rationale": "美官方全面接管引發出口管制升級與政治壓力，未經證實。",
-      "category": "其他",
-      "score": -1.5,
-      "companies": [],
-      "source": "PChome Online 新聞",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNenRxc0hjSDlYSnk2NFNuZGl1X1BHTm4teVN6ZzlNS1o1STVRUDZyQWhRR0VJMVpxTjlxSnJpLTR6dDBnRTZaMUhSMFVaN0NZb0Y1NHdkQ2ZrY195bU94enREWldxYUNnbUs5SW1VanEtNjdrVGw1RDQ0N3o3U29kWE5DRlFVWHZ6aDBTUg?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "美官方接管AI產業具實質衝擊"
-    },
-    {
       "id": "rss-de1bd2fb2fb7",
       "date": "2026-12-28",
       "time": "21:35",
@@ -2355,23 +2395,6 @@
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "ETF換股配息"
-    },
-    {
-      "id": "rss-948a9bcb367c",
-      "date": "2026-12-28",
-      "time": "21:59",
-      "added_at": "2026-12-29 02:51",
-      "title": "中國企業瘋搶算力恐引債務危機",
-      "summary": "從玩具到味精商皆瘋算力 中國AI淘金熱恐引爆債務危機",
-      "rationale": "多業態擴張算力導致債務壓力上升，未經證實",
-      "category": "財報與資金流",
-      "score": -1.5,
-      "companies": [],
-      "source": "自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mdjhmdTJ1d3F1RXp5VmVBbHlSakFMR2hRdVRNNWo5c0ZsbVRiYVdIcTdCNlMyM3IzMmJUS1llUWc0V2xKWUx1VlVOcUFaaUdzU3VFSmE5VTlQdUVmR2lF0gFkQVVfeXFMUEZoYVpoWEpiVk9HTTJmRzd5bDhQS3NIZ0lWNTBEN2ItM1JNeWgtT215ZXVpZkNfLTlHQTFvSzVqLTBXV2V0ZEpsdW1xRFFyRDl6RlBSMWhJTksxekVOdUEyQVl5Xw?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "與台股無關事件"
     },
     {
       "id": "rss-ptt-ad5da757461d",
@@ -2465,26 +2488,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "AI駭客入侵金融系統"
-    },
-    {
-      "id": "rss-f4933b6988a4",
-      "date": "2026-12-28",
-      "time": "23:37",
-      "added_at": "2026-12-29 00:21",
-      "title": "輝達開放模型與OpenAI差異探討",
-      "summary": "輝達前沿模型是什麼？為什麼自己做開放模型，和 OpenAI 差在哪",
-      "rationale": "技術對比屬資訊性內容，無實質產業影響或資金動向",
-      "category": "財報與資金流",
-      "score": 0.0,
-      "companies": [
-        "輝達",
-        "OpenAI"
-      ],
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBqWjB5cE5YQUd2bnhpN2ZZWTUzMVhRVEYyT1RtS2ZOUzV0QUZtb2VyNjNkUEt5aWZXUWVxd1VyWnVvRkpaaGtvUjllVUZPWVVBdDdCT3RtTzV0eUxFVWfSAWNBVV95cUxNeGF0MWJDdGUtNE5udloyUERqRWhxV0JXRjZSVU5QSmZFc1RzaTFJZm1sQ0hwZG1UMzByMEFUSVlzMUt0UzJwanF3aE5qN1BEX1RVTGN2M1NNN0tVa2ZJa3NmMms?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "懸疑推測無實質衝擊"
     },
     {
       "id": "rss-ff1aaaa395b2",
@@ -3729,32 +3732,32 @@
   },
   "market": {
     "gold": {
-      "value": 3561.2,
+      "value": 3550.2,
       "unit": "美元／盎司",
-      "change7d": -1.59,
+      "change7d": -1.89,
       "series": [
         3618.6,
         3646.7,
         3603.1,
         3564.2,
-        3561.2
+        3550.2
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-30 18:19（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-30 19:49（台北時間）。"
     },
     "fx": {
-      "value": 33.079,
+      "value": 33.082,
       "unit": "新台幣／美元",
-      "change7d": 0.0,
+      "change7d": 0.01,
       "series": [
         33.078,
         33.054,
         32.985,
         33.061,
-        33.079
+        33.082
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-30 18:19（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-30 19:49（台北時間）。"
     }
   },
   "sectors": [
@@ -3806,7 +3809,7 @@
     "美國晶片法上路，廠商成本上升，可能影響半導體產業利潤",
     "台積電製程漲價與毛利率受關注，反映供應鏈成本壓力"
   ],
-  "market_updated_at": "2026-12-30 18:19",
+  "market_updated_at": "2026-12-30 19:49",
   "overview_updated_at": "2026-12-30 19:13",
   "morning_report": {
     "date": "2026-12-30",
@@ -3903,7 +3906,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-30 18:19",
+    "updated_at": "2026-12-30 19:49",
     "date": "2026-12-30",
     "prev_days": 5,
     "history": [
@@ -4391,9 +4394,9 @@
     "verdict": "資金由金融保險、數位雲端、電機流出，轉向電子零組件、資訊服務、航運；電子零組件成交占比升至 23.34%，較前5日平均增加 3.46 個百分點。",
     "source_label": "證交所類股成交量值（12/30 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-30 18:19",
+  "sector_rotation_updated_at": "2026-12-30 19:49",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-30 18:19",
+    "updated_at": "2026-12-30 19:49",
     "source_label": "12/30 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4518,7 +4521,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-30 18:19",
+  "tw_turnover_updated_at": "2026-12-30 19:49",
   "seen_events": [
     {
       "id": "rss-e3e4a95b30b3",
@@ -4762,26 +4765,44 @@
     },
     {
       "id": "rss-ptt-d060b3391a8d",
-      "k": "輝達霸權鬆動客戶考慮變心傳Google估明年AI",
-      "t": "輝達霸權鬆動！客戶考慮「變心」傳 Google 估明年 AI 晶片產量傳追平輝達",
+      "k": "輝達市場鬆動Google估明年產量追平",
+      "t": "輝達市場鬆動 Google 估明年產量追平",
       "d": "2026-12-30"
     },
     {
       "id": "rss-55673f829629",
-      "k": "台股12月低點反彈逾7科技高息ETF漲逾1成跑第",
-      "t": "台股12月低點反彈逾7% 科技高息ETF漲逾1成跑第一 | 股匯投資 | 財經",
+      "k": "台股12月反彈科技ETF漲逾1成",
+      "t": "台股12月反彈科技ETF漲逾1成",
       "d": "2026-12-30"
     },
     {
       "id": "rss-b0b5e796b1bb",
-      "k": "金融時報揭露中國非法輝達晶片交易與科技業錯綜複雜",
-      "t": "金融時報揭露中國非法輝達晶片交易與科技業錯綜複雜關係",
+      "k": "中國非法獲輝達晶片引科技關係疑雲",
+      "t": "中國非法獲輝達晶片引科技關係疑雲",
       "d": "2026-12-30"
     },
     {
       "id": "rss-5fc3da2d83b6",
-      "k": "20261230財經重點整理台股V轉漲301點收",
-      "t": "2026-12-30 財經重點整理：台股V轉漲301點收復39K、日經破6.1萬、Google產量傳追平輝達",
+      "k": "台股V轉漲301點收復39K",
+      "t": "台股V轉漲301點收復39K",
+      "d": "2026-12-30"
+    },
+    {
+      "id": "rss-fb3a022cbce4",
+      "k": "看好台積電還會漲外媒曝現在是絕佳進場時機原因",
+      "t": "看好台積電還會漲！外媒曝現在是「絕佳進場時機」原因",
+      "d": "2026-12-30"
+    },
+    {
+      "id": "rss-e4a7a1cef16a",
+      "k": "鉅亨買基金調查出爐86認同AI續領2027年投資",
+      "t": "鉅亨買基金調查出爐！ 86%認同AI續領2027年投資 看好美、台科技股表現",
+      "d": "2026-12-30"
+    },
+    {
+      "id": "rss-3026eb01fa52",
+      "k": "Meta首席AI官驚人預言曝29歲天才嗆人類太愚",
+      "t": "Meta首席AI官驚人預言曝！29歲天才嗆「人類太愚蠢」 未來AI取代工作、科技巨頭掏空全球",
       "d": "2026-12-30"
     },
     {
@@ -5388,6 +5409,12 @@
       "id": "rss-f647aed3b590",
       "k": "川普伊朗戰爭與AI2026影響分析",
       "t": "川普伊朗戰爭與AI2026影響分析",
+      "d": "2026-12-29"
+    },
+    {
+      "id": "rss-4a600d6adf55",
+      "k": "記憶體要降價了中國DRAM龍頭獲美軍方除名美光還",
+      "t": "記憶體要降價了？中國DRAM龍頭獲美軍方除名 美光還握有兩張王牌",
       "d": "2026-12-29"
     },
     {
