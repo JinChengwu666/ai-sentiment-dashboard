@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 05:43",
+  "updated_at": "2026-12-31 06:24",
   "range": {
     "start": "2026/12/27",
     "end": "2026/12/31"
@@ -120,6 +120,23 @@
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "專家意見未經證實且無實質產業衝擊"
+    },
+    {
+      "id": "rss-7d1111fa46dd",
+      "date": "2026-12-30",
+      "time": "16:46",
+      "added_at": "2026-12-31 06:24",
+      "title": "美股期貨上揚外資回流台股搶跑",
+      "summary": "美股期貨齊揚、外資假期結束！台股搶跑法說行情，封關前補漲劇本曝光",
+      "rationale": "外資假期結束屬市場慣性反應，無AI產業實質影響",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ONWM4Y09YUUMtQ1NXZjA3UU84Q0lpTjFBYXdYejQyVWtBXzVNcVpsQnVhelBBR3FkSm15dlFlQ2loMTZkXzRVcy16cWdIS0U?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "重複報導"
     },
     {
       "id": "rss-b409d9b983d1",
@@ -1463,23 +1480,6 @@
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "懸念推測，無實質事實"
-    },
-    {
-      "id": "rss-5595a59ec852",
-      "date": "2026-12-29",
-      "time": "19:20",
-      "added_at": "2026-12-30 07:34",
-      "title": "銀行2027年重視AI安全防機器人入侵",
-      "summary": "2027年各國銀行第一要務是它！發展AI改善效率同時，還得砸大錢防機器人入侵竊取機密| 李靖棠| 新聞",
-      "rationale": "銀行推動AI安全投資，反映產業對AI防護需求上升，利多AI安全相關技術發展",
-      "category": "財報與資金流",
-      "score": 0.6,
-      "companies": [],
-      "source": "風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBhNU9yaHNWV2xaQUlfMkR4dlNzRHk2QTdhejJxMElrSXNvNV9FSUJrZGFhT0gwcTkwd0twVWdWQW9tRmc2N3BleUN5UVA3Zw?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "銀行AI安全防入侵具實質衝擊"
     },
     {
       "id": "rss-67bad599fef6",
@@ -3733,18 +3733,18 @@
   },
   "market": {
     "gold": {
-      "value": 3532.4,
+      "value": 3537.0,
       "unit": "美元／盎司",
-      "change7d": -2.38,
+      "change7d": -2.26,
       "series": [
         3618.6,
         3646.7,
         3603.1,
         3564.2,
-        3532.4
+        3537.0
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-31 05:02（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-31 06:24（台北時間）。"
     },
     "fx": {
       "value": 33.043,
@@ -3758,7 +3758,7 @@
         33.043
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-31 05:02（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-31 06:24（台北時間）。"
     }
   },
   "sectors": [
@@ -3810,7 +3810,7 @@
     "輝達抽成跌破生死線，雲端算力成本壓力持續",
     "86%鉅亨看好AI領航，反映市場對AI長期信心仍強"
   ],
-  "market_updated_at": "2026-12-31 05:02",
+  "market_updated_at": "2026-12-31 06:24",
   "overview_updated_at": "2026-12-31 05:45",
   "morning_report": {
     "date": "2026-12-30",
@@ -3907,7 +3907,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-31 05:02",
+    "updated_at": "2026-12-31 06:24",
     "date": "2026-12-30",
     "prev_days": 5,
     "history": [
@@ -4395,9 +4395,9 @@
     "verdict": "資金由金融保險、數位雲端、電機流出，轉向電子零組件、資訊服務、航運；電子零組件成交占比升至 23.34%，較前5日平均增加 3.46 個百分點。",
     "source_label": "證交所類股成交量值（12/30 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-31 05:02",
+  "sector_rotation_updated_at": "2026-12-31 06:24",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-31 05:02",
+    "updated_at": "2026-12-31 06:24",
     "source_label": "12/30 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4522,7 +4522,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-31 05:02",
+  "tw_turnover_updated_at": "2026-12-31 06:24",
   "seen_events": [
     {
       "id": "rss-ptt-255b86576bc8",
@@ -5062,6 +5062,12 @@
       "id": "rss-b409d9b983d1",
       "k": "台股因AI資安危機下跌",
       "t": "台股因AI資安危機下跌",
+      "d": "2026-12-30"
+    },
+    {
+      "id": "rss-7d1111fa46dd",
+      "k": "美股期貨齊揚外資假期結束台股搶跑法說行情封關前補",
+      "t": "美股期貨齊揚、外資假期結束！台股搶跑法說行情，封關前補漲劇本曝光",
       "d": "2026-12-30"
     },
     {
