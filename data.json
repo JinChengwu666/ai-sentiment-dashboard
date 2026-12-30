@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 09:30",
+  "updated_at": "2026-12-30 10:24",
   "range": {
     "start": "2026/12/26",
     "end": "2026/12/30"
@@ -15,20 +15,56 @@
   },
   "events": [
     {
+      "id": "rss-950d50729d76",
+      "date": "2026-12-30",
+      "time": "10:02",
+      "added_at": "2026-12-30 10:24",
+      "title": "台積電傳先進製程漲價毛利率受關注",
+      "summary": "台積電(2330)傳先進製程漲價，毛利率能否跟上獲利想像？-黃勢週期經濟學",
+      "rationale": "漲價傳聞未經證實，影響尚不明確",
+      "category": "財報與資金流",
+      "score": 0.1,
+      "companies": [
+        "台積電"
+      ],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU29JME56RWtnRWNBYV83dHBJR1hIYUY4RF81bWFBOXRkcmFCRlI4QnIyNkpVMEFzTWhPb0ZpZUZuZzJGLXRteklCWjdBRTIxekR6ZFhpeE8xNjVJbVNMQkVEcXRvZFRZQS1mV21sYWtweVpXeks3OGRtNkQtSEhWQkJYT3NaVjA?oc=5",
+      "judged_by": "model"
+    },
+    {
+      "id": "rss-ptt-026c36dc70fb",
+      "date": "2026-12-30",
+      "time": "08:08",
+      "added_at": "2026-12-30 10:24",
+      "title": "Google證實Gemini模型遭駭",
+      "summary": "Google證實耶誕節遭駭 兩款Gemini模型程",
+      "rationale": "軍用或商業系統遭駭，升高安全與政治壓力",
+      "category": "財報與資金流",
+      "score": -0.5,
+      "companies": [
+        "Google"
+      ],
+      "source": "PTT股票板",
+      "url": "https://www.pttweb.cc/bbs/Stock/M.1798589312.A.67D",
+      "ptt_push": "79",
+      "judged_by": "model"
+    },
+    {
       "id": "rss-26ff1b6be95a",
       "date": "2026-12-30",
       "time": "09:10",
       "added_at": "2026-12-30 09:29",
-      "title": "台股開盤震盪！開低至38718點 台積電跌5元報2135元 | 股匯投資 | 財經",
+      "title": "台積電股價下跌台股開盤震盪",
       "summary": "台股開盤震盪！開低至38718點 台積電跌5元報2135元 | 股匯投資 | 財經",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "rationale": "股價重挫反映市場利空情緒",
       "category": "財報與資金流",
-      "score": 0.7,
+      "score": -0.8,
       "companies": [
         "台積電"
       ],
       "source": "NOWnews今日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1CWFZNR1VmeGc4Z1FnY1dncEFHX0dhMnpmdVMxVThWSmVrZFpLcThrbG1jUHRMQ1F6R1dOdnZQSlVlSl9jN0VOUzBSYUg?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1CWFZNR1VmeGc4Z1FnY1dncEFHX0dhMnpmdVMxVThWSmVrZFpLcThrbG1jUHRMQ1F6R1dOdnZQSlVlSl9jN0VOUzBSYUg?oc=5",
+      "judged_by": "model"
     },
     {
       "id": "rss-ptt-9c3aaeefbb3d",
@@ -2248,21 +2284,6 @@
       "judged_by": "model"
     },
     {
-      "id": "rss-c075379732ad",
-      "date": "2026-12-28",
-      "time": "08:35",
-      "added_at": "2026-12-28 16:58",
-      "title": "2027 AI投資轉折點與資本缺口",
-      "summary": "2027 AI 投資轉折點：資本支出缺口、ASIC 崛起與臺股散熱網通佈局策略",
-      "rationale": "揭示AI投資關鍵轉折點與技術趨勢，具戰略前瞻意義，利多產業發展",
-      "category": "AI 資料中心建設",
-      "score": 1.2,
-      "companies": [],
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4weFJPSGtEVUdPS1VXZnlrWVF4c2g4NlExTXRmajU4RDFBMEx4ak5XeTNqSlRpQ01aUW5MVnBCU3JHZGs0SXN5bDk3U3JLWVRqWGc1T19VWW1kYkd0SHfSAWNBVV95cUxQakl1VlFwcHpCNjZ5VFJHR2JhREhkX3hFMXNxb3RrNldsWFRFakhZaGZiM3puN3VGMzBTbzAtUG81TS10aFUyVlRudE43QXhCVFllbGJ5MUdyengwdDJpb3RhdTA?oc=5",
-      "judged_by": "model"
-    },
-    {
       "id": "rss-ptt-b1e005817c58",
       "date": "2026-12-28",
       "time": "14:45",
@@ -2818,22 +2839,6 @@
       ],
       "source": "工商時報",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uRnRscnlidWJhNzJOWWU1RnprRjAxZGZBUXoyaTVENFFGUXM4VGtwdjlaeHlJbEMwalc3UGJNU2EzMnFHWDlPMFlGTHNnYkc2S0Z5ZkV2SmFqNlhzYkkw?oc=5",
-      "judged_by": "model"
-    },
-    {
-      "id": "rss-ptt-c444894ab5b3",
-      "date": "2026-12-27",
-      "time": "13:34",
-      "added_at": "2026-12-28 00:44",
-      "title": "專家嘲諷AI投資失敗建議開雞排店",
-      "summary": "噴1.1萬點才能救哲哲！專家曝史詩級軋空劇本：直接開一間雞排店比較快",
-      "rationale": "新聞內容荒謬未經證實，將AI投資與雞排店連結，屬誇大誤導，反映市場信心崩塌。",
-      "category": "財報與資金流",
-      "score": -1.5,
-      "companies": [],
-      "source": "三立新聞網",
-      "url": "https://www.setn.com/ampnews/1962001",
-      "ptt_push": "8",
       "judged_by": "model"
     },
     {
@@ -4107,8 +4112,20 @@
     },
     {
       "id": "rss-ptt-9c3aaeefbb3d",
-      "k": "美晶片法將上路經長龔明鑫影響中性廠商成本恐增加",
-      "t": "美晶片法將上路 經長龔明鑫：影響「中性」、廠商成本恐增加",
+      "k": "美晶片法上路廠商成本上升",
+      "t": "美晶片法上路 廠商成本上升",
+      "d": "2026-12-30"
+    },
+    {
+      "id": "rss-950d50729d76",
+      "k": "台積電2330傳先進製程漲價毛利率能否跟上獲利想",
+      "t": "台積電(2330)傳先進製程漲價，毛利率能否跟上獲利想像？-黃勢週期經濟學",
+      "d": "2026-12-30"
+    },
+    {
+      "id": "rss-ptt-026c36dc70fb",
+      "k": "Google證實耶誕節遭駭兩款Gemini模型程",
+      "t": "Google證實耶誕節遭駭 兩款Gemini模型程",
       "d": "2026-12-30"
     },
     {
