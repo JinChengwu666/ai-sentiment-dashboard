@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 04:17",
+  "updated_at": "2026-12-31 05:02",
   "range": {
     "start": "2026/12/27",
     "end": "2026/12/31"
@@ -15,6 +15,42 @@
   },
   "events": [
     {
+      "id": "rss-d2c1cc39d661",
+      "date": "2026-12-31",
+      "time": "04:20",
+      "added_at": "2026-12-31 05:02",
+      "title": "美光爭取南非AI合作",
+      "summary": "瞄準南非AI研發潛力 美光學重鎮羅徹斯特爭取跨國合作 商傳媒",
+      "rationale": "跨國AI合作潛力，但未明確影響台股供應鏈，未經證實。",
+      "category": "其他",
+      "score": 0.1,
+      "companies": [
+        "美光"
+      ],
+      "source": "SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQVkFCWm5hNml4eUoyMzk2cnY2Z0lYX3U4TW9mMDQ1N1BFbk9oeE10dVlBV29mRENBUFFJcDZEQUo0SDZHWVZmWHlYN2ctVlNvNWNhdzZ3WHZiMGRoWWtva2xmSG1TQkhvS0dOeDBXZXFndC1MR0gyQmxuVjIzaFVWblQ5ZWJiRDlnclhuTHViN1VrRWNmVEJmOUtIdUxvWThRVG5lMVIxc05BTEF5OVN6bjZ1dUpBT0NlYU5JbElZeFZDdHB2T2lmalpVRmppbndiMFZjYjA1WmVBb1JSaS1BaVJaWGNHSFo1V0ctRHlQZWNCa2NUeDV2RmxtcXV2S1N0U2Y0QmRMWnBTQWNjOFhLT0VCOW44TUhCb1dWWkhzazA0NHFrVkIwUFJkV1EzYjd6MGJLSjBtT3lpSE5aaHUtdGUyeVI2amFlR2N6bkNtUWtkRWMtazZMbEpoSXhDUHlsNFNXRnRSWHA5aDRRSVNURF8wNTdmZFpDb3BEcGJFZlJHN2lBaXFnR0docw?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "重複報導"
+    },
+    {
+      "id": "rss-e89b2089bef4",
+      "date": "2026-12-31",
+      "time": "03:10",
+      "added_at": "2026-12-31 05:02",
+      "title": "美股升息預期壓台股",
+      "summary": "[新聞] 美股盤中／標普、那指翻黑明年1月升息- 看板 Stock",
+      "rationale": "升息壓縮AI企業融資，利空台股資金成本",
+      "category": "各國金融體系",
+      "score": -0.8,
+      "companies": [],
+      "source": "ptt.cc",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9WVVluM0luMjA5WXFEZ0NSZS1MMDJmc0lnejZkNENnZ0FRLTl0TUFFcy1IcWlqeWFuNkVoMUs4OVhTUEg3bjhqUHJDU2lYUzVBVnR0bmZxN1ZZenJ1QUNUTXZn?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "影響AI供應鏈資金環境"
+    },
+    {
       "id": "rss-b8c57a80f45b",
       "date": "2026-12-31",
       "time": "03:25",
@@ -27,23 +63,6 @@
       "companies": [],
       "source": "鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5ckxLbC02Mm1tZmpGdmJRcURmWVcxSEF0eVpQSjYwTVZRaThiMVhaeEhzekV1djJLWFhKOXdwenpVcHBQQnpETDJIcmFIR3c?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "未經證實"
-    },
-    {
-      "id": "rss-be4f4b7cf6b0",
-      "date": "2026-12-31",
-      "time": "03:00",
-      "added_at": "2026-12-31 03:29",
-      "title": "AI投資聚焦三大瓶頸與兩大風險",
-      "summary": "AI投資聚焦三大瓶頸與兩大風險- 日報",
-      "rationale": "未經證實，僅為投資焦點分析，無實質產業衝擊",
-      "category": "財報與資金流",
-      "score": 0.0,
-      "companies": [],
-      "source": "工商時報",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kdGxSVm5qVEpnWHlZT0hZUzRSYy1UYnJBZWZCTlFWaHgtOEhwYU1MZnJLUWh0Zmo2R043LVJaZl9YSEtLeTZDQlRTZm1sQzFCRF90bEtEbzF6TkVWQmhz?oc=5",
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "未經證實"
@@ -101,6 +120,23 @@
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "專家意見未經證實且無實質產業衝擊"
+    },
+    {
+      "id": "rss-b409d9b983d1",
+      "date": "2026-12-30",
+      "time": "10:22",
+      "added_at": "2026-12-31 05:02",
+      "title": "台股因AI資安危機下跌",
+      "summary": "〈台股開盤〉地緣政治+AI資安危機攪局 台股開盤下跌逾400點失守月線",
+      "rationale": "AI資安危機引發市場恐慌，導致台股重挫",
+      "category": "重大政治人物與政策",
+      "score": -1.0,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WZFQ1MDNMNjFFZkMyQzZvTzNVeUE4bUVTTEJ0bFFrVlhKRS1rU0VjUmUtblZxdGEtUlZvUUJfV3laZlpDN0dxZ01lVktkR0E?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "實質衝擊台股表現"
     },
     {
       "id": "rss-39e65a6e2a38",
@@ -1576,23 +1612,6 @@
       "shadow_reason": "與台股無關"
     },
     {
-      "id": "rss-6b4cddfd9330",
-      "date": "2026-12-29",
-      "time": "12:24",
-      "added_at": "2026-12-30 00:00",
-      "title": "上海目標2028年AI產業規模超8500億人幣",
-      "summary": "《大陸經濟》上海強攻智能經濟 目標2028年AI產業規模逾8500億人幣",
-      "rationale": "重大政策支持AI產業發展，具備強烈利多效果",
-      "category": "其他",
-      "score": 1.2,
-      "companies": [],
-      "source": "富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSWd0eVFJWGxpb0VrOWRxdmlPLTA2eFl5NlZOVUFyRnI5RUlTQ1FMZHVXV3RxOHZpTmFjdUd5aG1DRnNNcWc1M3NVamFHSGVRM1VhMkVRdUg2ekNOVWwwSER2OFlpNkdGdnkyeFFFQ1VjbUlxMV85QVhEVlZ4STZLVjRaN2JMTFA2?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "與台股無關的外區AI發展"
-    },
-    {
       "id": "rss-c5c2c0bf2023",
       "date": "2026-12-29",
       "time": "09:11",
@@ -2813,24 +2832,6 @@
       "shadow_reason": "外匯走勢與台股無直接關聯"
     },
     {
-      "id": "rss-ptt-d5dc3a4b86f4",
-      "date": "2026-12-28",
-      "time": "23:48",
-      "added_at": "2026-12-29 00:21",
-      "title": "中國銀企直連遭AI駭客入侵數百萬遭盜",
-      "summary": "今年9月底以來，駭客借助AI密集攻擊全球金融系統，如今中國也首度傳出災情。財新網報導，有50多家第三方支付機構的銀企直連業務端口結算帳戶遭駭客藉AI工具入侵，個別企業被盜劃資金達人民幣數百萬元，最近一波攻擊發生在12月24日夜間。. 財新網引述支付行業人士說法指出，遭駭銀企直連業",
-      "rationale": "AI駭客攻擊金融系統，威脅支付安全，未經證實但影響產業基礎設施",
-      "category": "財報與資金流",
-      "score": -0.8,
-      "companies": [],
-      "source": "聯合新聞網",
-      "url": "https://udn.com/news/story/7333/9965835",
-      "ptt_push": "11",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "AI駭客入侵金融系統"
-    },
-    {
       "id": "rss-ff1aaaa395b2",
       "date": "2026-12-28",
       "time": "23:15",
@@ -3732,32 +3733,32 @@
   },
   "market": {
     "gold": {
-      "value": 3539.8,
+      "value": 3532.4,
       "unit": "美元／盎司",
-      "change7d": -2.18,
+      "change7d": -2.38,
       "series": [
         3618.6,
         3646.7,
         3603.1,
         3564.2,
-        3539.8
+        3532.4
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-31 03:29（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-31 05:02（台北時間）。"
     },
     "fx": {
-      "value": 33.048,
+      "value": 33.043,
       "unit": "新台幣／美元",
-      "change7d": -0.09,
+      "change7d": -0.11,
       "series": [
         33.078,
         33.054,
         32.985,
         33.061,
-        33.048
+        33.043
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-31 03:29（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-31 05:02（台北時間）。"
     }
   },
   "sectors": [
@@ -3809,7 +3810,7 @@
     "輝達雲端租賃價格跌破生死線，反映市場競爭加劇與成本壓力",
     "台股ETF人氣上升，顯示長期資金持續關注台灣科技產業"
   ],
-  "market_updated_at": "2026-12-31 03:29",
+  "market_updated_at": "2026-12-31 05:02",
   "overview_updated_at": "2026-12-31 04:21",
   "morning_report": {
     "date": "2026-12-30",
@@ -3906,7 +3907,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-31 03:29",
+    "updated_at": "2026-12-31 05:02",
     "date": "2026-12-30",
     "prev_days": 5,
     "history": [
@@ -4394,9 +4395,9 @@
     "verdict": "資金由金融保險、數位雲端、電機流出，轉向電子零組件、資訊服務、航運；電子零組件成交占比升至 23.34%，較前5日平均增加 3.46 個百分點。",
     "source_label": "證交所類股成交量值（12/30 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-31 03:29",
+  "sector_rotation_updated_at": "2026-12-31 05:02",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-31 03:29",
+    "updated_at": "2026-12-31 05:02",
     "source_label": "12/30 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4521,7 +4522,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-31 03:29",
+  "tw_turnover_updated_at": "2026-12-31 05:02",
   "seen_events": [
     {
       "id": "rss-ptt-255b86576bc8",
@@ -4555,8 +4556,20 @@
     },
     {
       "id": "rss-b8c57a80f45b",
-      "k": "升息1碼還不夠Fed會議紀要曝兩官員曾考慮升2碼",
-      "t": "升息1碼還不夠？Fed會議紀要曝兩官員曾考慮升2碼 四大重點一次看",
+      "k": "Fed考慮升息2碼影響全球資金",
+      "t": "Fed考慮升息2碼影響全球資金",
+      "d": "2026-12-31"
+    },
+    {
+      "id": "rss-d2c1cc39d661",
+      "k": "瞄準南非AI研發潛力美光學重鎮羅徹斯特爭取跨國合",
+      "t": "瞄準南非AI研發潛力 美光學重鎮羅徹斯特爭取跨國合作 - 商傳媒",
+      "d": "2026-12-31"
+    },
+    {
+      "id": "rss-e89b2089bef4",
+      "k": "新聞美股盤中標普那指翻黑明年1月升息看板Stoc",
+      "t": "[新聞] 美股盤中／標普、那指翻黑明年1月升息- 看板 Stock",
       "d": "2026-12-31"
     },
     {
@@ -5043,6 +5056,12 @@
       "id": "rss-63f429be6964",
       "k": "美國商務部長點名電力投資商機2027年台股電力五",
       "t": "美國商務部長點名電力投資商機 2027年台股電力五雄出列 中興電合理價上看這裡",
+      "d": "2026-12-30"
+    },
+    {
+      "id": "rss-b409d9b983d1",
+      "k": "台股開盤地緣政治AI資安危機攪局台股開盤下跌逾4",
+      "t": "〈台股開盤〉地緣政治+AI資安危機攪局 台股開盤下跌逾400點失守月線",
       "d": "2026-12-30"
     },
     {
