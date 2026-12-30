@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 21:41",
+  "updated_at": "2026-12-30 22:33",
   "range": {
     "start": "2026/12/26",
     "end": "2026/12/30"
@@ -14,6 +14,80 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-1c747b39ed5f",
+      "date": "2026-12-30",
+      "time": "22:24",
+      "added_at": "2026-12-30 22:32",
+      "title": "台海若開戰美GDP恐減6.6%影響科技股",
+      "summary": "2330 台積電 - 台海若開戰全球市場會怎樣？分析師示警：美GDP恐減6.6% 還不只科技股遭殃- 股市爆料同學會",
+      "rationale": "軍用需求曝光升高出口管制與政治壓力，屬利空，未經證實。",
+      "category": "統計數據",
+      "score": -2.0,
+      "companies": [
+        "台積電"
+      ],
+      "source": "CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5WSkJCaUJ3ZlVWYU94cE45WU95bGJydmdXWjRMR2JaLTRLWHFKY0pyalNtbFFLYlBYckVoWTc3cjRnbllVNFJSZWNPSUJOVkh3MHBKZEl4X3U?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "台海開戰涉及科技供應鏈政治風險"
+    },
+    {
+      "id": "rss-2fbca8109083",
+      "date": "2026-12-30",
+      "time": "11:34",
+      "added_at": "2026-12-30 22:31",
+      "title": "ABF載板南電跌逾5%網喊回歸紙板",
+      "summary": "【Hot台股】ABF載板一日行情？南電一度跌逾5% 網喊「載板回歸紙板」 分析師：不急著進場",
+      "rationale": "股價重挫反映市場對載板需求疑慮，屬利空",
+      "category": "財報與資金流",
+      "score": -0.5,
+      "companies": [
+        "南電"
+      ],
+      "source": "Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMilwRBVV95cUxQeWZVZU43Wk5HeVJBXzlZX29wUEhZbTVDSzgxT01OQnNvWjlOTzJyRlR4bW9CWFF5QzVvNDNncG9UZHducUdXOVRkLVRuN0pha0d0NUJRT29TeEIzNG1SNkRzQl9UcTg2LWp1R2E4QzlHSHRWWm1lUVRmNVhoRnZjMXdzb2tnR3RfTEh2Q25PYUJfOVg0RGx1Wnd5QzhqZmU3WDN0bFFxU1ZPYTJaRFVVTWR6SE5fQnVlMkhzU2pWTy1lYlM0RmltRndMOGJXRGdBSXRyZzdKUEZmRmtDVWozNG5XZHdHdUwyMUJfUXpLZF9RamtxUVZhbUNTTHluUFotcUkwRlVXZk5vRFlzZzVGeVFxSDRBcWRFWFZhRnY5UTR0b3lWcDRRZWRGUWU4dEtvNVhyQ1JMSDB6cGR6WGFjQ0NZTGFwS3NoMnlYV0c3eHhyS3oxZjBJN18yaHgwekJiTWtBdkZadklDalY1d21vX1NLbnN0VlpXRVFiREZ2eUVUeVpPQ3lrTnBzVzZnS2RJMGNPX3BrZllWWWJKVUtJV0VQWjFIQW1fQ2NlYkVLYkJUaG5Tb0huMnc1Z3hFcHhRUTM3Mk5ka0YtWVZrdl9RdnZoMEpQOXVZSWRtbktyeEt6cmQxWlRHVkZYSWNTSVNfLVpqWTlSYWp2SE1Pd1lId1d0QVEwbzN1ejVUZG1pMHotSm0waUtB?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "具體股價動能影響供應鏈信心"
+    },
+    {
+      "id": "rss-1abb64c811f7",
+      "date": "2026-12-30",
+      "time": "14:44",
+      "added_at": "2026-12-30 22:31",
+      "title": "0050台股ETF人氣激增213萬人",
+      "summary": "【2026台股ETF總體檢】人氣王TOP 10出爐！0050激增213萬多人穩坐冠軍",
+      "rationale": "ETF換股配息，與AI產業無實質衝擊",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "元大台灣50"
+      ],
+      "source": "Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNclJ1X1ZSRnFBNTFWN2VDTUlkOExwSWkxNzA5Y2h4OGk4M1lKUjlRZkNFcjZkWExrd05Zd1k0bUdYTEQ4ZE4yZU51T3VFMlJ6UUtXSF9YOENqajMtUnRfdlhIWUdvMmczZmNjRFdfM3hCVWdKYy1TNkpyOGJtT29URTVzaHdld0tCUVc3WnpCbUh2azg5N0kxVWM0cUJvOGgyeDFjQnFNdWJpNV9sU0NmMXFodFdQWHJkU01yanpzRzl5Xy1QY0paSEhWUzFhTEJ3QjR3ZFpxN3FzMFozd3Q1YkZha281dGt2WjQ0R282U0wxUzNiazd2SUtOWGIwSUZsTjBna3YwaHFVQ04yd0xfbHpXbDUxLUFPek5fT0EwMG84bUM2WktrX1FieTJtSGNaX09nYVZsMDl6QWFvdGxxUUVkRmpnLTBzeUtiUFdSdkZGcldXb29aRktBeURubUE2ZWQ0NW1mN254aURxcHRJMFRHMkRzclcyZ1pvdmlR?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "重複報導"
+    },
+    {
+      "id": "rss-da3d254db6bf",
+      "date": "2026-12-30",
+      "time": "14:07",
+      "added_at": "2026-12-30 22:31",
+      "title": "28家機構最愛台股卻怕AI熄火",
+      "summary": "2027年投資風向揭曉！28家機構最愛美股、台股 卻也最怕AI熄火",
+      "rationale": "機構投資風向反映AI持續性需求，屬利多",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [],
+      "source": "Newtalk新聞",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPQ0lOZlNKU2I3XzUtQ3pVOUJMSFA1c1FSUDhGQ1VpX1cyeXE3R1p5ZlRnUU1GdUhmU09TMVNtdGlYbDJPNXgyeHAxRlg0ME1CM3pIWEI1YmlYMGc?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "機構對AI持續性表達關注"
+    },
     {
       "id": "rss-07e9fab3c252",
       "date": "2026-12-30",
@@ -55,23 +129,6 @@
       "shadow_reason": "具體個股資金動向反映市場信心受挫"
     },
     {
-      "id": "rss-2871d0243540",
-      "date": "2026-12-30",
-      "time": "20:10",
-      "added_at": "2026-12-30 21:33",
-      "title": "台股基金12月急殺14.26% 全年仍漲逾2成",
-      "summary": "迎戰2027年CES展與財報周！台股基金12月急殺14.26% 全年仍漲逾2成稱霸全球",
-      "rationale": "基金波動屬市場情緒，無直接影響AI產業或供應鏈實質變化",
-      "category": "財報與資金流",
-      "score": 0.0,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXYTNZUGNDRFUyR2FPNDlmeDFvVU9rcEt6OFoyQ1JYWVRHT2N6czlwdzA5SzdvVi1yQ2kyZEhLZ2ZFRWFGQmNmRVdNLTUzMWc?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "重複報導"
-    },
-    {
       "id": "rss-6d378602f7fa",
       "date": "2026-12-30",
       "time": "19:50",
@@ -104,6 +161,23 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "資金壓力影響AI機房穩定營運"
+    },
+    {
+      "id": "rss-2871d0243540",
+      "date": "2026-12-30",
+      "time": "20:10",
+      "added_at": "2026-12-30 21:33",
+      "title": "台股基金12月急殺14.26% 全年仍漲逾2成",
+      "summary": "迎戰2027年CES展與財報周！台股基金12月急殺14.26% 全年仍漲逾2成稱霸全球",
+      "rationale": "基金波動屬市場情緒，無直接影響AI產業或供應鏈實質變化",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXYTNZUGNDRFUyR2FPNDlmeDFvVU9rcEt6OFoyQ1JYWVRHT2N6czlwdzA5SzdvVi1yQ2kyZEhLZ2ZFRWFGQmNmRVdNLTUzMWc?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "重複報導"
     },
     {
       "id": "rss-e90f1cdf9165",
@@ -733,24 +807,6 @@
       "shadow_reason": "重複報導"
     },
     {
-      "id": "rss-ptt-32237ea65f9e",
-      "date": "2026-12-30",
-      "time": "11:45",
-      "added_at": "2026-12-30 12:23",
-      "title": "資安族群逆風漲停 資安股全面噴出",
-      "summary": "台股30日早盤氣氛低迷。受到昨夜美股科技股走跌、費半指數重挫影響，加權指數開低後一度下殺逾 400 點，電子權值股普遍承壓。然而，資安族群無視大盤下挫而逆風漲停，資安族群全面噴出。. 中華資安（7765）、安碁資訊（6690）、資通（2471）、敦陽科（2480）、",
-      "rationale": "資安股逆風漲停，反映市場對安全需求上升，具實質產業影響。",
-      "category": "財報與資金流",
-      "score": 0.1,
-      "companies": [],
-      "source": "聯合新聞網",
-      "url": "https://udn.com/news/story/7251/9970296",
-      "ptt_push": "19",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "資安需求上升，與AI系統安全相關"
-    },
-    {
       "id": "rss-87986059d026",
       "date": "2026-12-30",
       "time": "11:56",
@@ -1007,23 +1063,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "具名大咖言論具實質影響"
-    },
-    {
-      "id": "rss-b5e3600777f5",
-      "date": "2026-12-29",
-      "time": "11:04",
-      "added_at": "2026-12-30 21:33",
-      "title": "記憶體晶片面臨獲利觸頂 韓國名家籲避開半導體股",
-      "summary": "記憶體晶片面臨獲利觸頂疑慮 韓國名家籲投資人避開半導體股 商傳媒",
-      "rationale": "記憶體獲利觸頂引發避險，反映AI供應鏈上游壓力，屬利空，未經證實。",
-      "category": "財報與資金流",
-      "score": -0.5,
-      "companies": [],
-      "source": "SUN MEDIA",
-      "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxPTjhST0RxaGtiQUJzVzF2OG1GS0d4aUFGRkx1SEgyVFFqQnFoRXB1YjZ3ZG16WDNZdGhYd3V3dU1ObUZsdHU4bWtRMjhJUnZYdm92RWhLdTJmdmYtZzNEd2hvbkhqcjZpSHBLQ0pIc2gycU9nQW81ZWliVFlVNUZQeTlQQnF4UDh5MVU1dGRhai1FUGl1TTJvMzA1T1lYTFFPQ21DeFpzYThlSWFXU1NKRGxoSDZsdUZIOElmanJnd09GamxSaTI3bmZfNTQ4S1lRZnlPQThhQmpzdzg1a2RkdWFlbmJHWWFaSXp2RVNDRFhLQktGMDB4VE9Cel9HNEN6ZTRmdHdDcm5JMWY5RTJDZm1uZ24zazJodzlhYjNaVkdIaW5CMVJxREVHeEpfVjBQR21RaW1KTzBUQ09FLThjZzFkVlo4ZF9rMFZwVzZ0VDlQTHd6eVhsT0xFakZtT1JvbklXMmdYcG96Z080c3hsMURndzRVWWVpY1VvcWhGa1pPM0FMX2MtZkhKbDEyTEpyRVdDdjlmVDViZldXN25UMWR6aXRDYlE?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "影響半導體供應鏈獲利與投資意願"
     },
     {
       "id": "rss-4a600d6adf55",
@@ -3587,26 +3626,6 @@
       "shadow_reason": "選股教學或甜甜價"
     },
     {
-      "id": "rss-ptt-97c5685604c4",
-      "date": "2026-12-26",
-      "time": "21:20",
-      "added_at": "2026-12-26 21:42",
-      "title": "台積電產能逼近97% 先進製程傳漲價",
-      "summary": "全球企業大舉擴建人工智慧（AI）資料中心，晶圓代工龍頭台積電也面臨產能吃緊。科技媒體《WCCFtech》引述產業報告指出，台積電整體產能利用率已飆升至約97%逼近滿載，不僅幾乎沒有空間消化臨時急單，更讓台積電握有絕對的定價主導權，市場傳出最快將從2027年第一季起調漲先進製程價格",
-      "rationale": "AI資料中心擴建推高產能需求，台積電掌握定價權，利多明顯，未經證實。",
-      "category": "AI 資料中心建設",
-      "score": 1.1,
-      "companies": [
-        "台積電"
-      ],
-      "source": "三立新聞網",
-      "url": "https://www.setn.com/news/1962106",
-      "ptt_push": "9",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "台積電產能緊張漲價"
-    },
-    {
       "id": "rss-758e325e5a9b",
       "date": "2026-12-26",
       "time": "19:30",
@@ -3680,23 +3699,6 @@
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "無具體對台股衝擊事實"
-    },
-    {
-      "id": "rss-ad2a858632ab",
-      "date": "2026-12-26",
-      "time": "06:05",
-      "added_at": "2026-12-26 06:18",
-      "title": "美AI政策生變台股恐慌殺盤",
-      "summary": "美AI政策生變！ 台股恐慌性殺盤近尾聲、鎖定國安基金護盤3族群",
-      "rationale": "美AI政策變動引台股恐慌性殺盤，反映市場對地緣風險的擔憂，未經證實",
-      "category": "各國金融體系",
-      "score": -1.5,
-      "companies": [],
-      "source": "ETtoday財經雲",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HZy1kTGVRT1Utbzk4czg2cEI0Z2Vpbjc2SGFzWkIzby1wSDgyWG9OVS1neHpfYjVsM3ZCSDBwdUNaMklZdTJFM09HNkhtZjVfaGfSAVBBVV95cUxQQ1ZRZnFfRGxSSDM2UFlLUHpUNEVna09nbGYyeGNad0pjX0lSZEJTQ2lMZWU3RVUxeW4xckVCUzBqWmR1OTZ3S1RCRi16elZFMQ?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "美政策變動引台股恐慌殺盤"
     },
     {
       "id": "rss-ptt-ed3e0a3a7ef2",
@@ -4824,32 +4826,56 @@
     },
     {
       "id": "rss-07e9fab3c252",
-      "k": "輝達再砸15億投資台灣今年增資累計48億經濟部再",
-      "t": "輝達再砸15億投資台灣！今年增資累計48億 經濟部再准鴻海、緯創擴張海外AI版圖",
+      "k": "輝達投資台灣增資48億擴張AI版圖",
+      "t": "輝達投資台灣 增資48億擴張AI版圖",
       "d": "2026-12-30"
     },
     {
       "id": "rss-20f66f655e2c",
-      "k": "規模才破2000億就遭外資狂砍00406A慘被倒",
-      "t": "規模才破2000億就遭外資狂砍！00406A慘被倒貨近20萬張 0050、00981A也遭提款",
+      "k": "00406A遭外資倒貨近20萬張",
+      "t": "00406A遭外資倒貨近20萬張",
       "d": "2026-12-30"
     },
     {
       "id": "rss-2871d0243540",
-      "k": "迎戰2027年CES展與財報周台股基金12月急殺",
-      "t": "迎戰2027年CES展與財報周！台股基金12月急殺14.26% 全年仍漲逾2成稱霸全球",
+      "k": "台股基金12月急殺1426全年仍漲逾2成",
+      "t": "台股基金12月急殺14.26% 全年仍漲逾2成",
       "d": "2026-12-30"
     },
     {
       "id": "rss-6d378602f7fa",
       "k": "2028年全球半導體恐迎冰河期",
-      "t": "2028年全球半導體恐迎「冰河期」？",
+      "t": "2028年全球半導體恐迎冰河期",
       "d": "2026-12-30"
     },
     {
       "id": "rss-a315aa81296f",
-      "k": "Riot德州AI機房573億美元過渡融資展延長期",
-      "t": "Riot德州AI機房5.73億美元過渡融資展延 長期資金仍待到位",
+      "k": "Riot德州AI機房融資展延長期資金待到位",
+      "t": "Riot德州AI機房融資展延 長期資金待到位",
+      "d": "2026-12-30"
+    },
+    {
+      "id": "rss-1c747b39ed5f",
+      "k": "2330台積電台海若開戰全球市場會怎樣分析師示警",
+      "t": "2330 台積電 - 台海若開戰全球市場會怎樣？分析師示警：美GDP恐減6.6% 還不只科技股遭殃- 股市爆料同學會",
+      "d": "2026-12-30"
+    },
+    {
+      "id": "rss-2fbca8109083",
+      "k": "Hot台股ABF載板一日行情南電一度跌逾5網喊載",
+      "t": "【Hot台股】ABF載板一日行情？南電一度跌逾5% 網喊「載板回歸紙板」 分析師：不急著進場",
+      "d": "2026-12-30"
+    },
+    {
+      "id": "rss-1abb64c811f7",
+      "k": "2026台股ETF總體檢人氣王TOP10出爐00",
+      "t": "【2026台股ETF總體檢】人氣王TOP 10出爐！0050激增213萬多人穩坐冠軍",
+      "d": "2026-12-30"
+    },
+    {
+      "id": "rss-da3d254db6bf",
+      "k": "2027年投資風向揭曉28家機構最愛美股台股卻也",
+      "t": "2027年投資風向揭曉！28家機構最愛美股、台股 卻也最怕AI熄火",
       "d": "2026-12-30"
     },
     {
