@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30 23:23",
+  "updated_at": "2026-12-31 00:22",
   "range": {
-    "start": "2026/12/26",
-    "end": "2026/12/30"
+    "start": "2026/12/27",
+    "end": "2026/12/31"
   },
   "headline": "輝達擴張與AI需求強勁，台股科技股受惠，但資出見頂與市場憂慮局部抑制。",
   "category_notes": {
@@ -15,23 +15,180 @@
   },
   "events": [
     {
-      "id": "rss-78b524e3ab75",
+      "id": "rss-ptt-7ec288c3e938",
       "date": "2026-12-30",
-      "time": "22:10",
-      "added_at": "2026-12-30 23:23",
-      "title": "貝瑞警告AI泡沫破滅資出見頂",
-      "summary": "《大賣空》貝瑞示警AI泡沫已破！資本支出恐一年內見頂、但輝達仍可能再創新高",
-      "rationale": "賣空機構警告AI資本支出見頂，反映市場對產業擴張的疑慮",
+      "time": "11:51",
+      "added_at": "2026-12-31 00:21",
+      "title": "甲骨文融資買OpenAI晶片擴產",
+      "summary": "根據科技新聞網站The Information引述兩名知情人士說法報導，甲骨文（Oracle）已安排向博通（Broadcom）借款多達157億美元，用於採購OpenAI自研的Jalapeño資料中心晶片。. 這是首度有融資安排，專門用於投入OpenAI的相關晶片採購。Jalape",
+      "rationale": "甲骨文大筆融資購入OpenAI晶片，反映AI晶片需求強勁，未經證實。",
       "category": "AI 資料中心建設",
-      "score": -0.5,
+      "score": 0.8,
       "companies": [
-        "輝達"
+        "輝達",
+        "OpenAI",
+        "甲骨文",
+        "博通"
       ],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE85Q1YyNXNxQ1lUcWgwTFhtTm50UEN6RXdxMEpFNDdEd1I4LW9FdDhLTjdBR1VFM2RWQjJfTWxxS18tZGtKM3NrMGlZVldvbEk?oc=5",
+      "source": "聯合新聞網",
+      "url": "https://money.udn.com/money/story/123398/9970502",
+      "ptt_push": "4",
       "judged_by": "model",
       "shadow_keep": true,
-      "shadow_reason": "具體市場評估影響投資決策"
+      "shadow_reason": "AI晶片採購擴大，影響供應鏈"
+    },
+    {
+      "id": "rss-ptt-3442b4d9a1a8",
+      "date": "2026-12-30",
+      "time": "17:51",
+      "added_at": "2026-12-31 00:21",
+      "title": "台股收復3萬9郭哲榮推薦潛力股",
+      "summary": "台股開低翻紅收復3萬9！郭哲榮曝明年大行情：12檔潛力股出列",
+      "rationale": "選股教學與市場預測，無實質產業衝擊",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [],
+      "source": "三立新聞網",
+      "url": "https://inews.setn.com/news/1964035",
+      "ptt_push": "28",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "選股教學，無實質產業影響"
+    },
+    {
+      "id": "rss-c8b3c203c1af",
+      "date": "2026-12-30",
+      "time": "19:00",
+      "added_at": "2026-12-31 00:20",
+      "title": "美智庫預測中國GDP僅0.5%",
+      "summary": "美智庫：中國今年GDP僅0.5% | GDP | 中國經濟| 世界銀行",
+      "rationale": "中國經濟數據下滑可能影響AI市場規模，屬負面預期",
+      "category": "統計數據",
+      "score": -0.5,
+      "companies": [
+        "台灣大"
+      ],
+      "source": "台灣大紀元",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZklaRTZCNjd4NzZJQ243dkd0TjE0OUVETzMyZW15WVpmelNBclNSeU5tN0IyUDNCbkZxV2syaktXS3lTS2lPd09VdTQyWnJmcXpkQXVUYmM3Tm12cXg0MUhPYVRwMkVtb2FJRVF4R3JOQ2d3QmI3dVd2WjBZOGRiLV9XcnU4UVRNWV8yMTNTVTNndWJEUm4xT1RhUzJaUVphRGszVkpCRDNxMHNYdjZ5SVg3SHo5SFByaEl3WGJ6WkM0cUw1Rm5SdlRYdDF0ZVQyVjdkdA?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "經濟數據影響全球AI市場需求"
+    },
+    {
+      "id": "rss-6157f8f3a5d6",
+      "date": "2026-12-30",
+      "time": "14:18",
+      "added_at": "2026-12-31 00:20",
+      "title": "外資買超，台股為何還在跌？揭開三大法人之外的隱形賣壓",
+      "summary": "外資買超，台股為何還在跌？揭開三大法人之外的隱形賣壓",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FZ05ucGl5bkRRWnZaVm9palRmMFJwaUtSeldHUzNqeEo3OGhIS2RYbVJMaXlSQ2J2ZnYzMmw3aUlCVHdnUVBPU0JtY1hHWG8?oc=5"
+    },
+    {
+      "id": "rss-e88e0565abde",
+      "date": "2026-12-30",
+      "time": "22:08",
+      "added_at": "2026-12-31 00:20",
+      "title": "莫德納疫苗報捷美股狂飆",
+      "summary": "【即時新聞】莫德納(MRNA)癌症疫苗報捷狂飆700%，地緣衝突與AI熱潮下的美股轉折",
+      "rationale": "疫苗成果與AI無直接關聯，屬醫療領域事件",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSXFFeVhIMHVfcV9DUi00TkE2M2RSMEJOZmtNaVBPempudmJSbThES3dEN1huWFFDZFJRUDJsRlp4cHJ6UzZDMHpRUnJhTHhNNEV1UGNIRENCVWhxT1QxaW9Xd21FWjYxRDlZUWJYVDBaX1ZPdmljWUFXMl9IRzVQbHdHbnZ0TUE5QWtfQ3A5d08?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "與AI供應鏈無實質關聯"
+    },
+    {
+      "id": "rss-164ea89efe07",
+      "date": "2026-12-30",
+      "time": "20:46",
+      "added_at": "2026-12-31 00:20",
+      "title": "NRG簽15年AI供電長約蓋電廠",
+      "summary": "NRG簽下15年AI供電長約 砸32億美元蓋德州燃氣電廠",
+      "rationale": "長期供電長約反映AI對能源需求大增，具實質衝擊",
+      "category": "AI 資料中心建設",
+      "score": 1.0,
+      "companies": [],
+      "source": "優分析 UAnalyze",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aZlNTNUVmQmctX3dIV2xCSFBTMWRvQUF4N3RmTGVYUWJqemF2U1h2dzg3eWdvTjBWMTFvcENEdHBuMmVoRGk2blZzdTFGV1k0RGRJMy1R?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "實際能源長約，影響AI供應鏈基礎設施"
+    },
+    {
+      "id": "rss-54d5505d7794",
+      "date": "2026-12-30",
+      "time": "22:29",
+      "added_at": "2026-12-31 00:20",
+      "title": "黑石押注AI資料中心簽長約",
+      "summary": "黑石押注AI資料中心 鎖定科技巨擘簽長約降風險",
+      "rationale": "黑石鎖定科技巨擘長約，顯示AI資料中心需求強勁",
+      "category": "AI 資料中心建設",
+      "score": 0.5,
+      "companies": [],
+      "source": "蕃新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DcDhZNlZKVW0xb1NzVVcwMGxaZGdSVzdSc05OVmg5UXNia2h6Y01Ba3p6dWl5QldwVFh1U21TRTNnNk9adlFUbWJZaWtkaHRCOVE?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "實際訂單與投資決策，影響供應鏈"
+    },
+    {
+      "id": "rss-adabc96a109c",
+      "date": "2026-12-30",
+      "time": "05:28",
+      "added_at": "2026-12-31 00:20",
+      "title": "AI疑慮美債走升美股收跌",
+      "summary": "AI疑慮與美債殖利率走升 美股主要指數全面收跌",
+      "rationale": "AI疑慮與美債走升導致美股全面收跌，反映資金流出",
+      "category": "各國金融體系",
+      "score": -0.5,
+      "companies": [],
+      "source": "民視財經網",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3QUJIZXVoLWZFLVBPV2Y0MUZRQ1FoV1JmajAwZXRqNmxJM0twdEwxUVhfSGxhV3p0aDk4YlhYX01NWTZiYkdQbHRMQ09QdW5SNWtiODVsNmlzcy16V2wxMjVPc1NUUQ?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "市場對AI前景擔憂，影響供應鏈信心"
+    },
+    {
+      "id": "rss-a2e68bb6a921",
+      "date": "2026-12-30",
+      "time": "05:34",
+      "added_at": "2026-12-31 00:20",
+      "title": "美股AI概念股承壓美債攀升",
+      "summary": "美股S&P與那指收黑！AI概念股承壓與美債殖利率攀升引發謹慎 | 民視新聞網",
+      "rationale": "AI概念股承壓，美債殖利率攀升引發市場謹慎",
+      "category": "各國金融體系",
+      "score": -0.5,
+      "companies": [],
+      "source": "LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DUFZVbjVpUW1PaHhJLUhLX0w0c00yOEpnTlotUl9Gc1Z1U0ZxWm8wR1czV3BPSHNxRFRUWWxpRnhwNkRQOFNLckZUY0RFMkNsYTBkMldR?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "市場情緒轉淡，影響AI股表現"
+    },
+    {
+      "id": "rss-5e05747e2d81",
+      "date": "2026-12-30",
+      "time": "22:49",
+      "added_at": "2026-12-31 00:20",
+      "title": "黃仁勳AI霸權引華府危機",
+      "summary": "華府爆水門案2.0？黃仁勳AI霸權掀危機",
+      "rationale": "黃仁勳具名發言觸及AI霸權與地緣政治，具實質影響",
+      "category": "重大政治人物與政策",
+      "score": 0.8,
+      "companies": [],
+      "source": "東森新聞",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Lc1VseEVObEl2RnNXRnhnVFkzNDVtTC1jQko5TFBEQW5xOU1aelphWk9zRFVlVGQtMWpJVjcxR005QzZOa2ZWZjQ5a3h0alZRYXlvNHBLNA?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "具名大咖發言具政策影響"
     },
     {
       "id": "rss-1438d5646ed0",
@@ -53,6 +210,23 @@
       "shadow_reason": "涉及實際出口管制風險，影響AI供應鏈"
     },
     {
+      "id": "rss-b647b0156194",
+      "date": "2026-12-30",
+      "time": "22:38",
+      "added_at": "2026-12-30 23:23",
+      "title": "AI股助攻美股開高",
+      "summary": "〈美股早盤〉聖誕行情還有戲？AI股回神助攻標普、那指開高 今晚緊盯Fed",
+      "rationale": "AI股表現強勁，反映市場對AI產業的資金流入與信心",
+      "category": "各國金融體系",
+      "score": 0.8,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5SblJMNnZrZ1JZcmlqWDdDdWtYSGtsbnVGWm5sOVl4Q29sakhFR3lsWG1IZ3ozZ1EwM3NpNms0VG5zdnNZZ25pV0xtZEp2QjQ?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "AI股實際走勢強勁，影響台股相關供應鏈"
+    },
+    {
       "id": "rss-ptt-1ec0c5dd6833",
       "date": "2026-12-30",
       "time": "22:57",
@@ -71,23 +245,6 @@
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "無名專家意見，無實質事實"
-    },
-    {
-      "id": "rss-b647b0156194",
-      "date": "2026-12-30",
-      "time": "22:38",
-      "added_at": "2026-12-30 23:23",
-      "title": "AI股助攻美股開高",
-      "summary": "〈美股早盤〉聖誕行情還有戲？AI股回神助攻標普、那指開高 今晚緊盯Fed",
-      "rationale": "AI股表現強勁，反映市場對AI產業的資金流入與信心",
-      "category": "各國金融體系",
-      "score": 0.8,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5SblJMNnZrZ1JZcmlqWDdDdWtYSGtsbnVGWm5sOVl4Q29sakhFR3lsWG1IZ3ozZ1EwM3NpNms0VG5zdnNZZ25pV0xtZEp2QjQ?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "AI股實際走勢強勁，影響台股相關供應鏈"
     },
     {
       "id": "rss-242eea1eff09",
@@ -3553,176 +3710,6 @@
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "無實質衝擊事實"
-    },
-    {
-      "id": "rss-4db76e5d3c09",
-      "date": "2026-12-26",
-      "time": "18:10",
-      "added_at": "2026-12-27 19:13",
-      "title": "外資預估2027AI資本支出達9250億美元",
-      "summary": "外資2027年展望！通膨壓力未退、美股多空分歧 AI資本支出飆至9250億美元",
-      "rationale": "AI資本支出大幅成長，顯示產業擴張意願強，利多產業發展與相關股價",
-      "category": "財報與資金流",
-      "score": 1.5,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE50UlBtdDdMLUQyR1VQLWRwSjRRN3ZzT0Fqc1hZVGVLXzZGdlQ2eXJLcHEyVXNhQWpBTUFfc1Jsck43OWpIVUprQlFBR292NkE?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "外匯走勢無台股連結"
-    },
-    {
-      "id": "rss-c59ac050e999",
-      "date": "2026-12-26",
-      "time": "18:32",
-      "added_at": "2026-12-27 13:51",
-      "title": "央行示警台灣AI廠商資金風險",
-      "summary": "3231 緯創 - 中央銀行示警，台灣12家主要AI廠商，含電子五哥，鴻海，聯發... - 股市爆料同學會",
-      "rationale": "央行示警資金風險，反映產業信用擴張壓力，屬利空，未經證實。",
-      "category": "財報與資金流",
-      "score": -1.0,
-      "companies": [
-        "鴻海",
-        "緯創"
-      ],
-      "source": "CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwbHJ1OExUVXJxNktLSEo1WmU4R1FIWFdPZ0ViZjRBNUlKV0hTTGpWdVRSZGZ0OTZ3RGNlbG1tWXJxVEM5bFBEeTlyMWk1UWVGZ0p0dGNBTnk?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "央行示警AI廠商資金風險"
-    },
-    {
-      "id": "rss-28594c87ed6b",
-      "date": "2026-12-26",
-      "time": "05:41",
-      "added_at": "2026-12-27 01:51",
-      "title": "鴻海廣達遭外資連續賣超",
-      "summary": "鴻海與廣達遭外資連續賣超，這波籌碼變化反映了什麼市場觀點?",
-      "rationale": "外資連續賣超反映市場對鴻海與廣達AI相關業務信心不足，屬利空",
-      "category": "財報與資金流",
-      "score": -1.0,
-      "companies": [
-        "鴻海",
-        "廣達"
-      ],
-      "source": "CMoney",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1zZVdjM2Z2NlJENmVkUGV1YmZuZERtNmZkTVhTR2p4X2ZnbHM2aU54OVFFX2JDSUxzaUhJRExXYU51TkVqR2VzaHR5NzBBR1ZkYnpYYWtXVzZDYWpiRno3MXlmUmVRemJuS3R5YjA0TWlsSWxYUFVWSDFNQQ?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "懸疑推測無實質衝擊"
-    },
-    {
-      "id": "rss-ptt-71e9c1599460",
-      "date": "2026-12-26",
-      "time": "17:27",
-      "added_at": "2026-12-26 23:31",
-      "title": "DDR5記憶體價格月跌16％",
-      "summary": "記憶體價格雪崩？DDR5單月暴跌16％ DRAMN",
-      "rationale": "記憶體價格暴跌反映下游需求疲弱，影響AI相關供應鏈",
-      "category": "財報與資金流",
-      "score": -1.0,
-      "companies": [],
-      "source": "工商時報",
-      "url": "https://www.ctee.com.tw/news/20261226700314-430502",
-      "ptt_push": "爆",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "單純記憶體價格漲跌"
-    },
-    {
-      "id": "rss-ptt-a950af66f151",
-      "date": "2026-12-26",
-      "time": "22:13",
-      "added_at": "2026-12-26 23:31",
-      "title": "女股神加碼台積電目標價3500元",
-      "summary": "「女股神」伍德加碼、外資喊價，就連美國財經網站也點名護國神山！女股神凱西·伍德旗下方舟投資透過兩檔ETF，12月兩度敲進台積電ADR，合計砸下近兩千萬美元，買進將近六萬股。外資也接力看好，高盛將台積電目標",
-      "rationale": "外資與女股神加碼買盤，顯示市場對台積電信心強化",
-      "category": "財報與資金流",
-      "score": 1.5,
-      "companies": [
-        "台積電"
-      ],
-      "source": "PTT股票板",
-      "url": "https://www.pttweb.cc/bbs/Stock/M.1798294382.A.3A4",
-      "ptt_push": "27",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "選股教學或甜甜價"
-    },
-    {
-      "id": "rss-758e325e5a9b",
-      "date": "2026-12-26",
-      "time": "19:30",
-      "added_at": "2026-12-26 20:03",
-      "title": "國巨AI營收占比低卻貢獻半季增額",
-      "summary": "國巨（2327）財報圖解｜AI 占營收不到兩成，怎麼貢獻了約一半的季增額？",
-      "rationale": "AI產品雖營收占比不高，但推動季增額，顯示需求潛力與供應鏈彈性，利多產業發展",
-      "category": "財報與資金流",
-      "score": 0.8,
-      "companies": [
-        "國巨"
-      ],
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsa0hVaFRVLTh2SW5VczFEd2gtdWR5TnhMUHBLT3Y3b3M0clRyc1NRN29FREhCdzlLREg1ZW1fVlFpVzVOUDBSakJ1MnhsaXNWSHY4Z1ZHbEg4azNUanfSAWNBVV95cUxQbVNqYlYycmNVR19VLXFEc1l6R3pOQU43NVFYbFp1YmU0MF9hTWFld2JNWno3TnI4cTBCbUQ1eXA2bzg0RWo1QVBVM0FHcDV2eEd2dDR5Rzg1TmJZOVc5WkhuTHc?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "國巨AI營收貢獻季增額"
-    },
-    {
-      "id": "rss-834603c9618f",
-      "date": "2026-12-26",
-      "time": "18:46",
-      "added_at": "2026-12-26 18:55",
-      "title": "輝達出口管制砍中國營收",
-      "summary": "輝達(NVDA)盤後回落，出口管制會砍掉多少中國營收？-柏宇 KD 獲利模式",
-      "rationale": "出口管制直接影響核心市場營收，未經證實但屬重大利空",
-      "category": "重大政治人物與政策",
-      "score": -1.0,
-      "companies": [
-        "輝達"
-      ],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNd0hTc09HLS1lVWxBbDhMdTBsMDRESmYxdzVEemN4bm9YaFl0bHF2LUpiQ0o3MER3a1B6cVVhVHdSX3o5OWRvcjJYRE1DUWhVVzdXbGtLd3JPZ1NZT0NVajFSV3A0RHpkYTZHREk4Y29JNlctUUNwMElGeEpqeFk0cw?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "懸疑推測出口管制影響"
-    },
-    {
-      "id": "rss-90cc051fbd40",
-      "date": "2026-12-26",
-      "time": "14:05",
-      "added_at": "2026-12-26 14:24",
-      "title": "AI融資潮2027償債壓力升",
-      "summary": "AI融資潮面臨2027年償債大考，全球債券發行規模2026年創歷史新高",
-      "rationale": "AI企業面臨2027年大規模償債，資金壓力增加，屬利空",
-      "category": "財報與資金流",
-      "score": -0.8,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5OXJ6Sm1sbGswRnVXZGU3ZHl0LWVfWHJwQWtGNXh1al9kZUNhOS01YVhEWnVGR0Y0dGlaVU9wT29YSDZvZU9KVHVJVG4tMXc?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "全球融資潮無台股實質衝擊"
-    },
-    {
-      "id": "rss-ptt-ed3e0a3a7ef2",
-      "date": "2026-12-26",
-      "time": "00:24",
-      "added_at": "2026-12-26 00:43",
-      "title": "美晶片管制加劇中企AI追趕",
-      "summary": "美國企圖遏制中國大陸人工智慧（ＡＩ）技術發展。威剛科技董事長陳立白直言，美方此舉恐淪「反向七傷拳」。他並批評民主黨是「一群笨蛋」，美方相關管制法案不僅加深大陸發展自主ＡＩ技術的決心，更可能加速大陸在高階ＡＩ晶片及大型語言模型（ＬＬＭ）追趕美國的腳步。. 陳立白形容，「七傷拳是傷人",
-      "rationale": "美方管制推動中國AI技術自主發展，利多全球AI產業競爭格局",
-      "category": "重大政治人物與政策",
-      "score": 0.8,
-      "companies": [
-        "威剛"
-      ],
-      "source": "聯合新聞網",
-      "url": "https://udn.com/news/story/6809/9962886",
-      "ptt_push": "5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "美管制影響中企AI追趕"
     }
   ],
   "stance": {
@@ -3737,32 +3724,32 @@
   },
   "market": {
     "gold": {
-      "value": 3561.8,
+      "value": 3543.7,
       "unit": "美元／盎司",
-      "change7d": -1.57,
+      "change7d": -2.07,
       "series": [
         3618.6,
         3646.7,
         3603.1,
         3564.2,
-        3561.8
+        3543.7
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-30 23:23（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-31 00:22（台北時間）。"
     },
     "fx": {
-      "value": 33.062,
+      "value": 33.066,
       "unit": "新台幣／美元",
-      "change7d": -0.05,
+      "change7d": -0.04,
       "series": [
         33.078,
         33.054,
         32.985,
         33.061,
-        33.062
+        33.066
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-30 23:23（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-31 00:22（台北時間）。"
     }
   },
   "sectors": [
@@ -3814,7 +3801,7 @@
     "輝達5美元抽成跌破8美元，反映雲端算力租賃市場競爭加劇。",
     "博通買OpenAI晶片擴單，可能引發AI供應鏈進一步擴張。"
   ],
-  "market_updated_at": "2026-12-30 23:23",
+  "market_updated_at": "2026-12-31 00:22",
   "overview_updated_at": "2026-12-30 23:29",
   "morning_report": {
     "date": "2026-12-30",
@@ -3911,7 +3898,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-30 23:23",
+    "updated_at": "2026-12-31 00:22",
     "date": "2026-12-30",
     "prev_days": 5,
     "history": [
@@ -4399,9 +4386,9 @@
     "verdict": "資金由金融保險、數位雲端、電機流出，轉向電子零組件、資訊服務、航運；電子零組件成交占比升至 23.34%，較前5日平均增加 3.46 個百分點。",
     "source_label": "證交所類股成交量值（12/30 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-30 23:23",
+  "sector_rotation_updated_at": "2026-12-31 00:22",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-30 23:23",
+    "updated_at": "2026-12-31 00:22",
     "source_label": "12/30 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4526,7 +4513,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-30 23:23",
+  "tw_turnover_updated_at": "2026-12-31 00:22",
   "seen_events": [
     {
       "id": "rss-e3e4a95b30b3",
@@ -4890,26 +4877,86 @@
     },
     {
       "id": "rss-1438d5646ed0",
-      "k": "輝達RTX5090經南韓流入深圳華強北首爾憂遭美",
-      "t": "輝達RTX 5090經南韓流入深圳華強北 首爾憂遭美國制裁報復",
+      "k": "輝達5090經韓流入深圳引南韓制裁憂",
+      "t": "輝達5090經韓流入深圳引南韓制裁憂",
       "d": "2026-12-30"
     },
     {
       "id": "rss-ptt-1ec0c5dd6833",
-      "k": "謝金河台股正在淬礪底部四萬點以下布局潛力股",
-      "t": "謝金河:台股正在淬礪底部 四萬點以下布局潛力股",
+      "k": "謝金河論台股與輝達走勢同步",
+      "t": "謝金河論台股與輝達走勢同步",
       "d": "2026-12-30"
     },
     {
       "id": "rss-b647b0156194",
-      "k": "美股早盤聖誕行情還有戲AI股回神助攻標普那指開高",
-      "t": "〈美股早盤〉聖誕行情還有戲？AI股回神助攻標普、那指開高 今晚緊盯Fed",
+      "k": "AI股助攻美股開高",
+      "t": "AI股助攻美股開高",
       "d": "2026-12-30"
     },
     {
       "id": "rss-242eea1eff09",
-      "k": "Re新聞大賣空MichaelBurryAI泡沫已",
-      "t": "Re: [新聞] 大賣空Michael Burry：AI泡沫已破- 看板 Stock",
+      "k": "MichaelBurry警示AI泡沫破滅",
+      "t": "Michael Burry警示AI泡沫破滅",
+      "d": "2026-12-30"
+    },
+    {
+      "id": "rss-ptt-7ec288c3e938",
+      "k": "讓輝達心驚傳甲骨文向博通融資157億美元買Ope",
+      "t": "讓輝達心驚？傳甲骨文向博通融資157億美元 買 OpenAI 自研晶片用於出租",
+      "d": "2026-12-30"
+    },
+    {
+      "id": "rss-ptt-3442b4d9a1a8",
+      "k": "台股開低翻紅收復3萬9郭哲榮曝明年大行情12檔潛",
+      "t": "台股開低翻紅收復3萬9！郭哲榮曝明年大行情：12檔潛力股出列",
+      "d": "2026-12-30"
+    },
+    {
+      "id": "rss-c8b3c203c1af",
+      "k": "美智庫中國今年GDP僅05GDP中國經濟世界銀行",
+      "t": "美智庫：中國今年GDP僅0.5% | GDP | 中國經濟| 世界銀行",
+      "d": "2026-12-30"
+    },
+    {
+      "id": "rss-6157f8f3a5d6",
+      "k": "外資買超台股為何還在跌揭開三大法人之外的隱形賣壓",
+      "t": "外資買超，台股為何還在跌？揭開三大法人之外的隱形賣壓",
+      "d": "2026-12-30"
+    },
+    {
+      "id": "rss-e88e0565abde",
+      "k": "即時新聞莫德納MRNA癌症疫苗報捷狂飆700地緣",
+      "t": "【即時新聞】莫德納(MRNA)癌症疫苗報捷狂飆700%，地緣衝突與AI熱潮下的美股轉折",
+      "d": "2026-12-30"
+    },
+    {
+      "id": "rss-164ea89efe07",
+      "k": "NRG簽下15年AI供電長約砸32億美元蓋德州燃",
+      "t": "NRG簽下15年AI供電長約 砸32億美元蓋德州燃氣電廠",
+      "d": "2026-12-30"
+    },
+    {
+      "id": "rss-54d5505d7794",
+      "k": "黑石押注AI資料中心鎖定科技巨擘簽長約降風險",
+      "t": "黑石押注AI資料中心 鎖定科技巨擘簽長約降風險",
+      "d": "2026-12-30"
+    },
+    {
+      "id": "rss-adabc96a109c",
+      "k": "AI疑慮與美債殖利率走升美股主要指數全面收跌",
+      "t": "AI疑慮與美債殖利率走升 美股主要指數全面收跌",
+      "d": "2026-12-30"
+    },
+    {
+      "id": "rss-a2e68bb6a921",
+      "k": "美股SP與那指收黑AI概念股承壓與美債殖利率攀升",
+      "t": "美股S&P與那指收黑！AI概念股承壓與美債殖利率攀升引發謹慎 | 民視新聞網",
+      "d": "2026-12-30"
+    },
+    {
+      "id": "rss-5e05747e2d81",
+      "k": "華府爆水門案20黃仁勳AI霸權掀危機",
+      "t": "華府爆水門案2.0？黃仁勳AI霸權掀危機",
       "d": "2026-12-30"
     },
     {
@@ -5532,8 +5579,8 @@
     },
     {
       "id": "rss-ptt-41a0f628fd1c",
-      "k": "中國經濟前景低迷投資人悲觀情緒蔓延",
-      "t": "中國經濟前景低迷！投資人悲觀情緒蔓延",
+      "k": "中國經濟低迷引科技股回調",
+      "t": "中國經濟低迷引科技股回調",
       "d": "2026-12-29"
     },
     {
@@ -7809,486 +7856,6 @@
       "k": "央行升息第二戶解禁",
       "t": "央行升息第二戶解禁",
       "d": "2026-12-25"
-    },
-    {
-      "id": "rss-e77039dc5282",
-      "k": "AI強化老科技價值",
-      "t": "AI強化老科技價值",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-23e11d3fe5c0",
-      "k": "即時新聞新唐連飆2根漲停後爆量震盪11外資轉賣還",
-      "t": "【即時新聞】新唐連飆2根漲停後爆量震盪11%，外資轉賣還能追嗎？",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-8a42a9dace13",
-      "k": "即時新聞美國限制對中國出口先進ai晶片如何影響美",
-      "t": "【即時新聞】美國限制對中國出口先進ai晶片如何影響美股與半導體股最新走勢?，投信逆勢狂掃3.3萬張！",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-e00efa43a86e",
-      "k": "輝達甲骨文牽動AI融資風險升",
-      "t": "輝達甲骨文牽動AI融資風險升",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-656b133fd04d",
-      "k": "美擬對加車件徵50關稅",
-      "t": "美擬對加車件徵50%關稅",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-dbdd5d9bfb4d",
-      "k": "中國擬擴大限制稀土出口反制美國晶片戰",
-      "t": "中國擬擴大限制稀土出口反制美國晶片戰",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-fe8e1519f1bc",
-      "k": "輝達爭議催生AI晶片禁令法案",
-      "t": "輝達爭議催生AI晶片禁令法案",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-d02d21ce0ffb",
-      "k": "美中貿易休兵關稅不升AI晶片禁令成變數",
-      "t": "美中貿易休兵關稅不升 AI晶片禁令成變數",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-50c2bdc595b4",
-      "k": "美中暫緩關稅AI晶片管制升級",
-      "t": "美中暫緩關稅 AI晶片管制升級",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-e49bc3ece169",
-      "k": "藍天法前三季純益暴增1596強推輝達新品",
-      "t": "藍天法前三季純益暴增159.6%強推輝達新品",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-6535c0cb8e46",
-      "k": "AI基礎建設支出續增供應鏈股價將修正",
-      "t": "AI基礎建設支出續增供應鏈股價將修正",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-0fff2abcfba1",
-      "k": "ASML遭美升級管制傳將遊說鬆綁",
-      "t": "ASML遭美升級管制傳將遊說鬆綁",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-ae7b232286c5",
-      "k": "美議員建議關稅減讓收緊對中晶片管制",
-      "t": "美議員建議關稅減讓收緊對中晶片管制",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-e87d1d5347ae",
-      "k": "國安基金倍增官股護盤唯一非電檔",
-      "t": "國安基金倍增官股護盤唯一非電檔",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-d809e983ee62",
-      "k": "美國通過晶片禁令恐引爆貿易戰",
-      "t": "美國通過晶片禁令恐引爆貿易戰",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-222dfc450a7b",
-      "k": "AI引發隱形凍聘潮內部搶飯碗",
-      "t": "AI引發隱形凍聘潮 內部搶飯碗",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-65ba3c910618",
-      "k": "美中貿易休戰延長六月避關稅升級",
-      "t": "美中貿易休戰延長六月避關稅升級",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-ptt-6fdbde681906",
-      "k": "技嘉華碩遭美點名晶片風波",
-      "t": "技嘉華碩遭美點名 晶片風波",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-015538233a2f",
-      "k": "海力士明年投100億美元押注AI",
-      "t": "海力士明年投100億美元押注AI",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-36c87357c44a",
-      "k": "美中休戰延半年晶片管制未鬆",
-      "t": "美中休戰延半年 晶片管制未鬆",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-437d5dd3e484",
-      "k": "美通膨放緩引議聯準會升息時程",
-      "t": "美通膨放緩引議聯準會升息時程",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-189299963aba",
-      "k": "美國升級晶片管制影響台積電出口",
-      "t": "美國升級晶片管制影響台積電出口",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-7b553ed3fe8b",
-      "k": "ASML擬游說修改晶片設備管制",
-      "t": "ASML擬游說修改晶片設備管制",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-ptt-d79d99395ed9",
-      "k": "美媒查台中900萬頁文件惊見洗",
-      "t": "美媒查台中900萬頁文件 惊見洗",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-37d6dfecb268",
-      "k": "馬斯克傳砸2500億買輝達晶片供應鏈差異顯現",
-      "t": "馬斯克傳砸2500億買輝達晶片 供應鏈差異顯現",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-ptt-6aa95dab5b18",
-      "k": "川普澄清台灣掌握近100晶片市場",
-      "t": "川普澄清台灣掌握近100%晶片市場",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-4153b1f8455e",
-      "k": "甲骨文可能倒下AI泡沫2027年現形",
-      "t": "甲骨文可能倒下 AI泡沫2027年現形",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-7b286cb69270",
-      "k": "美中貿易休兵再延長半年川普是否簽署對中晶片管制法",
-      "t": "美中貿易休兵再延長半年！ 川普是否簽署對中晶片管制法案成變數",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-b2b2ff6849be",
-      "k": "眾院封堵對中晶片出口融資警訊升高",
-      "t": "眾院封堵對中晶片出口 融資警訊升高",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-3e3eb046e0f9",
-      "k": "台積電美國客戶營收七成美國力拚半導體自主",
-      "t": "台積電美國客戶營收七成 美國力拚半導體自主",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-c4159909e726",
-      "k": "川普想擋中晶片禁令但外媒指無效",
-      "t": "川普想擋中晶片禁令 但外媒指無效",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-410da05396d5",
-      "k": "輝達Blackwell恐過時川普喊可賣大陸",
-      "t": "輝達Blackwell恐過時 川普喊可賣大陸",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-522370ef372a",
-      "k": "博通護城河與兩場新博弈",
-      "t": "博通護城河與兩場新博弈",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-580f0b247f34",
-      "k": "鴻海等廠商遭外資降評砍股價",
-      "t": "鴻海等廠商遭外資降評砍股價",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-023834a3313f",
-      "k": "川普否決晶片法案引AI半導體反擊",
-      "t": "川普否決晶片法案引AI半導體反擊",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-0d159d47ced9",
-      "k": "台積電漲幅支撐台股收復關卡",
-      "t": "台積電漲幅支撐台股收復關卡",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-ptt-53315c7b2f72",
-      "k": "中國團隊攻下JEPA引爆全球AI圈",
-      "t": "中國團隊攻下JEPA引爆全球AI圈",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-17cf473235cc",
-      "k": "伊朗戰爭推油價升美聯準鷹派升息",
-      "t": "伊朗戰爭推油價升 美聯準鷹派升息",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-3921be820eb4",
-      "k": "日本公債標售平穩投資人關注升息節奏",
-      "t": "日本公債標售平穩 投資人關注升息節奏",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-cf6dbdac6d56",
-      "k": "AI獨立工作能力提升輝達成長機會來臨",
-      "t": "AI獨立工作能力提升 輝達成長機會來臨",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-ptt-d72129fbd9ab",
-      "k": "房價2027難V轉央行鬆綁無效",
-      "t": "房價2027難V轉 央行鬆綁無效",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-bb4d96bdc17a",
-      "k": "外資加碼台股三大法人買超246億",
-      "t": "外資加碼台股 三大法人買超246億",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-974edd2ce7d9",
-      "k": "AI是否泡沫有三大觀察指標國泰證期逆勢看台股20",
-      "t": "AI 是否泡沫有三大觀察指標！國泰證期逆勢看台股 2027 挑戰 47,000 點",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-48d7898611d5",
-      "k": "輝達醜聞拖累南韓股市暴跌",
-      "t": "輝達醜聞拖累南韓股市暴跌",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-fea9ed62cb4c",
-      "k": "台股重挫外資賣超嚴重",
-      "t": "台股重挫外資賣超嚴重",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-3f7c850d2bc9",
-      "k": "護盤銀彈暴增至1兆元網見消息酸根本替外資補鈔",
-      "t": "護盤銀彈暴增至1兆元！ 網見消息酸：根本替外資補鈔",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-ptt-b314d7360795",
-      "k": "台股指數回升台積電表現亮眼",
-      "t": "台股指數回升台積電表現亮眼",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-b20e1e49627a",
-      "k": "記憶體價格大跌美光漲價受挫",
-      "t": "記憶體價格大跌美光漲價受挫",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-ptt-6853874ab8eb",
-      "k": "女股神加碼台積電持股",
-      "t": "女股神加碼台積電持股",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-73bf6e1533b5",
-      "k": "基金平台建議布局AI趨勢投資",
-      "t": "基金平台建議布局AI趨勢投資",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-083783d131de",
-      "k": "AI股漲跌分明前股后飆漲瑞昱跌信驊",
-      "t": "AI股漲跌分明前股后飆漲瑞昱跌信驊",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-182859f9958e",
-      "k": "美加嚴晶片管制台影響初估有限",
-      "t": "美加嚴晶片管制 台影響初估有限",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-b173ed5c0278",
-      "k": "台積電想拚短期翻倍引議",
-      "t": "台積電想拚短期翻倍引議",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-03ec3231bff8",
-      "k": "台灣股市強彈768點重返3萬8台積電收2120元",
-      "t": "台灣股市強彈768點重返3萬8！ 台積電收2120元、量縮逾千億元",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-038885ad46b6",
-      "k": "AI數據中心融資創新年發440億美元",
-      "t": "AI數據中心融資創新年發440億美元",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-9821e8943950",
-      "k": "國安基金護盤台股仍跌金管會觀點",
-      "t": "國安基金護盤台股仍跌 金管會觀點",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-855c4e8141e0",
-      "k": "國銀房貸逾放百億升息加重還款壓力",
-      "t": "國銀房貸逾放百億 升息加重還款壓力",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-19b27a633307",
-      "k": "輝達市值跌12兆美元AI熱潮下美股震盪",
-      "t": "輝達市值跌1.2兆美元 AI熱潮下美股震盪",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-cbd8e0fb0058",
-      "k": "輝達管理風暴黃仁勳遭點名股價漲逾4",
-      "t": "輝達管理風暴黃仁勳遭點名股價漲逾4%",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-9fdd15b5f835",
-      "k": "AI雲端算力全球金融戰升級",
-      "t": "AI雲端算力全球金融戰升級",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-f1d95c6ecd34",
-      "k": "台積電AI效應帶動台股市值暴增",
-      "t": "台積電AI效應帶動台股市值暴增",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-b9d8f4e8a087",
-      "k": "美股快訊記憶體現貨價跌逾一成美光還能繼續漲價嗎莫",
-      "t": "【美股快訊】記憶體現貨價跌逾一成！美光還能繼續漲價嗎？-莫紹晉",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-314bd3461c64",
-      "k": "美中科技戰持續威脅AI代工廠",
-      "t": "美中科技戰持續威脅AI代工廠",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-8f4ee411c86f",
-      "k": "美國通膨升溫聯準會利率政策受考驗",
-      "t": "美國通膨升溫聯準會利率政策受考驗",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-10ebf9682c97",
-      "k": "美國GDP成長超預期將升息",
-      "t": "美國GDP成長超預期將升息",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-e6739084b453",
-      "k": "美國關稅不確定性消除機械業轉攻AI商機",
-      "t": "美國關稅不確定性消除機械業轉攻AI商機",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-a6bf9de8cd2a",
-      "k": "阻外資撤離變防投信倒貨游庭皓曝國安基金新任務揭這",
-      "t": "阻外資撤離變「防投信倒貨」！游庭皓曝國安基金新任務 揭「這情形」恐成波動來源",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-ptt-72591419e5ce",
-      "k": "星鏈限速引民主黨提案凍資金",
-      "t": "星鏈限速引民主黨提案凍資金",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-5b85219e4a0a",
-      "k": "PIMCO美通膨降溫恐快於預期Fed面臨升息過久",
-      "t": "PIMCO：美通膨降溫恐快於預期 Fed面臨升息過久風險",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-6384cb3feca0",
-      "k": "美中貿易休兵延長半年AI股強勁上漲",
-      "t": "美中貿易休兵延長半年 AI股強勁上漲",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-ptt-dfa545276179",
-      "k": "黃仁勳台酒風波輝達延後財報",
-      "t": "黃仁勳台酒風波 輝達延後財報",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-ff3b508efa27",
-      "k": "輝達馬斯克禁預訓練引議論",
-      "t": "輝達馬斯克禁預訓練引議論",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-54d8c0e99ecb",
-      "k": "奇鋐前三季EPS達7386元轉型AI伺服器",
-      "t": "奇鋐前三季EPS達73.86元轉型AI伺服器",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-e1f2db4e4dae",
-      "k": "AI擴張爭奪資金融資成本高企",
-      "t": "AI擴張爭奪資金融資成本高企",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-547e3f2ceb2d",
-      "k": "台股反彈769點0050回2200元",
-      "t": "台股反彈769點0050回2200元",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-659266d7262f",
-      "k": "台股反彈外資買超奇鋐健策漲停",
-      "t": "台股反彈外資買超 奇鋐健策漲停",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-3d5c0b7577ac",
-      "k": "HBM供需缺口50毛利率872027年全數賣光",
-      "t": "HBM供需缺口50% 毛利率87% 2027年全數賣光",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-67cf78a1dde8",
-      "k": "緯穎11月營收年增77帶動台股上漲",
-      "t": "緯穎11月營收年增77%帶動台股上漲",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-f0bcbb47bfcb",
-      "k": "央行升息利多加持法人喊買三檔大型金控股",
-      "t": "央行升息利多加持 法人喊買三檔大型金控股",
-      "d": "2026-12-24"
-    },
-    {
-      "id": "rss-f0b5a12a21d5",
-      "k": "墨國減稅打台灣AI伺服器供應鏈主意",
-      "t": "墨國減稅打台灣AI伺服器供應鏈主意",
-      "d": "2026-12-24"
     }
   ]
 }
