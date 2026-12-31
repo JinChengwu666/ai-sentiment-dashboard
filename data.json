@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 21:51",
+  "updated_at": "2026-12-31 22:40",
   "range": {
     "start": "2026/12/27",
     "end": "2026/12/31"
@@ -21,12 +21,15 @@
       "added_at": "2026-12-31 21:51",
       "title": "川普銅關稅點燃「紅色金屬超級週期」？油價戰雲壓境、華爾街押注新一輪原物料通膨",
       "summary": "川普銅關稅點燃「紅色金屬超級週期」？油價戰雲壓境、華爾街押注新一輪原物料通膨",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "rationale": "與AI供應鏈無直接實質衝擊，未經證實",
       "category": "重大政治人物與政策",
-      "score": 0.7,
+      "score": 0.0,
       "companies": [],
       "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcWc2LUtjQTgtcDNHTjBZaTNMcDNaTWN4dUVuamtUYXN3OTN2RHRFVW80OU9IdUhuZG40ZjlYOS0ta2FCWllKbFY3UFdXQ01SME5iYmlyQmFvTEtUYWFKMkVtSjZ4ODNxc0VsMU9mZ2s2YmFsOHprZXR5WHVxN1FJWm5RdkpsNzBzdlFJbXBR?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcWc2LUtjQTgtcDNHTjBZaTNMcDNaTWN4dUVuamtUYXN3OTN2RHRFVW80OU9IdUhuZG40ZjlYOS0ta2FCWllKbFY3UFdXQ01SME5iYmlyQmFvTEtUYWFKMkVtSjZ4ODNxc0VsMU9mZ2s2YmFsOHprZXR5WHVxN1FJWm5RdkpsNzBzdlFJbXBR?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "重複報導"
     },
     {
       "id": "rss-ec067e159bac",
@@ -4835,8 +4838,8 @@
     },
     {
       "id": "rss-d743166136ed",
-      "k": "崑山科大邀業界專家分享產業技術與應用探索AI機器",
-      "t": "崑山科大邀業界專家分享產業技術與應用 探索AI機器人發展趨勢",
+      "k": "崑山科大探討AI機器人趨勢",
+      "t": "崑山科大探討AI機器人趨勢",
       "d": "2026-12-31"
     },
     {
@@ -4847,14 +4850,14 @@
     },
     {
       "id": "rss-ec067e159bac",
-      "k": "印度半導體與AI轉型加速美光等五座工廠投入商轉",
-      "t": "印度半導體與AI轉型加速 美光等五座工廠投入商轉",
+      "k": "印度加速AI轉型美光五廠商轉",
+      "t": "印度加速AI轉型 美光五廠商轉",
       "d": "2026-12-31"
     },
     {
       "id": "rss-82b9f1adc4b6",
-      "k": "AMDAI晶片解析InstinctMI450He",
-      "t": "AMD AI 晶片解析：Instinct MI450、Helios 機櫃，以及與輝達的競賽",
+      "k": "AMD推AI晶片對決輝達",
+      "t": "AMD推AI晶片對決輝達",
       "d": "2026-12-31"
     },
     {
@@ -5381,8 +5384,8 @@
     },
     {
       "id": "rss-572bb38fbb0c",
-      "k": "川普晶片管制法案添變數台股多空激戰震盪逾500點",
-      "t": "川普晶片管制法案添變數！台股多空激戰震盪逾500點 聯發科領軍穩盤",
+      "k": "川普晶片管制添變數台股震盪聯發科穩盤",
+      "t": "川普晶片管制添變數 台股震盪 聯發科穩盤",
       "d": "2026-12-30"
     },
     {
