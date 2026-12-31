@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 06:57",
+  "updated_at": "2027-01-01 07:34",
   "range": {
     "start": "2026/12/28",
     "end": "2027/01/01"
@@ -14,6 +14,37 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-4aa545f95bca",
+      "date": "2027-01-01",
+      "time": "07:04",
+      "added_at": "2027-01-01 07:33",
+      "title": "〈貴金屬盤後〉Fed升息預期發酵 金價2026年下挫17%創2013年來最慘、銀價崩40%",
+      "summary": "〈貴金屬盤後〉Fed升息預期發酵 金價2026年下挫17%創2013年來最慘、銀價崩40%",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "各國金融體系",
+      "score": -0.7,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vNW8wXzNnZzItRDM2WTRMeGVPY1VEQU8xVlFnZ1hQR1d3NHI0alhnS2p2T3cxS1hOU195MTduTmVYZXg1d1Fnakw0RVdnSjA?oc=5"
+    },
+    {
+      "id": "rss-46a8716d289e",
+      "date": "2027-01-01",
+      "time": "07:20",
+      "added_at": "2027-01-01 07:33",
+      "title": "Fed 2027升息3次警報拉響",
+      "summary": "美債拉響5%警報！Fed 2027年恐升息3次 經濟學家：遲早會出事",
+      "rationale": "美債警報反映利率上行，壓縮資金成本，利空AI供應鏈資金獲取",
+      "category": "各國金融體系",
+      "score": -0.5,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBKMWxSRGhGZU9STHdobzVzSlpyUDhvcjJOa1VTWkd3SmROZHNuX2xGV0dmY2pPcWJrVDdBTHpfV3JWTGhuRWJ5QXkzbEdLRHM?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "與台股AI產業無直接實質衝擊"
+    },
     {
       "id": "rss-b519a623fc95",
       "date": "2027-01-01",
@@ -2303,25 +2334,6 @@
       "shadow_reason": "股價回升因股息升級"
     },
     {
-      "id": "rss-a0bb4494cef1",
-      "date": "2026-12-29",
-      "time": "18:57",
-      "added_at": "2026-12-30 03:21",
-      "title": "外資掃電子材料股目標250元",
-      "summary": "別只盯欣興漲停！外資連掃「這檔電子材料股」11萬張 目標價喊250元",
-      "rationale": "外資積極買盤，電子材料為AI關鍵組成，利多產業與股價",
-      "category": "財報與資金流",
-      "score": 0.8,
-      "companies": [
-        "欣興"
-      ],
-      "source": "三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44NnJMWmVBQzRtM20wMVdfNk5lOUg2N3hBOVJjY3JleEpoc1JTXzF6Q3VHTmFvV19vNXd5MC1YY1E5dWF0VDFmSEg5Zw?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "外資目標電子材料股具實質影響"
-    },
-    {
       "id": "rss-1dfd2ad1f69e",
       "date": "2026-12-29",
       "time": "22:37",
@@ -2430,25 +2442,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "個資外洩影響台股相關系統"
-    },
-    {
-      "id": "rss-9d803c1bf427",
-      "date": "2026-12-29",
-      "time": "22:10",
-      "added_at": "2026-12-29 22:21",
-      "title": "輝達破除折價傳聞 地緣壓抑美股",
-      "summary": "【即時新聞】輝達(NVDA)破除2500億美元晶片折價傳聞，地緣衝突與AI禁令壓抑美股",
-      "rationale": "地緣衝突與AI禁令壓抑美股，未經證實",
-      "category": "重大政治人物與政策",
-      "score": -0.8,
-      "companies": [
-        "輝達"
-      ],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbDNQV2ptSU5GTG9CZ0t5N3BzWWdQd05RSFplNEJ5TWNuNTFPU2FfSG5TZjZaNzJYQ1RJbHhaNzMwUTNBRTR0SkY1MW5iNHNQU2VvZ1V2S3JRczFLb3V5UVpRSHA4MWJsTV93WXJOR0ptRmJ2NlotVll0SVA2THJDd1ZRX3d1dEJJemVFeFJjWmo?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "地緣壓抑美股影響AI"
     },
     {
       "id": "rss-ptt-7ff82ca7d39b",
@@ -4608,8 +4601,20 @@
     },
     {
       "id": "rss-b519a623fc95",
-      "k": "川普銅關稅讓誰笑讓誰哭美銅暴漲102027年還有",
-      "t": "川普銅關稅讓誰笑、讓誰哭？美銅暴漲10% 2027年還有3大變數",
+      "k": "川普關稅致美銅暴漲10",
+      "t": "川普關稅致美銅暴漲10%",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-4aa545f95bca",
+      "k": "貴金屬盤後Fed升息預期發酵金價2026年下挫1",
+      "t": "〈貴金屬盤後〉Fed升息預期發酵 金價2026年下挫17%創2013年來最慘、銀價崩40%",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-46a8716d289e",
+      "k": "美債拉響5警報Fed2027年恐升息3次經濟學家",
+      "t": "美債拉響5%警報！Fed 2027年恐升息3次 經濟學家：遲早會出事",
       "d": "2027-01-01"
     },
     {
@@ -5046,8 +5051,8 @@
     },
     {
       "id": "rss-8a56ee5178b7",
-      "k": "傳川普擬打擊伊朗油價飆近6全球股市封關台股年漲3",
-      "t": "傳川普擬打擊伊朗油價飆近6% 全球股市封關台股年漲34% | 民視新聞網",
+      "k": "傳川普擬打擊伊朗油價台股年漲34",
+      "t": "傳川普擬打擊伊朗油價台股年漲34%",
       "d": "2026-12-31"
     },
     {
