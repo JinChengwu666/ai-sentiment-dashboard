@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 15:43",
+  "updated_at": "2026-12-31 16:37",
   "range": {
     "start": "2026/12/27",
     "end": "2026/12/31"
@@ -14,6 +14,60 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-6900eacce614",
+      "date": "2026-12-31",
+      "time": "14:54",
+      "added_at": "2026-12-31 16:37",
+      "title": "川普對精煉銅課稅升至30%",
+      "summary": "川普簽公告對精煉銅課15%關稅 2027年元旦生效、2028年升至30%",
+      "rationale": "銅為AI供應鏈關鍵材料，關稅升幅增加成本與供應不確定性",
+      "category": "重大政治人物與政策",
+      "score": -0.8,
+      "companies": [],
+      "source": "品傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5fOUdkVmNEU2YzdHVmNWhmSWlfWnpnY1NJR1hiYWRhZ3FQaGNzdk16WU1YTnF6X28tRjRINldSS3FoT3ZjeVhrMEZJcjdHZVE?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "影響AI供應鏈關鍵材料成本"
+    },
+    {
+      "id": "rss-ptt-442dab5c6e47",
+      "date": "2026-12-31",
+      "time": "14:50",
+      "added_at": "2026-12-31 16:37",
+      "title": "台達電創辦人辭世",
+      "summary": "快訊》台達電創辦人鄭崇華辭世！享耆壽92歲 用30萬元起家打造全球電源龍頭",
+      "rationale": "創辦人離世屬個人事件，對企業營運無實質衝擊",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "台達電"
+      ],
+      "source": "PTT股票板",
+      "url": "https://www.pttweb.cc/bbs/Stock/M.1798699844.A.418",
+      "ptt_push": "9",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "重複報導"
+    },
+    {
+      "id": "rss-52173ee4a309",
+      "date": "2026-12-31",
+      "time": "15:10",
+      "added_at": "2026-12-31 16:37",
+      "title": "台股AI熱潮狂飆逾33%冠全球",
+      "summary": "2026年全球股市震盪收官 AI熱潮面臨資金考驗 台股狂飆逾33%冠全球",
+      "rationale": "台股AI相關產業表現領先，反映資金流入實質熱潮",
+      "category": "重大政治人物與政策",
+      "score": 1.5,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBEOE16QkJPc053TDQ4YmkxYXVWaGF0bFBHbGhXcHFINFZzZEQ5czJoc2NKaDg0TzBiQ0lvTlQ5WlgtYzJpQjY2Z0doMEdfMkk?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "台股AI產業資金實質流入"
+    },
     {
       "id": "rss-ptt-37dafa01ad1b",
       "date": "2026-12-31",
@@ -52,21 +106,23 @@
       "shadow_reason": "未經證實"
     },
     {
-      "id": "rss-daa376ad6670",
+      "id": "rss-150c76893e0f",
       "date": "2026-12-31",
-      "time": "15:00",
+      "time": "14:35",
       "added_at": "2026-12-31 15:42",
-      "title": "AI點燃台股多頭行情",
-      "summary": "台股2026年大漲34％！AI點燃多頭行情 指數狂飆近萬點創歷史紀錄 | 股匯投資 | 財經",
-      "rationale": "為股價預測，非實質產業事實",
-      "category": "財報與資金流",
-      "score": 0.0,
-      "companies": [],
-      "source": "NOWnews今日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBhZlZlci0zOVhiNjc5Qjk1NklFb0FYdVNnbGphR0pPVllERjdXSGFMUU9PSHBTV25jcnVmWGZXa0VnMlBxQTVRNUdjWnQ?oc=5",
+      "title": "台達電高效電源支撐AI革命",
+      "summary": "鄭崇華辭世2》打造台達電帝國 高效電源支撐AI革命",
+      "rationale": "電源解決方案支撐AI運算需求，實質供應鏈影響",
+      "category": "其他",
+      "score": 0.5,
+      "companies": [
+        "台達電"
+      ],
+      "source": "自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01eHhUX2UxUGZRZlBmeVVVWmZ2R21wZGJBTGU5bEpQMWx5VV8wVkFtSV8zaFZycktPQUYxVW9yS1RXMFlCZWN4NWFQdExlQm83bUc1VktYZUo?oc=5",
       "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "選股教學或甜甜價"
+      "shadow_keep": true,
+      "shadow_reason": "AI電源需求成長"
     },
     {
       "id": "rss-ptt-31d5b1a118af",
@@ -87,23 +143,21 @@
       "shadow_reason": "虛構未來數據"
     },
     {
-      "id": "rss-150c76893e0f",
+      "id": "rss-daa376ad6670",
       "date": "2026-12-31",
-      "time": "14:35",
+      "time": "15:00",
       "added_at": "2026-12-31 15:42",
-      "title": "台達電高效電源支撐AI革命",
-      "summary": "鄭崇華辭世2》打造台達電帝國 高效電源支撐AI革命",
-      "rationale": "電源解決方案支撐AI運算需求，實質供應鏈影響",
-      "category": "其他",
-      "score": 0.5,
-      "companies": [
-        "台達電"
-      ],
-      "source": "自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01eHhUX2UxUGZRZlBmeVVVWmZ2R21wZGJBTGU5bEpQMWx5VV8wVkFtSV8zaFZycktPQUYxVW9yS1RXMFlCZWN4NWFQdExlQm83bUc1VktYZUo?oc=5",
+      "title": "AI點燃台股多頭行情",
+      "summary": "台股2026年大漲34％！AI點燃多頭行情 指數狂飆近萬點創歷史紀錄 | 股匯投資 | 財經",
+      "rationale": "為股價預測，非實質產業事實",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [],
+      "source": "NOWnews今日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBhZlZlci0zOVhiNjc5Qjk1NklFb0FYdVNnbGphR0pPVllERjdXSGFMUU9PSHBTV25jcnVmWGZXa0VnMlBxQTVRNUdjWnQ?oc=5",
       "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "AI電源需求成長"
+      "shadow_keep": false,
+      "shadow_reason": "選股教學或甜甜價"
     },
     {
       "id": "rss-ptt-6f2f33101284",
@@ -2443,23 +2497,6 @@
       "shadow_reason": "重複報導"
     },
     {
-      "id": "rss-588f7db93bd1",
-      "date": "2026-12-29",
-      "time": "11:59",
-      "added_at": "2026-12-29 14:24",
-      "title": "川普擬調高加拿大汽車關稅至50%",
-      "summary": "川普擬元旦將加拿大汽車及零組件關稅 調高至50%",
-      "rationale": "汽車零組件供應鏈受衝擊，增加AI車載系統成本，未經證實",
-      "category": "重大政治人物與政策",
-      "score": -0.8,
-      "companies": [],
-      "source": "UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4Y1F3LV92aEhMMzdzUDhhOXFSbXI3NmpLaFN2RnktblRodXktOWxtOXRqM3ZKM3lQX2NPODdsQnFQVFd6ZjlIaERPYXNabFFk?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "與台股無關"
-    },
-    {
       "id": "rss-ed30c7309838",
       "date": "2026-12-29",
       "time": "12:02",
@@ -2475,23 +2512,6 @@
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "含選股教學與分析"
-    },
-    {
-      "id": "rss-0ebebbec0c51",
-      "date": "2026-12-29",
-      "time": "10:48",
-      "added_at": "2026-12-29 12:59",
-      "title": "AI公司營收成長靠借錢撐",
-      "summary": "AI 公司互相投資又下單，營收成長有多少靠借錢撐？-下午先生",
-      "rationale": "營收成長依賴借貸反映財務壓力，顯示資金風險與信用擴張風險",
-      "category": "財報與資金流",
-      "score": -0.8,
-      "companies": [],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5BbmR6VWhHVnJFNzY1RjR6SnFsWkRhdVhJUGFKZ1ZtaGx2SXpjNXhQRW12SmsteWRvb19neC16T3lHSmQxWHJsNGtFZFhqcE1pMEQxcExkQzMzR0d6TnM1Wm1Bd0E2amFyWkQ1THZGVVV1TGU0VU5uTjA3WQ?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "專家意見無實質台股衝擊"
     },
     {
       "id": "rss-ptt-d374dfbf6d78",
@@ -2582,23 +2602,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "AI需求導致矽晶圓漲價實質衝擊"
-    },
-    {
-      "id": "rss-08157607ed49",
-      "date": "2026-12-29",
-      "time": "09:15",
-      "added_at": "2026-12-29 10:56",
-      "title": "賴瑞隆布局高雄AI轉型與國際訂單",
-      "summary": "從晶圓廠到一顆螺絲！賴瑞隆布局高雄產業雙引擎 AI轉型、國際訂單與人才培育三路並進",
-      "rationale": "AI轉型與國際訂單擴張，顯示產業升級與成長動能，未經證實",
-      "category": "財報與資金流",
-      "score": 0.8,
-      "companies": [],
-      "source": "LIFE 生活網",
-      "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxOb1BQeGRQUjVid0xlVFd0WE9PajFPVDFBY1ktM1pVOWxfZk5OQmxySUx0NzA2Z2N5Y0ZLU2JSbHRCZnk0eUhIa1hYRWxWNENCaXAwWUg0NDlTd21ZckhmTlZZNzlreG43bS1EY0xSY1hvZEcycThFeEdheWNtTUJyVmhrcjY5Rl9Md1A0YXNLQW12eUZFU29NUnlpTjBxVC1sMF82d0tPdjB0SWpWa0k0VHhZNHNjVlRLWFBnY3JCeG9oZlFmNGh5M05CVXBtV0lUMkV1bzlONjFicUs2VDg0SlBVQUFaZTR4ZGRWLWh1YmlnZDNxV1o5eElPaVgyTXJFeTBwQnVERnhRR3FrVGc2ekg1Q0h1Tnc4eTltZ1cya3hTbjBSLWZReVAzSzVudFFFLWJ3UE1FTXY3eEI2djBUU0kzOUJENGdQZGtHSnJYOF8xcWxKUlJRQXBzSzVySVB6V1gxZU4zNDZIYVJOTUV4ZGFDenVZU0VId2c?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "對台股AI供應鏈有實質衝擊"
     },
     {
       "id": "rss-bc36ade57e33",
@@ -4733,32 +4736,50 @@
     },
     {
       "id": "rss-ptt-37dafa01ad1b",
-      "k": "今年台股漲破萬點股民平均賺逾222萬元",
-      "t": "今年台股漲破萬點！股民平均賺逾222萬元",
+      "k": "台股漲破萬點股民獲利222萬元",
+      "t": "台股漲破萬點股民獲利222萬元",
       "d": "2026-12-31"
     },
     {
       "id": "rss-6f99bd884bb1",
-      "k": "關稅核彈引爆紅色金屬川普銅關稅重塑全球供應鏈市場",
-      "t": "關稅核彈引爆「紅色金屬」：川普銅關稅重塑全球供應鏈，市場恐迎新一輪通膨震盪",
+      "k": "川普銅關稅重塑全球供應鏈",
+      "t": "川普銅關稅重塑全球供應鏈",
       "d": "2026-12-31"
     },
     {
       "id": "rss-daa376ad6670",
-      "k": "台股2026年大漲34AI點燃多頭行情指數狂飆近",
-      "t": "台股2026年大漲34％！AI點燃多頭行情 指數狂飆近萬點創歷史紀錄 | 股匯投資 | 財經",
+      "k": "AI點燃台股多頭行情",
+      "t": "AI點燃台股多頭行情",
       "d": "2026-12-31"
     },
     {
       "id": "rss-ptt-31d5b1a118af",
-      "k": "2026年封關台股全年大漲9872點股民平均賺2",
-      "t": "2026年封關！台股全年大漲9872點 股民平均賺235萬元",
+      "k": "2026年封關台股大漲9872點",
+      "t": "2026年封關台股大漲9872點",
       "d": "2026-12-31"
     },
     {
       "id": "rss-150c76893e0f",
-      "k": "鄭崇華辭世2打造台達電帝國高效電源支撐AI革命",
-      "t": "鄭崇華辭世2》打造台達電帝國 高效電源支撐AI革命",
+      "k": "台達電高效電源支撐AI革命",
+      "t": "台達電高效電源支撐AI革命",
+      "d": "2026-12-31"
+    },
+    {
+      "id": "rss-6900eacce614",
+      "k": "川普簽公告對精煉銅課15關稅2027年元旦生效2",
+      "t": "川普簽公告對精煉銅課15%關稅 2027年元旦生效、2028年升至30%",
+      "d": "2026-12-31"
+    },
+    {
+      "id": "rss-ptt-442dab5c6e47",
+      "k": "快訊台達電創辦人鄭崇華辭世享耆壽92歲用30萬元",
+      "t": "快訊》台達電創辦人鄭崇華辭世！享耆壽92歲 用30萬元起家打造全球電源龍頭",
+      "d": "2026-12-31"
+    },
+    {
+      "id": "rss-52173ee4a309",
+      "k": "2026年全球股市震盪收官AI熱潮面臨資金考驗台",
+      "t": "2026年全球股市震盪收官 AI熱潮面臨資金考驗 台股狂飆逾33%冠全球",
       "d": "2026-12-31"
     },
     {
