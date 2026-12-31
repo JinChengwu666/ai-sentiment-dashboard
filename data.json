@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 01:12",
+  "updated_at": "2027-01-01 01:56",
   "range": {
     "start": "2026/12/28",
     "end": "2027/01/01"
@@ -15,23 +15,21 @@
   },
   "events": [
     {
-      "id": "rss-0322ad5ddcb2",
+      "id": "rss-9e7d401c68a2",
       "date": "2027-01-01",
-      "time": "00:07",
-      "added_at": "2027-01-01 01:12",
-      "title": "川普否決牌與Fed升息受關注",
-      "summary": "【PRIME盤前判讀1224】費半反彈1.75%，川普否決牌與Fed升息受關注｜豐雲學堂2026 年 12 月",
-      "rationale": "未提及具體政策或對AI產業實質影響，屬市場推測",
-      "category": "重大政治人物與政策",
+      "time": "01:00",
+      "added_at": "2027-01-01 01:55",
+      "title": "AI不擊垮2027勞動市場",
+      "summary": "AI 不會在 2027 年擊垮勞動市場｜富蘭克林坦伯頓｜MTS",
+      "rationale": "未經證實，僅為專家觀點，無實質產業衝擊",
+      "category": "AI 資料中心建設",
       "score": 0.0,
-      "companies": [
-        "永豐金"
-      ],
-      "source": "永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxQWHlPRXZ3blBoenR0ZEJRRUppbmRzYUE5aldMNFkyN2I4dGE1bU95Rk94MTZkQTR4eExQeE92a21QejdKY09hWmllLVh0UGhvR1JOX3NGSjdnMTF4cHpjVEN0UEZKcktWYzVRSkM3Sm51Xy1OSkoxVHNmWmg5VmVZczNQMDgzbnY3bkNXNTNLam5aRVJNSlRjOU9ZWW1FWnVnUjdLMHlIbnJCd2I5MWFvZG4tcnhWOURWWWxHcmxFMktiOC1MRWZUWXkyR01wSnNLNDh5bnFqVUh1Mzg0Ym1qb3RRdlRFX1l0MkpMMmFMSXFkVmtocl9ZRXZZWjBDTVJQOTQxaWlENE5WREFkdzVqUTFmamhBWXhQSnI3Z0RiX3AxbVA1VUZoeDNVZzV3UVdXRG9NX0VjVU1rYWI3NWFKN0phNkxZNXQtOWcwQjc0cEhndGpycjZlaml1MzllbnQtUEh5NnMtMHhjN29fZlg1WVIxeURaOFQwaWE1X2dLOGRuVTlv?oc=5",
+      "companies": [],
+      "source": "BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtLVg4elppVlQwaEpvbnhmQ0NlSEhtWlE5ZmdYRnpDNDZvMG5nOVdIUlZHNE9vT0dFYl9XS2tvcVRJR3ZDa0NmV3ZIT1JuUTZxMWtDbWRmRF9rTTRpbGkyZVpfZw?oc=5",
       "judged_by": "model",
       "shadow_keep": false,
-      "shadow_reason": "懸疑推測，無實質產業衝擊"
+      "shadow_reason": "未經證實"
     },
     {
       "id": "rss-1130791457ea",
@@ -52,6 +50,25 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "實質市值成長，反映AI供應鏈需求"
+    },
+    {
+      "id": "rss-0322ad5ddcb2",
+      "date": "2027-01-01",
+      "time": "00:07",
+      "added_at": "2027-01-01 01:12",
+      "title": "川普否決牌與Fed升息受關注",
+      "summary": "【PRIME盤前判讀1224】費半反彈1.75%，川普否決牌與Fed升息受關注｜豐雲學堂2026 年 12 月",
+      "rationale": "未提及具體政策或對AI產業實質影響，屬市場推測",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [
+        "永豐金"
+      ],
+      "source": "永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxQWHlPRXZ3blBoenR0ZEJRRUppbmRzYUE5aldMNFkyN2I4dGE1bU95Rk94MTZkQTR4eExQeE92a21QejdKY09hWmllLVh0UGhvR1JOX3NGSjdnMTF4cHpjVEN0UEZKcktWYzVRSkM3Sm51Xy1OSkoxVHNmWmg5VmVZczNQMDgzbnY3bkNXNTNLam5aRVJNSlRjOU9ZWW1FWnVnUjdLMHlIbnJCd2I5MWFvZG4tcnhWOURWWWxHcmxFMktiOC1MRWZUWXkyR01wSnNLNDh5bnFqVUh1Mzg0Ym1qb3RRdlRFX1l0MkpMMmFMSXFkVmtocl9ZRXZZWjBDTVJQOTQxaWlENE5WREFkdzVqUTFmamhBWXhQSnI3Z0RiX3AxbVA1VUZoeDNVZzV3UVdXRG9NX0VjVU1rYWI3NWFKN0phNkxZNXQtOWcwQjc0cEhndGpycjZlaml1MzllbnQtUEh5NnMtMHhjN29fZlg1WVIxeURaOFQwaWE1X2dLOGRuVTlv?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "懸疑推測，無實質產業衝擊"
     },
     {
       "id": "rss-cae66e40503c",
@@ -92,6 +109,25 @@
       "shadow_reason": "AI需求未退，具實質產業影響"
     },
     {
+      "id": "rss-f1d78372e736",
+      "date": "2026-12-31",
+      "time": "20:49",
+      "added_at": "2027-01-01 01:56",
+      "title": "外資賣台積電3617張",
+      "summary": "台股封關日外資大舉調節金融股 由買轉賣台積電3617張",
+      "rationale": "外資拋售台積電反映資金調度，利空AI供應鏈",
+      "category": "財報與資金流",
+      "score": -0.8,
+      "companies": [
+        "台積電"
+      ],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NZmNSSkhjNmJ0ekZnMWJQYVBMUS1lX3lIZ2NtVWNfbmJiZzY3bmNfb1JaM3hGampkbGM2SjI3c0dlTHhkVlFOU3d1WmduRms?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "影響台積電與AI供應鏈實際資金動向"
+    },
+    {
       "id": "rss-3b95014f2603",
       "date": "2026-12-31",
       "time": "23:25",
@@ -126,23 +162,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "反映市場對AI產業過度擴張的擔憂"
-    },
-    {
-      "id": "rss-eeae202e0f01",
-      "date": "2026-12-31",
-      "time": "18:00",
-      "added_at": "2027-01-01 01:12",
-      "title": "川普重砍中國車軍工股牽動訂單",
-      "summary": "川普重砍中國車、軍工股迎黃金時代？美中汽車戰升級牽動油價與軍火訂單",
-      "rationale": "軍工需求上升可能引發出口管制升級，增加供應鏈政治壓力",
-      "category": "重大政治人物與政策",
-      "score": -0.5,
-      "companies": [],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaV9GRHZGQ3A4eFNtZ3FxVWlIaEZqeVhuWDNhY25xUm5pa181QTFIVS1EdDI5Z05TY1FnODhid1ZGblRiSzFqSDdQN01jbm9KVWFCZE5qdGZYRVhKa3JLZ2ZBcThObFdvVHZnWmxVSE5CSl9OcHRNcVBBZXRjb3F5R3RQSnd3N1ZCZUQzelpR?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "軍用需求曝光，升高政治與管制風險"
     },
     {
       "id": "rss-ed1cc9008851",
@@ -212,20 +231,6 @@
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "重複報導"
-    },
-    {
-      "id": "rss-1e19e1da2c5b",
-      "date": "2026-12-31",
-      "time": "17:03",
-      "added_at": "2027-01-01 00:21",
-      "title": "AMD 股票最新消息：AMD 股價今天為什麼漲跌？",
-      "summary": "AMD 股票最新消息：AMD 股價今天為什麼漲跌？",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
-      "category": "財報與資金流",
-      "score": 0.0,
-      "companies": [],
-      "source": "MEXC",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMkdhaFJOQ3pSVWsxek54TFFvVkc2bnVWWEFuOV8taEJjaVlBQmR3MjlCTUdxQ0JrZTRNRHZ5cHlFWWpuN0tZbVNUelVzZUxnaWI5Wk1yQXdwVng4cHJrOXRYQkIwZ21NRFZOeF90OVJZek03U3JaVXYtTkdteEEwRFd6Mkh1UQ?oc=5"
     },
     {
       "id": "rss-0508ac4bf21f",
@@ -4548,14 +4553,20 @@
     },
     {
       "id": "rss-0322ad5ddcb2",
-      "k": "PRIME盤前判讀1224費半反彈175川普否決",
-      "t": "【PRIME盤前判讀1224】費半反彈1.75%，川普否決牌與Fed升息受關注｜豐雲學堂2026 年 12 月",
+      "k": "川普否決牌與Fed升息受關注",
+      "t": "川普否決牌與Fed升息受關注",
       "d": "2027-01-01"
     },
     {
       "id": "rss-1130791457ea",
-      "k": "半導體三強市值暴增台積聯發科日月光投控去年共成長",
-      "t": "半導體三強市值暴增 台積、聯發科、日月光投控去年共成長逾20兆元",
+      "k": "半導體三強市值成長逾20兆元",
+      "t": "半導體三強市值成長逾20兆元",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-9e7d401c68a2",
+      "k": "AI不會在2027年擊垮勞動市場富蘭克林坦伯頓M",
+      "t": "AI 不會在 2027 年擊垮勞動市場｜富蘭克林坦伯頓｜MTS",
       "d": "2027-01-01"
     },
     {
@@ -4962,20 +4973,26 @@
     },
     {
       "id": "rss-3b95014f2603",
-      "k": "博通股價看漲26至496美元AI晶片財報點燃分析",
-      "t": "博通股價看漲26%至496美元，AI晶片財報點燃分析師上調潮",
+      "k": "博通AI晶片財報上調分析師看漲",
+      "t": "博通AI晶片財報上調分析師看漲",
       "d": "2026-12-31"
     },
     {
       "id": "rss-f0f44de2db30",
-      "k": "2027年市場三大風險高懸戰爭黑客AI泡沫",
-      "t": "2027年市場三大風險高懸：戰爭、黑客、AI泡沫！",
+      "k": "AI泡沫風險高懸",
+      "t": "AI泡沫風險高懸",
       "d": "2026-12-31"
     },
     {
       "id": "rss-eeae202e0f01",
       "k": "川普重砍中國車軍工股迎黃金時代美中汽車戰升級牽動",
       "t": "川普重砍中國車、軍工股迎黃金時代？美中汽車戰升級牽動油價與軍火訂單",
+      "d": "2026-12-31"
+    },
+    {
+      "id": "rss-f1d78372e736",
+      "k": "台股封關日外資大舉調節金融股由買轉賣台積電361",
+      "t": "台股封關日外資大舉調節金融股 由買轉賣台積電3617張",
       "d": "2026-12-31"
     },
     {
