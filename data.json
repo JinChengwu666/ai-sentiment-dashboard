@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 17:32",
+  "updated_at": "2026-12-31 18:25",
   "range": {
     "start": "2026/12/27",
     "end": "2026/12/31"
@@ -14,6 +14,45 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-ptt-6715cec35dc7",
+      "date": "2026-12-31",
+      "time": "14:33",
+      "added_at": "2026-12-31 18:24",
+      "title": "台股今年飆漲34.91％",
+      "summary": "全球股市排行榜》台股今年飆漲34.91％",
+      "rationale": "台股整體飆漲反映市場情緒，但無產業細節",
+      "category": "財報與資金流",
+      "score": 0.1,
+      "companies": [],
+      "source": "PTT股票板",
+      "url": "https://www.pttweb.cc/bbs/Stock/M.1798698783.A.3A0",
+      "ptt_push": "19",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "無實質產業衝擊或改變"
+    },
+    {
+      "id": "rss-7d260622ebde",
+      "date": "2026-12-31",
+      "time": "16:31",
+      "added_at": "2026-12-31 18:23",
+      "title": "台股ETF青睞台積電聯發科愛奇鋐",
+      "summary": "哪些台股最受ETF青睞？台積電、聯發科領跑 主動也愛奇鋐 | Newtalk",
+      "rationale": "ETF資金流入台積電聯發科等AI關鍵股，利多供應鏈",
+      "category": "財報與資金流",
+      "score": 0.1,
+      "companies": [
+        "台積電",
+        "聯發科",
+        "奇鋐"
+      ],
+      "source": "LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlM0RiNGZiWV9mY0VlS1JoSlVMenBldkIzaV9XaDNFbVJjMVpoNVpuMjhCYnFCRGttMjI4LUMzOHdXcC1hWHdCQmlndVl4WlpEMkhOOW54TDdjSVlSMEJRTjhjendOSW9YbjdjTUVoMA?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "資金流入關鍵AI股，具實質影響"
+    },
     {
       "id": "rss-a12c33995cf7",
       "date": "2026-12-31",
@@ -34,40 +73,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "AI伺服器營收創高，具實質產業影響"
-    },
-    {
-      "id": "rss-2d6848115f24",
-      "date": "2026-12-31",
-      "time": "16:45",
-      "added_at": "2026-12-31 17:32",
-      "title": "銅價因關稅飆升油價上漲",
-      "summary": "銅價因特朗普關稅飆升，油價在美國/伊朗局勢令人擔憂之際上漲超過2%",
-      "rationale": "銅價上漲增加AI供應鏈成本，屬未經證實的關稅影響",
-      "category": "重大政治人物與政策",
-      "score": -0.5,
-      "companies": [],
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOcFdTQWx4clhmZEVTdDdMYjJ1TkpneE1QZFdxUDlNQW1wOEtnQjFhME9uR01td3RGcmJpWFEtRVltejVwSi1lVU12Q092TW5iQUJfRmdjLURmcWxzRjlfYU45cUJlUXVMZUxzVnJyNGpxTHJDa25JOThoX0J2RThhazUyUnF6d0Jkb0tXYzdBbk1NVUFab0lOS3h2RE1wTElWQmh1TFJUeGFPbVgyMVNEUFN5RmxfMFRIaTdLSzIzMzVzR3pva2c4a2J3LWE5M1dPSXozR3NNN3gxeUJRMHIyVzBJNlh6a21EaUJfS1ZzZlBmb216VUkzRWNDclF6Y1JVYUE?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "未經證實關稅影響，與AI供應鏈無直接實質連結"
-    },
-    {
-      "id": "rss-07be34e6a025",
-      "date": "2026-12-31",
-      "time": "01:20",
-      "added_at": "2026-12-31 17:32",
-      "title": "Squawk Pod討論AI警告與NHL賽事",
-      "summary": "Squawk Pod：AI 警告與 NHL 冬季經典賽 - 12/30/26｜純音訊",
-      "rationale": "純音訊討論，無具體事實或產業衝擊，屬分析推測",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8xZktVSGFCMHFXMWthRFJqU25TTUxYWTk5UG9DQ0wxX2lQWDdtVGU2Sm5kMmNUN1BJcXB5ZnlVQjJNMUtMRllTVTctcmZZVlVPZkxvc2I2TkxOQnZVdWtoRnFiSQ?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "懸疑推測，無實質產業影響"
     },
     {
       "id": "rss-52173ee4a309",
@@ -4784,8 +4789,8 @@
     },
     {
       "id": "rss-a12c33995cf7",
-      "k": "鴻海緯創AI伺服器布局續旺一檔營收創高一檔獲00",
-      "t": "鴻海、緯創AI伺服器布局續旺！一檔營收創高、一檔獲00713納入",
+      "k": "鴻海緯創AI伺服器營收創高納入00713",
+      "t": "鴻海緯創AI伺服器營收創高納入00713",
       "d": "2026-12-31"
     },
     {
@@ -4798,6 +4803,18 @@
       "id": "rss-07be34e6a025",
       "k": "SquawkPodAI警告與NHL冬季經典賽12",
       "t": "Squawk Pod：AI 警告與 NHL 冬季經典賽 - 12/30/26｜純音訊",
+      "d": "2026-12-31"
+    },
+    {
+      "id": "rss-ptt-6715cec35dc7",
+      "k": "全球股市排行榜台股今年飆漲3491",
+      "t": "全球股市排行榜》台股今年飆漲34.91％",
+      "d": "2026-12-31"
+    },
+    {
+      "id": "rss-7d260622ebde",
+      "k": "哪些台股最受ETF青睞台積電聯發科領跑主動也愛奇",
+      "t": "哪些台股最受ETF青睞？台積電、聯發科領跑 主動也愛奇鋐 | Newtalk",
       "d": "2026-12-31"
     },
     {
