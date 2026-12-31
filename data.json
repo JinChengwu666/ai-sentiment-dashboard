@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-31 22:40",
+  "updated_at": "2026-12-31 23:30",
   "range": {
     "start": "2026/12/27",
     "end": "2026/12/31"
   },
-  "headline": "AI投資熱潮持續，台股與半導體股領漲，但美Fed升息與關稅政策帶來部分壓力",
+  "headline": "台股AI熱潮持續，國際關稅與油價波動影響美股，半導體與台灣科技股受惠",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,82 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-0508ac4bf21f",
+      "date": "2026-12-31",
+      "time": "16:52",
+      "added_at": "2026-12-31 23:30",
+      "title": "日月光聯電通過TIPSAAA級驗證",
+      "summary": "TIPS最高AAA級驗證全台僅4家！日月光、聯電今年通過，與台積電、友達並列",
+      "rationale": "獲AAA級驗證反映信用穩健，利多供應鏈信心",
+      "category": "財報與資金流",
+      "score": 0.6,
+      "companies": [
+        "台積電",
+        "日月光",
+        "聯電",
+        "友達"
+      ],
+      "source": "Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPVmhnMVA1Tlc0clNrNmh4bm1pUE9ndzRiNENDVEQ1S09QX21ZUDZjWlZLbEx5bG1mLXZJM2U2emxUOTdmSF9TeFJPbmdHYkdsRk1nVmN2MTh2aDlzZWRSdGxDRTJzQmJLMC12dllVSXdtNnpDWHkzclpxOVEwaVlsR1BLNlVTeUdhSHJlRk5xcnNOX1Q4d1dTTlVrRGE0UEJ6aU5hcTg1OUc3QnhjVmxUQTdmOW5oblV0Mm9zakVua25ycnk2UVVDQUNFN2VyZ01KYzJDc2hHVTdZUVcwUzVwdk55TmIyRGZYRmJTbjRaQ0dwSlYzOTJnWHp3X0c0dnRWNUdRUHo1dlZ3VnhFMHlLMHFkLWc3RE5lWDhjbnFUUENscENickhMOEw2QXFDVERNN0xReHRMYlpNYkhnMkR4QmVrLWJZZ1g5OGE2amdkVVpQSTBObHNHNVFfQ2FlMXVwd0dSQmxhOUN4QXVldGpISW9ybnNNU1YzQlcxaXd2VDNjYlNQdERyczREaW1YWmFqUUNTLWpDMlAtZG8?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "具體驗證提升供應鏈信用"
+    },
+    {
+      "id": "rss-ce0892ad1cde",
+      "date": "2026-12-31",
+      "time": "04:50",
+      "added_at": "2026-12-31 23:30",
+      "title": "AI伺服器成長放緩鴻海廣達接單看俏",
+      "summary": "AI伺服器還能旺多久？DIGITIMES：明年成長放緩，鴻海、廣達接單仍看俏 | 劉煥彥 | 新聞",
+      "rationale": "接單仍看俏顯示需求穩健，屬實質訂單訊號",
+      "category": "財報與資金流",
+      "score": 0.3,
+      "companies": [
+        "鴻海",
+        "廣達"
+      ],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBPWVQyM0dsMDRCd2dSV2ZON1VTcWFPcHBpWHczVzUwSzhtUXdQZlVNTkVjQUJXeV9iVEtuRXNveWdoZlh4ZWdCU0hlZ212UQ?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "具體訂單資訊反映市場需求"
+    },
+    {
+      "id": "rss-5f3a0c35c102",
+      "date": "2026-12-31",
+      "time": "22:37",
+      "added_at": "2026-12-31 23:30",
+      "title": "2027機器人邊緣AI台股成長商機研究",
+      "summary": "2027機器人＋邊緣AI產業深度研究：台股下一波成長商機與投資布局 | 陳學進的貼文",
+      "rationale": "提及未來成長商機，但屬分析貼文，無實質事實",
+      "category": "財報與資金流",
+      "score": 0.1,
+      "companies": [],
+      "source": "鉅亨號",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBTMU5CVEgxV0pCdVdyZzdlTktyU2szWFVGTmdlZHdjTDB1TTJaal9PNG1vV1oyci12bmsxd0JZb0NWTW1GNTNxTQ?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "無實質事件，為投資建議"
+    },
+    {
+      "id": "rss-7a6083833bb4",
+      "date": "2026-12-31",
+      "time": "22:57",
+      "added_at": "2026-12-31 23:30",
+      "title": "油價飆升與AI投資疑慮重挫美股",
+      "summary": "美股封關日開盤走低 油價飆升與AI投資疑慮重挫市場",
+      "rationale": "油價飆升與AI投資疑慮導致市場重挫，屬利空",
+      "category": "重大政治人物與政策",
+      "score": -0.8,
+      "companies": [],
+      "source": "民視新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tTlNWUERKdThsdUtaX1FMbXFTUEJuLUpZZXdGd3paRFAxdFBhamtGa2dYZERlREhIQjZ3UVRFM2N1MmJuUlFEVG9ONzVHemFZdEVZeE9idWNEN1pVSnM2RA?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "與台股無關，屬外匯與投資疑慮"
+    },
     {
       "id": "rss-7f69ccd3f885",
       "date": "2026-12-31",
@@ -307,23 +383,6 @@
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "虛構未來數據"
-    },
-    {
-      "id": "rss-daa376ad6670",
-      "date": "2026-12-31",
-      "time": "15:00",
-      "added_at": "2026-12-31 15:42",
-      "title": "AI點燃台股多頭行情",
-      "summary": "台股2026年大漲34％！AI點燃多頭行情 指數狂飆近萬點創歷史紀錄 | 股匯投資 | 財經",
-      "rationale": "為股價預測，非實質產業事實",
-      "category": "財報與資金流",
-      "score": 0.0,
-      "companies": [],
-      "source": "NOWnews今日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBhZlZlci0zOVhiNjc5Qjk1NklFb0FYdVNnbGphR0pPVllERjdXSGFMUU9PSHBTV25jcnVmWGZXa0VnMlBxQTVRNUdjWnQ?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "選股教學或甜甜價"
     },
     {
       "id": "rss-ptt-6f2f33101284",
@@ -814,23 +873,6 @@
       "shadow_reason": "油價與AI資安無直接實質衝擊"
     },
     {
-      "id": "rss-c9dc4200e45d",
-      "date": "2026-12-31",
-      "time": "01:09",
-      "added_at": "2026-12-31 01:52",
-      "title": "AI投資熱潮波動加劇法人示警守紀律",
-      "summary": "AI投資熱潮未退但波動加劇…法人示警明年布局AI股要「守紀律」",
-      "rationale": "投資波動加劇反映市場風險上升，未經證實的警示屬負面訊號",
-      "category": "財報與資金流",
-      "score": -0.5,
-      "companies": [],
-      "source": "udn",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lNzAwaklwTDI3V1o0TDc4cXlSeWJjVi1GdUotOW9xelBxNlNEODlRRy1WUWtWSF9meC1XTnc4djMxdm12RS1mM2dyNmRmQ2loX1HSAVdBVV95cUxNUzRjWmxvZmVQZlpaRmN6N2NLQXN5d3hUUDkxTnR0eUEyTWdaSXBZZEtxTkxJdEgzdEVSQjBBbDFMeTZqUy05OU5LdmdUZVJrbTFmMV9GY2c?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "專家意見未經證實且無實質產業衝擊"
-    },
-    {
       "id": "rss-572bb38fbb0c",
       "date": "2026-12-30",
       "time": "16:00",
@@ -1035,23 +1077,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "揭露隱形賣壓，具實質市場動能"
-    },
-    {
-      "id": "rss-164ea89efe07",
-      "date": "2026-12-30",
-      "time": "20:46",
-      "added_at": "2026-12-31 00:20",
-      "title": "NRG簽15年AI供電長約蓋電廠",
-      "summary": "NRG簽下15年AI供電長約 砸32億美元蓋德州燃氣電廠",
-      "rationale": "長期供電長約反映AI對能源需求大增，具實質衝擊",
-      "category": "AI 資料中心建設",
-      "score": 1.0,
-      "companies": [],
-      "source": "優分析 UAnalyze",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aZlNTNUVmQmctX3dIV2xCSFBTMWRvQUF4N3RmTGVYUWJqemF2U1h2dzg3eWdvTjBWMTFvcENEdHBuMmVoRGk2blZzdTFGV1k0RGRJMy1R?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "實際能源長約，影響AI供應鏈基礎設施"
     },
     {
       "id": "rss-1438d5646ed0",
@@ -1352,23 +1377,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "涉及AI供應鏈實質受影響"
-    },
-    {
-      "id": "rss-55673f829629",
-      "date": "2026-12-30",
-      "time": "10:54",
-      "added_at": "2026-12-30 19:05",
-      "title": "台股12月反彈科技ETF漲逾1成",
-      "summary": "台股12月低點反彈逾7% 科技高息ETF漲逾1成跑第一 | 股匯投資 | 財經",
-      "rationale": "科技股反彈反映資金流入，利多AI供應鏈",
-      "category": "財報與資金流",
-      "score": 0.5,
-      "companies": [],
-      "source": "NOWnews今日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE15ampRTXFvTTk3ZzlyRDRUaGt4SHpDcnNCYXFEYTB3TDlNUGUydGdEUlUzV0J2TThSc215Q2s3QTNSTk1KUmlTYlZiWG0?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "科技股反彈影響AI供應鏈資金流"
     },
     {
       "id": "rss-5fc3da2d83b6",
@@ -3742,94 +3750,94 @@
   "stance": {
     "tw": {
       "label": "利多",
-      "text": "台股AI熱潮漲逾33%，台積電與聯發科獲資金重視，台股ETF積極配置，顯示本土科技股受市場偏好。"
+      "text": "台股AI投資熱絡，台積電、聯發科獲資金重視，台股漲勢強勁且資金流動積極。"
     },
     "us": {
-      "label": "中性偏空",
-      "text": "Fed升息與關稅政策壓制美股AI股，輝達等股受資金流出影響，市場對AI投資信心略降。"
+      "label": "利空",
+      "text": "美國升息與油價上漲壓抑AI相關股市，Fed政策與關稅議題引發市場擔憂。"
     }
   },
   "market": {
     "gold": {
-      "value": 3564.0,
+      "value": 3603.2,
       "unit": "美元／盎司",
-      "change7d": -2.27,
+      "change7d": -1.19,
       "series": [
         3646.7,
         3603.1,
         3564.2,
         3533.6,
-        3564.0
+        3603.2
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-31 21:51（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-31 23:30（台北時間）。"
     },
     "fx": {
-      "value": 33.109,
+      "value": 33.083,
       "unit": "新台幣／美元",
-      "change7d": 0.17,
+      "change7d": 0.09,
       "series": [
         33.054,
         32.985,
         33.061,
         33.006,
-        33.109
+        33.083
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-31 21:51（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-31 23:30（台北時間）。"
     }
   },
   "sectors": [
     {
       "name": "輝達",
       "stance": "中性偏空",
-      "text": "美國升息與AI市場冷卻影響資金流向，雖有競爭對決，但整體表現受壓。"
+      "text": "AMD對決競爭加劇，市場對輝達成長動能存疑，資金轉向其他AI晶片廠商。"
     },
     {
       "name": "台積電",
       "stance": "偏多",
-      "text": "財報與2027年預期強，資金持續流入，市場對其AI供應鏈地位高度肯定。"
+      "text": "2027年成長預期強，法說達市場期待，資金持續流入科技股。"
     },
     {
       "name": "聯發科／博通",
       "stance": "偏多",
-      "text": "台股AI熱潮推動伺服器與晶片需求，聯發科獲資金重視，營收創高。"
+      "text": "AI伺服器營收創高，鴻海擴建產線，產業需求持續強勁。"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "中性",
-      "text": "AI市場資金分散，甲骨文受美股升息影響，缺乏明確利多支撐。"
+      "text": "AI市場整體遇冷，美國升息與資金流向調整，影響雲端與AI服務表現。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "台股ETF大量配置，台灣科技股受資金追捧，AI相關產業需求穩健。"
+      "text": "台股AI熱潮顯著，資金偏好台灣科技與半導體產業，基金配置持續上升。"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性偏多",
-      "text": "資金流入台灣科技股，中小基金參與度提升，但缺乏大型財報支撐。"
+      "text": "台股漲勢強勁，中小型科技股獲青睞，資金配置逐步擴大。"
     },
     {
       "name": "資安基金／ETF",
       "stance": "偏多",
-      "text": "國安基金聚焦AI投資，資安領域獲政策與資金雙重關注。"
+      "text": "國安基金聚焦AI投資，資安領域受政策與技術發展雙重支持。"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "AI熱潮未明顯吸引高股息資金，資金配置仍偏保守。"
+      "text": "AI投資熱潮下，高股息基金配置未顯著變化，資金流動趨穩。"
     }
   ],
   "watchlist": [
-    "川普加徵銅關稅可能影響全球供應鏈，需觀察精煉銅價格與相關產業反應。",
-    "台積電法說達3088元，市場對2027年成長預期仍具備強勁支持。",
-    "AMD與輝達的晶片對決持續，AI伺服器訂單重複下單引發市場疑慮。",
-    "Fed升息持續影響美股AI股，需留意資金流向與通膨數據變化。",
-    "台股失守4萬點反映市場調整，需觀察資金回流與基本面支撐。"
+    "川普銅關稅政策持續影響全球供應鏈，可能波及半導體材料成本。",
+    "台積電2027年成長預期強，需觀察法說與實際產能擴張進度。",
+    "美國升息與油價上漲持續壓抑AI股市，需留意資金流向變化。",
+    "AI伺服器訂單重複下單引發市場疑慮，需確認訂單真實性與可持續性。",
+    "台股AI熱潮持續，台灣科技基金配置增加，關注後續資金流入動能。"
   ],
-  "market_updated_at": "2026-12-31 21:51",
-  "overview_updated_at": "2026-12-31 21:57",
+  "market_updated_at": "2026-12-31 23:30",
+  "overview_updated_at": "2026-12-31 23:35",
   "morning_report": {
     "date": "2026-12-31",
     "updated_at": "2026-12-31 07:48",
@@ -3925,7 +3933,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-31 21:51",
+    "updated_at": "2026-12-31 23:30",
     "date": "2026-12-31",
     "prev_days": 5,
     "history": [
@@ -4413,9 +4421,9 @@
     "verdict": "資金由電子零組件、半導體、電腦週邊流出，轉向金融保險、資訊服務、航運；金融保險成交占比升至 7.43%，較前5日平均增加 2.78 個百分點。",
     "source_label": "證交所類股成交量值（12/31 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-31 21:51",
+  "sector_rotation_updated_at": "2026-12-31 23:30",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-31 21:51",
+    "updated_at": "2026-12-31 23:30",
     "source_label": "12/31 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4540,7 +4548,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-31 21:51",
+  "tw_turnover_updated_at": "2026-12-31 23:30",
   "seen_events": [
     {
       "id": "rss-ptt-255b86576bc8",
@@ -4858,6 +4866,30 @@
       "id": "rss-82b9f1adc4b6",
       "k": "AMD推AI晶片對決輝達",
       "t": "AMD推AI晶片對決輝達",
+      "d": "2026-12-31"
+    },
+    {
+      "id": "rss-0508ac4bf21f",
+      "k": "TIPS最高AAA級驗證全台僅4家日月光聯電今年",
+      "t": "TIPS最高AAA級驗證全台僅4家！日月光、聯電今年通過，與台積電、友達並列",
+      "d": "2026-12-31"
+    },
+    {
+      "id": "rss-ce0892ad1cde",
+      "k": "AI伺服器還能旺多久DIGITIMES明年成長放",
+      "t": "AI伺服器還能旺多久？DIGITIMES：明年成長放緩，鴻海、廣達接單仍看俏 | 劉煥彥 | 新聞",
+      "d": "2026-12-31"
+    },
+    {
+      "id": "rss-5f3a0c35c102",
+      "k": "2027機器人邊緣AI產業深度研究台股下一波成長",
+      "t": "2027機器人＋邊緣AI產業深度研究：台股下一波成長商機與投資布局 | 陳學進的貼文",
+      "d": "2026-12-31"
+    },
+    {
+      "id": "rss-7a6083833bb4",
+      "k": "美股封關日開盤走低油價飆升與AI投資疑慮重挫市場",
+      "t": "美股封關日開盤走低 油價飆升與AI投資疑慮重挫市場",
       "d": "2026-12-31"
     },
     {
