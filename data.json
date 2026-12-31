@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 05:35",
+  "updated_at": "2027-01-01 06:18",
   "range": {
     "start": "2026/12/28",
     "end": "2027/01/01"
@@ -14,6 +14,23 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-e1dd8e9f1818",
+      "date": "2027-01-01",
+      "time": "06:12",
+      "added_at": "2027-01-01 06:18",
+      "title": "油價飆升美指下跌 伊朗戰爭陰影",
+      "summary": "伊朗戰爭陰影再起！國際油價飆升逾5% 美股指數封關日全收黑 | 國際要聞 | 全球",
+      "rationale": "與AI供應鏈無實質關聯，未經證實",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "NOWnews今日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFByLWJrVHVOY2VzbzdFTVRvSDhqM05fVy1ad0tTZzduUGctSll0bnNUblA5eHFvT1E4Um8tVUF3TEViSW02eTJhd1NJOEk?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "重複報導"
+    },
     {
       "id": "rss-16b243ccebd8",
       "date": "2027-01-01",
@@ -2661,25 +2678,6 @@
       "shadow_reason": "博通ASIC出貨超越GPU影響AI供應鏈"
     },
     {
-      "id": "rss-acc128d3c3d1",
-      "date": "2026-12-29",
-      "time": "11:22",
-      "added_at": "2026-12-29 16:42",
-      "title": "台積電被低估五大半導體營運比對",
-      "summary": "台積電被低估？五大半導體企業當前營運成績比一比 TechNews",
-      "rationale": "台積電營運成績被比對，暗示潛在估值重估利多",
-      "category": "財報與資金流",
-      "score": 0.8,
-      "companies": [
-        "台積電"
-      ],
-      "source": "TechNews 科技新報",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLVIxT0hCckhBSG9BYTFfMGZjRlVmZ3IyV3psT3hlYmJZSWlqVTRiUGZQSzhFQ0pYRElqZTI1VUp6RzM3T21qUzM0OTFJUV9KTEMyWllKYW9Ra3FEMmktc1plVTJVQnF6UTZiZHJKTmlvd19pOFhvZGxEcGcyeWZoVEpOTXZVY1Z0OTVUVlVJWlNfa1hxUHZRY2laZngwZHlVenhqTnh3dUNBX3dzaWZGRGVqYjdEMV8xTm1oajlfaw?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "無實質衝擊或改變"
-    },
-    {
       "id": "rss-ptt-70dfb1d2f417",
       "date": "2026-12-29",
       "time": "14:43",
@@ -4602,6 +4600,12 @@
       "id": "rss-16b243ccebd8",
       "k": "AI失控輝達資料中心挫敗",
       "t": "AI失控輝達資料中心挫敗",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-e1dd8e9f1818",
+      "k": "伊朗戰爭陰影再起國際油價飆升逾5美股指數封關日全",
+      "t": "伊朗戰爭陰影再起！國際油價飆升逾5% 美股指數封關日全收黑 | 國際要聞 | 全球",
       "d": "2027-01-01"
     },
     {
