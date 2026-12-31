@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 06:18",
+  "updated_at": "2027-01-01 06:57",
   "range": {
     "start": "2026/12/28",
     "end": "2027/01/01"
@@ -15,21 +15,21 @@
   },
   "events": [
     {
-      "id": "rss-e1dd8e9f1818",
+      "id": "rss-b519a623fc95",
       "date": "2027-01-01",
-      "time": "06:12",
-      "added_at": "2027-01-01 06:18",
-      "title": "油價飆升美指下跌 伊朗戰爭陰影",
-      "summary": "伊朗戰爭陰影再起！國際油價飆升逾5% 美股指數封關日全收黑 | 國際要聞 | 全球",
-      "rationale": "與AI供應鏈無實質關聯，未經證實",
+      "time": "03:19",
+      "added_at": "2027-01-01 06:56",
+      "title": "川普關稅致美銅暴漲10%",
+      "summary": "川普銅關稅讓誰笑、讓誰哭？美銅暴漲10% 2027年還有3大變數",
+      "rationale": "銅價上漲可能影響AI電路板成本，但無直接供應鏈衝擊",
       "category": "重大政治人物與政策",
-      "score": 0.0,
+      "score": 0.1,
       "companies": [],
-      "source": "NOWnews今日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFByLWJrVHVOY2VzbzdFTVRvSDhqM05fVy1ad0tTZzduUGctSll0bnNUblA5eHFvT1E4Um8tVUF3TEViSW02eTJhd1NJOEk?oc=5",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Gd1ROd2Flbm9kNi1zVlFGTGJJbE9sYWxidnBJMVdCU3ZuWTk1R0ZReUtTMVhoZU51bjZ1U0k0dHR0UFhvUDVodWU3SUotYU0?oc=5",
       "judged_by": "model",
       "shadow_keep": false,
-      "shadow_reason": "重複報導"
+      "shadow_reason": "與AI供應鏈無實質連結"
     },
     {
       "id": "rss-16b243ccebd8",
@@ -198,6 +198,23 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "AI需求未退，具實質產業影響"
+    },
+    {
+      "id": "rss-8a56ee5178b7",
+      "date": "2026-12-31",
+      "time": "22:23",
+      "added_at": "2027-01-01 06:56",
+      "title": "傳川普擬打擊伊朗油價台股年漲34%",
+      "summary": "傳川普擬打擊伊朗油價飆近6% 全球股市封關台股年漲34% | 民視新聞網",
+      "rationale": "未經證實，油價變動對AI產業無直接影響，且為傳聞",
+      "category": "重大政治人物與政策",
+      "score": -0.8,
+      "companies": [],
+      "source": "LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9iMUE0ano0OVl4SEhKbnBfOG5KYWk2SjlwU0ZkUF9pZVpsX2hCNWt1M3dtaFRfV1lQZlVMX2FCREc1dXNzNzdlbG9lUkFTU1JzRWo0RDln?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "未經證實"
     },
     {
       "id": "rss-8fab45733f87",
@@ -2530,25 +2547,6 @@
       "shadow_reason": "無名專家意見"
     },
     {
-      "id": "rss-af88dd37c235",
-      "date": "2026-12-29",
-      "time": "16:55",
-      "added_at": "2026-12-29 20:15",
-      "title": "美股機器人概念股靠特斯拉與輝達賺錢",
-      "summary": "美股機器人概念股有哪些？從特斯拉 Optimus 到輝達，13 家公司靠什麼賺錢？",
-      "rationale": "機器人概念與AI相關，特斯拉與輝達具備AI技術基礎，屬利多",
-      "category": "財報與資金流",
-      "score": 0.8,
-      "companies": [
-        "輝達"
-      ],
-      "source": "口袋證券",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sWjFwZGZQakZ2dUR6THJibkY5X2FHa0d6a0VERzhpaFpMakctUXcybWlWTmp6X3c3VlRPWnJkTUhxTHIwcm5Obm1Semh6Q0dicEVncGFFSTZ3WEk5LWpBeXpKMlU5dw?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "美股選股教學"
-    },
-    {
       "id": "rss-ptt-f8ba0e31957d",
       "date": "2026-12-29",
       "time": "16:52",
@@ -3751,32 +3749,32 @@
   },
   "market": {
     "gold": {
-      "value": 3584.8,
+      "value": 3588.9,
       "unit": "美元／盎司",
-      "change7d": -1.7,
+      "change7d": -1.58,
       "series": [
         3646.7,
         3603.1,
         3564.2,
         3533.6,
-        3584.8
+        3588.9
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2027-01-01 05:35（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2027-01-01 06:57（台北時間）。"
     },
     "fx": {
-      "value": 33.123,
+      "value": 33.114,
       "unit": "新台幣／美元",
-      "change7d": 0.21,
+      "change7d": 0.18,
       "series": [
         33.054,
         32.985,
         33.061,
         33.006,
-        33.123
+        33.114
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2027-01-01 05:35（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2027-01-01 06:57（台北時間）。"
     }
   },
   "sectors": [
@@ -3828,7 +3826,7 @@
     "輝達資料中心挫敗反映AI應用落地挑戰，產業轉型風險上升",
     "台股AI熱潮持續，但資金流入集中於大廠，中小企業獲利空間受限"
   ],
-  "market_updated_at": "2027-01-01 05:35",
+  "market_updated_at": "2027-01-01 06:57",
   "overview_updated_at": "2027-01-01 05:38",
   "morning_report": {
     "date": "2026-12-31",
@@ -3925,7 +3923,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2027-01-01 05:35",
+    "updated_at": "2027-01-01 06:57",
     "date": "2026-12-31",
     "prev_days": 5,
     "history": [
@@ -4413,9 +4411,9 @@
     "verdict": "資金由電子零組件、半導體、電腦週邊流出，轉向金融保險、資訊服務、航運；金融保險成交占比升至 7.43%，較前5日平均增加 2.78 個百分點。",
     "source_label": "證交所類股成交量值（12/31 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2027-01-01 05:35",
+  "sector_rotation_updated_at": "2027-01-01 06:57",
   "tw_turnover_top10": {
-    "updated_at": "2027-01-01 05:35",
+    "updated_at": "2027-01-01 06:57",
     "source_label": "12/31 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4540,7 +4538,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2027-01-01 05:35",
+  "tw_turnover_updated_at": "2027-01-01 06:57",
   "seen_events": [
     {
       "id": "rss-189642105b40",
@@ -4606,6 +4604,12 @@
       "id": "rss-e1dd8e9f1818",
       "k": "伊朗戰爭陰影再起國際油價飆升逾5美股指數封關日全",
       "t": "伊朗戰爭陰影再起！國際油價飆升逾5% 美股指數封關日全收黑 | 國際要聞 | 全球",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-b519a623fc95",
+      "k": "川普銅關稅讓誰笑讓誰哭美銅暴漲102027年還有",
+      "t": "川普銅關稅讓誰笑、讓誰哭？美銅暴漲10% 2027年還有3大變數",
       "d": "2027-01-01"
     },
     {
@@ -5038,6 +5042,12 @@
       "id": "rss-8fab45733f87",
       "k": "AI嗅覺切入半導體擴大布局",
       "t": "AI嗅覺切入半導體擴大布局",
+      "d": "2026-12-31"
+    },
+    {
+      "id": "rss-8a56ee5178b7",
+      "k": "傳川普擬打擊伊朗油價飆近6全球股市封關台股年漲3",
+      "t": "傳川普擬打擊伊朗油價飆近6% 全球股市封關台股年漲34% | 民視新聞網",
       "d": "2026-12-31"
     },
     {
