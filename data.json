@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 09:30",
+  "updated_at": "2026-12-31 10:24",
   "range": {
     "start": "2026/12/27",
     "end": "2026/12/31"
@@ -14,6 +14,40 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-567cef32220f",
+      "date": "2026-12-31",
+      "time": "10:18",
+      "added_at": "2026-12-31 10:23",
+      "title": "出口管制解除智邦股價漲停利多",
+      "summary": "智邦（2345）做什麼？出口管制警報解除，股價盤中急拉漲停？AI交換器龍頭業務、財報與評價全解析",
+      "rationale": "出口管制警報解除，利多AI交換器業務與股價表現",
+      "category": "重大政治人物與政策",
+      "score": 1.5,
+      "companies": [
+        "永豐金",
+        "智邦"
+      ],
+      "source": "永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMivgRBVV95cUxNMjFybjBxWnVfdnVmVnBwMTFrcnBHUWZ6RFJLUTE4S3FSaTFLUENLY25UTkNGaHpGQW9ZOUtBT1FRQzZnUmY5ZFJORVRpdk1DOE54Z3IyTjExSVVGcWxHUS1kaElIWG55a3htQW8tTFlzLUR5RFllODdVeWszRk5NWV82a2ZhVmlQWHMwM1lxcm5CbzQ4Um1NLWJrOHVVQ3phcEE3UDBuY1h5bFRnMllMNkltcEpoTi1BcmNUSVpqSDBKekNfWWRGdFlOb2lBVFlXZ0NFdl9uY1BwbG45REdveWxYT2gwSDZwWFdnbFZQM1Jrd1d0S2pwY25BbzZXSTZwRG50cjFiZVZKWU93VU9QRnZsS19kTmFKb1NPU3p2b3RPb3FBTTJ4LUJKeXUwMllxN2hPYzRLM2xhTW5fNGlTYjBxblNXMW1ueUxobU5qQXN2QzRxc3MySDRUTnVLbEN6VDVvUDVldlgzOVVBcFd0VlljS2lYc1pRRDRUeUVWT250VFRmcUs2b3BOUm50WE1GM3VaTUV5Zno5NFEzenRILUZzdk5ZVHY2RkE5RWV6QVhFeG4tM3cwcGhZMFFVcUM4dE52ejZnTnp2RjZINFdYeXBFeWZDU3ZYbTFBUlhuaERNdWhfVlRIYV9QNV91VVY5TVd6cXIxVG04YjhQei11cUozQXJkdERGSEZPemNEVTRZTjZYZVB4UTE1Yjk2aTRjOWdzYl9ORWVtaFYxOENjUkxubnpQNnF1dGZoMnB3?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "實際政策解除影響AI供應鏈"
+    },
+    {
+      "id": "rss-b81ee292dc94",
+      "date": "2026-12-31",
+      "time": "08:00",
+      "added_at": "2026-12-31 10:23",
+      "title": "2027年AI投資新趨勢餐飲、旅遊業有望成最大贏家| 財經焦點",
+      "summary": "2027年AI投資新趨勢餐飲、旅遊業有望成最大贏家| 財經焦點",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.7,
+      "companies": [],
+      "source": "newsworld.com.tw",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jTG83N1gwelotMF9hVzYyc0pWcGQtb0p5MWRKVWU4bWhWdEJ0X192OEl1Qm5ncF92MVBpWV9LTHlCb3dTZmx3NTV6cUNVRUF6bmRBdzV3YkFMQQ?oc=5"
+    },
     {
       "id": "rss-ptt-75a73e938b89",
       "date": "2026-12-31",
@@ -796,25 +830,6 @@
       "shadow_reason": "具體指向台積電，與AI供應鏈直接相關"
     },
     {
-      "id": "rss-3026eb01fa52",
-      "date": "2026-12-30",
-      "time": "16:08",
-      "added_at": "2026-12-30 19:48",
-      "title": "MetaAI官預言AI取代人類工作",
-      "summary": "Meta首席AI官驚人預言曝！29歲天才嗆「人類太愚蠢」 未來AI取代工作、科技巨頭掏空全球",
-      "rationale": "預言屬推測，未經證實，對產業實質影響不明",
-      "category": "其他",
-      "score": 0.0,
-      "companies": [
-        "Meta"
-      ],
-      "source": "鏡報",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PVlVPQ1ZUOTBFT3JGQldkdGxsYTVjMDFvb0s3aklGMzhtSTVHUkhhTVpNbGJoM3lkUFdrLXlDcFNQampsR19qX1Zlb0tUSjFqblZz?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "未經證實推測，無實質產業衝擊"
-    },
-    {
       "id": "rss-ptt-d060b3391a8d",
       "date": "2026-12-30",
       "time": "18:09",
@@ -1232,25 +1247,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "影響AI安全與供應鏈風險"
-    },
-    {
-      "id": "rss-56ff4b54cc36",
-      "date": "2026-12-30",
-      "time": "11:57",
-      "added_at": "2026-12-30 13:23",
-      "title": "台積電五連霸2026熱門台股",
-      "summary": "2026年十大熱門台股榜 台積電五連霸",
-      "rationale": "僅為排行榜無實質產業影響",
-      "category": "財報與資金流",
-      "score": 0.0,
-      "companies": [
-        "台積電"
-      ],
-      "source": "Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPa3VKdW1KMllnUkxrTlNOUjBVN3MtcmRSY3pGZnRHYkRfUm41WVlTUUxSMml4SE1iMHFwWHhZMHhnaVIxYkJKa1BQeGpsVHJnUU90aTd6aG5ZQmxlbGItamR4QVZuektac1AzQlRWbjBPTGg2M0VtU2VfTE5XMmVTT0tTQ2hZcElhU2lPQXVYU3dzdm1qWURjZGx1ZklvTEstS0VaTWRvdVFQX25GNlVFZmRPWjNlVFNLWWdkaDB4VWFycUw3U3FFLWVSZ3NscGp1SlZGd21EVmtKaWZuNzJMSlRSMU1mU3ZDTk1GMDNfRC1FRTNQY3dhYS02M2hiRUU4VFE?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "重複報導"
     },
     {
       "id": "rss-9aa37c4d7156",
@@ -4602,14 +4598,26 @@
     },
     {
       "id": "rss-ptt-75a73e938b89",
-      "k": "蘋果也吞了傳同意三星行動DRAM漲價30",
-      "t": "蘋果也吞了！傳同意三星行動DRAM漲價30%",
+      "k": "蘋果同意三星行動DRAM漲價30",
+      "t": "蘋果同意三星行動DRAM漲價30%",
       "d": "2026-12-31"
     },
     {
       "id": "rss-e88097f5a3d3",
-      "k": "Meta羊皮紙計畫內幕砸10億美元掃描2000萬",
-      "t": "Meta「羊皮紙計畫」內幕！砸10億美元掃描2,000萬本書 盜版紀錄也曝光",
+      "k": "Meta砸10億美元掃描2000萬本書",
+      "t": "Meta砸10億美元掃描2000萬本書",
+      "d": "2026-12-31"
+    },
+    {
+      "id": "rss-567cef32220f",
+      "k": "智邦2345做什麼出口管制警報解除股價盤中急拉漲",
+      "t": "智邦（2345）做什麼？出口管制警報解除，股價盤中急拉漲停？AI交換器龍頭業務、財報與評價全解析",
+      "d": "2026-12-31"
+    },
+    {
+      "id": "rss-b81ee292dc94",
+      "k": "2027年AI投資新趨勢餐飲旅遊業有望成最大贏家",
+      "t": "2027年AI投資新趨勢餐飲、旅遊業有望成最大贏家| 財經焦點",
       "d": "2026-12-31"
     },
     {
