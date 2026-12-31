@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 02:43",
+  "updated_at": "2027-01-01 03:30",
   "range": {
     "start": "2026/12/28",
     "end": "2027/01/01"
@@ -14,6 +14,25 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-16b243ccebd8",
+      "date": "2027-01-01",
+      "time": "01:15",
+      "added_at": "2027-01-01 03:30",
+      "title": "AI失控輝達資料中心挫敗",
+      "summary": "失控的 AI、輝達與資料中心挫敗：科技業這一年｜On with Kara Swisher",
+      "rationale": "AI失控與資料中心挫敗顯示產業風險升溫，未經證實",
+      "category": "AI 資料中心建設",
+      "score": -1.1,
+      "companies": [
+        "輝達"
+      ],
+      "source": "BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPZjZxaFdLUHgwa0g2bFZTelNkcUNfb3FfbUJPa19Vb2RFTEJDWmRkUUE1ZldtdnkxZGdtamFhVXptQURLX0FyaElHLTZCeUI1cmpobGtzZXVEZ2hwQjZXVzFKYw?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "揭露產業挫敗，具實質衝擊"
+    },
     {
       "id": "rss-13ece88e8be2",
       "date": "2027-01-01",
@@ -33,6 +52,23 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "外資轉買反映資金流向變化"
+    },
+    {
+      "id": "rss-b3590a945d50",
+      "date": "2027-01-01",
+      "time": "02:07",
+      "added_at": "2027-01-01 02:43",
+      "title": "AI疑雲升息地緣風險壓縮美股",
+      "summary": "華爾街年終收黑：AI疑雲、升息與地緣風險交織，逼近自2022以來最差表現",
+      "rationale": "AI熱潮退卻與升息地緣風險升溫，市場信心受挫，未經證實",
+      "category": "各國金融體系",
+      "score": -1.0,
+      "companies": [],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORWpQZS1WcDQtUXB2TDh6SGZEWnotcWMyeHVzRHhGY1hjSEJya1dUZTJlUzBRalhNUnZ1ZGpYT0JaSVhHN0FDNkd6akJKaFozWV9oUGlhbENqc1BTV196ZW1GZ3RJeG1HdjJ1TnpSU3k5U0hGR0xhMGpSUzQ2X2h6Nkd1Q0dEU3VOUEd6Ulp3?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "影響美股與AI產業資金流向"
     },
     {
       "id": "rss-b731c17789d0",
@@ -68,23 +104,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "台指期受美股下跌實質衝擊"
-    },
-    {
-      "id": "rss-b3590a945d50",
-      "date": "2027-01-01",
-      "time": "02:07",
-      "added_at": "2027-01-01 02:43",
-      "title": "AI疑雲升息地緣風險壓縮美股",
-      "summary": "華爾街年終收黑：AI疑雲、升息與地緣風險交織，逼近自2022以來最差表現",
-      "rationale": "AI熱潮退卻與升息地緣風險升溫，市場信心受挫，未經證實",
-      "category": "各國金融體系",
-      "score": -1.0,
-      "companies": [],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORWpQZS1WcDQtUXB2TDh6SGZEWnotcWMyeHVzRHhGY1hjSEJya1dUZTJlUzBRalhNUnZ1ZGpYT0JaSVhHN0FDNkd6akJKaFozWV9oUGlhbENqc1BTV196ZW1GZ3RJeG1HdjJ1TnpSU3k5U0hGR0xhMGpSUzQ2X2h6Nkd1Q0dEU3VOUEd6Ulp3?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "影響美股與AI產業資金流向"
     },
     {
       "id": "rss-1130791457ea",
@@ -162,6 +181,25 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "AI需求未退，具實質產業影響"
+    },
+    {
+      "id": "rss-8fab45733f87",
+      "date": "2026-12-31",
+      "time": "13:38",
+      "added_at": "2027-01-01 03:30",
+      "title": "AI嗅覺切入半導體擴大布局",
+      "summary": "AI嗅覺切入半導體製造 Ainos化學感知數據破500億筆 攜日月光擴大布局",
+      "rationale": "AI化學感知數據突破500億筆，具體應用擴張，利多供應鏈與技術發展",
+      "category": "其他",
+      "score": 1.5,
+      "companies": [
+        "日月光"
+      ],
+      "source": "UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16U0JWNXA5VzhidkVyX29mSjZuMS11VklyUUVQbzMwaVQ0OFRpTDM3Z2F3YTZnWVg3NXpKUmZFbGVIcDBWOWlkQUhONGtnSGVx0gFWQVVfeXFMTUkwTXhkc2VDUDg5SUNUWFdPTXdlajFLdzNTdE5DS1FCNXRfOEtsVXRGdTM3cFdraXU2U3I2MjV6bGh2VFFoWVhwakZOU3VPcXdGdUQtTlE?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "具體數據與擴張布局，實質影響AI與半導體供應鏈"
     },
     {
       "id": "rss-f1d78372e736",
@@ -2950,25 +2988,6 @@
       "shadow_reason": "懸疑地緣推測無實質衝擊"
     },
     {
-      "id": "rss-43126985f09b",
-      "date": "2026-12-29",
-      "time": "07:15",
-      "added_at": "2026-12-29 07:43",
-      "title": "台指期漲費半上漲家登漲停",
-      "summary": "台指期夜盤漲644點、費半上漲0.84%，家登(3680)漲停-CMoney研究員發文",
-      "rationale": "台指期漲幅顯著，反映市場對AI相關股信心回升",
-      "category": "財報與資金流",
-      "score": 0.8,
-      "companies": [
-        "家登"
-      ],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSEJhdjlUM0FVS0hZR0t1WjNIWlFiOVNpSDY5RElfY1JzT2ZWS043Ym01TGladHRlcWR0YWVmWFV5MU9ueVV6X0FFRXRxa1JPUEVsSTFDb010YXFLbzVWQ3B6V2d3akd6eWM0S25WcWFvejdXd0s4ZEtjbnR1WU01SUlvc1BvM0x6RlE?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "台股指數與漲停有實質表現"
-    },
-    {
       "id": "rss-ptt-435280be16af",
       "date": "2026-12-29",
       "time": "05:29",
@@ -2987,23 +3006,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "美移除軍事名單影響供應鏈"
-    },
-    {
-      "id": "rss-edeccc2a260d",
-      "date": "2026-12-29",
-      "time": "05:02",
-      "added_at": "2026-12-29 07:03",
-      "title": "美國貿易赤字創紀錄抑制AI需求",
-      "summary": "川普關稅擋不住AI狂買！美國11月商品貿易赤字衝1627億美元創紀錄 第4季成長恐剩0.8%",
-      "rationale": "貿易赤字擴大反映需求疲軟，不利AI產業擴產",
-      "category": "重大政治人物與政策",
-      "score": -0.8,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RLUtCc3AtTXZOUk05Z1dxWUFGUEN0REZ0b1FCdkRaYk9NWlI1WGNaSWlTZlRfN3lVWEZFMzRrLVJQSkpKOEVNYzVrWDNLQlE?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "與台股無關"
     },
     {
       "id": "rss-cb57ca9c8d8d",
@@ -4574,26 +4576,32 @@
     },
     {
       "id": "rss-13ece88e8be2",
-      "k": "PRIME盤前判讀1215費半震盪待變數降溫甲骨",
-      "t": "【PRIME盤前判讀 1215】費半震盪待變數降溫，甲骨文過關、外資轉買｜豐雲學堂 2026 年 12 月",
+      "k": "甲骨文過關外資轉買盤前判讀",
+      "t": "甲骨文過關外資轉買盤前判讀",
       "d": "2027-01-01"
     },
     {
       "id": "rss-b731c17789d0",
-      "k": "AI熱潮降溫與升息夾擊美股創2022年以來最疲弱",
-      "t": "AI熱潮降溫與升息夾擊 美股創2022年以來最疲弱年線表現",
+      "k": "AI熱潮降溫升息壓縮美股表現",
+      "t": "AI熱潮降溫升息壓縮美股表現",
       "d": "2027-01-01"
     },
     {
       "id": "rss-ptt-0d33942f398d",
-      "k": "美股封關日道瓊慘崩逾600點台指期重挫588點",
-      "t": "美股封關日「道瓊慘崩逾600點」！台指期重挫588點",
+      "k": "美股道瓊暴跌台指期重挫588點",
+      "t": "美股道瓊暴跌台指期重挫588點",
       "d": "2027-01-01"
     },
     {
       "id": "rss-b3590a945d50",
-      "k": "華爾街年終收黑AI疑雲升息與地緣風險交織逼近自2",
-      "t": "華爾街年終收黑：AI疑雲、升息與地緣風險交織，逼近自2022以來最差表現",
+      "k": "AI疑雲升息地緣風險壓縮美股",
+      "t": "AI疑雲升息地緣風險壓縮美股",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-16b243ccebd8",
+      "k": "失控的AI輝達與資料中心挫敗科技業這一年Onwi",
+      "t": "失控的 AI、輝達與資料中心挫敗：科技業這一年｜On with Kara Swisher",
       "d": "2027-01-01"
     },
     {
@@ -5020,6 +5028,12 @@
       "id": "rss-f1d78372e736",
       "k": "外資賣台積電3617張",
       "t": "外資賣台積電3617張",
+      "d": "2026-12-31"
+    },
+    {
+      "id": "rss-8fab45733f87",
+      "k": "AI嗅覺切入半導體製造Ainos化學感知數據破5",
+      "t": "AI嗅覺切入半導體製造 Ainos化學感知數據破500億筆 攜日月光擴大布局",
       "d": "2026-12-31"
     },
     {
