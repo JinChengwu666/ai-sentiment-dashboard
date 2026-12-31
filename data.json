@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-01 01:56",
+  "updated_at": "2027-01-01 02:43",
   "range": {
     "start": "2026/12/28",
     "end": "2027/01/01"
   },
-  "headline": "台積電與半導體鏈強勢成長，AI投資受政策與成本影響，美股與台股同步顯現資金流動。",
+  "headline": "AI投資熱度減退，升息與地緣風險壓縮美股，台股科技股受資金支持",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -15,21 +15,76 @@
   },
   "events": [
     {
-      "id": "rss-9e7d401c68a2",
+      "id": "rss-13ece88e8be2",
       "date": "2027-01-01",
-      "time": "01:00",
-      "added_at": "2027-01-01 01:55",
-      "title": "AI不擊垮2027勞動市場",
-      "summary": "AI 不會在 2027 年擊垮勞動市場｜富蘭克林坦伯頓｜MTS",
-      "rationale": "未經證實，僅為專家觀點，無實質產業衝擊",
-      "category": "AI 資料中心建設",
-      "score": 0.0,
-      "companies": [],
-      "source": "BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtLVg4elppVlQwaEpvbnhmQ0NlSEhtWlE5ZmdYRnpDNDZvMG5nOVdIUlZHNE9vT0dFYl9XS2tvcVRJR3ZDa0NmV3ZIT1JuUTZxMWtDbWRmRF9rTTRpbGkyZVpfZw?oc=5",
+      "time": "00:46",
+      "added_at": "2027-01-01 02:43",
+      "title": "甲骨文過關外資轉買盤前判讀",
+      "summary": "【PRIME盤前判讀 1215】費半震盪待變數降溫，甲骨文過關、外資轉買｜豐雲學堂 2026 年 12 月",
+      "rationale": "甲骨文過關與外資轉買屬具體市場動作，具利多潛力",
+      "category": "財報與資金流",
+      "score": 0.1,
+      "companies": [
+        "甲骨文",
+        "永豐金"
+      ],
+      "source": "永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxNTENiWklUaG5MU0IzMWh5Qkc5TmVoNFpDWXMyX05wR245c2cxM2RMZVZVUE1LV0FQN1VkYjJBSDBEVlZkZGZQZWNZSnYyUC05TzRrZW9DbC1JeE9MWWlOM0JfT0FsU3lBbmJtSzl2LVhBZlA1dDJFSUR5T1Fta1dlSHFiU0M3WHMzc01rNDJyV0FNZHJqNmIxQWxRRDlHbU0wdVh4WXFnUzU4eWNfWURQbXFLUUtteWZRMWVsMEwza2JjdW9XRFdaNVFfT2JZQWFIYzNSVTA4NVBDWnNPNnJsQ2FiaHl4RXJoR1BmOWxxTVF4amFPalBHZDFvMWFueDBkS2gwYUpyWkhRaEVqdmlJSG5TUVpfWDVZZmxOY2ZVWjJvS0dYdHN4MEtqNUlrLUVIdXZxVTMtYkxqazdzMnNDRmJnclg1cTNwUmlBOTVTLUdjUHhrUmp1bzBuQmVHLVlvWjZkbW9wUnJ3anhPakN0WVdCT185emNYcU8xcW5aOVdJX0E0Mld2SE1hZ2gzZ0JEMDN6RmhpTVo3X3Iydk80?oc=5",
       "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "未經證實"
+      "shadow_keep": true,
+      "shadow_reason": "外資轉買反映資金流向變化"
+    },
+    {
+      "id": "rss-b731c17789d0",
+      "date": "2027-01-01",
+      "time": "01:17",
+      "added_at": "2027-01-01 02:43",
+      "title": "AI熱潮降溫升息壓縮美股表現",
+      "summary": "AI熱潮降溫與升息夾擊 美股創2022年以來最疲弱年線表現",
+      "rationale": "AI熱潮降溫與升息夾擊，市場對AI產業前景轉憂",
+      "category": "各國金融體系",
+      "score": -0.9,
+      "companies": [],
+      "source": "民視財經網",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KeVFHY183VTlHUWk4Z0p1enNLS3pzRm5ZWGFiSTJRLU55dXpFMVlwQW0xT0RxaFQtNk0tQzdFeWJVNlAxV3hTWnhVZDFsS2ZxbmUyVjU2MEw2SXlJdjdCdl9PMHJZZw?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "直接反映AI產業投資情緒轉弱"
+    },
+    {
+      "id": "rss-ptt-0d33942f398d",
+      "date": "2027-01-01",
+      "time": "01:20",
+      "added_at": "2027-01-01 02:43",
+      "title": "美股道瓊暴跌台指期重挫588點",
+      "summary": "美股封關日走低，面臨連跌4日的壓力，不過全年表現仍屬穩健，標普500指數與那斯達克指數皆累計漲幅逾6%，道瓊指數亦上漲逾3%。截稿前，四大指數皆跌，又以道瓊工業指數最慘。而台指期夜盤截稿前也跌588點或1.51%，來到38287",
+      "rationale": "美股道瓊慘跌引發台指期重挫，反映市場風險擴張",
+      "category": "財報與資金流",
+      "score": -0.8,
+      "companies": [],
+      "source": "三立新聞網",
+      "url": "https://www.setn.com/news/1964976",
+      "ptt_push": "8",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "台指期受美股下跌實質衝擊"
+    },
+    {
+      "id": "rss-b3590a945d50",
+      "date": "2027-01-01",
+      "time": "02:07",
+      "added_at": "2027-01-01 02:43",
+      "title": "AI疑雲升息地緣風險壓縮美股",
+      "summary": "華爾街年終收黑：AI疑雲、升息與地緣風險交織，逼近自2022以來最差表現",
+      "rationale": "AI熱潮退卻與升息地緣風險升溫，市場信心受挫，未經證實",
+      "category": "各國金融體系",
+      "score": -1.0,
+      "companies": [],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORWpQZS1WcDQtUXB2TDh6SGZEWnotcWMyeHVzRHhGY1hjSEJya1dUZTJlUzBRalhNUnZ1ZGpYT0JaSVhHN0FDNkd6akJKaFozWV9oUGlhbENqc1BTV196ZW1GZ3RJeG1HdjJ1TnpSU3k5U0hGR0xhMGpSUzQ2X2h6Nkd1Q0dEU3VOUEd6Ulp3?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "影響美股與AI產業資金流向"
     },
     {
       "id": "rss-1130791457ea",
@@ -179,58 +234,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "電力擴建利多AI供應鏈"
-    },
-    {
-      "id": "rss-31edda5913f0",
-      "date": "2026-12-31",
-      "time": "21:46",
-      "added_at": "2027-01-01 00:21",
-      "title": "太空產業吸資搶攻AI算力",
-      "summary": "地面機房遇電力瓶頸 太空產業吸資1,600億美元搶攻AI算力",
-      "rationale": "太空產業搶算力，分流AI投資，利空台股供應鏈",
-      "category": "AI 資料中心建設",
-      "score": -0.5,
-      "companies": [],
-      "source": "蕃新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0Z3hLWjkwTTNGY1oyak5oY3NuRXBNcWoyckdIbExlUlVuNmVReW9BbEZwaTBlUVpZcTlmMGV2VXBzS3FJMWs0amRRNTN3QlFIbWc?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "實質資金移轉影響AI算力供應"
-    },
-    {
-      "id": "rss-ptt-359448ae9f35",
-      "date": "2026-12-31",
-      "time": "18:28",
-      "added_at": "2027-01-01 00:21",
-      "title": "美國擬動武油價飆漲逾5%",
-      "summary": "美國媒體報導，美國總統川普正考慮對伊朗發動新一波軍事打擊，市場憂心中東局勢再度升溫，國際油價今天聞訊飆漲逾5%。. 倫敦北海布倫特原油價格最新報大漲5.57%，來到每桶89.02美元；紐約西德州中級原油價格則勁揚5.74%，來到每桶80.74美元。. 美國今年2月底與以色列聯手對",
-      "rationale": "油價漲跌與AI產業無直接關聯，未經證實",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "中央社",
-      "url": "https://www.cna.com.tw/news/aopl/202612310264.aspx",
-      "ptt_push": "43",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "與AI供應鏈無實質影響"
-    },
-    {
-      "id": "rss-87c013e47483",
-      "date": "2026-12-31",
-      "time": "15:55",
-      "added_at": "2027-01-01 00:21",
-      "title": "台股集團股解析 5大集團33檔股票",
-      "summary": "台股集團股怎麼看？從 5 大集團、33 檔股票看懂子公司與關聯企業",
-      "rationale": "無實質產業衝擊或改變，僅結構分析",
-      "category": "財報與資金流",
-      "score": 0.0,
-      "companies": [],
-      "source": "口袋證券",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lTHBwcEtvaHhrM2hnY1NPV2xEN1FLUXZQMVh3dzFoU1duWlFZby1vazlPWXJqaks4ZmZSd3Q0c0lNOUM5QzR4bGlwTDNyMjBSeDVmR2VFV0NiOHEwMVVqcnlwSmluUQ?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "重複報導"
     },
     {
       "id": "rss-0508ac4bf21f",
@@ -3738,95 +3741,95 @@
   ],
   "stance": {
     "tw": {
-      "label": "利多",
-      "text": "台股AI熱潮漲逾33%，台積電、聯發科獲資金重視，資金流動強勁，台股ETF偏好台灣科技股。"
+      "label": "中性偏多",
+      "text": "台積電、聯發科與台股ETF資金流入，AI相關產業財報表現佳，台股年漲34.91%，顯示本土科技股受市場認可。"
     },
     "us": {
-      "label": "中性偏空",
-      "text": "油價飆升與升息壓抑AI投資，川普關稅政策引發供應鏈調整，美股AI市場遇冷，資金流出。"
+      "label": "利空",
+      "text": "Fed升息與AI投資疑慮加劇，油價飆升壓縮美股表現，輝達受政策與市場冷卻雙重影響。"
     }
   },
   "market": {
     "gold": {
-      "value": 3581.8,
+      "value": 3590.8,
       "unit": "美元／盎司",
-      "change7d": -1.78,
+      "change7d": -1.53,
       "series": [
         3646.7,
         3603.1,
         3564.2,
         3533.6,
-        3581.8
+        3590.8
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2027-01-01 01:12（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2027-01-01 02:43（台北時間）。"
     },
     "fx": {
-      "value": 33.132,
+      "value": 33.112,
       "unit": "新台幣／美元",
-      "change7d": 0.24,
+      "change7d": 0.18,
       "series": [
         33.054,
         32.985,
         33.061,
         33.006,
-        33.132
+        33.112
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2027-01-01 01:12（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2027-01-01 02:43（台北時間）。"
     }
   },
   "sectors": [
     {
       "name": "輝達",
-      "stance": "中性偏空",
-      "text": "川普晶片禁令與市場對AI泡沫的擔憂，導致市值下挫。"
+      "stance": "偏空",
+      "text": "受川普晶片禁令與AI投資冷卻影響，市值下跌。"
     },
     {
       "name": "台積電",
       "stance": "偏多",
-      "text": "2027年飆漲預期強，財報與資金流動持續看好。"
+      "text": "2027年飆漲預期強，財報與資金流持續正面。"
     },
     {
       "name": "聯發科／博通",
       "stance": "偏多",
-      "text": "博通財報上調，鴻海緯創伺服器營收創高，AI伺服器需求強勁。"
+      "text": "博通財報上調，鴻海緯創伺服器營收創高，顯示AI伺服器需求強。"
     },
     {
       "name": "甲骨文／CoreWeave",
-      "stance": "中性",
-      "text": "無直接財報或資金事件，AI投資受全球政策與油價影響。"
+      "stance": "中性偏多",
+      "text": "外資轉買盤，但市場對AI熱潮降溫仍存疑慮。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "台股AI熱潮漲逾33%，資金大量流入台灣科技股。"
+      "text": "半導體三強市值成長，台股AI熱潮漲逾33%，資金持續流入。"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性",
-      "text": "無具體事件支持，資金流向仍以大型科技股為主。"
+      "text": "無明確資金流動或財報事件，資訊不足。"
     },
     {
       "name": "資安基金／ETF",
       "stance": "中性偏多",
-      "text": "AI資料中心電力需求上升，電力與資安基礎建設受關注。"
+      "text": "AI資料中心電力需求上升，資安與電力建設同步發展。"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "無直接相關事件，資金配置未明顯偏移。"
+      "text": "無直接相關事件，未見資金流動或財報支持。"
     }
   ],
   "watchlist": [
-    "台積電2027年飆漲預期持續強化市場信心。",
-    "川普銅關稅與油價飆升對全球供應鏈的實際影響。",
-    "AI資料中心電力需求上升，公用事業電網擴建動能。",
-    "輝達市值受政策禁令影響，競爭者AMD積極對決。",
-    "台股AI熱潮持續擴張，資金流向台灣科技鏈穩定。"
+    "台積電2027年飆漲預期持續獲資金看好，反映長期成長信心。",
+    "外資賣台積電動作需觀察後續是否轉為買盤，影響市場情緒。",
+    "AI晶片競爭加劇，AMD與博通財報表現將影響半導體產業動能。",
+    "川普銅關稅政策可能影響全球供應鏈，需留意電力與材料成本。",
+    "台海開戰威脅雖有提及，但無實際行動，目前仍屬風險邊緣。"
   ],
-  "market_updated_at": "2027-01-01 01:12",
-  "overview_updated_at": "2027-01-01 01:17",
+  "market_updated_at": "2027-01-01 02:43",
+  "overview_updated_at": "2027-01-01 02:46",
   "morning_report": {
     "date": "2026-12-31",
     "updated_at": "2026-12-31 07:48",
@@ -3922,7 +3925,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2027-01-01 01:12",
+    "updated_at": "2027-01-01 02:43",
     "date": "2026-12-31",
     "prev_days": 5,
     "history": [
@@ -4410,9 +4413,9 @@
     "verdict": "資金由電子零組件、半導體、電腦週邊流出，轉向金融保險、資訊服務、航運；金融保險成交占比升至 7.43%，較前5日平均增加 2.78 個百分點。",
     "source_label": "證交所類股成交量值（12/31 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2027-01-01 01:12",
+  "sector_rotation_updated_at": "2027-01-01 02:43",
   "tw_turnover_top10": {
-    "updated_at": "2027-01-01 01:12",
+    "updated_at": "2027-01-01 02:43",
     "source_label": "12/31 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4537,7 +4540,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2027-01-01 01:12",
+  "tw_turnover_updated_at": "2027-01-01 02:43",
   "seen_events": [
     {
       "id": "rss-189642105b40",
@@ -4567,6 +4570,30 @@
       "id": "rss-9e7d401c68a2",
       "k": "AI不會在2027年擊垮勞動市場富蘭克林坦伯頓M",
       "t": "AI 不會在 2027 年擊垮勞動市場｜富蘭克林坦伯頓｜MTS",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-13ece88e8be2",
+      "k": "PRIME盤前判讀1215費半震盪待變數降溫甲骨",
+      "t": "【PRIME盤前判讀 1215】費半震盪待變數降溫，甲骨文過關、外資轉買｜豐雲學堂 2026 年 12 月",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-b731c17789d0",
+      "k": "AI熱潮降溫與升息夾擊美股創2022年以來最疲弱",
+      "t": "AI熱潮降溫與升息夾擊 美股創2022年以來最疲弱年線表現",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-ptt-0d33942f398d",
+      "k": "美股封關日道瓊慘崩逾600點台指期重挫588點",
+      "t": "美股封關日「道瓊慘崩逾600點」！台指期重挫588點",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-b3590a945d50",
+      "k": "華爾街年終收黑AI疑雲升息與地緣風險交織逼近自2",
+      "t": "華爾街年終收黑：AI疑雲、升息與地緣風險交織，逼近自2022以來最差表現",
       "d": "2027-01-01"
     },
     {
@@ -4991,8 +5018,8 @@
     },
     {
       "id": "rss-f1d78372e736",
-      "k": "台股封關日外資大舉調節金融股由買轉賣台積電361",
-      "t": "台股封關日外資大舉調節金融股 由買轉賣台積電3617張",
+      "k": "外資賣台積電3617張",
+      "t": "外資賣台積電3617張",
       "d": "2026-12-31"
     },
     {
