@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 19:17",
+  "updated_at": "2026-12-31 20:00",
   "range": {
     "start": "2026/12/27",
     "end": "2026/12/31"
@@ -14,6 +14,23 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-b00a9819e313",
+      "date": "2026-12-31",
+      "time": "19:31",
+      "added_at": "2026-12-31 19:59",
+      "title": "川普加徵銅關稅 油銅雙漲美元上漲",
+      "summary": "川普祭銅關稅疊加伊朗局勢升溫 油銅雙漲美元創強勁漲幅",
+      "rationale": "銅關稅影響AI供應鏈成本，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -0.5,
+      "companies": [],
+      "source": "民視財經網",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGV0lWVmc0eXR2RExuQUMyUzZoQ1llUVNtbEhtclA4eWVJVzFvUndndWpfMnFLQnJfVjZqU2FuYXFfdWh3djZ2OEYtV2FNalVBTlJYaXlfdy1mcm9ZV3lrLXdXR0Jadw?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "未經證實"
+    },
     {
       "id": "rss-ptt-6715cec35dc7",
       "date": "2026-12-31",
@@ -759,23 +776,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "具體技術合作突破，具實質產業影響"
-    },
-    {
-      "id": "rss-e001f89b0204",
-      "date": "2026-12-30",
-      "time": "16:00",
-      "added_at": "2026-12-31 19:16",
-      "title": "央行升息利多加持 法人喊買金控",
-      "summary": "央行升息利多加持 法人喊買三檔大型金控股",
-      "rationale": "升息利多屬外匯與金融，與AI供應鏈無實質關聯",
-      "category": "各國金融體系",
-      "score": 0.0,
-      "companies": [],
-      "source": "經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQNy16RmMzS3RtOVRGQUg4UFJWdDJzSWVHcmNtWko5Ymh4S21ZNkh6dmpoUlpidHZENDdlcFM4aG1TdTV6bDFQMFBGQ3BpQzNhUzBvc1pldWRvQdIBX0FVX3lxTE5fSnBVbU9vLW5kSThpVTVYeTFpTV9ySkhlVmVVTk5wVzBLLTBfZnlYX2FPbUFncndBbjhqdlkzNlhfc0JINElEZElleWV4OV9tb1VRQldNTmtDWFJZVFJr?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "與AI產業無實質關聯"
     },
     {
       "id": "rss-ptt-c0dda35ed794",
@@ -4820,6 +4820,12 @@
       "d": "2026-12-31"
     },
     {
+      "id": "rss-b00a9819e313",
+      "k": "川普祭銅關稅疊加伊朗局勢升溫油銅雙漲美元創強勁漲",
+      "t": "川普祭銅關稅疊加伊朗局勢升溫 油銅雙漲美元創強勁漲幅",
+      "d": "2026-12-31"
+    },
+    {
       "id": "rss-e3e4a95b30b3",
       "k": "TDCowen示警水門20輝達風波恐撕裂共和黨盧",
       "t": "TD Cowen示警「水門2.0」！輝達風波恐撕裂共和黨、盧特尼克面臨彈劾危機",
@@ -5331,8 +5337,8 @@
     },
     {
       "id": "rss-a16c1a0599bb",
-      "k": "DeepSeek首度併用華為輝達晶片訓練模型月之",
-      "t": "DeepSeek首度併用華為、輝達晶片訓練模型！月之暗面跟進抗美管制，機構估華為總算力仍不到輝達4% | 國際中心 | 新聞",
+      "k": "DeepSeek併用華為晶片抗美管制",
+      "t": "DeepSeek併用華為晶片抗美管制",
       "d": "2026-12-30"
     },
     {
