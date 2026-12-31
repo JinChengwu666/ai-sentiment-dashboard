@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-31 07:45",
+  "updated_at": "2026-12-31 08:27",
   "range": {
     "start": "2026/12/27",
     "end": "2026/12/31"
   },
-  "headline": "全球AI投資熱絡，輝達擴張與台股反彈，但金融升息壓力與供應鏈動態影響市場情緒",
+  "headline": "全球升息壓力壓制科技股，輝達與台股受挫，AI投資趨穩但供應鏈動能顯現",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,41 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-ptt-2c07daf43f71",
+      "date": "2026-12-31",
+      "time": "08:02",
+      "added_at": "2026-12-31 08:23",
+      "title": "Fed會議紀要升息2碼考慮抑制通膨",
+      "summary": "AI新聞摘要. 1.Fed 12月會議紀要：全體同意升息1碼至4%至4.25%，幾乎所有官員認為未來仍需再升息。. 2.兩名官員曾考慮升息2碼，且多數官員上調中性利率估計，顯示抑制通膨恐需更高利率。. 美國聯準會(Fed)周三(30日)公布12月貨幣政策會議紀要，顯示所有與會官員",
+      "rationale": "升息幅度擴大，未經證實但顯示政策趨嚴，抑制AI投資信心",
+      "category": "重大政治人物與政策",
+      "score": -1.0,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6709690",
+      "ptt_push": "7",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "政策趨嚴影響AI產業資金"
+    },
+    {
+      "id": "rss-bb255e7dab4f",
+      "date": "2026-12-31",
+      "time": "08:03",
+      "added_at": "2026-12-31 08:22",
+      "title": "Fed升息AI投資降溫新興市場信心下滑",
+      "summary": "法人觀點：Fed升息＋AI投資降溫疑慮，匯豐示警新興市場投資信心降至2年新低",
+      "rationale": "Fed升息抑制投資，AI投資降溫影響台股供應鏈資金",
+      "category": "各國金融體系",
+      "score": -0.8,
+      "companies": [],
+      "source": "富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY2tEU212akoyNXlma2JSWEdURE1VaGxTRUgxbFVqSnZrdWw5MTh3RmFDYXNZbzI1Q0tHWkwycmRjaHVPZ3BjSGhIN0hyOUh2WWFyZnhpT096V0VrVHpNb1ppMGNpb3JOU1V5WkozaDJFa3J5RzJMSE5iSXJzYUdIV29nQzI4UHVO?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "升息影響AI投資資金流動"
+    },
     {
       "id": "rss-c8bb250db6c0",
       "date": "2026-12-31",
@@ -2001,25 +2036,6 @@
       "shadow_reason": "晶片禁令影響供應鏈"
     },
     {
-      "id": "rss-ff5e4f65b52f",
-      "date": "2026-12-29",
-      "time": "12:43",
-      "added_at": "2026-12-29 17:36",
-      "title": "微軟提出2027AI七大關鍵議題",
-      "summary": "微軟揭2027七大關鍵議題 聚焦AI信任與轉型 | NOWNEWS今日新聞",
-      "rationale": "揭示AI信任與轉型方向，反映產業長期趨勢，具利多潛力",
-      "category": "財報與資金流",
-      "score": 0.5,
-      "companies": [
-        "微軟"
-      ],
-      "source": "LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMU05QVR4Y0pXUExTX2U2VXd2R18teUdWWnVPSDlrSkRrUWlrek4yMU1veDVQcEQzbWVZWmJkRk5PSnVvLVZoQmtZM1N0NFZmVkVMNEsxSmZ6YVNyVDFiWWhKNmdYR1gxSndOVVRGc3h0Q1BWQkRxdTBCdFBmWjlFZ3lPWQ?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "微軟AI議題影響供應鏈"
-    },
-    {
       "id": "rss-26ba901e3d6e",
       "date": "2026-12-29",
       "time": "10:01",
@@ -3229,25 +3245,6 @@
       "shadow_reason": "無名專家意見，屬個人預測"
     },
     {
-      "id": "rss-9f6794d0b00c",
-      "date": "2026-12-28",
-      "time": "11:53",
-      "added_at": "2026-12-28 12:11",
-      "title": "中美科技戰恐燒向台海供應鏈危機",
-      "summary": "中美科技戰恐燒向台海？ 胡錫進：AI供應鏈盡頭是台灣、是台積電",
-      "rationale": "台積電被指為AI供應鏈盡頭，凸顯台灣關鍵地位與戰略重要性",
-      "category": "重大政治人物與政策",
-      "score": 1.0,
-      "companies": [
-        "台積電"
-      ],
-      "source": "中時新聞網",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aOUtubXQ5akF1cU1VdUpPbk5zN1VDbTNFZkFzQ2FoMGhvSnNiV29idFdGZXVCZkVhOF9rdlM3RzllQzlFRjM0Q0paeTVobVFVQlVPZkVMNE9qVHJTTmgwYW4xZ2tNenZyZm1TbXRR?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "中美科技戰影響台積電供應鏈"
-    },
-    {
       "id": "rss-ptt-e0d92d800dca",
       "date": "2026-12-28",
       "time": "09:03",
@@ -3721,12 +3718,12 @@
   ],
   "stance": {
     "tw": {
-      "label": "中性偏多",
-      "text": "台股反攻收復39K，外資回流與ETF人氣上升，資金動能強，雖有成交量凍結，但基本面與國際布局持續受看好"
+      "label": "利空",
+      "text": "台股失守4萬點、資金流出、資金流動性緊縮，反映市場信心受壓。"
     },
     "us": {
-      "label": "中性偏多",
-      "text": "AI投資上修與輝達擴張帶動美股開高，但升息預期與標普死亡交叉導致部分AI股遭拋售，整體趨勢偏穩"
+      "label": "利空",
+      "text": "Fed升息預期與AI股拋售同步，美股受壓，資金外流至新興市場。"
     }
   },
   "market": {
@@ -3762,54 +3759,54 @@
   "sectors": [
     {
       "name": "輝達",
-      "stance": "相對偏多",
-      "text": "獲增資擴張AI版圖，南韓制裁風險與市場鬆動並存，但雲端租價下修與測試部門重組顯示韌性"
+      "stance": "分化",
+      "text": "受南韓制裁與客戶轉向影響，但AI供應鏈優勢與重組測試獲支持。"
     },
     {
       "name": "台積電",
       "stance": "中性",
-      "text": "無直接事件，外資看好進場時機，但缺乏具體動能，市場期待仍待實際政策或財報支撐"
+      "text": "無直接事件，未見資金或政策動向，影響力有限。"
     },
     {
       "name": "聯發科／博通",
-      "stance": "中性",
-      "text": "無直接事件，輝達供應鏈動態影響有限，未見明確訂單或技術突破訊號"
+      "stance": "中性偏多",
+      "text": "輝達供應鏈壓力下，台廠獲利結構受關注，但無明確利多。"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "中性偏空",
-      "text": "AI投資熱潮中未見明確成長動能，OpenAI營收落後反映市場對AI商業化信心略減"
+      "text": "AI資安受挫，市場對雲端算力需求動能存疑。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
-      "stance": "偏多",
-      "text": "輝達擴張與台灣資金回流，台股反攻與ETF人氣上升，資金持續流入科技股"
+      "stance": "偏空",
+      "text": "資金流出、AI投資降溫，財報與資金流動顯示信心下滑。"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性",
-      "text": "無具體事件，資金流動與市場情緒波動，缺乏明確成長或政策支持"
+      "text": "無直接事件，資金流動性緊縮，缺乏明確支持訊號。"
     },
     {
       "name": "資安基金／ETF",
       "stance": "偏多",
-      "text": "資安股逆漲於美股升息環境，反映資金避險需求，AI與資安交疊趨勢強化"
+      "text": "AI資安股逆漲，反映部分資金轉向安全領域。"
     },
     {
       "name": "高股息基金／ETF",
-      "stance": "中性",
-      "text": "無直接事件，台股下跌與資金動能轉向科技，高股息配置未見顯著變化"
+      "stance": "中性偏多",
+      "text": "美股期貨上揚，外資回流，資金配置趨穩。"
     }
   ],
   "watchlist": [
-    "輝達擴張台灣與南韓供應鏈動態，可能影響全球AI佈局與競爭格局",
-    "台股反攻後成交量凍結，需觀察資金持續性與外資買盤動向",
-    "AI雲端租價跌破生死線，反映市場對輝達算力成本壓力的擔憂",
-    "外資買超台股但股價下跌，顯示隱性賣壓仍存，需關注資金結構變化",
-    "高盛上修美AI投資規模，反映全球AI資本投入持續擴張"
+    "輝達客戶轉向谷歌與南韓制裁持續影響其全球供應鏈。",
+    "台股資金流出與成交量縮減顯示投資人信心仍脆弱。",
+    "AI資料中心長約簽約與融資展延反映長期資金到位仍存疑。",
+    "輝達帳期揭露營運壓力，顯示成本與產能壓力加劇。",
+    "86%鉅亨看好AI領航，反映市場對AI長期前景仍保有信念。"
   ],
   "market_updated_at": "2026-12-31 07:45",
-  "overview_updated_at": "2026-12-31 07:13",
+  "overview_updated_at": "2026-12-31 08:31",
   "morning_report": {
     "date": "2026-12-31",
     "updated_at": "2026-12-31 07:48",
@@ -4578,14 +4575,26 @@
     },
     {
       "id": "rss-6437f3ac40e1",
-      "k": "2026財經十大關鍵事件台股曾逼近5萬點11月A",
-      "t": "2026財經十大關鍵事件 台股曾逼近5萬點 11月AI夢醒失守4萬大關 | 產業動態 | 財經",
+      "k": "台股失守4萬點AI夢醒失守",
+      "t": "台股失守4萬點AI夢醒失守",
       "d": "2026-12-31"
     },
     {
       "id": "rss-c8bb250db6c0",
-      "k": "AI變現卡關升息再起夾擊告別一路多頭2027投資",
-      "t": "AI變現卡關、升息再起夾擊 告別一路多頭 2027投資過冬指南",
+      "k": "AI變現卡關升息夾擊多頭告別",
+      "t": "AI變現卡關升息夾擊多頭告別",
+      "d": "2026-12-31"
+    },
+    {
+      "id": "rss-ptt-2c07daf43f71",
+      "k": "升息1碼還不夠Fed會議紀要曝兩官員曾考慮升2碼",
+      "t": "升息1碼還不夠？Fed會議紀要曝兩官員曾考慮升2碼 四大重點一次看",
+      "d": "2026-12-31"
+    },
+    {
+      "id": "rss-bb255e7dab4f",
+      "k": "法人觀點Fed升息AI投資降溫疑慮匯豐示警新興市",
+      "t": "法人觀點：Fed升息＋AI投資降溫疑慮，匯豐示警新興市場投資信心降至2年新低",
       "d": "2026-12-31"
     },
     {
