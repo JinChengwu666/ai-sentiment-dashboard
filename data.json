@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-31 20:00",
+  "updated_at": "2026-12-31 20:53",
   "range": {
     "start": "2026/12/27",
     "end": "2026/12/31"
   },
-  "headline": "台股AI熱潮持續，台積電與半導體受惠，美關稅與升息壓制國際資金流動",
+  "headline": "台股AI熱潮持續，但美升息與關稅政策壓制投資信心",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,37 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-3c44cacd955b",
+      "date": "2026-12-31",
+      "time": "20:47",
+      "added_at": "2026-12-31 20:52",
+      "title": "美國Fed升息影響AI投資熱潮",
+      "summary": "美國經濟2027年面臨4大考驗！市場押注Fed連續升息 AI投資熱潮能撐多久？",
+      "rationale": "Fed連續升息增加融资成本，壓縮AI投資資金，未經證實",
+      "category": "各國金融體系",
+      "score": -0.8,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TaWc2RTNRWFhrYk5DUmJiZGQ4Y3J0Y21Uck9LeUY1anllOU9GUVpYa0ZUNHlPWm96b3dwZXgzSkU3RnJHVC1HTGcxenZITE0?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "升息影響AI投資資金流動"
+    },
+    {
+      "id": "rss-d743166136ed",
+      "date": "2026-12-31",
+      "time": "16:20",
+      "added_at": "2026-12-31 20:52",
+      "title": "崑山科大邀業界專家分享產業技術與應用 探索AI機器人發展趨勢",
+      "summary": "崑山科大邀業界專家分享產業技術與應用 探索AI機器人發展趨勢",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "其他",
+      "score": 0.0,
+      "companies": [],
+      "source": "中央社 CNA",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zcUpPb2VMbGs5ZXpVR3hLWEc3NjRqM1gxd28zUVlDdnZYTFVENWlycXZoZjRsTTZFc3htSXVrLWJBSGJsODhudWFJaUdNVkJ4YjZoWGJB?oc=5"
+    },
     {
       "id": "rss-b00a9819e313",
       "date": "2026-12-31",
@@ -2682,23 +2713,6 @@
       "shadow_reason": "懸疑地緣推測無實質衝擊"
     },
     {
-      "id": "rss-08ee284f1986",
-      "date": "2026-12-29",
-      "time": "07:46",
-      "added_at": "2026-12-29 08:33",
-      "title": "川普放行晶片管制法案引發關注",
-      "summary": "【1229盤前新聞】川普放行晶片管制法案、美軍空襲古巴；台股景氣燈號連 12 紅",
-      "rationale": "晶片管制放行可能升級出口管制風險，未經證實",
-      "category": "重大政治人物與政策",
-      "score": -0.9,
-      "companies": [],
-      "source": "vocus",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44T3BSU3ZaZFJaMkZ3VkFTek9ONUJxTW1RcVM3OXVZaXB5cmxNend1Wmh1THlTVlZTeXltOUNDX0V2LXFncUhtLUU2YUxkS1VESnhhVGRIdVVSVkhZX0HSAWNBVV95cUxNbkFqOEJYMklQMDA3UlBXZm8xanFPN1FPZk14MkVvMXF1cE1TOWtlRDdFSlBNUjVhYXIwWk5PVmVEdm1aS2N6bEo0ZzJ6aHNUaU93WGg0dlR2RmtJOWxsNEFIaVU?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "川普政策具體影響AI供應鏈"
-    },
-    {
       "id": "rss-43126985f09b",
       "date": "2026-12-29",
       "time": "07:15",
@@ -2753,23 +2767,6 @@
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "與台股無關"
-    },
-    {
-      "id": "rss-6c9a6ddb1ca3",
-      "date": "2026-12-29",
-      "time": "05:46",
-      "added_at": "2026-12-29 06:21",
-      "title": "2027台海拉警報 美可能出兵 台握晶片優勢",
-      "summary": "2027台海拉警報！台握晶片、島鏈優勢 美會出兵？專家曝最大變數",
-      "rationale": "軍用需求曝光升高出口管制與政治壓力，未經證實",
-      "category": "重大政治人物與政策",
-      "score": -1.5,
-      "companies": [],
-      "source": "三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA3MUR0bkZQRWMzRGE1cjFKSktINzhDM0FnQm9Td1FURHo4S0VDdjR5NHJ1NWNXbkU1OW95OFNRMkR5WTlTeWxLMNIBTEFVX3lxTFB6Q3RXOTVsSlNxQzk1UHFGZ3lmQ0JJNkxMWnFQdmtleHVudXh2SVowY2pyMmN6aXNYOVFBdDI4VE9jSFdmTHplM0JranI?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "懸疑恐字推測"
     },
     {
       "id": "rss-cb57ca9c8d8d",
@@ -3736,31 +3733,31 @@
   ],
   "stance": {
     "tw": {
-      "label": "利多",
-      "text": "台股AI熱潮與財報表現強勁，台積電、緯創、聯發科獲資金重視，政策支持與產能擴張帶動多頭行情"
+      "label": "中性偏多",
+      "text": "台股AI相關股價上漲，鴻海、台積電獲利亮眼，資金持續流入台灣科技股。"
     },
     "us": {
       "label": "利空",
-      "text": "川普加徵銅關稅與Fed升息壓制美股AI投資，油價波動與通膨壓力削弱資本支出意願"
+      "text": "Fed升息與關稅政策加碼，壓制美股AI投資，導致資金外流與市場降溫。"
     }
   },
   "market": {
     "gold": {
-      "value": 3563.6,
+      "value": 3567.0,
       "unit": "美元／盎司",
-      "change7d": -2.28,
+      "change7d": -2.19,
       "series": [
         3646.7,
         3603.1,
         3564.2,
         3533.6,
-        3563.6
+        3567.0
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-31 19:17（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2026-12-31 20:53（台北時間）。"
     },
     "fx": {
-      "value": 33.11,
+      "value": 33.109,
       "unit": "新台幣／美元",
       "change7d": 0.17,
       "series": [
@@ -3768,63 +3765,63 @@
         32.985,
         33.061,
         33.006,
-        33.11
+        33.109
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-31 19:17（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2026-12-31 20:53（台北時間）。"
     }
   },
   "sectors": [
     {
       "name": "輝達",
-      "stance": "中性偏空",
-      "text": "AI訂單重複下單引發疑慮，市場對需求持續性存疑"
+      "stance": "分化",
+      "text": "AI訂單重複引疑慮，但全球供應鏈調整未明確影響其營收。"
     },
     {
       "name": "台積電",
       "stance": "偏多",
-      "text": "財報與產能擴張消息強勁，2027年飆漲預期與法說達市場期待"
+      "text": "2027年成長預期強，財報達標帶動市場信心。"
     },
     {
       "name": "聯發科／博通",
       "stance": "偏多",
-      "text": "台股ETF資金流入，AI伺服器營收創高帶動需求成長"
+      "text": "台股ETF持續配置，反映市場對台灣半導體需求穩定。"
     },
     {
       "name": "甲骨文／CoreWeave",
-      "stance": "中性",
-      "text": "無直接事件支持，AI市場整體遇冷，投資熱度未顯著提升"
+      "stance": "中性偏空",
+      "text": "美股AI市場遇冷，相關企業受升息與資金流動影響。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "台股AI熱潮與資金偏好強化，科技基金持續配置台灣半導體股"
+      "text": "台股AI熱潮持續，資金大量流入台灣科技基金。"
     },
     {
       "name": "台灣中小型基金",
-      "stance": "中性偏多",
-      "text": "資金偏好台積電與聯發科，中小型基金配置仍有限但有追蹤趨勢"
+      "stance": "中性",
+      "text": "資金配置分散，缺乏明確利多或利空事件支撐。"
     },
     {
       "name": "資安基金／ETF",
       "stance": "偏多",
-      "text": "AI資安受關注，美光與俄羅斯加密動向引發投資者重視"
+      "text": "國安基金聚焦AI投資，反映政策與安全需求上升。"
     },
     {
       "name": "高股息基金／ETF",
-      "stance": "中性",
-      "text": "無直接利多，資金流動偏移至成長型科技股，高股息配置未顯著增加"
+      "stance": "中性偏空",
+      "text": "市場資金轉向成長股，高股息基金配置減少。"
     }
   ],
   "watchlist": [
-    "台積電法說達3088元，反映市場對2027年成長預期強化",
-    "川普加徵銅關稅可能影響全球供應鏈成本，需觀察電路板與半導體成本變化",
-    "Fed升息持續壓制AI投資，台股資金流動受外資資金調度影響",
-    "AI訂單重複下單引發市場疑慮，需確認訂單真實性與持續性",
-    "美光與南非AI合作進展，可能擴展台灣半導體國際佈局"
+    "川普加徵銅關稅可能影響全球供應鏈，需觀察電路板與半導體成本變化。",
+    "台積電2027年成長預期持續獲市場認可，需留意財報達成度與訂單動態。",
+    "Fed升息持續壓制美股，可能導致資金回流台灣科技股。",
+    "AI訂單重複下單引發疑慮，需關注產業是否出現供應過度風險。",
+    "台股失守4萬點反映市場情緒轉冷，需觀察資金流入與基本面支撐。"
   ],
-  "market_updated_at": "2026-12-31 19:17",
-  "overview_updated_at": "2026-12-31 19:21",
+  "market_updated_at": "2026-12-31 20:53",
+  "overview_updated_at": "2026-12-31 20:55",
   "morning_report": {
     "date": "2026-12-31",
     "updated_at": "2026-12-31 07:48",
@@ -3920,7 +3917,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2026-12-31 19:17",
+    "updated_at": "2026-12-31 20:53",
     "date": "2026-12-31",
     "prev_days": 5,
     "history": [
@@ -4408,10 +4405,10 @@
     "verdict": "資金由電子零組件、半導體、電腦週邊流出，轉向金融保險、資訊服務、航運；金融保險成交占比升至 7.43%，較前5日平均增加 2.78 個百分點。",
     "source_label": "證交所類股成交量值（12/31 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2026-12-31 19:17",
+  "sector_rotation_updated_at": "2026-12-31 20:53",
   "tw_turnover_top10": {
-    "updated_at": "2026-12-31 19:17",
-    "source_label": "12/31 盤後成交金額排名（上市，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
+    "updated_at": "2026-12-31 20:53",
+    "source_label": "12/31 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
         "code": "2330",
@@ -4450,6 +4447,18 @@
         "industry": "塑膠"
       },
       {
+        "code": "8299",
+        "name": "群聯",
+        "market": "上櫃",
+        "is_etf": false,
+        "value_yi": 155.8,
+        "close": 1845.0,
+        "change": 40.0,
+        "chg_pct": 2.22,
+        "volume_lots": 8305,
+        "industry": "半導體"
+      },
+      {
         "code": "2454",
         "name": "聯發科",
         "market": "上市",
@@ -4459,6 +4468,30 @@
         "change": 20.0,
         "chg_pct": 0.54,
         "volume_lots": 3911,
+        "industry": "半導體"
+      },
+      {
+        "code": "3105",
+        "name": "穩懋",
+        "market": "上櫃",
+        "is_etf": false,
+        "value_yi": 142.4,
+        "close": 562.0,
+        "change": -4.0,
+        "chg_pct": -0.71,
+        "volume_lots": 25252,
+        "industry": "半導體"
+      },
+      {
+        "code": "6488",
+        "name": "環球晶",
+        "market": "上櫃",
+        "is_etf": false,
+        "value_yi": 129.0,
+        "close": 604.0,
+        "change": 33.0,
+        "chg_pct": 5.78,
+        "volume_lots": 21190,
         "industry": "半導體"
       },
       {
@@ -4496,46 +4529,10 @@
         "chg_pct": 4.58,
         "volume_lots": 11663,
         "industry": "半導體"
-      },
-      {
-        "code": "2345",
-        "name": "智邦",
-        "market": "上市",
-        "is_etf": false,
-        "value_yi": 107.7,
-        "close": 1875.0,
-        "change": 170.0,
-        "chg_pct": 9.97,
-        "volume_lots": 5858,
-        "industry": "通信網路"
-      },
-      {
-        "code": "2049",
-        "name": "上銀",
-        "market": "上市",
-        "is_etf": false,
-        "value_yi": 80.1,
-        "close": 396.5,
-        "change": 10.5,
-        "chg_pct": 2.72,
-        "volume_lots": 20162,
-        "industry": "電機機械"
-      },
-      {
-        "code": "3443",
-        "name": "創意",
-        "market": "上市",
-        "is_etf": false,
-        "value_yi": 79.4,
-        "close": 6810.0,
-        "change": -45.0,
-        "chg_pct": -0.66,
-        "volume_lots": 1161,
-        "industry": "半導體"
       }
     ]
   },
-  "tw_turnover_updated_at": "2026-12-31 19:17",
+  "tw_turnover_updated_at": "2026-12-31 20:53",
   "seen_events": [
     {
       "id": "rss-ptt-255b86576bc8",
@@ -4821,8 +4818,20 @@
     },
     {
       "id": "rss-b00a9819e313",
-      "k": "川普祭銅關稅疊加伊朗局勢升溫油銅雙漲美元創強勁漲",
-      "t": "川普祭銅關稅疊加伊朗局勢升溫 油銅雙漲美元創強勁漲幅",
+      "k": "川普加徵銅關稅油銅雙漲美元上漲",
+      "t": "川普加徵銅關稅 油銅雙漲美元上漲",
+      "d": "2026-12-31"
+    },
+    {
+      "id": "rss-3c44cacd955b",
+      "k": "美國經濟2027年面臨4大考驗市場押注Fed連續",
+      "t": "美國經濟2027年面臨4大考驗！市場押注Fed連續升息 AI投資熱潮能撐多久？",
+      "d": "2026-12-31"
+    },
+    {
+      "id": "rss-d743166136ed",
+      "k": "崑山科大邀業界專家分享產業技術與應用探索AI機器",
+      "t": "崑山科大邀業界專家分享產業技術與應用 探索AI機器人發展趨勢",
       "d": "2026-12-31"
     },
     {
