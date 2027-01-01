@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 07:13",
+  "updated_at": "2027-01-02 07:53",
   "range": {
     "start": "2026/12/29",
     "end": "2027/01/02"
@@ -14,6 +14,40 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-4e126690a47f",
+      "date": "2027-01-02",
+      "time": "07:39",
+      "added_at": "2027-01-02 07:53",
+      "title": "油價飆破80美元與銅關稅夾擊",
+      "summary": "美股封關日創十年最差 油價飆破80美元與銅關稅夾擊",
+      "rationale": "與AI供應鏈無直接實質衝擊，未經證實",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "蕃新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rV3pkcm1ManB4UmNYaWVRUzl6X3NYTHVBZzltNHZOY2Y1WWlxbmF5Q0ZLTGNnRVAxRk9YdXdmazg1SVFUWGNEUW5ETnI3Vm5FRHc?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "重複報導"
+    },
+    {
+      "id": "rss-aaa505c960b7",
+      "date": "2027-01-02",
+      "time": "07:30",
+      "added_at": "2027-01-02 07:53",
+      "title": "美以空襲伊朗引油價升機票漲",
+      "summary": "美國、以色列再度空襲伊朗！德黑蘭多處爆炸，油價機票先看3件事",
+      "rationale": "無實質影響台股或AI供應鏈，未經證實",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "TEEPR 亮新聞",
+      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOSFV0Y3E0VlJLT3RSS2xsbmZUOW9ONUx4eWhtMThkbzNaNGRkNG5MeGJZTFh1MmEyUlktSnFaaElIdXBSaGpJQkpYRVFsalI3bkdZZkhuVkdVYnhNUUNrTHA3QS1PMnVlSkgzWnNWdXR2QlB2M2dZYUZVWW51Mk0xcU8xSHpUUEV2RG5nMy11TU1OaWxyczFYTUpFRHhLdzBxRU5CSThaR2hHUnRxUmoyTHNDOE9TcGdZQng3M2xwenJRdHByd2tJdDE3aTYwR3B0dEJ2dVYxektHSnhJVWxmSDRMUzU2TlROd1JlemYtMXRuaTdBdHJsSVBsY1I5SWJiODA0MmVYZS16WHFJTU9WNXhFOWwyeWJOT25YblVKTnhSQ2dveUhKU3ZMbHE0Y0lRSHdfV2NuNVVlQThiQ1FMWkE4VG5zUjdoZzcxTkoxMzlhU0JqN0E?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "重複報導"
+    },
     {
       "id": "rss-44c8b3cb1330",
       "date": "2027-01-02",
@@ -51,23 +85,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "技術能力強化，具實質供應鏈影響"
-    },
-    {
-      "id": "rss-56ffab44c16d",
-      "date": "2027-01-02",
-      "time": "00:10",
-      "added_at": "2027-01-02 06:35",
-      "title": "印度數據中心吸金三成躍升主力",
-      "summary": "印度房產獲75億美元投資 數據中心吸金三成躍升主力",
-      "rationale": "數據中心投資增加，反映AI基礎設施擴張需求，利多供應鏈",
-      "category": "財報與資金流",
-      "score": 0.5,
-      "companies": [],
-      "source": "蕃新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YMk5mV2x6RFdqeXA0QUFHd1pyTEZMcV9mSmU1YTR6VjAyUlA1SnBLSWZoWHl3VXJPbGpuQW0tOElfbThNR2pObnllUm9UUmJ1UHc?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "數據中心需求成長，影響AI供應鏈佈局"
     },
     {
       "id": "rss-9b9eb7185f87",
@@ -125,14 +142,17 @@
       "date": "2027-01-01",
       "time": "09:10",
       "added_at": "2027-01-02 07:13",
-      "title": "【即時新聞】川普祭15%銅關稅帶動自由港麥克莫蘭(FCX)大漲逾12%，AI資料中心成本恐攀升！",
+      "title": "川普祭15%銅關稅AI資料中心成本恐攀升",
       "summary": "【即時新聞】川普祭15%銅關稅帶動自由港麥克莫蘭(FCX)大漲逾12%，AI資料中心成本恐攀升！",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "rationale": "銅關稅升級抬高AI資料中心成本，增加供應鏈壓力",
       "category": "AI 資料中心建設",
-      "score": 0.7,
+      "score": -1.0,
       "companies": [],
       "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPd2JEcjNmQl9ESmhKSElwVjd1VS1Idnhnb042Xy1HMHJmOW5Ra0lzNC1UeUwtTlpvRmFTYlNCd1NpbVVQYjRiSTNGUEF2NU9sMHluRm1NSllpNlZWM2VTOXhuVmoyRWUxTGtfOW9XYzRTYnFwR05meUVQY2tLaTlhaS13MUNzV21LQmRna2hlelk?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPd2JEcjNmQl9ESmhKSElwVjd1VS1Idnhnb042Xy1HMHJmOW5Ra0lzNC1UeUwtTlpvRmFTYlNCd1NpbVVQYjRiSTNGUEF2NU9sMHluRm1NSllpNlZWM2VTOXhuVmoyRWUxTGtfOW9XYzRTYnFwR05meUVQY2tLaTlhaS13MUNzV21LQmRna2hlelk?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "影響AI供應鏈成本與生產"
     },
     {
       "id": "rss-ffb8200a45c2",
@@ -462,23 +482,6 @@
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "重複報導"
-    },
-    {
-      "id": "rss-188b8a6f1237",
-      "date": "2027-01-01",
-      "time": "13:02",
-      "added_at": "2027-01-02 01:07",
-      "title": "國安基金擴增規模三讀有望通過",
-      "summary": "國安基金銀彈來了！財長莊翠雲：擴增規模年初有望三讀通過",
-      "rationale": "擴增國安基金規模提供潛在資金支持，利多AI產業發展",
-      "category": "各國金融體系",
-      "score": 0.8,
-      "companies": [],
-      "source": "經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OOFlxYk05RlN6Wm5YcExoU0NCSm9tWGQ5VHRPZDVSb1VYbW5nbTVWQ3FnNHVSV1VfU21FdVFJcUhKRklicE1IY2xlY19wcGhHRW0wT0ZYdXJ3UdIBX0FVX3lxTE53RXNVWWVPMFBLY0x5VnNlbjVoLUVlc295Z3lCenlNc2ZYYzBNTTBwdVRIMlNVaGJfQktGNUYyZFI0QWpvVlFrYTd5dzdhRjZPR2JielN0TllxZTh2UmVF?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "具體政策推動，具實質產業影響"
     },
     {
       "id": "rss-ptt-1f7b51652293",
@@ -4540,6 +4543,18 @@
       "d": "2027-01-02"
     },
     {
+      "id": "rss-4e126690a47f",
+      "k": "美股封關日創十年最差油價飆破80美元與銅關稅夾擊",
+      "t": "美股封關日創十年最差 油價飆破80美元與銅關稅夾擊",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-aaa505c960b7",
+      "k": "美國以色列再度空襲伊朗德黑蘭多處爆炸油價機票先看",
+      "t": "美國、以色列再度空襲伊朗！德黑蘭多處爆炸，油價機票先看3件事",
+      "d": "2027-01-02"
+    },
+    {
       "id": "rss-189642105b40",
       "k": "核心PPI高於預期AI需求未退",
       "t": "核心PPI高於預期 AI需求未退",
@@ -5093,8 +5108,8 @@
     },
     {
       "id": "rss-ffb8200a45c2",
-      "k": "神秘科技巨頭狂掃電網兩筆56GW資料中心供電協議",
-      "t": "神秘科技巨頭狂掃電網 兩筆5.6GW資料中心供電協議出爐 - 商傳媒",
+      "k": "科技巨頭簽56GW資料中心供電協議",
+      "t": "科技巨頭簽5.6GW資料中心供電協議",
       "d": "2027-01-01"
     },
     {
