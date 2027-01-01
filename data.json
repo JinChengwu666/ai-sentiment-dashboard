@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-02 01:07",
+  "updated_at": "2027-01-02 01:42",
   "range": {
     "start": "2026/12/29",
     "end": "2027/01/02"
   },
-  "headline": "AI晶片競爭加熱，輝達股價大跌引供應鏈調整，台積電與台灣科技鏈受關注",
+  "headline": "AI晶片競爭加熱，輝達受政策與財報衝擊，台灣供應鏈受關注",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -49,6 +49,142 @@
       "shadow_reason": "重複報導"
     },
     {
+      "id": "rss-9b60d8aecbd5",
+      "date": "2027-01-01",
+      "time": "17:38",
+      "added_at": "2027-01-02 01:42",
+      "title": "油價飆升債市重挫收益率創新高",
+      "summary": "美國債市：國債隨油價飆升而重挫 2年期收益率創2024年以來新高",
+      "rationale": "油價漲跌影響債市，與AI產業無直接關聯",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "風火輪傳媒有限公司",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3QmUxakZ0dE50VjNnT21GYjNaR1V6UVA0b1FYUl82Q2pIZ2ttaXVTWjIxajdNcC05V0lKamJFa2NlUzJLcnQ2NUktTTRldmdQYno3ekdMU1g3eWlNZDgwdDRLWkhYTmNNYTJESDZ3UTVMMmRN?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "與台股AI供應鏈無實質影響"
+    },
+    {
+      "id": "rss-769538114256",
+      "date": "2027-01-01",
+      "time": "08:28",
+      "added_at": "2027-01-02 01:42",
+      "title": "川普考慮對伊朗行動 油價飆升7%",
+      "summary": "川普考慮恢復對伊朗行動 國際油價飆升7％",
+      "rationale": "油價飆升引發全球成本上升，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -0.5,
+      "companies": [],
+      "source": "自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjNEY3a050YkcwV3NGaUo4NllkQ0NJeEwyZ1BMNUNQSGluQzFoa19QT3F2UjI3em8ya2FtYkF6bFhiME1UVjJoc09wSnBVelN1dmlQQkZ6eVlxeFdTeWxR0gFkQVVfeXFMT1NwTDZPQk5iejE3dlprQy1CU196OEJzaFpaTFFwOU1ncGVnRnZ2UXZGYkh6XzgwZkpONXIxSFc0Q0pKSW5fTUNsZFV6cllHMGNBaWI1SllsaHBJUGd0OG9KWlN0VA?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "與AI產業無實質衝擊"
+    },
+    {
+      "id": "rss-03245194346a",
+      "date": "2027-01-01",
+      "time": "10:30",
+      "added_at": "2027-01-02 01:42",
+      "title": "川普擬重啟對伊朗軍事行動 油價2026暴漲5成",
+      "summary": "川普擬重啟對伊朗大規模軍事打擊！油價2026全年暴漲近5成創5年最大漲幅",
+      "rationale": "油價暴漲引發全球供應鏈成本上升，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -0.8,
+      "companies": [],
+      "source": "Newtalk新聞",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PM3JwZmhPR1RsMG1DV3h6cVdXcTFyZ3E1SjVEQ2l1QUVMcEJnMkEyLWNTZWozMThaX05kaDB2WmY5RGZFbTdNdzBWWXE2dTdTS3k4UW11V2VuN28?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "與AI產業無實質衝擊"
+    },
+    {
+      "id": "rss-d85a55610a2d",
+      "date": "2027-01-01",
+      "time": "16:14",
+      "added_at": "2027-01-02 01:42",
+      "title": "2026海外市場回顧無AI具體事項",
+      "summary": "跌宕起伏的2026--一文回顧過去12個月海外市場發生了什麼？",
+      "rationale": "無AI產業具體事實或影響描述",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [],
+      "source": "富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUkdGZXc1a00wMUF1THZDTjlzX0w5bElWTUVGbmRlVlM3SEJudy1lTmVTRlZFM01jWkJvWVQ0NWRMQUlSYmtwbTRPcmVWaTcwNE9MbkY2QlltbFRMOExJVmE0aldIeXdxZThsVHVBaWF3WVBZc1YxWUQ4N0N2OUVRRk1FdjRzZS1mV21ndW5LNDRwZnpXc01tQ21UQjYzOWpG?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "重複報導"
+    },
+    {
+      "id": "rss-4a2756604772",
+      "date": "2027-01-01",
+      "time": "08:35",
+      "added_at": "2027-01-02 01:42",
+      "title": "美股喵日報 2027年1月1日",
+      "summary": "美股喵日報｜2027.01.01",
+      "rationale": "無具體事實內容，屬媒體日報，未經證實",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [],
+      "source": "vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03Smw0VnoyRXZTSzhtcE5YdF9YcWR4bkw0LUZfRk85bVVZM09WUkV1aHdnUjhPZlJIX0JxUFBwYXVaTWlWS2FKeWdjeWhBR0c5bzZBeW1Gc2NHejRpaVHSAWNBVV95cUxQc1pLZE13TWhtNC0xZmRjcF9PaFJsQzZ6UUpscUZPRXVKNnRoaUYxNnlGQTQ0c20xZ0RoX0NqMklLNDluZ2dSb1BhWlVxZngyTmtxaFE4MnE5c2tpZFNPSjJvS3c?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "無實質產業影響"
+    },
+    {
+      "id": "rss-786442d7a201",
+      "date": "2027-01-01",
+      "time": "11:00",
+      "added_at": "2027-01-02 01:42",
+      "title": "MyData個資泄漏引資安危機",
+      "summary": "45.89萬戶個資蒸發引爆金融海嘯？MyData重大資安黑洞 金管會急滅火",
+      "rationale": "個資外洩危及資料安全，AI訓練數據來源受影響，風險上升",
+      "category": "各國金融體系",
+      "score": -1.5,
+      "companies": [],
+      "source": "鏡新聞",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0zRUhCWHBZWHk3QTc3RWRYVmNNNE5RTVR0dzN1TFpCcnRsRHNibVFOWENMN3JUbkZ0MXkteGd6cy1fRGNaSnV4Nmc0b205VkxQVXZlMU5uV1dFYnQyNl9zUTVR?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "個資泄漏影響AI資料供應鏈安全"
+    },
+    {
+      "id": "rss-9001ff5fdd45",
+      "date": "2027-01-01",
+      "time": "16:50",
+      "added_at": "2027-01-02 01:41",
+      "title": "NRG簽30億美元AI電廠案",
+      "summary": "NRG拿下30億美元AI電廠案，合約條款撐得起這波反彈嗎？-基本面選股技法 - 邱柏",
+      "rationale": "大型電廠案顯示AI能源需求成長，具實質供應鏈衝擊",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQN1NJWjJSSU5rVlNkNVVtN1BfeVA1WHRTMk00bkNxU2l1c01XQ3JPWEJoQjdBXzFNWDFMMDlyOVBBQTFINEYzSnY4Q0dwRlZYVlNIbHBaVG01dHU5elU3QXlFbWx0c0N3b0RUaHlLMUtjZWtuQXBaQWwtUlZWekNwaHhR?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "實質AI電廠訂單，影響供應鏈"
+    },
+    {
+      "id": "rss-c4713554cd6f",
+      "date": "2027-01-01",
+      "time": "15:46",
+      "added_at": "2027-01-02 01:41",
+      "title": "美國儲能需求升南韓電池廠受惠",
+      "summary": "美國儲能需求超越電動車 南韓電池大廠受惠轉單商機",
+      "rationale": "儲能與AI無直接關聯，未經證實",
+      "category": "AI 資料中心建設",
+      "score": 0.1,
+      "companies": [],
+      "source": "LIFE 生活網",
+      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPSUcyejhkT1JxN3RESU9mc1M2VVR5a0xSNFh1Y1VOVmplNFZIajNSTklnNlRfZFJvc3dCdkx0QlN0a3ZuR3FEYkRqSXNYTGJXVGhGZXZ6c3M4N3l3VTBweW9heHBfSDJvS0RkdzU4LV9pNGw1bWEyVzlIUHVWYnZpN3k0NERwdnZUMEszWjZrR0tQZmxrV1JiTldmdWNJcVBkaFRjemh1SHc2QTZhZnJrUUdwQVdBRzluaGJzaG05akRnSmFPWW40YUd0OU9BY3pUNi1MUnBMd3RUcEgxRWYycFktclB2RGdPNmJyLUdkNGJLX2Zka0Q1cFIxTVg3NUNNeGZvMm1KOENOU1hRSDFhNTdqcEtqNkVCYjFKdm0yVjFXWXlOVlRhallycGFCa2RDRFN4RTh0bWQ4eTV6alVzQl93a2lULVAwSHN1VjFRallzd2hZSzNwVGwxcWc?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "與AI產業無實質關聯"
+    },
+    {
       "id": "rss-c0f090183057",
       "date": "2027-01-01",
       "time": "04:45",
@@ -68,23 +204,6 @@
       "shadow_reason": "技術進展預期具實質影響"
     },
     {
-      "id": "rss-8dff1a99a7ac",
-      "date": "2027-01-01",
-      "time": "20:12",
-      "added_at": "2027-01-02 01:07",
-      "title": "川普第二任晶片組合拳影響AI供應鏈",
-      "summary": "第二任的川普，使出的晶片組合拳，到底換到什麼？",
-      "rationale": "未經證實，僅為推測與問句，無具體政策或事實",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ON2JOTUpzYWFIQ3E2cEdkcUR3LUlJRGNNZ3NMNGg3ZTFQWHhMMF9NMWg5UEowWEJtSnJRMGFLRXd2MXJGTm5LX1dxMTVKS3laZlRUNjhkRG40NE5ES3fSAWNBVV95cUxNWTlybjMxTG81eXFRRmJUSktMdVZuZEdpNnpmaGtiQ3VoVzJtdnJDazZabzVNQjM0WWd1LXYzYXNxVE5ac3NNeTJINzl0OG4yYmZKTWFFamF0YllheS0xMEtLN2c?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "未經證實"
-    },
-    {
       "id": "rss-50edcda76557",
       "date": "2027-01-01",
       "time": "03:53",
@@ -100,6 +219,23 @@
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "與台股AI供應鏈無實質衝擊"
+    },
+    {
+      "id": "rss-5cefc60a1acb",
+      "date": "2027-01-01",
+      "time": "14:55",
+      "added_at": "2027-01-02 01:07",
+      "title": "能源股漲打敗科技股 莫德納飆漲",
+      "summary": "美股2026大洗牌！能源股漲逾40%打敗科技股 莫德納飆764%成最大黑馬",
+      "rationale": "能源股崛起反映資金移動，科技股受擠壓，AI供應鏈資金面受壓，未經證實",
+      "category": "財報與資金流",
+      "score": -0.8,
+      "companies": [],
+      "source": "FTNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZS3JWTF9HRlNkZ0tFc1pPNlhaaTU0X1RxQTJQeG43NUpkS1QxQU93VmxHV2p0T0ZWZjZ2YnRhREp5SWdvOUlUNjJnUQ?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "重複報導"
     },
     {
       "id": "rss-4cb6bf23c11e",
@@ -119,6 +255,20 @@
       "shadow_reason": "與AI產業無實質關聯"
     },
     {
+      "id": "rss-ec593d79c2f0",
+      "date": "2027-01-01",
+      "time": "20:57",
+      "added_at": "2027-01-02 01:07",
+      "title": "2027首隻黑天鵝 中東戰雲升 市場憂升息 | EBC 東森新聞",
+      "summary": "2027首隻黑天鵝 中東戰雲升 市場憂升息 | EBC 東森新聞",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "各國金融體系",
+      "score": -0.7,
+      "companies": [],
+      "source": "LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GcWdKOWV1Z3EtaXRrejdaZ2JuV0ZXX1ZUR0c1cTNxUTB1bTNFV0RoV2Z5anpTYU40Ylh6eXRZcXhHOUpaQVpTZmM4dndkLV9kMGpOQkV3?oc=5"
+    },
+    {
       "id": "rss-160e9689eb2f",
       "date": "2027-01-01",
       "time": "05:52",
@@ -136,32 +286,20 @@
       "shadow_reason": "重複報導"
     },
     {
-      "id": "rss-ec593d79c2f0",
+      "id": "rss-011c3bf6d508",
       "date": "2027-01-01",
-      "time": "20:57",
+      "time": "19:30",
       "added_at": "2027-01-02 01:07",
-      "title": "2027首隻黑天鵝 中東戰雲升 市場憂升息 | EBC 東森新聞",
-      "summary": "2027首隻黑天鵝 中東戰雲升 市場憂升息 | EBC 東森新聞",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
-      "category": "各國金融體系",
-      "score": -0.7,
-      "companies": [],
-      "source": "LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GcWdKOWV1Z3EtaXRrejdaZ2JuV0ZXX1ZUR0c1cTNxUTB1bTNFV0RoV2Z5anpTYU40Ylh6eXRZcXhHOUpaQVpTZmM4dndkLV9kMGpOQkV3?oc=5"
-    },
-    {
-      "id": "rss-5cefc60a1acb",
-      "date": "2027-01-01",
-      "time": "14:55",
-      "added_at": "2027-01-02 01:07",
-      "title": "能源股漲打敗科技股 莫德納飆漲",
-      "summary": "美股2026大洗牌！能源股漲逾40%打敗科技股 莫德納飆764%成最大黑馬",
-      "rationale": "能源股崛起反映資金移動，科技股受擠壓，AI供應鏈資金面受壓，未經證實",
+      "title": "主力掃00631L超200萬張喊台股衝6萬點",
+      "summary": "主力狂掃00631L逾200萬張！超馬芭樂喊台股衝6萬點 2027年首選「波段神卡」、00919存股王牌：配息一路到Q3",
+      "rationale": "主力大量買入非AI股，屬資金移動，未涉AI產業實質動向，且為市場預測與投資建議，未經證實",
       "category": "財報與資金流",
       "score": -0.8,
-      "companies": [],
-      "source": "FTNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZS3JWTF9HRlNkZ0tFc1pPNlhaaTU0X1RxQTJQeG43NUpkS1QxQU93VmxHV2p0T0ZWZjZ2YnRhREp5SWdvOUlUNjJnUQ?oc=5",
+      "companies": [
+        "群益台灣精選高息"
+      ],
+      "source": "旺得富理財網",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SU0lkd3lwSjBxamxHc0NjX0pPdW9SeDBfQmFKWWl2QnRwSnlRVjAxMl9mSUREVWktVTNER2N6bVlYanE1V3o3YlJnYm9HaU1abzcwYjhwdmlQTnp4ODJvemp1OUtCTDVOLXc?oc=5",
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "重複報導"
@@ -184,23 +322,21 @@
       "shadow_reason": "具體政策推動，具實質產業影響"
     },
     {
-      "id": "rss-011c3bf6d508",
+      "id": "rss-d311a1d9f9a4",
       "date": "2027-01-01",
-      "time": "19:30",
+      "time": "10:18",
       "added_at": "2027-01-02 01:07",
-      "title": "主力掃00631L超200萬張喊台股衝6萬點",
-      "summary": "主力狂掃00631L逾200萬張！超馬芭樂喊台股衝6萬點 2027年首選「波段神卡」、00919存股王牌：配息一路到Q3",
-      "rationale": "主力大量買入非AI股，屬資金移動，未涉AI產業實質動向，且為市場預測與投資建議，未經證實",
-      "category": "財報與資金流",
-      "score": -0.8,
-      "companies": [
-        "群益台灣精選高息"
-      ],
-      "source": "旺得富理財網",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SU0lkd3lwSjBxamxHc0NjX0pPdW9SeDBfQmFKWWl2QnRwSnlRVjAxMl9mSUREVWktVTNER2N6bVlYanE1V3o3YlJnYm9HaU1abzcwYjhwdmlQTnp4ODJvemp1OUtCTDVOLXc?oc=5",
+      "title": "空單擠爆股市利多",
+      "summary": "利空幾乎出盡、空單擠爆：為什麼 2027 年初的股市不該看太悲觀？",
+      "rationale": "空單擠爆反映市場信心回升，具實質買盤動能",
+      "category": "統計數據",
+      "score": 0.8,
+      "companies": [],
+      "source": "vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GZ1o4RGRSZmV6TVZ6VEg5T0dJNWlVREdrTzdldTlHOTI5a3FZWExHYWt2WDc0amM3YlBMT2RzX050SFRLYzJ5RXJPeW5WamJMbkZaS2dvN04tcXJoSkHSAWNBVV95cUxNeUJDUXJBZGkxZVZXVG5pLXJWcHZLcnZ3eVBXTWVLTlNYTmh2cTVZaVBxdWZJMDFqQWVQN1JCb2M5bTNESmp2aGEtaGM3SFRrYWZzbGJVU0c5Vzl3WjU3bU9KekE?oc=5",
       "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "重複報導"
+      "shadow_keep": true,
+      "shadow_reason": "市場買盤活絡，具實質衝擊"
     },
     {
       "id": "rss-806c2dff946b",
@@ -220,23 +356,6 @@
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "與AI產業無實質影響"
-    },
-    {
-      "id": "rss-d311a1d9f9a4",
-      "date": "2027-01-01",
-      "time": "10:18",
-      "added_at": "2027-01-02 01:07",
-      "title": "空單擠爆股市利多",
-      "summary": "利空幾乎出盡、空單擠爆：為什麼 2027 年初的股市不該看太悲觀？",
-      "rationale": "空單擠爆反映市場信心回升，具實質買盤動能",
-      "category": "統計數據",
-      "score": 0.8,
-      "companies": [],
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GZ1o4RGRSZmV6TVZ6VEg5T0dJNWlVREdrTzdldTlHOTI5a3FZWExHYWt2WDc0amM3YlBMT2RzX050SFRLYzJ5RXJPeW5WamJMbkZaS2dvN04tcXJoSkHSAWNBVV95cUxNeUJDUXJBZGkxZVZXVG5pLXJWcHZLcnZ3eVBXTWVLTlNYTmh2cTVZaVBxdWZJMDFqQWVQN1JCb2M5bTNESmp2aGEtaGM3SFRrYWZzbGJVU0c5Vzl3WjU3bU9KekE?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "市場買盤活絡，具實質衝擊"
     },
     {
       "id": "rss-e3e25bcb3271",
@@ -3494,12 +3613,12 @@
   ],
   "stance": {
     "tw": {
-      "label": "利多",
-      "text": "財長宣布銀彈支持，國安基金多次護盤，台股資金穩定，顯示政策對台灣科技產業有強力支撐"
+      "label": "中性偏多",
+      "text": "財長宣布銀彈支持、國安基金多次護盤，台股獲政策與資金穩定，供應鏈受關注但無重大負面衝擊"
     },
     "us": {
       "label": "利空",
-      "text": "輝達財報與市值大幅下滑，晶片管制法案通過引發市場擔憂，AI供應鏈受衝擊"
+      "text": "輝達財報遲交、市值蒸發、晶片管制法案通過引發市場擔憂，馬斯克晶片部署雖利多但整體受資安與管制衝擊"
     }
   },
   "market": {
@@ -3536,53 +3655,53 @@
     {
       "name": "輝達",
       "stance": "偏空",
-      "text": "財報遲交、市值蒸發與320億兜底失敗，引發市場信心崩塌"
+      "text": "財報遲交與市值蒸發引發市場不確定性，晶片管制法案通過加劇負面影響"
     },
     {
       "name": "台積電",
       "stance": "中性偏多",
-      "text": "法說會釋出穩定訊號，但美股連跌反映外部風險仍存"
+      "text": "法說會資訊釋出，但無重大利多，市場關注度穩定"
     },
     {
       "name": "聯發科／博通",
       "stance": "中性",
-      "text": "無直接事件，市場關注度未顯著提升或下降"
+      "text": "無直接事件，AI資料中心建設與晶片競爭未明確指向該領域"
     },
     {
       "name": "甲骨文／CoreWeave",
-      "stance": "中性偏空",
-      "text": "美股AI資安股連跌，反映全球需求與風險降溫"
+      "stance": "中性偏多",
+      "text": "AI資料中心建設與光子晶片發展間接受惠，但無具體合作或財報支持"
     },
     {
       "name": "AI／半導體、台灣科技基金",
-      "stance": "偏空",
-      "text": "輝達股價崩跌與晶片管制政策引發供應鏈重構，投資信心受壓"
+      "stance": "偏多",
+      "text": "華為晶片市占逼近輝達、美國儲能需求升，顯示AI半導體需求持續"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性",
-      "text": "無具體事件，資金流動與市場情緒未顯著變化"
+      "text": "無具體事件支持，資金流與市場情緒未明顯轉向"
     },
     {
       "name": "資安基金／ETF",
-      "stance": "中性偏多",
-      "text": "AI熱潮降溫，資安議題受關注，但缺乏明確成長動能"
+      "stance": "偏空",
+      "text": "MyData個資泄漏引發資安危機，市場對資安風險敏感"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "無直接相關事件，市場資金流動未明顯偏移"
+      "text": "無直接事件，股息資訊與市場情緒無明顯變化"
     }
   ],
   "watchlist": [
-    "輝達財報與市值動能持續觀察，影響全球AI供應鏈信心",
-    "台積電法說會後市況與資金流向變化，評估基本面支撐",
-    "美國晶片管制法案執行細節與對台灣供應鏈實際影響",
-    "外資撤出印度科技股與全球資金配置趨勢變化",
-    "AI算力投資放緩對台灣半導體與相關產業的資金影響"
+    "輝達財報與晶片管制政策對台灣供應鏈的實際影響仍待觀察",
+    "華為晶片市占率逼近輝達，反映台灣半導體競爭格局變化",
+    "國安基金多次護盤，顯示政策對台股穩定性具關鍵作用",
+    "馬斯克晶片部署推算力升級，可能刺激AI算力需求成長",
+    "資安事件引發市場擔憂，需關注個資保護與企業應變措施"
   ],
   "market_updated_at": "2027-01-02 01:07",
-  "overview_updated_at": "2027-01-02 00:34",
+  "overview_updated_at": "2027-01-02 01:52",
   "morning_report": {
     "date": "2027-01-01",
     "updated_at": "2027-01-01 07:46",
@@ -4633,8 +4752,8 @@
     },
     {
       "id": "rss-c0f090183057",
-      "k": "Anthropic創辦人看好AI自我迭代預期20",
-      "t": "Anthropic創辦人看好AI自我迭代 預期2027年技術將全面實現 - 商傳媒",
+      "k": "Anthropic創辦人看好AI自我迭代2027",
+      "t": "Anthropic創辦人看好AI自我迭代2027實現",
       "d": "2027-01-01"
     },
     {
@@ -4645,20 +4764,20 @@
     },
     {
       "id": "rss-50edcda76557",
-      "k": "Fed鷹氣逼人官員喊再升息不排除提高升幅打通膨國",
-      "t": "Fed鷹氣逼人 官員喊再升息 不排除提高升幅打通膨 | 國際焦點 | 國際",
+      "k": "Fed喊再升息可能擴大升幅",
+      "t": "Fed喊再升息 可能擴大升幅",
       "d": "2027-01-01"
     },
     {
       "id": "rss-4cb6bf23c11e",
-      "k": "美伊或再開戰國際油價飆升美股全線下挫NOWNEW",
-      "t": "美伊或再開戰！國際油價飆升 美股全線下挫 | NOWNEWS今日新聞",
+      "k": "美伊戰事升溫油價飆漲美股下挫",
+      "t": "美伊戰事升溫 油價飆漲 美股下挫",
       "d": "2027-01-01"
     },
     {
       "id": "rss-160e9689eb2f",
-      "k": "美伊開戰陰影引爆油價狂飆全球股市動盪封關",
-      "t": "美伊開戰陰影引爆油價狂飆 全球股市動盪封關",
+      "k": "美伊開戰油價飆升全球股市動盪",
+      "t": "美伊開戰油價飆升全球股市動盪",
       "d": "2027-01-01"
     },
     {
@@ -4669,38 +4788,86 @@
     },
     {
       "id": "rss-5cefc60a1acb",
-      "k": "美股2026大洗牌能源股漲逾40打敗科技股莫德納",
-      "t": "美股2026大洗牌！能源股漲逾40%打敗科技股 莫德納飆764%成最大黑馬",
+      "k": "能源股漲打敗科技股莫德納飆漲",
+      "t": "能源股漲打敗科技股 莫德納飆漲",
       "d": "2027-01-01"
     },
     {
       "id": "rss-188b8a6f1237",
-      "k": "國安基金銀彈來了財長莊翠雲擴增規模年初有望三讀通",
-      "t": "國安基金銀彈來了！財長莊翠雲：擴增規模年初有望三讀通過",
+      "k": "國安基金擴增規模三讀有望通過",
+      "t": "國安基金擴增規模三讀有望通過",
       "d": "2027-01-01"
     },
     {
       "id": "rss-011c3bf6d508",
-      "k": "主力狂掃00631L逾200萬張超馬芭樂喊台股衝",
-      "t": "主力狂掃00631L逾200萬張！超馬芭樂喊台股衝6萬點 2027年首選「波段神卡」、00919存股王牌：配息一路到Q3",
+      "k": "主力掃00631L超200萬張喊台股衝6萬點",
+      "t": "主力掃00631L超200萬張喊台股衝6萬點",
       "d": "2027-01-01"
     },
     {
       "id": "rss-806c2dff946b",
-      "k": "元大台灣500050成分股配息折溢價台股ETF",
-      "t": "元大台灣50(0050) 成分股、配息、折溢價｜台股 ETF",
+      "k": "元大台灣50成分股配息資訊",
+      "t": "元大台灣50成分股配息資訊",
       "d": "2027-01-01"
     },
     {
       "id": "rss-d311a1d9f9a4",
-      "k": "利空幾乎出盡空單擠爆為什麼2027年初的股市不該",
-      "t": "利空幾乎出盡、空單擠爆：為什麼 2027 年初的股市不該看太悲觀？",
+      "k": "空單擠爆股市利多",
+      "t": "空單擠爆股市利多",
       "d": "2027-01-01"
     },
     {
       "id": "rss-e3e25bcb3271",
-      "k": "去年輸家能翻身嗎2027年巴隆點名比特幣黃金長債",
-      "t": "去年輸家能翻身嗎？2027年《巴隆》點名比特幣、黃金、長債與天然氣",
+      "k": "2027巴隆點名比特幣黃金長債",
+      "t": "2027《巴隆》點名比特幣黃金長債",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-9b60d8aecbd5",
+      "k": "美國債市國債隨油價飆升而重挫2年期收益率創202",
+      "t": "美國債市：國債隨油價飆升而重挫 2年期收益率創2024年以來新高",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-769538114256",
+      "k": "川普考慮恢復對伊朗行動國際油價飆升7",
+      "t": "川普考慮恢復對伊朗行動 國際油價飆升7％",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-03245194346a",
+      "k": "川普擬重啟對伊朗大規模軍事打擊油價2026全年暴",
+      "t": "川普擬重啟對伊朗大規模軍事打擊！油價2026全年暴漲近5成創5年最大漲幅",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-d85a55610a2d",
+      "k": "跌宕起伏的2026一文回顧過去12個月海外市場發",
+      "t": "跌宕起伏的2026--一文回顧過去12個月海外市場發生了什麼？",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-4a2756604772",
+      "k": "美股喵日報20270101",
+      "t": "美股喵日報｜2027.01.01",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-786442d7a201",
+      "k": "4589萬戶個資蒸發引爆金融海嘯MyData重大",
+      "t": "45.89萬戶個資蒸發引爆金融海嘯？MyData重大資安黑洞 金管會急滅火",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-9001ff5fdd45",
+      "k": "NRG拿下30億美元AI電廠案合約條款撐得起這波",
+      "t": "NRG拿下30億美元AI電廠案，合約條款撐得起這波反彈嗎？-基本面選股技法 - 邱柏",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-c4713554cd6f",
+      "k": "美國儲能需求超越電動車南韓電池大廠受惠轉單商機",
+      "t": "美國儲能需求超越電動車 南韓電池大廠受惠轉單商機",
       "d": "2027-01-01"
     },
     {
