@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 11:27",
+  "updated_at": "2027-01-01 12:31",
   "range": {
     "start": "2026/12/28",
     "end": "2027/01/01"
@@ -14,6 +14,40 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-a1dc94e0d0e9",
+      "date": "2027-01-01",
+      "time": "10:47",
+      "added_at": "2027-01-01 12:30",
+      "title": "美股AI晶片資安股連跌",
+      "summary": "美股年底連跌4個月，AI晶片與資安誰還撐得住-柏宇 KD 獲利模式",
+      "rationale": "美股AI晶片與資安股連跌，反映市場信心受挫，利空AI產業",
+      "category": "財報與資金流",
+      "score": -1.0,
+      "companies": [],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYVhjaEtUbTliLXhBWm5SQlg2VFUyclJHTll5M3ZKVVdSLUhRZE1fTkwxUlpCUFVQbTJvT0J0MTdKMUhFYkdrUlZZNjJ5XzZfSHZSUEFTWEduaFFEWko3SWtwZFYtZzEzdUhobE9rNGV5WEhoT1dmSjNZcTFyZkZVZA?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "市場走勢影響台股AI供應鏈"
+    },
+    {
+      "id": "rss-61ba13f8090b",
+      "date": "2027-01-01",
+      "time": "12:09",
+      "added_at": "2027-01-01 12:30",
+      "title": "財長宣布台股銀彈支持",
+      "summary": "台股銀彈來了！財長重大宣布",
+      "rationale": "財長重大宣布提供財政支持，利多台股與AI供應鏈",
+      "category": "重大政治人物與政策",
+      "score": 0.8,
+      "companies": [],
+      "source": "中天新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1UOWFtWnBQWl9KbTU2MEJSX0hWVVo3MzZCN0pfcW90UzM5NGYwX1htTUtqWXpaZ1hmYUZvalJOZm16VFFYUEhPamR6WUUtckU3SXcw?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "財政支持具實質衝擊"
+    },
     {
       "id": "rss-ff57ee0089a1",
       "date": "2027-01-01",
@@ -2068,25 +2102,6 @@
       "shadow_reason": "股價下跌反映資金動能轉弱"
     },
     {
-      "id": "rss-e7f4ebcaa8f1",
-      "date": "2026-12-30",
-      "time": "13:52",
-      "added_at": "2026-12-30 14:20",
-      "title": "台股收復3萬9千點 台積電漲35元",
-      "summary": "台股收盤漲收復3萬9千點關卡 台積電漲35元",
-      "rationale": "台積電股價上漲反映市場對AI供應鏈信心",
-      "category": "財報與資金流",
-      "score": 0.5,
-      "companies": [
-        "台積電"
-      ],
-      "source": "Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOMVAtR0lENWtUS3ZybDlIeEFrOXpxdTVqclB2Z0lPVzNTd0xCdVJEV2lWdklaT0ZKdDIxNnl1VzhYQ09kcjFVdWpKSDNnMHBYdW8tZHdQX25QNllEVmRLUWdqNmdrZjJCSnNtLXpPSXN3Um9ya0hpdEdLb0FOSWpNUWpfWDNyazNCM0YwUkJkekhQR2hiR0Y5MGVPN3JrM0tHRTJYNUhEdnY4VUJuNEpuZnU0SlVFQVVYNGVRWkRQXzFZdnM3RzhtMUVTSFlHekc1TUxrOG5hS2RMQ0dNSEpEVGdSZ0QyMVoxREJUT0E4SzVfMmIyMTFMR3dJMVctN1ZPUU5IdllxbUFQdUpoOVgwbURFUGZuTEpKZTNTLU9zMG9wRTJZYmc?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "台積電漲幅顯示產業資金積極"
-    },
-    {
       "id": "rss-faa117377f8c",
       "date": "2026-12-30",
       "time": "10:47",
@@ -2327,26 +2342,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "具名大咖言論具實質影響"
-    },
-    {
-      "id": "rss-ptt-41a0f628fd1c",
-      "date": "2026-12-29",
-      "time": "21:54",
-      "added_at": "2026-12-30 23:23",
-      "title": "中國經濟低迷引科技股回調",
-      "summary": "2026年中國和香港股市預計將創下武漢肺炎疫情已來最差表現，主要因為投資人對中國國內經濟前景感到悲觀，加上輝達（Nvidia）執行長黃仁勳涉及的婚外情，其AI晶片被走私至中國所引發的國安疑慮，導致中國科技股猛烈拉回。. 英國《金融時報》報導，MSCI中國指數今年至12月29日已大",
-      "rationale": "中國經濟悲觀導致科技股下挫，影響AI相關出口與需求",
-      "category": "財報與資金流",
-      "score": -0.8,
-      "companies": [
-        "輝達"
-      ],
-      "source": "自由財經",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5687311",
-      "ptt_push": "8",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "實際影響中國市場對AI產品需求"
     },
     {
       "id": "rss-4a600d6adf55",
@@ -3754,7 +3749,7 @@
         3588.9
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2027-01-01 10:38（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2027-01-01 12:31（台北時間）。"
     },
     "fx": {
       "value": 33.114,
@@ -3768,7 +3763,7 @@
         33.114
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2027-01-01 10:38（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2027-01-01 12:31（台北時間）。"
     }
   },
   "sectors": [
@@ -3820,7 +3815,7 @@
     "AI資料中心電力需求增加，電網擴建進度將影響電力成本。",
     "台股ETF持續買盤台積電與聯發科，顯示資金偏好穩定。"
   ],
-  "market_updated_at": "2027-01-01 10:38",
+  "market_updated_at": "2027-01-01 12:31",
   "overview_updated_at": "2027-01-01 11:31",
   "morning_report": {
     "date": "2027-01-01",
@@ -3917,7 +3912,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2027-01-01 10:38",
+    "updated_at": "2027-01-01 12:31",
     "date": "2026-12-31",
     "prev_days": 5,
     "history": [
@@ -4405,10 +4400,10 @@
     "verdict": "資金由電子零組件、半導體、電腦週邊流出，轉向金融保險、資訊服務、航運；金融保險成交占比升至 7.43%，較前5日平均增加 2.78 個百分點。",
     "source_label": "證交所類股成交量值（12/31 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2027-01-01 10:38",
+  "sector_rotation_updated_at": "2027-01-01 12:31",
   "tw_turnover_top10": {
-    "updated_at": "2027-01-01 10:38",
-    "source_label": "12/31 盤後成交金額排名（上市，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
+    "updated_at": "2027-01-01 12:31",
+    "source_label": "12/31 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
         "code": "2330",
@@ -4447,6 +4442,18 @@
         "industry": "塑膠"
       },
       {
+        "code": "8299",
+        "name": "群聯",
+        "market": "上櫃",
+        "is_etf": false,
+        "value_yi": 155.8,
+        "close": 1845.0,
+        "change": 40.0,
+        "chg_pct": 2.22,
+        "volume_lots": 8305,
+        "industry": "半導體"
+      },
+      {
         "code": "2454",
         "name": "聯發科",
         "market": "上市",
@@ -4456,6 +4463,30 @@
         "change": 20.0,
         "chg_pct": 0.54,
         "volume_lots": 3911,
+        "industry": "半導體"
+      },
+      {
+        "code": "3105",
+        "name": "穩懋",
+        "market": "上櫃",
+        "is_etf": false,
+        "value_yi": 142.4,
+        "close": 562.0,
+        "change": -4.0,
+        "chg_pct": -0.71,
+        "volume_lots": 25252,
+        "industry": "半導體"
+      },
+      {
+        "code": "6488",
+        "name": "環球晶",
+        "market": "上櫃",
+        "is_etf": false,
+        "value_yi": 129.0,
+        "close": 604.0,
+        "change": 33.0,
+        "chg_pct": 5.78,
+        "volume_lots": 21190,
         "industry": "半導體"
       },
       {
@@ -4493,46 +4524,10 @@
         "chg_pct": 4.58,
         "volume_lots": 11663,
         "industry": "半導體"
-      },
-      {
-        "code": "2345",
-        "name": "智邦",
-        "market": "上市",
-        "is_etf": false,
-        "value_yi": 107.7,
-        "close": 1875.0,
-        "change": 170.0,
-        "chg_pct": 9.97,
-        "volume_lots": 5858,
-        "industry": "通信網路"
-      },
-      {
-        "code": "2049",
-        "name": "上銀",
-        "market": "上市",
-        "is_etf": false,
-        "value_yi": 80.1,
-        "close": 396.5,
-        "change": 10.5,
-        "chg_pct": 2.72,
-        "volume_lots": 20162,
-        "industry": "電機機械"
-      },
-      {
-        "code": "3443",
-        "name": "創意",
-        "market": "上市",
-        "is_etf": false,
-        "value_yi": 79.4,
-        "close": 6810.0,
-        "change": -45.0,
-        "chg_pct": -0.66,
-        "volume_lots": 1161,
-        "industry": "半導體"
       }
     ]
   },
-  "tw_turnover_updated_at": "2027-01-01 10:38",
+  "tw_turnover_updated_at": "2027-01-01 12:31",
   "seen_events": [
     {
       "id": "rss-189642105b40",
@@ -4668,14 +4663,26 @@
     },
     {
       "id": "rss-ff57ee0089a1",
-      "k": "台股去年漲逾三成5000億不夠護盤國安基金年初將",
-      "t": "台股去年漲逾三成5000億不夠護盤 國安基金年初將三讀提高至1兆 | 股匯投資 | 財經",
+      "k": "國安基金提至1兆護台股",
+      "t": "國安基金提至1兆護台股",
       "d": "2027-01-01"
     },
     {
       "id": "rss-4abdd7f8a393",
-      "k": "2026年撼動全球市場十大事件黃仁勳離職11天F",
-      "t": "2026年撼動全球市場十大事件！黃仁勳離職11天、Fed升息、巴菲特辭世",
+      "k": "黃仁勳離職撼動全球AI市場",
+      "t": "黃仁勳離職撼動全球AI市場",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-a1dc94e0d0e9",
+      "k": "美股年底連跌4個月AI晶片與資安誰還撐得住柏宇K",
+      "t": "美股年底連跌4個月，AI晶片與資安誰還撐得住-柏宇 KD 獲利模式",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-61ba13f8090b",
+      "k": "台股銀彈來了財長重大宣布",
+      "t": "台股銀彈來了！財長重大宣布",
       "d": "2027-01-01"
     },
     {
