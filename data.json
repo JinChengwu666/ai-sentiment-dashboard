@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 22:38",
+  "updated_at": "2027-01-01 23:30",
   "range": {
     "start": "2026/12/28",
     "end": "2027/01/01"
@@ -14,24 +14,6 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
-    {
-      "id": "rss-ptt-1a44aec3bb0e",
-      "date": "2027-01-01",
-      "time": "11:08",
-      "added_at": "2027-01-01 22:37",
-      "title": "路易莎AI餐點漲價遭批像蟲卵",
-      "summary": "https://i.imgur.com/lLcs9zy.jpeg. 易莎推出新款異國風味商品。（圖／翻攝自臉書／路易莎咖啡Louisa Coffee(品牌總部)）. 連鎖咖啡品牌路易莎日前宣布，自2026年12月30日起調漲商品售價，飲品、餐食及甜點大部分漲價5元，整",
-      "rationale": "無AI產業實質影響，僅咖啡商品調價",
-      "category": "財報與資金流",
-      "score": 0.0,
-      "companies": [],
-      "source": "三立新聞網",
-      "url": "https://www.setn.com/news/1965080",
-      "ptt_push": "12",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "與AI產業無關"
-    },
     {
       "id": "rss-45260214d8fa",
       "date": "2027-01-01",
@@ -678,6 +660,62 @@
       "shadow_reason": "AI需求未退，具實質產業影響"
     },
     {
+      "id": "rss-339515614ded",
+      "date": "2026-12-31",
+      "time": "16:00",
+      "added_at": "2027-01-01 23:30",
+      "title": "輝達延後財報費半重挫股跌2077點",
+      "summary": "輝達延後財報與費半重挫衝擊暴跌2077點失守3萬9！本周緊盯FOMC會議，投本比強勢股鎖定 浩鼎 大世科 旭隼",
+      "rationale": "輝達財報延後且費半重挫，反映市場對AI供應鏈信心受挫，未經證實",
+      "category": "財報與資金流",
+      "score": -1.5,
+      "companies": [
+        "輝達",
+        "永豐金"
+      ],
+      "source": "永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMigwVBVV95cUxNRnZPYVJVaWJWcGVpQ0ExOXJjMDlFY1BSYnhoNmdqRlZhMEVlUDNRVXlZc2VOZGpieGxYSHJSbXZxcHVfZHZNeHVXZWdUUzBKRlNicV9RcjNwNGZGMUZ5ejBIUzNaREFwMTZyQzNWNmZqR2U5OEY4cDJuMTAtWjhxa1hVMmRUbmlEeENJNFE0aTVEY1Zaelp5ZXRIRFpXVDI1d2VxTG8weWd4ZDRPMVR1V1poQTFWLVFGQ29kWk1rVkJXMHJpMk1BSm96MktRZG56REp6Z3N5bWs1a0lsc0xweS1MV2xicFNsb2tiQVE2SzAwVTZ3eGtTQ1NteXVOYS1KcDJtVmtMVklvUG84RFRuMGZNc0tkSlhNOGIxZGZzMnQ5cVAzN1VzM1NBN2o5OTBlUlNYV3ZQekpCY1ROa090b0FfLXZtMVB6NnRfblo4Q0Mwam5IWWlPZVN5cGs5THVTcG5DM1lKTUcyQWZocHZ4M2RHSW1sNG8tQXJsWVNTbnNkQjFkclFxVjltSTJ1cEhSMzhzeGpweDRnQ3h4SVRyekZoMFlhRF8wMnYyNzRKcElIUTdSTGQ0UHVydE5DV0JLR0kzWWxIQ1hFcVpVWHBqX2N0Zy1jQ1lnSzJQMENPNFdWOVVWRGFBYzRfckVWbE5LRzFXNFJ1ekhZeWFseGdvdWZTMkhhbmpFUFhOeEFtZDFhNGxjX0Z1MGN6a29ZV3hDWlpnR3NFVVhIZDV2WnY4QUxIT0N1QU1LSUxieUxoU0pZcm83ZDIya1lLNnRoaks2U0Z1U0ZNTU5BcDZqY3BlWGtOTEtmTHJXOXJudTZJajI5UkQ0aUpZbTFrdG0wRUZFMl9N?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "財報延後與股價暴跌具實質衝擊"
+    },
+    {
+      "id": "rss-9f42eff1a640",
+      "date": "2026-12-31",
+      "time": "07:53",
+      "added_at": "2027-01-01 23:30",
+      "title": "Fed升息預期壓台股",
+      "summary": "【1231盤前新聞】Fed會議紀錄透露明年再升息，台股今天封關",
+      "rationale": "利率上升增加企業融資成本，不利AI產業投資與擴產",
+      "category": "各國金融體系",
+      "score": -0.8,
+      "companies": [],
+      "source": "vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wQWlyWmtrdGZoSHdLVlF5RmlscW92emlGWjVvdGItZV9GVjVWSnJ1Zzh3VGxWQTd6dzNaNHBTenJyRUJRbFBoV3BnWjBRZU1aWUV5N0dJZkhCWExCX0HSAWNBVV95cUxPUVo5azJ3cjMteFVoaHJVTTZoQXFwWUNheXp6c1VoZnlMRFRIa0JJMTNoaWxiajdfQklZOVZyNDFsR2hCMDRpVVdVaFZWakpuM0ZxRldSbjJTVkxjTWY5dkw2LUU?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "影響台股資金成本與投資意願"
+    },
+    {
+      "id": "rss-38f106b4f5f5",
+      "date": "2026-12-31",
+      "time": "15:42",
+      "added_at": "2027-01-01 23:30",
+      "title": "甲骨文舉債160億購AI晶片",
+      "summary": "甲骨文再舉債近 160 億美元採購 AI 晶片，融資需求攀升考驗現金流！",
+      "rationale": "大型企業大筆採購反映AI晶片需求強勁，利多供應鏈。",
+      "category": "財報與資金流",
+      "score": 0.6,
+      "companies": [
+        "甲骨文"
+      ],
+      "source": "www.tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMlgtc1d2VWtDTkllT3ZvVzJEMTlzTFhaSk05dEcyckZDODNPYjVKTmVSVFpLU2prZHcyc0hTeGZUSTEwTVViOGdySFRoUkFwcmtPNlRtTzhJenVBanVDNmdPc01ickVQVEVPdkVvZ3NnZnNpdlJOZDhRSVQzd1otUTdmbw?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "具體採購行為顯示產業需求上升"
+    },
+    {
       "id": "rss-8a56ee5178b7",
       "date": "2026-12-31",
       "time": "22:23",
@@ -809,23 +847,6 @@
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "與台股無關，屬外匯與投資疑慮"
-    },
-    {
-      "id": "rss-5f3a0c35c102",
-      "date": "2026-12-31",
-      "time": "22:37",
-      "added_at": "2026-12-31 23:30",
-      "title": "2027機器人邊緣AI台股成長商機研究",
-      "summary": "2027機器人＋邊緣AI產業深度研究：台股下一波成長商機與投資布局 | 陳學進的貼文",
-      "rationale": "提及未來成長商機，但屬分析貼文，無實質事實",
-      "category": "財報與資金流",
-      "score": 0.1,
-      "companies": [],
-      "source": "鉅亨號",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBTMU5CVEgxV0pCdVdyZzdlTktyU2szWFVGTmdlZHdjTDB1TTJaal9PNG1vV1oyci12bmsxd0JZb0NWTW1GNTNxTQ?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "無實質事件，為投資建議"
     },
     {
       "id": "rss-7f69ccd3f885",
@@ -1211,23 +1232,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "影響股市資金流向，與AI產業相關"
-    },
-    {
-      "id": "rss-e6f49f49beb3",
-      "date": "2026-12-31",
-      "time": "09:40",
-      "added_at": "2026-12-31 12:28",
-      "title": "2027年AI贏家恐換人報酬超20%",
-      "summary": "2027年市場會有哪些意外？投顧看好非美股市報酬逾20% AI贏家恐換人",
-      "rationale": "投顧預測非美股市報酬超20%，但未明確指出AI產業具體變化，內容屬推測，未經證實。",
-      "category": "各國金融體系",
-      "score": 0.1,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5YeHFlMkQxaDhlbGdhZVVaVUxqRGFhaEJxVXZlQWwtV1B0QVYxMDVZcFRJREtkOXdNLTBhYWt0NmR1VkJRYjZnczlDbllpbEE?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "未經證實"
     },
     {
       "id": "rss-281f054cd3e4",
@@ -3766,7 +3770,7 @@
         3588.9
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2027-01-01 21:46（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2027-01-01 23:30（台北時間）。"
     },
     "fx": {
       "value": 33.114,
@@ -3780,7 +3784,7 @@
         33.114
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2027-01-01 21:46（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2027-01-01 23:30（台北時間）。"
     }
   },
   "sectors": [
@@ -3832,7 +3836,7 @@
     "美股AI晶片股連跌反映資金退潮，台灣科技產業資金流向需持續觀察。",
     "AI需求數據與核心PPI高於預期，顯示AI應用仍具成長潛力。"
   ],
-  "market_updated_at": "2027-01-01 21:46",
+  "market_updated_at": "2027-01-01 23:30",
   "overview_updated_at": "2027-01-01 22:41",
   "morning_report": {
     "date": "2027-01-01",
@@ -3929,7 +3933,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2027-01-01 21:46",
+    "updated_at": "2027-01-01 23:30",
     "date": "2026-12-31",
     "prev_days": 5,
     "history": [
@@ -4417,10 +4421,10 @@
     "verdict": "資金由電子零組件、半導體、電腦週邊流出，轉向金融保險、資訊服務、航運；金融保險成交占比升至 7.43%，較前5日平均增加 2.78 個百分點。",
     "source_label": "證交所類股成交量值（12/31 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2027-01-01 21:46",
+  "sector_rotation_updated_at": "2027-01-01 23:30",
   "tw_turnover_top10": {
-    "updated_at": "2027-01-01 21:46",
-    "source_label": "12/31 盤後成交金額排名（上市，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
+    "updated_at": "2027-01-01 23:30",
+    "source_label": "12/31 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
         "code": "2330",
@@ -4459,6 +4463,18 @@
         "industry": "塑膠"
       },
       {
+        "code": "8299",
+        "name": "群聯",
+        "market": "上櫃",
+        "is_etf": false,
+        "value_yi": 155.8,
+        "close": 1845.0,
+        "change": 40.0,
+        "chg_pct": 2.22,
+        "volume_lots": 8305,
+        "industry": null
+      },
+      {
         "code": "2454",
         "name": "聯發科",
         "market": "上市",
@@ -4469,6 +4485,30 @@
         "chg_pct": 0.54,
         "volume_lots": 3911,
         "industry": "半導體"
+      },
+      {
+        "code": "3105",
+        "name": "穩懋",
+        "market": "上櫃",
+        "is_etf": false,
+        "value_yi": 142.4,
+        "close": 562.0,
+        "change": -4.0,
+        "chg_pct": -0.71,
+        "volume_lots": 25252,
+        "industry": null
+      },
+      {
+        "code": "6488",
+        "name": "環球晶",
+        "market": "上櫃",
+        "is_etf": false,
+        "value_yi": 129.0,
+        "close": 604.0,
+        "change": 33.0,
+        "chg_pct": 5.78,
+        "volume_lots": 21190,
+        "industry": null
       },
       {
         "code": "2464",
@@ -4505,46 +4545,10 @@
         "chg_pct": 4.58,
         "volume_lots": 11663,
         "industry": "半導體"
-      },
-      {
-        "code": "2345",
-        "name": "智邦",
-        "market": "上市",
-        "is_etf": false,
-        "value_yi": 107.7,
-        "close": 1875.0,
-        "change": 170.0,
-        "chg_pct": 9.97,
-        "volume_lots": 5858,
-        "industry": "通信網路"
-      },
-      {
-        "code": "2049",
-        "name": "上銀",
-        "market": "上市",
-        "is_etf": false,
-        "value_yi": 80.1,
-        "close": 396.5,
-        "change": 10.5,
-        "chg_pct": 2.72,
-        "volume_lots": 20162,
-        "industry": "電機機械"
-      },
-      {
-        "code": "3443",
-        "name": "創意",
-        "market": "上市",
-        "is_etf": false,
-        "value_yi": 79.4,
-        "close": 6810.0,
-        "change": -45.0,
-        "chg_pct": -0.66,
-        "volume_lots": 1161,
-        "industry": "半導體"
       }
     ]
   },
-  "tw_turnover_updated_at": "2027-01-01 21:46",
+  "tw_turnover_updated_at": "2027-01-01 23:30",
   "seen_events": [
     {
       "id": "rss-189642105b40",
@@ -5246,6 +5250,24 @@
       "id": "rss-8a56ee5178b7",
       "k": "傳川普擬打擊伊朗油價台股年漲34",
       "t": "傳川普擬打擊伊朗油價台股年漲34%",
+      "d": "2026-12-31"
+    },
+    {
+      "id": "rss-339515614ded",
+      "k": "輝達延後財報與費半重挫衝擊暴跌2077點失守3萬",
+      "t": "輝達延後財報與費半重挫衝擊暴跌2077點失守3萬9！本周緊盯FOMC會議，投本比強勢股鎖定 浩鼎 大世科 旭隼",
+      "d": "2026-12-31"
+    },
+    {
+      "id": "rss-9f42eff1a640",
+      "k": "1231盤前新聞Fed會議紀錄透露明年再升息台股",
+      "t": "【1231盤前新聞】Fed會議紀錄透露明年再升息，台股今天封關",
+      "d": "2026-12-31"
+    },
+    {
+      "id": "rss-38f106b4f5f5",
+      "k": "甲骨文再舉債近160億美元採購AI晶片融資需求攀",
+      "t": "甲骨文再舉債近 160 億美元採購 AI 晶片，融資需求攀升考驗現金流！",
       "d": "2026-12-31"
     },
     {
