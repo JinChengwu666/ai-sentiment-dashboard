@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 04:39",
+  "updated_at": "2027-01-02 05:16",
   "range": {
     "start": "2026/12/29",
     "end": "2027/01/02"
@@ -66,21 +66,34 @@
       "shadow_reason": "重複報導"
     },
     {
-      "id": "rss-2762b1018d29",
+      "id": "rss-848766961e0f",
       "date": "2027-01-01",
-      "time": "22:18",
-      "added_at": "2027-01-02 04:38",
-      "title": "美國2026年GDP增2.4% AI基建助企業投資創高",
-      "summary": "美國2026年GDP估增2.4% AI基建助攻企業投資創高 商傳媒",
-      "rationale": "AI基建推動企業投資，反映市場擴張需求，利多AI供應鏈，未經證實。",
-      "category": "統計數據",
-      "score": 0.8,
+      "time": "22:04",
+      "added_at": "2027-01-02 05:15",
+      "title": "美光資料中心SSD 單季近130 億美元，AI 長上下文需求走到SSD｜不預測漲跌",
+      "summary": "美光資料中心SSD 單季近130 億美元，AI 長上下文需求走到SSD｜不預測漲跌",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "AI 資料中心建設",
+      "score": 0.0,
+      "companies": [
+        "美光"
+      ],
+      "source": "vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hZElGYnd2YWRiN3U2cE9SSmpoRTFuMHJ5Umh2VWpnQ3B0cl9KMkEwYjl4MXJaeWxVYmdRcHpIMlBuaDk3WVRnZGdGYVJJZTdCbXBGTDZDM3dxMUhUclE?oc=5"
+    },
+    {
+      "id": "rss-54c13f4cb02e",
+      "date": "2027-01-01",
+      "time": "01:49",
+      "added_at": "2027-01-02 05:15",
+      "title": "據報特朗普考慮對伊朗發動重大打擊油價急升財經新聞Financial News",
+      "summary": "據報特朗普考慮對伊朗發動重大打擊油價急升財經新聞Financial News",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
       "companies": [],
-      "source": "SUN MEDIA",
-      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOazkyeEVpYVhqSGc0SVhtX1p3RzNEM2Znd05QOXRWTmYwRTNQREVDanVST1pLZHBQX2hYNjFEQmhMVGVHMW9ONlhVVzJrZFpBakxNSFZsSm1uUEtqLWxJM2IwNVRKTlpGYTRJT2g1Zl9UVm1jVkEzSTUyMnNrbDhoTXVXQm1Ma2RaVWtVdGc4WEg0TWszX0tHSndHNnExck9yTjZvWGd6MTZ2Qk52QTVveTVPVm8wd1JCU2ZQTDRwUVA2eHhsSnZTN1ozVHpSaW1CUFZrbjNadm5rT1dMWDVDbzBPaDRoZnVjSzRnT1pzWEk1OUhJemhhRGxOblpiTXZUTFhTVHE5MXdOdTZlYzNkU3pCWHdlYnB0UkdzWk80anlCM3JkZE03QkkxQQ?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "AI基建直接刺激企業投資與需求"
+      "source": "AASTOCKS.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN1JsMUFoVDZQZjhHaHhaNzlaMmR3WkJKSTNGMmNydFQwUE1yanUtQ2U1TGltRFlfa1BOWnBDclFtb1JWLWxRczFXWm5RTy1WQnlZT2w4a29hS2ZnVmt3Y2t5cC1fQnZrMS1BQ0VIQ09ZVWo5cGcwM2xhTHgwSGZ1TWY3bUVJUQ?oc=5"
     },
     {
       "id": "rss-3cbc5eb0f109",
@@ -98,6 +111,23 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "關鍵材料關稅影響AI電路製造成本"
+    },
+    {
+      "id": "rss-2762b1018d29",
+      "date": "2027-01-01",
+      "time": "22:18",
+      "added_at": "2027-01-02 04:38",
+      "title": "美國2026年GDP增2.4% AI基建助企業投資創高",
+      "summary": "美國2026年GDP估增2.4% AI基建助攻企業投資創高 商傳媒",
+      "rationale": "AI基建推動企業投資，反映市場擴張需求，利多AI供應鏈，未經證實。",
+      "category": "統計數據",
+      "score": 0.8,
+      "companies": [],
+      "source": "SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOazkyeEVpYVhqSGc0SVhtX1p3RzNEM2Znd05QOXRWTmYwRTNQREVDanVST1pLZHBQX2hYNjFEQmhMVGVHMW9ONlhVVzJrZFpBakxNSFZsSm1uUEtqLWxJM2IwNVRKTlpGYTRJT2g1Zl9UVm1jVkEzSTUyMnNrbDhoTXVXQm1Ma2RaVWtVdGc4WEg0TWszX0tHSndHNnExck9yTjZvWGd6MTZ2Qk52QTVveTVPVm8wd1JCU2ZQTDRwUVA2eHhsSnZTN1ozVHpSaW1CUFZrbjNadm5rT1dMWDVDbzBPaDRoZnVjSzRnT1pzWEk1OUhJemhhRGxOblpiTXZUTFhTVHE5MXdOdTZlYzNkU3pCWHdlYnB0UkdzWk80anlCM3JkZE03QkkxQQ?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "AI基建直接刺激企業投資與需求"
     },
     {
       "id": "rss-6ef7332e31d3",
@@ -134,23 +164,6 @@
       "shadow_reason": "與AI產業無實質影響"
     },
     {
-      "id": "rss-3b719a8a3786",
-      "date": "2027-01-01",
-      "time": "04:46",
-      "added_at": "2027-01-02 04:38",
-      "title": "2026年油價狂飆 布油升7% 美油漲6%",
-      "summary": "2026 收官日油價狂飆！布油單日飆升7%，美油大漲近6%，雙創五年最大年度漲幅｜長橋證券",
-      "rationale": "油價漲跌與AI供應鏈無直接實質關聯，中性",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "Longbridge",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sLWRDVEFXTEZ4ZmptTnliUlVGc0ZNZjNlXzdSQVBwcHlUSGdIMm5jMlNaS2w4Uk52c3FLMlk2SkhDclpQYzBrREVuTTlNQ2V1QUpZbnlR?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "與AI產業無實質影響"
-    },
-    {
       "id": "rss-466c14152b33",
       "date": "2027-01-01",
       "time": "03:00",
@@ -166,6 +179,23 @@
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "與台股或AI供應鏈無實質衝擊"
+    },
+    {
+      "id": "rss-3b719a8a3786",
+      "date": "2027-01-01",
+      "time": "04:46",
+      "added_at": "2027-01-02 04:38",
+      "title": "2026年油價狂飆 布油升7% 美油漲6%",
+      "summary": "2026 收官日油價狂飆！布油單日飆升7%，美油大漲近6%，雙創五年最大年度漲幅｜長橋證券",
+      "rationale": "油價漲跌與AI供應鏈無直接實質關聯，中性",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "Longbridge",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sLWRDVEFXTEZ4ZmptTnliUlVGc0ZNZjNlXzdSQVBwcHlUSGdIMm5jMlNaS2w4Uk52c3FLMlk2SkhDclpQYzBrREVuTTlNQ2V1QUpZbnlR?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "與AI產業無實質影響"
     },
     {
       "id": "rss-28c5b8ae0ac8",
@@ -234,23 +264,6 @@
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "未經證實"
-    },
-    {
-      "id": "rss-5d6f3781c436",
-      "date": "2027-01-01",
-      "time": "14:47",
-      "added_at": "2027-01-02 02:16",
-      "title": "通膨憂慮扼殺聖誕行情 美股連跌",
-      "summary": "通膨憂慮扼殺「聖誕行情」！美股年末連跌四日，險創 1996 年以來最差收官日",
-      "rationale": "通膨導致市場風險偏好下降，利空科技股與AI供應鏈",
-      "category": "財報與資金流",
-      "score": -0.5,
-      "companies": [],
-      "source": "ChainCatcher",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wcDNOODFvX19ZUHlHaUM0MjE1cHRHbXJkcmRoSHNaQXI3Qm9PLVZudUtDbENERm1UdDFCWWR1djVEZUYtcG15RmZVNTY4QzNwbDNuSld4Mlc2Zl91RzdF?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "與台股無實質衝擊"
     },
     {
       "id": "rss-d85a55610a2d",
@@ -563,23 +576,6 @@
       "companies": [],
       "source": "中時新聞網",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmTEYtMkJuME0wajl6SzFtNmFrRk9ZWVEzMG5ibTI0b01KaTNKSUx5SU85MnRmNENqdzczaDlERk9JU0JOUmZEaW9mOFgyeVBfV3JjSktXQWZRYjdNd1RrZHplMWpYbEh0NDZyS3ZB?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "重複報導"
-    },
-    {
-      "id": "rss-2866699993f2",
-      "date": "2027-01-01",
-      "time": "09:55",
-      "added_at": "2027-01-02 00:22",
-      "title": "油價上涨衝擊全球能源市場",
-      "summary": "戰爭衝擊全球能源市場！油價全年漲逾4成 俄羅斯汽柴油也漲近2成",
-      "rationale": "油價漲跌與AI產業無直接關聯，未經證實",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10MzBFaG5Ldkp0UU1iNTBSalNGWmtZQjg0b2FsVHlvLXhzN0xpZklzMlNPc01SZXV5dEFRWTAzM1lsaHd4Q0g1cFdLVDAxSmZyaG9ndUxtdlN2dGc?oc=5",
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "重複報導"
@@ -4514,8 +4510,8 @@
     },
     {
       "id": "rss-9b9eb7185f87",
-      "k": "儲能配置成融資核心關鍵美國光儲案場佔比預計將突破",
-      "t": "儲能配置成融資核心關鍵 美國光儲案場佔比預計將突破三成",
+      "k": "儲能配置成融資關鍵美國光儲案場佔比破三成",
+      "t": "儲能配置成融資關鍵 美國光儲案場佔比破三成",
       "d": "2027-01-02"
     },
     {
@@ -5018,38 +5014,50 @@
     },
     {
       "id": "rss-2762b1018d29",
-      "k": "美國2026年GDP估增24AI基建助攻企業投資",
-      "t": "美國2026年GDP估增2.4% AI基建助攻企業投資創高 - 商傳媒",
+      "k": "美國2026年GDP增24AI基建助企業投資創高",
+      "t": "美國2026年GDP增2.4% AI基建助企業投資創高",
       "d": "2027-01-01"
     },
     {
       "id": "rss-3cbc5eb0f109",
-      "k": "美國開徵15精煉銅關稅期貨盤中飆漲近18重燃通膨",
-      "t": "美國開徵15%精煉銅關稅 期貨盤中飆漲近18%重燃通膨疑慮 - 商傳媒",
+      "k": "美國開徵15精煉銅關稅重燃通膨疑慮",
+      "t": "美國開徵15%精煉銅關稅 重燃通膨疑慮",
       "d": "2027-01-01"
     },
     {
       "id": "rss-6ef7332e31d3",
-      "k": "新聞AI網攻偷走數百萬人民幣中國四大銀行急看板S",
-      "t": "[新聞] AI網攻偷走數百萬人民幣！中國四大銀行急- 看板 Stock",
+      "k": "AI網攻偷走數百萬人民幣中國銀行急應對",
+      "t": "AI網攻偷走數百萬人民幣 中國銀行急應對",
       "d": "2027-01-01"
     },
     {
       "id": "rss-1a834d42b43c",
-      "k": "270101台股休市封關失守三萬九後夜盤再挫開紅",
-      "t": "【27-01-01-台股休市】封關失守三萬九後夜盤再挫，開紅盤先看下檔支撐與元月兩大催化劑",
+      "k": "台股封關失守三萬九後夜盤再挫",
+      "t": "台股封關失守三萬九後夜盤再挫",
       "d": "2027-01-01"
     },
     {
       "id": "rss-3b719a8a3786",
-      "k": "2026收官日油價狂飆布油單日飆升7美油大漲近6",
-      "t": "2026 收官日油價狂飆！布油單日飆升7%，美油大漲近6%，雙創五年最大年度漲幅｜長橋證券",
+      "k": "2026年油價狂飆布油升7美油漲6",
+      "t": "2026年油價狂飆 布油升7% 美油漲6%",
       "d": "2027-01-01"
     },
     {
       "id": "rss-466c14152b33",
-      "k": "JetBlueAirways與FrontierG",
-      "t": "JetBlue Airways與Frontier Group Holdings Inc股價暴跌逾11%，油價飆升重創航空及郵輪類股作者Investing.com - Investing.com 香港",
+      "k": "油價飆升重創航空股價暴跌",
+      "t": "油價飆升重創航空股價暴跌",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-848766961e0f",
+      "k": "美光資料中心SSD單季近130億美元AI長上下文",
+      "t": "美光資料中心SSD 單季近130 億美元，AI 長上下文需求走到SSD｜不預測漲跌",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-54c13f4cb02e",
+      "k": "據報特朗普考慮對伊朗發動重大打擊油價急升財經新聞",
+      "t": "據報特朗普考慮對伊朗發動重大打擊油價急升財經新聞Financial News",
       "d": "2027-01-01"
     },
     {
