@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 03:17",
+  "updated_at": "2027-01-02 04:03",
   "range": {
     "start": "2026/12/29",
     "end": "2027/01/02"
@@ -47,6 +47,42 @@
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "重複報導"
+    },
+    {
+      "id": "rss-ptt-7edc306749a0",
+      "date": "2027-01-01",
+      "time": "19:47",
+      "added_at": "2027-01-02 04:03",
+      "title": "貝萊德用神秘工具預測投資風險",
+      "summary": "原文標題： LTN經濟通》華爾街神秘工具 可預測投資風險？ 原文連結： 發布時間： 2026/12/31 07:00 記者署名： 原文內容： 阿拉丁成貝萊德核心武器 全球最大資產管理公司貝萊德（BlackRock），旗下除了擁有全球知名的ETF品牌iShares ，還有一套鮮少受",
+      "rationale": "未經證實，工具效能與AI產業連結有限",
+      "category": "財報與資金流",
+      "score": 0.1,
+      "companies": [],
+      "source": "自由財經",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5663054",
+      "ptt_push": "4",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "未經證實"
+    },
+    {
+      "id": "rss-ptt-2db7ecc4f916",
+      "date": "2027-01-01",
+      "time": "18:20",
+      "added_at": "2027-01-02 04:03",
+      "title": "民主黨推動100小時議程制衡川普",
+      "summary": "原文標題： 美新一屆國會1/3開議 民主黨「100小時議程」制衡川普 原文連結： 發布時間： 2027/01/01 記者署名：中央社華盛頓綜合外電 原文內容： 美國新一屆國會將於1月3日開議，重新掌控聯邦眾議院的民主黨領袖公布新國會最初100 小時議程，預告將優先推動撤銷醫療補助",
+      "rationale": "議程內容與AI供應鏈無直接關聯",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "中央社",
+      "url": "https://www.cna.com.tw/news/aopl/202701010056.aspx",
+      "ptt_push": "41",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "與台股或AI供應鏈無實質衝擊"
     },
     {
       "id": "rss-ptt-b5b7b6232e33",
@@ -254,23 +290,6 @@
       "shadow_reason": "實質AI電廠訂單，影響供應鏈"
     },
     {
-      "id": "rss-c4713554cd6f",
-      "date": "2027-01-01",
-      "time": "15:46",
-      "added_at": "2027-01-02 01:41",
-      "title": "美國儲能需求升南韓電池廠受惠",
-      "summary": "美國儲能需求超越電動車 南韓電池大廠受惠轉單商機",
-      "rationale": "儲能與AI無直接關聯，未經證實",
-      "category": "AI 資料中心建設",
-      "score": 0.1,
-      "companies": [],
-      "source": "LIFE 生活網",
-      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPSUcyejhkT1JxN3RESU9mc1M2VVR5a0xSNFh1Y1VOVmplNFZIajNSTklnNlRfZFJvc3dCdkx0QlN0a3ZuR3FEYkRqSXNYTGJXVGhGZXZ6c3M4N3l3VTBweW9heHBfSDJvS0RkdzU4LV9pNGw1bWEyVzlIUHVWYnZpN3k0NERwdnZUMEszWjZrR0tQZmxrV1JiTldmdWNJcVBkaFRjemh1SHc2QTZhZnJrUUdwQVdBRzluaGJzaG05akRnSmFPWW40YUd0OU9BY3pUNi1MUnBMd3RUcEgxRWYycFktclB2RGdPNmJyLUdkNGJLX2Zka0Q1cFIxTVg3NUNNeGZvMm1KOENOU1hRSDFhNTdqcEtqNkVCYjFKdm0yVjFXWXlOVlRhallycGFCa2RDRFN4RTh0bWQ4eTV6alVzQl93a2lULVAwSHN1VjFRallzd2hZSzNwVGwxcWc?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "與AI產業無實質關聯"
-    },
-    {
       "id": "rss-c0f090183057",
       "date": "2027-01-01",
       "time": "04:45",
@@ -445,23 +464,6 @@
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "與AI產業無實質影響"
-    },
-    {
-      "id": "rss-e3e25bcb3271",
-      "date": "2027-01-01",
-      "time": "12:51",
-      "added_at": "2027-01-02 01:07",
-      "title": "2027《巴隆》點名比特幣黃金長債",
-      "summary": "去年輸家能翻身嗎？2027年《巴隆》點名比特幣、黃金、長債與天然氣",
-      "rationale": "與AI產業無直接關聯，未經證實",
-      "category": "AI 資料中心建設",
-      "score": 0.0,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1LakJmRVJ2WGRyZkNfcnQwQnNneWtZaHRIRkItMkgtLTZzcEplNmxDbHRCQUctVUpRTnZaV1dqemRqazlWeXBUOXhQcElyRXM?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "與AI產業無關"
     },
     {
       "id": "rss-ptt-1f7b51652293",
@@ -4997,8 +4999,20 @@
     },
     {
       "id": "rss-ptt-b5b7b6232e33",
-      "k": "法國身分證處理網站遭駭下線駭客稱竊餘億筆資料",
-      "t": "法國身分證處理網站遭駭下線 駭客稱竊餘億筆資料",
+      "k": "法國身分證網站遭駭資料外洩",
+      "t": "法國身分證網站遭駭資料外洩",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-ptt-7edc306749a0",
+      "k": "LTN經濟通華爾街神秘工具可預測投資風",
+      "t": "LTN經濟通》華爾街神秘工具 可預測投資風",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-ptt-2db7ecc4f916",
+      "k": "新一屆國會13開議民主黨100小時議程",
+      "t": "新一屆國會1/3開議　民主黨「100小時議程",
       "d": "2027-01-01"
     },
     {
