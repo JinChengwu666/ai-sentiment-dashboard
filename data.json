@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-01 16:38",
+  "updated_at": "2027-01-01 17:32",
   "range": {
     "start": "2026/12/28",
     "end": "2027/01/01"
   },
-  "headline": "AI投資熱潮降温，升息與地緣風險壓縮市場表現，台積電與半導體股受資金流動影響顯著",
+  "headline": "輝達財報與政策衝擊顯著，AI晶片市場面臨資金流動與地緣風險，台股獲政策支持但市場整體偏空。",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -15,24 +15,40 @@
   },
   "events": [
     {
-      "id": "rss-ptt-767c74cc8c31",
+      "id": "rss-2a95989ad939",
       "date": "2027-01-01",
-      "time": "15:54",
+      "time": "07:00",
+      "added_at": "2027-01-01 17:31",
+      "title": "吳芳銘論AI管制法案與全球供應鏈變局",
+      "summary": "吳芳銘觀點：高牆與算盤的碰撞─AI管制法案下的「美國優先」、「兩個美國」與全球供應鏈變局| 吳芳銘 | 評論",
+      "rationale": "評論意見未經證實，無實質產業衝擊",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB3YzZWZkFhSk04cGdWb2hoTlZzeDhKMzdOZDBHb216eEdwUW9sMUVIbEM1WUxELTdhOUtIUXRSbUo0THN0a1VrVWpSQ3QxQQ?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "重複報導"
+    },
+    {
+      "id": "rss-f83e118febfa",
+      "date": "2027-01-01",
+      "time": "16:07",
       "added_at": "2027-01-01 16:38",
-      "title": "外媒預測輝達2027年漲近4倍",
-      "summary": "砸1萬美元買輝達2027年底變多少？ 外媒揭最佳劇本：漲近4倍",
-      "rationale": "外媒預測輝達長期漲幅，反映市場對AI成長信心，利多",
+      "title": "輝達市值蒸發1.8兆美元創4年最慘紀錄",
+      "summary": "市值蒸發1.8兆美元！輝達創4年最慘紀錄 華爾街卻瘋喊這驚人目標價",
+      "rationale": "輝達市值大幅蒸發，反映市場信心受挫，對AI供應鏈利空",
       "category": "財報與資金流",
-      "score": 0.8,
+      "score": -1.5,
       "companies": [
         "輝達"
       ],
-      "source": "TVBS新聞網",
-      "url": "https://news.tvbs.com.tw/money/4072822",
-      "ptt_push": "7",
+      "source": "三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxMDJaWE1xSnE4dGhUcnR2dEZxZDRsUHZPaXpnUkJEUWh0ZkIzSjZ1TjBCLTNmMWlPVXotdGRiYXYwSmhMMmFkbXJwWQ?oc=5",
       "judged_by": "model",
       "shadow_keep": true,
-      "shadow_reason": "長期價格預測影響投資者情緒與台股AI股"
+      "shadow_reason": "市值蒸發影響AI供應鏈資金與訂單"
     },
     {
       "id": "rss-ptt-0f7db8a5bb9f",
@@ -55,23 +71,24 @@
       "shadow_reason": "技術進展可能推動AI供應鏈升級與創新"
     },
     {
-      "id": "rss-f83e118febfa",
+      "id": "rss-ptt-767c74cc8c31",
       "date": "2027-01-01",
-      "time": "16:07",
+      "time": "15:54",
       "added_at": "2027-01-01 16:38",
-      "title": "輝達市值蒸發1.8兆美元創4年最慘紀錄",
-      "summary": "市值蒸發1.8兆美元！輝達創4年最慘紀錄 華爾街卻瘋喊這驚人目標價",
-      "rationale": "輝達市值大幅蒸發，反映市場信心受挫，對AI供應鏈利空",
+      "title": "外媒預測輝達2027年漲近4倍",
+      "summary": "砸1萬美元買輝達2027年底變多少？ 外媒揭最佳劇本：漲近4倍",
+      "rationale": "外媒預測輝達長期漲幅，反映市場對AI成長信心，利多",
       "category": "財報與資金流",
-      "score": -1.5,
+      "score": 0.8,
       "companies": [
         "輝達"
       ],
-      "source": "三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxMDJaWE1xSnE4dGhUcnR2dEZxZDRsUHZPaXpnUkJEUWh0ZkIzSjZ1TjBCLTNmMWlPVXotdGRiYXYwSmhMMmFkbXJwWQ?oc=5",
+      "source": "TVBS新聞網",
+      "url": "https://news.tvbs.com.tw/money/4072822",
+      "ptt_push": "7",
       "judged_by": "model",
       "shadow_keep": true,
-      "shadow_reason": "市值蒸發影響AI供應鏈資金與訂單"
+      "shadow_reason": "長期價格預測影響投資者情緒與台股AI股"
     },
     {
       "id": "rss-ptt-1caf072b9167",
@@ -615,23 +632,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "反映市場對AI產業過度擴張的擔憂"
-    },
-    {
-      "id": "rss-ed1cc9008851",
-      "date": "2026-12-31",
-      "time": "15:31",
-      "added_at": "2027-01-01 00:21",
-      "title": "AI資料中心電力飆升 公用事業擴建電網",
-      "summary": "AI資料中心用電急遽飆升 美三大公用事業股大舉擴建電網",
-      "rationale": "AI電力需求激增推動電網擴建，利多供應鏈",
-      "category": "AI 資料中心建設",
-      "score": 0.8,
-      "companies": [],
-      "source": "品傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAwaXNjc1A2SWhZN1JoNWp4YU9TamlZZGlXcmVrNHdoRkZCVTZsVFhfbWh0Q1RxNTdNQlR0RFJBQ0c5djZwSTVnZkRiQldobVE?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "電力擴建利多AI供應鏈"
     },
     {
       "id": "rss-0508ac4bf21f",
@@ -3736,12 +3736,12 @@
   ],
   "stance": {
     "tw": {
-      "label": "利多",
-      "text": "財長宣布銀彈支持台股，國安基金擴增提至1兆，顯示政策層面提供穩定支撐"
+      "label": "中性偏多",
+      "text": "財長宣布銀彈支持台股，國安基金提至1兆元，政策提供穩定支撐。"
     },
     "us": {
       "label": "利空",
-      "text": "聯準會升息預期加劇市場壓力，AI晶片股連跌，地緣與關稅政策引發供應鏈不確定性"
+      "text": "輝達市值大幅蒸發，川普關稅與地緣政策引發AI供應鏈不安，美股連跌。"
     }
   },
   "market": {
@@ -3757,7 +3757,7 @@
         3588.9
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2027-01-01 15:47（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2027-01-01 17:32（台北時間）。"
     },
     "fx": {
       "value": 33.114,
@@ -3771,60 +3771,60 @@
         33.114
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2027-01-01 15:47（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2027-01-01 17:32（台北時間）。"
     }
   },
   "sectors": [
     {
       "name": "輝達",
       "stance": "偏空",
-      "text": "輝達晶片計畫受挫，資料中心建設失敗，市值大跌反映市場對AI技術落地疑慮"
+      "text": "市值蒸發與晶片禁令衝擊，資金流動惡化，財報與技術路線受質疑。"
     },
     {
       "name": "台積電",
-      "stance": "偏多",
-      "text": "台股ETF持續配置，外資雖賣出但政策支持與資金流動顯示基本面穩健"
+      "stance": "中性",
+      "text": "未直接提及財報或政策，外資賣盤但無強烈利多或利空證據。"
     },
     {
       "name": "聯發科／博通",
       "stance": "偏多",
-      "text": "博通AI財報上調，聯發科營收創高，顯示AI伺服器需求持續擴張"
+      "text": "博通AI晶片財報上調，市場對對決輝達持正面評價。"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "中性偏多",
-      "text": "甲骨文過關外資買盤，顯示資本市場對AI雲端服務仍具信心"
+      "text": "過關外資買盤，AI需求未退，但無強烈財報或政策支撐。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "分化",
-      "text": "半導體三強市值成長，但AI熱潮降溫，資金配置呈現結構性調整"
+      "text": "輝達負面事件衝擊市場，但半導體三強市值成長顯示部分成長動能。"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性",
-      "text": "無明確資金流動事件，投資動向未顯著變化"
+      "text": "無具體事件提及，資金流動與政策影響不明顯。"
     },
     {
       "name": "資安基金／ETF",
       "stance": "中性偏多",
-      "text": "穩定幣買台股ETF熱搜，反映資安與RWA概念受關注，但無明確資金流入"
+      "text": "AI資安股連跌，但穩定幣買台股ETF熱搜顯示關注持續。"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "無直接事件支持，資金流動未見明顯轉向"
+      "text": "無直接事件，市場關注點偏移至成長與地緣風險。"
     }
   ],
   "watchlist": [
-    "台積電獲政策支持與資金配置，持續觀察外資買賣動向",
-    "輝達資料中心失敗反映AI技術落地風險，需關注替代方案進展",
-    "美中關稅休戰與AI供應鏈洗牌，影響台灣半導體出口結構",
-    "升息預期壓縮美股，台股ETF配置變化反映資金再平衡",
-    "AI晶片競爭加劇，AMD與博通財報表現將影響產業格局"
+    "輝達市值持續下跌，反映晶片產業資金信心受地緣政策重創。",
+    "川普關稅政策引發銅價上漲，影響AI供應鏈成本與投資決策。",
+    "博通AI晶片財報上調，顯示市場對替代方案有積極反應。",
+    "美股連跌與升息預期壓縮AI投資熱潮，資金流向需觀察。",
+    "半導體三強市值成長反映產業結構調整，長期成長動能待確認。"
   ],
-  "market_updated_at": "2027-01-01 15:47",
-  "overview_updated_at": "2027-01-01 15:51",
+  "market_updated_at": "2027-01-01 17:32",
+  "overview_updated_at": "2027-01-01 17:36",
   "morning_report": {
     "date": "2027-01-01",
     "updated_at": "2027-01-01 07:46",
@@ -3920,7 +3920,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2027-01-01 15:47",
+    "updated_at": "2027-01-01 17:32",
     "date": "2026-12-31",
     "prev_days": 5,
     "history": [
@@ -4408,9 +4408,9 @@
     "verdict": "資金由電子零組件、半導體、電腦週邊流出，轉向金融保險、資訊服務、航運；金融保險成交占比升至 7.43%，較前5日平均增加 2.78 個百分點。",
     "source_label": "證交所類股成交量值（12/31 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2027-01-01 15:47",
+  "sector_rotation_updated_at": "2027-01-01 17:32",
   "tw_turnover_top10": {
-    "updated_at": "2027-01-01 15:47",
+    "updated_at": "2027-01-01 17:32",
     "source_label": "12/31 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4535,7 +4535,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2027-01-01 15:47",
+  "tw_turnover_updated_at": "2027-01-01 17:32",
   "seen_events": [
     {
       "id": "rss-189642105b40",
@@ -4731,20 +4731,26 @@
     },
     {
       "id": "rss-ptt-767c74cc8c31",
-      "k": "砸1萬美元買輝達2027年底變多少外媒揭最佳劇本",
-      "t": "砸1萬美元買輝達2027年底變多少？　外媒揭最佳劇本：漲近4倍",
+      "k": "外媒預測輝達2027年漲近4倍",
+      "t": "外媒預測輝達2027年漲近4倍",
       "d": "2027-01-01"
     },
     {
       "id": "rss-ptt-0f7db8a5bb9f",
-      "k": "365位元組程式碼搞定機器人轉筆OpenAI研究",
-      "t": "365位元組程式碼搞定機器人轉筆，OpenAI研究員翁家翌驗證「啟發式學習」路線",
+      "k": "OpenAI研究員驗證啟發式學習路線",
+      "t": "OpenAI研究員驗證啟發式學習路線",
       "d": "2027-01-01"
     },
     {
       "id": "rss-f83e118febfa",
-      "k": "市值蒸發18兆美元輝達創4年最慘紀錄華爾街卻瘋喊",
-      "t": "市值蒸發1.8兆美元！輝達創4年最慘紀錄 華爾街卻瘋喊這驚人目標價",
+      "k": "輝達市值蒸發18兆美元創4年最慘紀錄",
+      "t": "輝達市值蒸發1.8兆美元創4年最慘紀錄",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-2a95989ad939",
+      "k": "吳芳銘觀點高牆與算盤的碰撞AI管制法案下的美國優",
+      "t": "吳芳銘觀點：高牆與算盤的碰撞─AI管制法案下的「美國優先」、「兩個美國」與全球供應鏈變局| 吳芳銘 | 評論",
       "d": "2027-01-01"
     },
     {
