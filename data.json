@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 20:50",
+  "updated_at": "2027-01-01 21:46",
   "range": {
     "start": "2026/12/28",
     "end": "2027/01/01"
@@ -14,6 +14,40 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-39bc78d9ff1e",
+      "date": "2027-01-01",
+      "time": "16:41",
+      "added_at": "2027-01-01 21:46",
+      "title": "國安基金資金上限擴大｜新聞事件整理與重點摘要",
+      "summary": "國安基金資金上限擴大｜新聞事件整理與重點摘要",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "各國金融體系",
+      "score": 0.0,
+      "companies": [],
+      "source": "Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HRTlKbDNsQUJIb3M0MUNFeXF2LVcxZTVZWndvY042dHhOVGx1YmlCNXdnT19UWjIxdERpRldUMm85d2F5dVNHS2F0OVpzTnU4Y2RIc2tFSGtneV9KZ1BNRmZQNWdKWW5UVnNPeVdycmdHNzMtbTI2M0k5YlppS1k?oc=5"
+    },
+    {
+      "id": "rss-45260214d8fa",
+      "date": "2027-01-01",
+      "time": "17:20",
+      "added_at": "2027-01-01 21:45",
+      "title": "輝達晶片管制法案通過黃仁勳道歉",
+      "summary": "輝達晶片管制法案倒數！眾院 331 比 0 通過、黃仁勳年終信認錯道歉，2027 三道監管期限一次看懂｜股市話題",
+      "rationale": "具名大咖黃仁勳公開道歉，反映政策壓力，利多AI供應鏈調整",
+      "category": "重大政治人物與政策",
+      "score": 1.0,
+      "companies": [
+        "輝達",
+        "永豐金"
+      ],
+      "source": "永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPdWUyMFZCRkk1czRoNkN5N1hHRTZYZTJjc2xCdmNVSnRoS0RQMkVKWU1ScXZEYnpPY25rQV9jT29JNkFzdFFHQS1GX0pQQzhwYk5MOXVjdl9JSDVZZlFPMXcyeHNtSkxyTmZSYko3TEdDSkRjeGY1VGJ6SGxnOGVXbkhoS2xzandEYzJtcFVzVXM3eTRXdGl6UnJudXh0RXFvazhIVXJmU2FJdVJfd3M0M1QzajRLTzZVeDE2UVRfZno3QjJHOENzUGZuNjNiYnRwdzVza3Q3RGY0SUREMWROdDVEQXRwZlBtNGtNeEJhMWpSdlpjTkkxa1BpYi1IWVo5SGNrX0JUbG1PNkt4ZVZHcml2eXR5RXlzR1laS3d1VlhjdDZ3N0Y5S09PNFBwTnE3QUt4bmlMNm90cEw4UnZxQWpoam9QV1lqbzBXV1RpUVRzRnU0czVrRFdac3FCN3prSWpIY0lXM0YyZXE0cWJ2VkwzdGQyeVdMSDAzdmQzQkhPeUw1aGs2czctTno0eVRSN1JfNG4wX0FXbGxZMjB3OG1sZnVLTkppYUNWamhXcnJGRHJaNGlsc2dmVWEwLVFrRnl2SjJ5T2dFY0lndHMwX3dKWG8wdVBma00zajNsT2ZwUk1hOXJaNTRkQTVZV3R1MlVtQlNUSERnTjNod3NTT3kyYlB3SHNQQkV1ekJVdXY4NXV1UzZtM3pUbG0wWDAwNkhocU1Oem9VUWxVSGNuVnN3OE5JZnJ1cDd5eUNZR0NWTmkxZF9tZ1pTRm1uSmY0dEVtLUlWckM5VmV4TmZteXBGdE0tU2M?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "具體政策與企業回應，影響供應鏈"
+    },
     {
       "id": "rss-dfb39dfc01cd",
       "date": "2027-01-01",
@@ -39,16 +73,19 @@
       "date": "2027-01-01",
       "time": "07:43",
       "added_at": "2027-01-01 20:50",
-      "title": "鴻海如何因應AI算力投資放緩- 股市爆料同學會",
+      "title": "鴻海因應AI算力投資放緩",
       "summary": "鴻海如何因應AI算力投資放緩- 股市爆料同學會",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "rationale": "AI算力投資放緩，反映需求減弱，利空鴻海相關業務，未經證實。",
       "category": "財報與資金流",
-      "score": 0.7,
+      "score": -0.5,
       "companies": [
         "鴻海"
       ],
       "source": "CMoney",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5SdWp3Y2VGN3U1LXNETFlVOTNRN0poWF85UVdhc0txNlFyY2QtTGl4YVBsaUZTTWZMNldRTGdkN1NDbnU1Y3NjaG1Ra1YyRXNxZE1udEFYZ0lYYkJ1ZWgyTV9DTF9MbDY1dUUtXzBQdmkxbExZTVVSdDN0UQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5SdWp3Y2VGN3U1LXNETFlVOTNRN0poWF85UVdhc0txNlFyY2QtTGl4YVBsaUZTTWZMNldRTGdkN1NDbnU1Y3NjaG1Ra1YyRXNxZE1udEFYZ0lYYkJ1ZWgyTV9DTF9MbDY1dUUtXzBQdmkxbExZTVVSdDN0UQ?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "直接影響鴻海AI投資與產能"
     },
     {
       "id": "rss-5f7998c925e2",
@@ -1444,25 +1481,6 @@
       "shadow_reason": "影響AI供應鏈資金環境"
     },
     {
-      "id": "rss-d2c1cc39d661",
-      "date": "2026-12-31",
-      "time": "04:20",
-      "added_at": "2026-12-31 05:02",
-      "title": "美光爭取南非AI合作",
-      "summary": "瞄準南非AI研發潛力 美光學重鎮羅徹斯特爭取跨國合作 商傳媒",
-      "rationale": "跨國AI合作潛力，但未明確影響台股供應鏈，未經證實。",
-      "category": "其他",
-      "score": 0.1,
-      "companies": [
-        "美光"
-      ],
-      "source": "SUN MEDIA",
-      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQVkFCWm5hNml4eUoyMzk2cnY2Z0lYX3U4TW9mMDQ1N1BFbk9oeE10dVlBV29mRENBUFFJcDZEQUo0SDZHWVZmWHlYN2ctVlNvNWNhdzZ3WHZiMGRoWWtva2xmSG1TQkhvS0dOeDBXZXFndC1MR0gyQmxuVjIzaFVWblQ5ZWJiRDlnclhuTHViN1VrRWNmVEJmOUtIdUxvWThRVG5lMVIxc05BTEF5OVN6bjZ1dUpBT0NlYU5JbElZeFZDdHB2T2lmalpVRmppbndiMFZjYjA1WmVBb1JSaS1BaVJaWGNHSFo1V0ctRHlQZWNCa2NUeDV2RmxtcXV2S1N0U2Y0QmRMWnBTQWNjOFhLT0VCOW44TUhCb1dWWkhzazA0NHFrVkIwUFJkV1EzYjd6MGJLSjBtT3lpSE5aaHUtdGUyeVI2amFlR2N6bkNtUWtkRWMtazZMbEpoSXhDUHlsNFNXRnRSWHA5aDRRSVNURF8wNTdmZFpDb3BEcGJFZlJHN2lBaXFnR0docw?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "重複報導"
-    },
-    {
       "id": "rss-ptt-255b86576bc8",
       "date": "2026-12-31",
       "time": "01:04",
@@ -1687,23 +1705,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "AI晶片採購擴大，影響供應鏈"
-    },
-    {
-      "id": "rss-6157f8f3a5d6",
-      "date": "2026-12-30",
-      "time": "14:18",
-      "added_at": "2026-12-31 00:20",
-      "title": "外資買超台股仍下跌隱形賣壓",
-      "summary": "外資買超，台股為何還在跌？揭開三大法人之外的隱形賣壓",
-      "rationale": "外資買超卻股價下跌，顯示隱形賣壓存在，反映市場信心不足。",
-      "category": "財報與資金流",
-      "score": -0.6,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FZ05ucGl5bkRRWnZaVm9palRmMFJwaUtSeldHUzNqeEo3OGhIS2RYbVJMaXlSQ2J2ZnYzMmw3aUlCVHdnUVBPU0JtY1hHWG8?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "揭露隱形賣壓，具實質市場動能"
     },
     {
       "id": "rss-1438d5646ed0",
@@ -3761,7 +3762,7 @@
         3588.9
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2027-01-01 20:50（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2027-01-01 21:46（台北時間）。"
     },
     "fx": {
       "value": 33.114,
@@ -3775,7 +3776,7 @@
         33.114
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2027-01-01 20:50（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2027-01-01 21:46（台北時間）。"
     }
   },
   "sectors": [
@@ -3827,7 +3828,7 @@
     "AI晶片供應鏈轉型，印度與美光廠商動向將影響台灣競爭格局。",
     "外資賣壓與資金流動變化，可能反映全球資金再配置趨勢。"
   ],
-  "market_updated_at": "2027-01-01 20:50",
+  "market_updated_at": "2027-01-01 21:46",
   "overview_updated_at": "2027-01-01 20:55",
   "morning_report": {
     "date": "2027-01-01",
@@ -3924,7 +3925,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2027-01-01 20:50",
+    "updated_at": "2027-01-01 21:46",
     "date": "2026-12-31",
     "prev_days": 5,
     "history": [
@@ -4412,10 +4413,10 @@
     "verdict": "資金由電子零組件、半導體、電腦週邊流出，轉向金融保險、資訊服務、航運；金融保險成交占比升至 7.43%，較前5日平均增加 2.78 個百分點。",
     "source_label": "證交所類股成交量值（12/31 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2027-01-01 20:50",
+  "sector_rotation_updated_at": "2027-01-01 21:46",
   "tw_turnover_top10": {
-    "updated_at": "2027-01-01 20:50",
-    "source_label": "12/31 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
+    "updated_at": "2027-01-01 21:46",
+    "source_label": "12/31 盤後成交金額排名（上市，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
         "code": "2330",
@@ -4454,18 +4455,6 @@
         "industry": "塑膠"
       },
       {
-        "code": "8299",
-        "name": "群聯",
-        "market": "上櫃",
-        "is_etf": false,
-        "value_yi": 155.8,
-        "close": 1845.0,
-        "change": 40.0,
-        "chg_pct": 2.22,
-        "volume_lots": 8305,
-        "industry": "半導體"
-      },
-      {
         "code": "2454",
         "name": "聯發科",
         "market": "上市",
@@ -4475,30 +4464,6 @@
         "change": 20.0,
         "chg_pct": 0.54,
         "volume_lots": 3911,
-        "industry": "半導體"
-      },
-      {
-        "code": "3105",
-        "name": "穩懋",
-        "market": "上櫃",
-        "is_etf": false,
-        "value_yi": 142.4,
-        "close": 562.0,
-        "change": -4.0,
-        "chg_pct": -0.71,
-        "volume_lots": 25252,
-        "industry": "半導體"
-      },
-      {
-        "code": "6488",
-        "name": "環球晶",
-        "market": "上櫃",
-        "is_etf": false,
-        "value_yi": 129.0,
-        "close": 604.0,
-        "change": 33.0,
-        "chg_pct": 5.78,
-        "volume_lots": 21190,
         "industry": "半導體"
       },
       {
@@ -4536,10 +4501,46 @@
         "chg_pct": 4.58,
         "volume_lots": 11663,
         "industry": "半導體"
+      },
+      {
+        "code": "2345",
+        "name": "智邦",
+        "market": "上市",
+        "is_etf": false,
+        "value_yi": 107.7,
+        "close": 1875.0,
+        "change": 170.0,
+        "chg_pct": 9.97,
+        "volume_lots": 5858,
+        "industry": "通信網路"
+      },
+      {
+        "code": "2049",
+        "name": "上銀",
+        "market": "上市",
+        "is_etf": false,
+        "value_yi": 80.1,
+        "close": 396.5,
+        "change": 10.5,
+        "chg_pct": 2.72,
+        "volume_lots": 20162,
+        "industry": "電機機械"
+      },
+      {
+        "code": "3443",
+        "name": "創意",
+        "market": "上市",
+        "is_etf": false,
+        "value_yi": 79.4,
+        "close": 6810.0,
+        "change": -45.0,
+        "chg_pct": -0.66,
+        "volume_lots": 1161,
+        "industry": "半導體"
       }
     ]
   },
-  "tw_turnover_updated_at": "2027-01-01 20:50",
+  "tw_turnover_updated_at": "2027-01-01 21:46",
   "seen_events": [
     {
       "id": "rss-189642105b40",
@@ -4777,14 +4778,26 @@
     },
     {
       "id": "rss-dfb39dfc01cd",
-      "k": "輝達財報遲交拖累費半台股劇烈震盪逾644點明日靜",
-      "t": "輝達財報遲交拖累費半、台股劇烈震盪逾644點！明日靜待FOMC決議，營收創高模範生鎖定 盟立 健鼎 松瑞藥",
+      "k": "輝達財報遲交拖累台股震盪逾644點",
+      "t": "輝達財報遲交拖累台股震盪逾644點",
       "d": "2027-01-01"
     },
     {
       "id": "rss-cf6b662a2a57",
       "k": "鴻海如何因應AI算力投資放緩股市爆料同學會",
       "t": "鴻海如何因應AI算力投資放緩- 股市爆料同學會",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-39bc78d9ff1e",
+      "k": "國安基金資金上限擴大新聞事件整理與重點摘要",
+      "t": "國安基金資金上限擴大｜新聞事件整理與重點摘要",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-45260214d8fa",
+      "k": "輝達晶片管制法案倒數眾院331比0通過黃仁勳年終",
+      "t": "輝達晶片管制法案倒數！眾院 331 比 0 通過、黃仁勳年終信認錯道歉，2027 三道監管期限一次看懂｜股市話題",
       "d": "2027-01-01"
     },
     {
