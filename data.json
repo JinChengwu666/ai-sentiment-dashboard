@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-01 19:58",
+  "updated_at": "2027-01-01 20:50",
   "range": {
     "start": "2026/12/28",
     "end": "2027/01/01"
   },
-  "headline": "AI晶片市況分化，輝達受關稅與財報衝擊，台積電獲政策支持，資金流動偏多。",
+  "headline": "輝達財報與政策衝擊顯著，台積電獲支持，AI資金流動分化，市場整體偏空。",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,42 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-dfb39dfc01cd",
+      "date": "2027-01-01",
+      "time": "17:36",
+      "added_at": "2027-01-01 20:50",
+      "title": "輝達財報遲交拖累台股震盪逾644點",
+      "summary": "輝達財報遲交拖累費半、台股劇烈震盪逾644點！明日靜待FOMC決議，營收創高模範生鎖定 盟立 健鼎 松瑞藥",
+      "rationale": "財報遲交導致市場不確定，引發台股劇烈震盪，未經證實",
+      "category": "財報與資金流",
+      "score": -1.0,
+      "companies": [
+        "輝達",
+        "永豐金"
+      ],
+      "source": "永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMigAVBVV95cUxNOUFEaUg4U1RiNG9HaS1ZaktrejdraGlqLXNPbmVBbVdPb2dEV2VVbXRHdHRTOHZRbFVhdGl6cEUxWGYtTmFKcWktbWNYaVJfMEdxdjV2Z0E5N2YtVFpCb0F6ckhfLUUwaGlTYnpkcmJyMWFDLWhoZng3ZkNPM25LYVg4WFlCbWhXbXRIejIyQUcxU095elY3WUUwRVE1dmRFbGRwX2pfQWtFb1Bfbms4Qkp6eEM3UkN6N3VQSEQ5UWowVUR2TGRIMUNTbHhDNlRFTFhreVBMWGxBMmRzZERqMy1aUUlWWG5BVFdPRWNWSUMwSDU5blA2UDJOdnRoQ25fV1I3U0MzazVIYjFuVEUtUnFuTFZLT1dsUEVTc1R2blp6czk2bTFueV9Sbk9fMTRVbWJ2c2NaeVBPcTdFVnFhNDBrS3BtMWphc2FkSzdxTFlGZmVHZ1Mwdnc5RjBwdElldlhSMzRqOXRPRVZaMWhSSDRsWVRHLXVJSUZfY3I2WEF3SkFyVnB6R2M4dlVMTlp6dE53NXk5MkVvS3gtckt1elNncHhJTXl6NG5xdDhQUHRHX1VMSDBoMURsRUVheEZxd0d0NWlfWG1WOURIV2FsU0kxVEpZMHZaS1FCTlo3U011ZEIyMnlBVVlUU29rZWxvUXdkbEl2RXQ2QW1qd3JPRXBXNFBISE5XdDZnaVNodTBabjFBRXVmaXVDNGM4eXMtTXZQUkZHZmwtcUVrR2ltYWVNWVl2YW1CMm9xWWMwM01uQkdtVHRZU3hoWW0yTzZaY01sdlhYRWRkLUFhOVBqSE1hWWViV25ESlFmMFBxcjFjMlNjYTZRTmRLQ2tXTTB3?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "財報遲交影響市場信心，具實質衝擊"
+    },
+    {
+      "id": "rss-cf6b662a2a57",
+      "date": "2027-01-01",
+      "time": "07:43",
+      "added_at": "2027-01-01 20:50",
+      "title": "鴻海如何因應AI算力投資放緩- 股市爆料同學會",
+      "summary": "鴻海如何因應AI算力投資放緩- 股市爆料同學會",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "財報與資金流",
+      "score": 0.7,
+      "companies": [
+        "鴻海"
+      ],
+      "source": "CMoney",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5SdWp3Y2VGN3U1LXNETFlVOTNRN0poWF85UVdhc0txNlFyY2QtTGl4YVBsaUZTTWZMNldRTGdkN1NDbnU1Y3NjaG1Ra1YyRXNxZE1udEFYZ0lYYkJ1ZWgyTV9DTF9MbDY1dUUtXzBQdmkxbExZTVVSdDN0UQ?oc=5"
+    },
     {
       "id": "rss-5f7998c925e2",
       "date": "2027-01-01",
@@ -2149,25 +2185,6 @@
       "shadow_reason": "斷供風險直接影響AI供應鏈穩定"
     },
     {
-      "id": "rss-25cb09e1ddbf",
-      "date": "2026-12-30",
-      "time": "07:52",
-      "added_at": "2026-12-30 14:20",
-      "title": "美股科技股賣壓 台積電ADR跌1.56%",
-      "summary": "美股科技股賣壓持續！費半重挫190點、台積電ADR摔1.56% 台指期夜盤跌370點",
-      "rationale": "台積電ADR下跌反映市場資金流出科技股，顯示融資與需求疲弱",
-      "category": "財報與資金流",
-      "score": -0.6,
-      "companies": [
-        "台積電"
-      ],
-      "source": "Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxPUklKenQ3akM4MlN4VllmVmdwRThrX0dKMlM5R19OOHB3MXdsREVVRzJZZklucWNmWXR2bWxycjFhM0xYRVA0UGJpc05KOTFmWkZPdXEwR2lKM2NyZGZIS2dkQTJhMThiZ0JHWWkyUE1UZXlkZVAxM1BBZnBINmR1SW1CZS1kNHI0NVdhTDQ4UURVQ2NDd2pEMTREdlhQLXlZNXE3MGpGREUxYzJNeGRIMWZnazZfNXgyWUQ5c2FSSlNUWkY2WlF0clA5OTFTX3hrZHdodzZEUkFkUk84dk1oUjJoV19GSDY4SnVIbF9YVFBvbGRHVFJWUTVFWlJFMGd5MjRyNTJjOWhOZjVobXNLcjlwUFo3blFhX1l6SHhBWmdFZEdUa0tNREExMW1LMEZidWpZaW5SVW5YMktBREU3QzRaS2lUbW9EWEZlQ0l6MzkzalMyZGF6QkIwd2treENVeUZPeHRNMk1NWFFjMjc0QnBfVUhmYVZnRkkxMElQSkg1ZV9MaW5panhNSEJmSXl4WDFjTGZiZ1daZG13?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "股價下跌反映資金動能轉弱"
-    },
-    {
       "id": "rss-faa117377f8c",
       "date": "2026-12-30",
       "time": "10:47",
@@ -2183,25 +2200,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "實質訂單與財務預期提升"
-    },
-    {
-      "id": "rss-c3c75bc22de9",
-      "date": "2026-12-30",
-      "time": "11:07",
-      "added_at": "2026-12-30 13:23",
-      "title": "GoogleAI遭駭客偷竊聯手FBI追查",
-      "summary": "連抓駭客的AI也被偷！Google聯手FBI追查 最怕核心機密外流",
-      "rationale": "AI系統遭竊恐引發安全風險與出口管制升級",
-      "category": "財報與資金流",
-      "score": -0.6,
-      "companies": [
-        "Google"
-      ],
-      "source": "自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FSjFENTg0VGU3eklLLUU3OFB2SVhSVFJERnR3eDh2czhHeVNid1NQMjJtN05UR0UtTmtwNlpZMUhMZUZSWkRhakFLQWQ5MEhoX1BrMEZVS1g?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "影響AI安全與供應鏈風險"
     },
     {
       "id": "rss-9aa37c4d7156",
@@ -3743,11 +3741,11 @@
   "stance": {
     "tw": {
       "label": "中性偏多",
-      "text": "財長支持台股、國安基金提撥，半導體三強市值成長，顯示政策與產業基本面仍具支撐。"
+      "text": "財長宣布銀彈支持台股，國安基金提至1兆護台，但外資賣壓與升息預期仍存壓力。"
     },
     "us": {
-      "label": "中性偏空",
-      "text": "關稅政策與升息預期壓縮AI股表現，輝達財報與資料中心失利反映投資信心受挫。"
+      "label": "利空",
+      "text": "川普關稅政策頻出，美銅暴漲，油價飆升，AI晶片股連跌，升息預期壓縮美股表現。"
     }
   },
   "market": {
@@ -3763,7 +3761,7 @@
         3588.9
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2027-01-01 19:17（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2027-01-01 20:50（台北時間）。"
     },
     "fx": {
       "value": 33.114,
@@ -3777,60 +3775,60 @@
         33.114
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2027-01-01 19:17（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2027-01-01 20:50（台北時間）。"
     }
   },
   "sectors": [
     {
       "name": "輝達",
       "stance": "偏空",
-      "text": "市值蒸發、關稅禁令與資料中心挫敗，財報與資金流雙重負面影響。"
+      "text": "財報遲交、市值蒸發、320億兜底失敗，市場憂慮2027清算潮。"
     },
     {
       "name": "台積電",
       "stance": "偏多",
-      "text": "獲財長支持與政策肯定，外資賣壓雖顯，基本面仍穩健。"
+      "text": "法說會釋出積極訊號，財政支持與供應鏈穩定獲肯定。"
     },
     {
       "name": "聯發科／博通",
-      "stance": "中性偏多",
-      "text": "博通財報上調，AI晶片需求仍存，但市場整體趨冷。"
+      "stance": "中性",
+      "text": "博通財報上調看漲，但整體AI晶片需求未顯著擴張。"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "偏多",
-      "text": "外資轉買盤，AI應用需求未退，顯示長期潛力仍被認可。"
+      "text": "外資轉買盤，市值成長逾20兆元，AI轉型需求持續。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "分化",
-      "text": "輝達受創，台積電與半導體三強成長，資金配置出現明顯分軌。"
+      "text": "輝達負面事件衝擊，但核心PPI高於預期，AI需求未退。"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性",
-      "text": "缺乏明確事件支持，資金動向未見明顯變化。"
+      "text": "無直接事件，資金流動未見明顯變化。"
     },
     {
       "name": "資安基金／ETF",
-      "stance": "偏多",
-      "text": "AI熱潮下資安需求上升，市場關注度持續提升。"
+      "stance": "相對偏多",
+      "text": "穩定幣買台股ETF熱搜，RWA關注換匯風險，資安議題受重視。"
     },
     {
       "name": "高股息基金／ETF",
-      "stance": "中性偏多",
-      "text": "市場降溫下，高股息配置具避險特性，資金小幅流入。"
+      "stance": "中性",
+      "text": "無直接事件，市場聚焦成長型AI投資，股息表現未受明顯影響。"
     }
   ],
   "watchlist": [
-    "輝達關稅政策持續影響其財務與市場信心，需觀察未來財報與技術路線。",
-    "台積電獲政策支持，但外資賣壓仍存，需留意資金動向變化。",
-    "美股升息與AI投資疑慮加劇，台灣科技股表現受外部環境壓制。",
-    "半導體三強市值成長反映產業結構強化，長期趨勢仍具潛力。",
-    "資安與高股息基金受AI熱潮與利率環境雙重影響，配置動能待觀察。"
+    "輝達財報與關稅政策持續影響市場信心，需觀察後續法說會內容。",
+    "台積電法說會後資金動向，反映投資者對台灣供應鏈的實際評價。",
+    "美股升息與油價飆升對台股期貨的連動效應，需持續追蹤。",
+    "AI晶片供應鏈轉型，印度與美光廠商動向將影響台灣競爭格局。",
+    "外資賣壓與資金流動變化，可能反映全球資金再配置趨勢。"
   ],
-  "market_updated_at": "2027-01-01 19:17",
-  "overview_updated_at": "2027-01-01 19:21",
+  "market_updated_at": "2027-01-01 20:50",
+  "overview_updated_at": "2027-01-01 20:55",
   "morning_report": {
     "date": "2027-01-01",
     "updated_at": "2027-01-01 07:46",
@@ -3926,7 +3924,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2027-01-01 19:17",
+    "updated_at": "2027-01-01 20:50",
     "date": "2026-12-31",
     "prev_days": 5,
     "history": [
@@ -4414,9 +4412,9 @@
     "verdict": "資金由電子零組件、半導體、電腦週邊流出，轉向金融保險、資訊服務、航運；金融保險成交占比升至 7.43%，較前5日平均增加 2.78 個百分點。",
     "source_label": "證交所類股成交量值（12/31 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2027-01-01 19:17",
+  "sector_rotation_updated_at": "2027-01-01 20:50",
   "tw_turnover_top10": {
-    "updated_at": "2027-01-01 19:17",
+    "updated_at": "2027-01-01 20:50",
     "source_label": "12/31 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4541,7 +4539,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2027-01-01 19:17",
+  "tw_turnover_updated_at": "2027-01-01 20:50",
   "seen_events": [
     {
       "id": "rss-189642105b40",
@@ -4773,8 +4771,20 @@
     },
     {
       "id": "rss-5f7998c925e2",
-      "k": "新雲端融資退潮Nscale停工CoreWeave",
-      "t": "新雲端融資退潮：Nscale 停工，CoreWeave、Nebius 三大雲端體質比一比，台灣 AI 供應鏈影響一次看 ｜股市話題",
+      "k": "雲端融資退潮Nscale停工台灣供應鏈受影響",
+      "t": "雲端融資退潮 Nscale停工 台灣供應鏈受影響",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-dfb39dfc01cd",
+      "k": "輝達財報遲交拖累費半台股劇烈震盪逾644點明日靜",
+      "t": "輝達財報遲交拖累費半、台股劇烈震盪逾644點！明日靜待FOMC決議，營收創高模範生鎖定 盟立 健鼎 松瑞藥",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-cf6b662a2a57",
+      "k": "鴻海如何因應AI算力投資放緩股市爆料同學會",
+      "t": "鴻海如何因應AI算力投資放緩- 股市爆料同學會",
       "d": "2027-01-01"
     },
     {
