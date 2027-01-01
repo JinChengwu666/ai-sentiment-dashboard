@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 17:32",
+  "updated_at": "2027-01-01 18:25",
   "range": {
     "start": "2026/12/28",
     "end": "2027/01/01"
@@ -14,6 +14,25 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-f90bd0e71111",
+      "date": "2027-01-01",
+      "time": "16:34",
+      "added_at": "2027-01-01 18:25",
+      "title": "台積電法說會重點解析",
+      "summary": "台積電法說會 1/14 怎麼看？一張筆記表，抓住會前、會中、會後重點",
+      "rationale": "法說會內容未明確揭露，僅提供重點整理，資訊未經證實",
+      "category": "財報與資金流",
+      "score": 0.1,
+      "companies": [
+        "台積電"
+      ],
+      "source": "vocus",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80dmM5TW1oRlpqVGtVeEVSY3VucEFfYUJSc2JUdUh6aTR6eEZ3V2ZFNzdIZzR3b1RwTF9XSVpvZWtQSnhHX2hiaUpvaEY5MjBwMUtjM2tYbVpRY0w4QlHSAWNBVV95cUxNZnhiTFJsd2FDRWROb0gwSzlNRVZnb19JN2puUXliaUFxUmhxQlNrUWM1c05QcXlpMVZUVTg4SFlyX2FVQTd2RVBqdVgzVUV0TkctVXVaOGhzdGUwSTFmRlZ3TzQ?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "未經證實"
+    },
     {
       "id": "rss-2a95989ad939",
       "date": "2027-01-01",
@@ -615,23 +634,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "財報優於預期，具體影響AI晶片供應"
-    },
-    {
-      "id": "rss-f0f44de2db30",
-      "date": "2026-12-31",
-      "time": "21:43",
-      "added_at": "2027-01-01 01:12",
-      "title": "AI泡沫風險高懸",
-      "summary": "2027年市場三大風險高懸：戰爭、黑客、AI泡沫！",
-      "rationale": "AI泡沫風險暴露，可能引發市場信心動盪，屬利空",
-      "category": "重大政治人物與政策",
-      "score": -0.8,
-      "companies": [],
-      "source": "群益期貨",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWXFqNHd6eWprQlhhTnc0Ym02UGRpMUp3MHNVVExabi1rX3NZRFBvQ3FZS1Y3UUc3bWxRV1pZWnd3MW1iZHc1TlZYOEtCa0NjT3Q0OWhNWG5SUFQ1SUs3QXBKS0tEWG1sdXNDbEJ4LVJHNXJHYVlDN0J2djRBcFlvWjhqSTRfU2hDR253NndYZw?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "反映市場對AI產業過度擴張的擔憂"
     },
     {
       "id": "rss-0508ac4bf21f",
@@ -4749,8 +4751,14 @@
     },
     {
       "id": "rss-2a95989ad939",
-      "k": "吳芳銘觀點高牆與算盤的碰撞AI管制法案下的美國優",
-      "t": "吳芳銘觀點：高牆與算盤的碰撞─AI管制法案下的「美國優先」、「兩個美國」與全球供應鏈變局| 吳芳銘 | 評論",
+      "k": "吳芳銘論AI管制法案與全球供應鏈變局",
+      "t": "吳芳銘論AI管制法案與全球供應鏈變局",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-f90bd0e71111",
+      "k": "台積電法說會114怎麼看一張筆記表抓住會前會中會",
+      "t": "台積電法說會 1/14 怎麼看？一張筆記表，抓住會前、會中、會後重點",
       "d": "2027-01-01"
     },
     {
