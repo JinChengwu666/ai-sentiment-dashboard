@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 19:17",
+  "updated_at": "2027-01-01 19:58",
   "range": {
     "start": "2026/12/28",
     "end": "2027/01/01"
@@ -14,6 +14,27 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-5f7998c925e2",
+      "date": "2027-01-01",
+      "time": "17:53",
+      "added_at": "2027-01-01 19:58",
+      "title": "雲端融資退潮 Nscale停工 台灣供應鏈受影響",
+      "summary": "新雲端融資退潮：Nscale 停工，CoreWeave、Nebius 三大雲端體質比一比，台灣 AI 供應鏈影響一次看 ｜股市話題",
+      "rationale": "Nscale停工反映雲端融資退潮，影響台灣AI供應鏈資金流動",
+      "category": "財報與資金流",
+      "score": -0.8,
+      "companies": [
+        "CoreWeave",
+        "Nscale",
+        "永豐金"
+      ],
+      "source": "永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMiqARBVV95cUxPNkh2eXNhMDFBcWt0Zk41X2lrb2h5aGJncUFsUzRTMnNQYWlCODhvbWJCcDliWU9USnF3emU1Q0VWQnJZTEtITmsyN29pUUp3d1ZkcDNLc0ZVbFIwcF95UjBYZ3ZaMUpfTlRwb1N6VFFCQThmVV9uVGhHeHB1NDRJTFJpY1ZnRnBvZmNlYVFURGpTV1dVYzY1akxqLS1sSFJHSHBiVUNpbFRRdGU0Q3dYSFV5T05qWVFPRnB6Um15Uk5EWkxORUN5QzlPS1UzbE00SU1BUW01ejBoM2xIZHd0aS1yWEd6Z3l6bElYeDBZMHFTN3lab3pqMDkzUF9zN1o2OGgtYmZRcGFrc0dKbkNwVEJoUVRRUWR0WDlJV2pHd3JqbXVKckFPOTlKWUhfZ3lhdnoxT3hYYi1ESDRFODJJYW5tQTZZQWVMMEkyS1lya2VubVJQdGQ3MTd0SGdZRExnNG00S2FHa2F3aW80a0NpMHJOWVh2NFMwdHU4X2I2MmkwQ095UTAyXzF2dHEwOWpTRVZHUndrQTZmWUw4d0V4T3RKZmZqRE1tZ3FhNzF3bFlsWUZxcHd6X2cwVkN6ZEpsanA3U2toSThRTE42SVJPU3FYNFhBY0RlNUpiRzAxc3RqUnpJampHWGItTzVrd3F5dmdYZmNoWXN5czBJNkZOQ1BUeG1EYktFcXdUTllUZWVXcmF3WS1ad1p6WGRWLXVpMTViSjZVV24?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "雲端體質變化影響台灣AI供應鏈實際營運"
+    },
     {
       "id": "rss-ptt-7400dcf190b4",
       "date": "2027-01-01",
@@ -2431,23 +2452,6 @@
       "shadow_reason": "台股公司法人買超"
     },
     {
-      "id": "rss-1dfd2ad1f69e",
-      "date": "2026-12-29",
-      "time": "22:37",
-      "added_at": "2026-12-30 00:00",
-      "title": "美債上漲晶片戰壓抑AI股",
-      "summary": "〈美股早盤〉聖誕行情再遇逆風！美債殖利率攀升、晶片戰陰影籠罩 主要指數開低",
-      "rationale": "美債殖利率攀升增加企業融資成本，晶片戰升級抬高供應風險，未經證實",
-      "category": "各國金融體系",
-      "score": -1.1,
-      "companies": [],
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB2SUlJR3VSNTBzZ3pFelRqUFFwem5teWhZQVkxZVpmVExmcER6RWprOEhhcEY2SkdCdWI2SDhYay1Vc21jZXp2a2tFZw?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "美債與晶片戰壓抑AI股"
-    },
-    {
       "id": "rss-c5c2c0bf2023",
       "date": "2026-12-29",
       "time": "09:11",
@@ -4763,8 +4767,14 @@
     },
     {
       "id": "rss-ptt-7400dcf190b4",
-      "k": "ockyahoocomnews_contentu",
-      "t": "ock.yahoo.com/news_content/url/d/a/121126/3/3i2q4.html",
+      "k": "美國國會擬廢除川普關稅政策",
+      "t": "美國國會擬廢除川普關稅政策",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-5f7998c925e2",
+      "k": "新雲端融資退潮Nscale停工CoreWeave",
+      "t": "新雲端融資退潮：Nscale 停工，CoreWeave、Nebius 三大雲端體質比一比，台灣 AI 供應鏈影響一次看 ｜股市話題",
       "d": "2027-01-01"
     },
     {
