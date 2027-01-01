@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 13:30",
+  "updated_at": "2027-01-01 14:25",
   "range": {
     "start": "2026/12/28",
     "end": "2027/01/01"
@@ -15,6 +15,40 @@
   },
   "events": [
     {
+      "id": "rss-1a192c88cc24",
+      "date": "2027-01-01",
+      "time": "08:00",
+      "added_at": "2027-01-01 14:25",
+      "title": "AI國安焦慮引銅荒 美關稅供應鏈洗牌",
+      "summary": "瘋狂AI與國安焦慮點燃「銅荒」：川普關稅、房市成本與美企供應鏈大洗牌",
+      "rationale": "國安焦慮引銅荒，影響AI供應鏈關鍵材料，具實質衝擊",
+      "category": "重大政治人物與政策",
+      "score": 0.8,
+      "companies": [],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdjhBMUE0VXFOZ0xsNEc1LUd3cm9uQW41YllRWGc3SG14S3dHZFAya2U2WWJNOGJfVGVBY1lybVI2aTFxWGhsMzJCQ0ZNOTk4NGRzQ2NSMU1ibmFabnNOU0hzb0lkQUthMlRkQnRiYXl0V3ZGMDhmaHJDRE9ZWGxEV2JJMXVJZ3FEcWpsQjdR?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "供應鏈材料短缺具實質影響"
+    },
+    {
+      "id": "rss-3df2c5b23591",
+      "date": "2027-01-01",
+      "time": "14:15",
+      "added_at": "2027-01-01 14:25",
+      "title": "美中關稅休戰 晶片AI較量升溫",
+      "summary": "展望2027新變局／美中關稅休戰 晶片與AI較量升溫",
+      "rationale": "關稅休戰未明確影響供應鏈，僅為展望，未經證實",
+      "category": "重大政治人物與政策",
+      "score": 0.1,
+      "companies": [],
+      "source": "世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44MFNwcVNqNjRJdGFqUzhrWE1kUDh3Qi0tY2VsQ3JqZGpkT2xCS2NGSTA2Z2lIRTNpMGFMNjFrY0hyQUxRbktGLVRsVFRuTzlSZ1owUmhHTERTNDBUdVBLQ2stTFNlelpwZkp2TzRXTjdEcHAyWWM4X1g4NHpVd9IBZ0FVX3lxTE5ZQ3NKVEZMVzJUcGswQWhUamx4TTIwN0drTklETWpLT291T2RzaS1iNjBQVC1ZSlFpQTI1T0I4eHBZdVdrVUFXUWt1LUZZRGM3ZUZLOGxDZ0o5dW8xSnhlcmY0elJrNWM?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "未經證實"
+    },
+    {
       "id": "rss-d4f9b489c8b8",
       "date": "2027-01-01",
       "time": "12:53",
@@ -27,23 +61,6 @@
       "companies": [],
       "source": "品傳媒",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hZE0zcnVsNlNQYXY1OVhfNmV3V3pWeG5CZk0zX0JmUWljNEVGd29sRFdXQ3hocWpISmk4YjlhRTVKdGpBT2xaZXAzNGRmOUU?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "與AI產業無關"
-    },
-    {
-      "id": "rss-c038cf7145e2",
-      "date": "2027-01-01",
-      "time": "07:10",
-      "added_at": "2027-01-01 13:30",
-      "title": "川普揚言對加拿大汽車加徵50%關稅",
-      "summary": "川普揚言對加拿大汽車加徵50%關稅 美加連假緊急協商防關稅戰 商傳媒",
-      "rationale": "與AI產業無直接關聯，未經證實",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "SUN MEDIA",
-      "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxQRF9oSm11NDFRdjA3UHZKcTh3UkFNOTFqMjd2eEJaYzFwZW92bXZSMVFBdlhqOUZ6MmVMZ0ZZQk9QOEpTNHZQLWIwRndNaUVtR1M3djNhVHFFTVdUQ0RnLXhDQXZqWUtTOGExd1J1bEhRN0FvRWh6eEZPYjB2Skh2T0hIZ3VBbk9BWklnbExEZTZJM3ZZM25KUjlVYllKdS1UQmxFd1paaEJOVkxVcjhNTy1nSE9SSzdlcTRlMFRGV1BSRXB3SktqcUl5Snp4Xzk5NHFheFBlUmNnTXRFRzFURjFhMU5sNUlENTJrdUNHRzhTQXN5S2RsUlRnSnJNbVZjZUVNRGM4YmFQdWdydDVPSXpCdGxGNDBsczFCY1Eyb25JWmxHLUt3LTlqZUU3REpxTkE1XzJKZmJnczE1Y2VHVVVlcjVoYVI1ME10YkRkX2ZPbE0wSmlDZHFVcUJBUTJBNFY2TDdUeGhvcDJ2RmRxbzZ6N0xGYWphcXp5bjgwRFQzbXVveVFlWnF3Q1FyQ0FtS1dDNDZyeW5rMkVYZXphdjZnekI1SVQtaG10NUJJWi1CRVk?oc=5",
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "與AI產業無關"
@@ -1654,25 +1671,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "台海開戰涉及科技供應鏈政治風險"
-    },
-    {
-      "id": "rss-2fbca8109083",
-      "date": "2026-12-30",
-      "time": "11:34",
-      "added_at": "2026-12-30 22:31",
-      "title": "ABF載板南電跌逾5%網喊回歸紙板",
-      "summary": "【Hot台股】ABF載板一日行情？南電一度跌逾5% 網喊「載板回歸紙板」 分析師：不急著進場",
-      "rationale": "股價重挫反映市場對載板需求疑慮，屬利空",
-      "category": "財報與資金流",
-      "score": -0.5,
-      "companies": [
-        "南電"
-      ],
-      "source": "Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMilwRBVV95cUxQeWZVZU43Wk5HeVJBXzlZX29wUEhZbTVDSzgxT01OQnNvWjlOTzJyRlR4bW9CWFF5QzVvNDNncG9UZHducUdXOVRkLVRuN0pha0d0NUJRT29TeEIzNG1SNkRzQl9UcTg2LWp1R2E4QzlHSHRWWm1lUVRmNVhoRnZjMXdzb2tnR3RfTEh2Q25PYUJfOVg0RGx1Wnd5QzhqZmU3WDN0bFFxU1ZPYTJaRFVVTWR6SE5fQnVlMkhzU2pWTy1lYlM0RmltRndMOGJXRGdBSXRyZzdKUEZmRmtDVWozNG5XZHdHdUwyMUJfUXpLZF9RamtxUVZhbUNTTHluUFotcUkwRlVXZk5vRFlzZzVGeVFxSDRBcWRFWFZhRnY5UTR0b3lWcDRRZWRGUWU4dEtvNVhyQ1JMSDB6cGR6WGFjQ0NZTGFwS3NoMnlYV0c3eHhyS3oxZjBJN18yaHgwekJiTWtBdkZadklDalY1d21vX1NLbnN0VlpXRVFiREZ2eUVUeVpPQ3lrTnBzVzZnS2RJMGNPX3BrZllWWWJKVUtJV0VQWjFIQW1fQ2NlYkVLYkJUaG5Tb0huMnc1Z3hFcHhRUTM3Mk5ka0YtWVZrdl9RdnZoMEpQOXVZSWRtbktyeEt6cmQxWlRHVkZYSWNTSVNfLVpqWTlSYWp2SE1Pd1lId1d0QVEwbzN1ejVUZG1pMHotSm0waUtB?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "具體股價動能影響供應鏈信心"
     },
     {
       "id": "rss-07e9fab3c252",
@@ -3745,7 +3743,7 @@
         3588.9
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2027-01-01 13:30（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2027-01-01 14:25（台北時間）。"
     },
     "fx": {
       "value": 33.114,
@@ -3759,7 +3757,7 @@
         33.114
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2027-01-01 13:30（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2027-01-01 14:25（台北時間）。"
     }
   },
   "sectors": [
@@ -3811,7 +3809,7 @@
     "台股ETF資金集中於台積電與聯發科，顯示資金偏好趨穩。",
     "核心PPI高於預期，顯示AI需求未退，提供基本面支撐。"
   ],
-  "market_updated_at": "2027-01-01 13:30",
+  "market_updated_at": "2027-01-01 14:25",
   "overview_updated_at": "2027-01-01 13:33",
   "morning_report": {
     "date": "2027-01-01",
@@ -3908,7 +3906,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2027-01-01 13:30",
+    "updated_at": "2027-01-01 14:25",
     "date": "2026-12-31",
     "prev_days": 5,
     "history": [
@@ -4396,9 +4394,9 @@
     "verdict": "資金由電子零組件、半導體、電腦週邊流出，轉向金融保險、資訊服務、航運；金融保險成交占比升至 7.43%，較前5日平均增加 2.78 個百分點。",
     "source_label": "證交所類股成交量值（12/31 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2027-01-01 13:30",
+  "sector_rotation_updated_at": "2027-01-01 14:25",
   "tw_turnover_top10": {
-    "updated_at": "2027-01-01 13:30",
+    "updated_at": "2027-01-01 14:25",
     "source_label": "12/31 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4523,7 +4521,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2027-01-01 13:30",
+  "tw_turnover_updated_at": "2027-01-01 14:25",
   "seen_events": [
     {
       "id": "rss-189642105b40",
@@ -4683,14 +4681,26 @@
     },
     {
       "id": "rss-d4f9b489c8b8",
-      "k": "川普簽公告加拿大汽車與零件關稅升至35卡尼批完全",
-      "t": "川普簽公告加拿大汽車與零件關稅升至35% 卡尼批完全沒有正當理由",
+      "k": "川普升加拿大汽車關稅至35",
+      "t": "川普升加拿大汽車關稅至35%",
       "d": "2027-01-01"
     },
     {
       "id": "rss-c038cf7145e2",
       "k": "川普揚言對加拿大汽車加徵50關稅美加連假緊急協商",
       "t": "川普揚言對加拿大汽車加徵50%關稅 美加連假緊急協商防關稅戰 - 商傳媒",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-1a192c88cc24",
+      "k": "瘋狂AI與國安焦慮點燃銅荒川普關稅房市成本與美企",
+      "t": "瘋狂AI與國安焦慮點燃「銅荒」：川普關稅、房市成本與美企供應鏈大洗牌",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-3df2c5b23591",
+      "k": "展望2027新變局美中關稅休戰晶片與AI較量升溫",
+      "t": "展望2027新變局／美中關稅休戰 晶片與AI較量升溫",
       "d": "2027-01-01"
     },
     {
