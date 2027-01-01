@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 09:35",
+  "updated_at": "2027-01-01 10:38",
   "range": {
     "start": "2026/12/28",
     "end": "2027/01/01"
@@ -14,6 +14,23 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-722051936dfc",
+      "date": "2027-01-01",
+      "time": "10:00",
+      "added_at": "2027-01-01 10:32",
+      "title": "聯準會預計6月前升息3次",
+      "summary": "交易員預期聯準會6月前升息3次 通膨風險升高",
+      "rationale": "利率上漲增加企業融資成本，不利AI產業投資與擴產",
+      "category": "各國金融體系",
+      "score": -0.5,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJOXdWeW5VR2ptMnh3elBGVjFiTEN2S2FYeVNTal9HS3BMa2dXV2gwTGl1UzZuWUxYeGt3NlotOFVLN3BHYUlxd0xNMkdtN00?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "與AI供應鏈無實質衝擊"
+    },
     {
       "id": "rss-152f609da10f",
       "date": "2027-01-01",
@@ -49,23 +66,6 @@
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "重複報導"
-    },
-    {
-      "id": "rss-04aae08bd8e9",
-      "date": "2027-01-01",
-      "time": "05:34",
-      "added_at": "2027-01-01 09:35",
-      "title": "美伊戰爭推升油價全年漲幅逾40%",
-      "summary": "美伊戰爭推升油價全年漲幅逾40%創2021年以來最大| 產經",
-      "rationale": "油價上漲反映全球供應鏈成本壓力，未直接影響AI供應鏈",
-      "category": "重大政治人物與政策",
-      "score": -0.5,
-      "companies": [],
-      "source": "中央社 CNA",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KYkstWFFzX014UUZBMWZZaGpUWnpJeEZ0UjlDTnNEcW5PTUxMV1ZycEdaSFlPanJTSTFxVlJhOUVZQUVkSF9tUWtmYnpFRXVrLVozWFpCX040RllTUnc?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "與AI供應鏈無實質衝擊"
     },
     {
       "id": "rss-8cdd68e23052",
@@ -3756,7 +3756,7 @@
         3588.9
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2027-01-01 09:35（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2027-01-01 10:38（台北時間）。"
     },
     "fx": {
       "value": 33.114,
@@ -3770,7 +3770,7 @@
         33.114
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2027-01-01 09:35（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2027-01-01 10:38（台北時間）。"
     }
   },
   "sectors": [
@@ -3822,7 +3822,7 @@
     "輝達資料中心挫敗反映AI應用落地挑戰，產業轉型風險上升",
     "台股AI熱潮持續，但資金流入集中於大廠，中小企業獲利空間受限"
   ],
-  "market_updated_at": "2027-01-01 09:35",
+  "market_updated_at": "2027-01-01 10:38",
   "overview_updated_at": "2027-01-01 05:38",
   "morning_report": {
     "date": "2027-01-01",
@@ -3919,7 +3919,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2027-01-01 09:35",
+    "updated_at": "2027-01-01 10:38",
     "date": "2026-12-31",
     "prev_days": 5,
     "history": [
@@ -4407,10 +4407,10 @@
     "verdict": "資金由電子零組件、半導體、電腦週邊流出，轉向金融保險、資訊服務、航運；金融保險成交占比升至 7.43%，較前5日平均增加 2.78 個百分點。",
     "source_label": "證交所類股成交量值（12/31 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2027-01-01 09:35",
+  "sector_rotation_updated_at": "2027-01-01 10:38",
   "tw_turnover_top10": {
-    "updated_at": "2027-01-01 09:35",
-    "source_label": "12/31 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
+    "updated_at": "2027-01-01 10:38",
+    "source_label": "12/31 盤後成交金額排名（上市，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
         "code": "2330",
@@ -4449,18 +4449,6 @@
         "industry": "塑膠"
       },
       {
-        "code": "8299",
-        "name": "群聯",
-        "market": "上櫃",
-        "is_etf": false,
-        "value_yi": 155.8,
-        "close": 1845.0,
-        "change": 40.0,
-        "chg_pct": 2.22,
-        "volume_lots": 8305,
-        "industry": "半導體"
-      },
-      {
         "code": "2454",
         "name": "聯發科",
         "market": "上市",
@@ -4470,30 +4458,6 @@
         "change": 20.0,
         "chg_pct": 0.54,
         "volume_lots": 3911,
-        "industry": "半導體"
-      },
-      {
-        "code": "3105",
-        "name": "穩懋",
-        "market": "上櫃",
-        "is_etf": false,
-        "value_yi": 142.4,
-        "close": 562.0,
-        "change": -4.0,
-        "chg_pct": -0.71,
-        "volume_lots": 25252,
-        "industry": "半導體"
-      },
-      {
-        "code": "6488",
-        "name": "環球晶",
-        "market": "上櫃",
-        "is_etf": false,
-        "value_yi": 129.0,
-        "close": 604.0,
-        "change": 33.0,
-        "chg_pct": 5.78,
-        "volume_lots": 21190,
         "industry": "半導體"
       },
       {
@@ -4531,10 +4495,46 @@
         "chg_pct": 4.58,
         "volume_lots": 11663,
         "industry": "半導體"
+      },
+      {
+        "code": "2345",
+        "name": "智邦",
+        "market": "上市",
+        "is_etf": false,
+        "value_yi": 107.7,
+        "close": 1875.0,
+        "change": 170.0,
+        "chg_pct": 9.97,
+        "volume_lots": 5858,
+        "industry": "通信網路"
+      },
+      {
+        "code": "2049",
+        "name": "上銀",
+        "market": "上市",
+        "is_etf": false,
+        "value_yi": 80.1,
+        "close": 396.5,
+        "change": 10.5,
+        "chg_pct": 2.72,
+        "volume_lots": 20162,
+        "industry": "電機機械"
+      },
+      {
+        "code": "3443",
+        "name": "創意",
+        "market": "上市",
+        "is_etf": false,
+        "value_yi": 79.4,
+        "close": 6810.0,
+        "change": -45.0,
+        "chg_pct": -0.66,
+        "volume_lots": 1161,
+        "industry": "半導體"
       }
     ]
   },
-  "tw_turnover_updated_at": "2027-01-01 09:35",
+  "tw_turnover_updated_at": "2027-01-01 10:38",
   "seen_events": [
     {
       "id": "rss-189642105b40",
@@ -4646,20 +4646,26 @@
     },
     {
       "id": "rss-152f609da10f",
-      "k": "傳美擬恢復打擊伊朗美股封關日連4跌道瓊跌441點",
-      "t": "傳美擬恢復打擊伊朗！美股封關日連4跌道瓊跌441點、台積電ADR跌0.67%",
+      "k": "美擬打擊伊朗美股連跌台積電ADR跌067",
+      "t": "美擬打擊伊朗 美股連跌 台積電ADR跌0.67%",
       "d": "2027-01-01"
     },
     {
       "id": "rss-d0fa3a9e66ce",
-      "k": "2027年用穩定幣買台股ETF夯RWA引爆熱蒐專",
-      "t": "2027年用穩定幣買台股ETF夯？RWA引爆熱蒐！專家曝：留意換匯與贖回眉角多",
+      "k": "穩定幣買台股ETF熱搜RWA關注換匯風險",
+      "t": "穩定幣買台股ETF熱搜 RWA關注換匯風險",
       "d": "2027-01-01"
     },
     {
       "id": "rss-04aae08bd8e9",
       "k": "美伊戰爭推升油價全年漲幅逾40創2021年以來最",
       "t": "美伊戰爭推升油價全年漲幅逾40%創2021年以來最大| 產經",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-722051936dfc",
+      "k": "交易員預期聯準會6月前升息3次通膨風險升高",
+      "t": "交易員預期聯準會6月前升息3次 通膨風險升高",
       "d": "2027-01-01"
     },
     {
