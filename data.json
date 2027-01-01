@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 15:47",
+  "updated_at": "2027-01-01 16:38",
   "range": {
     "start": "2026/12/28",
     "end": "2027/01/01"
@@ -14,6 +14,65 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-ptt-767c74cc8c31",
+      "date": "2027-01-01",
+      "time": "15:54",
+      "added_at": "2027-01-01 16:38",
+      "title": "外媒預測輝達2027年漲近4倍",
+      "summary": "砸1萬美元買輝達2027年底變多少？ 外媒揭最佳劇本：漲近4倍",
+      "rationale": "外媒預測輝達長期漲幅，反映市場對AI成長信心，利多",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [
+        "輝達"
+      ],
+      "source": "TVBS新聞網",
+      "url": "https://news.tvbs.com.tw/money/4072822",
+      "ptt_push": "7",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "長期價格預測影響投資者情緒與台股AI股"
+    },
+    {
+      "id": "rss-ptt-0f7db8a5bb9f",
+      "date": "2027-01-01",
+      "time": "15:25",
+      "added_at": "2027-01-01 16:38",
+      "title": "OpenAI研究員驗證啟發式學習路線",
+      "summary": "OpenAI研究工程師翁家翌（Jiayi Weng）本週二公開展示一項實驗結果：藉助GPT-6.3. Astra生",
+      "rationale": "實驗成果顯示AI學習新路線，具技術突破潛力，利多",
+      "category": "財報與資金流",
+      "score": 0.9,
+      "companies": [
+        "OpenAI"
+      ],
+      "source": "PTT股票板",
+      "url": "https://www.pttweb.cc/bbs/Stock/M.1798788310.A.FFF",
+      "ptt_push": "6",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "技術進展可能推動AI供應鏈升級與創新"
+    },
+    {
+      "id": "rss-f83e118febfa",
+      "date": "2027-01-01",
+      "time": "16:07",
+      "added_at": "2027-01-01 16:38",
+      "title": "輝達市值蒸發1.8兆美元創4年最慘紀錄",
+      "summary": "市值蒸發1.8兆美元！輝達創4年最慘紀錄 華爾街卻瘋喊這驚人目標價",
+      "rationale": "輝達市值大幅蒸發，反映市場信心受挫，對AI供應鏈利空",
+      "category": "財報與資金流",
+      "score": -1.5,
+      "companies": [
+        "輝達"
+      ],
+      "source": "三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxMDJaWE1xSnE4dGhUcnR2dEZxZDRsUHZPaXpnUkJEUWh0ZkIzSjZ1TjBCLTNmMWlPVXotdGRiYXYwSmhMMmFkbXJwWQ?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "市值蒸發影響AI供應鏈資金與訂單"
+    },
     {
       "id": "rss-ptt-1caf072b9167",
       "date": "2027-01-01",
@@ -36,23 +95,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "實際部署數據顯著提升產業需求"
-    },
-    {
-      "id": "rss-372359b239a2",
-      "date": "2027-01-01",
-      "time": "15:34",
-      "added_at": "2027-01-01 15:46",
-      "title": "國安基金規模翻倍擴增銀彈上限兆元",
-      "summary": "國安基金規模翻倍！財長：擴增銀彈年初有望三讀通過 上限至兆元大關",
-      "rationale": "國安基金擴增顯示政策支持，有助AI供應鏈穩定發展",
-      "category": "各國金融體系",
-      "score": 0.5,
-      "companies": [],
-      "source": "Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxPODI1M0JkcmFFVkRsOUdpeTBHWHJ4MzhiWjhCT1pRY01DZDZSUlR4SU1QaW9yb25ZTU1nN29ZeEI2emtaZEZSN1JmalN6Uzc3VDZiS2s1enpXSzNwRFhKelFZZWdMdFd0V1VOWEpCTjdRMnJ0N0dXVW1EcUw4R2FZbzFESE5SWjRGT1kwMzJOdi02Ukl1YmdHRjd6Sk12aXRFaU8tZGl4NVF0TmplektqZkZCLWczSTB6T21ObVpzTWItbVZMdXhRMi1mWjJwN29sNGg1cmFzanpuTmJFc1Z0Q1ViYzB1eEVVUFI4LURHd05ONUNYa2luNXhIMmJGU1JoV2FqOHhkTXk5OS14RnpBNlBuZk8tSlJmbElSdmlLUVRUTjF0NkFLV1h6ZnZadGFTMDZZbC1tLVZNNW84OHFwTnljNjdBYnNWd3F6RDFuQnpnSmlBZUZQMjdWOExpN3V5SmMyMkdGZjFQMkY5ZlhEWktJRHdHdl9OM2paNFpHYnBVZ1oyYkF6ZWpNbk42d05tanItUVZreVNKVktfUHRWaG9iNXg0ZGxyZUdrb1Byem03Qm1jaVMwYXI2aw?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "政策支持AI供應鏈發展"
     },
     {
       "id": "rss-1a192c88cc24",
@@ -853,23 +895,6 @@
       "shadow_reason": "重複報導"
     },
     {
-      "id": "rss-6900eacce614",
-      "date": "2026-12-31",
-      "time": "14:54",
-      "added_at": "2026-12-31 16:37",
-      "title": "川普對精煉銅課稅升至30%",
-      "summary": "川普簽公告對精煉銅課15%關稅 2027年元旦生效、2028年升至30%",
-      "rationale": "銅為AI供應鏈關鍵材料，關稅升幅增加成本與供應不確定性",
-      "category": "重大政治人物與政策",
-      "score": -0.8,
-      "companies": [],
-      "source": "品傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5fOUdkVmNEU2YzdHVmNWhmSWlfWnpnY1NJR1hiYWRhZ3FQaGNzdk16WU1YTnF6X28tRjRINldSS3FoT3ZjeVhrMEZJcjdHZVE?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "影響AI供應鏈關鍵材料成本"
-    },
-    {
       "id": "rss-ptt-37dafa01ad1b",
       "date": "2026-12-31",
       "time": "14:23",
@@ -1033,23 +1058,6 @@
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "重複報導"
-    },
-    {
-      "id": "rss-23dd3405bfc5",
-      "date": "2026-12-31",
-      "time": "12:26",
-      "added_at": "2026-12-31 13:27",
-      "title": "北韓駭客用AI工具入侵幣安",
-      "summary": "幣安遭駭案爆發前北韓駭客早已入侵員工電腦！4大AI工具成攻擊助手",
-      "rationale": "AI工具被用於攻擊，反映安全風險上升，利空產業信心",
-      "category": "重大政治人物與政策",
-      "score": -0.2,
-      "companies": [],
-      "source": "加密城市 CryptoCity",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9DNGI0V2RFSkRFRjkyaHQwZTg4YnZ4MWMwUW5SeTdzbTBjNWw4VXhodmluTFg5ZkNFVkN6X3JHMEZERkstN05nSWo2WkVfZXN4WnduWmZKdENrQ3pVMy1iWnVyR1gwS1F6SXdVWkgyZ3Y4MUFnM3FGNnRVR1NRZw?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "供應鏈安全風險上升"
     },
     {
       "id": "rss-ptt-5cfe7ce96696",
@@ -4711,14 +4719,32 @@
     },
     {
       "id": "rss-ptt-1caf072b9167",
-      "k": "馬斯克衝高階算力宣布已部署120萬顆Blackw",
-      "t": "馬斯克衝高階算力 宣布已部署 120 萬顆 Blackwell 晶片 台鏈嗨",
+      "k": "馬斯克部署120萬顆Blackwell晶片推算力",
+      "t": "馬斯克部署120萬顆Blackwell晶片推算力升級",
       "d": "2027-01-01"
     },
     {
       "id": "rss-372359b239a2",
       "k": "國安基金規模翻倍財長擴增銀彈年初有望三讀通過上限",
       "t": "國安基金規模翻倍！財長：擴增銀彈年初有望三讀通過 上限至兆元大關",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-ptt-767c74cc8c31",
+      "k": "砸1萬美元買輝達2027年底變多少外媒揭最佳劇本",
+      "t": "砸1萬美元買輝達2027年底變多少？　外媒揭最佳劇本：漲近4倍",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-ptt-0f7db8a5bb9f",
+      "k": "365位元組程式碼搞定機器人轉筆OpenAI研究",
+      "t": "365位元組程式碼搞定機器人轉筆，OpenAI研究員翁家翌驗證「啟發式學習」路線",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-f83e118febfa",
+      "k": "市值蒸發18兆美元輝達創4年最慘紀錄華爾街卻瘋喊",
+      "t": "市值蒸發1.8兆美元！輝達創4年最慘紀錄 華爾街卻瘋喊這驚人目標價",
       "d": "2027-01-01"
     },
     {
