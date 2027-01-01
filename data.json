@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-01 10:38",
+  "updated_at": "2027-01-01 11:27",
   "range": {
     "start": "2026/12/28",
     "end": "2027/01/01"
   },
-  "headline": "AI投資熱度退潮，升息與政策風險壓縮美股，台股持續走強",
+  "headline": "AI投資熱潮持續但升息與政策風險壓制市場表現",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,40 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-ff57ee0089a1",
+      "date": "2027-01-01",
+      "time": "10:44",
+      "added_at": "2027-01-01 11:27",
+      "title": "國安基金提至1兆護台股",
+      "summary": "台股去年漲逾三成5000億不夠護盤 國安基金年初將三讀提高至1兆 | 股匯投資 | 財經",
+      "rationale": "國安基金提高至1兆具政策支持實質影響",
+      "category": "各國金融體系",
+      "score": 0.8,
+      "companies": [],
+      "source": "NOWnews今日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE14QjBsT0g1N3F3N0d2YXo0MmhZR0dHUE92LU1DeDdCWGtEVkM0bzVPcVJnNmpTU1EzY1dpUENtdFMyZlkzb25HZXN1OU8?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "政策支持供應鏈穩定"
+    },
+    {
+      "id": "rss-4abdd7f8a393",
+      "date": "2027-01-01",
+      "time": "11:11",
+      "added_at": "2027-01-01 11:26",
+      "title": "黃仁勳離職撼動全球AI市場",
+      "summary": "2026年撼動全球市場十大事件！黃仁勳離職11天、Fed升息、巴菲特辭世",
+      "rationale": "未經證實，黃仁勳離職時間與影響無具體數據",
+      "category": "各國金融體系",
+      "score": 0.0,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyY184MXdMMzJFRE9vVVJsSHNJbVZvS21vdzNsR251b0p4SEphYmdUVW0zdWhxZGYydmpqd2VCOWtVb0JQU1RZbXVTX2I3NHM?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "未經證實"
+    },
     {
       "id": "rss-722051936dfc",
       "date": "2027-01-01",
@@ -2357,23 +2391,6 @@
       "shadow_reason": "台股公司法人買超"
     },
     {
-      "id": "rss-4c93573a9333",
-      "date": "2026-12-29",
-      "time": "23:46",
-      "added_at": "2026-12-30 04:55",
-      "title": "上海攻關三大晶片",
-      "summary": "上海官宣！重點攻關三大晶片！",
-      "rationale": "重點攻關晶片技術，具備產業政策支持與技術突破潛力",
-      "category": "其他",
-      "score": 1.0,
-      "companies": [],
-      "source": "鉅亨號",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5kWjFMeTBDM2I0WVRsRF9tVWJPVHdxLUFYT1g2LWNhbUdieEhnVFh1alNzSHpwRWl1R2NseU1EdVBpQnI0ekEtLQ?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "無台股或AI供應鏈實質衝擊"
-    },
-    {
       "id": "rss-1dfd2ad1f69e",
       "date": "2026-12-29",
       "time": "22:37",
@@ -2559,25 +2576,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "台積電漲幅與成交量具體事實"
-    },
-    {
-      "id": "rss-d5dc256f8b34",
-      "date": "2026-12-29",
-      "time": "04:05",
-      "added_at": "2026-12-29 20:15",
-      "title": "Dan Niles：AI行情不需要輝達",
-      "summary": "Dan Niles：AI 行情不需要輝達｜RiskReversal Media",
-      "rationale": "直接質疑輝達AI主導地位，未經證實，可能引發市場重估，屬利空",
-      "category": "財報與資金流",
-      "score": -1.0,
-      "companies": [
-        "輝達"
-      ],
-      "source": "BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE41Y2tqY0ltam13WkNzNUxmcnI0dnpXR0R2bXYxZ0ZUb0RueVZGbDBoQTc0SmVsVmpQd0VSN0kyOWFSXzlNZE55Njl3N3pjTUJYNDZpZ0RPYkxBZmhBbTRCNmE5MA?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "無名專家意見"
     },
     {
       "id": "rss-d932f5d2520c",
@@ -3736,11 +3734,11 @@
   "stance": {
     "tw": {
       "label": "中性偏多",
-      "text": "台股因AI需求持續、半導體財報佳及資金流入台積電、聯發科等獲利，資金配置偏多"
+      "text": "國安基金提資、台股ETF偏好台積電聯發科，顯示政策與資金對台灣科技股支持，且AI需求數據強勁。"
     },
     "us": {
       "label": "利空",
-      "text": "Fed升息與AI投資疑慮加劇，美股受壓，市場對AI泡沫與政策風險高度擔憂"
+      "text": "升息預期與地緣政策衝突引發市場擔憂，油價與銅價上漲加劇資金流出科技股壓力。"
     }
   },
   "market": {
@@ -3777,53 +3775,53 @@
     {
       "name": "輝達",
       "stance": "偏空",
-      "text": "AI熱潮降溫，資料中心建設挫敗，市值受川普晶片禁令影響"
+      "text": "輝達資料中心計畫失敗、市值大跌，反映AI晶片市場擴張受阻。"
     },
     {
       "name": "台積電",
       "stance": "偏多",
-      "text": "財報表現強勁，2027年成長預期高，台股ETF持續配置"
+      "text": "國安基金護台、台股ETF持續買盤，資金偏好明顯。"
     },
     {
       "name": "聯發科／博通",
       "stance": "偏多",
-      "text": "博通AI晶片財報上調，鴻海緯創伺服器營收創高，市場看漲"
+      "text": "博通財報上調、聯發科獲資金關注，AI伺服器營收創高。"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "中性偏多",
-      "text": "外資轉買盤，但市場仍關注AI投資風險與資金流動性"
+      "text": "甲骨文過關外資買盤，顯示全球雲端AI需求仍具動能。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "AI需求未退，核心PPI高於預期，台股科技基金持續獲利"
+      "text": "台股AI熱潮狂飆，資金持續流入台灣科技相關基金。"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性",
-      "text": "無明確事件支持，資金配置未顯著變化"
+      "text": "無明確事件支持或反彈，資金流動未顯著變化。"
     },
     {
       "name": "資安基金／ETF",
       "stance": "中性偏多",
-      "text": "AI嗅覺切入資安，但事件未達重大影響，配置仍保守"
+      "text": "穩定幣與RWA關注增加，反映資安與資產類型投資趨勢。"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "無直接相關事件，資金流動未顯著偏移"
+      "text": "無直接事件影響，資金流動未顯著偏移。"
     }
   ],
   "watchlist": [
-    "台積電2027成長預期持續獲市場認可，可能引發資金再配置",
-    "川普銅關稅政策加碼，影響全球供應鏈與電力成本結構",
-    "AI資料中心電力需求上升，公用事業電網擴建進度受關注",
-    "輝達資料中心挫敗反映AI應用落地挑戰，產業轉型風險上升",
-    "台股AI熱潮持續，但資金流入集中於大廠，中小企業獲利空間受限"
+    "台積電獲國安基金支持，反映政策對台灣半導體的強化意圖。",
+    "輝達資料中心計畫失敗，顯示AI晶片供應鏈風險上升。",
+    "川普關稅政策引發銅價上漲，影響全球供應鏈成本結構。",
+    "AI資料中心電力需求增加，電網擴建進度將影響電力成本。",
+    "台股ETF持續買盤台積電與聯發科，顯示資金偏好穩定。"
   ],
   "market_updated_at": "2027-01-01 10:38",
-  "overview_updated_at": "2027-01-01 05:38",
+  "overview_updated_at": "2027-01-01 11:31",
   "morning_report": {
     "date": "2027-01-01",
     "updated_at": "2027-01-01 07:46",
@@ -4664,8 +4662,20 @@
     },
     {
       "id": "rss-722051936dfc",
-      "k": "交易員預期聯準會6月前升息3次通膨風險升高",
-      "t": "交易員預期聯準會6月前升息3次 通膨風險升高",
+      "k": "聯準會預計6月前升息3次",
+      "t": "聯準會預計6月前升息3次",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-ff57ee0089a1",
+      "k": "台股去年漲逾三成5000億不夠護盤國安基金年初將",
+      "t": "台股去年漲逾三成5000億不夠護盤 國安基金年初將三讀提高至1兆 | 股匯投資 | 財經",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-4abdd7f8a393",
+      "k": "2026年撼動全球市場十大事件黃仁勳離職11天F",
+      "t": "2026年撼動全球市場十大事件！黃仁勳離職11天、Fed升息、巴菲特辭世",
       "d": "2027-01-01"
     },
     {
