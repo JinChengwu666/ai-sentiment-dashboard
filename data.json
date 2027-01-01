@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-02 06:36",
+  "updated_at": "2027-01-02 07:13",
   "range": {
     "start": "2026/12/29",
     "end": "2027/01/02"
   },
-  "headline": "AI晶片競爭加熱，輝達動態引震，台股資金流動與政策支持形成多空對峙",
+  "headline": "台積電財報與技術優勢強化，AI資料中心需求上升，輝達動能受挫，台股資金流動偏多。",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -119,6 +119,37 @@
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "重複報導"
+    },
+    {
+      "id": "rss-2675b5bad095",
+      "date": "2027-01-01",
+      "time": "09:10",
+      "added_at": "2027-01-02 07:13",
+      "title": "【即時新聞】川普祭15%銅關稅帶動自由港麥克莫蘭(FCX)大漲逾12%，AI資料中心成本恐攀升！",
+      "summary": "【即時新聞】川普祭15%銅關稅帶動自由港麥克莫蘭(FCX)大漲逾12%，AI資料中心成本恐攀升！",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "AI 資料中心建設",
+      "score": 0.7,
+      "companies": [],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPd2JEcjNmQl9ESmhKSElwVjd1VS1Idnhnb042Xy1HMHJmOW5Ra0lzNC1UeUwtTlpvRmFTYlNCd1NpbVVQYjRiSTNGUEF2NU9sMHluRm1NSllpNlZWM2VTOXhuVmoyRWUxTGtfOW9XYzRTYnFwR05meUVQY2tLaTlhaS13MUNzV21LQmRna2hlelk?oc=5"
+    },
+    {
+      "id": "rss-ffb8200a45c2",
+      "date": "2027-01-01",
+      "time": "18:41",
+      "added_at": "2027-01-02 07:13",
+      "title": "科技巨頭簽5.6GW資料中心供電協議",
+      "summary": "神秘科技巨頭狂掃電網 兩筆5.6GW資料中心供電協議出爐 商傳媒",
+      "rationale": "大型資料中心擴建需大量電力，顯示AI產業擴張需求，未經證實。",
+      "category": "AI 資料中心建設",
+      "score": 1.0,
+      "companies": [],
+      "source": "SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOSlFtNUJEZzVCNUJicmtiRExjWVktcnUzNFNnSEoyOUZibFgtRU5XSko5cmxFQkU3MnBHOVdobTBXNDl3ckNnVnVFbjFta2Y0TVJQUTlKUU95b09VVHBBb09TblhXclZkTFRmQ1NJbTAxXzE2TXB3cnV0ZXQtNDZ0dkxNMDRvQy1nUjloNEsxeFJtWEl4Ync3dHQ5Z3VENTkwV1d2cEg0YWZ2eUpFYWZ4QzBDZTQxZHRqWVdPNjZidy1sSmc3ZlMxTXk3V2JZQ0NyTUxlb25Xc1dtaXYyM2tVQXlrUnRaSG9nNDd3MU9tN3F0bm5wdGdwdy1hZkdLZXRRbjJrWnFYY2lNTjNfeUFETHNqejNWeU55NkVQVWJ6dFAtN2NTNFBBV015c244QTRtdF9rS2VMS2FvTU9UYXJJMXNkaTNNb0pmbVBCcTYwUE9Od3hhaUVIY1lmREVtZDZObUFiR2pReDJmeHJiOFJsUURyTVVmUQ?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "電力協議具實質供應鏈擴張影響"
     },
     {
       "id": "rss-848766961e0f",
@@ -274,23 +305,6 @@
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "未經證實"
-    },
-    {
-      "id": "rss-1e7738c5eda7",
-      "date": "2027-01-01",
-      "time": "01:58",
-      "added_at": "2027-01-02 02:16",
-      "title": "美股封關日道瓊慘崩逾600點 台指期",
-      "summary": "[新聞] 美股封關日「道瓊慘崩逾600點」！台指期- 看板 Stock",
-      "rationale": "美股重挫反映市場風險，可能波及台股AI相關股，屬負面衝擊",
-      "category": "財報與資金流",
-      "score": -0.8,
-      "companies": [],
-      "source": "ptt.cc",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxUlFrSE8zLXlGUXRFdXNfaVZwRGJlVmE1dmsxZ2hmMno3VzFZQU1veHpXZnNkYW1ZdXRnR2djYlR0ZjltRldrRWlPRGhjc3B1QmNRQ2dsY2lNaUh6RWdxcjV3?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "對台股有實質市場衝擊"
     },
     {
       "id": "rss-d85a55610a2d",
@@ -465,23 +479,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "具體政策推動，具實質產業影響"
-    },
-    {
-      "id": "rss-d311a1d9f9a4",
-      "date": "2027-01-01",
-      "time": "10:18",
-      "added_at": "2027-01-02 01:07",
-      "title": "空單擠爆股市利多",
-      "summary": "利空幾乎出盡、空單擠爆：為什麼 2027 年初的股市不該看太悲觀？",
-      "rationale": "空單擠爆反映市場信心回升，具實質買盤動能",
-      "category": "統計數據",
-      "score": 0.8,
-      "companies": [],
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GZ1o4RGRSZmV6TVZ6VEg5T0dJNWlVREdrTzdldTlHOTI5a3FZWExHYWt2WDc0amM3YlBMT2RzX050SFRLYzJ5RXJPeW5WamJMbkZaS2dvN04tcXJoSkHSAWNBVV95cUxNeUJDUXJBZGkxZVZXVG5pLXJWcHZLcnZ3eVBXTWVLTlNYTmh2cTVZaVBxdWZJMDFqQWVQN1JCb2M5bTNESmp2aGEtaGM3SFRrYWZzbGJVU0c5Vzl3WjU3bU9KekE?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "市場買盤活絡，具實質衝擊"
     },
     {
       "id": "rss-ptt-1f7b51652293",
@@ -3705,12 +3702,12 @@
   ],
   "stance": {
     "tw": {
-      "label": "中性偏多",
-      "text": "財長宣示銀彈支持、國安基金多次護盤，台股獲政策與資金穩定，雖有外資撤出，但本土支持力道顯著"
+      "label": "利多",
+      "text": "台積電技術優勢與財報表現強化，資金流入台股，國安基金多次護盤，顯示市場對台灣科技韌性有信心。"
     },
     "us": {
-      "label": "中性偏多",
-      "text": "輝達晶片管制法案通過與黃仁勳道歉反映產業調整，馬斯克推晶片升級帶動AI算力信心，但財務惡化與資安股下跌顯示風險"
+      "label": "中性偏空",
+      "text": "輝達財報遲交、市值蒸發與晶片管制法案通過引發市場擔憂，雖有AI需求成長，但供應鏈風險仍存。"
     }
   },
   "market": {
@@ -3726,7 +3723,7 @@
         3588.9
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2027-01-02 05:55（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2027-01-02 07:13（台北時間）。"
     },
     "fx": {
       "value": 33.114,
@@ -3740,60 +3737,60 @@
         33.114
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2027-01-02 05:55（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2027-01-02 07:13（台北時間）。"
     }
   },
   "sectors": [
     {
       "name": "輝達",
-      "stance": "偏多",
-      "text": "輝達晶片管制法案通過與馬斯克晶片升級推動算力發展，市場對AI基礎建設信心回升"
+      "stance": "相對偏空",
+      "text": "財報遲交與市值大幅蒸發，晶片管制法案引發市場擔憂，短期動能受壓。"
     },
     {
       "name": "台積電",
-      "stance": "中性",
-      "text": "法說會資訊釋出，但無重大突破，資金流動受外部晶片政策影響，短期波動明顯"
+      "stance": "偏多",
+      "text": "多項財報與技術優勢強化，客戶吸引力提升，資金流動正面。"
     },
     {
       "name": "聯發科／博通",
-      "stance": "中性偏多",
-      "text": "華為晶片市占逼近輝達，顯示競爭加熱，但無明確產能或訂單數據支撐"
+      "stance": "中性",
+      "text": "無直接事件支持，未見財報或政策動能，資訊不足。"
     },
     {
       "name": "甲骨文／CoreWeave",
-      "stance": "中性",
-      "text": "AI資料中心建設議題持續，但無具體項目或投資進度，影響有限"
+      "stance": "中性偏多",
+      "text": "AI資料中心需求上升，但無具體合作或財報事件支撐。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "美國GDP成長與AI基建投資上升，全球AI基礎建設需求持續擴張"
+      "text": "AI資料中心建設與儲能配置推動，半導體需求持續成長。"
     },
     {
       "name": "台灣中小型基金",
-      "stance": "分化",
-      "text": "資金流動受大盤震盪影響，部分基金受外資撤出衝擊，但政策支持提供一定穩定"
+      "stance": "中性",
+      "text": "無相關事件，資金流動與市場情緒無明確連結。"
     },
     {
       "name": "資安基金／ETF",
       "stance": "偏多",
-      "text": "AI網攻事件引發關注，資安議題受重視，基金配置動能提升"
+      "text": "AI網攻事件引發關注，資安需求提升，相關基金受動能影響。"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性",
-      "text": "無直接利多或利空事件，市場資金流動以科技股為主，股息配置未顯著變化"
+      "text": "無直接財報或政策影響，市場關注點偏移至成長型科技。"
     }
   ],
   "watchlist": [
-    "輝達晶片管制法案通過後對全球供應鏈的實際影響與產業回應",
-    "馬斯克Blackwell晶片部署對AI算力市場的實際推升效果",
-    "台股資金流動與國安基金護盤政策的持續性與有效性",
-    "華為晶片市占率逼近輝達的技術與產能落實進度",
-    "美國AI基建投資與GDP成長數據對台灣科技產業的直接帶動"
+    "台積電技術優勢持續強化，客戶回購與財報表現具備長期支持。",
+    "輝達財報遲交與市值蒸發反映供應鏈風險，需觀察後續政策與財報。",
+    "AI資料中心建設擴張，美光與科技巨頭供電協議顯示需求穩定。",
+    "台股資金流動與國安基金多次護盤，顯示市場信心穩健。",
+    "美國精煉銅關稅升幅引發通膨疑慮，可能影響科技產業成本結構。"
   ],
-  "market_updated_at": "2027-01-02 05:55",
-  "overview_updated_at": "2027-01-02 05:59",
+  "market_updated_at": "2027-01-02 07:13",
+  "overview_updated_at": "2027-01-02 07:18",
   "morning_report": {
     "date": "2027-01-01",
     "updated_at": "2027-01-01 07:46",
@@ -3889,7 +3886,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2027-01-02 05:55",
+    "updated_at": "2027-01-02 07:13",
     "date": "2026-12-31",
     "prev_days": 5,
     "history": [
@@ -4377,9 +4374,9 @@
     "verdict": "資金由電子零組件、半導體、電腦週邊流出，轉向金融保險、資訊服務、航運；金融保險成交占比升至 7.43%，較前5日平均增加 2.78 個百分點。",
     "source_label": "證交所類股成交量值（12/31 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2027-01-02 05:55",
+  "sector_rotation_updated_at": "2027-01-02 07:13",
   "tw_turnover_top10": {
-    "updated_at": "2027-01-02 05:55",
+    "updated_at": "2027-01-02 07:13",
     "source_label": "12/31 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4504,7 +4501,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2027-01-02 05:55",
+  "tw_turnover_updated_at": "2027-01-02 07:13",
   "seen_events": [
     {
       "id": "rss-502763c731a5",
@@ -4526,20 +4523,20 @@
     },
     {
       "id": "rss-44c8b3cb1330",
-      "k": "護國神山太強晶圓代工每多賺10美元營收台積電估拿",
-      "t": "護國神山太強！晶圓代工每多賺10美元營收　台積電估拿下近9美元",
+      "k": "台積電每多賺10美元營收拿下近9美元",
+      "t": "台積電每多賺10美元營收拿下近9美元",
       "d": "2027-01-02"
     },
     {
       "id": "rss-1663a9408fcf",
-      "k": "台積電用305種製程技術滿足客戶美媒股價跌3成後",
-      "t": "台積電用305種製程技術滿足客戶 美媒：股價跌3成後更具吸引力",
+      "k": "台積電305種製程技術滿足客戶股價跌3成後更具吸",
+      "t": "台積電305種製程技術滿足客戶股價跌3成後更具吸引力",
       "d": "2027-01-02"
     },
     {
       "id": "rss-56ffab44c16d",
-      "k": "印度房產獲75億美元投資數據中心吸金三成躍升主力",
-      "t": "印度房產獲75億美元投資 數據中心吸金三成躍升主力",
+      "k": "印度數據中心吸金三成躍升主力",
+      "t": "印度數據中心吸金三成躍升主力",
       "d": "2027-01-02"
     },
     {
@@ -5079,13 +5076,25 @@
     {
       "id": "rss-848766961e0f",
       "k": "美光資料中心SSD單季近130億美元AI長上下文",
-      "t": "美光資料中心SSD 單季近130 億美元，AI 長上下文需求走到SSD｜不預測漲跌",
+      "t": "美光資料中心SSD單季近130億美元AI長上下文需求走SSD",
       "d": "2027-01-01"
     },
     {
       "id": "rss-54c13f4cb02e",
-      "k": "據報特朗普考慮對伊朗發動重大打擊油價急升財經新聞",
-      "t": "據報特朗普考慮對伊朗發動重大打擊油價急升財經新聞Financial News",
+      "k": "據報特朗普考慮對伊朗發動重大打擊油價急升",
+      "t": "據報特朗普考慮對伊朗發動重大打擊油價急升",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-2675b5bad095",
+      "k": "即時新聞川普祭15銅關稅帶動自由港麥克莫蘭FCX",
+      "t": "【即時新聞】川普祭15%銅關稅帶動自由港麥克莫蘭(FCX)大漲逾12%，AI資料中心成本恐攀升！",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-ffb8200a45c2",
+      "k": "神秘科技巨頭狂掃電網兩筆56GW資料中心供電協議",
+      "t": "神秘科技巨頭狂掃電網 兩筆5.6GW資料中心供電協議出爐 - 商傳媒",
       "d": "2027-01-01"
     },
     {
