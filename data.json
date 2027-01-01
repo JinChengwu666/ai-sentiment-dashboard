@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 05:55",
+  "updated_at": "2027-01-02 06:36",
   "range": {
     "start": "2026/12/29",
     "end": "2027/01/02"
@@ -14,6 +14,61 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-44c8b3cb1330",
+      "date": "2027-01-02",
+      "time": "06:22",
+      "added_at": "2027-01-02 06:35",
+      "title": "台積電每多賺10美元營收拿下近9美元",
+      "summary": "護國神山太強！晶圓代工每多賺10美元營收 台積電估拿下近9美元",
+      "rationale": "晶圓代工技術優勢強化，提升客戶獲利能力，利多AI供應鏈",
+      "category": "財報與資金流",
+      "score": 1.0,
+      "companies": [
+        "台積電"
+      ],
+      "source": "ETtoday財經雲",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5UNmtlaVM0aTZpZGtIVlRBaTJmZjB0aS1tYTYwajFxb2FINkluWWFfMDAzSExMMnRSQm9CWW9VRUwteFBpeGFVS19McjZTXzAtMlHSAVBBVV95cUxOOTFRaV9tVVM0S2VCTHlsbHhqWFc3Q0pjcHV1T2E0VzlhUVNQRFd1WU9fVkY5SDd0RnozRVpxb1Z3RUhLTGtYTUpxLWw4bXN5Rg?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "技術優勢與營收連結，實質影響AI供應鏈"
+    },
+    {
+      "id": "rss-1663a9408fcf",
+      "date": "2027-01-02",
+      "time": "06:12",
+      "added_at": "2027-01-02 06:35",
+      "title": "台積電305種製程技術滿足客戶股價跌3成後更具吸引力",
+      "summary": "台積電用305種製程技術滿足客戶 美媒：股價跌3成後更具吸引力",
+      "rationale": "多樣製程技術滿足AI客戶需求，股價調整反映市場重估，利多產業前景",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [
+        "台積電"
+      ],
+      "source": "自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vVjVlV0dwVGhIVE01cWVPVkxpSVF6UzJlWFB4T1pHUzI1c0lIQTVxV0h6STI2a2ktNXdqTHR2RkZoUmFsOV9JYTVveDNTa255dmFMNm5UUTFSeTlMemx30gFkQVVfeXFMUDNSbGd0TXNzbGdPeEcxdVhYWGZ2Q2p6d1ZKb09aY3c4aE9CMEU2YmhTOHlUS3hKMDNkNGIwOXF4UEZ2LXlpS1ZTOE51RXZ2bTI2R0FVNldfSGhEUDhNYjV3NE5mWA?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "技術能力強化，具實質供應鏈影響"
+    },
+    {
+      "id": "rss-56ffab44c16d",
+      "date": "2027-01-02",
+      "time": "00:10",
+      "added_at": "2027-01-02 06:35",
+      "title": "印度數據中心吸金三成躍升主力",
+      "summary": "印度房產獲75億美元投資 數據中心吸金三成躍升主力",
+      "rationale": "數據中心投資增加，反映AI基礎設施擴張需求，利多供應鏈",
+      "category": "財報與資金流",
+      "score": 0.5,
+      "companies": [],
+      "source": "蕃新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YMk5mV2x6RFdqeXA0QUFHd1pyTEZMcV9mSmU1YTR6VjAyUlA1SnBLSWZoWHl3VXJPbGpuQW0tOElfbThNR2pObnllUm9UUmJ1UHc?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "數據中心需求成長，影響AI供應鏈佈局"
+    },
     {
       "id": "rss-9b9eb7185f87",
       "date": "2027-01-02",
@@ -70,30 +125,36 @@
       "date": "2027-01-01",
       "time": "22:04",
       "added_at": "2027-01-02 05:15",
-      "title": "美光資料中心SSD 單季近130 億美元，AI 長上下文需求走到SSD｜不預測漲跌",
+      "title": "美光資料中心SSD單季近130億美元AI長上下文需求走SSD",
       "summary": "美光資料中心SSD 單季近130 億美元，AI 長上下文需求走到SSD｜不預測漲跌",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "rationale": "AI長上下文需求推動SSD訂單，顯示硬體需求實質成長，利多",
       "category": "AI 資料中心建設",
-      "score": 0.0,
+      "score": 1.0,
       "companies": [
         "美光"
       ],
       "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hZElGYnd2YWRiN3U2cE9SSmpoRTFuMHJ5Umh2VWpnQ3B0cl9KMkEwYjl4MXJaeWxVYmdRcHpIMlBuaDk3WVRnZGdGYVJJZTdCbXBGTDZDM3dxMUhUclE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hZElGYnd2YWRiN3U2cE9SSmpoRTFuMHJ5Umh2VWpnQ3B0cl9KMkEwYjl4MXJaeWxVYmdRcHpIMlBuaDk3WVRnZGdGYVJJZTdCbXBGTDZDM3dxMUhUclE?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "AI需求直接驅動SSD訂單，具實質影響"
     },
     {
       "id": "rss-54c13f4cb02e",
       "date": "2027-01-01",
       "time": "01:49",
       "added_at": "2027-01-02 05:15",
-      "title": "據報特朗普考慮對伊朗發動重大打擊油價急升財經新聞Financial News",
+      "title": "據報特朗普考慮對伊朗發動重大打擊油價急升",
       "summary": "據報特朗普考慮對伊朗發動重大打擊油價急升財經新聞Financial News",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "rationale": "未經證實，地緣衝突可能影響全球供應鏈與成本，風險上升",
       "category": "重大政治人物與政策",
-      "score": 0.0,
+      "score": -0.5,
       "companies": [],
       "source": "AASTOCKS.com",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN1JsMUFoVDZQZjhHaHhaNzlaMmR3WkJKSTNGMmNydFQwUE1yanUtQ2U1TGltRFlfa1BOWnBDclFtb1JWLWxRczFXWm5RTy1WQnlZT2w4a29hS2ZnVmt3Y2t5cC1fQnZrMS1BQ0VIQ09ZVWo5cGcwM2xhTHgwSGZ1TWY3bUVJUQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN1JsMUFoVDZQZjhHaHhaNzlaMmR3WkJKSTNGMmNydFQwUE1yanUtQ2U1TGltRFlfa1BOWnBDclFtb1JWLWxRczFXWm5RTy1WQnlZT2w4a29hS2ZnVmt3Y2t5cC1fQnZrMS1BQ0VIQ09ZVWo5cGcwM2xhTHgwSGZ1TWY3bUVJUQ?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "未經證實，與AI產業無直接實質衝擊"
     },
     {
       "id": "rss-3cbc5eb0f109",
@@ -181,23 +242,6 @@
       "shadow_reason": "與台股或AI供應鏈無實質衝擊"
     },
     {
-      "id": "rss-3b719a8a3786",
-      "date": "2027-01-01",
-      "time": "04:46",
-      "added_at": "2027-01-02 04:38",
-      "title": "2026年油價狂飆 布油升7% 美油漲6%",
-      "summary": "2026 收官日油價狂飆！布油單日飆升7%，美油大漲近6%，雙創五年最大年度漲幅｜長橋證券",
-      "rationale": "油價漲跌與AI供應鏈無直接實質關聯，中性",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "Longbridge",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sLWRDVEFXTEZ4ZmptTnliUlVGc0ZNZjNlXzdSQVBwcHlUSGdIMm5jMlNaS2w4Uk52c3FLMlk2SkhDclpQYzBrREVuTTlNQ2V1QUpZbnlR?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "與AI產業無實質影響"
-    },
-    {
       "id": "rss-28c5b8ae0ac8",
       "date": "2027-01-01",
       "time": "21:45",
@@ -249,23 +293,6 @@
       "shadow_reason": "對台股有實質市場衝擊"
     },
     {
-      "id": "rss-e6ddaa33b8cf",
-      "date": "2027-01-01",
-      "time": "16:38",
-      "added_at": "2027-01-02 02:16",
-      "title": "油價飆升 面臨地緣政治風險考驗",
-      "summary": "原油：油價年末再度飆升 供應過剩預期面臨地緣政治風險的考驗",
-      "rationale": "油價波動間接影響通膨，未經證實對AI供應鏈具實質衝擊",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "風火輪傳媒有限公司",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92TWwwRjRlTWdrMzRRZTFQUWhtc21rTHo3OVZ5VzFtLWcyOUl6Y3U1MmxQdjRvYkhCMFgtSTY1U2VLc2Jpb2JvaDRCRzN5bDlheERKMU5EZ2RMLVhBcURYWVhiUVZDRXZ6UFFpcHRrZ3pGdmtF?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "未經證實"
-    },
-    {
       "id": "rss-d85a55610a2d",
       "date": "2027-01-01",
       "time": "16:14",
@@ -298,23 +325,6 @@
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "與AI產業無實質衝擊"
-    },
-    {
-      "id": "rss-9b60d8aecbd5",
-      "date": "2027-01-01",
-      "time": "17:38",
-      "added_at": "2027-01-02 01:42",
-      "title": "油價飆升債市重挫收益率創新高",
-      "summary": "美國債市：國債隨油價飆升而重挫 2年期收益率創2024年以來新高",
-      "rationale": "油價漲跌影響債市，與AI產業無直接關聯",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "風火輪傳媒有限公司",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3QmUxakZ0dE50VjNnT21GYjNaR1V6UVA0b1FYUl82Q2pIZ2ttaXVTWjIxajdNcC05V0lKamJFa2NlUzJLcnQ2NUktTTRldmdQYno3ekdMU1g3eWlNZDgwdDRLWkhYTmNNYTJESDZ3UTVMMmRN?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "與台股AI供應鏈無實質影響"
     },
     {
       "id": "rss-c0f090183057",
@@ -4512,6 +4522,24 @@
       "id": "rss-9b9eb7185f87",
       "k": "儲能配置成融資關鍵美國光儲案場佔比破三成",
       "t": "儲能配置成融資關鍵 美國光儲案場佔比破三成",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-44c8b3cb1330",
+      "k": "護國神山太強晶圓代工每多賺10美元營收台積電估拿",
+      "t": "護國神山太強！晶圓代工每多賺10美元營收　台積電估拿下近9美元",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-1663a9408fcf",
+      "k": "台積電用305種製程技術滿足客戶美媒股價跌3成後",
+      "t": "台積電用305種製程技術滿足客戶 美媒：股價跌3成後更具吸引力",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-56ffab44c16d",
+      "k": "印度房產獲75億美元投資數據中心吸金三成躍升主力",
+      "t": "印度房產獲75億美元投資 數據中心吸金三成躍升主力",
       "d": "2027-01-02"
     },
     {
