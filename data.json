@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-02 08:53",
+  "updated_at": "2027-01-02 09:46",
   "range": {
     "start": "2026/12/29",
     "end": "2027/01/02"
   },
-  "headline": "台積電財報與技術優勢強化，AI資料中心需求上升，輝達動能受挫，台股資金流動偏多。",
+  "headline": "全球AI基建擴張與台積電強勢表現，地緣衝擊短期擾動市場",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,109 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-ptt-40dde73dc4e8",
+      "date": "2027-01-02",
+      "time": "07:43",
+      "added_at": "2027-01-02 09:46",
+      "title": "川普宣布攻擊伊朗 撂重話警告摧毀經濟設施",
+      "summary": "美國總統川普1日在真實社群發布聲明，宣布美國當晚動用飛彈、軍機及無人機攻擊伊朗，規模在現代軍事史上極為罕見。他強調，歷任總統早就應該這麼做，但「沒有人有勇氣或意志這麼做！」. 連結：https://truthsocial.com/@realDonaldTrump/11788913",
+      "rationale": "軍事行動升高出口管制與政治壓力，利空AI供應鏈",
+      "category": "重大政治人物與政策",
+      "score": -1.0,
+      "companies": [],
+      "source": "PTT股票板",
+      "url": "https://www.pttweb.cc/bbs/Stock/M.1798847026.A.A10",
+      "ptt_push": "爆",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "軍事行動引發政治風險，影響供應鏈穩定"
+    },
+    {
+      "id": "rss-d2bd631f009b",
+      "date": "2027-01-02",
+      "time": "09:40",
+      "added_at": "2027-01-02 09:46",
+      "title": "人形機器人夯 全球傳動12月大漲68% 外資持股19%",
+      "summary": "〈熱門股〉人形機器人夯！全球傳動12月大漲68% 外資持股比飆上19%",
+      "rationale": "人形機器人需求成長，傳動元件訂單擴增，利多AI供應鏈，未經證實。",
+      "category": "財報與資金流",
+      "score": 1.0,
+      "companies": [],
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE94YUVjb1JERjZhbVlaS2t4azdEaW83eGNhWG1QcGx4VjREcUo1cmYtSVNrQW95MHkwWHNWTFZHVUZJeFNFUnJsN1NYQWZ2ZWs?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "實質訂單與產能擴張，影響AI相關產業"
+    },
+    {
+      "id": "rss-43555fab912f",
+      "date": "2027-01-02",
+      "time": "09:30",
+      "added_at": "2027-01-02 09:46",
+      "title": "2027年AI改變徵才 初階師招募減 資深需求穩",
+      "summary": "2027年AI如何改變科技業徵才？ 初階程式設計師招募大減 為何資深人才需求仍穩",
+      "rationale": "人才結構變化屬長期趨勢，無實質產業衝擊或改變",
+      "category": "AI 資料中心建設",
+      "score": 0.0,
+      "companies": [],
+      "source": "AASTOCKS.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5U21ybkFRdktNWDA0S19Hb3pUTHBlN3RhdDdDcXZrbm1xd0xXUTRRZU9Tb3Y0NFotQ1k2VHh2VEpMV1JwdWFRTWxpeFRmLUJraHlabzVJSUpGd0VWUVdTZjBvY1o1aV9rcmgzZ3NB?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "僅為人力需求分析，無實質產業影響"
+    },
+    {
+      "id": "rss-3e8f128acdd1",
+      "date": "2027-01-02",
+      "time": "09:08",
+      "added_at": "2027-01-02 09:46",
+      "title": "Xbox執行長看好AI降低創作門檻 預言遊戲規模擴張",
+      "summary": "Xbox執行長看好AI降低創作門檻 預言遊戲規模大幅擴張",
+      "rationale": "AI應用擴展至遊戲創作，可能帶動相關技術需求",
+      "category": "其他",
+      "score": 0.5,
+      "companies": [],
+      "source": "PChome Online 新聞",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaWVQeG1ZaDJWVVhmSzFoN0N5a0s2NEs1eUpIdTk2NGIxQThXVDZIdDlrNVZzbHVhU0phWGpPblE1enN4anVrWC1nQWNlVnk4NjlxYVUwb2RvdG9WTFJ3X3c5U3lFUzNGV3dXTjZvVEZrUHZmYk52MHhHUXplY0w1eDhKb2taN3FfLTVEbw?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "具體應用場景擴張，影響AI技術需求"
+    },
+    {
+      "id": "rss-553fede1b33c",
+      "date": "2027-01-02",
+      "time": "09:02",
+      "added_at": "2027-01-02 09:46",
+      "title": "傳川普評估空襲伊朗推升油價 能源ETF避險比對",
+      "summary": "傳川普評估空襲伊朗推升油價 三檔能源ETF避險特性比一比 商傳媒",
+      "rationale": "未經證實，且與AI供應鏈無直接關聯",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxPd2FWRFlKZ3pqS0tLZW0xck1Wd0JXVVRPbWt2TXUwSjFOU2lLMG94anMzMEF2SFZDRF9sSTRtSEI3WU96blk1VE9Fb3ZrMHVpTy1UblREbUdQZV9DTnNWOUlvbmZ0b0dCN0xWaUxEX2hOb00waW0xT3ZDNXY4cUtzdkx4U2g4NE81X0xwT1U3eTVYbXI5bFRaZWdTcm9lTV9CdWdPQjNRdEpYbEJneVNzMURKalhpQ3RnM3NzUEZKQ05MN0pZaFhZYVZKMHk4cEtOVDc1YjVmVy0zV2taYnNhaThCc2Y3Z09SOHdQLTAta0laUmhKSmVaQV8tY3VnYThUT1VNQXkzeGVuYmgtaXlpVEFFM0hMQ190NGpIYWNiNU54ckIzTDFPSndyWFpQNjl3YmhtekMtTjc5YUlCaUNJekg3MkwybHkzejdsUmxLaDhIVWdwdkNEY2VFLTRwSVlXNU1LNVdua2U4WEJfcGFzbGFwX0FYVXU5UGtTX0ZJUF9BdFRaazA0?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "未經證實，與台股或AI無實質關聯"
+    },
+    {
+      "id": "rss-dfbf39ddc0b2",
+      "date": "2027-01-02",
+      "time": "06:35",
+      "added_at": "2027-01-02 09:46",
+      "title": "美以聯手空襲伊朗 比特幣跌破4.8萬美元",
+      "summary": "美以聯手空襲伊朗震撼市場，比特幣跌破4.8萬美元",
+      "rationale": "地緣衝突引發市場不確定性，增加AI產業融資風險",
+      "category": "重大政治人物與政策",
+      "score": -0.8,
+      "companies": [],
+      "source": "BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KdEg5WFdqbU9CaVN0NkQwSzZYUUdQX1psMVdibW9lZUdORjBRRVQxanY3bjFmSjc2NmZETS1PNW5xWVNxRURzZUExM2pxNWV4Q1MzRTBfeF9zRWc0VWlzbjQ5ODZnT1ZYVmpmeEhKNnRYSjliRWs5ZUtn?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "地緣衝突影響全球供應鏈與投資情緒"
+    },
     {
       "id": "rss-4fa4a807c8d5",
       "date": "2027-01-02",
@@ -32,23 +135,6 @@
       "shadow_reason": "具體風險評估影響AI產業投資判斷"
     },
     {
-      "id": "rss-410da039bf31",
-      "date": "2027-01-02",
-      "time": "08:32",
-      "added_at": "2027-01-02 08:52",
-      "title": "美以空襲伊朗 油價跳升 地區緊張",
-      "summary": "美、以聯手對伊朗疑似大規模空襲！10月衝突升級 油價跳升、地區緊張再起",
-      "rationale": "地區衝突升級引發油價上漲，增加全球供應鏈不確定性，屬利空",
-      "category": "重大政治人物與政策",
-      "score": -0.8,
-      "companies": [],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZzZfdnNPM1JJaWpQcHoybWtqZElZaGtLVDVvSkZ2M0RSbVdRSElHYzE1MFhneThyQXlpSlRvRlVoczFTSWdLWmhxLXhyNHd2Wi1nVTFkNEtObUxieU5GTkREV2tKZ0h5SWVfTC14eXBZVXlLTjBLN2RtTnlNUmgzT0J6ZWhJVFFHRnE1TXlB?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "與台股或AI供應鏈無實質衝擊"
-    },
-    {
       "id": "rss-417f0b0635dd",
       "date": "2027-01-02",
       "time": "07:00",
@@ -64,6 +150,23 @@
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "無實質產業影響，僅為分析意見"
+    },
+    {
+      "id": "rss-410da039bf31",
+      "date": "2027-01-02",
+      "time": "08:32",
+      "added_at": "2027-01-02 08:52",
+      "title": "美以空襲伊朗 油價跳升 地區緊張",
+      "summary": "美、以聯手對伊朗疑似大規模空襲！10月衝突升級 油價跳升、地區緊張再起",
+      "rationale": "地區衝突升級引發油價上漲，增加全球供應鏈不確定性，屬利空",
+      "category": "重大政治人物與政策",
+      "score": -0.8,
+      "companies": [],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZzZfdnNPM1JJaWpQcHoybWtqZElZaGtLVDVvSkZ2M0RSbVdRSElHYzE1MFhneThyQXlpSlRvRlVoczFTSWdLWmhxLXhyNHd2Wi1nVTFkNEtObUxieU5GTkREV2tKZ0h5SWVfTC14eXBZVXlLTjBLN2RtTnlNUmgzT0J6ZWhJVFFHRnE1TXlB?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "與台股或AI供應鏈無實質衝擊"
     },
     {
       "id": "rss-7adb95a333a2",
@@ -95,23 +198,6 @@
       "companies": [],
       "source": "蕃新聞",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rV3pkcm1ManB4UmNYaWVRUzl6X3NYTHVBZzltNHZOY2Y1WWlxbmF5Q0ZLTGNnRVAxRk9YdXdmazg1SVFUWGNEUW5ETnI3Vm5FRHc?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "重複報導"
-    },
-    {
-      "id": "rss-aaa505c960b7",
-      "date": "2027-01-02",
-      "time": "07:30",
-      "added_at": "2027-01-02 07:53",
-      "title": "美以空襲伊朗引油價升機票漲",
-      "summary": "美國、以色列再度空襲伊朗！德黑蘭多處爆炸，油價機票先看3件事",
-      "rationale": "無實質影響台股或AI供應鏈，未經證實",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "TEEPR 亮新聞",
-      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOSFV0Y3E0VlJLT3RSS2xsbmZUOW9ONUx4eWhtMThkbzNaNGRkNG5MeGJZTFh1MmEyUlktSnFaaElIdXBSaGpJQkpYRVFsalI3bkdZZkhuVkdVYnhNUUNrTHA3QS1PMnVlSkgzWnNWdXR2QlB2M2dZYUZVWW51Mk0xcU8xSHpUUEV2RG5nMy11TU1OaWxyczFYTUpFRHhLdzBxRU5CSThaR2hHUnRxUmoyTHNDOE9TcGdZQng3M2xwenJRdHByd2tJdDE3aTYwR3B0dEJ2dVYxektHSnhJVWxmSDRMUzU2TlROd1JlemYtMXRuaTdBdHJsSVBsY1I5SWJiODA0MmVYZS16WHFJTU9WNXhFOWwyeWJOT25YblVKTnhSQ2dveUhKU3ZMbHE0Y0lRSHdfV2NuNVVlQThiQ1FMWkE4VG5zUjdoZzcxTkoxMzlhU0JqN0E?oc=5",
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "重複報導"
@@ -153,23 +239,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "技術能力強化，具實質供應鏈影響"
-    },
-    {
-      "id": "rss-9b9eb7185f87",
-      "date": "2027-01-02",
-      "time": "02:52",
-      "added_at": "2027-01-02 04:38",
-      "title": "儲能配置成融資關鍵 美國光儲案場佔比破三成",
-      "summary": "儲能配置成融資核心關鍵 美國光儲案場佔比預計將突破三成",
-      "rationale": "光儲整合提升儲能需求，間接助AI電力供應穩定，利多供應鏈",
-      "category": "財報與資金流",
-      "score": 0.1,
-      "companies": [],
-      "source": "LIFE 生活網",
-      "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxPTG5rTU9OMW5MV0hab2w5TDRmcGFsTnVYRm5XRUpNRnMyQjNTdWRYa0RVV1hjSEVJZEdDYXEzRmVyYjBSdHdZcVhORkl5VkgzNTdyWEZoMmxwalFHczEzR2VsRlZRSGhnRnFyR1B4TlVvaEFXUjdaQmtabWdqQUs4OW0zRmZENVluRUx4ckJvalNLNjlsck45RHdUajlaWmhTNHBReUxvSTRDYm9oektGM21uTUJ0SE41VTlyenlkUWxySjJ5TnlPVnJmbkRCcnQ0cHI0azlSS25tTzhFVkdjU25YV2xZc2FpeWNKZV9QcmN2VUpvMDBYV2xkem41MFZ2UWxjQTZYWEFpUHVnOERVa3JNcjZaNlBwRDZodk9JTkdUWmpwbVc5cXNSTkE2QmhOY0RGOHR2LTFmS3QyYVdpMTI4bFNGeGZRQVhabjAySktZdWhiVHExdDFuV01DOEtnSVNmTkx6N24tRnN0R3V2NzBtU1l3QV9kNTU1bmpqdmY?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "與AI產業無直接實質連結"
     },
     {
       "id": "rss-502763c731a5",
@@ -344,23 +413,6 @@
       "shadow_reason": "與AI產業無實質影響"
     },
     {
-      "id": "rss-28c5b8ae0ac8",
-      "date": "2027-01-01",
-      "time": "21:45",
-      "added_at": "2027-01-02 02:16",
-      "title": "伊朗石油收入恐首度歸零 4300萬桶原油困波斯灣",
-      "summary": "伊朗石油收入恐首度歸零 4300萬桶原油困波斯灣",
-      "rationale": "與AI供應鏈無直接關聯，未經證實",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "享新聞",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1UNjQyRFhCanhGRUJxTFBuVXN0X2h5ZlFjdl9WX1hHaFk1MjRjMGhFNTR6c3luVFp2ZUVDUVBsakVNbnlxaGZDQ05oLTVOQQ?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "重複報導"
-    },
-    {
       "id": "rss-d85a55610a2d",
       "date": "2027-01-01",
       "time": "16:14",
@@ -448,40 +500,6 @@
       "shadow_reason": "重複報導"
     },
     {
-      "id": "rss-4cb6bf23c11e",
-      "date": "2027-01-01",
-      "time": "06:48",
-      "added_at": "2027-01-02 01:07",
-      "title": "美伊戰事升溫 油價飆漲 美股下挫",
-      "summary": "美伊或再開戰！國際油價飆升 美股全線下挫 | NOWNEWS今日新聞",
-      "rationale": "國際油價飆漲引發市場恐慌，影響全球資金流向，屬利空。",
-      "category": "重大政治人物與政策",
-      "score": -0.8,
-      "companies": [],
-      "source": "LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WWXdYam0zZzdlc3ExTXB1MWZEUTRQWGp4cWpqLV9LblZoS0w3RzNpVjV6QjR0YVpwd1prNk42WmZRYW5HWk9MMTlJeWhSZDFjMmlzRDRySE9xeDloNVRSdHhRQjRXMHFwNGt5NGg0cEY?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "與AI產業無實質關聯"
-    },
-    {
-      "id": "rss-ec593d79c2f0",
-      "date": "2027-01-01",
-      "time": "20:57",
-      "added_at": "2027-01-02 01:07",
-      "title": "2027黑天鵝 中東戰雲升 市場憂升息",
-      "summary": "2027首隻黑天鵝 中東戰雲升 市場憂升息 | EBC 東森新聞",
-      "rationale": "地緣風險引發升息恐吓，增加企業融資成本，利空AI產業",
-      "category": "各國金融體系",
-      "score": -0.8,
-      "companies": [],
-      "source": "LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GcWdKOWV1Z3EtaXRrejdaZ2JuV0ZXX1ZUR0c1cTNxUTB1bTNFV0RoV2Z5anpTYU40Ylh6eXRZcXhHOUpaQVpTZmM4dndkLV9kMGpOQkV3?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "與台股無實質衝擊"
-    },
-    {
       "id": "rss-ptt-1f7b51652293",
       "date": "2027-01-01",
       "time": "23:44",
@@ -567,23 +585,6 @@
       "companies": [],
       "source": "vocus",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96dkY2c1RyWGM2M1ZCeXR0WFAwXzJubU4tc0hfYXE1eWNlZGN1RGVhOFh6RUNCbk5XT3V6cVNtMVExUE1wOF82SjdXc18xTFVxS2E2c1h5N1RVcnFMR2fSAWNBVV95cUxQNWdYRTN6Q2NBX04tX3JCLW5sTjBhbHViS0xjZ3FkY3pnYWlfQVNwOFg5X25vb2I3cDdnMFdrM0lKc3VlVklqNGxqcm0yWXkwdGtCb0JRX2xvZHRELVVQT1VfQms?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "重複報導"
-    },
-    {
-      "id": "rss-f7b6e3820c70",
-      "date": "2027-01-01",
-      "time": "11:32",
-      "added_at": "2027-01-02 00:22",
-      "title": "國安基金10次護盤 財長擴銀彈",
-      "summary": "國安基金第10次護盤待「解渴」 財長：擴大銀彈年初可望過關",
-      "rationale": "國安基金持續護盤顯示市場穩定，有助AI供應鏈信心，但未明確指向AI產業。",
-      "category": "各國金融體系",
-      "score": 0.1,
-      "companies": [],
-      "source": "中時新聞網",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmTEYtMkJuME0wajl6SzFtNmFrRk9ZWVEzMG5ibTI0b01KaTNKSUx5SU85MnRmNENqdzczaDlERk9JU0JOUmZEaW9mOFgyeVBfV3JjSktXQWZRYjdNd1RrZHplMWpYbEh0NDZyS3ZB?oc=5",
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "重複報導"
@@ -3704,11 +3705,11 @@
   "stance": {
     "tw": {
       "label": "利多",
-      "text": "台積電技術優勢與財報表現強化，資金流入台股，國安基金多次護盤，顯示市場對台灣科技韌性有信心。"
+      "text": "台積電財報與技術優勢強化，外資積極布局，台灣供應鏈受肯定，資金流動正面。"
     },
     "us": {
-      "label": "中性偏空",
-      "text": "輝達財報遲交、市值蒸發與晶片管制法案通過引發市場擔憂，雖有AI需求成長，但供應鏈風險仍存。"
+      "label": "利多",
+      "text": "AI資料中心需求上升，美光與科技巨頭簽約擴建，銅關稅引發通膨但AI基建仍具成長動能。"
     }
   },
   "market": {
@@ -3744,54 +3745,54 @@
   "sectors": [
     {
       "name": "輝達",
-      "stance": "相對偏空",
-      "text": "財報遲交與市值大幅蒸發，晶片管制法案引發市場擔憂，短期動能受壓。"
+      "stance": "分化",
+      "text": "財報遲交與市值蒸發負面影響，但晶片管制法案通過與馬斯克推算力升級提供支撐。"
     },
     {
       "name": "台積電",
       "stance": "偏多",
-      "text": "多項財報與技術優勢強化，客戶吸引力提升，資金流動正面。"
+      "text": "營收與製程技術獲市場認可，財報與資金流顯示強勁需求與外資增持。"
     },
     {
       "name": "聯發科／博通",
       "stance": "中性",
-      "text": "無直接事件支持，未見財報或政策動能，資訊不足。"
+      "text": "無直接事件支持或負面訊號，未見明確資金或技術動向。"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "中性偏多",
-      "text": "AI資料中心需求上升，但無具體合作或財報事件支撐。"
+      "text": "AI應用擴張帶動雲端需求，但無具體訂單或財報支持。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "AI資料中心建設與儲能配置推動，半導體需求持續成長。"
+      "text": "全球AI資料中心建設加速，台積電與美光需求明確，資金持續流入。"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性",
-      "text": "無相關事件，資金流動與市場情緒無明確連結。"
+      "text": "無具體事件反映資金流向，市場關注仍集中於大型科技股。"
     },
     {
       "name": "資安基金／ETF",
-      "stance": "偏多",
-      "text": "AI網攻事件引發關注，資安需求提升，相關基金受動能影響。"
+      "stance": "中性",
+      "text": "無相關事件提及資安需求變化，未見明顯資金動向。"
     },
     {
       "name": "高股息基金／ETF",
-      "stance": "中性",
-      "text": "無直接財報或政策影響，市場關注點偏移至成長型科技。"
+      "stance": "中性偏空",
+      "text": "能源股漲勢強於科技股，反映避險需求，但非高股息基金主因。"
     }
   ],
   "watchlist": [
-    "台積電技術優勢持續強化，客戶回購與財報表現具備長期支持。",
-    "輝達財報遲交與市值蒸發反映供應鏈風險，需觀察後續政策與財報。",
-    "AI資料中心建設擴張，美光與科技巨頭供電協議顯示需求穩定。",
-    "台股資金流動與國安基金多次護盤，顯示市場信心穩健。",
-    "美國精煉銅關稅升幅引發通膨疑慮，可能影響科技產業成本結構。"
+    "台積電製程技術優勢持續獲市場認可，資金流入穩定。",
+    "AI資料中心訂單擴張，美光與科技巨頭供電協議具備可持續性。",
+    "美以空襲伊朗引發油價波動，需觀察對能源與航運鏈影響。",
+    "輝達財報與市值動能受制於融資壓力與晶片管制，需持續追蹤。",
+    "中美AI競爭升溫，華為晶片市占率逼近輝達，反映技術替代風險。"
   ],
   "market_updated_at": "2027-01-02 08:53",
-  "overview_updated_at": "2027-01-02 07:18",
+  "overview_updated_at": "2027-01-02 09:52",
   "morning_report": {
     "date": "2027-01-02",
     "updated_at": "2027-01-02 07:46",
@@ -4554,26 +4555,62 @@
     },
     {
       "id": "rss-4fa4a807c8d5",
-      "k": "2027美股還能漲嗎華爾街點名六大投資風險AI泡",
-      "t": "2027 美股還能漲嗎？華爾街點名六大投資風險：AI 泡沫、融資壓力、資安攻擊與美中衝突",
+      "k": "華爾街點名AI泡沫融資壓力與美中衝突風險",
+      "t": "華爾街點名AI泡沫 融資壓力與美中衝突風險",
       "d": "2027-01-02"
     },
     {
       "id": "rss-410da039bf31",
-      "k": "美以聯手對伊朗疑似大規模空襲10月衝突升級油價跳",
-      "t": "美、以聯手對伊朗疑似大規模空襲！10月衝突升級 油價跳升、地區緊張再起",
+      "k": "美以空襲伊朗油價跳升地區緊張",
+      "t": "美以空襲伊朗 油價跳升 地區緊張",
       "d": "2027-01-02"
     },
     {
       "id": "rss-417f0b0635dd",
-      "k": "李其澤觀點中美AI競爭的時間之戰",
-      "t": "李其澤觀點：中美AI 競爭的時間之戰",
+      "k": "李其澤觀點中美AI競爭時間之戰",
+      "t": "李其澤觀點 中美AI競爭時間之戰",
       "d": "2027-01-02"
     },
     {
       "id": "rss-7adb95a333a2",
-      "k": "美國以色列再度空襲伊朗德黑蘭多處爆炸油價機票先看",
-      "t": "美國、以色列再度空襲伊朗！德黑蘭多處爆炸，油價機票先看3件事- 股市爆料同學會",
+      "k": "美以再度空襲伊朗德黑蘭爆炸油價機票先看",
+      "t": "美以再度空襲伊朗 德黑蘭爆炸 油價機票先看",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-ptt-40dde73dc4e8",
+      "k": "川普宣布攻擊伊朗撂重話警告敢打區域能源設施就摧毀",
+      "t": "川普宣布攻擊伊朗！撂重話警告 敢打區域能源設施就摧毀經濟",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-d2bd631f009b",
+      "k": "熱門股人形機器人夯全球傳動12月大漲68外資持股",
+      "t": "〈熱門股〉人形機器人夯！全球傳動12月大漲68% 外資持股比飆上19%",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-43555fab912f",
+      "k": "2027年AI如何改變科技業徵才初階程式設計師招",
+      "t": "2027年AI如何改變科技業徵才？ 初階程式設計師招募大減 為何資深人才需求仍穩",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-3e8f128acdd1",
+      "k": "Xbox執行長看好AI降低創作門檻預言遊戲規模大",
+      "t": "Xbox執行長看好AI降低創作門檻 預言遊戲規模大幅擴張",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-553fede1b33c",
+      "k": "傳川普評估空襲伊朗推升油價三檔能源ETF避險特性",
+      "t": "傳川普評估空襲伊朗推升油價 三檔能源ETF避險特性比一比 - 商傳媒",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-dfbf39ddc0b2",
+      "k": "美以聯手空襲伊朗震撼市場比特幣跌破48萬美元",
+      "t": "美以聯手空襲伊朗震撼市場，比特幣跌破4.8萬美元",
       "d": "2027-01-02"
     },
     {
