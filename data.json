@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 09:46",
+  "updated_at": "2027-01-02 10:36",
   "range": {
     "start": "2026/12/29",
     "end": "2027/01/02"
@@ -14,6 +14,40 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-bee473b2a9f0",
+      "date": "2027-01-02",
+      "time": "09:58",
+      "added_at": "2027-01-02 10:32",
+      "title": "AI晶片融資2027年增至3500億美元",
+      "summary": "大摩：AI晶片融資規模2027年看增135%至3500億美元！高盛估超越資料中心融資",
+      "rationale": "融資規模大幅擴張，顯示市場對AI晶片需求強勁，利多",
+      "category": "AI 資料中心建設",
+      "score": 2.2,
+      "companies": [],
+      "source": "Yahoo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxQN1dydzZMT0p5TVNPWjdsTzZrUGhsU1VfekliMnlzOERSc0pna2lZeWtUQVItMzVmMGswTDlXTXZGTkdYYzR5aS1Mbm5TRG5pZ0dFbEdRd3NWdk5IdVo5R1YzMVM4TVhGZm42ZVpRN3R3ZDE0QW5JSlhiZDdoY0swbmNPekY1Z2FidnkxQ2hjVDNHTlZ6ek9hc3c2N0Z1YnplRkJDTkFWSkthY2dMQTZkWlNDNW1ZNU5RYTNiSDNzWlI3aHdGdmdHZXRUU0p1VEhsdlJWcVEwdTI3YUg4Q0h4RjRUekxaYTVSSTRPekZ4Z0hIaVhfNkJmdFotY1pXOVJvbktmMFNyVjJHdVVTejFaRHhVWHltMnA0U2RHbG5ZbnU5bjNrNVFVcnhGaTJxNEdDZ1U2X1V5UEJrZWx2OU1wSDRVT1ZvSS0zT2NTaUVJN1lDQ3RCVmxzMkx0Q284RUZYNWhKT2dTRkdXMHdmVkVtN1dGdXRYc0ZNRmxGMmQ5YXc1OEpmWTA1emtKR19tZVRZSWdOX0FxYllQN255MlpWVFdDWDhKaFg5emsw?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "融資規模增長反映產業擴張"
+    },
+    {
+      "id": "rss-7f0c1a7ecc0b",
+      "date": "2027-01-02",
+      "time": "10:00",
+      "added_at": "2027-01-02 10:32",
+      "title": "矽盾成晶片靶心 台海現狀受質疑",
+      "summary": "死結三｜矽盾變靶心：當晶片鎖上歷史，台海還能維持現狀嗎？",
+      "rationale": "晶片鎖定台海引發地緣風險，供應鏈受政治壓力，屬利空",
+      "category": "重大政治人物與政策",
+      "score": -1.0,
+      "companies": [],
+      "source": "香港01",
+      "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxPRXhIdkFIWlhEYnpuNlBtVkg5QkxtcEU1N244MUtzTS01MXc3Vy1ubnVpZHNuckFEMjgwdnhRMDlqNk02ZF8yWkF6c2dGb1FoSlpubmswZG5YMGV0NmNhWjZ2bWlkaWJqSEpzaW1FVF9SUDJWN1ZxaUwxb2M2dmlsNmJpUjE5UXN3UGtTcHF0V1p3b3dTU25TSHdWRjNpWEVXbkRXbVREeU1uendpQzVRdEQwcDhCSk10NzF6STN3MERNTzN5VktJOElEcmdpaGVtaEtzQmJsdC1wTUJSem9wMDMtbnoyQ19lY1J2OUNPeEdBb3ljN3JESHlBZUNjUG0zR0FWelFmMkJnVGQ1WWM3ZlJuaHlRekp2MnFJRDZ2MHVsR3ZlWHoySW9YUVZzaFVkMUNwWC1ucWJqejk3UTBpeVJtdTFEQ2VKM1p1elVkVFFsRkxKdS1RYWtMdlJPa3hhRUExWEg3cktaa0pGZUdNRGtsUTlZcGJjM2RvZkhFaHNuR0N4QVFXSGhONHIzdlY3MXYtVXMtT251UQ?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "地緣政治影響晶片供應鏈"
+    },
     {
       "id": "rss-ptt-40dde73dc4e8",
       "date": "2027-01-02",
@@ -50,23 +84,6 @@
       "shadow_reason": "實質訂單與產能擴張，影響AI相關產業"
     },
     {
-      "id": "rss-43555fab912f",
-      "date": "2027-01-02",
-      "time": "09:30",
-      "added_at": "2027-01-02 09:46",
-      "title": "2027年AI改變徵才 初階師招募減 資深需求穩",
-      "summary": "2027年AI如何改變科技業徵才？ 初階程式設計師招募大減 為何資深人才需求仍穩",
-      "rationale": "人才結構變化屬長期趨勢，無實質產業衝擊或改變",
-      "category": "AI 資料中心建設",
-      "score": 0.0,
-      "companies": [],
-      "source": "AASTOCKS.com",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5U21ybkFRdktNWDA0S19Hb3pUTHBlN3RhdDdDcXZrbm1xd0xXUTRRZU9Tb3Y0NFotQ1k2VHh2VEpMV1JwdWFRTWxpeFRmLUJraHlabzVJSUpGd0VWUVdTZjBvY1o1aV9rcmgzZ3NB?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "僅為人力需求分析，無實質產業影響"
-    },
-    {
       "id": "rss-3e8f128acdd1",
       "date": "2027-01-02",
       "time": "09:08",
@@ -84,21 +101,21 @@
       "shadow_reason": "具體應用場景擴張，影響AI技術需求"
     },
     {
-      "id": "rss-553fede1b33c",
+      "id": "rss-43555fab912f",
       "date": "2027-01-02",
-      "time": "09:02",
+      "time": "09:30",
       "added_at": "2027-01-02 09:46",
-      "title": "傳川普評估空襲伊朗推升油價 能源ETF避險比對",
-      "summary": "傳川普評估空襲伊朗推升油價 三檔能源ETF避險特性比一比 商傳媒",
-      "rationale": "未經證實，且與AI供應鏈無直接關聯",
-      "category": "重大政治人物與政策",
+      "title": "2027年AI改變徵才 初階師招募減 資深需求穩",
+      "summary": "2027年AI如何改變科技業徵才？ 初階程式設計師招募大減 為何資深人才需求仍穩",
+      "rationale": "人才結構變化屬長期趨勢，無實質產業衝擊或改變",
+      "category": "AI 資料中心建設",
       "score": 0.0,
       "companies": [],
-      "source": "SUN MEDIA",
-      "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxPd2FWRFlKZ3pqS0tLZW0xck1Wd0JXVVRPbWt2TXUwSjFOU2lLMG94anMzMEF2SFZDRF9sSTRtSEI3WU96blk1VE9Fb3ZrMHVpTy1UblREbUdQZV9DTnNWOUlvbmZ0b0dCN0xWaUxEX2hOb00waW0xT3ZDNXY4cUtzdkx4U2g4NE81X0xwT1U3eTVYbXI5bFRaZWdTcm9lTV9CdWdPQjNRdEpYbEJneVNzMURKalhpQ3RnM3NzUEZKQ05MN0pZaFhZYVZKMHk4cEtOVDc1YjVmVy0zV2taYnNhaThCc2Y3Z09SOHdQLTAta0laUmhKSmVaQV8tY3VnYThUT1VNQXkzeGVuYmgtaXlpVEFFM0hMQ190NGpIYWNiNU54ckIzTDFPSndyWFpQNjl3YmhtekMtTjc5YUlCaUNJekg3MkwybHkzejdsUmxLaDhIVWdwdkNEY2VFLTRwSVlXNU1LNVdua2U4WEJfcGFzbGFwX0FYVXU5UGtTX0ZJUF9BdFRaazA0?oc=5",
+      "source": "AASTOCKS.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5U21ybkFRdktNWDA0S19Hb3pUTHBlN3RhdDdDcXZrbm1xd0xXUTRRZU9Tb3Y0NFotQ1k2VHh2VEpMV1JwdWFRTWxpeFRmLUJraHlabzVJSUpGd0VWUVdTZjBvY1o1aV9rcmgzZ3NB?oc=5",
       "judged_by": "model",
       "shadow_keep": false,
-      "shadow_reason": "未經證實，與台股或AI無實質關聯"
+      "shadow_reason": "僅為人力需求分析，無實質產業影響"
     },
     {
       "id": "rss-dfbf39ddc0b2",
@@ -116,6 +133,23 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "地緣衝突影響全球供應鏈與投資情緒"
+    },
+    {
+      "id": "rss-553fede1b33c",
+      "date": "2027-01-02",
+      "time": "09:02",
+      "added_at": "2027-01-02 09:46",
+      "title": "傳川普評估空襲伊朗推升油價 能源ETF避險比對",
+      "summary": "傳川普評估空襲伊朗推升油價 三檔能源ETF避險特性比一比 商傳媒",
+      "rationale": "未經證實，且與AI供應鏈無直接關聯",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxPd2FWRFlKZ3pqS0tLZW0xck1Wd0JXVVRPbWt2TXUwSjFOU2lLMG94anMzMEF2SFZDRF9sSTRtSEI3WU96blk1VE9Fb3ZrMHVpTy1UblREbUdQZV9DTnNWOUlvbmZ0b0dCN0xWaUxEX2hOb00waW0xT3ZDNXY4cUtzdkx4U2g4NE81X0xwT1U3eTVYbXI5bFRaZWdTcm9lTV9CdWdPQjNRdEpYbEJneVNzMURKalhpQ3RnM3NzUEZKQ05MN0pZaFhZYVZKMHk4cEtOVDc1YjVmVy0zV2taYnNhaThCc2Y3Z09SOHdQLTAta0laUmhKSmVaQV8tY3VnYThUT1VNQXkzeGVuYmgtaXlpVEFFM0hMQ190NGpIYWNiNU54ckIzTDFPSndyWFpQNjl3YmhtekMtTjc5YUlCaUNJekg3MkwybHkzejdsUmxLaDhIVWdwdkNEY2VFLTRwSVlXNU1LNVdua2U4WEJfcGFzbGFwX0FYVXU5UGtTX0ZJUF9BdFRaazA0?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "未經證實，與台股或AI無實質關聯"
     },
     {
       "id": "rss-4fa4a807c8d5",
@@ -275,6 +309,23 @@
       "shadow_reason": "重複報導"
     },
     {
+      "id": "rss-9cedcb35f8b8",
+      "date": "2027-01-01",
+      "time": "15:47",
+      "added_at": "2027-01-02 10:32",
+      "title": "美國推AI權利法 台裔議員主導",
+      "summary": "影音／重掌美國國會！ 臺裔劉雲平率民主黨眾院黨團 將推AI權利法",
+      "rationale": "AI權利法可能引發出口管制與政策限制，增加供應鏈風險，利空",
+      "category": "重大政治人物與政策",
+      "score": -0.5,
+      "companies": [],
+      "source": "TVBS新聞",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fTjJQV3VQT0tQV2FuamNqRDhzbHd1UHJEQUhQaG5mcTNrZm54Zm1TVXhKaXVpOTc5Y1F6SHhoVEFQVkw2MVRUN3NPdTE2LXc?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "政策可能加劇出口管制壓力"
+    },
+    {
       "id": "rss-2675b5bad095",
       "date": "2027-01-01",
       "time": "09:10",
@@ -326,23 +377,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "AI需求直接驅動SSD訂單，具實質影響"
-    },
-    {
-      "id": "rss-54c13f4cb02e",
-      "date": "2027-01-01",
-      "time": "01:49",
-      "added_at": "2027-01-02 05:15",
-      "title": "據報特朗普考慮對伊朗發動重大打擊油價急升",
-      "summary": "據報特朗普考慮對伊朗發動重大打擊油價急升財經新聞Financial News",
-      "rationale": "未經證實，地緣衝突可能影響全球供應鏈與成本，風險上升",
-      "category": "重大政治人物與政策",
-      "score": -0.5,
-      "companies": [],
-      "source": "AASTOCKS.com",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN1JsMUFoVDZQZjhHaHhaNzlaMmR3WkJKSTNGMmNydFQwUE1yanUtQ2U1TGltRFlfa1BOWnBDclFtb1JWLWxRczFXWm5RTy1WQnlZT2w4a29hS2ZnVmt3Y2t5cC1fQnZrMS1BQ0VIQ09ZVWo5cGcwM2xhTHgwSGZ1TWY3bUVJUQ?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "未經證實，與AI產業無直接實質衝擊"
     },
     {
       "id": "rss-3cbc5eb0f109",
@@ -464,40 +498,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "技術進展預期具實質影響"
-    },
-    {
-      "id": "rss-50edcda76557",
-      "date": "2027-01-01",
-      "time": "03:53",
-      "added_at": "2027-01-02 01:07",
-      "title": "Fed喊再升息 可能擴大升幅",
-      "summary": "Fed鷹氣逼人 官員喊再升息 不排除提高升幅打通膨 | 國際焦點 | 國際",
-      "rationale": "利率上漲增加企業融資成本，不利AI產業投資與擴產",
-      "category": "各國金融體系",
-      "score": -0.8,
-      "companies": [],
-      "source": "經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBldldsZk9WUmhrdkp0cTF4SG9Bak9SSVIwRkVhakZNUy00X3QxdFl4UHQ1UU55QlREVDFmQ2xIaW5BYkZySWRYS0dkVU1mNVRiSGR5aEpsVl9mclhocTVFZkl6cVBjVS05eUVSNnRQd0QtZzU4MG9fVFJNWVU?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "與台股AI供應鏈無實質衝擊"
-    },
-    {
-      "id": "rss-5cefc60a1acb",
-      "date": "2027-01-01",
-      "time": "14:55",
-      "added_at": "2027-01-02 01:07",
-      "title": "能源股漲打敗科技股 莫德納飆漲",
-      "summary": "美股2026大洗牌！能源股漲逾40%打敗科技股 莫德納飆764%成最大黑馬",
-      "rationale": "能源股崛起反映資金移動，科技股受擠壓，AI供應鏈資金面受壓，未經證實",
-      "category": "財報與資金流",
-      "score": -0.8,
-      "companies": [],
-      "source": "FTNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZS3JWTF9HRlNkZ0tFc1pPNlhaaTU0X1RxQTJQeG43NUpkS1QxQU93VmxHV2p0T0ZWZjZ2YnRhREp5SWdvOUlUNjJnUQ?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "重複報導"
     },
     {
       "id": "rss-ptt-1f7b51652293",
@@ -3725,7 +3725,7 @@
         3588.9
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2027-01-02 08:53（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2027-01-02 10:36（台北時間）。"
     },
     "fx": {
       "value": 33.114,
@@ -3739,7 +3739,7 @@
         33.114
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2027-01-02 08:53（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2027-01-02 10:36（台北時間）。"
     }
   },
   "sectors": [
@@ -3791,7 +3791,7 @@
     "輝達財報與市值動能受制於融資壓力與晶片管制，需持續追蹤。",
     "中美AI競爭升溫，華為晶片市占率逼近輝達，反映技術替代風險。"
   ],
-  "market_updated_at": "2027-01-02 08:53",
+  "market_updated_at": "2027-01-02 10:36",
   "overview_updated_at": "2027-01-02 09:52",
   "morning_report": {
     "date": "2027-01-02",
@@ -3888,7 +3888,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2027-01-02 08:53",
+    "updated_at": "2027-01-02 10:36",
     "date": "2026-12-31",
     "prev_days": 5,
     "history": [
@@ -4376,9 +4376,9 @@
     "verdict": "資金由電子零組件、半導體、電腦週邊流出，轉向金融保險、資訊服務、航運；金融保險成交占比升至 7.43%，較前5日平均增加 2.78 個百分點。",
     "source_label": "證交所類股成交量值（12/31 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2027-01-02 08:53",
+  "sector_rotation_updated_at": "2027-01-02 10:36",
   "tw_turnover_top10": {
-    "updated_at": "2027-01-02 08:53",
+    "updated_at": "2027-01-02 10:36",
     "source_label": "12/31 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4503,7 +4503,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2027-01-02 08:53",
+  "tw_turnover_updated_at": "2027-01-02 10:36",
   "seen_events": [
     {
       "id": "rss-502763c731a5",
@@ -4579,38 +4579,50 @@
     },
     {
       "id": "rss-ptt-40dde73dc4e8",
-      "k": "川普宣布攻擊伊朗撂重話警告敢打區域能源設施就摧毀",
-      "t": "川普宣布攻擊伊朗！撂重話警告 敢打區域能源設施就摧毀經濟",
+      "k": "川普宣布攻擊伊朗撂重話警告摧毀經濟設施",
+      "t": "川普宣布攻擊伊朗 撂重話警告摧毀經濟設施",
       "d": "2027-01-02"
     },
     {
       "id": "rss-d2bd631f009b",
-      "k": "熱門股人形機器人夯全球傳動12月大漲68外資持股",
-      "t": "〈熱門股〉人形機器人夯！全球傳動12月大漲68% 外資持股比飆上19%",
+      "k": "人形機器人夯全球傳動12月大漲68外資持股19",
+      "t": "人形機器人夯 全球傳動12月大漲68% 外資持股19%",
       "d": "2027-01-02"
     },
     {
       "id": "rss-43555fab912f",
-      "k": "2027年AI如何改變科技業徵才初階程式設計師招",
-      "t": "2027年AI如何改變科技業徵才？ 初階程式設計師招募大減 為何資深人才需求仍穩",
+      "k": "2027年AI改變徵才初階師招募減資深需求穩",
+      "t": "2027年AI改變徵才 初階師招募減 資深需求穩",
       "d": "2027-01-02"
     },
     {
       "id": "rss-3e8f128acdd1",
-      "k": "Xbox執行長看好AI降低創作門檻預言遊戲規模大",
-      "t": "Xbox執行長看好AI降低創作門檻 預言遊戲規模大幅擴張",
+      "k": "Xbox執行長看好AI降低創作門檻預言遊戲規模擴",
+      "t": "Xbox執行長看好AI降低創作門檻 預言遊戲規模擴張",
       "d": "2027-01-02"
     },
     {
       "id": "rss-553fede1b33c",
-      "k": "傳川普評估空襲伊朗推升油價三檔能源ETF避險特性",
-      "t": "傳川普評估空襲伊朗推升油價 三檔能源ETF避險特性比一比 - 商傳媒",
+      "k": "傳川普評估空襲伊朗推升油價能源ETF避險比對",
+      "t": "傳川普評估空襲伊朗推升油價 能源ETF避險比對",
       "d": "2027-01-02"
     },
     {
       "id": "rss-dfbf39ddc0b2",
-      "k": "美以聯手空襲伊朗震撼市場比特幣跌破48萬美元",
-      "t": "美以聯手空襲伊朗震撼市場，比特幣跌破4.8萬美元",
+      "k": "美以聯手空襲伊朗比特幣跌破48萬美元",
+      "t": "美以聯手空襲伊朗 比特幣跌破4.8萬美元",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-bee473b2a9f0",
+      "k": "大摩AI晶片融資規模2027年看增135至350",
+      "t": "大摩：AI晶片融資規模2027年看增135%至3500億美元！高盛估超越資料中心融資",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-7f0c1a7ecc0b",
+      "k": "死結三矽盾變靶心當晶片鎖上歷史台海還能維持現狀嗎",
+      "t": "死結三｜矽盾變靶心：當晶片鎖上歷史，台海還能維持現狀嗎？",
       "d": "2027-01-02"
     },
     {
@@ -5169,6 +5181,12 @@
       "id": "rss-ffb8200a45c2",
       "k": "科技巨頭簽56GW資料中心供電協議",
       "t": "科技巨頭簽5.6GW資料中心供電協議",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-9cedcb35f8b8",
+      "k": "影音重掌美國國會臺裔劉雲平率民主黨眾院黨團將推A",
+      "t": "影音／重掌美國國會！ 臺裔劉雲平率民主黨眾院黨團 將推AI權利法",
       "d": "2027-01-01"
     },
     {
