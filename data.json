@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 19:30",
+  "updated_at": "2027-01-02 20:03",
   "range": {
     "start": "2026/12/29",
     "end": "2027/01/02"
@@ -14,6 +14,23 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-b76bd90b450b",
+      "date": "2027-01-02",
+      "time": "14:03",
+      "added_at": "2027-01-02 20:01",
+      "title": "美股本益比降至17倍盈餘兌現關鍵",
+      "summary": "2027 美股投資市場展望：標普500本益比降至 17 倍，報酬取決於盈餘能否兌現",
+      "rationale": "美股本益比變化與台股AI供應鏈無直接關聯",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [],
+      "source": "vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0eUpNU0owbERYME9JSlh0UW9RVTNabk55ZDFCUXBEQTN3TEl1UlF3aUNNTFl3Q253TXNxdnR3MUpWckczZW5mNzM1WHhDZ0tfb0NJNURJMWZYZ0ZvVEHSAWNBVV95cUxOZDduWEUwRzhCRjBRaERoc01qbFFYWTRiMTQ0NVl6dkJqNlpVRm9xV0FqM0tYWWZqTFdBaWRYVURjTExKb1VfbjNmRTJGMW02STRUaVhfTEVpUmlvQ3NoekladUU?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "與台股AI產業無實質關聯"
+    },
     {
       "id": "rss-fb65fb6c195d",
       "date": "2027-01-02",
@@ -1643,23 +1660,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "升息影響AI投資資金流動"
-    },
-    {
-      "id": "rss-d743166136ed",
-      "date": "2026-12-31",
-      "time": "16:20",
-      "added_at": "2026-12-31 20:52",
-      "title": "崑山科大探討AI機器人趨勢",
-      "summary": "崑山科大邀業界專家分享產業技術與應用 探索AI機器人發展趨勢",
-      "rationale": "校園技術分享，無實際產業擴張或訂單變化，無實質衝擊",
-      "category": "其他",
-      "score": 0.0,
-      "companies": [],
-      "source": "中央社 CNA",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zcUpPb2VMbGs5ZXpVR3hLWEc3NjRqM1gxd28zUVlDdnZYTFVENWlycXZoZjRsTTZFc3htSXVrLWJBSGJsODhudWFJaUdNVkJ4YjZoWGJB?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "無實質產業影響"
     },
     {
       "id": "rss-b00a9819e313",
@@ -4757,6 +4757,12 @@
       "id": "rss-a55df13928e9",
       "k": "中東能源運輸拉警報伊朗革命衛隊封鎖石油碼頭油價飆",
       "t": "中東能源運輸拉警報！伊朗革命衛隊封鎖石油碼頭 油價飆近8%",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-b76bd90b450b",
+      "k": "2027美股投資市場展望標普500本益比降至17",
+      "t": "2027 美股投資市場展望：標普500本益比降至 17 倍，報酬取決於盈餘能否兌現",
       "d": "2027-01-02"
     },
     {
