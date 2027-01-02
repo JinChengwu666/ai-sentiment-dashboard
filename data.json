@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 12:56",
+  "updated_at": "2027-01-02 13:40",
   "range": {
     "start": "2026/12/29",
     "end": "2027/01/02"
@@ -14,6 +14,71 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-beb0837642cb",
+      "date": "2027-01-02",
+      "time": "11:25",
+      "added_at": "2027-01-02 13:40",
+      "title": "美國和以色列向伊朗發動新一輪空襲 國際油價走勢再添變數",
+      "summary": "美國和以色列向伊朗發動新一輪空襲 國際油價走勢再添變數",
+      "rationale": "空襲事件引發油價波動，但未觸及AI產業實際供應鏈或技術發展",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "財訊",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fWDV2N2dZTVRUY3pKR2tlRi1nc29SbXNCMXMtX2NxVFJzZ0ZPT0RqMURKYy1taU5xZE1TcHN5bURRYlFHSjBvTGtiTmdvOGVzN3E2YU5WakduVHFTX3lCTmRKbUZDNnRsdUktSnhhQ0VKOW1oYlNWWWFLUQ?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "無實質對AI產業衝擊"
+    },
+    {
+      "id": "rss-09bd3fce9f5b",
+      "date": "2027-01-02",
+      "time": "12:20",
+      "added_at": "2027-01-02 13:40",
+      "title": "美以再度聯手空襲伊朗 境外原油上漲逾6%",
+      "summary": "美以再度聯手空襲伊朗 境外原油上漲逾6%",
+      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
+      "category": "重大政治人物與政策",
+      "score": -0.7,
+      "companies": [],
+      "source": "PChome Online 新聞",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOHlXZXVoRUFjUTVKb1pZeFEtNFdUa1J5QTRHNi1JdnMyT3NmV2l6ck9ISzZEczFSX3UzUGFocGYyUkhUa1FFU0NQQnJuTEdBX3Bjd3ZZU3FzakpJdlhtc3drcldlaGhUQ3dzMlFidktEd2VEQnZqblFpZkw2RUhLZ1VwbVE2b3M?oc=5"
+    },
+    {
+      "id": "rss-9d22f9e8caa8",
+      "date": "2027-01-02",
+      "time": "12:46",
+      "added_at": "2027-01-02 13:40",
+      "title": "伊朗空襲油價或衝破100",
+      "summary": "伊朗空襲最新：賈利利、巴蓋里傳喪生，穆吉塔巴仍未確認，油價會衝破100嗎？",
+      "rationale": "油價變動屬外匯與能源議題，與AI產業無直接實質衝擊，未經證實。",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "vocus",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JRmR4emdoUDVJYU1wTVlBYV9BcU5SR3owb0RfS1J2TC1BZkJzZmV6VTcwYXZaY0xsT0pRVHNJQzNCUnhWSWZ4Y2xkTGFtbndid081M2hFcFFoNVRsQlHSAWNBVV95cUxQUXZLVWZSaHd1RmJVc19wX2dlZmVpTWRBaWpHLW11bVJJU3VkWG1VdTM4T05ZQzlXYmZUR2h1dHJrWGZGYlVZTkJ2Ujl4NVVfbHVHeXNiMmVVN2xUY0c1c2xyYmM?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "油價漲跌與AI供應鏈無實質關聯"
+    },
+    {
+      "id": "rss-fe8eaa82c216",
+      "date": "2027-01-02",
+      "time": "13:12",
+      "added_at": "2027-01-02 13:39",
+      "title": "資料中心搶電工 最快2029年年薪破3200萬",
+      "summary": "AI沒搶光飯碗！美報告揭資料中心搶電工 最快2029年有人年薪破3200萬",
+      "rationale": "資料中心擴張反映AI電力需求上升，帶動相關供應鏈成長",
+      "category": "AI 資料中心建設",
+      "score": 0.8,
+      "companies": [],
+      "source": "自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RQW5Ub3lNTjRScXFxZWYzZlhtTzJwX09uSjJSbV9zYWREdUNVc01ILThEYlJac0FVOU9oLTNlWkV1RmdWb2Nsa3hPSEY4dC1CUU5iczlBNmdJNW5xZTVv0gFkQVVfeXFMTVFuQmhMc21INTRhbXRIdXkzeE1NdDFyUkNFU3I2SW9LS1FUM1FPdDRoSnQ4ZmZ3eDl5eFM1ajI1em8wM0k0STFLWGx4bXFfYTIxaFNGa1hLMzdidzhqTlJyUkpSVg?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "AI電力需求上升，影響供應鏈"
+    },
     {
       "id": "rss-dd40863fd876",
       "date": "2027-01-02",
@@ -259,23 +324,6 @@
       "shadow_reason": "僅為人力需求分析，無實質產業影響"
     },
     {
-      "id": "rss-dfbf39ddc0b2",
-      "date": "2027-01-02",
-      "time": "06:35",
-      "added_at": "2027-01-02 09:46",
-      "title": "美以聯手空襲伊朗 比特幣跌破4.8萬美元",
-      "summary": "美以聯手空襲伊朗震撼市場，比特幣跌破4.8萬美元",
-      "rationale": "地緣衝突引發市場不確定性，增加AI產業融資風險",
-      "category": "重大政治人物與政策",
-      "score": -0.8,
-      "companies": [],
-      "source": "BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KdEg5WFdqbU9CaVN0NkQwSzZYUUdQX1psMVdibW9lZUdORjBRRVQxanY3bjFmSjc2NmZETS1PNW5xWVNxRURzZUExM2pxNWV4Q1MzRTBfeF9zRWc0VWlzbjQ5ODZnT1ZYVmpmeEhKNnRYSjliRWs5ZUtn?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "地緣衝突影響全球供應鏈與投資情緒"
-    },
-    {
       "id": "rss-4fa4a807c8d5",
       "date": "2027-01-02",
       "time": "08:13",
@@ -414,23 +462,6 @@
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "重複報導"
-    },
-    {
-      "id": "rss-da28070ee638",
-      "date": "2027-01-01",
-      "time": "12:07",
-      "added_at": "2027-01-02 12:09",
-      "title": "美空襲伊朗油價飆美債創高比特幣挫",
-      "summary": "TWA00 加權指數- 美空襲伊朗油價飆逾5%，美債創高與比特幣挫- 股市爆料同學會",
-      "rationale": "油價與美債飆升反映風險偏好下降，利空AI供應鏈資金環境，未經證實。",
-      "category": "重大政治人物與政策",
-      "score": -1.0,
-      "companies": [],
-      "source": "CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBteXVhN2tFUENTU0RvbFlrVUkxc25vRG9jUk5PUFlGZXNVbmhocUh6NWpKNXNoUVl0YXBTdUdXZUQ3Yk9UekJHQ2s0NHBDc1dIS3Z0cXhoRFk?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "風險環境惡化，影響投資情緒"
     },
     {
       "id": "rss-9cedcb35f8b8",
@@ -610,23 +641,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "具體投資事實，影響AI供應鏈"
-    },
-    {
-      "id": "rss-5c5aab33cec1",
-      "date": "2027-01-01",
-      "time": "16:31",
-      "added_at": "2027-01-02 00:22",
-      "title": "台超儲蓄達11.68兆元 央行鬆綁房貸卡關",
-      "summary": "王至亮｜台灣超額儲蓄上看11.68兆元！央行鬆綁 為何房貸仍卡關？",
-      "rationale": "儲蓄增加反映資金面寬鬆，但房貸卡關未直接影響AI供應鏈",
-      "category": "各國金融體系",
-      "score": 0.1,
-      "companies": [],
-      "source": "工商時報",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90cXo4NEEtQXhudUVJZDNxQ1dSYWRsZVlrUGpfdlRwNmY2cDdFOXpiY2Vrdl9XaUlmUlFFcW9CbklnLWVzLTFIVFNGM05XNmh6MkFBdUxQXzNlMk5ub3lj?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "與AI產業無實質關聯"
     },
     {
       "id": "rss-df7e0638797d",
@@ -2196,23 +2210,6 @@
       "shadow_reason": "實際訂單與需求成長"
     },
     {
-      "id": "rss-fdc419c53963",
-      "date": "2026-12-30",
-      "time": "06:17",
-      "added_at": "2026-12-31 07:09",
-      "title": "美國封鎖晶片製造能力老將不看好",
-      "summary": "美國連晶片製造能力都要封鎖！逾40年科技老將為何仍不看好禁令成效？",
-      "rationale": "出口管制升級，影響AI供應鏈，未經證實",
-      "category": "重大政治人物與政策",
-      "score": -0.8,
-      "companies": [],
-      "source": "Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxOWUc5Y1FYQVM3UVBBSFhNTG5Ec08xWEJtOWRVXzR5dTlUTWN2Z1FYZnVXc2tYTUF1VjZMYmtPeVJfNFIxd2Rwck1YWGJERTJqS3dWbHpTWklZRnJUcndveUNDQkRRM0Qxc25DVzk1MlRLU2FDN2tiUzhpWmxWMWZZUmV6WkNpN0s5YWp5M0RzQjkzU0QyNXE5aXdrUmxoOS1iUUpxUmxoSFk3VHFUSGpWVExSamZPOFphbFJXcWg0LXVvYV8zRk1meUJGSGxaNXRDRGJjQWJlSUpVN3JJOGpxYkNDZ3pfdUlkRzdJT0dtOXRrT051VmVaSVRJeTNaMks1d0pkSWFlN3VMOW9neEItal8yekhweElyMEYzMVR5MmpWeEFZMDRfeFI3azZUd3hiOWlqVmtTZjlfdnBGODI3MGNQQ254bGI2SnVCUnR6cE1KdVdxeVlwTm4zUVNIdFBzY1B6dUp3RGZWRkljNV9UZnZJek1YVGVjNkkyNlNvZ1ZyMkQ3bHlKdy1mQm1pTWpJOVYtYjF4bWQ4UnVwemZiV2g3M09WQk4zTVF0b0xxR0FKdXRGSFljTFowTQ?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "供應鏈受管制風險"
-    },
-    {
       "id": "rss-b409d9b983d1",
       "date": "2026-12-30",
       "time": "10:22",
@@ -3728,7 +3725,7 @@
         3588.9
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2027-01-02 12:09（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2027-01-02 13:40（台北時間）。"
     },
     "fx": {
       "value": 33.114,
@@ -3742,7 +3739,7 @@
         33.114
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2027-01-02 12:09（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2027-01-02 13:40（台北時間）。"
     }
   },
   "sectors": [
@@ -3794,7 +3791,7 @@
     "台積電多種製程技術受客戶重視，強化長期競爭力",
     "科技巨頭擴增AI算力與資料中心供電協議，顯示產業擴張動能"
   ],
-  "market_updated_at": "2027-01-02 12:09",
+  "market_updated_at": "2027-01-02 13:40",
   "overview_updated_at": "2027-01-02 13:00",
   "morning_report": {
     "date": "2027-01-02",
@@ -3891,7 +3888,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2027-01-02 12:09",
+    "updated_at": "2027-01-02 13:40",
     "date": "2026-12-31",
     "prev_days": 5,
     "history": [
@@ -4379,9 +4376,9 @@
     "verdict": "資金由電子零組件、半導體、電腦週邊流出，轉向金融保險、資訊服務、航運；金融保險成交占比升至 7.43%，較前5日平均增加 2.78 個百分點。",
     "source_label": "證交所類股成交量值（12/31 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2027-01-02 12:09",
+  "sector_rotation_updated_at": "2027-01-02 13:40",
   "tw_turnover_top10": {
-    "updated_at": "2027-01-02 12:09",
+    "updated_at": "2027-01-02 13:40",
     "source_label": "12/31 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4506,7 +4503,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2027-01-02 12:09",
+  "tw_turnover_updated_at": "2027-01-02 13:40",
   "seen_events": [
     {
       "id": "rss-502763c731a5",
@@ -4666,20 +4663,44 @@
     },
     {
       "id": "rss-dd40863fd876",
-      "k": "美國空襲伊朗穆吉塔巴生死未明油價暗盤漲5鴻海週一",
-      "t": "美國空襲伊朗穆吉塔巴生死未明！油價暗盤漲5%，鴻海週一守220嗎？",
+      "k": "美空襲伊朗油價漲鴻海守220",
+      "t": "美空襲伊朗油價漲鴻海守220",
       "d": "2027-01-02"
     },
     {
       "id": "rss-e26418aa2306",
-      "k": "美以空襲伊朗台指期夜盤跌509點所長憂台股開年不",
-      "t": "美以空襲伊朗！台指期夜盤跌509點 「所長」憂台股開年不利",
+      "k": "美以空襲伊朗台指期跌509點",
+      "t": "美以空襲伊朗台指期跌509點",
       "d": "2027-01-02"
     },
     {
       "id": "rss-ptt-4793d5d6c462",
-      "k": "AI大監管時代來臨美民主黨即將接掌國會",
-      "t": "AI大監管時代來臨！美民主黨即將接掌國會",
+      "k": "美民主黨執政AI將受嚴管",
+      "t": "美民主黨執政AI將受嚴管",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-beb0837642cb",
+      "k": "美國和以色列向伊朗發動新一輪空襲國際油價走勢再添",
+      "t": "美國和以色列向伊朗發動新一輪空襲 國際油價走勢再添變數",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-09bd3fce9f5b",
+      "k": "美以再度聯手空襲伊朗境外原油上漲逾6",
+      "t": "美以再度聯手空襲伊朗 境外原油上漲逾6%",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-9d22f9e8caa8",
+      "k": "伊朗空襲最新賈利利巴蓋里傳喪生穆吉塔巴仍未確認油",
+      "t": "伊朗空襲最新：賈利利、巴蓋里傳喪生，穆吉塔巴仍未確認，油價會衝破100嗎？",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-fe8eaa82c216",
+      "k": "AI沒搶光飯碗美報告揭資料中心搶電工最快2029",
+      "t": "AI沒搶光飯碗！美報告揭資料中心搶電工 最快2029年有人年薪破3200萬",
       "d": "2027-01-02"
     },
     {
