@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 20:03",
+  "updated_at": "2027-01-02 20:48",
   "range": {
     "start": "2026/12/29",
     "end": "2027/01/02"
@@ -14,6 +14,61 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-ptt-31a1ae70ae6b",
+      "date": "2027-01-02",
+      "time": "19:54",
+      "added_at": "2027-01-02 20:48",
+      "title": "台股恐血洗千點專家分析",
+      "summary": "台股下周恐血洗千點！專家曝兇手不只美伊開戰 台指期夜盤早有凶兆",
+      "rationale": "專家推測市場下跌，無具體產業事實，屬市場情緒推測",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "中時新聞網",
+      "url": "https://www.chinatimes.com/realtimenews/20270102002068-260410",
+      "ptt_push": "14",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "懸疑推測，無實質產業衝擊"
+    },
+    {
+      "id": "rss-ptt-232ff8440af8",
+      "date": "2027-01-02",
+      "time": "20:16",
+      "added_at": "2027-01-02 20:48",
+      "title": "直得進軍SpaceX光通訊供應鏈",
+      "summary": "微型線性滑軌領導大廠直得（1597）布局太空科技傳出好消息，公司表示，最新開發的光通訊對位系統，今年元月起開始出貨給歐系光學主動式對位設備大廠，初期每月供貨量達三位數，正式打入SpaceX供應鏈。. 另外，直得運用自主關節技術開發的衛星光通訊用高精度Gimbal（指向雲台），工程",
+      "rationale": "打入SpaceX供應鏈，具體訂單與技術突破，利多AI與太空相關供應鏈，未經證實。",
+      "category": "財報與資金流",
+      "score": 1.0,
+      "companies": [],
+      "source": "PTT股票板",
+      "url": "https://www.cmoney.tw/r/2/fl9uqh",
+      "ptt_push": "6",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "實際進入SpaceX供應鏈"
+    },
+    {
+      "id": "rss-ba320024c83f",
+      "date": "2027-01-02",
+      "time": "07:56",
+      "added_at": "2027-01-02 20:47",
+      "title": "美光擴廠砸2500億美元",
+      "summary": "美光砸2500億美元在美擴廠 執行長估創造逾9萬個就業機會 商傳媒",
+      "rationale": "美光為記憶體大廠，擴廠影響AI供應鏈記憶體需求，具實質影響，未經證實。",
+      "category": "財報與資金流",
+      "score": 0.8,
+      "companies": [
+        "美光"
+      ],
+      "source": "SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxNZmZiMmE3eHZxMVU5d2lhMHg4cmFmb2J3VUlmYk1lS0c1a2M0U29zc3BHYV9fVWR6UTBtY0Q5US1tbnl5ajQ0N0hpVEhVVHVIZkVaQldmN2tPME1rTnZGTnUtTmo0MXpCaG5Pay0tTEljWFkycU9IOE5hMW44NFBGS2dmZXdYTjdtWjA1dU45NndUSDFuUHVsOXp1NXBQU1dsNTVZXzRrYTlQc1ZEMmpVdUg4SUY3OXlmamdNMzNLWDN6V2RzM0YxZFNxcHdydHc3VUd0VXVrLUhuQkFqbmZzUnVWZzZYWTRwWjJZZlBvU1BKYS1PVHJlcXRVM1o0Y1hQYjFLWFk2R09kWjJqbWpleHp4NXRJbzBuTk5pT1dyMkFwNmRURENuRUpaSmUtQWpyUmJueUZieVF2TWFfdUZNNERLcDVLZWk4MUhxLV9LaXJ5eWR0Vnc3MTZaZXNYZFYtcWxkaG11LUxSdmhxRWdzb05OVE5PcU4xeFdlV24wcWxqUQ?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "記憶體擴廠影響AI產業關鍵元件"
+    },
     {
       "id": "rss-b76bd90b450b",
       "date": "2027-01-02",
@@ -384,23 +439,6 @@
       "shadow_reason": "具體應用場景擴張，影響AI技術需求"
     },
     {
-      "id": "rss-43555fab912f",
-      "date": "2027-01-02",
-      "time": "09:30",
-      "added_at": "2027-01-02 09:46",
-      "title": "2027年AI改變徵才 初階師招募減 資深需求穩",
-      "summary": "2027年AI如何改變科技業徵才？ 初階程式設計師招募大減 為何資深人才需求仍穩",
-      "rationale": "人才結構變化屬長期趨勢，無實質產業衝擊或改變",
-      "category": "AI 資料中心建設",
-      "score": 0.0,
-      "companies": [],
-      "source": "AASTOCKS.com",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5U21ybkFRdktNWDA0S19Hb3pUTHBlN3RhdDdDcXZrbm1xd0xXUTRRZU9Tb3Y0NFotQ1k2VHh2VEpMV1JwdWFRTWxpeFRmLUJraHlabzVJSUpGd0VWUVdTZjBvY1o1aV9rcmgzZ3NB?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "僅為人力需求分析，無實質產業影響"
-    },
-    {
       "id": "rss-4fa4a807c8d5",
       "date": "2027-01-02",
       "time": "08:13",
@@ -524,23 +562,6 @@
       "shadow_reason": "未經證實"
     },
     {
-      "id": "rss-98ec1507beaa",
-      "date": "2027-01-02",
-      "time": "00:00",
-      "added_at": "2027-01-02 00:21",
-      "title": "2026 AI超越人類 矽谷101年終回顧",
-      "summary": "2026，AI超過了人類｜矽谷101影片年終回顧｜硅谷101",
-      "rationale": "未經證實的未來預測，無實質產業衝擊",
-      "category": "AI 資料中心建設",
-      "score": 0.0,
-      "companies": [],
-      "source": "BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Nd25tbFAyWkdERVB3V2M2aE1oamdXc2pFVU9NR3NaN3JldVlrRDE4RTNoZmxsZnJmcmxtZ3FlMmtJTXN6NlhTVjU4anZ2Vkx6eURaUlhtb0REeTF6T1dxU1pIdw?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "重複報導"
-    },
-    {
       "id": "rss-5f5a8da598dc",
       "date": "2027-01-01",
       "time": "16:00",
@@ -594,23 +615,6 @@
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "無實質AI供應鏈影響"
-    },
-    {
-      "id": "rss-9cedcb35f8b8",
-      "date": "2027-01-01",
-      "time": "15:47",
-      "added_at": "2027-01-02 10:32",
-      "title": "美國推AI權利法 台裔議員主導",
-      "summary": "影音／重掌美國國會！ 臺裔劉雲平率民主黨眾院黨團 將推AI權利法",
-      "rationale": "AI權利法可能引發出口管制與政策限制，增加供應鏈風險，利空",
-      "category": "重大政治人物與政策",
-      "score": -0.5,
-      "companies": [],
-      "source": "TVBS新聞",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fTjJQV3VQT0tQV2FuamNqRDhzbHd1UHJEQUhQaG5mcTNrZm54Zm1TVXhKaXVpOTc5Y1F6SHhoVEFQVkw2MVRUN3NPdTE2LXc?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "政策可能加劇出口管制壓力"
     },
     {
       "id": "rss-2675b5bad095",
@@ -3727,7 +3731,7 @@
         3588.9
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2027-01-02 19:30（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2027-01-02 20:48（台北時間）。"
     },
     "fx": {
       "value": 33.114,
@@ -3741,7 +3745,7 @@
         33.114
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2027-01-02 19:30（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2027-01-02 20:48（台北時間）。"
     }
   },
   "sectors": [
@@ -3793,7 +3797,7 @@
     "中國AI法草案與國際技術管制對台灣半導體出口的潛在影響。",
     "科技巨頭擴增AI算力與電力協議對台灣供應鏈的長期需求變化。"
   ],
-  "market_updated_at": "2027-01-02 19:30",
+  "market_updated_at": "2027-01-02 20:48",
   "overview_updated_at": "2027-01-02 19:33",
   "morning_report": {
     "date": "2027-01-02",
@@ -3890,7 +3894,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2027-01-02 19:30",
+    "updated_at": "2027-01-02 20:48",
     "date": "2026-12-31",
     "prev_days": 5,
     "history": [
@@ -4378,9 +4382,9 @@
     "verdict": "資金由電子零組件、半導體、電腦週邊流出，轉向金融保險、資訊服務、航運；金融保險成交占比升至 7.43%，較前5日平均增加 2.78 個百分點。",
     "source_label": "證交所類股成交量值（12/31 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2027-01-02 19:30",
+  "sector_rotation_updated_at": "2027-01-02 20:48",
   "tw_turnover_top10": {
-    "updated_at": "2027-01-02 19:30",
+    "updated_at": "2027-01-02 20:48",
     "source_label": "12/31 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4505,7 +4509,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2027-01-02 19:30",
+  "tw_turnover_updated_at": "2027-01-02 20:48",
   "seen_events": [
     {
       "id": "rss-502763c731a5",
@@ -4761,8 +4765,26 @@
     },
     {
       "id": "rss-b76bd90b450b",
-      "k": "2027美股投資市場展望標普500本益比降至17",
-      "t": "2027 美股投資市場展望：標普500本益比降至 17 倍，報酬取決於盈餘能否兌現",
+      "k": "美股本益比降至17倍盈餘兌現關鍵",
+      "t": "美股本益比降至17倍盈餘兌現關鍵",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-ptt-31a1ae70ae6b",
+      "k": "台股下周恐血洗千點專家曝兇手不只美伊開戰台指期夜",
+      "t": "台股下周恐血洗千點！專家曝兇手不只美伊開戰 台指期夜盤早有凶兆",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-ptt-232ff8440af8",
+      "k": "直得發威躍SpaceX鏈光通訊對位系統供貨歐洲大",
+      "t": "直得發威 躍 SpaceX 鏈 光通訊對位系統供貨歐洲大廠",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-ba320024c83f",
+      "k": "美光砸2500億美元在美擴廠執行長估創造逾9萬個",
+      "t": "美光砸2500億美元在美擴廠 執行長估創造逾9萬個就業機會 - 商傳媒",
       "d": "2027-01-02"
     },
     {
