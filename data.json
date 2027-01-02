@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-02 10:36",
+  "updated_at": "2027-01-02 11:18",
   "range": {
     "start": "2026/12/29",
     "end": "2027/01/02"
   },
-  "headline": "全球AI基建擴張與台積電強勢表現，地緣衝擊短期擾動市場",
+  "headline": "AI算力需求強勁，晶片與雲端投資持續擴張，政治風險局部影響市場情緒",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,76 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-2f9e39bdee4e",
+      "date": "2027-01-02",
+      "time": "10:56",
+      "added_at": "2027-01-02 11:18",
+      "title": "美升息壓晶片股轉投AI雲端",
+      "summary": "美核心PCE飆3.4%、1月再升息機率破8成！華爾街棄晶片股改抱AI雲端 小摩揭9300億美元黑洞、台股再戰4萬點",
+      "rationale": "華爾街轉向AI雲端投資，反映資金流向變化，利多AI產業",
+      "category": "統計數據",
+      "score": 0.8,
+      "companies": [],
+      "source": "台灣新聞雲",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ONHcxMlpEa095eTRsVTlDSXNyTzl3LUVCUjRQYkI0ZUlXRUtQa1VoSjN3SUo4S2pwUGkzVG16OXZWb0xPeWZV?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "資金轉向AI雲端，具實質產業影響"
+    },
+    {
+      "id": "rss-0fbc5a0668e0",
+      "date": "2027-01-02",
+      "time": "10:27",
+      "added_at": "2027-01-02 11:18",
+      "title": "台股2026漲34%輝達跌28%",
+      "summary": "2026成績單：台股漲34%、輝達跌28%，現金流驗收留給2027",
+      "rationale": "屬歷史回顧與股價表現，無實際產業衝擊或政策變動",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "輝達"
+      ],
+      "source": "vocus",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoWGZ6NHlPdm52X2dzUzJvaUI4aUZVNHlJd3Q5MVR3ZnB0dE0ybFFDRi1LQVdjdzIxX0VWcGI5VzdDNFZDTE5nZ3B3SVVGaGtOQmtJUnM2djd5R2pMUEHSAWNBVV95cUxOUXVuTlh2cXVFa3gyQUE1d0tNbHdOZzNPYjFZeW9yaGNPNDVxTHIzbHcwM2FqSnBhSjR4ai1WdDItTVpDTHZncEJwQVh5d0w0U1QyLXRDYmJ3YUNfOWNVNmlkTGc?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "僅股價回顧，無實質產業影響"
+    },
+    {
+      "id": "rss-a5eb6a5f02a4",
+      "date": "2027-01-02",
+      "time": "10:05",
+      "added_at": "2027-01-02 11:18",
+      "title": "美科技巨頭擴增AI算力核電採購",
+      "summary": "美五大科技巨頭資本支出估破兆美元 AI算力競逐引爆核電採購潮",
+      "rationale": "資本支出破兆美元，顯示AI算力需求擴張，利多供應鏈",
+      "category": "AI 資料中心建設",
+      "score": 1.0,
+      "companies": [],
+      "source": "LIFE 生活網",
+      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPRnpKcmZDNXpRTGJmMEN1Y1lZaVJISVdRODNrWWItVE8tRE5GeFl1TXY0NjNqRDktRTMySlMxdXI3dHhSaVRJcGlBdGtzeDliaUJ0RkxzV0Y5TU1xZU85ZFdvN3h6WDZvSGRpMFBrNEpZM1pUMWJ1WUhJRGFBak5xUFhDSElEak1RMllkTUhPSHZJTlZCUHUyOEJvUXJRSFNKaFMyckZRTlA2UWdvVlJDeVc2Z3VNMnpsWlo1MGFYVXVZUE9vVDZwdnhadTEyQ0czUTMyOWwyUDdNSk5CbldhWVpFcEo2NjI5ejF5eTBwUURMU2tvZEhzWlpsQ3JhSG1OUkptRFY0LWRHaGZobXZKc0J1TjhVR1NROW9pSHR5aHpPejBwa1JXbnlsbkhaN3h4U2RKaEFtR3FnQ2VqaXpJbXRzYWR4d3k5N3plT2JWYlFGNDBHOTdOaFBzTzVrbFIzZE1xTmxIX0NOSnhkQ190TGJDZUtuTFZUNFNkNnU0dVQ5azBhSFQtRjlTdHFoeXc?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "重大資本支出反映實質需求擴張"
+    },
+    {
+      "id": "rss-4826d6832013",
+      "date": "2027-01-02",
+      "time": "09:25",
+      "added_at": "2027-01-02 11:18",
+      "title": "美以空襲引油價匯率壓力",
+      "summary": "美以重啟對伊朗空襲，KOSPI首個交易日面臨「油價、匯率」雙重壓力",
+      "rationale": "油價與匯率波動影響台股，屬外匯與能源風險，利空供應鏈",
+      "category": "重大政治人物與政策",
+      "score": -0.5,
+      "companies": [],
+      "source": "BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9XRV9waVVjQnpYcVJJeVJuQnNKOW9ybk5ldHlZa0ZsOWVseExYMF9yUDBRLTcxMGh0cUJLRGVFblNwSlRfLUhia1p3aUptdFVLZ1FaN2JIdUxzUzBXdWdyWDJOM1BBV0pfenkxME94Wmwzd2YwNi1ONmZR?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "外匯與能源風險影響AI供應鏈成本"
+    },
     {
       "id": "rss-bee473b2a9f0",
       "date": "2027-01-02",
@@ -133,23 +203,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "地緣衝突影響全球供應鏈與投資情緒"
-    },
-    {
-      "id": "rss-553fede1b33c",
-      "date": "2027-01-02",
-      "time": "09:02",
-      "added_at": "2027-01-02 09:46",
-      "title": "傳川普評估空襲伊朗推升油價 能源ETF避險比對",
-      "summary": "傳川普評估空襲伊朗推升油價 三檔能源ETF避險特性比一比 商傳媒",
-      "rationale": "未經證實，且與AI供應鏈無直接關聯",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "SUN MEDIA",
-      "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxPd2FWRFlKZ3pqS0tLZW0xck1Wd0JXVVRPbWt2TXUwSjFOU2lLMG94anMzMEF2SFZDRF9sSTRtSEI3WU96blk1VE9Fb3ZrMHVpTy1UblREbUdQZV9DTnNWOUlvbmZ0b0dCN0xWaUxEX2hOb00waW0xT3ZDNXY4cUtzdkx4U2g4NE81X0xwT1U3eTVYbXI5bFRaZWdTcm9lTV9CdWdPQjNRdEpYbEJneVNzMURKalhpQ3RnM3NzUEZKQ05MN0pZaFhZYVZKMHk4cEtOVDc1YjVmVy0zV2taYnNhaThCc2Y3Z09SOHdQLTAta0laUmhKSmVaQV8tY3VnYThUT1VNQXkzeGVuYmgtaXlpVEFFM0hMQ190NGpIYWNiNU54ckIzTDFPSndyWFpQNjl3YmhtekMtTjc5YUlCaUNJekg3MkwybHkzejdsUmxLaDhIVWdwdkNEY2VFLTRwSVlXNU1LNVdua2U4WEJfcGFzbGFwX0FYVXU5UGtTX0ZJUF9BdFRaazA0?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "未經證實，與台股或AI無實質關聯"
     },
     {
       "id": "rss-4fa4a807c8d5",
@@ -464,23 +517,6 @@
       "shadow_reason": "重複報導"
     },
     {
-      "id": "rss-03245194346a",
-      "date": "2027-01-01",
-      "time": "10:30",
-      "added_at": "2027-01-02 01:42",
-      "title": "川普擬重啟對伊朗軍事行動 油價2026暴漲5成",
-      "summary": "川普擬重啟對伊朗大規模軍事打擊！油價2026全年暴漲近5成創5年最大漲幅",
-      "rationale": "油價暴漲引發全球供應鏈成本上升，未經證實",
-      "category": "重大政治人物與政策",
-      "score": -0.8,
-      "companies": [],
-      "source": "Newtalk新聞",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PM3JwZmhPR1RsMG1DV3h6cVdXcTFyZ3E1SjVEQ2l1QUVMcEJnMkEyLWNTZWozMThaX05kaDB2WmY5RGZFbTdNdzBWWXE2dTdTS3k4UW11V2VuN28?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "與AI產業無實質衝擊"
-    },
-    {
       "id": "rss-c0f090183057",
       "date": "2027-01-01",
       "time": "04:45",
@@ -605,42 +641,6 @@
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "與台股AI供應鏈無實質衝擊"
-    },
-    {
-      "id": "rss-bcdea3910c12",
-      "date": "2027-01-01",
-      "time": "13:23",
-      "added_at": "2027-01-02 00:21",
-      "title": "台股市場研究週報無AI實質內容",
-      "summary": "2026.12.28－12.31｜台股市場研究週報",
-      "rationale": "無AI產業或供應鏈實質資訊，僅為市場研究週報",
-      "category": "統計數據",
-      "score": 0.0,
-      "companies": [],
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FNlRCYkxCYVBoMXBSWmhjRnZQSENCUm9yaEY5M2FxT0U1a1otdmVPQ1huRXl0cVFfdXpaSG5xM3pWRFdCOWY5MFdVWXJueXVWVGJsRUp6OW1sR3BZZ2fSAWNBVV95cUxQOTRnMjdXZXNvRVVCTzBib195ZHN5TUU1ZDFMVnJ4Y3pYQ1ZuX1pjOHhRaXlmU2hUc1pSVi1IdlZUZFYxelI4RnhOX1doa0dVYWM3QXJXTmR2ZEpYS3FPWVZSRWs?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "重複報導"
-    },
-    {
-      "id": "rss-596359c157b3",
-      "date": "2027-01-01",
-      "time": "00:03",
-      "added_at": "2027-01-02 00:21",
-      "title": "緯創一季度營收超兩年前全年",
-      "summary": "緯創（3231）一季營收超過兩年前全年，每 100 元為何只留下 1.6 元？｜財報圖解室",
-      "rationale": "營收超越前年全年，顯示供應鏈需求強勁，利多AI相關產業",
-      "category": "財報與資金流",
-      "score": 0.8,
-      "companies": [
-        "緯創"
-      ],
-      "source": "vocus",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jVnRwWTFfQ2JockY2dVF6QklfOTBBbFZ2ZWxwbFZTYXZKWnhoSEg2c2V1SU5Mc3dVbGNqalhnaTgwaUpjVFY5UkZqZXZua3ZMWTl2ZGJnX0dHX3V4enfSAWNBVV95cUxQbHdDUV9kamxvdGJPR2tTbFRaS19KaHJKa3BsMjRVZFR6M1lPZzlxMGd4Sl9Bb21XMXd2MktyVGY3eHlMSUlNcDhlZDIwMGp1eHhWUG1NRWJLd2FEVVUzR1FibVU?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "營收表現強勁，反映AI供應鏈需求上升"
     },
     {
       "id": "rss-45260214d8fa",
@@ -3704,12 +3704,12 @@
   ],
   "stance": {
     "tw": {
-      "label": "利多",
-      "text": "台積電財報與技術優勢強化，外資積極布局，台灣供應鏈受肯定，資金流動正面。"
+      "label": "中性偏多",
+      "text": "台海現狀受質疑帶有負面情緒，但台積電財報表現穩健，資金流動仍偏多"
     },
     "us": {
-      "label": "利多",
-      "text": "AI資料中心需求上升，美光與科技巨頭簽約擴建，銅關稅引發通膨但AI基建仍具成長動能。"
+      "label": "中性偏多",
+      "text": "美科技巨頭擴增AI算力投資，資料中心供電與晶片採購持續，政策風險局部影響"
     }
   },
   "market": {
@@ -3745,54 +3745,54 @@
   "sectors": [
     {
       "name": "輝達",
-      "stance": "分化",
-      "text": "財報遲交與市值蒸發負面影響，但晶片管制法案通過與馬斯克推算力升級提供支撐。"
+      "stance": "偏空",
+      "text": "財報遲交與市值蒸發嚴重，晶片管制法案引發市場擔憂"
     },
     {
       "name": "台積電",
       "stance": "偏多",
-      "text": "營收與製程技術獲市場認可，財報與資金流顯示強勁需求與外資增持。"
+      "text": "營收與製程技術獲肯定，財報表現強勁，資金持續流入"
     },
     {
       "name": "聯發科／博通",
       "stance": "中性",
-      "text": "無直接事件支持或負面訊號，未見明確資金或技術動向。"
+      "text": "無具體事件支持，市場關注度未顯著提升"
     },
     {
       "name": "甲骨文／CoreWeave",
-      "stance": "中性偏多",
-      "text": "AI應用擴張帶動雲端需求，但無具體訂單或財報支持。"
+      "stance": "偏多",
+      "text": "AI資料中心擴張推升雲端需求，相關服務受惠"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "全球AI資料中心建設加速，台積電與美光需求明確，資金持續流入。"
+      "text": "AI算力需求與晶片投資持續，資金流向明確"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性",
-      "text": "無具體事件反映資金流向，市場關注仍集中於大型科技股。"
+      "text": "無具體資金動向或財報支持，表現未顯著變化"
     },
     {
       "name": "資安基金／ETF",
       "stance": "中性",
-      "text": "無相關事件提及資安需求變化，未見明顯資金動向。"
+      "text": "無直接相關事件，未見資金明顯流入或流出"
     },
     {
       "name": "高股息基金／ETF",
-      "stance": "中性偏空",
-      "text": "能源股漲勢強於科技股，反映避險需求，但非高股息基金主因。"
+      "stance": "中性",
+      "text": "無相關財報或政策影響，市場反應有限"
     }
   ],
   "watchlist": [
-    "台積電製程技術優勢持續獲市場認可，資金流入穩定。",
-    "AI資料中心訂單擴張，美光與科技巨頭供電協議具備可持續性。",
-    "美以空襲伊朗引發油價波動，需觀察對能源與航運鏈影響。",
-    "輝達財報與市值動能受制於融資壓力與晶片管制，需持續追蹤。",
-    "中美AI競爭升溫，華為晶片市占率逼近輝達，反映技術替代風險。"
+    "輝達財報遲交與市值蒸發持續影響市場信心，需觀察後續修正幅度",
+    "AI資料中心供電協議簽約顯示長期需求穩健，可關注電力成本變化",
+    "台積電製程技術優勢強化，客戶回購與訂單動態值得追蹤",
+    "美以空襲引發油價波動，對全球供應鏈成本有短期影響",
+    "華為AI晶片市占率逼近輝達，反映國際競爭格局變化"
   ],
   "market_updated_at": "2027-01-02 10:36",
-  "overview_updated_at": "2027-01-02 09:52",
+  "overview_updated_at": "2027-01-02 11:23",
   "morning_report": {
     "date": "2027-01-02",
     "updated_at": "2027-01-02 07:46",
@@ -4615,14 +4615,38 @@
     },
     {
       "id": "rss-bee473b2a9f0",
-      "k": "大摩AI晶片融資規模2027年看增135至350",
-      "t": "大摩：AI晶片融資規模2027年看增135%至3500億美元！高盛估超越資料中心融資",
+      "k": "AI晶片融資2027年增至3500億美元",
+      "t": "AI晶片融資2027年增至3500億美元",
       "d": "2027-01-02"
     },
     {
       "id": "rss-7f0c1a7ecc0b",
-      "k": "死結三矽盾變靶心當晶片鎖上歷史台海還能維持現狀嗎",
-      "t": "死結三｜矽盾變靶心：當晶片鎖上歷史，台海還能維持現狀嗎？",
+      "k": "矽盾成晶片靶心台海現狀受質疑",
+      "t": "矽盾成晶片靶心 台海現狀受質疑",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-2f9e39bdee4e",
+      "k": "美核心PCE飆341月再升息機率破8成華爾街棄晶",
+      "t": "美核心PCE飆3.4%、1月再升息機率破8成！華爾街棄晶片股改抱AI雲端 小摩揭9300億美元黑洞、台股再戰4萬點",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-0fbc5a0668e0",
+      "k": "2026成績單台股漲34輝達跌28現金流驗收留給",
+      "t": "2026成績單：台股漲34%、輝達跌28%，現金流驗收留給2027",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-a5eb6a5f02a4",
+      "k": "美五大科技巨頭資本支出估破兆美元AI算力競逐引爆",
+      "t": "美五大科技巨頭資本支出估破兆美元 AI算力競逐引爆核電採購潮",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-4826d6832013",
+      "k": "美以重啟對伊朗空襲KOSPI首個交易日面臨油價匯",
+      "t": "美以重啟對伊朗空襲，KOSPI首個交易日面臨「油價、匯率」雙重壓力",
       "d": "2027-01-02"
     },
     {
@@ -5185,8 +5209,8 @@
     },
     {
       "id": "rss-9cedcb35f8b8",
-      "k": "影音重掌美國國會臺裔劉雲平率民主黨眾院黨團將推A",
-      "t": "影音／重掌美國國會！ 臺裔劉雲平率民主黨眾院黨團 將推AI權利法",
+      "k": "美國推AI權利法台裔議員主導",
+      "t": "美國推AI權利法 台裔議員主導",
       "d": "2027-01-01"
     },
     {
