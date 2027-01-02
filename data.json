@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 20:48",
+  "updated_at": "2027-01-02 21:35",
   "range": {
     "start": "2026/12/29",
     "end": "2027/01/02"
@@ -15,22 +15,21 @@
   },
   "events": [
     {
-      "id": "rss-ptt-31a1ae70ae6b",
+      "id": "rss-42d08698fd92",
       "date": "2027-01-02",
-      "time": "19:54",
-      "added_at": "2027-01-02 20:48",
-      "title": "台股恐血洗千點專家分析",
-      "summary": "台股下周恐血洗千點！專家曝兇手不只美伊開戰 台指期夜盤早有凶兆",
-      "rationale": "專家推測市場下跌，無具體產業事實，屬市場情緒推測",
+      "time": "20:47",
+      "added_at": "2027-01-02 21:33",
+      "title": "美以空襲伊朗 中油油價凍漲",
+      "summary": "TWA00 加權指數- 美以空襲伊朗，中油宣布油價凍漲！ - 股市爆料同學會",
+      "rationale": "與AI產業無實質關聯，中性事件，未經證實。",
       "category": "重大政治人物與政策",
       "score": 0.0,
       "companies": [],
-      "source": "中時新聞網",
-      "url": "https://www.chinatimes.com/realtimenews/20270102002068-260410",
-      "ptt_push": "14",
+      "source": "CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1ZFBVbnVfOXcwLXBDUkNsRllKNTQ0c3lpSmp2MEpLVG5kd25VSkJkRHNrNk9NY2lZLVBBX3BONW9OSm9vWk5BX21MZkNwXzIwWThuSHZpZWQ?oc=5",
       "judged_by": "model",
       "shadow_keep": false,
-      "shadow_reason": "懸疑推測，無實質產業衝擊"
+      "shadow_reason": "與台股AI供應鏈無實質影響"
     },
     {
       "id": "rss-ptt-232ff8440af8",
@@ -51,23 +50,22 @@
       "shadow_reason": "實際進入SpaceX供應鏈"
     },
     {
-      "id": "rss-ba320024c83f",
+      "id": "rss-ptt-31a1ae70ae6b",
       "date": "2027-01-02",
-      "time": "07:56",
-      "added_at": "2027-01-02 20:47",
-      "title": "美光擴廠砸2500億美元",
-      "summary": "美光砸2500億美元在美擴廠 執行長估創造逾9萬個就業機會 商傳媒",
-      "rationale": "美光為記憶體大廠，擴廠影響AI供應鏈記憶體需求，具實質影響，未經證實。",
-      "category": "財報與資金流",
-      "score": 0.8,
-      "companies": [
-        "美光"
-      ],
-      "source": "SUN MEDIA",
-      "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxNZmZiMmE3eHZxMVU5d2lhMHg4cmFmb2J3VUlmYk1lS0c1a2M0U29zc3BHYV9fVWR6UTBtY0Q5US1tbnl5ajQ0N0hpVEhVVHVIZkVaQldmN2tPME1rTnZGTnUtTmo0MXpCaG5Pay0tTEljWFkycU9IOE5hMW44NFBGS2dmZXdYTjdtWjA1dU45NndUSDFuUHVsOXp1NXBQU1dsNTVZXzRrYTlQc1ZEMmpVdUg4SUY3OXlmamdNMzNLWDN6V2RzM0YxZFNxcHdydHc3VUd0VXVrLUhuQkFqbmZzUnVWZzZYWTRwWjJZZlBvU1BKYS1PVHJlcXRVM1o0Y1hQYjFLWFk2R09kWjJqbWpleHp4NXRJbzBuTk5pT1dyMkFwNmRURENuRUpaSmUtQWpyUmJueUZieVF2TWFfdUZNNERLcDVLZWk4MUhxLV9LaXJ5eWR0Vnc3MTZaZXNYZFYtcWxkaG11LUxSdmhxRWdzb05OVE5PcU4xeFdlV24wcWxqUQ?oc=5",
+      "time": "19:54",
+      "added_at": "2027-01-02 20:48",
+      "title": "台股恐血洗千點專家分析",
+      "summary": "台股下周恐血洗千點！專家曝兇手不只美伊開戰 台指期夜盤早有凶兆",
+      "rationale": "專家推測市場下跌，無具體產業事實，屬市場情緒推測",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "中時新聞網",
+      "url": "https://www.chinatimes.com/realtimenews/20270102002068-260410",
+      "ptt_push": "14",
       "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "記憶體擴廠影響AI產業關鍵元件"
+      "shadow_keep": false,
+      "shadow_reason": "懸疑推測，無實質產業衝擊"
     },
     {
       "id": "rss-b76bd90b450b",
@@ -4771,20 +4769,26 @@
     },
     {
       "id": "rss-ptt-31a1ae70ae6b",
-      "k": "台股下周恐血洗千點專家曝兇手不只美伊開戰台指期夜",
-      "t": "台股下周恐血洗千點！專家曝兇手不只美伊開戰 台指期夜盤早有凶兆",
+      "k": "台股恐血洗千點專家分析",
+      "t": "台股恐血洗千點專家分析",
       "d": "2027-01-02"
     },
     {
       "id": "rss-ptt-232ff8440af8",
-      "k": "直得發威躍SpaceX鏈光通訊對位系統供貨歐洲大",
-      "t": "直得發威 躍 SpaceX 鏈 光通訊對位系統供貨歐洲大廠",
+      "k": "直得進軍SpaceX光通訊供應鏈",
+      "t": "直得進軍SpaceX光通訊供應鏈",
       "d": "2027-01-02"
     },
     {
       "id": "rss-ba320024c83f",
       "k": "美光砸2500億美元在美擴廠執行長估創造逾9萬個",
       "t": "美光砸2500億美元在美擴廠 執行長估創造逾9萬個就業機會 - 商傳媒",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-42d08698fd92",
+      "k": "TWA00加權指數美以空襲伊朗中油宣布油價凍漲股",
+      "t": "TWA00 加權指數- 美以空襲伊朗，中油宣布油價凍漲！ - 股市爆料同學會",
       "d": "2027-01-02"
     },
     {
