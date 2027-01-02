@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-02 13:40",
+  "updated_at": "2027-01-02 14:19",
   "range": {
     "start": "2026/12/29",
     "end": "2027/01/02"
   },
-  "headline": "美以空襲伊朗引油價上漲，AI政策與算力需求強化半導體景氣",
+  "headline": "AI算力需求強勁，但政治管制與財報風險影響市場情緒",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -15,21 +15,22 @@
   },
   "events": [
     {
-      "id": "rss-beb0837642cb",
+      "id": "rss-ptt-a3e9e6dc6d4e",
       "date": "2027-01-02",
-      "time": "11:25",
-      "added_at": "2027-01-02 13:40",
-      "title": "美國和以色列向伊朗發動新一輪空襲 國際油價走勢再添變數",
-      "summary": "美國和以色列向伊朗發動新一輪空襲 國際油價走勢再添變數",
-      "rationale": "空襲事件引發油價波動，但未觸及AI產業實際供應鏈或技術發展",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
+      "time": "13:52",
+      "added_at": "2027-01-02 14:19",
+      "title": "中國股市重挫 台日韓強勁上漲",
+      "summary": "儘管中國積極發展人工智慧（AI），試圖躋身全球科技強權，但回顧2026一年中國股市表現，卻在全球主要市場中敬陪末座。上海綜合指數全年下跌9.02%、香港恒生科技指數更重挫36.03%。. 即使北京當局在第四季，透過國家資金大舉買進",
+      "rationale": "中國股市重挫反映市場不穩，對台股AI供應鏈構成負面情緒衝擊，未經證實",
+      "category": "財報與資金流",
+      "score": -0.8,
       "companies": [],
-      "source": "財訊",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fWDV2N2dZTVRUY3pKR2tlRi1nc29SbXNCMXMtX2NxVFJzZ0ZPT0RqMURKYy1taU5xZE1TcHN5bURRYlFHSjBvTGtiTmdvOGVzN3E2YU5WakduVHFTX3lCTmRKbUZDNnRsdUktSnhhQ0VKOW1oYlNWWWFLUQ?oc=5",
+      "source": "PTT股票板",
+      "url": "https://www.pttweb.cc/bbs/Stock/M.1798869148.A.CF9",
+      "ptt_push": "4",
       "judged_by": "model",
       "shadow_keep": false,
-      "shadow_reason": "無實質對AI產業衝擊"
+      "shadow_reason": "重複報導"
     },
     {
       "id": "rss-09bd3fce9f5b",
@@ -46,21 +47,21 @@
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOHlXZXVoRUFjUTVKb1pZeFEtNFdUa1J5QTRHNi1JdnMyT3NmV2l6ck9ISzZEczFSX3UzUGFocGYyUkhUa1FFU0NQQnJuTEdBX3Bjd3ZZU3FzakpJdlhtc3drcldlaGhUQ3dzMlFidktEd2VEQnZqblFpZkw2RUhLZ1VwbVE2b3M?oc=5"
     },
     {
-      "id": "rss-9d22f9e8caa8",
+      "id": "rss-beb0837642cb",
       "date": "2027-01-02",
-      "time": "12:46",
+      "time": "11:25",
       "added_at": "2027-01-02 13:40",
-      "title": "伊朗空襲油價或衝破100",
-      "summary": "伊朗空襲最新：賈利利、巴蓋里傳喪生，穆吉塔巴仍未確認，油價會衝破100嗎？",
-      "rationale": "油價變動屬外匯與能源議題，與AI產業無直接實質衝擊，未經證實。",
+      "title": "美國和以色列向伊朗發動新一輪空襲 國際油價走勢再添變數",
+      "summary": "美國和以色列向伊朗發動新一輪空襲 國際油價走勢再添變數",
+      "rationale": "空襲事件引發油價波動，但未觸及AI產業實際供應鏈或技術發展",
       "category": "重大政治人物與政策",
       "score": 0.0,
       "companies": [],
-      "source": "vocus",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JRmR4emdoUDVJYU1wTVlBYV9BcU5SR3owb0RfS1J2TC1BZkJzZmV6VTcwYXZaY0xsT0pRVHNJQzNCUnhWSWZ4Y2xkTGFtbndid081M2hFcFFoNVRsQlHSAWNBVV95cUxQUXZLVWZSaHd1RmJVc19wX2dlZmVpTWRBaWpHLW11bVJJU3VkWG1VdTM4T05ZQzlXYmZUR2h1dHJrWGZGYlVZTkJ2Ujl4NVVfbHVHeXNiMmVVN2xUY0c1c2xyYmM?oc=5",
+      "source": "財訊",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fWDV2N2dZTVRUY3pKR2tlRi1nc29SbXNCMXMtX2NxVFJzZ0ZPT0RqMURKYy1taU5xZE1TcHN5bURRYlFHSjBvTGtiTmdvOGVzN3E2YU5WakduVHFTX3lCTmRKbUZDNnRsdUktSnhhQ0VKOW1oYlNWWWFLUQ?oc=5",
       "judged_by": "model",
       "shadow_keep": false,
-      "shadow_reason": "油價漲跌與AI供應鏈無實質關聯"
+      "shadow_reason": "無實質對AI產業衝擊"
     },
     {
       "id": "rss-fe8eaa82c216",
@@ -3705,11 +3706,11 @@
   "stance": {
     "tw": {
       "label": "中性偏多",
-      "text": "台積電製程技術優勢與資金流穩定，AI晶片需求持續，台灣供應鏈受肯定"
+      "text": "台積電財報表現穩健，台灣供應鏈受關注，但台海議題與政策風險仍存，整體趨勢中性偏多"
     },
     "us": {
-      "label": "中性偏多",
-      "text": "AI算力擴張與資料中心投資增加，科技巨頭推動晶片需求，雖有管制法案但整體趨勢向上"
+      "label": "利空",
+      "text": "美國AI法案管制與晶片法案通過引發科技巨頭反彈，輝達財報惡化與市場信心受挫，利空明顯"
     }
   },
   "market": {
@@ -3745,54 +3746,54 @@
   "sectors": [
     {
       "name": "輝達",
-      "stance": "分化",
-      "text": "晶片管制與財報問題拖累，但算力需求與市場預期強，短期受壓"
+      "stance": "偏空",
+      "text": "財報遲交與市值蒸發嚴重，雖有升級計畫，但市場信心受創"
     },
     {
       "name": "台積電",
       "stance": "偏多",
-      "text": "製程技術優勢與資金流穩定，AI需求持續強化"
+      "text": "財報表現穩健，多種製程技術具備競爭力，受資金流支持"
     },
     {
       "name": "聯發科／博通",
-      "stance": "中性偏多",
-      "text": "AI晶片需求成長，但市場關注度較低，未見直接動能"
+      "stance": "中性",
+      "text": "無直接事件，未見資金或政策明確影響，資訊有限"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "偏多",
-      "text": "AI雲端與資料中心擴張，推動基礎設施需求"
+      "text": "AI雲端需求上升，資料中心擴建與算力需求持續強勁"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "AI算力與晶片需求強勁，台灣科技產業受惠"
+      "text": "AI資料中心建設加速，晶片與融資需求持續成長"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性",
-      "text": "缺乏明確事件支持，資金流與產業動能有限"
+      "text": "無直接事件，資金流與產業動能未見明顯變化"
     },
     {
       "name": "資安基金／ETF",
       "stance": "中性",
-      "text": "無直接事件觸發，與AI或地緣無明顯關聯"
+      "text": "無相關事件，未見資安議題或政策動向影響"
     },
     {
       "name": "高股息基金／ETF",
-      "stance": "中性偏空",
-      "text": "AI投資潮下資金流向高成長，高股息受擠出"
+      "stance": "中性偏多",
+      "text": "晶片股轉投AI雲端，部分高股息標的受資金重視"
     }
   ],
   "watchlist": [
-    "美以空襲伊朗引油價上漲，影響美債殖利率與科技股資金配置",
-    "AI晶片融資規模擴大至3500億美元，顯示長期需求穩健",
-    "輝達財報與市值蒸發反映市場對晶片管制與營收的擔憂",
-    "台積電多種製程技術受客戶重視，強化長期競爭力",
-    "科技巨頭擴增AI算力與資料中心供電協議，顯示產業擴張動能"
+    "輝達財報惡化持續影響市場情緒，需觀察後續營收與訂單表現",
+    "AI資料中心電力需求擴張，2027年融資規模將達3500億美元",
+    "台積電製程技術優勢強化，客戶回購與股價吸引力提升",
+    "美國AI法案通過引發科技公司反彈，政策風險仍待觀察",
+    "全球AI晶片競爭加劇，華為市占率逼近輝達，技術對峙趨熱"
   ],
   "market_updated_at": "2027-01-02 13:40",
-  "overview_updated_at": "2027-01-02 13:00",
+  "overview_updated_at": "2027-01-02 14:22",
   "morning_report": {
     "date": "2027-01-02",
     "updated_at": "2027-01-02 07:46",
@@ -4699,8 +4700,14 @@
     },
     {
       "id": "rss-fe8eaa82c216",
-      "k": "AI沒搶光飯碗美報告揭資料中心搶電工最快2029",
-      "t": "AI沒搶光飯碗！美報告揭資料中心搶電工 最快2029年有人年薪破3200萬",
+      "k": "資料中心搶電工最快2029年年薪破3200萬",
+      "t": "資料中心搶電工 最快2029年年薪破3200萬",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-ptt-a3e9e6dc6d4e",
+      "k": "國家砸5兆救市失效對比台日韓強勁上漲2",
+      "t": "國家砸5兆救市失效！對比台日韓強勁上漲2",
       "d": "2027-01-02"
     },
     {
