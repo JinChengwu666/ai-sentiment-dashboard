@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 17:02",
+  "updated_at": "2027-01-02 17:40",
   "range": {
     "start": "2026/12/29",
     "end": "2027/01/02"
@@ -27,23 +27,6 @@
       "companies": [],
       "source": "經濟日報",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wbC13VHN1VnRybDhnc2pTUFM2bTFFVlZZTnYxUEZuakhRUHh1RGd3azlHcHJ1NGpfN0YxVTFJTkVuekxfNERfd2NsRllEM2NHYnBBUF9HTWtCZ9IBX0FVX3lxTE1rYnVoODVzMW9LVFZrT2ZxTHBlSl9TcUtoV2RnZ0F1WE1SSzQ0NWFDTU9oR0lHcnhOODVIeWpvUEphLWZXRENMS2p4dHpRa1pUVHZmTWFpTVlub2hDWTY0?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "重複報導"
-    },
-    {
-      "id": "rss-a55df13928e9",
-      "date": "2027-01-02",
-      "time": "15:27",
-      "added_at": "2027-01-02 17:02",
-      "title": "伊朗封鎖油碼頭 油價飆近8%",
-      "summary": "中東能源運輸拉警報！伊朗革命衛隊封鎖石油碼頭 油價飆近8%",
-      "rationale": "與AI產業無直接關聯，未經證實",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "TVBS新聞",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1TbkN0bDVMOUZmMjVBaU1tUkZaSWhsSVpQejFGaXFJa0ZzNy1jQ3pSZUhmLUJnRTVwX0tCTkppdWtsc1loWmM4bFJpdGxLOEE?oc=5",
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "重複報導"
@@ -539,6 +522,25 @@
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "重複報導"
+    },
+    {
+      "id": "rss-e88882126f86",
+      "date": "2027-01-01",
+      "time": "14:17",
+      "added_at": "2027-01-02 17:39",
+      "title": "台股1/4開紅盤！鴻海2個月「近去年整季」，這週看4天",
+      "summary": "台股1/4開紅盤！鴻海2個月「近去年整季」，這週看4天",
+      "rationale": "台股紅盤反映市場情緒，鴻海表現受關注，但無具體AI供應鏈影響事實",
+      "category": "財報與資金流",
+      "score": 0.1,
+      "companies": [
+        "鴻海"
+      ],
+      "source": "TEEPR 亮新聞",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRFptT0o0LUc1dzVGVEpnbzlmbFBxOHVyV3VheC1DMVJFQ29ybGc4NjgtR0ZLRkMzOXd2UHZpak55QTJHSkFEbnVwa18ybVlWLW5vb2dUX25PbG5PYW03cGVfRS1SQzMzWWxtSzVZNUNBekhENnRQLUk4cWRSclVxSjFIcEZUMXFINGc?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "無實質AI供應鏈影響"
     },
     {
       "id": "rss-9cedcb35f8b8",
@@ -4748,8 +4750,8 @@
     },
     {
       "id": "rss-fb65fb6c195d",
-      "k": "美國再打伊朗分析師政治因素影響有限股市關鍵仍在A",
-      "t": "美國再打伊朗 分析師：政治因素影響有限 股市關鍵仍在AI",
+      "k": "美國打伊朗政治影響有限股市重心轉AI",
+      "t": "美國打伊朗 政治影響有限 股市重心轉AI",
       "d": "2027-01-02"
     },
     {
@@ -5326,6 +5328,12 @@
       "id": "rss-da28070ee638",
       "k": "美空襲伊朗油價飆美債創高比特幣挫",
       "t": "美空襲伊朗油價飆美債創高比特幣挫",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-e88882126f86",
+      "k": "台股14開紅盤鴻海2個月近去年整季這週看4天",
+      "t": "台股1/4開紅盤！鴻海2個月「近去年整季」，這週看4天",
       "d": "2027-01-01"
     },
     {
