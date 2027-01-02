@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 15:26",
+  "updated_at": "2027-01-02 16:17",
   "range": {
     "start": "2026/12/29",
     "end": "2027/01/02"
@@ -14,6 +14,76 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-0d19a80f20a4",
+      "date": "2027-01-02",
+      "time": "15:37",
+      "added_at": "2027-01-02 16:17",
+      "title": "摩根士丹利估AI晶片融資增135% 聯電推矽光子平台",
+      "summary": "摩根士丹利估AI晶片融資大增135%，聯電推12吋矽光子平台-財經焦點情報站",
+      "rationale": "AI晶片融資大增反映產業資金擴張，聯電技術進步具實質供應鏈影響",
+      "category": "財報與資金流",
+      "score": 1.1,
+      "companies": [
+        "聯電"
+      ],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTHVZWl9GWXRwNXZzZjdMd09TVWtseDlEVkpKeFo1akVKTE9ERkk5ZHkwUTRNNDROMjBIanVhYUtEbkMwZ21jYW9NMS1FVUhYakpYVmF5aUp0TzZrUVdXT0VvcDFfQzFFNFoxVzQ2cC1laGhUVHF6bDJ3c19KRGFXRXln?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "融資擴大與技術平台具實質產業衝擊"
+    },
+    {
+      "id": "rss-b28b9ead5f63",
+      "date": "2027-01-02",
+      "time": "14:56",
+      "added_at": "2027-01-02 16:17",
+      "title": "AI晶片融資擴大 大摩估增135%",
+      "summary": "AI晶片融資規模擴大 大摩：今年看增135%！",
+      "rationale": "與新聞1內容重複，無新事實",
+      "category": "財報與資金流",
+      "score": 1.1,
+      "companies": [],
+      "source": "LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zSHpsTzhZTWE5WnpRcmtUVHhvS1J3b0Z4Mkk1R3ZVTHh6QVJBdi1ZWG9JSmtyVGd0R24wVWctcnNtcnkybl9zZmw3bm5Oa3JMaDdnd0U0LS1tcGtoclJySGhTeDhkZ1FnVVlQeFFoRlFwbi1Q?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "重複報導"
+    },
+    {
+      "id": "rss-5ddba5c7cfa9",
+      "date": "2027-01-02",
+      "time": "15:05",
+      "added_at": "2027-01-02 16:17",
+      "title": "美民眾不信任科技巨頭 2027迎監管風暴",
+      "summary": "近六成美民眾不信任科技巨頭 AI 產業 2027 年迎公關與監管風暴",
+      "rationale": "民眾不信任屬社會觀感，無直接產業或供應鏈實質衝擊",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxPN3Bzc3ZGWXBFSDJUTDZSejdpd1ZQLWJUMnE2YmwySjhyXy1EWWZrOEpkQzhqaEg5TG0zSVdGS202WkhBOXVnQjVKcTVXaFN4SVlOOWhzSTRTY2hoenlsODY2MVB1Qll0eXNqaW43R1NBVnFWaXg2dFNCMDQ2OGg5OXN1Q2t5QklVUXVaejhXSGxpeVQ4MjdyM3BYUFpPNGctZmQya3QxdkhDOFIxRm1BN2RaS2VlYXBZdVo1NVYtUDFVUXhWTThPVGEtazl0NTZfNkR3T3d0OE56SDRucDNSMkJhcElWV0EzUWxhMk5yOGF3VnQ0bGZOTlNmYnlDaFFmd0VtMzljelZaQVV5QWlyZjB6UURKSDdiSmpTTDhWTjhuMHFKRHJMd01TVXhzN2hvQ0NvR1U4amFEVTlNcEVjazZSV3U1OGJ0Y1RxWmhaX0hodEYzZGlKRE5QbDBQdDN1bGZZckxqYlRVd0ZfaGhyWDhYRWVPT0NuZHlESUN5a3pRUk9XYUFiSA?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "懸疑推測無實質產業影響"
+    },
+    {
+      "id": "rss-e3213ad28fe0",
+      "date": "2027-01-02",
+      "time": "15:09",
+      "added_at": "2027-01-02 16:17",
+      "title": "中國公布AI法草案 納管關鍵AI與生成內容",
+      "summary": "中國公布《人工智能法》草案，AI代理行為、生成內容權益及關鍵AI納管",
+      "rationale": "中國納管AI生成內容與代理行為，可能加劇出口管制與商業風險",
+      "category": "重大政治人物與政策",
+      "score": -0.9,
+      "companies": [],
+      "source": "LPComment 科技生活雜談",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQM1ljeE9nQVgtRzIxT3NTamotUkhQRFAzLThOd3ZORm5rVDByeFZQcmE0azkxMGlpUDJNdTQyTlNMUlNyZkhfMkRtd0c2Z1ZoOUFQdm80UnA5WmthVDRhQkJ2bnJ1Zmdvd3RWdmx3b2hHS3pha0V3eHhkclVIT1BLZ2hnRDdaNWdRZnc?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "政策納管影響AI供應鏈國際規範"
+    },
     {
       "id": "rss-ptt-ee3ab0c9df8d",
       "date": "2027-01-02",
@@ -35,23 +105,6 @@
       "shadow_reason": "影響AI半導體供應鏈"
     },
     {
-      "id": "rss-e309c8e475b9",
-      "date": "2027-01-02",
-      "time": "14:47",
-      "added_at": "2027-01-02 15:26",
-      "title": "川普空襲伊朗油價反彈航運成本上升",
-      "summary": "川普再度空襲伊朗！油價應聲反彈 航空、貨櫃航運成本添變數",
-      "rationale": "與AI供應鏈無實質關聯，未經證實",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04ODNOZXE3U085RG1obWFBQWZ4cWdwemNsZHU2dnlOS3VPVnB1dmtUYk5Oc194WjJLcS10WUJMdVVxbXlhaEVBY0M1MkpnaDFibEFTV0FwaXR0QdIBX0FVX3lxTE1rNmllWGJEVVFoaTZhQmZ0YkgzazFUVUJzZWtUMFJpLWFFbDVQRmV1NzVHMm92X1R5OUl3OGk3cEs5Wk91SWotMnJVZUJuMkFRVTVmNW5nTGt5bTF5bmJ3?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "重複報導"
-    },
-    {
       "id": "rss-ptt-a3e9e6dc6d4e",
       "date": "2027-01-02",
       "time": "13:52",
@@ -68,23 +121,6 @@
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "重複報導"
-    },
-    {
-      "id": "rss-09bd3fce9f5b",
-      "date": "2027-01-02",
-      "time": "12:20",
-      "added_at": "2027-01-02 13:40",
-      "title": "美以再度聯手空襲伊朗 境外原油上漲逾6%",
-      "summary": "美以再度聯手空襲伊朗 境外原油上漲逾6%",
-      "rationale": "與AI產業無實質衝擊，未經證實",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "PChome Online 新聞",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOHlXZXVoRUFjUTVKb1pZeFEtNFdUa1J5QTRHNi1JdnMyT3NmV2l6ck9ISzZEczFSX3UzUGFocGYyUkhUa1FFU0NQQnJuTEdBX3Bjd3ZZU3FzakpJdlhtc3drcldlaGhUQ3dzMlFidktEd2VEQnZqblFpZkw2RUhLZ1VwbVE2b3M?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "與AI無關"
     },
     {
       "id": "rss-fe8eaa82c216",
@@ -1518,25 +1554,6 @@
       "shadow_reason": "重複報導"
     },
     {
-      "id": "rss-ec067e159bac",
-      "date": "2026-12-31",
-      "time": "21:27",
-      "added_at": "2026-12-31 21:51",
-      "title": "印度加速AI轉型 美光五廠商轉",
-      "summary": "印度半導體與AI轉型加速 美光等五座工廠投入商轉",
-      "rationale": "外資擴產投入AI製程，提升全球供應鏈多元性，利台股相關企業",
-      "category": "財報與資金流",
-      "score": 0.2,
-      "companies": [
-        "美光"
-      ],
-      "source": "蕃新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UYXpWZWtwMFFBa1kwSGp0TXJCN2NCODktLU03T3hua1VBR3VCc01VVzJmV0dMa1ktYnFQQXZ2eE1sR2xzUVMxd3FRUWpONVFVOHc?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "外資擴產影響全球AI供應鏈"
-    },
-    {
       "id": "rss-82b9f1adc4b6",
       "date": "2026-12-31",
       "time": "17:03",
@@ -2653,25 +2670,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "市場資金動向影響台股AI相關股"
-    },
-    {
-      "id": "rss-7c5642952b30",
-      "date": "2026-12-30",
-      "time": "16:49",
-      "added_at": "2026-12-30 17:28",
-      "title": "OpenAI營收落後目標 資本市場領先訊號",
-      "summary": "《OpenAI 營收落後目標》｜2026 年第四季，資本市場收到了什麼領先訊號？",
-      "rationale": "營收落後目標反映業務疲弱，未經證實，影響市場信心",
-      "category": "財報與資金流",
-      "score": -0.1,
-      "companies": [
-        "OpenAI"
-      ],
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9reWxzM3M3QnJIWnFBYUhNeXp6dnRPLU04RklrSzhjR1JFbE9rR1MwMUNtOHN2X3YxSDVyYkpCQnFxS3g5Uy1Wcm5sV1c1OVFCWG10ZTFEeHFDZ05uMUHSAWNBVV95cUxQYUgwQ1FtUUhrbFBmRmRscERyN3I1RXR6bkFTVEdyZEhEMFhoWFB3RmhkV0N1cEh1cER0WHMwV0J4bUt1Y0k2aktJUnV2X3JwZi1Zdm5YV1N0MVU3WHlray1FajQ?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "未經證實，僅為市場推測"
     },
     {
       "id": "rss-fc5797ec7359",
@@ -4717,14 +4715,38 @@
     },
     {
       "id": "rss-ptt-ee3ab0c9df8d",
-      "k": "美國晶片管制新法12生效禁輝達高階晶片控算力中國",
-      "t": "美國晶片管制新法1/2生效！禁輝達高階晶片、控算力！中國如何救急？",
+      "k": "美國禁輸輝達高階晶片控中國算力",
+      "t": "美國禁輸輝達高階晶片控中國算力",
       "d": "2027-01-02"
     },
     {
       "id": "rss-e309c8e475b9",
       "k": "川普再度空襲伊朗油價應聲反彈航空貨櫃航運成本添變",
       "t": "川普再度空襲伊朗！油價應聲反彈 航空、貨櫃航運成本添變數",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-0d19a80f20a4",
+      "k": "摩根士丹利估AI晶片融資大增135聯電推12吋矽",
+      "t": "摩根士丹利估AI晶片融資大增135%，聯電推12吋矽光子平台-財經焦點情報站",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-b28b9ead5f63",
+      "k": "AI晶片融資規模擴大大摩今年看增135",
+      "t": "AI晶片融資規模擴大 大摩：今年看增135%！",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-5ddba5c7cfa9",
+      "k": "近六成美民眾不信任科技巨頭AI產業2027年迎公",
+      "t": "近六成美民眾不信任科技巨頭 AI 產業 2027 年迎公關與監管風暴",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-e3213ad28fe0",
+      "k": "中國公布人工智能法草案AI代理行為生成內容權益及",
+      "t": "中國公布《人工智能法》草案，AI代理行為、生成內容權益及關鍵AI納管",
       "d": "2027-01-02"
     },
     {
