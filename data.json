@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-02 14:19",
+  "updated_at": "2027-01-02 15:26",
   "range": {
     "start": "2026/12/29",
     "end": "2027/01/02"
   },
-  "headline": "AI算力需求強勁，但政治管制與財報風險影響市場情緒",
+  "headline": "美以空襲伊朗推油價上漲，AI資料中心擴建與晶片管制政策影響市場情緒",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,43 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-ptt-ee3ab0c9df8d",
+      "date": "2027-01-02",
+      "time": "14:36",
+      "added_at": "2027-01-02 15:26",
+      "title": "美國禁輸輝達高階晶片控中國算力",
+      "summary": "美國晶片管制新法1月2日生效，禁止輝達高階AI晶片輸中，並限制中國租借海外AI算力、取得半導體設備。中國企業拆解二手機台、尋求國產替代，能否突破美國技術封鎖？一次解析新法管制措施重點與產業衝擊。. 美國總統川普（",
+      "rationale": "出口管制升級，AI供應鏈受阻，利空",
+      "category": "重大政治人物與政策",
+      "score": -1.5,
+      "companies": [
+        "輝達"
+      ],
+      "source": "PTT股票板",
+      "url": "https://www.pttweb.cc/bbs/Stock/M.1798871782.A.8E6",
+      "ptt_push": "10",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "影響AI半導體供應鏈"
+    },
+    {
+      "id": "rss-e309c8e475b9",
+      "date": "2027-01-02",
+      "time": "14:47",
+      "added_at": "2027-01-02 15:26",
+      "title": "川普空襲伊朗油價反彈航運成本上升",
+      "summary": "川普再度空襲伊朗！油價應聲反彈 航空、貨櫃航運成本添變數",
+      "rationale": "與AI供應鏈無實質關聯，未經證實",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [],
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04ODNOZXE3U085RG1obWFBQWZ4cWdwemNsZHU2dnlOS3VPVnB1dmtUYk5Oc194WjJLcS10WUJMdVVxbXlhaEVBY0M1MkpnaDFibEFTV0FwaXR0QdIBX0FVX3lxTE1rNmllWGJEVVFoaTZhQmZ0YkgzazFUVUJzZWtUMFJpLWFFbDVQRmV1NzVHMm92X1R5OUl3OGk3cEs5Wk91SWotMnJVZUJuMkFRVTVmNW5nTGt5bTF5bmJ3?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "重複報導"
+    },
     {
       "id": "rss-ptt-a3e9e6dc6d4e",
       "date": "2027-01-02",
@@ -39,29 +76,15 @@
       "added_at": "2027-01-02 13:40",
       "title": "美以再度聯手空襲伊朗 境外原油上漲逾6%",
       "summary": "美以再度聯手空襲伊朗 境外原油上漲逾6%",
-      "rationale": "依標題關鍵字規則初評（影響分僅供參考），深度判讀請看來源原文。",
-      "category": "重大政治人物與政策",
-      "score": -0.7,
-      "companies": [],
-      "source": "PChome Online 新聞",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOHlXZXVoRUFjUTVKb1pZeFEtNFdUa1J5QTRHNi1JdnMyT3NmV2l6ck9ISzZEczFSX3UzUGFocGYyUkhUa1FFU0NQQnJuTEdBX3Bjd3ZZU3FzakpJdlhtc3drcldlaGhUQ3dzMlFidktEd2VEQnZqblFpZkw2RUhLZ1VwbVE2b3M?oc=5"
-    },
-    {
-      "id": "rss-beb0837642cb",
-      "date": "2027-01-02",
-      "time": "11:25",
-      "added_at": "2027-01-02 13:40",
-      "title": "美國和以色列向伊朗發動新一輪空襲 國際油價走勢再添變數",
-      "summary": "美國和以色列向伊朗發動新一輪空襲 國際油價走勢再添變數",
-      "rationale": "空襲事件引發油價波動，但未觸及AI產業實際供應鏈或技術發展",
+      "rationale": "與AI產業無實質衝擊，未經證實",
       "category": "重大政治人物與政策",
       "score": 0.0,
       "companies": [],
-      "source": "財訊",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fWDV2N2dZTVRUY3pKR2tlRi1nc29SbXNCMXMtX2NxVFJzZ0ZPT0RqMURKYy1taU5xZE1TcHN5bURRYlFHSjBvTGtiTmdvOGVzN3E2YU5WakduVHFTX3lCTmRKbUZDNnRsdUktSnhhQ0VKOW1oYlNWWWFLUQ?oc=5",
+      "source": "PChome Online 新聞",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOHlXZXVoRUFjUTVKb1pZeFEtNFdUa1J5QTRHNi1JdnMyT3NmV2l6ck9ISzZEczFSX3UzUGFocGYyUkhUa1FFU0NQQnJuTEdBX3Bjd3ZZU3FzakpJdlhtc3drcldlaGhUQ3dzMlFidktEd2VEQnZqblFpZkw2RUhLZ1VwbVE2b3M?oc=5",
       "judged_by": "model",
       "shadow_keep": false,
-      "shadow_reason": "無實質對AI產業衝擊"
+      "shadow_reason": "與AI無關"
     },
     {
       "id": "rss-fe8eaa82c216",
@@ -1717,24 +1740,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "AI電源需求成長"
-    },
-    {
-      "id": "rss-ptt-31d5b1a118af",
-      "date": "2026-12-31",
-      "time": "14:26",
-      "added_at": "2026-12-31 15:42",
-      "title": "2026年封關台股大漲9872點",
-      "summary": "2026年封關！台股全年大漲9872點 股民平均賺235萬元",
-      "rationale": "為虛構未來數據，無實質產業衝擊",
-      "category": "財報與資金流",
-      "score": 0.0,
-      "companies": [],
-      "source": "PTT股票板",
-      "url": "https://www.pttweb.cc/bbs/Stock/M.1798698394.A.8EB",
-      "ptt_push": "38",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "虛構未來數據"
     },
     {
       "id": "rss-ptt-6f2f33101284",
@@ -3706,11 +3711,11 @@
   "stance": {
     "tw": {
       "label": "中性偏多",
-      "text": "台積電財報表現穩健，台灣供應鏈受關注，但台海議題與政策風險仍存，整體趨勢中性偏多"
+      "text": "台積電財報表現穩健，技術優勢強化，資金流動正面，台灣科技供應鏈受肯定。"
     },
     "us": {
-      "label": "利空",
-      "text": "美國AI法案管制與晶片法案通過引發科技巨頭反彈，輝達財報惡化與市場信心受挫，利空明顯"
+      "label": "中性偏空",
+      "text": "多項AI法案與晶片管制政策引發市場擔憂，輝達財務惡化與晶片供應限制影響科技股。"
     }
   },
   "market": {
@@ -3726,7 +3731,7 @@
         3588.9
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2027-01-02 13:40（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2027-01-02 15:26（台北時間）。"
     },
     "fx": {
       "value": 33.114,
@@ -3740,60 +3745,60 @@
         33.114
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2027-01-02 13:40（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2027-01-02 15:26（台北時間）。"
     }
   },
   "sectors": [
     {
       "name": "輝達",
       "stance": "偏空",
-      "text": "財報遲交與市值蒸發嚴重，雖有升級計畫，但市場信心受創"
+      "text": "晶片管制與財報惡化導致市值蒸發，市場信心受挫。"
     },
     {
       "name": "台積電",
       "stance": "偏多",
-      "text": "財報表現穩健，多種製程技術具備競爭力，受資金流支持"
+      "text": "財報表現強勁，多製程技術受客戶肯定，營收與利潤穩定。"
     },
     {
       "name": "聯發科／博通",
       "stance": "中性",
-      "text": "無直接事件，未見資金或政策明確影響，資訊有限"
+      "text": "無直接事件，未見資金流動或政策影響明確訊號。"
     },
     {
       "name": "甲骨文／CoreWeave",
-      "stance": "偏多",
-      "text": "AI雲端需求上升，資料中心擴建與算力需求持續強勁"
+      "stance": "中性偏多",
+      "text": "AI雲端需求上升，但無具體訂單或政策支持明確推動。"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "AI資料中心建設加速，晶片與融資需求持續成長"
+      "text": "AI資料中心建設加速，晶片融資與電力協議持續擴張。"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性",
-      "text": "無直接事件，資金流與產業動能未見明顯變化"
+      "text": "無直接事件，資金流動與產業動態未見明顯變化。"
     },
     {
       "name": "資安基金／ETF",
       "stance": "中性",
-      "text": "無相關事件，未見資安議題或政策動向影響"
+      "text": "無相關政策或事件直接觸發資安投資動能。"
     },
     {
       "name": "高股息基金／ETF",
       "stance": "中性偏多",
-      "text": "晶片股轉投AI雲端，部分高股息標的受資金重視"
+      "text": "市場資金轉向穩健資產，但無明確高股息標的動能支持。"
     }
   ],
   "watchlist": [
-    "輝達財報惡化持續影響市場情緒，需觀察後續營收與訂單表現",
-    "AI資料中心電力需求擴張，2027年融資規模將達3500億美元",
-    "台積電製程技術優勢強化，客戶回購與股價吸引力提升",
-    "美國AI法案通過引發科技公司反彈，政策風險仍待觀察",
-    "全球AI晶片競爭加劇，華為市占率逼近輝達，技術對峙趨熱"
+    "美以空襲伊朗後油價持續上漲，對航運與能源成本形成壓力。",
+    "輝達財報惡化與晶片管制政策引發科技股資金重估。",
+    "AI資料中心擴建加速，電力與融資需求持續攀升。",
+    "台積電多製程技術受客戶認可，技術優勢持續強化。",
+    "美國AI法案推動與科技巨頭遊說影響政策走向。"
   ],
-  "market_updated_at": "2027-01-02 13:40",
-  "overview_updated_at": "2027-01-02 14:22",
+  "market_updated_at": "2027-01-02 15:26",
+  "overview_updated_at": "2027-01-02 15:30",
   "morning_report": {
     "date": "2027-01-02",
     "updated_at": "2027-01-02 07:46",
@@ -3889,7 +3894,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2027-01-02 13:40",
+    "updated_at": "2027-01-02 15:26",
     "date": "2026-12-31",
     "prev_days": 5,
     "history": [
@@ -4377,9 +4382,9 @@
     "verdict": "資金由電子零組件、半導體、電腦週邊流出，轉向金融保險、資訊服務、航運；金融保險成交占比升至 7.43%，較前5日平均增加 2.78 個百分點。",
     "source_label": "證交所類股成交量值（12/31 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2027-01-02 13:40",
+  "sector_rotation_updated_at": "2027-01-02 15:26",
   "tw_turnover_top10": {
-    "updated_at": "2027-01-02 13:40",
+    "updated_at": "2027-01-02 15:26",
     "source_label": "12/31 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4504,7 +4509,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2027-01-02 13:40",
+  "tw_turnover_updated_at": "2027-01-02 15:26",
   "seen_events": [
     {
       "id": "rss-502763c731a5",
@@ -4706,8 +4711,20 @@
     },
     {
       "id": "rss-ptt-a3e9e6dc6d4e",
-      "k": "國家砸5兆救市失效對比台日韓強勁上漲2",
-      "t": "國家砸5兆救市失效！對比台日韓強勁上漲2",
+      "k": "中國股市重挫台日韓強勁上漲",
+      "t": "中國股市重挫 台日韓強勁上漲",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-ptt-ee3ab0c9df8d",
+      "k": "美國晶片管制新法12生效禁輝達高階晶片控算力中國",
+      "t": "美國晶片管制新法1/2生效！禁輝達高階晶片、控算力！中國如何救急？",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-e309c8e475b9",
+      "k": "川普再度空襲伊朗油價應聲反彈航空貨櫃航運成本添變",
+      "t": "川普再度空襲伊朗！油價應聲反彈 航空、貨櫃航運成本添變數",
       "d": "2027-01-02"
     },
     {
