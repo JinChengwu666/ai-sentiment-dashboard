@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 11:18",
+  "updated_at": "2027-01-02 12:09",
   "range": {
     "start": "2026/12/29",
     "end": "2027/01/02"
@@ -14,6 +14,40 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-bcc997e98dad",
+      "date": "2027-01-02",
+      "time": "11:42",
+      "added_at": "2027-01-02 12:09",
+      "title": "美以空襲伊朗引油價升美債殖利率升",
+      "summary": "美以重啟空襲伊朗，股油債市下週恐迎震撼！布蘭特已飆破90美元、美債殖利率衝上5.21%， 聯準會恐被迫再升息",
+      "rationale": "油價與美債飆升反映全球風險上升，利空台股與AI供應鏈資金成本",
+      "category": "重大政治人物與政策",
+      "score": -1.2,
+      "companies": [],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB1V0llcnNSVFBZV2dMQzU1ZzVHZTJMUzZycjdoMGx6R0l5SFRlZG4yLUIzelhfY2g0UUVZRDc0N2VBNmZFdjVQSUlRbkl0QQ?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "外圍風險升溫，影響資金流向"
+    },
+    {
+      "id": "rss-8ab8281d66d1",
+      "date": "2027-01-02",
+      "time": "12:00",
+      "added_at": "2027-01-02 12:09",
+      "title": "科技巨頭遊說阻擋AI法案通過率僅8%",
+      "summary": "科技巨頭砸重金遊說阻擋 全美各州AI法案通過率僅8% 商傳媒",
+      "rationale": "AI法案通過率低反映產業政策阻力減輕，利多AI發展，未經證實。",
+      "category": "重大政治人物與政策",
+      "score": 0.5,
+      "companies": [],
+      "source": "SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQb2JYbWJoWkpxQW9rNnJaTzdKYlZncmwycXhXWHkyUGtTMVprdGRFZjVoeW50LUlQWFEyZ2FYVmVyNGk1Slh6OURHdjhqNzQ3dU5nNFZwUkk2dmREVUd0U1hkVmF1Z3VQWTkxc0R4ZE5rbnNlWTJEUktZdHN0OUhkVGRtVzhkWTU5Vm5CeFcxNWU1N3R4V25tOUtKaHBpc1M1ZEFlZVNhc2JSemE5a2RMT0pzWnhCZlM0N24yckczRDIxeGNNYTN5OHZSZjhwdTFpbC1mSERWaUtMbC1fRmIzUzg3bkFjY2l2S2E2d3FRRTZQTnJ2TU4yWURQMXpCTlBTOF9NbHZCMXc1alJLa2dsYm5oQU9vQjZEQjZsSHJvd1I5ODRheUJ2ZWlMUzJFMHhRcUtobUs1aW1ac2JsMHJOM3RxWEhrMkd0VE13YVJYbTVEN2RIODBMa0JvaGpERXptLXJnb1diTk9yUzlkNm9VWFlmZDZBNHNX?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "政策阻礙減緩，有利AI產業發展"
+    },
     {
       "id": "rss-2f9e39bdee4e",
       "date": "2027-01-02",
@@ -30,25 +64,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "資金轉向AI雲端，具實質產業影響"
-    },
-    {
-      "id": "rss-0fbc5a0668e0",
-      "date": "2027-01-02",
-      "time": "10:27",
-      "added_at": "2027-01-02 11:18",
-      "title": "台股2026漲34%輝達跌28%",
-      "summary": "2026成績單：台股漲34%、輝達跌28%，現金流驗收留給2027",
-      "rationale": "屬歷史回顧與股價表現，無實際產業衝擊或政策變動",
-      "category": "財報與資金流",
-      "score": 0.0,
-      "companies": [
-        "輝達"
-      ],
-      "source": "vocus",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoWGZ6NHlPdm52X2dzUzJvaUI4aUZVNHlJd3Q5MVR3ZnB0dE0ybFFDRi1LQVdjdzIxX0VWcGI5VzdDNFZDTE5nZ3B3SVVGaGtOQmtJUnM2djd5R2pMUEHSAWNBVV95cUxOUXVuTlh2cXVFa3gyQUE1d0tNbHdOZzNPYjFZeW9yaGNPNDVxTHIzbHcwM2FqSnBhSjR4ai1WdDItTVpDTHZncEJwQVh5d0w0U1QyLXRDYmJ3YUNfOWNVNmlkTGc?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "僅股價回顧，無實質產業影響"
     },
     {
       "id": "rss-a5eb6a5f02a4",
@@ -68,21 +83,23 @@
       "shadow_reason": "重大資本支出反映實質需求擴張"
     },
     {
-      "id": "rss-4826d6832013",
+      "id": "rss-0fbc5a0668e0",
       "date": "2027-01-02",
-      "time": "09:25",
+      "time": "10:27",
       "added_at": "2027-01-02 11:18",
-      "title": "美以空襲引油價匯率壓力",
-      "summary": "美以重啟對伊朗空襲，KOSPI首個交易日面臨「油價、匯率」雙重壓力",
-      "rationale": "油價與匯率波動影響台股，屬外匯與能源風險，利空供應鏈",
-      "category": "重大政治人物與政策",
-      "score": -0.5,
-      "companies": [],
-      "source": "BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9XRV9waVVjQnpYcVJJeVJuQnNKOW9ybk5ldHlZa0ZsOWVseExYMF9yUDBRLTcxMGh0cUJLRGVFblNwSlRfLUhia1p3aUptdFVLZ1FaN2JIdUxzUzBXdWdyWDJOM1BBV0pfenkxME94Wmwzd2YwNi1ONmZR?oc=5",
+      "title": "台股2026漲34%輝達跌28%",
+      "summary": "2026成績單：台股漲34%、輝達跌28%，現金流驗收留給2027",
+      "rationale": "屬歷史回顧與股價表現，無實際產業衝擊或政策變動",
+      "category": "財報與資金流",
+      "score": 0.0,
+      "companies": [
+        "輝達"
+      ],
+      "source": "vocus",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoWGZ6NHlPdm52X2dzUzJvaUI4aUZVNHlJd3Q5MVR3ZnB0dE0ybFFDRi1LQVdjdzIxX0VWcGI5VzdDNFZDTE5nZ3B3SVVGaGtOQmtJUnM2djd5R2pMUEHSAWNBVV95cUxOUXVuTlh2cXVFa3gyQUE1d0tNbHdOZzNPYjFZeW9yaGNPNDVxTHIzbHcwM2FqSnBhSjR4ai1WdDItTVpDTHZncEJwQVh5d0w0U1QyLXRDYmJ3YUNfOWNVNmlkTGc?oc=5",
       "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "外匯與能源風險影響AI供應鏈成本"
+      "shadow_keep": false,
+      "shadow_reason": "僅股價回顧，無實質產業影響"
     },
     {
       "id": "rss-bee473b2a9f0",
@@ -362,6 +379,23 @@
       "shadow_reason": "重複報導"
     },
     {
+      "id": "rss-da28070ee638",
+      "date": "2027-01-01",
+      "time": "12:07",
+      "added_at": "2027-01-02 12:09",
+      "title": "美空襲伊朗油價飆美債創高比特幣挫",
+      "summary": "TWA00 加權指數- 美空襲伊朗油價飆逾5%，美債創高與比特幣挫- 股市爆料同學會",
+      "rationale": "油價與美債飆升反映風險偏好下降，利空AI供應鏈資金環境，未經證實。",
+      "category": "重大政治人物與政策",
+      "score": -1.0,
+      "companies": [],
+      "source": "CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBteXVhN2tFUENTU0RvbFlrVUkxc25vRG9jUk5PUFlGZXNVbmhocUh6NWpKNXNoUVl0YXBTdUdXZUQ3Yk9UekJHQ2s0NHBDc1dIS3Z0cXhoRFk?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "風險環境惡化，影響投資情緒"
+    },
+    {
       "id": "rss-9cedcb35f8b8",
       "date": "2027-01-01",
       "time": "15:47",
@@ -500,23 +534,6 @@
       "shadow_reason": "與AI產業無實質影響"
     },
     {
-      "id": "rss-d85a55610a2d",
-      "date": "2027-01-01",
-      "time": "16:14",
-      "added_at": "2027-01-02 01:42",
-      "title": "2026海外市場回顧無AI具體事項",
-      "summary": "跌宕起伏的2026--一文回顧過去12個月海外市場發生了什麼？",
-      "rationale": "無AI產業具體事實或影響描述",
-      "category": "財報與資金流",
-      "score": 0.0,
-      "companies": [],
-      "source": "富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUkdGZXc1a00wMUF1THZDTjlzX0w5bElWTUVGbmRlVlM3SEJudy1lTmVTRlZFM01jWkJvWVQ0NWRMQUlSYmtwbTRPcmVWaTcwNE9MbkY2QlltbFRMOExJVmE0aldIeXdxZThsVHVBaWF3WVBZc1YxWUQ4N0N2OUVRRk1FdjRzZS1mV21ndW5LNDRwZnpXc01tQ21UQjYzOWpG?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "重複報導"
-    },
-    {
       "id": "rss-c0f090183057",
       "date": "2027-01-01",
       "time": "04:45",
@@ -607,23 +624,6 @@
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "與AI產業無實質關聯"
-    },
-    {
-      "id": "rss-b0d40c3db123",
-      "date": "2027-01-01",
-      "time": "18:30",
-      "added_at": "2027-01-02 00:22",
-      "title": "台股社群輿情海巡日報無實質內容",
-      "summary": "📊 2027-01-01 台股社群輿情海巡日報",
-      "rationale": "無具體事實，僅為輿情報道，未經證實",
-      "category": "財報與資金流",
-      "score": 0.0,
-      "companies": [],
-      "source": "vocus",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96dkY2c1RyWGM2M1ZCeXR0WFAwXzJubU4tc0hfYXE1eWNlZGN1RGVhOFh6RUNCbk5XT3V6cVNtMVExUE1wOF82SjdXc18xTFVxS2E2c1h5N1RVcnFMR2fSAWNBVV95cUxQNWdYRTN6Q2NBX04tX3JCLW5sTjBhbHViS0xjZ3FkY3pnYWlfQVNwOFg5X25vb2I3cDdnMFdrM0lKc3VlVklqNGxqcm0yWXkwdGtCb0JRX2xvZHRELVVQT1VfQms?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "重複報導"
     },
     {
       "id": "rss-df7e0638797d",
@@ -3725,7 +3725,7 @@
         3588.9
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2027-01-02 10:36（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2027-01-02 12:09（台北時間）。"
     },
     "fx": {
       "value": 33.114,
@@ -3739,7 +3739,7 @@
         33.114
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2027-01-02 10:36（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2027-01-02 12:09（台北時間）。"
     }
   },
   "sectors": [
@@ -3791,7 +3791,7 @@
     "美以空襲引發油價波動，對全球供應鏈成本有短期影響",
     "華為AI晶片市占率逼近輝達，反映國際競爭格局變化"
   ],
-  "market_updated_at": "2027-01-02 10:36",
+  "market_updated_at": "2027-01-02 12:09",
   "overview_updated_at": "2027-01-02 11:23",
   "morning_report": {
     "date": "2027-01-02",
@@ -3888,7 +3888,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2027-01-02 10:36",
+    "updated_at": "2027-01-02 12:09",
     "date": "2026-12-31",
     "prev_days": 5,
     "history": [
@@ -4376,9 +4376,9 @@
     "verdict": "資金由電子零組件、半導體、電腦週邊流出，轉向金融保險、資訊服務、航運；金融保險成交占比升至 7.43%，較前5日平均增加 2.78 個百分點。",
     "source_label": "證交所類股成交量值（12/31 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2027-01-02 10:36",
+  "sector_rotation_updated_at": "2027-01-02 12:09",
   "tw_turnover_top10": {
-    "updated_at": "2027-01-02 10:36",
+    "updated_at": "2027-01-02 12:09",
     "source_label": "12/31 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4503,7 +4503,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2027-01-02 10:36",
+  "tw_turnover_updated_at": "2027-01-02 12:09",
   "seen_events": [
     {
       "id": "rss-502763c731a5",
@@ -4627,26 +4627,38 @@
     },
     {
       "id": "rss-2f9e39bdee4e",
-      "k": "美核心PCE飆341月再升息機率破8成華爾街棄晶",
-      "t": "美核心PCE飆3.4%、1月再升息機率破8成！華爾街棄晶片股改抱AI雲端 小摩揭9300億美元黑洞、台股再戰4萬點",
+      "k": "美升息壓晶片股轉投AI雲端",
+      "t": "美升息壓晶片股轉投AI雲端",
       "d": "2027-01-02"
     },
     {
       "id": "rss-0fbc5a0668e0",
-      "k": "2026成績單台股漲34輝達跌28現金流驗收留給",
-      "t": "2026成績單：台股漲34%、輝達跌28%，現金流驗收留給2027",
+      "k": "台股2026漲34輝達跌28",
+      "t": "台股2026漲34%輝達跌28%",
       "d": "2027-01-02"
     },
     {
       "id": "rss-a5eb6a5f02a4",
-      "k": "美五大科技巨頭資本支出估破兆美元AI算力競逐引爆",
-      "t": "美五大科技巨頭資本支出估破兆美元 AI算力競逐引爆核電採購潮",
+      "k": "美科技巨頭擴增AI算力核電採購",
+      "t": "美科技巨頭擴增AI算力核電採購",
       "d": "2027-01-02"
     },
     {
       "id": "rss-4826d6832013",
       "k": "美以重啟對伊朗空襲KOSPI首個交易日面臨油價匯",
       "t": "美以重啟對伊朗空襲，KOSPI首個交易日面臨「油價、匯率」雙重壓力",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-bcc997e98dad",
+      "k": "美以重啟空襲伊朗股油債市下週恐迎震撼布蘭特已飆破",
+      "t": "美以重啟空襲伊朗，股油債市下週恐迎震撼！布蘭特已飆破90美元、美債殖利率衝上5.21%， 聯準會恐被迫再升息",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-8ab8281d66d1",
+      "k": "科技巨頭砸重金遊說阻擋全美各州AI法案通過率僅8",
+      "t": "科技巨頭砸重金遊說阻擋 全美各州AI法案通過率僅8% - 商傳媒",
       "d": "2027-01-02"
     },
     {
@@ -5211,6 +5223,12 @@
       "id": "rss-9cedcb35f8b8",
       "k": "美國推AI權利法台裔議員主導",
       "t": "美國推AI權利法 台裔議員主導",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-da28070ee638",
+      "k": "TWA00加權指數美空襲伊朗油價飆逾5美債創高與",
+      "t": "TWA00 加權指數- 美空襲伊朗油價飆逾5%，美債創高與比特幣挫- 股市爆料同學會",
       "d": "2027-01-01"
     },
     {
