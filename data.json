@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 22:20",
+  "updated_at": "2027-01-02 22:58",
   "range": {
     "start": "2026/12/29",
     "end": "2027/01/02"
@@ -14,6 +14,42 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-171e4febe303",
+      "date": "2027-01-02",
+      "time": "12:15",
+      "added_at": "2027-01-02 22:55",
+      "title": "美伊戰爭升級致油價飆漲影響台股",
+      "summary": "台股開紅盤要讓人哭出來？美伊戰爭升級，油價暗盤飆、通膨壓力美股恐又傷…緊盯三關鍵「皮繃緊」",
+      "rationale": "油價飆漲導致通膨壓力，影響企業成本與投資意願，屬利空。",
+      "category": "重大政治人物與政策",
+      "score": -0.6,
+      "companies": [],
+      "source": "今周刊",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaXFZRjNFbGZsZVFmM2hxY1BpWE4zRmhqZHVZU1hOeGJ2aU1veTZXbTVITE5nbnRyVEw3TUVQVFc2dnlfQkZvUUxKZUhxV2ItcFdxMlQwZm5tbjlwZEtPOExsSG1veG9scXZxRHU4M0p0ckF1NHhjQ0VOX3Q4dDJNUQ?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "與AI產業無實質關聯，屬外匯與通膨議題"
+    },
+    {
+      "id": "rss-b05a6942b10b",
+      "date": "2027-01-02",
+      "time": "10:15",
+      "added_at": "2027-01-02 22:55",
+      "title": "亞馬遜開放第三方AI助手進駐Instinct",
+      "summary": "亞馬遜電商首度開放第三方AI助手 商品全面進駐Instinct平台",
+      "rationale": "第三方AI進駐擴大平台生態，利多AI產業發展",
+      "category": "AI 資料中心建設",
+      "score": 0.8,
+      "companies": [
+        "亞馬遜"
+      ],
+      "source": "LIFE 生活網",
+      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQdW5ibmdwRUFHdXMwZ3doam91c3VlM1NtME9MalFIeWFTTF9yT0dPQmQ1N0VESjhvaU9qTDVxR3RMMUxMNUl2SDBuLVZIY05yM2N6QjZUcGlYVlZaZ3psWE9fTzllOUVyYjZvdm8xWkllT1lsanNZcWM5VEcycVkwUG41SUU1SlpVTE9aTkF6WndMVWZ5cHNuMmpGNjZwb2EzVnNnZVlmOVNFeUVIS0FLU0tVS092LUNCN1VidVVhWDNXYVRqWWduT2JkelJsQThOSUM0aFQzdlk3bjhBN21rM0oxeTFFYThuQ1ZhN0N3eU5uRzVfYkQyQ3hjalBueVBVQnRkbnpoUFdLTXBKUEtYX01icm1yd1hna0dJdVNnZ05xSzdjRlozOUFKVmZqTDRMZE1NZ29paXhwT0dvVlRkaUJZYzA?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "擴展AI平台生態，具實質產業影響"
+    },
     {
       "id": "rss-3dacb2cb1bbc",
       "date": "2027-01-02",
@@ -70,23 +106,6 @@
       "shadow_reason": "懸疑推測，無實質產業衝擊"
     },
     {
-      "id": "rss-b76bd90b450b",
-      "date": "2027-01-02",
-      "time": "14:03",
-      "added_at": "2027-01-02 20:01",
-      "title": "美股本益比降至17倍盈餘兌現關鍵",
-      "summary": "2027 美股投資市場展望：標普500本益比降至 17 倍，報酬取決於盈餘能否兌現",
-      "rationale": "美股本益比變化與台股AI供應鏈無直接關聯",
-      "category": "財報與資金流",
-      "score": 0.0,
-      "companies": [],
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0eUpNU0owbERYME9JSlh0UW9RVTNabk55ZDFCUXBEQTN3TEl1UlF3aUNNTFl3Q253TXNxdnR3MUpWckczZW5mNzM1WHhDZ0tfb0NJNURJMWZYZ0ZvVEHSAWNBVV95cUxOZDduWEUwRzhCRjBRaERoc01qbFFYWTRiMTQ0NVl6dkJqNlpVRm9xV0FqM0tYWWZqTFdBaWRYVURjTExKb1VfbjNmRTJGMW02STRUaVhfTEVpUmlvQ3NoekladUU?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "與台股AI產業無實質關聯"
-    },
-    {
       "id": "rss-fb65fb6c195d",
       "date": "2027-01-02",
       "time": "12:24",
@@ -138,23 +157,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "政策納管影響AI供應鏈國際規範"
-    },
-    {
-      "id": "rss-5ddba5c7cfa9",
-      "date": "2027-01-02",
-      "time": "15:05",
-      "added_at": "2027-01-02 16:17",
-      "title": "美民眾不信任科技巨頭 2027迎監管風暴",
-      "summary": "近六成美民眾不信任科技巨頭 AI 產業 2027 年迎公關與監管風暴",
-      "rationale": "民眾不信任屬社會觀感，無直接產業或供應鏈實質衝擊",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxPN3Bzc3ZGWXBFSDJUTDZSejdpd1ZQLWJUMnE2YmwySjhyXy1EWWZrOEpkQzhqaEg5TG0zSVdGS202WkhBOXVnQjVKcTVXaFN4SVlOOWhzSTRTY2hoenlsODY2MVB1Qll0eXNqaW43R1NBVnFWaXg2dFNCMDQ2OGg5OXN1Q2t5QklVUXVaejhXSGxpeVQ4MjdyM3BYUFpPNGctZmQya3QxdkhDOFIxRm1BN2RaS2VlYXBZdVo1NVYtUDFVUXhWTThPVGEtazl0NTZfNkR3T3d0OE56SDRucDNSMkJhcElWV0EzUWxhMk5yOGF3VnQ0bGZOTlNmYnlDaFFmd0VtMzljelZaQVV5QWlyZjB6UURKSDdiSmpTTDhWTjhuMHFKRHJMd01TVXhzN2hvQ0NvR1U4amFEVTlNcEVjazZSV3U1OGJ0Y1RxWmhaX0hodEYzZGlKRE5QbDBQdDN1bGZZckxqYlRVd0ZfaGhyWDhYRWVPT0NuZHlESUN5a3pRUk9XYUFiSA?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "懸疑推測無實質產業影響"
     },
     {
       "id": "rss-ptt-ee3ab0c9df8d",
@@ -4795,8 +4797,20 @@
     },
     {
       "id": "rss-3dacb2cb1bbc",
-      "k": "台灣不能只靠台積電AI投資退潮與美中科技戰正在逼",
-      "t": "台灣不能只靠台積電！？ AI投資退潮與美中科技戰，正在逼台灣重新選擇？",
+      "k": "AI投資退潮逼台灣重選科技依賴",
+      "t": "AI投資退潮逼台灣重選科技依賴",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-171e4febe303",
+      "k": "台股開紅盤要讓人哭出來美伊戰爭升級油價暗盤飆通膨",
+      "t": "台股開紅盤要讓人哭出來？美伊戰爭升級，油價暗盤飆、通膨壓力美股恐又傷…緊盯三關鍵「皮繃緊」",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-b05a6942b10b",
+      "k": "亞馬遜電商首度開放第三方AI助手商品全面進駐In",
+      "t": "亞馬遜電商首度開放第三方AI助手 商品全面進駐Instinct平台",
       "d": "2027-01-02"
     },
     {
