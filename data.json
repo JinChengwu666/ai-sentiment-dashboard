@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-02 12:09",
+  "updated_at": "2027-01-02 12:56",
   "range": {
     "start": "2026/12/29",
     "end": "2027/01/02"
   },
-  "headline": "AI算力需求強勁，晶片與雲端投資持續擴張，政治風險局部影響市場情緒",
+  "headline": "美以空襲伊朗引油價上漲，AI政策與算力需求強化半導體景氣",
   "category_notes": {
     "財報與資金流": "偏空。博通、台積電基本面強勁，但輝達融資承諾、付款期限傳聞與法人賣超顯示資金面壓抑信心。",
     "AI 資料中心建設": "偏空。園區交付與主權 AI 提供支撐，但停工、電網延後與高收益債融資成本顯示建設風險升高。",
@@ -14,6 +14,60 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-dd40863fd876",
+      "date": "2027-01-02",
+      "time": "11:47",
+      "added_at": "2027-01-02 12:55",
+      "title": "美空襲伊朗油價漲鴻海守220",
+      "summary": "美國空襲伊朗穆吉塔巴生死未明！油價暗盤漲5%，鴻海週一守220嗎？",
+      "rationale": "油價上漲與台股無直接關聯，僅提及鴻海價格",
+      "category": "重大政治人物與政策",
+      "score": 0.0,
+      "companies": [
+        "鴻海"
+      ],
+      "source": "vocus",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rZW04N2JRb2x5TXpRWWpCNnFwb0ZzS0VkY0dUSUFCbC1rak1kVFBDWWNndEJHTWp4ZDltampSOVZkaG5WbXBodFU5RWpuWDlFNzZPX29wcmxySkktX1HSAWNBVV95cUxQZUs3S2tFZXdad2Y5WFJYaGpLLS1XTS1wVUxVS3NQbFFBR0lsSUluakNpTGJlaE9QSWRyU1J0OG5FNm1xc00tWXpmdnIxMi1IS011Qkp6QUF0MG01azNWWnJieXc?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "重複報導"
+    },
+    {
+      "id": "rss-e26418aa2306",
+      "date": "2027-01-02",
+      "time": "12:18",
+      "added_at": "2027-01-02 12:55",
+      "title": "美以空襲伊朗台指期跌509點",
+      "summary": "美以空襲伊朗！台指期夜盤跌509點 「所長」憂台股開年不利",
+      "rationale": "地緣衝突引發台股下跌，影響供應鏈信心",
+      "category": "重大政治人物與政策",
+      "score": -0.8,
+      "companies": [],
+      "source": "中天新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9yOTJpN2dYTmxZQ0FNZUhVRmtCWnhxNG83U2lvRjJfV1V5YlotaEdrV2lTbmh0c1l1NXVVVXZLMVB3UHpWLWpaajdOM0tkTEVKUmZv?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "地緣事件影響台股市場"
+    },
+    {
+      "id": "rss-ptt-4793d5d6c462",
+      "date": "2027-01-02",
+      "time": "12:06",
+      "added_at": "2027-01-02 12:55",
+      "title": "美民主黨執政AI將受嚴管",
+      "summary": "美國民主黨即將接掌國會參眾兩院，而人工智慧（AI）產業即將面臨重大政策轉向。準備出任聯邦眾議院議長的傑佛瑞（Hakeem Jeffries）接受《金融時報》（Financial Times）專訪時，公開呼籲各大巨頭放緩先進",
+      "rationale": "政策轉向嚴管AI，增加產業風險與成本",
+      "category": "重大政治人物與政策",
+      "score": -1.0,
+      "companies": [],
+      "source": "PTT股票板",
+      "url": "https://www.pttweb.cc/bbs/Stock/M.1798862794.A.C0A",
+      "ptt_push": "8",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "重大政策變革影響AI產業"
+    },
     {
       "id": "rss-bcc997e98dad",
       "date": "2027-01-02",
@@ -256,23 +310,6 @@
       "shadow_reason": "無實質產業影響，僅為分析意見"
     },
     {
-      "id": "rss-410da039bf31",
-      "date": "2027-01-02",
-      "time": "08:32",
-      "added_at": "2027-01-02 08:52",
-      "title": "美以空襲伊朗 油價跳升 地區緊張",
-      "summary": "美、以聯手對伊朗疑似大規模空襲！10月衝突升級 油價跳升、地區緊張再起",
-      "rationale": "地區衝突升級引發油價上漲，增加全球供應鏈不確定性，屬利空",
-      "category": "重大政治人物與政策",
-      "score": -0.8,
-      "companies": [],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZzZfdnNPM1JJaWpQcHoybWtqZElZaGtLVDVvSkZ2M0RSbVdRSElHYzE1MFhneThyQXlpSlRvRlVoczFTSWdLWmhxLXhyNHd2Wi1nVTFkNEtObUxieU5GTkREV2tKZ0h5SWVfTC14eXBZVXlLTjBLN2RtTnlNUmgzT0J6ZWhJVFFHRnE1TXlB?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "與台股或AI供應鏈無實質衝擊"
-    },
-    {
       "id": "rss-7adb95a333a2",
       "date": "2027-01-02",
       "time": "07:57",
@@ -498,40 +535,6 @@
       "judged_by": "model",
       "shadow_keep": true,
       "shadow_reason": "AI基建直接刺激企業投資與需求"
-    },
-    {
-      "id": "rss-6ef7332e31d3",
-      "date": "2027-01-01",
-      "time": "10:51",
-      "added_at": "2027-01-02 04:38",
-      "title": "AI網攻偷走數百萬人民幣 中國銀行急應對",
-      "summary": "[新聞] AI網攻偷走數百萬人民幣！中國四大銀行急- 看板 Stock",
-      "rationale": "未經證實之AI攻擊事件，無實質對台股或AI供應鏈衝擊",
-      "category": "財報與資金流",
-      "score": 0.0,
-      "companies": [],
-      "source": "ptt.cc",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE90UTMtNGZjYnNjMkt6c2RWRTh4MHVVZFE2NGt3M19qYzBTdS1RSkg0RXJSQVc0UDVCcUVkaC1qX0JvRzZmeGw1NDFHYUJRMDZYQTFQUDBZOU1va1pZRXpqcFVB?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "未經證實"
-    },
-    {
-      "id": "rss-1a834d42b43c",
-      "date": "2027-01-01",
-      "time": "10:33",
-      "added_at": "2027-01-02 04:38",
-      "title": "台股封關失守三萬九後夜盤再挫",
-      "summary": "【27-01-01-台股休市】封關失守三萬九後夜盤再挫，開紅盤先看下檔支撐與元月兩大催化劑",
-      "rationale": "為台股市場走勢，與AI供應鏈無實質關聯，中性",
-      "category": "財報與資金流",
-      "score": 0.0,
-      "companies": [],
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEX1VWaGh4MVZYTm10T3NrZWYtdlZrYmlRRVU4UDFkeG1pRUVxUjgxZ0xWQWhhWFA1Ty1sNUJDbFRUODRQQnF4MkowZElranBVQjRTYXM3eEhYRU1LZ0HSAWNBVV95cUxQNm01NUtNazBIY0ZvZ2JPRkdXdEFvRDlST2NSNHVQb21lZkFiRFZiMTVJSDlMXzBkNlRyM05xcFhPSzl4RUNWMlhDZjgyYlU2bWtrNkVJMjF1Nngxa3hIc0xWbDg?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "與AI產業無實質影響"
     },
     {
       "id": "rss-c0f090183057",
@@ -3705,11 +3708,11 @@
   "stance": {
     "tw": {
       "label": "中性偏多",
-      "text": "台海現狀受質疑帶有負面情緒，但台積電財報表現穩健，資金流動仍偏多"
+      "text": "台積電製程技術優勢與資金流穩定，AI晶片需求持續，台灣供應鏈受肯定"
     },
     "us": {
       "label": "中性偏多",
-      "text": "美科技巨頭擴增AI算力投資，資料中心供電與晶片採購持續，政策風險局部影響"
+      "text": "AI算力擴張與資料中心投資增加，科技巨頭推動晶片需求，雖有管制法案但整體趨勢向上"
     }
   },
   "market": {
@@ -3745,54 +3748,54 @@
   "sectors": [
     {
       "name": "輝達",
-      "stance": "偏空",
-      "text": "財報遲交與市值蒸發嚴重，晶片管制法案引發市場擔憂"
+      "stance": "分化",
+      "text": "晶片管制與財報問題拖累，但算力需求與市場預期強，短期受壓"
     },
     {
       "name": "台積電",
       "stance": "偏多",
-      "text": "營收與製程技術獲肯定，財報表現強勁，資金持續流入"
+      "text": "製程技術優勢與資金流穩定，AI需求持續強化"
     },
     {
       "name": "聯發科／博通",
-      "stance": "中性",
-      "text": "無具體事件支持，市場關注度未顯著提升"
+      "stance": "中性偏多",
+      "text": "AI晶片需求成長，但市場關注度較低，未見直接動能"
     },
     {
       "name": "甲骨文／CoreWeave",
       "stance": "偏多",
-      "text": "AI資料中心擴張推升雲端需求，相關服務受惠"
+      "text": "AI雲端與資料中心擴張，推動基礎設施需求"
     },
     {
       "name": "AI／半導體、台灣科技基金",
       "stance": "偏多",
-      "text": "AI算力需求與晶片投資持續，資金流向明確"
+      "text": "AI算力與晶片需求強勁，台灣科技產業受惠"
     },
     {
       "name": "台灣中小型基金",
       "stance": "中性",
-      "text": "無具體資金動向或財報支持，表現未顯著變化"
+      "text": "缺乏明確事件支持，資金流與產業動能有限"
     },
     {
       "name": "資安基金／ETF",
       "stance": "中性",
-      "text": "無直接相關事件，未見資金明顯流入或流出"
+      "text": "無直接事件觸發，與AI或地緣無明顯關聯"
     },
     {
       "name": "高股息基金／ETF",
-      "stance": "中性",
-      "text": "無相關財報或政策影響，市場反應有限"
+      "stance": "中性偏空",
+      "text": "AI投資潮下資金流向高成長，高股息受擠出"
     }
   ],
   "watchlist": [
-    "輝達財報遲交與市值蒸發持續影響市場信心，需觀察後續修正幅度",
-    "AI資料中心供電協議簽約顯示長期需求穩健，可關注電力成本變化",
-    "台積電製程技術優勢強化，客戶回購與訂單動態值得追蹤",
-    "美以空襲引發油價波動，對全球供應鏈成本有短期影響",
-    "華為AI晶片市占率逼近輝達，反映國際競爭格局變化"
+    "美以空襲伊朗引油價上漲，影響美債殖利率與科技股資金配置",
+    "AI晶片融資規模擴大至3500億美元，顯示長期需求穩健",
+    "輝達財報與市值蒸發反映市場對晶片管制與營收的擔憂",
+    "台積電多種製程技術受客戶重視，強化長期競爭力",
+    "科技巨頭擴增AI算力與資料中心供電協議，顯示產業擴張動能"
   ],
   "market_updated_at": "2027-01-02 12:09",
-  "overview_updated_at": "2027-01-02 11:23",
+  "overview_updated_at": "2027-01-02 13:00",
   "morning_report": {
     "date": "2027-01-02",
     "updated_at": "2027-01-02 07:46",
@@ -4651,14 +4654,32 @@
     },
     {
       "id": "rss-bcc997e98dad",
-      "k": "美以重啟空襲伊朗股油債市下週恐迎震撼布蘭特已飆破",
-      "t": "美以重啟空襲伊朗，股油債市下週恐迎震撼！布蘭特已飆破90美元、美債殖利率衝上5.21%， 聯準會恐被迫再升息",
+      "k": "美以空襲伊朗引油價升美債殖利率升",
+      "t": "美以空襲伊朗引油價升美債殖利率升",
       "d": "2027-01-02"
     },
     {
       "id": "rss-8ab8281d66d1",
-      "k": "科技巨頭砸重金遊說阻擋全美各州AI法案通過率僅8",
-      "t": "科技巨頭砸重金遊說阻擋 全美各州AI法案通過率僅8% - 商傳媒",
+      "k": "科技巨頭遊說阻擋AI法案通過率僅8",
+      "t": "科技巨頭遊說阻擋AI法案通過率僅8%",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-dd40863fd876",
+      "k": "美國空襲伊朗穆吉塔巴生死未明油價暗盤漲5鴻海週一",
+      "t": "美國空襲伊朗穆吉塔巴生死未明！油價暗盤漲5%，鴻海週一守220嗎？",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-e26418aa2306",
+      "k": "美以空襲伊朗台指期夜盤跌509點所長憂台股開年不",
+      "t": "美以空襲伊朗！台指期夜盤跌509點 「所長」憂台股開年不利",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-ptt-4793d5d6c462",
+      "k": "AI大監管時代來臨美民主黨即將接掌國會",
+      "t": "AI大監管時代來臨！美民主黨即將接掌國會",
       "d": "2027-01-02"
     },
     {
@@ -5227,8 +5248,8 @@
     },
     {
       "id": "rss-da28070ee638",
-      "k": "TWA00加權指數美空襲伊朗油價飆逾5美債創高與",
-      "t": "TWA00 加權指數- 美空襲伊朗油價飆逾5%，美債創高與比特幣挫- 股市爆料同學會",
+      "k": "美空襲伊朗油價飆美債創高比特幣挫",
+      "t": "美空襲伊朗油價飆美債創高比特幣挫",
       "d": "2027-01-01"
     },
     {
