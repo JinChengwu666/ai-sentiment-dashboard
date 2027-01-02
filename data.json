@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 07:53",
+  "updated_at": "2027-01-02 08:53",
   "range": {
     "start": "2026/12/29",
     "end": "2027/01/02"
@@ -14,6 +14,74 @@
     "其他": "不屬於前五類、但與 AI 產業相關的消息，先收進來看板再人工歸類。"
   },
   "events": [
+    {
+      "id": "rss-4fa4a807c8d5",
+      "date": "2027-01-02",
+      "time": "08:13",
+      "added_at": "2027-01-02 08:52",
+      "title": "華爾街點名AI泡沫 融資壓力與美中衝突風險",
+      "summary": "2027 美股還能漲嗎？華爾街點名六大投資風險：AI 泡沫、融資壓力、資安攻擊與美中衝突",
+      "rationale": "AI泡沫與融資壓力被點名，反映市場對AI產業的風險擔憂，屬利空",
+      "category": "財報與資金流",
+      "score": -0.5,
+      "companies": [],
+      "source": "vocus",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1Tk9qWTg1WGE3WG00OHpsY0lMallCeTI0WFBFNDc2NHAtQjVVZFZvMXRxWnM5SXFPZnlJYlJNcXo0MXpiM1Mzb0d4ZjA2U0VRWDNsV2ZNc3BaUEZkTUHSAWNBVV95cUxNVzdCSHVJSnQ2d1FDU3RTM2hSSjhBSzJOdFQydFN0dVJkTnBDbnF0ekhkTXdUMS1abWxFUlI0QVZ3MnpwVEdBWTVmcmd3WUtDZjgxTlU1VzRnZjM3OGdKY2FVdDg?oc=5",
+      "judged_by": "model",
+      "shadow_keep": true,
+      "shadow_reason": "具體風險評估影響AI產業投資判斷"
+    },
+    {
+      "id": "rss-410da039bf31",
+      "date": "2027-01-02",
+      "time": "08:32",
+      "added_at": "2027-01-02 08:52",
+      "title": "美以空襲伊朗 油價跳升 地區緊張",
+      "summary": "美、以聯手對伊朗疑似大規模空襲！10月衝突升級 油價跳升、地區緊張再起",
+      "rationale": "地區衝突升級引發油價上漲，增加全球供應鏈不確定性，屬利空",
+      "category": "重大政治人物與政策",
+      "score": -0.8,
+      "companies": [],
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZzZfdnNPM1JJaWpQcHoybWtqZElZaGtLVDVvSkZ2M0RSbVdRSElHYzE1MFhneThyQXlpSlRvRlVoczFTSWdLWmhxLXhyNHd2Wi1nVTFkNEtObUxieU5GTkREV2tKZ0h5SWVfTC14eXBZVXlLTjBLN2RtTnlNUmgzT0J6ZWhJVFFHRnE1TXlB?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "與台股或AI供應鏈無實質衝擊"
+    },
+    {
+      "id": "rss-417f0b0635dd",
+      "date": "2027-01-02",
+      "time": "07:00",
+      "added_at": "2027-01-02 08:52",
+      "title": "李其澤觀點 中美AI競爭時間之戰",
+      "summary": "李其澤觀點：中美AI 競爭的時間之戰",
+      "rationale": "專家觀點提及中美AI競爭，但無具體政策或事實衝擊，屬未經證實",
+      "category": "重大政治人物與政策",
+      "score": 0.1,
+      "companies": [],
+      "source": "風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9NMUd2SUctZlN0dWlpS3RFMEtxRDJsYkRUYUs3a2RGMkg4clhiNFotNWZGY1Bwczc3THEyNjAtakFOdzFXVzVkNFN3WnU5dw?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "無實質產業影響，僅為分析意見"
+    },
+    {
+      "id": "rss-7adb95a333a2",
+      "date": "2027-01-02",
+      "time": "07:57",
+      "added_at": "2027-01-02 08:52",
+      "title": "美以再度空襲伊朗 德黑蘭爆炸 油價機票先看",
+      "summary": "美國、以色列再度空襲伊朗！德黑蘭多處爆炸，油價機票先看3件事- 股市爆料同學會",
+      "rationale": "與新聞1重複，地區衝突導致油價上漲，供應鏈不確定性增加，未經證實",
+      "category": "重大政治人物與政策",
+      "score": -0.8,
+      "companies": [],
+      "source": "CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KanBOd0EtcWwxS3piTDYtR05QeGtjczE0MG5iemoxZTJRMVN3bU5QMlIzRmhhekJ1NXNuMEZLZEg0M2syUlctdmlwODh2ZWUwTnFQZHFnazk?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "重複報導"
+    },
     {
       "id": "rss-4e126690a47f",
       "date": "2027-01-02",
@@ -276,23 +344,6 @@
       "shadow_reason": "與AI產業無實質影響"
     },
     {
-      "id": "rss-466c14152b33",
-      "date": "2027-01-01",
-      "time": "03:00",
-      "added_at": "2027-01-02 04:38",
-      "title": "油價飆升重創航空股價暴跌",
-      "summary": "JetBlue Airways與Frontier Group Holdings Inc股價暴跌逾11%，油價飆升重創航空及郵輪類股作者Investing.com Investing.com 香港",
-      "rationale": "油價飆升導致航空股價暴跌，屬客戶資金吃緊的信用擴張風險",
-      "category": "重大政治人物與政策",
-      "score": -0.5,
-      "companies": [],
-      "source": "股市報價& 財經新聞",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Ucjd1eDZxLUx2VDFjbjNYYmZNcmVZOHU5X3hKVTJuaUhoRExsYlR1VzhVblA4NmZsSlAzdnc4a3FaMnBWV195S2YwdUc5ZFJMeFhYQ2pqZHp4UE5hdzd4a21GM2RMMmRjVG0ybmxfWkY?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "與台股或AI供應鏈無實質衝擊"
-    },
-    {
       "id": "rss-28c5b8ae0ac8",
       "date": "2027-01-01",
       "time": "21:45",
@@ -308,23 +359,6 @@
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "重複報導"
-    },
-    {
-      "id": "rss-cde6ac0d1847",
-      "date": "2027-01-01",
-      "time": "01:51",
-      "added_at": "2027-01-02 02:16",
-      "title": "特朗普傳襲伊朗 油價飆升",
-      "summary": "特朗普傳年底前再襲伊朗 油價飆升",
-      "rationale": "未經證實，且與AI供應鏈無實質關聯",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "Singtaousa",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVTVMZUpKZzBaME9STHI2bElEYTdVcE9GV25qcFBsQVFyRHYzZ2FKcEZibnczOHBFbDVUT1dqY0RhTjhJVlNoS1ppZ0xmOWJNbk90bUFhRXdad1pwdE9pbXBZbGxPdmlSTm5tMWJackZMc212N01DQjNzbHQxMFFUN2NDbHd4NnBGbThxdDdnUU5lVVZ1VGZaczRkcnRPRzQwM19TSjZR?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "未經證實"
     },
     {
       "id": "rss-d85a55610a2d",
@@ -446,42 +480,6 @@
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "與台股無實質衝擊"
-    },
-    {
-      "id": "rss-160e9689eb2f",
-      "date": "2027-01-01",
-      "time": "05:52",
-      "added_at": "2027-01-02 01:07",
-      "title": "美伊開戰油價飆升全球股市動盪",
-      "summary": "美伊開戰陰影引爆油價狂飆 全球股市動盪封關",
-      "rationale": "與AI產業無直接關聯，未經證實",
-      "category": "重大政治人物與政策",
-      "score": 0.0,
-      "companies": [],
-      "source": "民視新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwMlMtMVdRYzZmVW5hcW1iXy1yX1l4bHRyZ2tWbUtHR0l0bmxIVFNNQjlPQ0xIQnVnQVcwbEx3RmVYTjY1UDJERW9TSGg2RzBvaTBoOERYY1NYb0JNYlN4aw?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "重複報導"
-    },
-    {
-      "id": "rss-011c3bf6d508",
-      "date": "2027-01-01",
-      "time": "19:30",
-      "added_at": "2027-01-02 01:07",
-      "title": "主力掃00631L超200萬張喊台股衝6萬點",
-      "summary": "主力狂掃00631L逾200萬張！超馬芭樂喊台股衝6萬點 2027年首選「波段神卡」、00919存股王牌：配息一路到Q3",
-      "rationale": "主力大量買入非AI股，屬資金移動，未涉AI產業實質動向，且為市場預測與投資建議，未經證實",
-      "category": "財報與資金流",
-      "score": -0.8,
-      "companies": [
-        "群益台灣精選高息"
-      ],
-      "source": "旺得富理財網",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SU0lkd3lwSjBxamxHc0NjX0pPdW9SeDBfQmFKWWl2QnRwSnlRVjAxMl9mSUREVWktVTNER2N6bVlYanE1V3o3YlJnYm9HaU1abzcwYjhwdmlQTnp4ODJvemp1OUtCTDVOLXc?oc=5",
-      "judged_by": "model",
-      "shadow_keep": false,
-      "shadow_reason": "重複報導"
     },
     {
       "id": "rss-ptt-1f7b51652293",
@@ -3726,7 +3724,7 @@
         3588.9
       ],
       "note": "接下來金價偏弱震盪的機會較大：Fed 偏鷹、美元走強時，避險買盤不容易進場，反彈多半先遇到賣壓。關鍵看美元與實質利率是否轉弱，或市場避險情緒突然升溫，兩者出現其一，金價才有機會重新挑戰高點。",
-      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2027-01-02 07:13（台北時間）。"
+      "source_label": "COMEX 黃金期貨；近五日走勢，每小時更新，資料截至 2027-01-02 08:53（台北時間）。"
     },
     "fx": {
       "value": 33.114,
@@ -3740,7 +3738,7 @@
         33.114
       ],
       "note": "台幣偏弱格局還沒扭轉，美元兌新台幣可能續在 33 元上方整理，外資若持續賣超台股，匯率還有再往弱的方向測試的壓力。要看到台幣明顯升值，得等外資回流買股、出口商拋匯增加，或美元指數先轉弱。",
-      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2027-01-02 07:13（台北時間）。"
+      "source_label": "USD/TWD；近五日走勢，每小時更新，資料截至 2027-01-02 08:53（台北時間）。"
     }
   },
   "sectors": [
@@ -3792,7 +3790,7 @@
     "台股資金流動與國安基金多次護盤，顯示市場信心穩健。",
     "美國精煉銅關稅升幅引發通膨疑慮，可能影響科技產業成本結構。"
   ],
-  "market_updated_at": "2027-01-02 07:13",
+  "market_updated_at": "2027-01-02 08:53",
   "overview_updated_at": "2027-01-02 07:18",
   "morning_report": {
     "date": "2027-01-02",
@@ -3889,7 +3887,7 @@
     }
   },
   "sector_rotation": {
-    "updated_at": "2027-01-02 07:13",
+    "updated_at": "2027-01-02 08:53",
     "date": "2026-12-31",
     "prev_days": 5,
     "history": [
@@ -4377,9 +4375,9 @@
     "verdict": "資金由電子零組件、半導體、電腦週邊流出，轉向金融保險、資訊服務、航運；金融保險成交占比升至 7.43%，較前5日平均增加 2.78 個百分點。",
     "source_label": "證交所類股成交量值（12/31 盤後）；占比變化＝今日成交占比減前5個交易日平均占比，正值為資金流入、負值為流出。"
   },
-  "sector_rotation_updated_at": "2027-01-02 07:13",
+  "sector_rotation_updated_at": "2027-01-02 08:53",
   "tw_turnover_top10": {
-    "updated_at": "2027-01-02 07:13",
+    "updated_at": "2027-01-02 08:53",
     "source_label": "12/31 盤後成交金額排名（上市＋上櫃，含ETF）；資料來源：證交所/櫃買中心公開盤後資料。",
     "items": [
       {
@@ -4504,7 +4502,7 @@
       }
     ]
   },
-  "tw_turnover_updated_at": "2027-01-02 07:13",
+  "tw_turnover_updated_at": "2027-01-02 08:53",
   "seen_events": [
     {
       "id": "rss-502763c731a5",
@@ -4544,14 +4542,38 @@
     },
     {
       "id": "rss-4e126690a47f",
-      "k": "美股封關日創十年最差油價飆破80美元與銅關稅夾擊",
-      "t": "美股封關日創十年最差 油價飆破80美元與銅關稅夾擊",
+      "k": "油價飆破80美元與銅關稅夾擊",
+      "t": "油價飆破80美元與銅關稅夾擊",
       "d": "2027-01-02"
     },
     {
       "id": "rss-aaa505c960b7",
+      "k": "美以空襲伊朗引油價升機票漲",
+      "t": "美以空襲伊朗引油價升機票漲",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-4fa4a807c8d5",
+      "k": "2027美股還能漲嗎華爾街點名六大投資風險AI泡",
+      "t": "2027 美股還能漲嗎？華爾街點名六大投資風險：AI 泡沫、融資壓力、資安攻擊與美中衝突",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-410da039bf31",
+      "k": "美以聯手對伊朗疑似大規模空襲10月衝突升級油價跳",
+      "t": "美、以聯手對伊朗疑似大規模空襲！10月衝突升級 油價跳升、地區緊張再起",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-417f0b0635dd",
+      "k": "李其澤觀點中美AI競爭的時間之戰",
+      "t": "李其澤觀點：中美AI 競爭的時間之戰",
+      "d": "2027-01-02"
+    },
+    {
+      "id": "rss-7adb95a333a2",
       "k": "美國以色列再度空襲伊朗德黑蘭多處爆炸油價機票先看",
-      "t": "美國、以色列再度空襲伊朗！德黑蘭多處爆炸，油價機票先看3件事",
+      "t": "美國、以色列再度空襲伊朗！德黑蘭多處爆炸，油價機票先看3件事- 股市爆料同學會",
       "d": "2027-01-02"
     },
     {
@@ -5102,8 +5124,8 @@
     },
     {
       "id": "rss-2675b5bad095",
-      "k": "即時新聞川普祭15銅關稅帶動自由港麥克莫蘭FCX",
-      "t": "【即時新聞】川普祭15%銅關稅帶動自由港麥克莫蘭(FCX)大漲逾12%，AI資料中心成本恐攀升！",
+      "k": "川普祭15銅關稅AI資料中心成本恐攀升",
+      "t": "川普祭15%銅關稅AI資料中心成本恐攀升",
       "d": "2027-01-01"
     },
     {
