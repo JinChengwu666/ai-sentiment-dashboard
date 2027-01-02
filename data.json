@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 18:15",
+  "updated_at": "2027-01-02 18:54",
   "range": {
     "start": "2026/12/29",
     "end": "2027/01/02"
@@ -519,6 +519,23 @@
       "companies": [],
       "source": "BigGo 財經",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Nd25tbFAyWkdERVB3V2M2aE1oamdXc2pFVU9NR3NaN3JldVlrRDE4RTNoZmxsZnJmcmxtZ3FlMmtJTXN6NlhTVjU4anZ2Vkx6eURaUlhtb0REeTF6T1dxU1pIdw?oc=5",
+      "judged_by": "model",
+      "shadow_keep": false,
+      "shadow_reason": "重複報導"
+    },
+    {
+      "id": "rss-5f5a8da598dc",
+      "date": "2027-01-01",
+      "time": "16:00",
+      "added_at": "2027-01-02 18:54",
+      "title": "國安基金十次進場護盤投資人可跟單",
+      "summary": "整理包／國安基金第十次進場護盤！投資人可以跟單嗎？歷次戰績一次看 | 整理包 | 專題",
+      "rationale": "未提及具體AI產業或供應鏈影響，僅談投資人跟單",
+      "category": "各國金融體系",
+      "score": 0.0,
+      "companies": [],
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XQzlBb2RLdGkxWFZyalFxdHZNRDJqRDN5cDk1SWE4UXdXQXVwTjNQWjNpV21USTFraG0wSG1kc0xqOVBtZVc2VEVhN3JjVUtTSmhVb203dXhGTThr?oc=5",
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "重複報導"
@@ -1793,23 +1810,6 @@
       "judged_by": "model",
       "shadow_keep": false,
       "shadow_reason": "懸疑質詢、未經證實"
-    },
-    {
-      "id": "rss-ca26a58de695",
-      "date": "2026-12-31",
-      "time": "13:37",
-      "added_at": "2026-12-31 14:23",
-      "title": "美股AI市場遇冷美元飆升引焦慮",
-      "summary": "美股AI繁榮遇冷、美元飆升 收官日風險引爆2027資本市場焦慮",
-      "rationale": "AI市場冷卻與美元走強反映資金外流與投資信心下降，利空台股供應鏈",
-      "category": "財報與資金流",
-      "score": -1.0,
-      "companies": [],
-      "source": "CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcTJ1RnNTSURJQngybDZ5cDJaeFhuUjA3RVAzOXlfcU1GTGs1cFd1Wnc3d2RyM3pVQmZmZGV5UzBOVk1SaGlHdWU0TktsbUllV0Y4RkFNd0pkU1FKUzlQV2I5eHlQekFsSHd4S1dpcWNxa0JFUEd2Z1haX3hSQ01hR0t2aFZLZW9ZNy1ZWTlR?oc=5",
-      "judged_by": "model",
-      "shadow_keep": true,
-      "shadow_reason": "影響全球AI資金流向與台股供應鏈"
     },
     {
       "id": "rss-ptt-a6b7c356257f",
@@ -5337,8 +5337,14 @@
     },
     {
       "id": "rss-be4d3caaeb53",
-      "k": "鴻海前十一個月營收突破10兆元這波成長動能主要來",
-      "t": "鴻海前十一個月營收突破10兆元，這波成長動能主要來自哪些業務？",
+      "k": "鴻海十一月營收破10兆元動能來源",
+      "t": "鴻海十一月營收破10兆元動能來源",
+      "d": "2027-01-01"
+    },
+    {
+      "id": "rss-5f5a8da598dc",
+      "k": "整理包國安基金第十次進場護盤投資人可以跟單嗎歷次",
+      "t": "整理包／國安基金第十次進場護盤！投資人可以跟單嗎？歷次戰績一次看 | 整理包 | 專題",
       "d": "2027-01-01"
     },
     {
